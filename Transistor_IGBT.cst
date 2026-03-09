@@ -1,0 +1,63 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# 28A, 900V, N-Channel IGBT
+def IRG4PF50W():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            line: 0, 0, 10, 0
+            lineWidth: 10
+            path: "M", 10, -75, "L", 10, 75, "L", 10, 75
+            line: 30, -80, 30, -40
+            line: 30, -20, 30, 20
+            line: 30, 40, 30, 80
+            path: "M", 55, 85, "L", 65, 65, "L", 100, 95, "L", 55, 85
+            path: "M", 85, -75, "L", 75, -95, "L", 40, -65, "L", 85, -75
+            line: 100, -95, 30, -60
+            line: 100, 35, 30, 0
+            line: 100, 95, 30, 60
+            lineWidth: 10
+            circle: 50, 0, 111
+            pin: 1, input, "G", -200, 0, 0, 0
+            pin: 2, "C", 100, -200, 100, -100
+            pin: 3, "E", 100, 200, 100, 100
+            label: params.refdes, 200, -75, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-247-3_Vertical"
+            description: "28A, 900V, N-Channel IGBT"
+            datasheet: "http://www.irf.com/product-info/datasheets/data/irg4pf50w.pdf"
+            value: "IRG4PF50W"
+            refdesPrefix: "Q"
+
+# 25A, 600V, N-Channel IGBT, TO-220
+def STGP7NC60HD():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            line: -50, 0, -40, 0
+            line: 50, -95, 100, -95
+            line: 50, 95, 100, 95
+            line: 80, -25, 120, -25
+            line: 100, -150, 100, 150
+            path: "M", 100, -25, "L", 80, 25, "L", 120, 25, "L", 100, -25
+            circle: 40, 0, 121
+            lineWidth: 10
+            path: "M", -40, -75, "L", -40, 75, "L", -40, 75
+            line: -20, -80, -20, -40
+            line: -20, -20, -20, 20
+            line: -20, 40, -20, 80
+            path: "M", -5, 80, "L", 5, 60, "L", 40, 90, "L", -5, 80
+            path: "M", 35, -75, "L", 25, -95, "L", -10, -65, "L", 35, -75
+            line: 50, -95, -20, -60
+            line: 50, 35, -20, 0
+            line: 50, 95, -20, 60
+            pin: 1, input, "G", -200, 0, -50, 0
+            pin: 2, "C", 100, -200, 100, -100
+            pin: 3, "E", 100, 200, 100, 100
+            label: params.refdes, 250, -75, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-3_Vertical"
+            description: "25A, 600V, N-Channel IGBT, TO-220"
+            datasheet: "http://www.farnell.com/datasheets/2309889.pdf"
+            value: "STGP7NC60HD"
+            refdesPrefix: "Q"

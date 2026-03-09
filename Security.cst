@@ -1,0 +1,89 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# 32K AES serial EEPROM, SOIC-8
+def ATAES132ANegativeSH():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, input, "~{CS}", -400, 100, -300, 100
+            pin: 2, output, "SO", 400, 100, 300, 100
+            pin: 4, power, "VSS", 0, 300, 0, 200
+            pin: 5, io, "SI/SDA", 400, 0, 300, 0
+            pin: 6, input, "SCK", 400, -100, 300, -100
+            pin: 8, power, "VCC", 0, -300, 0, -200
+            label: params.refdes, 50, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "32K AES serial EEPROM, SOIC-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/ATAES132A-Data-Sheet-40002023A.pdf"
+            value: "ATAES132A-SH"
+            refdesPrefix: "U"
+
+# Cryptographic Co-Processor with Secure Hardware-based 16 Key Storage, ECDSA and ECDH support, I2C, UDFN-8
+def ATECC608ANegativeMAHDA():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, io, "SDA", 300, -100, 200, -100
+            pin: 6, input, "SCL", 300, 100, 200, 100
+            pin: 8, power, "VCC", 0, -300, 0, -200
+            pin: 9, input, "EP", -100, 300, -100, 200
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm"
+            description: "Cryptographic Co-Processor with Secure Hardware-based 16 Key Storage, ECDSA and ECDH support, I2C, UDFN-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/ATECC608A-CryptoAuthentication-Device-Summary-Data-Sheet-DS40001977B.pdf"
+            value: "ATECC608A-MAHDA"
+            refdesPrefix: "U"
+
+# Cryptographic Co-Processor with Secure Hardware-based 16 Key Storage, ECDSA and ECDH support, I2C, SOIC-8
+def ATECC608ANegativeSSHDA():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, io, "SDA", 300, -100, 200, -100
+            pin: 6, input, "SCL", 300, 100, 200, 100
+            pin: 8, power, "VCC", 0, -300, 0, -200
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Cryptographic Co-Processor with Secure Hardware-based 16 Key Storage, ECDSA and ECDH support, I2C, SOIC-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/ATECC608A-CryptoAuthentication-Device-Summary-Data-Sheet-DS40001977B.pdf"
+            value: "ATECC608A-SSHDA"
+            refdesPrefix: "U"
+
+# Cryptographic Co-Processor with Secure Hardware-based 16 Key Storage, ECDSA and ECDH support, I2C, UDFN-8
+def ATECC508ANegativeMAHDA():
+    comp = ATECC608ANegativeMAHDA()
+    comp.footprint = "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005928A.pdf"
+    return comp
+
+# Cryptographic Co-Processor with Secure Hardware-based 16 Key Storage, ECDSA and ECDH support, I2C, SOIC-8
+def ATECC508ANegativeSSHDA():
+    comp = ATECC608ANegativeSSHDA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005928A.pdf"
+    return comp
+
+# Cryptographic Co-Processor with Secure Hardware-based 16 Key Storage, ECDSA and ECDH support, I2C, UDFN-8
+def ATECC608BNegativeMAHDA():
+    comp = ATECC608ANegativeMAHDA()
+    comp.footprint = "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/SCBU/ProductDocuments/DataSheets/ATECC608B-CryptoAuthentication-Device-Summary-Data-Sheet-DS40002239B.pdf"
+    return comp
+
+# Cryptographic Co-Processor with Secure Hardware-based 16 Key Storage, ECDSA and ECDH support, I2C, SOIC-8
+def ATECC608BNegativeSSHDA():
+    comp = ATECC608ANegativeSSHDA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/SCBU/ProductDocuments/DataSheets/ATECC608B-CryptoAuthentication-Device-Summary-Data-Sheet-DS40002239B.pdf"
+    return comp

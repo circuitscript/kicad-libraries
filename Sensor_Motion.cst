@@ -1,0 +1,892 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# 3-Axis MEMS Accelerometer, 2/4/8/16g range, I2C/SPI, LGA-14
+def ADXL343():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, power, "Vdd_I/O", 200, -500, 200, -400
+            pin: 2, power, "GND", 0, 500, 0, 400
+            pin: 3, "RES", -200, -500, -200, -400
+            pin: 6, power, "Vs", 0, -500, 0, -400
+            pin: 7, input, "~{CS}", -500, 200, -400, 200
+            pin: 8, output, "INT1", 500, 0, 400, 0
+            pin: 9, output, "INT2", 500, 100, 400, 100
+            pin: 11, "RES", 200, 500, 200, 400
+            pin: 12, io, "SDO/ADDR", -500, -100, -400, -100
+            pin: 13, io, "SDA/SDI/SDIO", -500, 0, -400, 0
+            pin: 14, input, "SCL/SCLK", -500, 100, -400, 100
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y"
+            description: "3-Axis MEMS Accelerometer, 2/4/8/16g range, I2C/SPI, LGA-14"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL343.pdf"
+            value: "ADXL343"
+            refdesPrefix: "U"
+
+# Micropower 3-Axis Accelerometer, Thermometer, 2/4/8g range, SPI, LGA-16
+def ADXL363():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, power, "V_{DD_I/O}", 200, -500, 200, -400
+            pin: 3, "RES", -200, 500, -200, 400
+            pin: 4, input, "SCLK", -500, 100, -400, 100
+            pin: 5, input, "ADC_IN", -500, -300, -400, -300
+            pin: 6, input, "MOSI", -500, -100, -400, -100
+            pin: 7, output, "MISO", -500, 0, -400, 0
+            pin: 8, input, "~{CS}", -500, 200, -400, 200
+            pin: 9, output, "INT2", 500, 100, 400, 100
+            pin: 10, "RES", 200, 500, 200, 400
+            pin: 11, output, "INT1", 500, 0, 400, 0
+            pin: 12, power, "GND", 0, 500, 0, 400
+            pin: 14, power, "V_{S}", 0, -500, 0, -400
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Motion:Analog_LGA-16_3.25x3mm_P0.5mm_LayoutBorder3x5y"
+            description: "Micropower 3-Axis Accelerometer, Thermometer, 2/4/8g range, SPI, LGA-16"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL363.pdf"
+            value: "ADXL363"
+            refdesPrefix: "U"
+
+# Custom programmable 9-axis motion sensor
+def BMF055():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -800, 1400, 1600
+            pin: 1, io, "PB03(ACC_GYRO_INT2)", -800, 100, -700, 100
+            pin: 2, power, "GND", -100, 900, -100, 800
+            pin: 3, power, "VDD", -100, -900, -100, -800
+            pin: 4, io, "PB02", -800, 0, -700, 0
+            pin: 5, io, "PB01", -800, -100, -700, -100
+            pin: 6, io, "PB00", -800, -200, -700, -200
+            pin: 7, io, "(SWDIO)PA31", 800, -700, 700, -700
+            pin: 8, io, "(SWCLK)PA30", 800, -600, 700, -600
+            pin: 9, io, "CAP", -800, -600, -700, -600
+            pin: 10, io, "PA28", 800, -500, 700, -500
+            pin: 11, input, "~{RESET}", -800, -700, -700, -700
+            pin: 12, io, "(GYRO_CSB)PA27", 800, -400, 700, -400
+            pin: 13, io, "PB23(ACC_GYRO_INT1)", -800, 400, -700, 400
+            pin: 14, input, "PA24", 800, -300, 700, -300
+            pin: 15, io, "PA23", 800, -200, 700, -200
+            pin: 16, io, "PA22", 800, -100, 700, -100
+            pin: 17, io, "PA21", 800, 0, 700, 0
+            pin: 18, io, "PA20", 800, 100, 700, 100
+            pin: 19, io, "PB17", -800, 300, -700, 300
+            pin: 20, io, "PB16", -800, 200, -700, 200
+            pin: 21, io, "(MISO)PA19", 800, 200, 700, 200
+            pin: 22, io, "(ACC_MAG_CSB)PA18", 800, 300, 700, 300
+            pin: 23, io, "(SCLK)PA17", 800, 400, 700, 400
+            pin: 24, io, "(MOSI)PA16", 800, 500, 700, 500
+            pin: 25, power, "GNDIO", 100, 900, 100, 800
+            pin: 26, io, "PA01", 800, 600, 700, 600
+            pin: 27, io, "PA00", 800, 700, 700, 700
+            pin: 28, power, "VDDIO", 100, -900, 100, -800
+            label: params.refdes, -650, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-28_5.2x3.8mm_P0.5mm"
+            description: "Custom programmable 9-axis motion sensor"
+            datasheet: "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmf055-ds000.pdf"
+            value: "BMF055"
+            refdesPrefix: "U"
+
+# Accelerometer, Gyroscope, 6-Axis Sensor, I2C / SPI interface, LGA-16
+def BMI088():
+    return create component:
+        pins: 15
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, io, "INT2", 500, -100, 400, -100
+            pin: 3, power, "VDD", -100, -600, -100, -500
+            pin: 4, power, "GNDA", -100, 600, -100, 500
+            pin: 5, input, "~{CSB2}", -500, -200, -400, -200
+            pin: 6, power, "GNDIO", 100, 600, 100, 500
+            pin: 7, input, "PS", -500, 400, -400, 400
+            pin: 8, input, "SCK/SCL", -500, -100, -400, -100
+            pin: 9, io, "SDI/SDA", -500, 0, -400, 0
+            pin: 10, output, "SDO2", -500, 200, -400, 200
+            pin: 11, power, "VDDIO", 100, -600, 100, -500
+            pin: 12, io, "INT3", 500, 100, 400, 100
+            pin: 13, io, "INT4", 500, 300, 400, 300
+            pin: 14, input, "~{CSB1}", -500, -300, -400, -300
+            pin: 15, output, "SDO1", -500, 100, -400, 100
+            pin: 16, io, "INT1", 500, -300, 400, -300
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:Bosch_LGA-16_4.5x3mm_P0.5mm_LayoutBorder7x1y_ClockwisePinNumbering"
+            description: "Accelerometer, Gyroscope, 6-Axis Sensor, I2C / SPI interface, LGA-16"
+            datasheet: "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmi088-ds001.pdf"
+            value: "BMI088"
+            refdesPrefix: "U"
+
+# Small, low power inertial measurement unit, LGA-14
+def BMI160():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 700, 700
+            pin: 1, io, "SDO", -500, -200, -400, -200
+            pin: 2, io, "ASDx", 400, -100, 300, -100
+            pin: 3, output, "ASCx", 400, 0, 300, 0
+            pin: 4, io, "INT1", -500, 200, -400, 200
+            pin: 5, power, "VDDIO", -100, -400, -100, -300
+            pin: 6, power, "GNDIO", -100, 500, -100, 400
+            pin: 7, power, "GND", 0, 500, 0, 400
+            pin: 8, power, "VDD", 0, -400, 0, -300
+            pin: 9, io, "INT2", -500, 300, -400, 300
+            pin: 10, io, "OCSB", 400, 100, 300, 100
+            pin: 11, io, "OSDO", 400, 200, 300, 200
+            pin: 12, input, "CSB", -500, 100, -400, 100
+            pin: 13, input, "SCx", -500, 0, -400, 0
+            pin: 14, io, "SDx", -500, -100, -400, -100
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm"
+            description: "Small, low power inertial measurement unit, LGA-14"
+            datasheet: "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmi160-ds000.pdf"
+            value: "BMI160"
+            refdesPrefix: "U"
+
+# Intelligent 9-axis absolute orientation sensor, LGA-28
+def BNO055():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -600, 1000, 1200
+            pin: 2, power, "GND", -100, 700, -100, 600
+            pin: 3, power, "VDD", -100, -700, -100, -600
+            pin: 4, input, "~{BOOT_LOAD_PIN}", -600, -100, -500, -100
+            pin: 5, input, "PS1", 600, 400, 500, 400
+            pin: 6, input, "PS0", 600, 300, 500, 300
+            pin: 9, "CAP", 600, 500, 500, 500
+            pin: 10, output, "BL_IND", -600, 0, -500, 0
+            pin: 11, input, "~{RESET}", -600, -500, -500, -500
+            pin: 14, output, "INT", -600, -300, -500, -300
+            pin: 17, input, "COM3", -600, 500, -500, 500
+            pin: 18, "COM2", -600, 400, -500, 400
+            pin: 19, io, "COM1", -600, 300, -500, 300
+            pin: 20, io, "COM0", -600, 200, -500, 200
+            pin: 25, power, "GNDIO", 100, 700, 100, 600
+            pin: 26, output, "XOUT32", 600, -500, 500, -500
+            pin: 27, input, "XIN32", 600, 0, 500, 0
+            pin: 28, power, "VDDIO", 100, -700, 100, -600
+            label: params.refdes, -450, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-28_5.2x3.8mm_P0.5mm"
+            description: "Intelligent 9-axis absolute orientation sensor, LGA-28"
+            datasheet: "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bno055-ds000.pdf"
+            value: "BNO055"
+            refdesPrefix: "U"
+
+# High performance 6-Axis MEMS motion tracking, SPI/I2C interface, LGA-16
+def ICMNegative20602():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, power, "VDDIO", 100, -500, 100, -400
+            pin: 2, input, "SCL/SPC", -500, 100, -400, 100
+            pin: 3, io, "SDA/SDI", -500, 0, -400, 0
+            pin: 4, io, "SAO/SD0", -500, -100, -400, -100
+            pin: 5, input, "~{CS}", -500, 200, -400, 200
+            pin: 6, output, "INT", 500, -100, 400, -100
+            pin: 8, input, "FSYNC", 500, 0, 400, 0
+            pin: 9, power, "GND", 0, 500, 0, 400
+            pin: 14, "REGOUT", 500, 100, 400, 100
+            pin: 16, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y"
+            description: "High performance 6-Axis MEMS motion tracking, SPI/I2C interface, LGA-16"
+            datasheet: "http://www.invensense.com/wp-content/uploads/2016/10/DS-000176-ICM-20602-v1.0.pdf"
+            value: "ICM-20602"
+            refdesPrefix: "U"
+
+# InvenSense 9-Axis Motion Sensor, Accelerometer, Gyroscope, Compass, I2C/SPI, QFN-24
+def ICMNegative20948():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1200
+            pin: 7, output, "AUX_CL", 500, 0, 400, 0
+            pin: 8, power, "VDDIO", -100, -700, -100, -600
+            pin: 9, io, "SDO/AD0", -500, -300, -400, -300
+            pin: 10, "REGOUT", 500, 200, 400, 200
+            pin: 11, input, "FSYNC", -500, 200, -400, 200
+            pin: 12, output, "INT1", -500, 300, -400, 300
+            pin: 13, power, "VDD", 100, -700, 100, -600
+            pin: 18, power, "GND", 0, 700, 0, 600
+            pin: 21, io, "AUX_DA", 500, -100, 400, -100
+            pin: 22, input, "~{CS}", -500, 0, -400, 0
+            pin: 23, input, "SCL/SCLK", -500, -100, -400, -100
+            pin: 24, io, "SDA/SDI", -500, -200, -400, -200
+            label: params.refdes, -450, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Motion:InvenSense_QFN-24_3x3mm_P0.4mm"
+            description: "InvenSense 9-Axis Motion Sensor, Accelerometer, Gyroscope, Compass, I2C/SPI, QFN-24"
+            datasheet: "http://www.invensense.com/wp-content/uploads/2016/06/DS-000189-ICM-20948-v1.3.pdf"
+            value: "ICM-20948"
+            refdesPrefix: "U"
+
+# 6-axis MEMS gyroscope/accelerometer, I2C/I3C/SPI interface, 1.71 to 3.3V, LGA-14
+def IIMNegative42652():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -400, 1600, 800
+            pin: 1, input, "AP_SDO/AP_AD0", -900, 100, -800, 100
+            pin: 4, output, "INT1/INT", 900, 0, 800, 0
+            pin: 5, power, "VDDIO", 100, -500, 100, -400
+            pin: 6, power, "GND", 0, 500, 0, 400
+            pin: 8, power, "VDD", 0, -500, 0, -400
+            pin: 9, io, "INT2/FSYNC/CLKIN", 900, 100, 800, 100
+            pin: 12, input, "AP_CS", -900, -200, -800, -200
+            pin: 13, input, "AP_SCL/AP_SCLK", -900, 0, -800, 0
+            pin: 14, io, "AP_SDA/AP_SDIO/AP_SDI", -900, -100, -800, -100
+            label: params.refdes, -750, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm"
+            description: "6-axis MEMS gyroscope/accelerometer, I2C/I3C/SPI interface, 1.71 to 3.3V, LGA-14"
+            datasheet: "https://invensense.tdk.com/wp-content/uploads/2021/01/ds-000440_iim-42652-datasheet.pdf"
+            value: "IIM-42652"
+            refdesPrefix: "U"
+
+# Ultra-wide bandwidth, low-noise, 3-axis digital vibration sensor
+def IIS3DWB():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 700, 800
+            pin: 1, output, "SDO", -400, 0, -300, 0
+            pin: 4, output, "INT1", 500, -100, 400, -100
+            pin: 5, power, "VDD_IO", 100, -500, 100, -400
+            pin: 6, power, "GND", 0, 500, 0, 400
+            pin: 8, power, "VDD", 0, -500, 0, -400
+            pin: 9, output, "INT2", 500, 0, 400, 0
+            pin: 12, input, "CS", -400, -200, -300, -200
+            pin: 13, input, "SPC", -400, 100, -300, 100
+            pin: 14, input, "SDI", -400, -100, -300, -100
+            label: params.refdes, 400, 500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
+            description: "Ultra-wide bandwidth, low-noise, 3-axis digital vibration sensor"
+            datasheet: "https://www.st.com/resource/en/datasheet/iis3dwb.pdf"
+            value: "IIS3DWB"
+            refdesPrefix: "U"
+
+# Inductive Position Sensor, TSSOP-16
+def IPS2200():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -500, 1000, 1000
+            pin: 1, io, "CSN_IRQN", -600, -400, -500, -400
+            pin: 2, input, "RX1", 600, -100, 500, -100
+            pin: 3, input, "RX2", 600, 0, 500, 0
+            pin: 4, input, "RX3", 600, 100, 500, 100
+            pin: 5, input, "RX4", 600, 200, 500, 200
+            pin: 6, io, "TX1", 600, -400, 500, -400
+            pin: 7, io, "TX2", 600, -300, 500, -300
+            pin: 8, "VDDA", 600, 400, 500, 400
+            pin: 9, power, "GND", 0, 600, 0, 500
+            pin: 10, power, "VDD", 0, -600, 0, -500
+            pin: 11, output, "OUT1", -600, 0, -500, 0
+            pin: 12, output, "OUT2", -600, 100, -500, 100
+            pin: 13, output, "OUT3", -600, 200, -500, 200
+            pin: 14, output, "OUT4", -600, 300, -500, 300
+            pin: 15, input, "SCK_SCL", -600, -200, -500, -200
+            pin: 16, io, "SIO_SDA", -600, -300, -500, -300
+            label: params.refdes, 500, 550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "Inductive Position Sensor, TSSOP-16"
+            datasheet: "https://www.renesas.com/us/en/document/dst/ips2200-datasheet"
+            value: "IPS2200"
+            refdesPrefix: "U"
+
+# iNEMO inertial module with embedded Machine Learning Core: always-on 3D accelerometer and 3D gyroscope with digital output for industrial applications, LGA-14
+def ISM330DHCX():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -600, 600, 1200
+            pin: 1, output, "SDO/SA0", -400, -200, -300, -200
+            pin: 2, io, "SDx", 400, -300, 300, -300
+            pin: 3, input, "SCx", 400, -200, 300, -200
+            pin: 4, output, "INT1", -400, 200, -300, 200
+            pin: 5, power, "VDDIO", 0, -700, 0, -600
+            pin: 6, power, "GND", 0, 700, 0, 600
+            pin: 8, power, "VDD", -100, -700, -100, -600
+            pin: 9, output, "INT2", -400, 300, -300, 300
+            pin: 10, "OCS_AUX", 400, 200, 300, 200
+            pin: 11, "SDO_AUX", 400, 300, 300, 300
+            pin: 12, input, "CS", -400, 0, -300, 0
+            pin: 13, input, "SCL", -400, -100, -300, -100
+            pin: 14, io, "SDA", -400, -300, -300, -300
+            label: params.refdes, 230, 650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
+            description: "iNEMO inertial module with embedded Machine Learning Core: always-on 3D accelerometer and 3D gyroscope with digital output for industrial applications, LGA-14"
+            datasheet: "https://www.st.com/resource/en/datasheet/ism330dhcx.pdf"
+            value: "ISM330DHCX"
+            refdesPrefix: "U"
+
+# 3-Axis Accelerometer, 2/4/8g range, 256 byte buffer, I2C/SPI interface, LGA-12
+def KX022Negative1020():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 700, 800
+            pin: 1, io, "SDO/ADDR", -400, 0, -300, 0
+            pin: 2, io, "SDI/SDA", -400, -100, -300, -100
+            pin: 3, power, "IO_VDD", 100, -500, 100, -400
+            pin: 4, input, "TRIG", 500, 300, 400, 300
+            pin: 5, output, "INT1", 500, -100, 400, -100
+            pin: 6, output, "INT2", 500, 0, 400, 0
+            pin: 7, power, "VDD", 0, -500, 0, -400
+            pin: 9, power, "GND", 0, 500, 0, 400
+            pin: 10, input, "~{CS}", -400, -200, -300, -200
+            pin: 11, "NC", 500, 200, 400, 200
+            pin: 12, input, "SCLK/SCL", -400, 100, -300, 100
+            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-12_2x2mm_P0.5mm"
+            description: "3-Axis Accelerometer, 2/4/8g range, 256 byte buffer, I2C/SPI interface, LGA-12"
+            datasheet: "https://kionixfs.azureedge.net/en/datasheet/KX022-1020%20Specifications%20Rev%2012.0.pdf"
+            value: "KX022-1020"
+            refdesPrefix: "U"
+
+# ±2g / 4g / 8g / 16g Tri-Axis Digital Accelerometer, I2C, 1.71-3.6V, LGA-12
+def KXTJ3Negative1057():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            label: "X", -50, -25, anchor="middle", vanchor="middle"
+            label: "Z", 0, 50, anchor="middle", vanchor="middle"
+            label: "Y", 50, -25, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            path: "M", 0, 0, "L", 0, -130, "L", 10, -110, "L", 0, -130, "L", -10, -110, "L", 0, -130, "L", 0, 0, "L", 100, 60, "L", 90, 40, "L", 100, 60, "L", 80, 60, "L", 100, 60, "L", 0, 0, "L", -100, 60, "L", -90, 40, "L", -100, 60, "L", -80, 60
+            pin: 1, input, "ADDR", 400, 100, 300, 100
+            pin: 2, io, "SDA", 400, 0, 300, 0
+            pin: 3, power, "IO_VDD", -200, -400, -200, -300
+            pin: 4, "RES", 400, 200, 300, 200
+            pin: 5, output, "INT", 400, -200, 300, -200
+            pin: 6, power, "GND", -200, 400, -200, 300
+            pin: 7, power, "VDD", -100, -400, -100, -300
+            pin: 12, input, "SCL", 400, -100, 300, -100
+            label: params.refdes, -50, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:Kionix_LGA-12_2x2mm_P0.5mm_LayoutBorder2x4y"
+            description: "±2g / 4g / 8g / 16g Tri-Axis Digital Accelerometer, I2C, 1.71-3.6V, LGA-12"
+            datasheet: "https://kionixfs.azureedge.net/en/datasheet/KXTJ3-1057-Specifications-Rev-5.0.pdf"
+            value: "KXTJ3-1057"
+            refdesPrefix: "U"
+
+# [Not recommended for new designs] 16-bit 3 Axis Digital MEMS Gyroscope, LGA-16
+def L3GD20():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -550, -450, 1100, 900
+            pin: 1, power, "VDDIO", -100, -600, -100, -450
+            pin: 2, input, "SCL/SPC", 700, -300, 550, -300
+            pin: 3, io, "SDA/SDI/SDO", 700, -200, 550, -200
+            pin: 4, output, "SDO/SA0", 700, -100, 550, -100
+            pin: 5, input, "CS", 700, 0, 550, 0
+            pin: 6, output, "DRDY/INT2", 700, 300, 550, 300
+            pin: 7, output, "INT1", 700, 200, 550, 200
+            pin: 8, "RES(GND)", -700, 0, -550, 0
+            pin: 9, "RES(GND)", -700, 100, -550, 100
+            pin: 10, "RES(GND)", -700, 200, -550, 200
+            pin: 11, "RES(GND)", -700, 300, -550, 300
+            pin: 12, "RES(GND)", -700, 400, -550, 400
+            pin: 13, power, "GND", 0, 600, 0, 450
+            pin: 14, "RES(CAP)", -700, -200, -550, -200
+            pin: 15, "RES(VDD)", -700, -400, -550, -400
+            pin: 16, power, "VDD", 100, -600, 100, -450
+            label: params.refdes, 250, -600, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-16_4x4mm_P0.65mm_LayoutBorder4x4y"
+            description: "[Not recommended for new designs] 16-bit 3 Axis Digital MEMS Gyroscope, LGA-16"
+            datasheet: "http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00036465.pdf"
+            value: "L3GD20"
+            refdesPrefix: "U"
+
+# 3-Axis Accelerometer, 2/4/8/16g range, I2C/SPI interface, LGA-14
+def LIS2DH():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 700, 800
+            pin: 1, input, "SCL/SPC", -400, 100, -300, 100
+            pin: 2, io, "SDA/SDI", -400, -100, -300, -100
+            pin: 3, output, "SDO", -400, 0, -300, 0
+            pin: 4, input, "~{CS}", -400, -200, -300, -200
+            pin: 5, output, "INT2", 500, 0, 400, 0
+            pin: 6, output, "INT1", 500, -100, 400, -100
+            pin: 7, power, "Vdd_IO", 100, -500, 100, -400
+            pin: 8, power, "Vdd", 0, -500, 0, -400
+            pin: 9, power, "GND", 0, 500, 0, 400
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-14_2x2mm_P0.35mm_LayoutBorder3x4y"
+            description: "3-Axis Accelerometer, 2/4/8/16g range, I2C/SPI interface, LGA-14"
+            datasheet: "http://www.st.com/web/en/resource/technical/document/datasheet/DM00042751.pdf"
+            value: "LIS2DH"
+            refdesPrefix: "U"
+
+# 3-Axis Accelerometer, 2/4/8g range, I2C/SPI interface
+def LIS2HH12():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 700, 800
+            pin: 1, input, "SCL/SPC", -400, 100, -300, 100
+            pin: 2, input, "~{CS}", -400, -200, -300, -200
+            pin: 3, io, "SA0/SDO", -400, 0, -300, 0
+            pin: 4, io, "SDA/SDI", -400, -100, -300, -100
+            pin: 5, "RES", 500, 300, 400, 300
+            pin: 6, power, "GND", 0, 500, 0, 400
+            pin: 9, power, "Vdd", 0, -500, 0, -400
+            pin: 10, power, "Vdd_IO", 100, -500, 100, -400
+            pin: 11, output, "INT2", 500, 0, 400, 0
+            pin: 12, output, "INT1", 500, -100, 400, -100
+            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-12_2x2mm_P0.5mm"
+            description: "3-Axis Accelerometer, 2/4/8g range, I2C/SPI interface"
+            datasheet: "www.st.com/resource/en/datasheet/lis2hh12.pdf"
+            value: "LIS2HH12"
+            refdesPrefix: "U"
+
+# 3-Axis Accelerometer, 6/12/24g range, 1000Hz, I2C and SPI interface
+def LIS331HH():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 700, 800
+            pin: 1, power, "Vdd_IO", 100, -500, 100, -400
+            pin: 4, input, "SCL/SPC", -400, 100, -300, 100
+            pin: 5, power, "GND", 0, 500, 0, 400
+            pin: 6, io, "SDA/SDI", -400, -100, -300, -100
+            pin: 7, output, "SA0/SDO", -400, 0, -300, 0
+            pin: 8, input, "~{CS}", -400, -200, -300, -200
+            pin: 9, output, "INT2", 500, 0, 400, 0
+            pin: 11, output, "INT1", 500, -100, 400, -100
+            pin: 14, power, "Vdd", 0, -500, 0, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y"
+            description: "3-Axis Accelerometer, 6/12/24g range, 1000Hz, I2C and SPI interface"
+            datasheet: "https://media.digikey.com/pdf/Data%20Sheets/ST%20Microelectronics%20PDFS/LIS331HH.pdf"
+            value: "LIS331HH"
+            refdesPrefix: "U"
+
+# 3-Axis Accelerometer, 2/4/8/16g range, I2C/SPI interface, LGA-16
+def LIS3DH():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 900
+            pin: 1, power, "VDD_IO", -100, -500, -100, -400
+            pin: 4, input, "SPC", -500, 200, -400, 200
+            pin: 5, power, "GND", 0, 600, 0, 500
+            pin: 6, input, "SDI", -500, 100, -400, 100
+            pin: 7, output, "SDO", -500, 0, -400, 0
+            pin: 8, input, "CS", -500, 300, -400, 300
+            pin: 9, output, "INT2", -500, -100, -400, -100
+            pin: 11, output, "INT1", -500, -200, -400, -200
+            pin: 13, input, "ADC3", 500, 100, 400, 100
+            pin: 14, power, "VDD", 100, -500, 100, -400
+            pin: 15, input, "ADC2", 500, 0, 400, 0
+            pin: 16, input, "ADC1", 500, -100, 400, -100
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y"
+            description: "3-Axis Accelerometer, 2/4/8/16g range, I2C/SPI interface, LGA-16"
+            datasheet: "https://www.st.com/resource/en/datasheet/cd00274221.pdf"
+            value: "LIS3DH"
+            refdesPrefix: "U"
+
+# I2C/SPI, 3D Accelerometer and 3D Magnetometer
+def LSM303C():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -550, -450, 1100, 900
+            pin: 1, input, "SCL/SPC", -700, -200, -550, -200
+            pin: 2, input, "CS_XL", -700, 0, -550, 0
+            pin: 3, input, "CS_MAG", -700, 100, -550, 100
+            pin: 4, io, "SDA/SDI/SDO", -700, -100, -550, -100
+            pin: 5, "C1", 700, 200, 550, 200
+            pin: 6, power, "GND", 0, 600, 0, 450
+            pin: 7, output, "INT_MAG", 700, -100, 550, -100
+            pin: 9, power, "VDD", 100, -600, 100, -450
+            pin: 10, power, "VDDIO", 0, -600, 0, -450
+            pin: 11, output, "DRDY_MAG", 700, -200, 550, -200
+            pin: 12, output, "INT_XL", 700, 0, 550, 0
+            label: params.refdes, -450, -600, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-12_2x2mm_P0.5mm"
+            description: "I2C/SPI, 3D Accelerometer and 3D Magnetometer"
+            datasheet: "www.st.com/resource/en/datasheet/lsm303c.pdf"
+            value: "LSM303C"
+            refdesPrefix: "U"
+
+# [not recommended for new designs] I2C/SPI, 3D Accelerometer and 3D Magnetometer
+def LSM303D():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -550, 700, 1100
+            pin: 1, power, "VDDIO", -100, -700, -100, -550
+            pin: 2, "SETC", 500, -300, 350, -300
+            pin: 3, "SETP", 500, 200, 350, 200
+            pin: 4, input, "SCL/SPC", -500, -200, -350, -200
+            pin: 5, power, "GND", 0, 700, 0, 550
+            pin: 6, io, "SDA/SDI/SDO", -500, -100, -350, -100
+            pin: 7, output, "SDO/SAO", -500, 0, -350, 0
+            pin: 8, input, "CS", -500, -300, -350, -300
+            pin: 9, output, "INT2", -500, 200, -350, 200
+            pin: 11, output, "INT1", -500, 300, -350, 300
+            pin: 14, power, "VDD", 100, -700, 100, -550
+            pin: 15, "C1", 500, 300, 350, 300
+            label: params.refdes, -200, -675, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-16_3x3mm_P0.5mm"
+            description: "[not recommended for new designs] I2C/SPI, 3D Accelerometer and 3D Magnetometer"
+            datasheet: "http://www.st.com/web/en/resource/technical/document/datasheet/DM00057547.pdf"
+            value: "LSM303D"
+            refdesPrefix: "U"
+
+# [not recommended for new designs] I2C, 3D Accelerometer and 3D Magnetometer
+def LSM303DLHC():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -550, 700, 1100
+            pin: 1, power, "VDDIO", -100, -700, -100, -550
+            pin: 2, input, "SCL", -500, -300, -350, -300
+            pin: 3, io, "SDA", -500, -200, -350, -200
+            pin: 4, output, "INT2", -500, 200, -350, 200
+            pin: 5, output, "INT1", -500, 300, -350, 300
+            pin: 6, "C1", 500, 300, 350, 300
+            pin: 7, power, "GND", 0, 700, 0, 550
+            pin: 9, output, "DRDY", -500, 0, -350, 0
+            pin: 12, "SETP", 500, 200, 350, 200
+            pin: 13, "SETC", 500, -300, 350, -300
+            pin: 14, power, "VDD", 100, -700, 100, -550
+            label: params.refdes, -200, -675, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y"
+            description: "[not recommended for new designs] I2C, 3D Accelerometer and 3D Magnetometer"
+            datasheet: "http://www.st.com/web/en/resource/technical/document/datasheet/DM00027543.pdf"
+            value: "LSM303DLHC"
+            refdesPrefix: "U"
+
+# I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope
+def LSM6DS3():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -500, 1000, 1000
+            pin: 1, io, "SDO/SA0", -600, -300, -500, -300
+            pin: 2, io, "SDX", -600, -200, -500, -200
+            pin: 3, input, "SCX", -600, -100, -500, -100
+            pin: 4, output, "INT1", 600, -300, 500, -300
+            pin: 5, power, "VDDIO", 0, -600, 0, -500
+            pin: 6, power, "GND", 0, 600, 0, 500
+            pin: 8, power, "VDD", 100, -600, 100, -500
+            pin: 9, output, "INT2", 600, -200, 500, -200
+            pin: 12, input, "CS", -600, 300, -500, 300
+            pin: 13, input, "SCL", -600, 200, -500, 200
+            pin: 14, io, "SDA", -600, 100, -500, 100
+            label: params.refdes, -450, -600, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
+            description: "I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope"
+            datasheet: "https://www.st.com/resource/en/datasheet/lsm6ds3tr-c.pdf"
+            value: "LSM6DS3"
+            refdesPrefix: "U"
+
+# I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, with auxiliary SPI, 1.71V to 3.6V VCC
+def LSM6DSM():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -450, -450, 900, 900
+            pin: 1, io, "SDO/SA0", -600, -300, -450, -300
+            pin: 2, io, "SDX", -600, -200, -450, -200
+            pin: 3, input, "SCX", -600, -100, -450, -100
+            pin: 4, output, "INT1", 600, -300, 450, -300
+            pin: 5, power, "VDDIO", 0, -600, 0, -450
+            pin: 6, power, "GND", 0, 600, 0, 450
+            pin: 8, power, "VDD", 100, -600, 100, -450
+            pin: 9, output, "INT2", 600, -200, 450, -200
+            pin: 10, "OCS_Aux", -600, 0, -450, 0
+            pin: 11, io, "SDO_Aux", -600, -400, -450, -400
+            pin: 12, input, "CS", -600, 300, -450, 300
+            pin: 13, input, "SCL", -600, 200, -450, 200
+            pin: 14, io, "SDA", -600, 100, -450, 100
+            label: params.refdes, -450, -600, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
+            description: "I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, with auxiliary SPI, 1.71V to 3.6V VCC"
+            datasheet: "https://www.st.com/resource/en/datasheet/lsm6dsm.pdf"
+            value: "LSM6DSM"
+            refdesPrefix: "U"
+
+# I2C SPI 9 axis IMU accelerometer gyroscope magnetometer
+def LSM9DS1():
+    return create component:
+        pins: 21
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -700, 1200, 1400
+            pin: 1, power, "VDDIO", -100, -800, -100, -700
+            pin: 2, input, "SCL/SPC", -700, -400, -600, -400
+            pin: 4, io, "SDA/SDI/SDO", -700, -300, -600, -300
+            pin: 5, output, "SDO_A/G", -700, 0, -600, 0
+            pin: 6, output, "SDO_M", 700, -300, 600, -300
+            pin: 7, input, "CS_A/G", -700, -100, -600, -100
+            pin: 8, input, "CS_M", 700, -400, 600, -400
+            pin: 9, output, "DRDY_M", 700, -200, 600, -200
+            pin: 10, output, "INT_M", 700, -100, 600, -100
+            pin: 11, output, "INT1_A/G", -700, 100, -600, 100
+            pin: 12, output, "INT2_A/G", -700, 200, -600, 200
+            pin: 13, input, "DEN_A/G", -700, 300, -600, 300
+            pin: 14, io, "RES", 700, 100, 600, 100
+            pin: 15, io, "RES", 700, 200, 600, 200
+            pin: 16, io, "RES", 700, 300, 600, 300
+            pin: 17, io, "RES", 700, 400, 600, 400
+            pin: 18, io, "RES", 700, 500, 600, 500
+            pin: 19, power, "GND", 0, 800, 0, 700
+            pin: 21, "CAP", -700, 500, -600, 500
+            pin: 22, power, "VDD", 100, -800, 100, -700
+            pin: 24, "C1", -700, 600, -600, 600
+            label: params.refdes, -600, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-24L_3x3.5mm_P0.43mm"
+            description: "I2C SPI 9 axis IMU accelerometer gyroscope magnetometer"
+            datasheet: "https://www.digikey.com/htmldatasheets/production/1639232/0/0/1/LSM9DS1-Datasheet.pdf"
+            value: "LSM9DS1"
+            refdesPrefix: "U"
+
+# 3-Axis 10-bit Digital Accelerometer with I2C interface
+def MMA8653FCR1():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "VDD", 0, -400, 0, -300
+            pin: 2, input, "SCL", -400, -100, -300, -100
+            pin: 3, output, "INT1", 400, 0, 300, 0
+            pin: 4, input, "BYP", -400, 0, -300, 0
+            pin: 5, output, "INT2", 400, 100, 300, 100
+            pin: 6, power, "GND", 0, 400, 0, 300
+            pin: 8, power, "VDDIO", 100, -400, 100, -300
+            pin: 10, io, "SDA", -400, -200, -300, -200
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-10_2x2mm_P0.4mm"
+            description: "3-Axis 10-bit Digital Accelerometer with I2C interface"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/MMA8653FC.pdf"
+            value: "MMA8653FCR1"
+            refdesPrefix: "U"
+
+# InvenSense 6-Axis Motion Sensor, Gyroscope, Accelerometer, I2C/SPI
+def MPUNegative6000():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -500, 1000, 1000
+            pin: 1, input, "CLKIN", -700, 300, -500, 300
+            pin: 6, io, "AUX_DA", 700, -100, 500, -100
+            pin: 7, output, "AUX_CL", 700, 0, 500, 0
+            pin: 8, input, "~{CS}", -700, 0, -500, 0
+            pin: 9, io, "AD0/MISO", -700, -200, -500, -200
+            pin: 10, "REGOUT", 700, 300, 500, 300
+            pin: 11, input, "FSYNC", -700, 200, -500, 200
+            pin: 12, output, "INT", 700, -300, 500, -300
+            pin: 13, power, "VDD", 0, -700, 0, -500
+            pin: 18, power, "GND", 0, 700, 0, 500
+            pin: 20, "CPOUT", 700, 200, 500, 200
+            pin: 23, input, "SCL/SCLK", -700, -100, -500, -100
+            pin: 24, io, "SDA/MOSI", -700, -300, -500, -300
+            label: params.refdes, -450, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm"
+            description: "InvenSense 6-Axis Motion Sensor, Gyroscope, Accelerometer, I2C/SPI"
+            datasheet: "https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf"
+            value: "MPU-6000"
+            refdesPrefix: "U"
+
+# InvenSense 6-Axis Motion Sensor, Gyroscope, Accelerometer, I2C
+def MPUNegative6050():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -550, 1000, 1100
+            pin: 1, input, "CLKIN", -700, 300, -500, 300
+            pin: 6, io, "AUX_DA", 700, -100, 500, -100
+            pin: 7, output, "AUX_CL", 700, 0, 500, 0
+            pin: 8, power, "VLOGIC", -100, -700, -100, -550
+            pin: 9, input, "AD0", -700, -100, -500, -100
+            pin: 10, "REGOUT", 700, 300, 500, 300
+            pin: 11, input, "FSYNC", -700, 200, -500, 200
+            pin: 12, output, "INT", 700, -300, 500, -300
+            pin: 13, power, "VDD", 100, -700, 100, -550
+            pin: 18, power, "GND", 0, 700, 0, 550
+            pin: 20, "CPOUT", 700, 200, 500, 200
+            pin: 23, input, "SCL", -700, -200, -500, -200
+            pin: 24, io, "SDA", -700, -300, -500, -300
+            label: params.refdes, -450, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm"
+            description: "InvenSense 6-Axis Motion Sensor, Gyroscope, Accelerometer, I2C"
+            datasheet: "https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf"
+            value: "MPU-6050"
+            refdesPrefix: "U"
+
+# InvenSense 9-Axis Motion Sensor, Accelerometer, Gyroscope, Compass, I2C
+def MPUNegative9150():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -500, 1000, 1000
+            pin: 1, input, "CLKIN", -700, 300, -500, 300
+            pin: 3, power, "VDD", 100, -700, 100, -500
+            pin: 6, io, "ES_DA", 700, -100, 500, -100
+            pin: 7, output, "ES_CL", 700, 0, 500, 0
+            pin: 8, power, "VLOGIC", -100, -700, -100, -500
+            pin: 9, input, "AD0", -700, -100, -500, -100
+            pin: 10, "REGOUT", 700, 300, 500, 300
+            pin: 11, input, "FSYNC", -700, 200, -500, 200
+            pin: 12, output, "INT", 700, -300, 500, -300
+            pin: 13, power, "VDD", 200, -700, 200, -500
+            pin: 15, power, "GND", 0, 700, 0, 500
+            pin: 20, "CPOUT", 700, 200, 500, 200
+            pin: 23, input, "SCL", -700, -200, -500, -200
+            pin: 24, io, "SDA", -700, -300, -500, -300
+            label: params.refdes, -450, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm"
+            description: "InvenSense 9-Axis Motion Sensor, Accelerometer, Gyroscope, Compass, I2C"
+            datasheet: "https://www.invensense.com/wp-content/uploads/2015/02/MPU-9150-Datasheet.pdf"
+            value: "MPU-9150"
+            refdesPrefix: "U"
+
+# InvenSense 9-Axis Motion Sensor, Accelerometer, Gyroscope, Compass, I2C/SPI
+def MPUNegative9250():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -700, 1000, 1400
+            pin: 1, input, "RESV_VDDIO", 700, 300, 500, 300
+            pin: 7, output, "AUX_CL", 700, 0, 500, 0
+            pin: 8, power, "VDDIO", -100, -900, -100, -700
+            pin: 9, io, "AD0/MISO", -700, -200, -500, -200
+            pin: 10, "REGOUT", 700, 200, 500, 200
+            pin: 11, input, "FSYNC", -700, 200, -500, 200
+            pin: 12, output, "INT", 700, -300, 500, -300
+            pin: 13, power, "VDD", 100, -900, 100, -700
+            pin: 18, power, "GND", 0, 900, 0, 700
+            pin: 20, power, "RESV_GND", 700, 400, 500, 400
+            pin: 21, io, "AUX_DA", 700, -100, 500, -100
+            pin: 22, input, "~{CS}", -700, 0, -500, 0
+            pin: 23, input, "SCL/SCLK", -700, -100, -500, -100
+            pin: 24, io, "SDA/MOSI", -700, -300, -500, -300
+            label: params.refdes, -450, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Motion:InvenSense_QFN-24_3x3mm_P0.4mm"
+            description: "InvenSense 9-Axis Motion Sensor, Accelerometer, Gyroscope, Compass, I2C/SPI"
+            datasheet: "https://invensense.tdk.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf"
+            value: "MPU-9250"
+            refdesPrefix: "U"
+
+# 3-Axis Accelerometer, 2/4/8g/16g range, I2C/SPI interface, LGA-12
+def SC7A20():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, io, "SDO", -500, 0, -400, 0
+            pin: 2, io, "SDx", -500, 100, -400, 100
+            pin: 3, power, "VDDIO", 100, -400, 100, -300
+            pin: 4, "NC", 500, 200, 400, 200
+            pin: 5, output, "INT1", 500, 0, 400, 0
+            pin: 6, output, "INT2", 500, 100, 400, 100
+            pin: 7, power, "VDD", 0, -400, 0, -300
+            pin: 8, power, "GNDIO", 100, 400, 100, 300
+            pin: 9, power, "GND", 0, 400, 0, 300
+            pin: 10, input, "~{CS}", -500, -100, -400, -100
+            pin: 11, "NC", 500, -100, 400, -100
+            pin: 12, input, "SCx", -500, 200, -400, 200
+            label: params.refdes, -370, -340, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-12_2x2mm_P0.5mm"
+            description: "3-Axis Accelerometer, 2/4/8g/16g range, I2C/SPI interface, LGA-12"
+            datasheet: "https://www.silan.com.cn/en/product/details/47.html"
+            value: "SC7A20"
+            refdesPrefix: "U"
+
+# 3-Axis Accelerometer, 2/4/8g range, 2048 byte buffer, I2C/SPI interface, LGA-12
+def KX122Negative1042():
+    comp = KX022Negative1020()
+    comp.footprint = "Package_LGA:LGA-12_2x2mm_P0.5mm"
+    comp.datasheet = "http://kionixfs.kionix.com/en/datasheet/KX112-1042-Specifications-Rev-6.0.pdf"
+    return comp
+
+# 3-Axis Accelerometer, 8/16/32g range, 2048 byte buffer, I2C/SPI interface, LGA-12
+def KX222Negative1054():
+    comp = KX022Negative1020()
+    comp.footprint = "Package_LGA:LGA-12_2x2mm_P0.5mm"
+    comp.datasheet = "http://kionixfs.kionix.com/en/datasheet/KX222-1054-Specifications-Rev-2.0.pdf"
+    return comp
+
+# 3-Axis Accelerometer, 2/4/8/16g range, I2C/SPI interface
+def LIS2DE12():
+    comp = LIS2HH12()
+    comp.footprint = "Package_LGA:LGA-12_2x2mm_P0.5mm"
+    comp.datasheet = "https://www.st.com/resource/en/datasheet/lis2DE12.pdf"
+    return comp
+
+# I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, 1.71V to 3.6V VCC
+def LSM6DSL():
+    comp = LSM6DS3()
+    comp.footprint = "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
+    comp.datasheet = "https://www.st.com/resource/en/datasheet/lsm6dsl.pdf"
+    return comp

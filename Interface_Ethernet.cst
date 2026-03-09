@@ -1,0 +1,1685 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# RMII Single 10/100Mbps Ethernet Physical Layer Transceiver, up to 150m reach, Energy-Efficient-Ethernet, Cable Diagnostics, QFN-24
+def DP83825I():
+    return create component:
+        pins: 23
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -900, -1500, 1800, 3000
+            pin: 1, input, "TX_EN", -1000, -800, -900, -800
+            pin: 2, io, "50MHzOut/LED2/S(RX_DV_EN)", -1000, 1000, -900, 1000
+            pin: 3, input, "INTR/~{PWRDN}", -1000, 800, -900, 800
+            pin: 4, io, "LED0/S(ANEG_Dis)", -1000, 200, -900, 200
+            pin: 5, input, "~{RST}", -1000, 700, -900, 700
+            pin: 6, power, "VDDA3V3", 100, -1600, 100, -1500
+            pin: 7, input, "RD-", 1000, -400, 900, -400
+            pin: 8, input, "RD+", 1000, -600, 900, -600
+            pin: 9, power, "GND", 0, 1600, 0, 1500
+            pin: 10, input, "TD-", 1000, -1100, 900, -1100
+            pin: 11, input, "TD+", 1000, -1300, 900, -1300
+            pin: 12, output, "XO", -1000, 1300, -900, 1300
+            pin: 13, input, "XI/50MHzIn", -1000, 1100, -900, 1100
+            pin: 14, input, "RBIAS", 1000, 800, 900, 800
+            pin: 15, io, "MDIO", -1000, 500, -900, 500
+            pin: 16, input, "MDC", -1000, 400, -900, 400
+            pin: 17, output, "RX_D1/S(Master/Slave)", -1000, -500, -900, -500
+            pin: 18, output, "RX_D0/S(PhyAdd[0])", -1000, -600, -900, -600
+            pin: 19, power, "VDDIO", -100, -1600, -100, -1500
+            pin: 20, input, "CRS_DV/S(PhyAdd[1])", -1000, 300, -900, 300
+            pin: 22, output, "RX_ER/S(A-MDIX)", -1000, -100, -900, -100
+            pin: 23, input, "TX_D0", -1000, -1300, -900, -1300
+            pin: 24, input, "TX_D1", -1000, -1200, -900, -1200
+            label: params.refdes, -850, -1550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:Texas_RMQ0024A_WQFN-24-1EP_3x3mm_P0.4mm_EP1.9x1.9mm"
+            description: "RMII Single 10/100Mbps Ethernet Physical Layer Transceiver, up to 150m reach, Energy-Efficient-Ethernet, Cable Diagnostics, QFN-24"
+            datasheet: "https://www.ti.com/lit/ds/symlink/dp83825i.pdf"
+            value: "DP83825I"
+            refdesPrefix: "U"
+
+# MII/RMII Single 10/100Mbps Ethernet Physical Layer Transceiver, LQFP-48
+def DP83848C():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -900, -1500, 1800, 3000
+            pin: 1, output, "TX_CLK", -1000, -900, -900, -900
+            pin: 2, input, "TX_EN", -1000, -800, -900, -800
+            pin: 3, input, "TXD_0", -1000, -1300, -900, -1300
+            pin: 4, input, "TXD_1", -1000, -1200, -900, -1200
+            pin: 5, input, "TXD_2", -1000, -1100, -900, -1100
+            pin: 6, input, "TXD_3/SNI_MODE", -1000, -1000, -900, -1000
+            pin: 7, input, "PWR_DOWN/INT", -1000, 800, -900, 800
+            pin: 13, "RD-", 1000, -400, 900, -400
+            pin: 14, "RD+", 1000, -600, 900, -600
+            pin: 15, power, "AGND", 100, 1600, 100, 1500
+            pin: 16, "TD-", 1000, -1100, 900, -1100
+            pin: 17, "TD+", 1000, -1300, 900, -1300
+            pin: 18, "PFBIN1", 1000, 1200, 900, 1200
+            pin: 20, "RESERVED", 1000, 600, 900, 600
+            pin: 21, "RESERVED", 1000, 700, 900, 700
+            pin: 22, power, "AVDD33", 100, -1600, 100, -1500
+            pin: 23, "PFBOUT", 1000, 1000, 900, 1000
+            pin: 24, "RBIAS", 1000, 800, 900, 800
+            pin: 25, output, "25M_OUT", -1000, 1000, -900, 1000
+            pin: 26, output, "AN_EN/LED_ACT/COL", 1000, 400, 900, 400
+            pin: 27, output, "AN1/LED_SPEED", 1000, 300, 900, 300
+            pin: 28, output, "AN0/LED_LINK", 1000, 200, 900, 200
+            pin: 29, input, "~{RESET}", -1000, 700, -900, 700
+            pin: 30, io, "MDIO", -1000, 500, -900, 500
+            pin: 31, input, "MDC", -1000, 400, -900, 400
+            pin: 32, power, "IOVDD33", -100, -1600, -100, -1500
+            pin: 33, output, "X2", -1000, 1300, -900, 1300
+            pin: 34, input, "X1", -1000, 1100, -900, 1100
+            pin: 35, power, "IOGND", -100, 1600, -100, 1500
+            pin: 36, power, "DGND", 0, 1600, 0, 1500
+            pin: 37, "PFBIN2", 1000, 1300, 900, 1300
+            pin: 38, output, "RX_CLK", -1000, -200, -900, -200
+            pin: 39, output, "RX_DV/MII_MODE", -1000, 0, -900, 0
+            pin: 40, output, "CRS/CRS_DV/LED_CFG", -1000, 300, -900, 300
+            pin: 41, output, "RX_ER/MDIX_EN", -1000, -100, -900, -100
+            pin: 42, output, "COL/PHY_AD0", -1000, 200, -900, 200
+            pin: 43, output, "RXD_0/PHY_AD1", -1000, -600, -900, -600
+            pin: 44, output, "RXD_1/PHY_AD2", -1000, -500, -900, -500
+            pin: 45, output, "RXD_2/PHY_AD3", -1000, -400, -900, -400
+            pin: 46, output, "RXD_3/PHY_AD4", -1000, -300, -900, -300
+            label: params.refdes, -850, -1550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+            description: "MII/RMII Single 10/100Mbps Ethernet Physical Layer Transceiver, LQFP-48"
+            datasheet: "http://www.ti.com/lit/ds/symlink/dp83848c.pdf"
+            value: "DP83848C"
+            refdesPrefix: "U"
+
+# ENC28J60 Single Chip Ethernet Interface,QFN-28
+def ENC28J60xNegativeML():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, output, "~{WOL}", -700, 0, -600, 0
+            pin: 2, output, "SO", -700, -500, -600, -500
+            pin: 3, input, "SI", -700, -600, -600, -600
+            pin: 4, input, "SCK", -700, -400, -600, -400
+            pin: 5, input, "~{CS}", -700, -300, -600, -300
+            pin: 6, input, "~{RESET}", -700, -800, -600, -800
+            pin: 7, power, "VSSRX", 700, -200, 600, -200
+            pin: 8, input, "TPIN-", 700, -300, 600, -300
+            pin: 9, input, "TPIN+", 700, -400, 600, -400
+            pin: 10, input, "RBIAS", 700, 600, 600, 600
+            pin: 11, power, "VDDTX", 700, 0, 600, 0
+            pin: 12, output, "TPOUT-", 700, 200, 600, 200
+            pin: 13, output, "TPOUT+", 700, 100, 600, 100
+            pin: 14, power, "VSSTX", 700, 300, 600, 300
+            pin: 15, power, "VDDRX", 700, -500, 600, -500
+            pin: 16, power, "VDDPLL", 100, -1000, 100, -900
+            pin: 17, power, "VSSPLL", 100, 1000, 100, 900
+            pin: 18, power, "VSSOSC", -700, 600, -600, 600
+            pin: 19, input, "OSC1", -700, 300, -600, 300
+            pin: 20, output, "OSC2", -700, 500, -600, 500
+            pin: 21, power, "VDDOSC", -700, 200, -600, 200
+            pin: 22, output, "LEDB", 700, -700, 600, -700
+            pin: 23, output, "LEDA", 700, -800, 600, -800
+            pin: 24, power, "VDD", -100, -1000, -100, -900
+            pin: 25, input, "VCAP", 700, 800, 600, 800
+            pin: 26, power, "VSS", -100, 1000, -100, 900
+            pin: 27, output, "CLKOUT", -700, 800, -600, 800
+            pin: 28, output, "~{INT}", -700, -100, -600, -100
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+            description: "ENC28J60 Single Chip Ethernet Interface,QFN-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/39662e.pdf"
+            value: "ENC28J60x-ML"
+            refdesPrefix: "U"
+
+# ENC28J60 Single Chip Ethernet Interface, SOIC-28
+def ENC28J60xNegativeSO():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, input, "VCAP", 700, 800, 600, 800
+            pin: 2, power, "VSS", -100, 1000, -100, 900
+            pin: 3, output, "CLKOUT", -700, 800, -600, 800
+            pin: 4, output, "~{INT}", -700, -100, -600, -100
+            pin: 5, output, "~{WOL}", -700, 0, -600, 0
+            pin: 6, output, "SO", -700, -500, -600, -500
+            pin: 7, input, "SI", -700, -600, -600, -600
+            pin: 8, input, "SCK", -700, -400, -600, -400
+            pin: 9, input, "~{CS}", -700, -300, -600, -300
+            pin: 10, input, "~{RESET}", -700, -800, -600, -800
+            pin: 11, power, "VSSRX", 700, -200, 600, -200
+            pin: 12, input, "TPIN-", 700, -300, 600, -300
+            pin: 13, input, "TPIN+", 700, -400, 600, -400
+            pin: 14, input, "RBIAS", 700, 600, 600, 600
+            pin: 15, power, "VDDTX", 700, 0, 600, 0
+            pin: 16, output, "TPOUT-", 700, 200, 600, 200
+            pin: 17, output, "TPOUT+", 700, 100, 600, 100
+            pin: 18, power, "VSSTX", 700, 300, 600, 300
+            pin: 19, power, "VDDRX", 700, -500, 600, -500
+            pin: 20, power, "VDDPLL", 100, -1000, 100, -900
+            pin: 21, power, "VSSPLL", 100, 1000, 100, 900
+            pin: 22, power, "VSSOSC", -700, 600, -600, 600
+            pin: 23, input, "OSC1", -700, 300, -600, 300
+            pin: 24, input, "OSC2", -700, 500, -600, 500
+            pin: 25, power, "VDDOSC", -700, 200, -600, 200
+            pin: 26, output, "LEDB", 700, -700, 600, -700
+            pin: 27, output, "LEDA", 700, -800, 600, -800
+            pin: 28, power, "VDD", -100, -1000, -100, -900
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+            description: "ENC28J60 Single Chip Ethernet Interface, SOIC-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/39662e.pdf"
+            value: "ENC28J60x-SO"
+            refdesPrefix: "U"
+
+# ENC28J60 Single Chip Ethernet Interface, DIP-28
+def ENC28J60xNegativeSP():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, input, "VCAP", 700, 800, 600, 800
+            pin: 2, power, "VSS", -100, 1000, -100, 900
+            pin: 3, output, "CLKOUT", -700, 800, -600, 800
+            pin: 4, output, "~{INT}", -700, -100, -600, -100
+            pin: 5, output, "~{WOL}", -700, 0, -600, 0
+            pin: 6, output, "SO", -700, -500, -600, -500
+            pin: 7, input, "SI", -700, -600, -600, -600
+            pin: 8, input, "SCK", -700, -400, -600, -400
+            pin: 9, input, "~{CS}", -700, -300, -600, -300
+            pin: 10, input, "~{RESET}", -700, -800, -600, -800
+            pin: 11, power, "VSSRX", 700, -200, 600, -200
+            pin: 12, input, "TPIN-", 700, -300, 600, -300
+            pin: 13, input, "TPIN+", 700, -400, 600, -400
+            pin: 14, input, "RBIAS", 700, 600, 600, 600
+            pin: 15, power, "VDDTX", 700, 0, 600, 0
+            pin: 16, output, "TPOUT-", 700, 200, 600, 200
+            pin: 17, output, "TPOUT+", 700, 100, 600, 100
+            pin: 18, power, "VSSTX", 700, 300, 600, 300
+            pin: 19, power, "VDDRX", 700, -500, 600, -500
+            pin: 20, power, "VDDPLL", 100, -1000, 100, -900
+            pin: 21, power, "VSSPLL", 100, 1000, 100, 900
+            pin: 22, power, "VSSOSC", -700, 600, -600, 600
+            pin: 23, input, "OSC1", -700, 300, -600, 300
+            pin: 24, input, "OSC2", -700, 500, -600, 500
+            pin: 25, power, "VDDOSC", -700, 200, -600, 200
+            pin: 26, output, "LEDB", 700, -700, 600, -700
+            pin: 27, output, "LEDA", 700, -800, 600, -800
+            pin: 28, power, "VDD", -100, -1000, -100, -900
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W7.62mm"
+            description: "ENC28J60 Single Chip Ethernet Interface, DIP-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/39662e.pdf"
+            value: "ENC28J60x-SP"
+            refdesPrefix: "U"
+
+# ENC28J60 Single Chip Ethernet Interface, SSOP-28
+def ENC28J60xNegativeSS():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, input, "VCAP", 700, 800, 600, 800
+            pin: 2, power, "VSS", -100, 1000, -100, 900
+            pin: 3, output, "CLKOUT", -700, 800, -600, 800
+            pin: 4, output, "~{INT}", -700, -100, -600, -100
+            pin: 5, output, "~{WOL}", -700, 0, -600, 0
+            pin: 6, output, "SO", -700, -500, -600, -500
+            pin: 7, input, "SI", -700, -600, -600, -600
+            pin: 8, input, "SCK", -700, -400, -600, -400
+            pin: 9, input, "~{CS}", -700, -300, -600, -300
+            pin: 10, input, "~{RESET}", -700, -800, -600, -800
+            pin: 11, power, "VSSRX", 700, -200, 600, -200
+            pin: 12, input, "TPIN-", 700, -300, 600, -300
+            pin: 13, input, "TPIN+", 700, -400, 600, -400
+            pin: 14, input, "RBIAS", 700, 600, 600, 600
+            pin: 15, power, "VDDTX", 700, 0, 600, 0
+            pin: 16, output, "TPOUT-", 700, 200, 600, 200
+            pin: 17, output, "TPOUT+", 700, 100, 600, 100
+            pin: 18, power, "VSSTX", 700, 300, 600, 300
+            pin: 19, power, "VDDRX", 700, -500, 600, -500
+            pin: 20, power, "VDDPLL", 100, -1000, 100, -900
+            pin: 21, power, "VSSPLL", 100, 1000, 100, 900
+            pin: 22, power, "VSSOSC", -700, 600, -600, 600
+            pin: 23, input, "OSC1", -700, 300, -600, 300
+            pin: 24, input, "OSC2", -700, 500, -600, 500
+            pin: 25, power, "VDDOSC", -700, 200, -600, 200
+            pin: 26, output, "LEDB", 700, -700, 600, -700
+            pin: 27, output, "LEDA", 700, -800, 600, -800
+            pin: 28, power, "VDD", -100, -1000, -100, -900
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+            description: "ENC28J60 Single Chip Ethernet Interface, SSOP-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/39662e.pdf"
+            value: "ENC28J60x-SS"
+            refdesPrefix: "U"
+
+# Stand-Alone 10/100 Ethernet Controller with SPI or Parallel Interface, QFN-44
+def ENC424J600NegativeML():
+    return create component:
+        pins: 43
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1300, 1600, 2600
+            pin: 1, power, "VSSOSC", -200, 1400, -200, 1300
+            pin: 2, output, "OSC2", 900, 500, 800, 500
+            pin: 3, input, "OSC1", 900, 300, 800, 300
+            pin: 4, power, "VDDOSC", -200, -1400, -200, -1300
+            pin: 5, io, "AD4", -900, 100, -800, 100
+            pin: 6, io, "AD5", -900, 200, -800, 200
+            pin: 7, io, "AD6", -900, 300, -800, 300
+            pin: 8, io, "AD7", -900, 400, -800, 400
+            pin: 9, output, "LEDB", 900, -300, 800, -300
+            pin: 10, output, "LEDA", 900, -400, 800, -400
+            pin: 11, input, "RBIAS", 900, 800, 800, 800
+            pin: 12, power, "VDDPLL", -100, -1400, -100, -1300
+            pin: 13, power, "VSSPLL", -100, 1400, -100, 1300
+            pin: 14, power, "VSSRX", 0, 1400, 0, 1300
+            pin: 15, power, "VDDRX", 0, -1400, 0, -1300
+            pin: 16, input, "TPIN+", 900, -800, 800, -800
+            pin: 17, input, "TPIN-", 900, -700, 800, -700
+            pin: 18, power, "VDDTX", 100, -1400, 100, -1300
+            pin: 19, power, "VSSTX", 100, 1400, 100, 1300
+            pin: 20, output, "TPOUT+", 900, -1100, 800, -1100
+            pin: 21, output, "TPOUT-", 900, -1000, 800, -1000
+            pin: 23, output, "CLKOUT", 900, 0, 800, 0
+            pin: 24, io, "~{INT}/SPISEL", -900, -1100, -800, -1100
+            pin: 25, io, "AD8", -900, 500, -800, 500
+            pin: 26, io, "AD9", -900, 600, -800, 600
+            pin: 27, io, "AD10", -900, 700, -800, 700
+            pin: 28, io, "AD11", -900, 800, -800, 800
+            pin: 29, io, "AD12", -900, 900, -800, 900
+            pin: 30, io, "AD13", -900, 1000, -800, 1000
+            pin: 31, io, "AD14", -900, 1100, -800, 1100
+            pin: 32, input, "PSPCFG0", -900, -400, -800, -400
+            pin: 33, power, "VSS", 200, 1400, 200, 1300
+            pin: 34, input, "~{CS}/CS", -900, -900, -800, -900
+            pin: 35, io, "SO/WR/EN", -900, -800, -800, -800
+            pin: 36, input, "SI/RD/R~{W}", -900, -700, -800, -700
+            pin: 37, input, "SCK/AL", -900, -600, -800, -600
+            pin: 38, io, "AD0", -900, -300, -800, -300
+            pin: 39, input, "AD1", -900, -200, -800, -200
+            pin: 40, io, "AD2", -900, -100, -800, -100
+            pin: 41, io, "AD3", -900, 0, -800, 0
+            pin: 43, input, "VCAP", 900, 1100, 800, 1100
+            pin: 44, power, "VDD", 200, -1400, 200, -1300
+            pin: 45, power, "EP", 300, 1400, 300, 1300
+            label: params.refdes, -750, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+            description: "Stand-Alone 10/100 Ethernet Controller with SPI or Parallel Interface, QFN-44"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39935c.pdf"
+            value: "ENC424J600-ML"
+            refdesPrefix: "U"
+
+# Stand-Alone 10/100 Ethernet Controller with SPI or Parallel Interface, TQFP-44
+def ENC424J600NegativePT():
+    return create component:
+        pins: 42
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1300, 1600, 2600
+            pin: 1, power, "VSSOSC", -200, 1400, -200, 1300
+            pin: 2, output, "OSC2", 900, 500, 800, 500
+            pin: 3, input, "OSC1", 900, 300, 800, 300
+            pin: 4, power, "VDDOSC", -200, -1400, -200, -1300
+            pin: 5, io, "AD4", -900, 100, -800, 100
+            pin: 6, io, "AD5", -900, 200, -800, 200
+            pin: 7, io, "AD6", -900, 300, -800, 300
+            pin: 8, io, "AD7", -900, 400, -800, 400
+            pin: 9, output, "LEDB", 900, -300, 800, -300
+            pin: 10, output, "LEDA", 900, -400, 800, -400
+            pin: 11, input, "RBIAS", 900, 800, 800, 800
+            pin: 12, power, "VDDPLL", -100, -1400, -100, -1300
+            pin: 13, power, "VSSPLL", -100, 1400, -100, 1300
+            pin: 14, power, "VSSRX", 0, 1400, 0, 1300
+            pin: 15, power, "VDDRX", 0, -1400, 0, -1300
+            pin: 16, input, "TPIN+", 900, -800, 800, -800
+            pin: 17, input, "TPIN-", 900, -700, 800, -700
+            pin: 18, power, "VDDTX", 100, -1400, 100, -1300
+            pin: 19, power, "VSSTX", 100, 1400, 100, 1300
+            pin: 20, output, "TPOUT+", 900, -1100, 800, -1100
+            pin: 21, output, "TPOUT-", 900, -1000, 800, -1000
+            pin: 23, output, "CLKOUT", 900, 0, 800, 0
+            pin: 24, io, "~{INT}/SPISEL", -900, -1100, -800, -1100
+            pin: 25, io, "AD8", -900, 500, -800, 500
+            pin: 26, io, "AD9", -900, 600, -800, 600
+            pin: 27, io, "AD10", -900, 700, -800, 700
+            pin: 28, io, "AD11", -900, 800, -800, 800
+            pin: 29, io, "AD12", -900, 900, -800, 900
+            pin: 30, io, "AD13", -900, 1000, -800, 1000
+            pin: 31, io, "AD14", -900, 1100, -800, 1100
+            pin: 32, input, "PSPCFG0", -900, -400, -800, -400
+            pin: 33, power, "VSS", 200, 1400, 200, 1300
+            pin: 34, input, "~{CS}/CS", -900, -900, -800, -900
+            pin: 35, io, "SO/WR/EN", -900, -800, -800, -800
+            pin: 36, input, "SI/RD/R~{W}", -900, -700, -800, -700
+            pin: 37, input, "SCK/AL", -900, -600, -800, -600
+            pin: 38, io, "AD0", -900, -300, -800, -300
+            pin: 39, input, "AD1", -900, -200, -800, -200
+            pin: 40, io, "AD2", -900, -100, -800, -100
+            pin: 41, io, "AD3", -900, 0, -800, 0
+            pin: 43, input, "VCAP", 900, 1100, 800, 1100
+            pin: 44, power, "VDD", 200, -1400, 200, -1300
+            label: params.refdes, -750, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+            description: "Stand-Alone 10/100 Ethernet Controller with SPI or Parallel Interface, TQFP-44"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39935c.pdf"
+            value: "ENC424J600-PT"
+            refdesPrefix: "U"
+
+# 10BASE-T/100BASE-TX PHY with RMII Support, 25 MHz input clock, LQFP-48
+def KSZ8081MLX():
+    return create component:
+        pins: 33
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1200, 1200, 2400
+            pin: 1, power, "GND", 0, 1300, 0, 1200
+            pin: 4, power, "VDD_1.2", -200, -1300, -200, -1200
+            pin: 7, power, "VDDA_3.3", 0, -1300, 0, -1200
+            pin: 9, "RXM", 700, -800, 600, -800
+            pin: 10, "RXP", 700, -900, 600, -900
+            pin: 11, "TXM", 700, -500, 600, -500
+            pin: 12, "TXP", 700, -600, 600, -600
+            pin: 14, output, "XO", 700, 900, 600, 900
+            pin: 15, input, "XI", 700, 1000, 600, 1000
+            pin: 16, "REXT", 700, 700, 600, 700
+            pin: 18, io, "MDIO", -700, 600, -600, 600
+            pin: 19, input, "MDC", -700, 700, -600, 700
+            pin: 20, output, "RXD3/PHYAD0", -700, 100, -600, 100
+            pin: 21, output, "RXD2/PHYAD1", -700, 0, -600, 0
+            pin: 22, output, "RXD1/PHYAD2", -700, -100, -600, -100
+            pin: 23, output, "RXD0/DUPLEX", -700, -200, -600, -200
+            pin: 25, power, "VDDIO", 100, -1300, 100, -1200
+            pin: 27, io, "RXDV/CONFIG2", -700, 200, -600, 200
+            pin: 28, io, "RXC/B-CAST_OFF", -700, 300, -600, 300
+            pin: 29, output, "RXER/ISO", -700, 400, -600, 400
+            pin: 31, power, "VDD_1.2", -100, -1300, -100, -1200
+            pin: 32, io, "INTRP/NAND_Tree#", -700, 900, -600, 900
+            pin: 33, io, "TXC", -700, -400, -600, -400
+            pin: 34, input, "TXEN", -700, -1100, -600, -1100
+            pin: 35, input, "TXD0", -700, -1000, -600, -1000
+            pin: 36, input, "TXD1", -700, -900, -600, -900
+            pin: 38, input, "TXD2", -700, -800, -600, -800
+            pin: 39, input, "TXD3", -700, -700, -600, -700
+            pin: 40, io, "COL/CONFIG0", -700, -600, -600, -600
+            pin: 41, io, "CRS/CONFIG1", -700, -500, -600, -500
+            pin: 42, io, "LED0/NWAYEN", 700, -300, 600, -300
+            pin: 43, output, "LED1/SPEED", 700, -200, 600, -200
+            pin: 47, input, "~{RST}", -700, 1000, -600, 1000
+            label: params.refdes, 150, 1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+            description: "10BASE-T/100BASE-TX PHY with RMII Support, 25 MHz input clock, LQFP-48"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/KSZ8081MLX.pdf"
+            value: "KSZ8081MLX"
+            refdesPrefix: "U"
+
+# 10BASE-T/100BASE-TX PHY with RMII Support, 25 MHz input clock/50 MHz output, QFN-24
+def KSZ8081RNA():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1000, 1200, 1900
+            pin: 1, power, "VDD_1.2", -100, -1100, -100, -1000
+            pin: 2, power, "VDDA_3.3", 0, -1100, 0, -1000
+            pin: 3, io, "RXM", 700, -800, 600, -800
+            pin: 4, io, "RXP", 700, -700, 600, -700
+            pin: 5, io, "TXM", 700, -500, 600, -500
+            pin: 6, io, "TXP", 700, -400, 600, -400
+            pin: 7, output, "XO", -700, 700, -600, 700
+            pin: 8, input, "XI", -700, 800, -600, 800
+            pin: 9, "REXT", 700, 400, 600, 400
+            pin: 10, io, "MDIO", -700, 100, -600, 100
+            pin: 11, input, "MDC", -700, 200, -600, 200
+            pin: 12, output, "RXD1", -700, -400, -600, -400
+            pin: 13, output, "RXD0", -700, -500, -600, -500
+            pin: 14, power, "VDDIO", 100, -1100, 100, -1000
+            pin: 15, output, "CRS_DV/PHYAD[1:0]", -700, -300, -600, -300
+            pin: 16, output, "REF_CLK", -700, -200, -600, -200
+            pin: 17, output, "RXER", -700, -100, -600, -100
+            pin: 18, io, "INTRP", -700, 400, -600, 400
+            pin: 19, input, "TXEN", -700, -900, -600, -900
+            pin: 20, input, "TXD0", -700, -800, -600, -800
+            pin: 21, io, "TXD1", -700, -700, -600, -700
+            pin: 22, power, "GND", 0, 1000, 0, 900
+            pin: 23, output, "LED0/ANEN_SPEED", 700, 200, 600, 200
+            pin: 24, input, "~{RST}", -700, 500, -600, 500
+            label: params.refdes, -600, -1025, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+            description: "10BASE-T/100BASE-TX PHY with RMII Support, 25 MHz input clock/50 MHz output, QFN-24"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/00002199A.pdf"
+            value: "KSZ8081RNA"
+            refdesPrefix: "U"
+
+# 10/100/1000Mbps Ethernet Transceiver with RGMII Interface, QFN-48
+def KSZ9031RNXCA():
+    return create component:
+        pins: 47
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1200, -1500, 2400, 3000
+            pin: 1, power, "AVDDH", -300, -1600, -300, -1500
+            pin: 2, input, "TXRXP_A", 1300, 800, 1200, 800
+            pin: 3, input, "TXRXM_A", 1300, 700, 1200, 700
+            pin: 4, power, "AVDDL", 700, -1600, 700, -1500
+            pin: 5, input, "TXRXP_B", 1300, 500, 1200, 500
+            pin: 6, input, "TXRXM_B", 1300, 400, 1200, 400
+            pin: 7, input, "TXRXP_C", 1300, 200, 1200, 200
+            pin: 8, input, "TXRXM_C", 1300, 100, 1200, 100
+            pin: 9, power, "AVDDL", 600, -1600, 600, -1500
+            pin: 10, input, "TXRXP_D", 1300, -100, 1200, -100
+            pin: 11, input, "TXRXM_D", 1300, -200, 1200, -200
+            pin: 12, power, "AVDDH", -400, -1600, -400, -1500
+            pin: 14, power, "DVDDL", 400, -1600, 400, -1500
+            pin: 15, io, "LED2/PHYAD1", -1300, 700, -1200, 700
+            pin: 16, power, "DVDDH", -600, -1600, -600, -1500
+            pin: 17, io, "LED1/PHAD0/PME_N1", -1300, 800, -1200, 800
+            pin: 18, power, "DVDDL", 300, -1600, 300, -1500
+            pin: 19, input, "TXD0", -1300, -600, -1200, -600
+            pin: 20, input, "TXD1", -1300, -500, -1200, -500
+            pin: 21, input, "TXD2", -1300, -400, -1200, -400
+            pin: 22, input, "TXD3", -1300, -300, -1200, -300
+            pin: 23, power, "DVDDL", 200, -1600, 200, -1500
+            pin: 24, input, "GTX_CLK", -1300, -200, -1200, -200
+            pin: 25, input, "TX_EN", -1300, -700, -1200, -700
+            pin: 26, power, "DVDDL", 100, -1600, 100, -1500
+            pin: 27, input, "RXD3/MODE3", -1300, 400, -1200, 400
+            pin: 28, input, "RXD2/MODE2", -1300, 300, -1200, 300
+            pin: 29, power, "VSS", 0, 1600, 0, 1500
+            pin: 30, power, "DVDDL", 0, -1600, 0, -1500
+            pin: 31, input, "RXD1/MODE1", -1300, 200, -1200, 200
+            pin: 32, input, "RXD0/MODE0", -1300, 100, -1200, 100
+            pin: 33, input, "RX_DV/CLK125_EN", -1300, 0, -1200, 0
+            pin: 34, power, "DVDDH", -700, -1600, -700, -1500
+            pin: 35, input, "RX_CLK/PHYAD2", -1300, 500, -1200, 500
+            pin: 36, input, "MDC", -1300, -1000, -1200, -1000
+            pin: 37, input, "MDIO", -1300, -900, -1200, -900
+            pin: 38, input, "INT_N/PME_N2", -1300, 900, -1200, 900
+            pin: 39, power, "DVDDL", -100, -1600, -100, -1500
+            pin: 40, power, "DVDDH", -800, -1600, -800, -1500
+            pin: 41, input, "CLK125_NDO/LED_MODE", -1300, 1100, -1200, 1100
+            pin: 42, input, "RESET_N", -1300, 1200, -1200, 1200
+            pin: 43, input, "LDO_O", 1300, -800, 1200, -800
+            pin: 44, power, "AVDDL_PLL", 900, -1600, 900, -1500
+            pin: 45, input, "XO", 1300, 1200, 1200, 1200
+            pin: 46, input, "XI", 1300, 1100, 1200, 1100
+            pin: 48, output, "ISET", 400, 1600, 400, 1500
+            pin: 49, power, "PAD_GND", 100, 1600, 100, 1500
+            label: params.refdes, -1050, -1550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm"
+            description: "10/100/1000Mbps Ethernet Transceiver with RGMII Interface, QFN-48"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/00002117C.pdf"
+            value: "KSZ9031RNXCA"
+            refdesPrefix: "U"
+
+# 3-Port Gigabit Ethernet Switch with RGMII/MII/RMII Interface and IEEE 1588v2, QFN-64
+def KSZ9563RNX():
+    return create component:
+        pins: 64
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1400, -1400, 2800, 2800
+            pin: 1, "TXRX1P_B", 1500, -1100, 1400, -1100
+            pin: 2, "TXRX1M_B", 1500, -1000, 1400, -1000
+            pin: 3, "TXRX1P_C", 1500, -900, 1400, -900
+            pin: 4, "TXRX1M_C", 1500, -800, 1400, -800
+            pin: 5, power, "AVDDL", 500, -1500, 500, -1400
+            pin: 6, "TXRX1P_D", 1500, -700, 1400, -700
+            pin: 7, "TXRX1M_D", 1500, -600, 1400, -600
+            pin: 8, power, "AVDDH", 100, -1500, 100, -1400
+            pin: 9, "TXRX2P_A", 1500, 0, 1400, 0
+            pin: 10, "TXRX2M_A", 1500, 100, 1400, 100
+            pin: 11, power, "AVDDL", 600, -1500, 600, -1400
+            pin: 12, "TXRX2P_B", 1500, 200, 1400, 200
+            pin: 13, "TXRX2M_B", 1500, 300, 1400, 300
+            pin: 14, "TXRX2P_C", 1500, 400, 1400, 400
+            pin: 15, "TXRX2M_C", 1500, 500, 1400, 500
+            pin: 16, power, "AVDDL", 700, -1500, 700, -1400
+            pin: 17, "TXRX2P_D", 1500, 600, 1400, 600
+            pin: 18, "TXRX2M_D", 1500, 700, 1400, 700
+            pin: 19, power, "AVDDH", 200, -1500, 200, -1400
+            pin: 20, power, "DVDDL", -600, -1500, -600, -1400
+            pin: 21, output, "RXD3", -1500, 1100, -1400, 1100
+            pin: 22, output, "RXD2", -1500, 1000, -1400, 1000
+            pin: 23, output, "RXD1", -1500, 900, -1400, 900
+            pin: 24, output, "RXD0", -1500, 800, -1400, 800
+            pin: 25, io, "RX_CLK/REFCLKO", -1500, 700, -1400, 700
+            pin: 26, power, "VDDIO", -1000, -1500, -1000, -1400
+            pin: 27, output, "RX_DV/CRS_DV/RX_CTL", -1500, 1200, -1400, 1200
+            pin: 28, output, "RX_ER", -1500, 1300, -1400, 1300
+            pin: 29, input, "TXD3", -1500, 300, -1400, 300
+            pin: 30, input, "TXD2", -1500, 200, -1400, 200
+            pin: 31, input, "TXD1", -1500, 100, -1400, 100
+            pin: 32, input, "TXD0", -1500, 0, -1400, 0
+            pin: 33, io, "TX_CLK/REFCLKI", -1500, -100, -1400, -100
+            pin: 34, power, "DVDDL", -500, -1500, -500, -1400
+            pin: 35, input, "TX_EN/TX_CTL", -1500, 400, -1400, 400
+            pin: 36, input, "TX_ER", -1500, 500, -1400, 500
+            pin: 37, power, "DVDDL", -400, -1500, -400, -1400
+            pin: 38, power, "VDDIO", -900, -1500, -900, -1400
+            pin: 39, io, "GPIO_1", 1500, 1100, 1400, 1100
+            pin: 40, io, "GPIO_2", 1500, 1200, 1400, 1200
+            pin: 41, power, "DVDDL", -300, -1500, -300, -1400
+            pin: 42, output, "LED2_0", 1500, 900, 1400, 900
+            pin: 43, output, "LED2_1", 1500, 1000, 1400, 1000
+            pin: 44, output, "~{PME}", -1500, -500, -1400, -500
+            pin: 45, output, "~{INTRP}", -1500, -400, -1400, -400
+            pin: 46, input, "~{RESET}", -1500, -300, -1400, -300
+            pin: 47, output, "SDO", -1500, -1000, -1400, -1000
+            pin: 48, io, "SDI/SDA/MDIO", -1500, -900, -1400, -900
+            pin: 49, input, "~{SCS}", -1500, -800, -1400, -800
+            pin: 50, input, "SCL/MDC", -1500, -700, -1400, -700
+            pin: 51, power, "DVDDL", -200, -1500, -200, -1400
+            pin: 52, output, "LED1_0", 1500, -400, 1400, -400
+            pin: 53, output, "LED1_1", 1500, -300, 1400, -300
+            pin: 54, power, "VDDIO", -800, -1500, -800, -1400
+            pin: 55, power, "DVDDL", -100, -1500, -100, -1400
+            pin: 56, power, "AVDDL", 800, -1500, 800, -1400
+            pin: 57, output, "XO", -1500, -1300, -1400, -1300
+            pin: 58, input, "XI", -1500, -1200, -1400, -1200
+            pin: 59, power, "GND", 0, 1500, 0, 1400
+            pin: 60, "ISET", 1500, 1300, 1400, 1300
+            pin: 61, power, "AVDDH", 300, -1500, 300, -1400
+            pin: 62, "TXRX1P_A", 1500, -1300, 1400, -1300
+            pin: 63, "TXRX1M_A", 1500, -1200, 1400, -1200
+            pin: 64, power, "AVDDL", 900, -1500, 900, -1400
+            label: params.refdes, -1350, -1450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-64-1EP_8x8mm_P0.4mm_EP6.5x6.5mm"
+            description: "3-Port Gigabit Ethernet Switch with RGMII/MII/RMII Interface and IEEE 1588v2, QFN-64"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/KSZ9563R-Data-Sheet-DS00002419C.pdf"
+            value: "KSZ9563RNX"
+            refdesPrefix: "U"
+
+# 3-Port Gigabit Ethernet Switch with RGMII/MII/RMII Interface, QFN-64
+def KSZ9893RNX():
+    return create component:
+        pins: 62
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1400, -1400, 2800, 2800
+            pin: 1, "TXRX1P_B", 1500, -1100, 1400, -1100
+            pin: 2, "TXRX1M_B", 1500, -1000, 1400, -1000
+            pin: 3, "TXRX1P_C", 1500, -900, 1400, -900
+            pin: 4, "TXRX1M_C", 1500, -800, 1400, -800
+            pin: 5, power, "AVDDL", 500, -1500, 500, -1400
+            pin: 6, "TXRX1P_D", 1500, -700, 1400, -700
+            pin: 7, "TXRX1M_D", 1500, -600, 1400, -600
+            pin: 8, power, "AVDDH", 100, -1500, 100, -1400
+            pin: 9, "TXRX2P_A", 1500, 0, 1400, 0
+            pin: 10, "TXRX2M_A", 1500, 100, 1400, 100
+            pin: 11, power, "AVDDL", 600, -1500, 600, -1400
+            pin: 12, "TXRX2P_B", 1500, 200, 1400, 200
+            pin: 13, "TXRX2M_B", 1500, 300, 1400, 300
+            pin: 14, "TXRX2P_C", 1500, 400, 1400, 400
+            pin: 15, "TXRX2M_C", 1500, 500, 1400, 500
+            pin: 16, power, "AVDDL", 700, -1500, 700, -1400
+            pin: 17, "TXRX2P_D", 1500, 600, 1400, 600
+            pin: 18, "TXRX2M_D", 1500, 700, 1400, 700
+            pin: 19, power, "AVDDH", 200, -1500, 200, -1400
+            pin: 20, power, "DVDDL", -600, -1500, -600, -1400
+            pin: 21, output, "RXD3", -1500, 1100, -1400, 1100
+            pin: 22, output, "RXD2", -1500, 1000, -1400, 1000
+            pin: 23, output, "RXD1", -1500, 900, -1400, 900
+            pin: 24, output, "RXD0", -1500, 800, -1400, 800
+            pin: 25, output, "RX_CLK/REFCLKO", -1500, 700, -1400, 700
+            pin: 26, power, "VDDIO", -1000, -1500, -1000, -1400
+            pin: 27, output, "RX_DV/CRS_DV/RX_CTL", -1500, 1200, -1400, 1200
+            pin: 28, output, "RX_ER", -1500, 1300, -1400, 1300
+            pin: 29, input, "TXD3", -1500, 300, -1400, 300
+            pin: 30, input, "TXD2", -1500, 200, -1400, 200
+            pin: 31, input, "TXD1", -1500, 100, -1400, 100
+            pin: 32, input, "TXD0", -1500, 0, -1400, 0
+            pin: 33, input, "TX_CLK/REFCLKI", -1500, -100, -1400, -100
+            pin: 34, power, "DVDDL", -500, -1500, -500, -1400
+            pin: 35, input, "TX_EN/TX_CTL", -1500, 400, -1400, 400
+            pin: 36, input, "TX_ER", -1500, 500, -1400, 500
+            pin: 37, power, "DVDDL", -400, -1500, -400, -1400
+            pin: 38, power, "VDDIO", -900, -1500, -900, -1400
+            pin: 41, power, "DVDDL", -300, -1500, -300, -1400
+            pin: 42, output, "LED2_0", 1500, 900, 1400, 900
+            pin: 43, output, "LED2_1", 1500, 1000, 1400, 1000
+            pin: 44, output, "~{PME}", -1500, -500, -1400, -500
+            pin: 45, output, "~{INTRP}", -1500, -400, -1400, -400
+            pin: 46, input, "~{RESET}", -1500, -300, -1400, -300
+            pin: 47, output, "SDO", -1500, -1000, -1400, -1000
+            pin: 48, io, "SDI/SDA/MDIO", -1500, -900, -1400, -900
+            pin: 49, input, "~{SCS}", -1500, -800, -1400, -800
+            pin: 50, input, "SCL/MDC", -1500, -700, -1400, -700
+            pin: 51, power, "DVDDL", -200, -1500, -200, -1400
+            pin: 52, output, "LED1_0", 1500, -400, 1400, -400
+            pin: 53, output, "LED1_1", 1500, -300, 1400, -300
+            pin: 54, power, "VDDIO", -800, -1500, -800, -1400
+            pin: 55, power, "DVDDL", -100, -1500, -100, -1400
+            pin: 56, power, "AVDDL", 800, -1500, 800, -1400
+            pin: 57, output, "XO", -1500, -1300, -1400, -1300
+            pin: 58, input, "XI", -1500, -1200, -1400, -1200
+            pin: 59, power, "GND", 0, 1500, 0, 1400
+            pin: 60, "ISET", 1500, 1300, 1400, 1300
+            pin: 61, power, "AVDDH", 300, -1500, 300, -1400
+            pin: 62, "TXRX1P_A", 1500, -1300, 1400, -1300
+            pin: 63, "TXRX1M_A", 1500, -1200, 1400, -1200
+            pin: 64, power, "AVDDL", 900, -1500, 900, -1400
+            label: params.refdes, -1350, -1450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-64-1EP_8x8mm_P0.4mm_EP6.5x6.5mm"
+            description: "3-Port Gigabit Ethernet Switch with RGMII/MII/RMII Interface, QFN-64"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/KSZ9893R-Data-Sheet-DS00002420C.pdf"
+            value: "KSZ9893RNX"
+            refdesPrefix: "U"
+
+# Hi-Speed USB 2.0 to 10/100/1000 Ethernet Controller, QFN-56
+def LAN7500NegativeABJZ():
+    return create component:
+        unit:
+            pins: 33
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -700, -1100, 1400, 2200
+                pin: 1, input, "TDI", -800, -200, -700, -200
+                pin: 2, input, "TCK", -800, 0, -700, 0
+                pin: 3, input, "TMS", -800, -300, -700, -300
+                pin: 4, output, "TDO", -800, -100, -700, -100
+                pin: 5, input, "XI", -800, 1000, -700, 1000
+                pin: 6, output, "XO", -800, 900, -700, 900
+                pin: 7, power, "VDDVARIO", -400, -1200, -400, -1100
+                pin: 8, power, "VDD12CORE", -200, -1200, -200, -1100
+                pin: 9, output, "SW_MODE", 800, 900, 700, 900
+                pin: 10, io, "GPIO7", 800, 300, 700, 300
+                pin: 15, power, "VDD33A", -600, -1200, -600, -1100
+                pin: 17, power, "VDD12USBPLL", 200, -1200, 200, -1100
+                pin: 18, io, "GPIO8", 800, 400, 700, 400
+                pin: 21, io, "GPIO9", 800, 500, 700, 500
+                pin: 22, io, "GPIO10", 800, 600, 700, 600
+                pin: 25, io, "GPIO11", 800, 700, 700, 700
+                pin: 26, output, "EECLK", -800, 700, -700, 700
+                pin: 27, input, "EEDI", -800, 400, -700, 400
+                pin: 28, output, "EEDO", -800, 500, -700, 500
+                pin: 29, output, "EECS", -800, 600, -700, 600
+                pin: 31, io, "GPIO0", 800, -400, 700, -400
+                pin: 32, io, "GPIO1", 800, -300, 700, -300
+                pin: 33, io, "GPIO2", 800, -200, 700, -200
+                pin: 34, io, "GPIO3", 800, -100, 700, -100
+                pin: 35, io, "GPIO4", 800, 0, 700, 0
+                pin: 38, io, "GPIO5", 800, 100, 700, 100
+                pin: 39, input, "TEST", -800, 200, -700, 200
+                pin: 40, io, "GPIO6", 800, 200, 700, 200
+                pin: 42, input, "~{RESET}", -800, -500, -700, -500
+                pin: 45, power, "VDD12A", 0, -1200, 0, -1100
+                pin: 49, power, "VDD12BIAS", 400, -1200, 400, -1100
+                pin: 50, power, "VDD12PLL", 600, -1200, 600, -1100
+                pin: 57, power, "GND", 0, 1200, 0, 1100
+                label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
+        unit:
+            pins: 13
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -500, -600, 1000, 1200
+                pin: 12, io, "USBDM", -600, -400, -500, -400
+                pin: 13, io, "USBDP", -600, -500, -500, -500
+                pin: 14, input, "VBUS_DET", -600, -100, -500, -100
+                pin: 16, "USBRBIAS", -600, 100, -500, 100
+                pin: 41, "ETHRBIAS", -600, 300, -500, 300
+                pin: 43, io, "TR0N", 600, -500, 500, -500
+                pin: 44, io, "TR0P", 600, -400, 500, -400
+                pin: 46, io, "TR1N", 600, -200, 500, -200
+                pin: 47, io, "TR1P", 600, -100, 500, -100
+                pin: 51, io, "TR2N", 600, 100, 500, 100
+                pin: 52, io, "TR2P", 600, 200, 500, 200
+                pin: 54, io, "TR3N", 600, 400, 500, 400
+                pin: 55, io, "TR3P", 600, 500, 500, 500
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-56-1EP_8x8mm_P0.5mm_EP5.9x5.9mm"
+            description: "Hi-Speed USB 2.0 to 10/100/1000 Ethernet Controller, QFN-56"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/00001734B.pdf"
+            value: "LAN7500-ABJZ"
+            refdesPrefix: "U"
+
+# LAN8710 Ethernet PHY with MII/RMII interface, QFN-32
+def LAN8710A():
+    return create component:
+        pins: 33
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1300, 1400, 2600
+            pin: 1, power, "VDD2A", 100, -1400, 100, -1300
+            pin: 2, io, "LED2/~{INTSEL}", 800, -200, 700, -200
+            pin: 3, io, "LED1/~{REGOFF}", 800, -300, 700, -300
+            pin: 4, output, "XTAL2", -800, 1200, -700, 1200
+            pin: 5, input, "XTAL1/CLKIN", -800, 1100, -700, 1100
+            pin: 6, power, "VDDCR", -100, -1400, -100, -1300
+            pin: 7, io, "RXCLK/~{PHYAD1}", -800, 0, -700, 0
+            pin: 8, io, "RXD3/~{PHYAD2}", -800, -200, -700, -200
+            pin: 9, io, "RXD2/~{RMIISEL}", -800, -300, -700, -300
+            pin: 10, io, "RXD1/~{MODE1}", -800, -400, -700, -400
+            pin: 11, io, "RXD0/~{MODE0}", -800, -500, -700, -500
+            pin: 12, power, "VDDIO", -200, -1400, -200, -1300
+            pin: 13, io, "RXER/RXD4/~{PHYAD0}", -800, 100, -700, 100
+            pin: 14, output, "CRS", -800, 400, -700, 400
+            pin: 15, io, "COL/CRS_DV/~{MODE2}", -800, 300, -700, 300
+            pin: 16, io, "MDIO", -800, 600, -700, 600
+            pin: 17, input, "MDC", -800, 700, -700, 700
+            pin: 18, io, "~{INT}/TXER/TXD4", 800, 600, 700, 600
+            pin: 19, input, "~{RST}", -800, 900, -700, 900
+            pin: 20, output, "TXCLK", -800, -700, -700, -700
+            pin: 21, input, "TXEN", -800, -800, -700, -800
+            pin: 22, input, "TXD0", -800, -1200, -700, -1200
+            pin: 23, input, "TXD1", -800, -1100, -700, -1100
+            pin: 24, input, "TXD2", -800, -1000, -700, -1000
+            pin: 25, input, "TXD3", -800, -900, -700, -900
+            pin: 26, output, "RXDV", -800, -100, -700, -100
+            pin: 27, power, "VDD1A", 0, -1400, 0, -1300
+            pin: 28, io, "TXN", 800, -1000, 700, -1000
+            pin: 29, io, "TXP", 800, -1100, 700, -1100
+            pin: 30, io, "RXN", 800, -800, 700, -800
+            pin: 31, io, "RXP", 800, -900, 700, -900
+            pin: 32, "RBIAS", 800, 900, 700, 900
+            pin: 33, power, "VSS", 0, 1400, 0, 1300
+            label: params.refdes, -550, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm_ThermalVias"
+            description: "LAN8710 Ethernet PHY with MII/RMII interface, QFN-32"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/8710a.pdf"
+            value: "LAN8710A"
+            refdesPrefix: "U"
+
+# LAN8720 Ethernet PHY with RMII interface, QFN-24
+def LAN8720A():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            label: "RMII", -200, 150, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -700, -1100, 1300, 2100
+            path: "M", -700, 250, "L", -50, 250, "L", -50, -650, "L", -700, -650
+            pin: 1, power, "VDD2A", 100, -1200, 100, -1100
+            pin: 2, io, "LED2/~{INTSEL}", 700, 400, 600, 400
+            pin: 3, io, "LED1/REGOFF", 700, 300, 600, 300
+            pin: 4, output, "XTAL2", -800, 800, -700, 800
+            pin: 5, input, "XTAL1/CLKIN", -800, 700, -700, 700
+            pin: 6, power, "VDDCR", -100, -1200, -100, -1100
+            pin: 7, io, "RXD1/MODE1", -800, -200, -700, -200
+            pin: 8, io, "RXD0/MODE0", -800, -300, -700, -300
+            pin: 9, power, "VDDIO", -200, -1200, -200, -1100
+            pin: 10, output, "RXER/PHYAD0", -800, -100, -700, -100
+            pin: 11, io, "CRS_DV/MODE2", -800, 0, -700, 0
+            pin: 12, io, "MDIO", -800, 100, -700, 100
+            pin: 13, input, "MDC", -800, 200, -700, 200
+            pin: 14, output, "~{INT}/REFCLKO", -800, 500, -700, 500
+            pin: 15, input, "~{RST}", -800, 400, -700, 400
+            pin: 16, input, "TXEN", -800, -400, -700, -400
+            pin: 17, input, "TXD0", -800, -600, -700, -600
+            pin: 18, input, "TXD1", -800, -500, -700, -500
+            pin: 19, power, "VDD1A", 0, -1200, 0, -1100
+            pin: 20, io, "TXN", 700, -400, 600, -400
+            pin: 21, io, "TXP", 700, -500, 600, -500
+            pin: 22, io, "RXN", 700, -200, 600, -200
+            pin: 23, io, "RXP", 700, -300, 600, -300
+            pin: 24, "RBIAS", 700, 100, 600, 100
+            pin: 25, power, "VSS", 0, 1100, 0, 1000
+            label: params.refdes, -550, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm_ThermalVias"
+            description: "LAN8720 Ethernet PHY with RMII interface, QFN-24"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/8720a.pdf"
+            value: "LAN8720A"
+            refdesPrefix: "U"
+
+# LAN8720 Ethernet PHY with RMII interface, QFN-24
+def LAN8742A():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            label: "RMII", -200, 150, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -700, -1100, 1300, 2100
+            path: "M", -700, 250, "L", -50, 250, "L", -50, -650, "L", -700, -650
+            pin: 1, power, "VDD2A", 100, -1200, 100, -1100
+            pin: 2, io, "LED2/~{INTSEL}", 700, 400, 600, 400
+            pin: 3, io, "LED1/REGOFF", 700, 300, 600, 300
+            pin: 4, output, "XTAL2", -800, 800, -700, 800
+            pin: 5, input, "XTAL1/CLKIN", -800, 700, -700, 700
+            pin: 6, power, "VDDCR", -100, -1200, -100, -1100
+            pin: 7, io, "RXD1/MODE1", -800, -200, -700, -200
+            pin: 8, io, "RXD0/MODE0", -800, -300, -700, -300
+            pin: 9, power, "VDDIO", -200, -1200, -200, -1100
+            pin: 10, output, "RXER/PHYAD0", -800, -100, -700, -100
+            pin: 11, io, "CRS_DV/MODE2", -800, 0, -700, 0
+            pin: 12, io, "MDIO", -800, 100, -700, 100
+            pin: 13, input, "MDC", -800, 200, -700, 200
+            pin: 14, output, "~{INT}/REFCLKO", -800, 500, -700, 500
+            pin: 15, input, "~{RST}", -800, 400, -700, 400
+            pin: 16, input, "TXEN", -800, -400, -700, -400
+            pin: 17, input, "TXD0", -800, -600, -700, -600
+            pin: 18, input, "TXD1", -800, -500, -700, -500
+            pin: 19, power, "VDD1A", 0, -1200, 0, -1100
+            pin: 20, "TXN", 700, -400, 600, -400
+            pin: 21, "TXP", 700, -500, 600, -500
+            pin: 22, "RXN", 700, -200, 600, -200
+            pin: 23, "RXP", 700, -300, 600, -300
+            pin: 24, "RBIAS", 700, 100, 600, 100
+            pin: 25, power, "VSS", 0, 1100, 0, 1000
+            label: params.refdes, -550, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm_ThermalVias"
+            description: "LAN8720 Ethernet PHY with RMII interface, QFN-24"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/8742a.pdf"
+            value: "LAN8742A"
+            refdesPrefix: "U"
+
+# 3-port managed Ethernet switch with dual PHY and RMII interface, QFN-56
+def LAN9303():
+    return create component:
+        pins: 48
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1700, 1600, 3400
+            pin: 1, io, "TXN2", 900, -400, 800, -400
+            pin: 2, "P0_IND3", -900, -600, -800, -600
+            pin: 3, "P0_IND2", -900, -700, -800, -700
+            pin: 4, input, "P0_IND1", -900, -800, -800, -800
+            pin: 5, input, "P0_IND0", -900, -900, -800, -900
+            pin: 6, input, "P0_INDV", -900, -1000, -800, -1000
+            pin: 7, "P0_INER", -900, -1100, -800, -1100
+            pin: 8, "P0_INCLK", -900, -1200, -800, -1200
+            pin: 9, power, "VDD33IO", -400, -1800, -400, -1700
+            pin: 10, output, "VDD18CORE", 100, -1800, 100, -1700
+            pin: 11, "P0_OUTD3/~{DUPLEX_POL_0}", -900, 0, -800, 0
+            pin: 12, "P0_OUTD2/~{P0_MODE2}", -900, -100, -800, -100
+            pin: 13, io, "P0_OUTD1/~{P0_MODE1}", -900, -200, -800, -200
+            pin: 14, io, "P0_OUTD0/~{P0_MODE0}", -900, -300, -800, -300
+            pin: 16, output, "P0_OUTDV", -900, -400, -800, -400
+            pin: 17, io, "P0_OUTCLK", -900, -500, -800, -500
+            pin: 18, "P0_COL", -900, 100, -800, 100
+            pin: 19, "P0_CRS", -900, 200, -800, 200
+            pin: 20, input, "P0_DUPLEX", -900, 300, -800, 300
+            pin: 21, io, "MDIO", -900, 500, -800, 500
+            pin: 22, io, "MDC", -900, 600, -800, 600
+            pin: 24, "LED5/GPIO5/~{PHYADDR}", 900, 700, 800, 700
+            pin: 25, "LED4/GPIO4/~{MNGT1}", 900, 600, 800, 600
+            pin: 26, "LED3/GPIO3/~{MNGT0}", 900, 500, 800, 500
+            pin: 27, "LED2/GPIO2/~{E2PSIZE}", 900, 400, 800, 400
+            pin: 28, "LED1/GPIO1/~{AMDIX2}", 900, 300, 800, 300
+            pin: 29, "LED0/GPIO0/~{AMDIX1}", 900, 200, 800, 200
+            pin: 34, power, "VSS", 0, 1800, 0, 1700
+            pin: 35, io, "EE_SDA/SDA", -900, 800, -800, 800
+            pin: 36, io, "EE_SCL/SCL", -900, 900, -800, 900
+            pin: 37, "~{RST}", -900, 1100, -800, 1100
+            pin: 38, "IRQ", -900, 1200, -800, 1200
+            pin: 39, input, "XI", -900, 1400, -800, 1400
+            pin: 40, "XO", -900, 1500, -800, 1500
+            pin: 41, output, "VDD18PLL", 200, -1800, 200, -1700
+            pin: 42, io, "TXN1", 900, -1000, 800, -1000
+            pin: 43, io, "TXP1", 900, -1100, 800, -1100
+            pin: 44, power, "VDD33A1", -200, -1800, -200, -1700
+            pin: 45, io, "RXN1", 900, -800, 800, -800
+            pin: 46, io, "RXP1", 900, -900, 800, -900
+            pin: 48, input, "VDD18TX1", 300, -1800, 300, -1700
+            pin: 49, "EXRES", 900, 1100, 800, 1100
+            pin: 50, power, "VDD33BIAS", -300, -1800, -300, -1700
+            pin: 51, output, "VDD18TX2", 400, -1800, 400, -1700
+            pin: 52, power, "VDD33A2", -100, -1800, -100, -1700
+            pin: 53, io, "RXP2", 900, -300, 800, -300
+            pin: 54, io, "RXN2", 900, -200, 800, -200
+            pin: 56, io, "TXP2", 900, -500, 800, -500
+            label: params.refdes, -730, -1760, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-56-1EP_8x8mm_P0.5mm_EP5.9x5.9mm_ThermalVias"
+            description: "3-port managed Ethernet switch with dual PHY and RMII interface, QFN-56"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/9303.pdf"
+            value: "LAN9303"
+            refdesPrefix: "U"
+
+# Two USB 2.0 hub with an integrated 10/100 Ethernet controller (0°C to +70°C), QFN-48
+def LAN9512():
+    return create component:
+        unit:
+            pins: 32
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -500, -1200, 1000, 2400
+                pin: 5, power, "VDD33A", -200, -1300, -200, -1200
+                pin: 12, input, "~{RESET}", -600, -600, -500, -600
+                pin: 13, input, "TEST1", -600, 200, -500, 200
+                pin: 15, power, "VDD18CORE", 0, -1300, 0, -1200
+                pin: 19, power, "VDD33IO", -400, -1300, -400, -1200
+                pin: 20, io, "~{FDX_LED}/GPIO0", 600, 200, 500, 200
+                pin: 21, io, "~{LNKA_LED}/GPIO1", 600, 300, 500, 300
+                pin: 22, io, "~{SPD_LED}/GPIO2", 600, 400, 500, 400
+                pin: 23, output, "EECLK", 600, -400, 500, -400
+                pin: 24, output, "EECS", 600, -300, 500, -300
+                pin: 25, output, "EEDO", 600, -200, 500, -200
+                pin: 26, input, "EEDI", 600, -100, 500, -100
+                pin: 28, input, "~{TRST}", -600, -400, -500, -400
+                pin: 29, input, "TMS", -600, -300, -500, -300
+                pin: 30, input, "TDI", -600, -200, -500, -200
+                pin: 31, output, "TDO", -600, -100, -500, -100
+                pin: 32, input, "TCK", -600, 0, -500, 0
+                pin: 34, input, "TEST2", -600, 300, -500, 300
+                pin: 35, io, "GPIO3", 600, 500, 500, 500
+                pin: 36, io, "GPIO4", 600, 600, 500, 600
+                pin: 37, io, "GPIO5", 600, 700, 500, 700
+                pin: 40, input, "TEST3", -600, 400, -500, 400
+                pin: 42, io, "GPIO6", 600, 800, 500, 800
+                pin: 43, io, "GPIO7", 600, 900, 500, 900
+                pin: 44, input, "CLK24_EN", -600, 700, -500, 700
+                pin: 45, output, "CLK24_OUT", -600, 800, -500, 800
+                pin: 47, input, "TEST4", -600, 500, -500, 500
+                pin: 48, power, "VDD18ETHPLL", 200, -1300, 200, -1200
+                pin: 60, input, "XO", -600, 1000, -500, 1000
+                pin: 61, input, "XI", -600, 1100, -500, 1100
+                pin: 62, power, "VDD18USBPLL", 400, -1300, 400, -1200
+                pin: 65, power, "GND", 0, 1300, 0, 1200
+                label: params.refdes, 0, -1350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 16
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -500, -1100, 1000, 2200
+                pin: 1, io, "USBDM2", 600, -900, 500, -900
+                pin: 2, io, "USBDP2", 600, -1000, 500, -1000
+                pin: 3, io, "USBDM3", 600, -500, 500, -500
+                pin: 4, io, "USBDP3", 600, -600, 500, -600
+                pin: 11, input, "VBUS_DET", -600, -600, -500, -600
+                pin: 14, io, "PRTCTL2", 600, -800, 500, -800
+                pin: 16, io, "PRTCTL3", 600, -400, 500, -400
+                pin: 41, input, "AUTOMDIX_EN", -600, 600, -500, 600
+                pin: 50, input, "EXRES", -600, 700, -500, 700
+                pin: 52, input, "RXP", 600, 900, 500, 900
+                pin: 53, input, "RXN", 600, 1000, 500, 1000
+                pin: 55, output, "TXP", 600, 600, 500, 600
+                pin: 56, output, "TXN", 600, 700, 500, 700
+                pin: 58, io, "USBDM0", -600, -900, -500, -900
+                pin: 59, io, "USBDP0", -600, -1000, -500, -1000
+                pin: 63, input, "USBRBIAS", -600, -400, -500, -400
+                label: params.refdes, 0, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP7.3x7.3mm"
+            description: "Two USB 2.0 hub with an integrated 10/100 Ethernet controller (0°C to +70°C), QFN-48"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/00002304A.pdf"
+            value: "LAN9512"
+            refdesPrefix: "U"
+
+# Three USB 2.0 hub with an integrated 10/100 Ethernet controller (0°C to +70°C), QFN-48
+def LAN9513():
+    return create component:
+        unit:
+            pins: 32
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -500, -1200, 1000, 2400
+                pin: 5, power, "VDD33A", -200, -1300, -200, -1200
+                pin: 12, input, "~{RESET}", -600, -600, -500, -600
+                pin: 13, input, "TEST1", -600, 200, -500, 200
+                pin: 15, power, "VDD18CORE", 0, -1300, 0, -1200
+                pin: 19, power, "VDD33IO", -400, -1300, -400, -1200
+                pin: 20, io, "~{FDX_LED}/GPIO0", 600, 200, 500, 200
+                pin: 21, io, "~{LNKA_LED}/GPIO1", 600, 300, 500, 300
+                pin: 22, io, "~{SPD_LED}/GPIO2", 600, 400, 500, 400
+                pin: 23, output, "EECLK", 600, -400, 500, -400
+                pin: 24, output, "EECS", 600, -300, 500, -300
+                pin: 25, output, "EEDO", 600, -200, 500, -200
+                pin: 26, input, "EEDI", 600, -100, 500, -100
+                pin: 28, input, "~{TRST}", -600, -400, -500, -400
+                pin: 29, input, "TMS", -600, -300, -500, -300
+                pin: 30, input, "TDI", -600, -200, -500, -200
+                pin: 31, output, "TDO", -600, -100, -500, -100
+                pin: 32, input, "TCK", -600, 0, -500, 0
+                pin: 34, input, "TEST2", -600, 300, -500, 300
+                pin: 35, io, "GPIO3", 600, 500, 500, 500
+                pin: 36, io, "GPIO4", 600, 600, 500, 600
+                pin: 37, io, "GPIO5", 600, 700, 500, 700
+                pin: 40, input, "TEST3", -600, 400, -500, 400
+                pin: 42, io, "GPIO6", 600, 800, 500, 800
+                pin: 43, io, "GPIO7", 600, 900, 500, 900
+                pin: 44, input, "CLK24_EN", -600, 700, -500, 700
+                pin: 45, output, "CLK24_OUT", -600, 800, -500, 800
+                pin: 47, input, "TEST4", -600, 500, -500, 500
+                pin: 48, power, "VDD18ETHPLL", 200, -1300, 200, -1200
+                pin: 60, input, "XO", -600, 1000, -500, 1000
+                pin: 61, input, "XI", -600, 1100, -500, 1100
+                pin: 62, power, "VDD18USBPLL", 400, -1300, 400, -1200
+                pin: 65, power, "GND", 0, 1300, 0, 1200
+                label: params.refdes, 0, -1350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 19
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -500, -1100, 1000, 2200
+                pin: 1, io, "USBDM2", 600, -900, 500, -900
+                pin: 2, io, "USBDP2", 600, -1000, 500, -1000
+                pin: 3, io, "USBDM3", 600, -500, 500, -500
+                pin: 4, io, "USBDP3", 600, -600, 500, -600
+                pin: 6, io, "USBDM4", 600, -100, 500, -100
+                pin: 7, io, "USBDP4", 600, -200, 500, -200
+                pin: 11, input, "VBUS_DET", -600, -600, -500, -600
+                pin: 14, io, "PRTCTL2", 600, -800, 500, -800
+                pin: 16, io, "PRTCTL3", 600, -400, 500, -400
+                pin: 17, io, "PRTCTL4", 600, 0, 500, 0
+                pin: 41, input, "AUTOMDIX_EN", -600, 600, -500, 600
+                pin: 50, input, "EXRES", -600, 700, -500, 700
+                pin: 52, input, "RXP", 600, 900, 500, 900
+                pin: 53, input, "RXN", 600, 1000, 500, 1000
+                pin: 55, output, "TXP", 600, 600, 500, 600
+                pin: 56, output, "TXN", 600, 700, 500, 700
+                pin: 58, io, "USBDM0", -600, -900, -500, -900
+                pin: 59, io, "USBDP0", -600, -1000, -500, -1000
+                pin: 63, input, "USBRBIAS", -600, -400, -500, -400
+                label: params.refdes, 0, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP7.3x7.3mm"
+            description: "Three USB 2.0 hub with an integrated 10/100 Ethernet controller (0°C to +70°C), QFN-48"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/00002305A.pdf"
+            value: "LAN9513"
+            refdesPrefix: "U"
+
+# Four USB 2.0 hub with an integrated 10/100 Ethernet controller (0°C to +70°C), QFN-48
+def LAN9514():
+    return create component:
+        unit:
+            pins: 32
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -500, -1200, 1000, 2400
+                pin: 5, power, "VDD33A", -200, -1300, -200, -1200
+                pin: 12, input, "~{RESET}", -600, -600, -500, -600
+                pin: 13, input, "TEST1", -600, 200, -500, 200
+                pin: 15, power, "VDD18CORE", 0, -1300, 0, -1200
+                pin: 19, power, "VDD33IO", -400, -1300, -400, -1200
+                pin: 20, io, "~{FDX_LED}/GPIO0", 600, 200, 500, 200
+                pin: 21, io, "~{LNKA_LED}/GPIO1", 600, 300, 500, 300
+                pin: 22, io, "~{SPD_LED}/GPIO2", 600, 400, 500, 400
+                pin: 23, output, "EECLK", 600, -400, 500, -400
+                pin: 24, output, "EECS", 600, -300, 500, -300
+                pin: 25, output, "EEDO", 600, -200, 500, -200
+                pin: 26, input, "EEDI", 600, -100, 500, -100
+                pin: 28, input, "~{TRST}", -600, -400, -500, -400
+                pin: 29, input, "TMS", -600, -300, -500, -300
+                pin: 30, input, "TDI", -600, -200, -500, -200
+                pin: 31, output, "TDO", -600, -100, -500, -100
+                pin: 32, input, "TCK", -600, 0, -500, 0
+                pin: 34, input, "TEST2", -600, 300, -500, 300
+                pin: 35, io, "GPIO3", 600, 500, 500, 500
+                pin: 36, io, "GPIO4", 600, 600, 500, 600
+                pin: 37, io, "GPIO5", 600, 700, 500, 700
+                pin: 40, input, "TEST3", -600, 400, -500, 400
+                pin: 42, io, "GPIO6", 600, 800, 500, 800
+                pin: 43, io, "GPIO7", 600, 900, 500, 900
+                pin: 44, input, "CLK24_EN", -600, 700, -500, 700
+                pin: 45, output, "CLK24_OUT", -600, 800, -500, 800
+                pin: 47, input, "TEST4", -600, 500, -500, 500
+                pin: 48, power, "VDD18ETHPLL", 200, -1300, 200, -1200
+                pin: 60, input, "XO", -600, 1000, -500, 1000
+                pin: 61, input, "XI", -600, 1100, -500, 1100
+                pin: 62, power, "VDD18USBPLL", 400, -1300, 400, -1200
+                pin: 65, power, "GND", 0, 1300, 0, 1200
+                label: params.refdes, 0, -1350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 22
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -500, -1100, 1000, 2200
+                pin: 1, io, "USBDM2", 600, -900, 500, -900
+                pin: 2, io, "USBDP2", 600, -1000, 500, -1000
+                pin: 3, io, "USBDM3", 600, -500, 500, -500
+                pin: 4, io, "USBDP3", 600, -600, 500, -600
+                pin: 6, io, "USBDM4", 600, -100, 500, -100
+                pin: 7, io, "USBDP4", 600, -200, 500, -200
+                pin: 8, io, "USBDM5", 600, 300, 500, 300
+                pin: 9, io, "USBDP5", 600, 200, 500, 200
+                pin: 11, input, "VBUS_DET", -600, -600, -500, -600
+                pin: 14, io, "PRTCTL2", 600, -800, 500, -800
+                pin: 16, io, "PRTCTL3", 600, -400, 500, -400
+                pin: 17, io, "PRTCTL4", 600, 0, 500, 0
+                pin: 18, io, "PRTCTL5", 600, 400, 500, 400
+                pin: 41, input, "AUTOMDIX_EN", -600, 600, -500, 600
+                pin: 50, input, "EXRES", -600, 700, -500, 700
+                pin: 52, input, "RXP", 600, 900, 500, 900
+                pin: 53, input, "RXN", 600, 1000, 500, 1000
+                pin: 55, output, "TXP", 600, 600, 500, 600
+                pin: 56, output, "TXN", 600, 700, 500, 700
+                pin: 58, io, "USBDM0", -600, -900, -500, -900
+                pin: 59, io, "USBDP0", -600, -1000, -500, -1000
+                pin: 63, input, "USBRBIAS", -600, -400, -500, -400
+                label: params.refdes, 0, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP7.3x7.3mm"
+            description: "Four USB 2.0 hub with an integrated 10/100 Ethernet controller (0°C to +70°C), QFN-48"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/00002306A.pdf"
+            value: "LAN9514"
+            refdesPrefix: "U"
+
+# 10/100/1000Mbps Ethernet Transceiver with RGMII/GMII/MII/RMII Interface, QFN-64
+def RTL8211EGNegativeVBNegativeCG():
+    return create component:
+        pins: 60
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1000, -2100, 2000, 4300
+            pin: 1, output, "CLK125", -1100, 1400, -1000, 1400
+            pin: 2, power, "GND", 0, 2300, 0, 2200
+            pin: 3, power, "REG_OUT", 200, -2200, 200, -2100
+            pin: 5, io, "MDI[0]+", 1100, -1700, 1000, -1700
+            pin: 6, io, "MDI[0]-", 1100, -1600, 1000, -1600
+            pin: 7, power, "AVDD10", 400, -2200, 400, -2100
+            pin: 8, io, "MDI[1]+", 1100, -1500, 1000, -1500
+            pin: 9, io, "MDI[1]-", 1100, -1400, 1000, -1400
+            pin: 10, power, "AVDD33", -700, -2200, -700, -2100
+            pin: 11, io, "MDI[2]+", 1100, -1300, 1000, -1300
+            pin: 12, io, "MDI[2]-", 1100, -1200, 1000, -1200
+            pin: 13, power, "AVDD10", 500, -2200, 500, -2100
+            pin: 14, io, "MDI[3]+", 1100, -1100, 1000, -1100
+            pin: 15, io, "MDI[3]-", 1100, -1000, 1000, -1000
+            pin: 18, io, "RXDV/PHY_AD2", -1100, 700, -1000, 700
+            pin: 19, output, "RXD0", -1100, -100, -1000, -100
+            pin: 20, power, "DVDD33", -200, -2200, -200, -2100
+            pin: 21, output, "RXD1", -1100, 0, -1000, 0
+            pin: 22, output, "RXD2", -1100, 100, -1000, 100
+            pin: 23, output, "RXD3", -1100, 200, -1000, 200
+            pin: 24, output, "RXC", -1100, -200, -1000, -200
+            pin: 25, io, "RXD4/SELRGV", -1100, 300, -1000, 300
+            pin: 26, power, "DVDD33", -100, -2200, -100, -2100
+            pin: 27, io, "RXD5/TXDLY", -1100, 400, -1000, 400
+            pin: 28, io, "RXD6/RXDLY", -1100, 500, -1000, 500
+            pin: 29, io, "RXD7/AN0", -1100, 600, -1000, 600
+            pin: 30, io, "RXER/AN1", -1100, 800, -1000, 800
+            pin: 31, io, "COL/MODE", -1100, 900, -1000, 900
+            pin: 32, output, "CRS", -1100, 1000, -1000, 1000
+            pin: 33, power, "DVDD10", 800, -2200, 800, -2100
+            pin: 34, input, "GTX_CLK", -1100, -1500, -1000, -1500
+            pin: 35, input, "TXEN", -1100, -500, -1000, -500
+            pin: 36, input, "TXD0", -1100, -1300, -1000, -1300
+            pin: 37, power, "DVDD33", 0, -2200, 0, -2100
+            pin: 38, input, "~{PHYRST}", -1100, 1600, -1000, 1600
+            pin: 39, input, "TXD1", -1100, -1200, -1000, -1200
+            pin: 40, input, "TXD2", -1100, -1100, -1000, -1100
+            pin: 41, input, "TXD3", -1100, -1000, -1000, -1000
+            pin: 42, output, "TXCLK", -1100, -1400, -1000, -1400
+            pin: 43, input, "TXD4", -1100, -900, -1000, -900
+            pin: 44, input, "TXD5", -1100, -800, -1000, -800
+            pin: 45, input, "TXD6", -1100, -700, -1000, -700
+            pin: 46, input, "TXD7", -1100, -600, -1000, -600
+            pin: 47, input, "TXER", -1100, -400, -1000, -400
+            pin: 48, power, "DVDD10", 900, -2200, 900, -2100
+            pin: 49, power, "DVDD33", -400, -2200, -400, -2100
+            pin: 50, io, "LED0/PHY_AD0", 1100, -800, 1000, -800
+            pin: 51, io, "LED1/PHY_AD1", 1100, -700, 1000, -700
+            pin: 52, io, "LED2", 1100, -600, 1000, -600
+            pin: 53, input, "MDC", -1100, 1800, -1000, 1800
+            pin: 54, io, "MDIO", -1100, 1900, -1000, 1900
+            pin: 55, output, "~{PME}", -1100, 2000, -1000, 2000
+            pin: 56, output, "~{INT}", -1100, 2100, -1000, 2100
+            pin: 57, input, "ENSWREG", -1100, -1700, -1000, -1700
+            pin: 58, "RSET", 1100, 2100, 1000, 2100
+            pin: 59, power, "AVDD10", 600, -2200, 600, -2100
+            pin: 60, power, "AVDD33", -600, -2200, -600, -2100
+            pin: 61, input, "CKXTAL1", -1100, 1200, -1000, 1200
+            pin: 62, output, "CKXTAL2", -1100, 1300, -1000, 1300
+            pin: 64, power, "VDDREG", -900, -2200, -900, -2100
+            label: params.refdes, 900, 2300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP3.8x3.8mm"
+            description: "10/100/1000Mbps Ethernet Transceiver with RGMII/GMII/MII/RMII Interface, QFN-64"
+            datasheet: "https://datasheet.lcsc.com/szlcsc/Realtek-Semicon-RTL8211EG-VB-CG_C69264.pdf"
+            value: "RTL8211EG-VB-CG"
+            refdesPrefix: "U"
+
+# Single Port Gigabit Ethernet, GMII/RGMII/MII/RMII Interfaces, QFN-68
+def VSC8541XMVNegative0x():
+    return create component:
+        pins: 63
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -2500, 1400, 5000
+            pin: 1, "REF_REXT", -800, 1900, -700, 1900
+            pin: 2, power, "VDD25A", -500, -2600, -500, -2500
+            pin: 3, "P0_D3N", -800, -300, -700, -300
+            pin: 4, "P0_D3P", -800, -400, -700, -400
+            pin: 5, power, "VDD1A", -200, -2600, -200, -2500
+            pin: 6, "P0_D2N", -800, -500, -700, -500
+            pin: 7, "P0_D2P", -800, -600, -700, -600
+            pin: 8, power, "VDD25A", -400, -2600, -400, -2500
+            pin: 9, "P0_D1N", -800, -700, -700, -700
+            pin: 10, "P0_D1P", -800, -800, -700, -800
+            pin: 11, power, "VDD25A", -300, -2600, -300, -2500
+            pin: 12, "P0_D0N", -800, -900, -700, -900
+            pin: 13, "P0_D0P", -800, -1000, -700, -1000
+            pin: 14, power, "VDD1A", -100, -2600, -100, -2500
+            pin: 15, "THERMDA", -800, 1300, -700, 1300
+            pin: 16, "THERMDC_VSS", -800, 1400, -700, 1400
+            pin: 17, power, "VDD1", 100, -2600, 100, -2500
+            pin: 18, io, "COL", 800, -600, 700, -600
+            pin: 19, io, "CRS", 800, -700, 700, -700
+            pin: 20, io, "RXD7", 800, -900, 700, -900
+            pin: 21, io, "RXD6", 800, -1000, 700, -1000
+            pin: 22, power, "VDDMAC", 300, -2600, 300, -2500
+            pin: 23, io, "RXD5", 800, -1100, 700, -1100
+            pin: 24, io, "RXD4", 800, -1200, 700, -1200
+            pin: 25, io, "RXD3", 800, -1300, 700, -1300
+            pin: 26, io, "RXD2", 800, -1400, 700, -1400
+            pin: 27, io, "RXD1", 800, -1500, 700, -1500
+            pin: 29, io, "RXD0", 800, -1600, 700, -1600
+            pin: 30, io, "RX_DV/RX_CTL", 800, -1800, 700, -1800
+            pin: 31, io, "RX_ER", 800, -1900, 700, -1900
+            pin: 32, io, "RX_CLK", 800, -2000, 700, -2000
+            pin: 33, input, "TX_EN/TX_CTL", 800, 500, 700, 500
+            pin: 35, input, "TX_ER", 800, 800, 700, 800
+            pin: 36, io, "MII_TXCLK", 800, 700, 700, 700
+            pin: 37, input, "GTX_CLK", 800, 600, 700, 600
+            pin: 38, input, "TXD0", 800, -400, 700, -400
+            pin: 40, input, "TXD1", 800, -300, 700, -300
+            pin: 41, input, "TXD2", 800, -200, 700, -200
+            pin: 42, input, "TXD3", 800, -100, 700, -100
+            pin: 43, input, "TXD4", 800, 0, 700, 0
+            pin: 45, input, "TXD5", 800, 100, 700, 100
+            pin: 46, input, "TXD6", 800, 200, 700, 200
+            pin: 47, input, "TXD7", 800, 300, 700, 300
+            pin: 48, input, "MDC", 800, 1000, 700, 1000
+            pin: 49, power, "VDDMDIO", 400, -2600, 400, -2500
+            pin: 50, io, "MDIO", 800, 1100, 700, 1100
+            pin: 51, output, "MDINT", 800, 1600, 700, 1600
+            pin: 52, output, "FASTLINK_FAIL", 800, 1700, 700, 1700
+            pin: 53, input, "NRESET", 800, 1300, 700, 1300
+            pin: 54, io, "CLKOUT", 800, 2300, 700, 2300
+            pin: 55, output, "RCVRD_CLK", -800, 2100, -700, 2100
+            pin: 56, io, "COMA_MODE", 800, 1400, 700, 1400
+            pin: 57, input, "CLK_SQUELCH_IN", 800, 2100, 700, 2100
+            pin: 58, power, "VDDIO", 200, -2600, 200, -2500
+            pin: 59, output, "LED1", -800, -1200, -700, -1200
+            pin: 60, output, "LED0", -800, -1300, -700, -1300
+            pin: 61, input, "REFCLK_SEL_1", -800, 2400, -700, 2400
+            pin: 62, input, "REFCLK_SEL_0", -800, 2300, -700, 2300
+            pin: 63, input, "XTAL1", -800, -1900, -700, -1900
+            pin: 64, output, "XTAL2", -800, -1700, -700, -1700
+            pin: 67, "REF_FILT", -800, 1700, -700, 1700
+            pin: 68, power, "VDD1A", 0, -2600, 0, -2500
+            pin: 69, power, "VSS", 0, 2600, 0, 2500
+            label: params.refdes, -660, -2540, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-68-1EP_8x8mm_P0.4mm_EP5.2x5.2mm"
+            description: "Single Port Gigabit Ethernet, GMII/RGMII/MII/RMII Interfaces, QFN-68"
+            datasheet: "https://ethernet.microsemi.com/products/download.php?fid=7978&number=vsc8541"
+            value: "VSC8541XMV-0x"
+            refdesPrefix: "U"
+
+# 10/100Mb Ethernet controller with TCP/IP stack, LQFP-80
+def W5100():
+    return create component:
+        pins: 60
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1900, 1200, 3800
+            pin: 1, output, "RSET_BG", 700, 1000, 600, 1000
+            pin: 2, power, "VCC3V3A", 200, -2000, 200, -1900
+            pin: 4, power, "GNDA", 0, 2000, 0, 1900
+            pin: 5, input, "RXIP", 700, -1500, 600, -1500
+            pin: 6, input, "RXIN", 700, -1400, 600, -1400
+            pin: 7, power, "VCC1V8A", -100, -2000, -100, -1900
+            pin: 8, output, "TXOP", 700, -1800, 600, -1800
+            pin: 9, output, "TXON", 700, -1700, 600, -1700
+            pin: 11, power, "1V8_OUT", -200, -2000, -200, -1900
+            pin: 12, power, "VCC3V3D", 300, -2000, 300, -1900
+            pin: 13, power, "GNDD", 100, 2000, 100, 1900
+            pin: 15, power, "VCC1V8D", 0, -2000, 0, -1900
+            pin: 19, io, "DATA7", -700, 1800, -600, 1800
+            pin: 20, io, "DATA6", -700, 1700, -600, 1700
+            pin: 21, io, "DATA5", -700, 1600, -600, 1600
+            pin: 22, io, "DATA4", -700, 1500, -600, 1500
+            pin: 23, io, "DATA3", -700, 1400, -600, 1400
+            pin: 24, io, "DATA2", -700, 1300, -600, 1300
+            pin: 25, io, "DATA1", -700, 1200, -600, 1200
+            pin: 26, io, "DATA0", -700, 1100, -600, 1100
+            pin: 27, output, "MISO", -700, -1100, -600, -1100
+            pin: 28, input, "MOSI", -700, -1200, -600, -1200
+            pin: 29, input, "~{SCS}", -700, -1300, -600, -1300
+            pin: 30, input, "SCLK", -700, -1400, -600, -1400
+            pin: 31, input, "SEN", -700, -1500, -600, -1500
+            pin: 34, input, "TEST_MODE3", 700, 800, 600, 800
+            pin: 35, input, "TEST_MODE2", 700, 700, 600, 700
+            pin: 36, input, "TEST_MODE1", 700, 600, 600, 600
+            pin: 37, input, "TEST_MODE0", 700, 500, 600, 500
+            pin: 38, input, "ADDR14", -700, 900, -600, 900
+            pin: 39, input, "ADDR13", -700, 800, -600, 800
+            pin: 40, input, "ADDR12", -700, 700, -600, 700
+            pin: 41, input, "ADDR11", -700, 600, -600, 600
+            pin: 42, input, "ADDR10", -700, 500, -600, 500
+            pin: 45, input, "ADDR9", -700, 400, -600, 400
+            pin: 46, input, "ADDR8", -700, 300, -600, 300
+            pin: 47, input, "ADDR7", -700, 200, -600, 200
+            pin: 48, input, "ADDR6", -700, 100, -600, 100
+            pin: 49, input, "ADDR5", -700, 0, -600, 0
+            pin: 50, input, "ADDR4", -700, -100, -600, -100
+            pin: 51, input, "ADDR3", -700, -200, -600, -200
+            pin: 52, input, "ADDR2", -700, -300, -600, -300
+            pin: 53, input, "ADDR1", -700, -400, -600, -400
+            pin: 54, input, "ADDR0", -700, -500, -600, -500
+            pin: 55, input, "~{CS}", -700, -900, -600, -900
+            pin: 56, output, "~{INT}", -700, -1700, -600, -1700
+            pin: 57, input, "~{WR}", -700, -800, -600, -800
+            pin: 58, input, "~{RD}", -700, -700, -600, -700
+            pin: 59, input, "~{RESET}", -700, -1800, -600, -1800
+            pin: 63, input, "OPMODE0", 700, 100, 600, 100
+            pin: 64, input, "OPMODE1", 700, 200, 600, 200
+            pin: 65, input, "OPMODE2", 700, 300, 600, 300
+            pin: 66, output, "LINKLED", 700, -1200, 600, -1200
+            pin: 67, output, "SPDLED", 700, -1100, 600, -1100
+            pin: 70, output, "FDXLED", 700, -1000, 600, -1000
+            pin: 71, output, "COLLED", 700, -900, 600, -900
+            pin: 72, output, "RXLED", 700, -800, 600, -800
+            pin: 73, output, "TXLED", 700, -700, 600, -700
+            pin: 75, input, "XTLN", 700, -200, 600, -200
+            pin: 76, output, "XTLP", 700, -400, 600, -400
+            label: params.refdes, -600, -1950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:LQFP-80_10x10mm_P0.4mm"
+            description: "10/100Mb Ethernet controller with TCP/IP stack, LQFP-80"
+            datasheet: "http://www.wiznet.io/wp-content/uploads/wiznethome/Chip/W5100/Document/W5100_Datasheet_v1.2.7.pdf"
+            value: "W5100"
+            refdesPrefix: "U"
+
+# 10/100Mb Ethernet controller with TCP/IP stack, LQFP-48
+def W5100SNegativeL():
+    return create component:
+        pins: 39
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1100, 1200, 2200
+            pin: 1, power, "GNDA", -100, 1200, -100, 1100
+            pin: 2, output, "TXON", 700, -700, 600, -700
+            pin: 3, output, "TXOP", 700, -800, 600, -800
+            pin: 4, power, "1V2A", -200, -1200, -200, -1100
+            pin: 5, input, "RXIN", 700, -400, 600, -400
+            pin: 6, input, "RXIP", 700, -500, 600, -500
+            pin: 8, power, "3V3A", 100, -1200, 100, -1100
+            pin: 9, output, "RSET_BG", -700, 1000, -600, 1000
+            pin: 10, power, "GND", 100, 1200, 100, 1100
+            pin: 11, output, "XSCO", 700, 400, 600, 400
+            pin: 12, input, "XSCI", 700, 500, 600, 500
+            pin: 13, power, "1V2D", -100, -1200, -100, -1100
+            pin: 14, power, "1V2O", 700, -1000, 600, -1000
+            pin: 17, output, "~{LNK}", 700, -200, 600, -200
+            pin: 18, output, "~{SPD}", 700, -100, 600, -100
+            pin: 19, output, "~{DPX}", 700, 0, 600, 0
+            pin: 20, output, "~{ACT}", 700, 100, 600, 100
+            pin: 21, output, "~{COL}", 700, 200, 600, 200
+            pin: 24, power, "3V3D", 200, -1200, 200, -1100
+            pin: 25, input, "MOD[0]", 700, 700, 600, 700
+            pin: 26, input, "MOD[1]", 700, 800, 600, 800
+            pin: 27, input, "MOD[2]", 700, 900, 600, 900
+            pin: 28, input, "MOD[3]", 700, 1000, 600, 1000
+            pin: 29, input, "~{CS}", -700, -600, -600, -600
+            pin: 30, input, "SCLK", -700, -700, -600, -700
+            pin: 32, input, "MOSI", -700, -500, -600, -500
+            pin: 33, output, "MISO", -700, -400, -600, -400
+            pin: 34, input, "~{RD}", -700, -100, -600, -100
+            pin: 35, input, "~{WR}", -700, -200, -600, -200
+            pin: 37, io, "DATA0", -700, 100, -600, 100
+            pin: 38, io, "DATA1", -700, 200, -600, 200
+            pin: 39, io, "DATA2", -700, 300, -600, 300
+            pin: 40, io, "DATA3", -700, 400, -600, 400
+            pin: 41, io, "DATA4", -700, 500, -600, 500
+            pin: 42, io, "DATA5", -700, 600, -600, 600
+            pin: 43, io, "DATA6", -700, 700, -600, 700
+            pin: 44, io, "DATA7", -700, 800, -600, 800
+            pin: 47, output, "~{INT}", -700, -900, -600, -900
+            pin: 48, input, "~{RST}", -700, -1000, -600, -1000
+            label: params.refdes, 600, 1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+            description: "10/100Mb Ethernet controller with TCP/IP stack, LQFP-48"
+            datasheet: "https://docs.wiznet.io/img/products/w5100s/w5100s-ds-v128e.pdf"
+            value: "W5100S-L"
+            refdesPrefix: "U"
+
+# 10/100Mb Ethernet controller with TCP/IP stack, QFN-48
+def W5100SNegativeQ():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1100, 1200, 2200
+            pin: 1, power, "GNDA", -100, 1200, -100, 1100
+            pin: 2, output, "TXON", 700, -700, 600, -700
+            pin: 3, output, "TXOP", 700, -800, 600, -800
+            pin: 4, power, "1V2A", -200, -1200, -200, -1100
+            pin: 5, input, "RXIN", 700, -400, 600, -400
+            pin: 6, input, "RXIP", 700, -500, 600, -500
+            pin: 8, power, "3V3A", 100, -1200, 100, -1100
+            pin: 9, output, "RSET_BG", -700, 1000, -600, 1000
+            pin: 10, power, "GND", 100, 1200, 100, 1100
+            pin: 11, output, "XSCO", 700, 400, 600, 400
+            pin: 12, input, "XSCI", 700, 500, 600, 500
+            pin: 13, power, "1V2D", -100, -1200, -100, -1100
+            pin: 14, power, "1V2O", 700, -1000, 600, -1000
+            pin: 17, output, "~{LNK}", 700, -200, 600, -200
+            pin: 18, output, "~{SPD}", 700, -100, 600, -100
+            pin: 19, output, "~{DPX}", 700, 0, 600, 0
+            pin: 20, output, "~{ACT}", 700, 100, 600, 100
+            pin: 21, output, "~{COL}", 700, 200, 600, 200
+            pin: 24, power, "3V3D", 200, -1200, 200, -1100
+            pin: 25, input, "MOD[0]", 700, 700, 600, 700
+            pin: 26, input, "MOD[1]", 700, 800, 600, 800
+            pin: 27, input, "MOD[2]", 700, 900, 600, 900
+            pin: 28, input, "MOD[3]", 700, 1000, 600, 1000
+            pin: 29, input, "~{CS}", -700, -600, -600, -600
+            pin: 30, input, "SCLK", -700, -700, -600, -700
+            pin: 32, input, "MOSI", -700, -500, -600, -500
+            pin: 33, output, "MISO", -700, -400, -600, -400
+            pin: 34, input, "~{RD}", -700, -100, -600, -100
+            pin: 35, input, "~{WR}", -700, -200, -600, -200
+            pin: 37, io, "DATA0", -700, 100, -600, 100
+            pin: 38, io, "DATA1", -700, 200, -600, 200
+            pin: 39, io, "DATA2", -700, 300, -600, 300
+            pin: 40, io, "DATA3", -700, 400, -600, 400
+            pin: 41, io, "DATA4", -700, 500, -600, 500
+            pin: 42, io, "DATA5", -700, 600, -600, 600
+            pin: 43, io, "DATA6", -700, 700, -600, 700
+            pin: 44, io, "DATA7", -700, 800, -600, 800
+            pin: 47, output, "~{INT}", -700, -900, -600, -900
+            pin: 48, input, "~{RST}", -700, -1000, -600, -1000
+            pin: 49, "EP", 0, 1200, 0, 1100
+            label: params.refdes, 600, 1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm"
+            description: "10/100Mb Ethernet controller with TCP/IP stack, QFN-48"
+            datasheet: "https://docs.wiznet.io/img/products/w5100s/w5100s-ds-v128e.pdf"
+            value: "W5100S-Q"
+            refdesPrefix: "U"
+
+# 10/100Mb SPI Ethernet controller with TCP/IP stack, LQFP-48
+def W5500():
+    return create component:
+        pins: 33
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1100, 1000, 2200
+            pin: 1, output, "TXN", 600, -1000, 500, -1000
+            pin: 2, output, "TXP", 600, -900, 500, -900
+            pin: 3, power, "AGND", 100, 1200, 100, 1100
+            pin: 4, power, "AVDD", 100, -1200, 100, -1100
+            pin: 5, input, "RXN", 600, -700, 500, -700
+            pin: 6, input, "RXP", 600, -600, 500, -600
+            pin: 10, "EXRES1", 600, 700, 500, 700
+            pin: 18, "VBG", 600, 800, 500, 800
+            pin: 20, "TOCAP", 600, 900, 500, 900
+            pin: 22, output, "1V2O", 600, 1000, 500, 1000
+            pin: 23, input, "RSVD", -600, 1000, -500, 1000
+            pin: 24, output, "SPDLED", 600, 200, 500, 200
+            pin: 25, output, "LINKLED", 600, 300, 500, 300
+            pin: 26, output, "DUPLED", 600, 400, 500, 400
+            pin: 27, output, "ACTLED", 600, 500, 500, 500
+            pin: 28, power, "VDD", -100, -1200, -100, -1100
+            pin: 29, power, "GND", -100, 1200, -100, 1100
+            pin: 30, input, "XI/CLKIN", -600, 100, -500, 100
+            pin: 31, output, "XO", -600, 200, -500, 200
+            pin: 32, input, "~{SCS}", -600, -1000, -500, -1000
+            pin: 33, input, "SCLK", -600, -900, -500, -900
+            pin: 34, output, "MISO", -600, -800, -500, -800
+            pin: 35, input, "MOSI", -600, -700, -500, -700
+            pin: 36, input, "~{INT}", -600, -600, -500, -600
+            pin: 37, input, "~{RST}", -600, -500, -500, -500
+            pin: 38, input, "RSVD", -600, 400, -500, 400
+            pin: 39, input, "RSVD", -600, 500, -500, 500
+            pin: 40, input, "RSVD", -600, 600, -500, 600
+            pin: 41, input, "RSVD", -600, 700, -500, 700
+            pin: 42, input, "RSVD", -600, 800, -500, 800
+            pin: 43, input, "PMODE2", -600, -100, -500, -100
+            pin: 44, input, "PMODE1", -600, -200, -500, -200
+            pin: 45, input, "PMODE0", -600, -300, -500, -300
+            label: params.refdes, -450, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+            description: "10/100Mb SPI Ethernet controller with TCP/IP stack, LQFP-48"
+            datasheet: "http://wizwiki.net/wiki/lib/exe/fetch.php/products:w5500:w5500_ds_v109e.pdf"
+            value: "W5500"
+            refdesPrefix: "U"
+
+# 10/100/1000Mbps Ethernet transceiver with GMII/Serdes/PCIe interface, QFN-64
+def WGI210AT():
+    return create component:
+        pins: 62
+        display: create graphic (params):
+            rect: -1200, -1700, 2400, 3400
+            pin: 1, input, "LAN_PWR_GOOD", -1300, -1400, -1200, -1400
+            pin: 2, input, "NC_SI_CLK_IN", -1300, 700, -1200, 700
+            pin: 3, output, "NC_SI_CRS_DV", -1300, 800, -1200, 800
+            pin: 4, output, "JTAG_TDO", 1300, -400, 1200, -400
+            pin: 5, output, "NC_SI_RXD1", -1300, 1000, -1200, 1000
+            pin: 6, output, "NC_SI_RXD0", -1300, 900, -1200, 900
+            pin: 7, input, "NC_SI_TX_EN", -1300, 1100, -1200, 1100
+            pin: 8, input, "NC_SI_TXD1", -1300, 1500, -1200, 1500
+            pin: 9, input, "NC_SI_TXD0", -1300, 1200, -1200, 1200
+            pin: 10, power, "VDD3p3", -500, -1800, -500, -1700
+            pin: 11, power, "VDD0p9", -200, -1800, -200, -1700
+            pin: 12, output, "NVM_SI", -1300, 200, -1200, 200
+            pin: 13, output, "NVM_SK", -1300, 400, -1200, 400
+            pin: 14, input, "NVM_SO", -1300, 300, -1200, 300
+            pin: 15, output, "~{NVM_CS}", -1300, 500, -1200, 500
+            pin: 16, io, "~{PE_WAKE}", -1300, -100, -1200, -100
+            pin: 17, input, "~{PE_RST}", -1300, 0, -1200, 0
+            pin: 18, input, "JTAG_TMS", 1300, -500, 1200, -500
+            pin: 19, input, "JTAG_CLK", 1300, -600, 1200, -600
+            pin: 20, output, "PE_Tn", -1300, -400, -1200, -400
+            pin: 21, output, "PE_Tp", -1300, -500, -1200, -500
+            pin: 22, power, "NC/Vext", 600, -1800, 600, -1700
+            pin: 23, input, "PE_Rn", -1300, -200, -1200, -200
+            pin: 24, input, "PE_Rp", -1300, -300, -1200, -300
+            pin: 25, input, "PECLKn", -1300, -600, -1200, -600
+            pin: 26, input, "PECLKp", -1300, -700, -1200, -700
+            pin: 28, input, "~{DEV_OFF}", -1300, -1600, -1200, -1600
+            pin: 29, input, "JTAG_TDI", 1300, -700, 1200, -700
+            pin: 30, output, "LED1", 1300, -100, 1200, -100
+            pin: 31, output, "LED0", 1300, -200, 1200, -200
+            pin: 32, power, "VDD0p9", -100, -1800, -100, -1700
+            pin: 33, output, "LED2", 1300, 0, 1200, 0
+            pin: 34, io, "SMB_CLK", 1300, -1000, 1200, -1000
+            pin: 35, output, "~{SMB_ALRT}", 1300, -900, 1200, -900
+            pin: 36, io, "SMB_DATA", 1300, -1100, 1200, -1100
+            pin: 37, "CBOT", 1300, -1600, 1200, -1600
+            pin: 38, power, "VDD0p9_OUT", 800, -1800, 800, -1700
+            pin: 39, power, "VDD1p5_OUT", 900, -1800, 900, -1700
+            pin: 40, "CTOP", 1300, -1500, 1200, -1500
+            pin: 42, power, "VDD0p9", 0, -1800, 0, -1700
+            pin: 43, input, "NC_SI_ARB_IN", -1300, 1300, -1200, 1300
+            pin: 44, output, "NC_SI_ARB_OUT", -1300, 1400, -1200, 1400
+            pin: 45, output, "XTAL2", 1300, 1200, 1200, 1200
+            pin: 46, input, "XTAL1", 1300, 1100, 1200, 1100
+            pin: 47, power, "VDD1p5", 300, -1800, 300, -1700
+            pin: 48, "RSET", 1300, 1400, 1200, 1400
+            pin: 49, io, "MDI_MINUS[3]/SER_N", 1300, 900, 1200, 900
+            pin: 50, io, "MDI_PLUS[3]/SER_P", 1300, 800, 1200, 800
+            pin: 51, power, "VDD3p3", -400, -1800, -400, -1700
+            pin: 52, io, "MDI_MINUS[2]/SET_N", 1300, 700, 1200, 700
+            pin: 53, io, "MDI_PLUS[2]", 1300, 600, 1200, 600
+            pin: 54, io, "MDI_MINUS[1]/SRDS_SIG_DET", 1300, 500, 1200, 500
+            pin: 55, io, "MDI_PLUS[1]/SFP_I2C_CLK", 1300, 400, 1200, 400
+            pin: 56, power, "VDD1p5", 400, -1800, 400, -1700
+            pin: 57, io, "MDI_MINUS[0]/SFP_I2C_DATA", 1300, 300, 1200, 300
+            pin: 58, io, "MDI_PLUS[0]/NC", 1300, 200, 1200, 200
+            pin: 59, power, "VDD0p9", 100, -1800, 100, -1700
+            pin: 60, io, "SDP3", -1300, -900, -1200, -900
+            pin: 61, io, "SDP1", -1300, -1100, -1200, -1100
+            pin: 62, io, "SDP2", -1300, -1000, -1200, -1000
+            pin: 63, io, "SDP0", -1300, -1200, -1200, -1200
+            pin: 65, power, "GND", 0, 1800, 0, 1700
+            label: params.refdes, -1200, -1750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP3.4x3.4mm"
+            description: "10/100/1000Mbps Ethernet transceiver with GMII/Serdes/PCIe interface, QFN-64"
+            datasheet: "http://www.intel.com/content/www/us/en/ethernet-controllers/i210-ethernet-controller-datasheet.html"
+            value: "WGI210AT"
+            refdesPrefix: "U"
+
+# MII/RMII Single 10/100Mbps Ethernet Physical Layer Transceiver, LQFP-48
+def DP83848I():
+    comp = DP83848C()
+    comp.footprint = "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/dp83848c.pdf"
+    return comp
+
+# 10BASE-T/100BASE-TX PHY with RMII Support, 50 MHz input clock, QFN-24
+def KSZ8081RND():
+    comp = KSZ8081RNA()
+    comp.footprint = "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/00002199A.pdf"
+    return comp
+
+# 3-port managed Ethernet switch with dual PHY and RMII interface, QFN-56, industrial version
+def LAN9303i():
+    comp = LAN9303()
+    comp.footprint = "Package_DFN_QFN:QFN-56-1EP_8x8mm_P0.5mm_EP5.9x5.9mm_ThermalVias"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/9303.pdf"
+    return comp
+
+# Two USB 2.0 hub with an integrated 10/100 Ethernet controller (-40° to 85°C), QFN-48
+def LAN9512i():
+    comp = LAN9512()
+    comp.footprint = "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP7.3x7.3mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/00002304A.pdf"
+    return comp
+
+# Three USB 2.0 hub with an integrated 10/100 Ethernet controller (-40° to 85°C), QFN-48
+def LAN9513i():
+    comp = LAN9513()
+    comp.footprint = "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP7.3x7.3mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/00002305A.pdf"
+    return comp
+
+# Four USB 2.0 hub with an integrated 10/100 Ethernet controller (-40° to 85°C), QFN-48
+def LAN9514i():
+    comp = LAN9514()
+    comp.footprint = "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP7.3x7.3mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/00002306A.pdf"
+    return comp
+
+# 10/100Mb Ethernet controller with TCP/IP stack, IPv4/IPv6, LQFP-48
+def W6100NegativeL():
+    comp = W5100SNegativeL()
+    comp.footprint = "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+    comp.datasheet = "https://docs.wiznet.io/img/products/w6100/w6100_ds_v105e.pdf"
+    return comp
+
+# 10/100Mb Ethernet controller with TCP/IP stack, IPv4/IPv6, QFN-48
+def W6100NegativeQ():
+    comp = W5100SNegativeQ()
+    comp.footprint = "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm"
+    comp.datasheet = "https://docs.wiznet.io/img/products/w6100/w6100_ds_v105e.pdf"
+    return comp

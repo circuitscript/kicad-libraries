@@ -1,0 +1,296 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Haptic driver for solenoids and voice coils, up to 3A output, TSSOP-16
+def DRV2510NegativeQ1():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, power, "GND", 0, 600, 0, 500
+            pin: 2, input, "EN", -500, -300, -400, -300
+            pin: 3, "REG", 500, 300, 400, 300
+            pin: 4, io, "SDA", -500, 0, -400, 0
+            pin: 5, input, "SCL", -500, 100, -400, 100
+            pin: 6, input, "IN+", -500, 300, -400, 300
+            pin: 7, input, "IN-", -500, 400, -400, 400
+            pin: 8, input, "STDBY", -500, -200, -400, -200
+            pin: 10, "BSTN", 500, 100, 400, 100
+            pin: 11, power, "OUT-", 500, -100, 400, -100
+            pin: 12, power, "OUT+", 500, -200, 400, -200
+            pin: 13, "BSTP", 500, -400, 400, -400
+            pin: 14, output, "INTZ", -500, -400, -400, -400
+            pin: 15, power, "VDD", 0, -600, 0, -500
+            label: params.refdes, 50, 550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias"
+            description: "Haptic driver for solenoids and voice coils, up to 3A output, TSSOP-16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/drv2510-q1.pdf"
+            value: "DRV2510-Q1"
+            refdesPrefix: "U"
+
+# Haptic driver for LRAs and ERMs with effect library, 2-5.2V, TSSOP-10 (Texas DGS0010A / VSSOP)
+def DRV2605LDGS():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, "REG", 500, 200, 400, 200
+            pin: 2, input, "SCL", -500, -100, -400, -100
+            pin: 3, io, "SDA", -500, -200, -400, -200
+            pin: 4, input, "IN/TRIG", -500, 100, -400, 100
+            pin: 5, input, "EN", -500, 200, -400, 200
+            pin: 6, power, "VDD/NC", -100, -400, -100, -300
+            pin: 7, output, "OUT+", 500, -200, 400, -200
+            pin: 8, power, "GND", 0, 400, 0, 300
+            pin: 9, output, "OUT-", 500, -100, 400, -100
+            pin: 10, power, "VDD", 0, -400, 0, -300
+            label: params.refdes, -400, -325, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+            description: "Haptic driver for LRAs and ERMs with effect library, 2-5.2V, TSSOP-10 (Texas DGS0010A / VSSOP)"
+            datasheet: "http://www.ti.com/lit/ds/symlink/drv2605l.pdf"
+            value: "DRV2605LDGS"
+            refdesPrefix: "U"
+
+# 8-Channel Serial Interface Low-Side Driver
+def DRV8860():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1100
+            pin: 1, power, "VM", 0, -700, 0, -600
+            pin: 2, input, "DIN", -500, 0, -400, 0
+            pin: 3, input, "SCLK", -500, -100, -400, -100
+            pin: 4, input, "Latch", -500, -200, -400, -200
+            pin: 5, power, "GND", 0, 600, 0, 500
+            pin: 6, output, "DOUT", -500, 100, -400, 100
+            pin: 7, output, "FAULT", -500, 300, -400, 300
+            pin: 8, input, "ENABLE", -500, -400, -400, -400
+            pin: 9, output, "OUT8", 500, 300, 400, 300
+            pin: 10, output, "OUT7", 500, 200, 400, 200
+            pin: 11, output, "OUT6", 500, 100, 400, 100
+            pin: 12, output, "OUT5", 500, 0, 400, 0
+            pin: 13, output, "OUT4", 500, -100, 400, -100
+            pin: 14, output, "OUT3", 500, -200, 400, -200
+            pin: 15, output, "OUT2", 500, -300, 400, -300
+            pin: 16, output, "OUT1", 500, -400, 400, -400
+            label: params.refdes, 400, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "8-Channel Serial Interface Low-Side Driver"
+            datasheet: "http://www.ti.com/lit/ds/symlink/drv8860.pdf"
+            value: "DRV8860"
+            refdesPrefix: "U"
+
+# 8-Channel Serial Interface Low-Side Driver
+def DRV8860_PWPR():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1100
+            pin: 1, power, "VM", 0, -700, 0, -600
+            pin: 2, input, "DIN", -500, 0, -400, 0
+            pin: 3, input, "SCLK", -500, -100, -400, -100
+            pin: 4, input, "Latch", -500, -200, -400, -200
+            pin: 5, power, "GND", 0, 600, 0, 500
+            pin: 6, output, "DOUT", -500, 100, -400, 100
+            pin: 7, output, "FAULT", -500, 300, -400, 300
+            pin: 8, input, "ENABLE", -500, -400, -400, -400
+            pin: 9, output, "OUT8", 500, 300, 400, 300
+            pin: 10, output, "OUT7", 500, 200, 400, 200
+            pin: 11, output, "OUT6", 500, 100, 400, 100
+            pin: 12, output, "OUT5", 500, 0, 400, 0
+            pin: 13, output, "OUT4", 500, -100, 400, -100
+            pin: 14, output, "OUT3", 500, -200, 400, -200
+            pin: 15, output, "OUT2", 500, -300, 400, -300
+            pin: 16, output, "OUT1", 500, -400, 400, -400
+            pin: 17, power, "PAD", 100, 600, 100, 500
+            label: params.refdes, 400, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16-1EP_4.4x5mm_P0.65mm"
+            description: "8-Channel Serial Interface Low-Side Driver"
+            datasheet: "http://www.ti.com/lit/ds/symlink/drv8860.pdf"
+            value: "DRV8860_PWPR"
+            refdesPrefix: "U"
+
+# Power Driver for Peltier TEC Modules, ±3A, HTSSOP-28
+def MAX1968xUI():
+    return create component:
+        pins: 19
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -600, 600, 1200
+            pin: 1, power, "VDD", 0, -700, 0, -600
+            pin: 2, power, "GND", 0, 700, 0, 600
+            pin: 3, input, "CTLI", -400, -400, -300, -400
+            pin: 4, output, "REF", -400, -100, -300, -100
+            pin: 5, power, "PGND", 100, 700, 100, 600
+            pin: 6, power, "LX2", 400, 300, 300, 300
+            pin: 9, power, "PVDD2", 200, -700, 200, -600
+            pin: 12, input, "FREQ", -400, -300, -300, -300
+            pin: 13, output, "ITEC", -400, 500, -300, 500
+            pin: 14, input, "OS2", 400, 200, 300, 200
+            pin: 15, input, "OS1", 400, -100, 300, -100
+            pin: 16, input, "CS", 400, 0, 300, 0
+            pin: 17, input, "~{SHDN}", -400, -500, -300, -500
+            pin: 18, power, "PVDD1", 100, -700, 100, -600
+            pin: 19, power, "LX1", 400, -200, 300, -200
+            pin: 25, "COMP", -400, 400, -300, 400
+            pin: 26, input, "MAXIN", -400, 0, -300, 0
+            pin: 27, input, "MAXIP", -400, 100, -300, 100
+            pin: 28, input, "MAXV", -400, 200, -300, 200
+            label: params.refdes, -300, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm"
+            description: "Power Driver for Peltier TEC Modules, ±3A, HTSSOP-28"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX1968-MAX1969.pdf"
+            value: "MAX1968xUI"
+            refdesPrefix: "U"
+
+# 8-Channel Serial Interface Low-Side Driver, TSSOP-20
+def MAX4820xUP():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, power, "VCC", 0, -600, 0, -500
+            pin: 2, input, "~{SET}", -500, -200, -400, -200
+            pin: 3, input, "~{RESET}", -500, -300, -400, -300
+            pin: 4, input, "~{CS}", -500, 200, -400, 200
+            pin: 5, input, "DIN", -500, 300, -400, 300
+            pin: 6, input, "SCLK", -500, -100, -400, -100
+            pin: 7, output, "DOUT", -500, 0, -400, 0
+            pin: 9, power, "GND", 0, 600, 0, 500
+            pin: 10, output, "OUT8", 500, 400, 400, 400
+            pin: 11, output, "OUT7", 500, 300, 400, 300
+            pin: 13, output, "OUT6", 500, 200, 400, 200
+            pin: 14, output, "OUT5", 500, 100, 400, 100
+            pin: 15, "COM", 500, -400, 400, -400
+            pin: 16, output, "OUT4", 500, 0, 400, 0
+            pin: 17, output, "OUT3", 500, -100, 400, -100
+            pin: 19, output, "OUT2", 500, -200, 400, -200
+            pin: 20, output, "OUT1", 500, -300, 400, -300
+            label: params.refdes, 400, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:HTSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP2.85x4mm"
+            description: "8-Channel Serial Interface Low-Side Driver, TSSOP-20"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX4820-MAX4821.pdf"
+            value: "MAX4820xUP"
+            refdesPrefix: "U"
+
+# 8-Channel Parallel Interface Low-Side Driver, TSSOP-20
+def MAX4821xUP():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, power, "VCC", 0, -600, 0, -500
+            pin: 2, input, "~{SET}", -500, -200, -400, -200
+            pin: 3, input, "~{RESET}", -500, -300, -400, -300
+            pin: 4, input, "~{CS}", -500, 200, -400, 200
+            pin: 5, input, "LVL", -500, 300, -400, 300
+            pin: 6, input, "A0", -500, -100, -400, -100
+            pin: 7, input, "A1", -500, 0, -400, 0
+            pin: 8, input, "A2", -500, 100, -400, 100
+            pin: 9, power, "GND", 0, 600, 0, 500
+            pin: 10, output, "OUT8", 500, 400, 400, 400
+            pin: 11, output, "OUT7", 500, 300, 400, 300
+            pin: 13, output, "OUT6", 500, 200, 400, 200
+            pin: 14, output, "OUT5", 500, 100, 400, 100
+            pin: 15, "COM", 500, -400, 400, -400
+            pin: 16, output, "OUT4", 500, 0, 400, 0
+            pin: 17, output, "OUT3", 500, -100, 400, -100
+            pin: 19, output, "OUT2", 500, -200, 400, -200
+            pin: 20, output, "OUT1", 500, -300, 400, -300
+            label: params.refdes, 400, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:HTSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP2.85x4mm"
+            description: "8-Channel Parallel Interface Low-Side Driver, TSSOP-20"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX4820-MAX4821.pdf"
+            value: "MAX4821xUP"
+            refdesPrefix: "U"
+
+# 8-CHANNEL RELAY DRIVER WITH INTEGRATED 5-V LDO AND ZERO-VOLT DETECTION TSSOP-20
+def TPL9201_TSSOP():
+    return create component:
+        pins: 21
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -600, 600, 1800
+            pin: 1, output, "ZVS", 500, 900, 300, 900
+            pin: 2, output, "OUT1", 500, -400, 300, -400
+            pin: 3, output, "OUT2", 500, -300, 300, -300
+            pin: 4, output, "OUT3", 500, -200, 300, -200
+            pin: 5, output, "OUT4", 500, -100, 300, -100
+            pin: 6, output, "OUT5", 500, 0, 300, 0
+            pin: 7, output, "OUT6", 500, 100, 300, 100
+            pin: 8, output, "OUT7", 500, 200, 300, 200
+            pin: 9, output, "OUT8", 500, 300, 300, 300
+            pin: 10, power, "GND", -100, 1400, -100, 1200
+            pin: 11, power, "GND", 0, 1400, 0, 1200
+            pin: 12, input, "EN1", -500, -400, -300, -400
+            pin: 13, output, "Rdelay", 500, 800, 300, 800
+            pin: 14, io, "RST", 500, 600, 300, 600
+            pin: 15, input, "MOSI", -500, 300, -300, 300
+            pin: 16, input, "CS", -500, 100, -300, 100
+            pin: 17, input, "SCLK", -500, 200, -300, 200
+            pin: 18, power, "5Vout", 500, 500, 300, 500
+            pin: 19, power, "Vin", 0, -800, 0, -600
+            pin: 20, input, "SYN", -500, 900, -300, 900
+            pin: 21, power, "PAD", 100, 1400, 100, 1200
+            label: params.refdes, 400, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:HTSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP3.4x6.5mm_ThermalVias"
+            description: "8-CHANNEL RELAY DRIVER WITH INTEGRATED 5-V LDO AND ZERO-VOLT DETECTION TSSOP-20"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tpl9201.pdf"
+            value: "TPL9201_TSSOP"
+            refdesPrefix: "U"
+
+# Direct Drive Ultrasonic Sensor IC with Logarithmic Amplifier, WQFN-20
+def TUSS4470():
+    return create component:
+        pins: 21
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -700, 800, 1400
+            pin: 1, output, "OUT3", -500, -200, -400, -200
+            pin: 2, power, "DGND", -100, 800, -100, 700
+            pin: 3, input, "~{CS}", -500, 500, -400, 500
+            pin: 4, input, "SCLK", -500, 200, -400, 200
+            pin: 5, input, "SDI", -500, 300, -400, 300
+            pin: 6, io, "SDO", -500, 400, -400, 400
+            pin: 7, input, "IO1", -500, -500, -400, -500
+            pin: 8, input, "IO2", -500, -400, -400, -400
+            pin: 9, output, "VOUT", -500, 0, -400, 0
+            pin: 10, power, "VDD", -100, -800, -100, -700
+            pin: 11, input, "INN", 500, 300, 400, 300
+            pin: 12, input, "INP", 500, 200, 400, 200
+            pin: 13, power, "SGND", 100, 800, 100, 700
+            pin: 14, power, "GND", 0, 800, 0, 700
+            pin: 15, io, "OUTA", 500, -500, 400, -500
+            pin: 16, io, "OUTB", 500, -400, 400, -400
+            pin: 17, power, "VDRV", 100, -800, 100, -700
+            pin: 18, io, "FLT", 500, 500, 400, 500
+            pin: 19, output, "OUT4", -500, -100, -400, -100
+            pin: 20, power, "VPWR", 0, -800, 0, -700
+            pin: 21, "EPAD", -200, 800, -200, 700
+            label: params.refdes, 350, -900, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:TQFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias"
+            description: "Direct Drive Ultrasonic Sensor IC with Logarithmic Amplifier, WQFN-20"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tuss4470.pdf"
+            value: "TUSS4470"
+            refdesPrefix: "U"
+
+# Power Driver for Peltier TEC Modules, 6A, HTSSOP-28
+def MAX1969xUI():
+    comp = MAX1968xUI()
+    comp.footprint = "Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX1968-MAX1969.pdf"
+    return comp

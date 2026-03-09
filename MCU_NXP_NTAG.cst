@@ -1,0 +1,33 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Temperature logger, VQFN-24
+def NHS3100():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -500, 1200, 1000
+            pin: 1, io, "P0/WAKEUP", -700, -400, -600, -400
+            pin: 2, io, "P1/CLKOUT", -700, -300, -600, -300
+            pin: 3, io, "P2/SSEL", -700, -200, -600, -200
+            pin: 4, io, "P6/SCLK", -700, 300, -600, 300
+            pin: 5, io, "P8/MISO", 700, -100, 600, -100
+            pin: 6, io, "P9/MOSI", 700, 0, 600, 0
+            pin: 7, power, "VDDBAT", 0, -600, 0, -500
+            pin: 8, power, "VSS", 0, 600, 0, 500
+            pin: 9, input, "~{RESET}", 700, 400, 600, 400
+            pin: 11, io, "P4/SCL", -700, 100, -600, 100
+            pin: 12, io, "P5/SDA", -700, 200, -600, 200
+            pin: 13, io, "P7/CT16B_M1", -700, 400, -600, 400
+            pin: 14, io, "P3/CT16B_M0", -700, -100, -600, -100
+            pin: 15, io, "P10/SWCLK", 700, 100, 600, 100
+            pin: 16, io, "P11/SWDIO", 700, 200, 600, 200
+            pin: 19, "LB", 700, -300, 600, -300
+            pin: 20, "LA", 700, -400, 600, -400
+            label: params.refdes, -550, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+            description: "Temperature logger, VQFN-24"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/NHS3100.pdf"
+            value: "NHS3100"
+            refdesPrefix: "U"

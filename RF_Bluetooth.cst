@@ -1,0 +1,609 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Bluetooth module
+def BL652():
+    return create component:
+        pins: 39
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -900, -1000, 1800, 1900
+            pin: 1, power, "GND", -100, 1000, -100, 900
+            pin: 2, io, "SIO_24", 1000, 200, 900, 200
+            pin: 3, io, "SIO_23", 1000, 300, 900, 300
+            pin: 4, io, "SIO_22", 1000, 400, 900, 400
+            pin: 5, io, "SWDIO", 1000, -800, 900, -800
+            pin: 6, io, "SWDCLK", 1000, -900, 900, -900
+            pin: 7, io, "SIO_21", 1000, 500, 900, 500
+            pin: 8, io, "SIO_20", 1000, 600, 900, 600
+            pin: 9, io, "SIO_18", 1000, 800, 900, 800
+            pin: 10, io, "SIO_16", -1000, 700, -900, 700
+            pin: 11, io, "SIO_14", -1000, 500, -900, 500
+            pin: 12, io, "SIO_12", -1000, 300, -900, 300
+            pin: 13, io, "SIO_11", -1000, 200, -900, 200
+            pin: 14, io, "SIO_10/NFC2", -1000, 100, -900, 100
+            pin: 15, io, "SIO_09/NFC1", -1000, 0, -900, 0
+            pin: 16, power, "GND", 0, 1000, 0, 900
+            pin: 17, io, "SIO_08", -1000, -100, -900, -100
+            pin: 18, io, "SIO_07", -1000, -200, -900, -200
+            pin: 19, io, "SIO_06", -1000, -300, -900, -300
+            pin: 20, io, "SIO_05/AIN3", -1000, -400, -900, -400
+            pin: 21, io, "SIO_04/AIN2", -1000, -500, -900, -500
+            pin: 22, io, "SIO_03/AIN1", -1000, -600, -900, -600
+            pin: 23, io, "SIO_02/AIN0", -1000, -700, -900, -700
+            pin: 24, io, "SIO_01", -1000, -800, -900, -800
+            pin: 25, io, "SIO_00", -1000, -900, -900, -900
+            pin: 26, power, "VDD", 0, -1100, 0, -1000
+            pin: 27, power, "GND", 100, 1000, 100, 900
+            pin: 28, io, "SIO_13", -1000, 400, -900, 400
+            pin: 29, io, "SIO_15", -1000, 600, -900, 600
+            pin: 30, io, "SIO_17", -1000, 800, -900, 800
+            pin: 31, io, "SIO_19", 1000, 700, 900, 700
+            pin: 32, io, "SIO_31/AIN7", 1000, -500, 900, -500
+            pin: 33, io, "SIO_30/AIN6", 1000, -400, 900, -400
+            pin: 34, io, "SIO_29/AIN5", 1000, -300, 900, -300
+            pin: 35, io, "SIO_28/AIN4", 1000, -200, 900, -200
+            pin: 36, io, "SIO_27", 1000, -100, 900, -100
+            pin: 37, io, "SIO_26", 1000, 0, 900, 0
+            pin: 38, io, "SIO_25", 1000, 100, 900, 100
+            pin: 39, power, "GND", 200, 1000, 200, 900
+            label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Laird_BL652"
+            description: "Bluetooth module"
+            datasheet: "http://cdn.lairdtech.com/home/brandworld/files/Datasheet%20-%20BL652.pdf"
+            value: "BL652"
+            refdesPrefix: "U"
+
+# Bluetooth Dual-Mode, UART, Class 2
+def BM78SPPS5MC2():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1100, 1000, 2200
+            lineWidth: 20
+            path: "M", 0, -150, "L", 50, -100, "L", 0, -50, "L", 50, 0, "L", 0, 50, "L", 0, -150
+            line: 0, -50, -50, -100
+            line: 0, -50, -50, 0
+            lineWidth: 10
+            arc: -100.005, -50, 223.611, 333.435, 26.565
+            arc: 0, -100, 111.804, 206.565, 333.435
+            arc: 0, -0, 111.804, 26.565, 153.435
+            arc: 100.005, -50, 223.611, 153.435, 206.565
+            pin: 1, power, "GND", 0, 1200, 0, 1100
+            pin: 4, power, "BAT_IN", 0, -1200, 0, -1100
+            pin: 5, input, "SW_BTN", -600, -1000, -500, -1000
+            pin: 6, power, "LDO33_O", 600, -500, 500, -500
+            pin: 7, power, "VDD_IO", 100, -1200, 100, -1100
+            pin: 8, power, "LDO18_O", 600, -600, 500, -600
+            pin: 9, input, "WAKE_UP", -600, -800, -500, -800
+            pin: 10, "PMULDO_O", 600, -300, 500, -300
+            pin: 11, output, "P0_4", 600, 200, 500, 200
+            pin: 12, output, "P1_5", 600, 700, 500, 700
+            pin: 13, output, "SCL/P1_2", 600, 500, 500, 500
+            pin: 14, io, "SDA/P1_3", 600, 600, 500, 600
+            pin: 15, io, "P1_7", 600, 800, 500, 800
+            pin: 16, io, "P0_5", 600, 300, 500, 300
+            pin: 17, io, "P0_0", 600, 100, 500, 100
+            pin: 18, input, "P2_0", -600, 100, -500, 100
+            pin: 19, input, "P2_4", -600, 200, -500, 200
+            pin: 20, input, "EAN", -600, -600, -500, -600
+            pin: 21, input, "~{RST}", -600, -400, -500, -400
+            pin: 22, input, "HCI_RXD", -600, -200, -500, -200
+            pin: 23, output, "HCI_TXD", -600, -100, -500, -100
+            pin: 24, io, "P3_1", -600, 400, -500, 400
+            pin: 25, io, "P3_2", -600, 500, -500, 500
+            pin: 26, io, "P3_3", -600, 600, -500, 600
+            pin: 27, io, "P3_4", -600, 700, -500, 700
+            pin: 28, io, "P3_6", -600, 800, -500, 800
+            pin: 29, io, "P3_7", -600, 900, -500, 900
+            pin: 30, output, "LED1", 600, -100, 500, -100
+            label: params.refdes, -500, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:BM78SPPS5XC2"
+            description: "Bluetooth Dual-Mode, UART, Class 2"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/60001380C.pdf"
+            value: "BM78SPPS5MC2"
+            refdesPrefix: "U"
+
+# Bluetooth SPP Module, UART, Class 2
+def BTM112():
+    return create component:
+        pins: 34
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1000, 1200, 2000
+            lineWidth: 20
+            path: "M", 0, -700, "L", 50, -650, "L", 0, -600, "L", 50, -550, "L", 0, -500, "L", 0, -700
+            line: 0, -600, -50, -650
+            line: 0, -600, -50, -550
+            lineWidth: 10
+            arc: -100.005, -600, 223.611, 333.435, 26.565
+            arc: 0, -650, 111.804, 206.565, 333.435
+            arc: 0, -550, 111.804, 26.565, 153.435
+            arc: 100.005, -600, 223.611, 153.435, 206.565
+            pin: 1, io, "PIO8", 800, 600, 600, 600
+            pin: 2, io, "PIO9", 800, 700, 600, 700
+            pin: 3, io, "PIO10", 800, 800, 600, 800
+            pin: 4, "AIO0", 800, -500, 600, -500
+            pin: 5, "AIO1", 800, -400, 600, -400
+            pin: 6, input, "RESET", -800, -900, -600, -900
+            pin: 7, output, "SPI_MISO", -800, -200, -600, -200
+            pin: 8, input, "~{SPI_CSB}", -800, 100, -600, 100
+            pin: 9, input, "SPI_CLK", -800, 0, -600, 0
+            pin: 10, input, "SPI_MOSI", -800, -100, -600, -100
+            pin: 11, input, "~{UART_CTS}", -800, 600, -600, 600
+            pin: 12, output, "UART_TX", -800, 400, -600, 400
+            pin: 13, output, "~{UART_RTS}", -800, 500, -600, 500
+            pin: 14, input, "UART_RX", -800, 300, -600, 300
+            pin: 15, io, "PIO11", 800, 900, 600, 900
+            pin: 16, power, "VCC", 0, -1200, 0, -1000
+            pin: 17, power, "GND", 0, 1200, 0, 1000
+            pin: 18, output, "PCM_OUT", -800, -600, -600, -600
+            pin: 19, io, "PCM_SYNC", -800, -400, -600, -400
+            pin: 20, input, "PCM_IN", -800, -700, -600, -700
+            pin: 21, io, "PCM_CLK", -800, -500, -600, -500
+            pin: 22, io, "USB_D+", -800, 800, -600, 800
+            pin: 23, io, "USB_D-", -800, 900, -600, 900
+            pin: 24, io, "~{LINK}/PIO7", 800, 500, 600, 500
+            pin: 25, io, "CONN/PIO6", 800, 400, 600, 400
+            pin: 26, io, "PIO5", 800, 300, 600, 300
+            pin: 27, io, "BTN/PIO4", 800, 200, 600, 200
+            pin: 28, io, "PIO3", 800, 100, 600, 100
+            pin: 29, io, "PIO2", 800, 0, 600, 0
+            pin: 30, io, "PIO1", 800, -100, 600, -100
+            pin: 31, io, "PIO0", 800, -200, 600, -200
+            pin: 32, power, "GND", 800, -900, 600, -900
+            pin: 33, "RF", 800, -800, 600, -800
+            pin: 34, power, "GND", 800, -700, 600, -700
+            label: params.refdes, -600, -1150, anchor="middle", vanchor="middle"
+        params:
+            description: "Bluetooth SPP Module, UART, Class 2"
+            datasheet: "https://www.sparkfun.com/datasheets/Wireless/Bluetooth/BTM112_wATcommands.pdf"
+            value: "BTM112"
+            refdesPrefix: "U"
+
+# Bluetooth SPP Module, UART, Class 1
+def BTM222():
+    return create component:
+        pins: 38
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1000, 1600, 2000
+            rect: -800, -1000, 1600, 2000
+            rect: -800, -1000, 1600, 2000
+            lineWidth: 20
+            path: "M", 0, -700, "L", 50, -650, "L", 0, -600, "L", 50, -550, "L", 0, -500, "L", 0, -700
+            path: "M", 0, -700, "L", 50, -650, "L", 0, -600, "L", 50, -550, "L", 0, -500, "L", 0, -700
+            line: 0, -600, -50, -650
+            line: 0, -600, -50, -650
+            line: 0, -600, -50, -550
+            line: 0, -600, -50, -550
+            lineWidth: 10
+            arc: -100.005, -600, 223.611, 333.435, 26.565
+            arc: -100.005, -600, 223.611, 333.435, 26.565
+            arc: 0, -650, 111.804, 206.565, 333.435
+            arc: 0, -650, 111.804, 206.565, 333.435
+            arc: 0, -650, 111.804, 206.565, 333.435
+            arc: 0, -550, 111.804, 26.565, 153.435
+            arc: 0, -550, 111.804, 26.565, 153.435
+            arc: 0, -550, 111.804, 26.565, 153.435
+            arc: 100.005, -600, 223.611, 153.435, 206.565
+            arc: 100.005, -600, 223.611, 153.435, 206.565
+            arc: 100.005, -600, 223.611, 153.435, 206.565
+            pin: 1, power, "GND", -200, 1200, -200, 1000
+            pin: 2, power, "PVCC", 200, -1200, 200, -1000
+            pin: 3, io, "AIO0/SLEEPCLK", 1000, -400, 800, -400
+            pin: 4, io, "AIO1", 1000, -300, 800, -300
+            pin: 5, io, "PIO0/RXEN", 1000, -200, 800, -200
+            pin: 6, io, "PIO1/TXEN", 1000, -100, 800, -100
+            pin: 7, io, "PIO2/USB_PU/CLK_REQ_OUT", 1000, 0, 800, 0
+            pin: 8, io, "PIO3/USB_WKUP/CLK_REQ_IN", 1000, 100, 800, 100
+            pin: 9, io, "PIO4/USB_ON/BT_PRIOR", 1000, 200, 800, 200
+            pin: 10, power, "GND", -100, 1200, -100, 1000
+            pin: 11, io, "PIO5/USB_DETACH/BT_ACT", 1000, 300, 800, 300
+            pin: 12, io, "PIO6/CLK_REQ/WAN_ACT", 1000, 400, 800, 400
+            pin: 13, io, "PIO7", 1000, 500, 800, 500
+            pin: 14, io, "PIO8", 1000, 600, 800, 600
+            pin: 15, io, "PIO9", 1000, 700, 800, 700
+            pin: 16, input, "~{RESET}", -1000, -900, -800, -900
+            pin: 17, power, "VCC", -200, -1200, -200, -1000
+            pin: 18, power, "GND", 0, 1200, 0, 1000
+            pin: 19, power, "GND", 100, 1200, 100, 1000
+            pin: 20, io, "USB_D+", -1000, 800, -800, 800
+            pin: 21, io, "USB_D-", -1000, 900, -800, 900
+            pin: 22, io, "PCM_SYNC", -1000, -400, -800, -400
+            pin: 23, input, "PCM_IN", -1000, -700, -800, -700
+            pin: 24, output, "PCM_OUT", -1000, -600, -800, -600
+            pin: 25, io, "PCM_CLK", -1000, -500, -800, -500
+            pin: 26, input, "UART_RX", -1000, 300, -800, 300
+            pin: 27, output, "UART_TX", -1000, 400, -800, 400
+            pin: 28, output, "UART_RTS", -1000, 500, -800, 500
+            pin: 29, power, "GND", 200, 1200, 200, 1000
+            pin: 30, input, "UART_CTS", -1000, 600, -800, 600
+            pin: 31, input, "SPI_MOSI", -1000, -100, -800, -100
+            pin: 32, input, "~{SPI_CSB}", -1000, 100, -800, 100
+            pin: 33, input, "SPI_CLK", -1000, 0, -800, 0
+            pin: 34, output, "SPI_MISO", -1000, -200, -800, -200
+            pin: 35, io, "PIO11", 1000, 900, 800, 900
+            pin: 36, io, "PIO10", 1000, 800, 800, 800
+            pin: 37, "RF", 1000, -900, 800, -900
+            pin: 38, power, "GND", 1000, -800, 800, -800
+            label: params.refdes, -800, -1150, anchor="middle", vanchor="middle"
+        params:
+            description: "Bluetooth SPP Module, UART, Class 1"
+            datasheet: "https://www.tme.eu/de/Document/b90358c53cd65c9b10d2914f55812666/btm222_datasheet.pdf"
+            value: "BTM222"
+            refdesPrefix: "U"
+
+# Bluetooth Low Energy module based on nRF8001 chipset
+def MODNegativenRF8001():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -450, 700, 900
+            pin: 1, power, "3V3", 0, -600, 0, -450
+            pin: 2, power, "GND", 0, 600, 0, 450
+            pin: 3, input, "RST", -500, -200, -350, -200
+            pin: 4, input, "RXD", -500, 100, -350, 100
+            pin: 5, output, "TXD", -500, 200, -350, 200
+            pin: 6, input, "SCK", 500, 300, 350, 300
+            pin: 7, input, "REQN", 500, 200, 350, 200
+            pin: 8, input, "MOSI", 500, 100, 350, 100
+            pin: 9, output, "MISO", 500, 0, 350, 0
+            pin: 10, output, "RDYN", 500, -200, 350, -200
+            pin: 11, output, "ACTIVE", 500, -300, 350, -300
+            label: params.refdes, -300, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:MOD-nRF8001"
+            description: "Bluetooth Low Energy module based on nRF8001 chipset"
+            datasheet: "https://www.olimex.com/Products/Modules/RF/MOD-nRF8001/"
+            value: "MOD-nRF8001"
+            refdesPrefix: "U"
+
+# Microchip BM23 Bluetooth 5.0 Audio Stereo Module, dual-mode, Audio Profiles, 32x15mm
+def Microchip_BM83():
+    return create component:
+        pins: 48
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1500, 1400, 3000
+            lineWidth: 20
+            path: "M", 0.004, -800, "L", 50.004, -750, "L", 0.004, -700, "L", 50.004, -650, "L", 0.004, -600, "L", 0.004, -800
+            line: 0.004, -700, -49.996, -750
+            line: 0.004, -700, -49.996, -650
+            lineWidth: 10
+            arc: -100.001, -700, 223.611, 333.435, 26.565
+            arc: 0.004, -750, 111.804, 206.565, 333.435
+            arc: 0.004, -650, 111.804, 26.565, 153.435
+            arc: 100.009, -700, 223.611, 153.435, 206.565
+            pin: 1, input, "DR1", -900, -1200, -700, -1200
+            pin: 2, io, "RFS1", -900, -1100, -700, -1100
+            pin: 3, io, "SCLK1", -900, -1000, -700, -1000
+            pin: 4, output, "DT1", -900, -900, -700, -900
+            pin: 5, output, "MCLK1", -900, -800, -700, -800
+            pin: 6, output, "AOHPR", 900, -1400, 700, -1400
+            pin: 7, output, "AOHPM", 900, -1300, 700, -1300
+            pin: 8, output, "AOHPL", 900, -1200, 700, -1200
+            pin: 9, input, "MICN2", -900, -100, -700, -100
+            pin: 10, input, "MICP2", -900, -200, -700, -200
+            pin: 11, input, "AIR", -900, 500, -700, 500
+            pin: 12, input, "AIL", -900, 600, -700, 600
+            pin: 13, input, "MICN1", -900, -500, -700, -500
+            pin: 14, input, "MICP1", -900, -600, -700, -600
+            pin: 15, "MICBIAS", -900, -400, -700, -400
+            pin: 16, power, "GND", 0, 1700, 0, 1500
+            pin: 17, output, "DMIC_CLK", -900, 100, -700, 100
+            pin: 18, output, "DMIC1_R", -900, 200, -700, 200
+            pin: 19, output, "DMIC1_L", -900, 300, -700, 300
+            pin: 20, io, "P3_2", 900, 300, 700, 300
+            pin: 21, io, "P2_6", 900, 100, 700, 100
+            pin: 22, power, "ADAP_IN", -100, -1700, -100, -1500
+            pin: 23, power, "BAT_IN", 100, -1700, 100, -1500
+            pin: 24, power, "SYS_PWR", 900, 900, 700, 900
+            pin: 26, input, "PWR(MFB)", -900, 1100, -700, 1100
+            pin: 27, input, "SK1_AMB_DET", -900, 1300, -700, 1300
+            pin: 28, input, "SK2_KEY_AD", -900, 1400, -700, 1400
+            pin: 29, io, "P8_6/UART_RXD", 900, 700, 700, 700
+            pin: 30, io, "P8_5/UART_TXD", 900, 600, 700, 600
+            pin: 31, io, "P3_4/UART_RTS", 900, 400, 700, 400
+            pin: 32, input, "LED1", 900, 1100, 700, 1100
+            pin: 33, io, "P0_2", 900, -800, 700, -800
+            pin: 34, input, "LED2", 900, 1200, 700, 1200
+            pin: 35, io, "P0_6", 900, -500, 700, -500
+            pin: 36, io, "DM", -900, 900, -700, 900
+            pin: 37, io, "DP", -900, 800, -700, 800
+            pin: 38, io, "P0_3", 900, -700, 700, -700
+            pin: 39, io, "P2_7", 900, 200, 700, 200
+            pin: 40, io, "P0_5", 900, -600, 700, -600
+            pin: 41, io, "P1_6/PWM1", 900, -100, 700, -100
+            pin: 42, io, "P2_3", 900, 0, 700, 0
+            pin: 43, input, "~{RST}", -900, -1400, -700, -1400
+            pin: 44, io, "P0_1", 900, -900, 700, -900
+            pin: 45, io, "P0_7", 900, -400, 700, -400
+            pin: 46, io, "P1_2/TDI_CPU/SCL", 900, -300, 700, -300
+            pin: 47, io, "P1_3/TCK_CPU/SDA", 900, -200, 700, -200
+            pin: 48, io, "P3_7/UART_CTS", 900, 500, 700, 500
+            pin: 49, io, "P0_0/UART_TX_IND", 900, -1000, 700, -1000
+            label: params.refdes, -700, -1550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Microchip_BM83"
+            description: "Microchip BM23 Bluetooth 5.0 Audio Stereo Module, dual-mode, Audio Profiles, 32x15mm"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/WSG/ProductDocuments/DataSheets/70005402E.pdf"
+            value: "Microchip_BM83"
+            refdesPrefix: "U"
+
+# Simblee Bluetooth Smart Module with ARM Cortex-M0 and integrated antenna
+def RFD77101():
+    return create component:
+        pins: 42
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1200, 1200, 2400
+            pin: 1, power, "GND", -500, 1300, -500, 1200
+            pin: 2, power, "GND", -400, 1300, -400, 1200
+            pin: 4, power, "GND", -300, 1300, -300, 1200
+            pin: 6, power, "GND", -200, 1300, -200, 1200
+            pin: 7, power, "VDD", 0, -1300, 0, -1200
+            pin: 8, io, "RESET/SWDIO", -700, -900, -600, -900
+            pin: 9, input, "FACTORY/SWDCLK", -700, -800, -600, -800
+            pin: 11, io, "P0.19", 700, 0, 600, 0
+            pin: 12, io, "P0.17", 700, 200, 600, 200
+            pin: 13, io, "P0.18", 700, 100, 600, 100
+            pin: 14, io, "P0.16", 700, 300, 600, 300
+            pin: 15, io, "P0.15", -700, 900, -600, 900
+            pin: 16, io, "P0.12", -700, 600, -600, 600
+            pin: 17, io, "P0.11", -700, 500, -600, 500
+            pin: 18, io, "P0.09", -700, 300, -600, 300
+            pin: 19, power, "GND", -100, 1300, -100, 1200
+            pin: 20, io, "P0.08", -700, 200, -600, 200
+            pin: 21, io, "P0.05/AIN6", -700, -100, -600, -100
+            pin: 22, io, "P0.03/AIN4", -700, -300, -600, -300
+            pin: 23, io, "P0.01/AIN2", -700, -500, -600, -500
+            pin: 24, io, "P0.02/AIN3", -700, -400, -600, -400
+            pin: 25, io, "P0.00/AREF0", -700, -600, -600, -600
+            pin: 26, io, "P0.07", -700, 100, -600, 100
+            pin: 27, io, "P0.10", -700, 400, -600, 400
+            pin: 28, io, "P0.13", -700, 700, -600, 700
+            pin: 29, io, "P0.14", -700, 800, -600, 800
+            pin: 30, power, "GND", 0, 1300, 0, 1200
+            pin: 31, io, "P0.06/AREF1/AIN7", -700, 0, -600, 0
+            pin: 32, io, "P0.04/AIN5", -700, -200, -600, -200
+            pin: 33, io, "P0.20", 700, -100, 600, -100
+            pin: 34, io, "P0.23", 700, -400, 600, -400
+            pin: 35, io, "P0.24", 700, -500, 600, -500
+            pin: 36, io, "P0.21", 700, -200, 600, -200
+            pin: 37, io, "P0.22", 700, -300, 600, -300
+            pin: 38, io, "P0.25", 700, -600, 600, -600
+            pin: 39, io, "P0.28", 700, -700, 600, -700
+            pin: 40, io, "P0.29", 700, -800, 600, -800
+            pin: 41, io, "P0.30", 700, -900, 600, -900
+            pin: 42, power, "GND", 100, 1300, 100, 1200
+            pin: 43, power, "GND", 200, 1300, 200, 1200
+            pin: 44, power, "GND", 300, 1300, 300, 1200
+            pin: 45, power, "GND", 400, 1300, 400, 1200
+            label: params.refdes, -200, -1400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:RFDigital_RFD77101"
+            description: "Simblee Bluetooth Smart Module with ARM Cortex-M0 and integrated antenna"
+            datasheet: "https://www.simblee.com/Simblee%20RFD77101%20Datasheet%20v1.0.pdf"
+            value: "RFD77101"
+            refdesPrefix: "U"
+
+# Class 2 Bluetooth Module with on-board antenna
+def RN42():
+    return create component:
+        pins: 33
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1700
+            pin: 1, power, "GND", -700, -700, -600, -700
+            pin: 2, input, "SPI_MOSI", -700, -600, -600, -600
+            pin: 3, input, "GPIO6", -700, -500, -600, -500
+            pin: 4, io, "GPIO7", -700, -400, -600, -400
+            pin: 5, input, "RESET", -700, -300, -600, -300
+            pin: 6, input, "SPI_CLK", -700, -200, -600, -200
+            pin: 7, io, "PCM_CLK", -700, -100, -600, -100
+            pin: 8, io, "PCM_SYNC", -700, 0, -600, 0
+            pin: 9, input, "PCM_IN", -700, 100, -600, 100
+            pin: 10, output, "PCM_OUT", -700, 200, -600, 200
+            pin: 11, power, "VDD", -700, 300, -600, 300
+            pin: 12, power, "GND", -700, 400, -600, 400
+            pin: 13, input, "UART_RX", 700, 400, 600, 400
+            pin: 14, output, "UART_TX", 700, 300, 600, 300
+            pin: 15, output, "UART_RTS", 700, 200, 600, 200
+            pin: 16, input, "UART_CTS", 700, 100, 600, 100
+            pin: 17, io, "USB_D+", 700, 0, 600, 0
+            pin: 18, io, "USB_D-", 700, -100, 600, -100
+            pin: 19, io, "GPIO2", 700, -200, 600, -200
+            pin: 20, input, "GPIO3", 700, -300, 600, -300
+            pin: 21, io, "GPIO5", 700, -400, 600, -400
+            pin: 22, io, "GPIO4", 700, -500, 600, -500
+            pin: 23, input, "SPI_CSB", 700, -600, 600, -600
+            pin: 24, output, "SPI_MISO", 700, -700, 600, -700
+            pin: 28, power, "GND", 400, 900, 400, 800
+            pin: 29, power, "GND", -100, 900, -100, 800
+            pin: 30, input, "AIO0", 500, 900, 500, 800
+            pin: 31, output, "GPIO8", 300, 900, 300, 800
+            pin: 32, io, "GPIO9", 200, 900, 200, 800
+            pin: 33, io, "GPIO10", 100, 900, 100, 800
+            pin: 34, io, "GPIO11", 0, 900, 0, 800
+            pin: 35, input, "AIO1", -200, 900, -200, 800
+            pin: 36, input, "SHIELD", -500, 900, -500, 800
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:RN42"
+            description: "Class 2 Bluetooth Module with on-board antenna"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/rn-42-ds-v2.32r.pdf"
+            value: "RN42"
+            refdesPrefix: "U"
+
+# Class 2 Bluetooth Module without antenna
+def RN42N():
+    return create component:
+        pins: 36
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1000, 1200, 1900
+            pin: 1, power, "GND", -700, -600, -600, -600
+            pin: 2, input, "SPI_MOSI", -700, -500, -600, -500
+            pin: 3, input, "GPIO6", -700, -400, -600, -400
+            pin: 4, io, "GPIO7", -700, -300, -600, -300
+            pin: 5, input, "RESET", -700, -200, -600, -200
+            pin: 6, input, "SPI_CLK", -700, -100, -600, -100
+            pin: 7, io, "PCM_CLK", -700, 0, -600, 0
+            pin: 8, io, "PCM_SYNC", -700, 100, -600, 100
+            pin: 9, input, "PCM_IN", -700, 200, -600, 200
+            pin: 10, output, "PCM_OUT", -700, 300, -600, 300
+            pin: 11, power, "VDD", -700, 400, -600, 400
+            pin: 12, power, "GND", -700, 500, -600, 500
+            pin: 13, input, "UART_RX", 700, 500, 600, 500
+            pin: 14, output, "UART_TX", 700, 400, 600, 400
+            pin: 15, output, "UART_RTS", 700, 300, 600, 300
+            pin: 16, input, "UART_CTS", 700, 200, 600, 200
+            pin: 17, io, "USB_D+", 700, 100, 600, 100
+            pin: 18, io, "USB_D-", 700, 0, 600, 0
+            pin: 19, io, "GPIO2", 700, -100, 600, -100
+            pin: 20, input, "GPIO3", 700, -200, 600, -200
+            pin: 21, io, "GPIO5", 700, -300, 600, -300
+            pin: 22, io, "GPIO4", 700, -400, 600, -400
+            pin: 23, input, "SPI_CSB", 700, -500, 600, -500
+            pin: 24, output, "SPI_MISO", 700, -600, 600, -600
+            pin: 25, power, "GND", 300, -1100, 300, -1000
+            pin: 26, io, "RF_ANT", 200, -1100, 200, -1000
+            pin: 27, power, "GND", 100, -1100, 100, -1000
+            pin: 28, power, "GND", 400, 1000, 400, 900
+            pin: 29, power, "GND", -100, 1000, -100, 900
+            pin: 30, input, "AIO0", 500, 1000, 500, 900
+            pin: 31, output, "GPIO8", 300, 1000, 300, 900
+            pin: 32, io, "GPIO9", 200, 1000, 200, 900
+            pin: 33, io, "GPIO10", 100, 1000, 100, 900
+            pin: 34, io, "GPIO11", 0, 1000, 0, 900
+            pin: 35, input, "AIO1", -200, 1000, -200, 900
+            pin: 36, input, "SHIELD", -500, 1000, -500, 900
+            label: params.refdes, -550, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:RN42N"
+            description: "Class 2 Bluetooth Module without antenna"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/rn-42-ds-v2.32r.pdf"
+            value: "RN42N"
+            refdesPrefix: "U"
+
+# Bluetooth Low Energy 4.2 Module
+def RN4871():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -500, 1200, 1000
+            pin: 1, output, "BT_RF", 700, -300, 600, -300
+            pin: 2, power, "GND", -100, 600, -100, 500
+            pin: 3, io, "P1_2", 700, -200, 600, -200
+            pin: 4, io, "P1_3", 700, -100, 600, -100
+            pin: 5, io, "P1_7", 700, 0, 600, 0
+            pin: 6, io, "P1_6", 700, 100, 600, 100
+            pin: 7, input, "UART_RX", -700, -300, -600, -300
+            pin: 8, output, "UART_TX", -700, -200, -600, -200
+            pin: 9, io, "P3_6", -700, -100, -600, -100
+            pin: 10, input, "RST", -700, 100, -600, 100
+            pin: 11, io, "P0_0", -700, 200, -600, 200
+            pin: 12, io, "P0_2", 700, 200, 600, 200
+            pin: 13, power, "GND", 100, 600, 100, 500
+            pin: 14, power, "VBAT", 0, -600, 0, -500
+            pin: 15, io, "P2_7", 700, 300, 600, 300
+            pin: 16, input, "P2_0", -700, 300, -600, 300
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Microchip_RN4871"
+            description: "Bluetooth Low Energy 4.2 Module"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/50002489A.pdf"
+            value: "RN4871"
+            refdesPrefix: "U"
+
+# Very Low Power network processor module for BLE v4.1, Hub capabilities
+def SPBTLENegativeRF():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -650, -350, 1300, 800
+            pin: 1, input, "NC/EXT_LPCLK", -800, 100, -650, 100
+            pin: 2, io, "NC/GPIO2", -800, 200, -650, 200
+            pin: 3, input, "NC/ANA_TEST", -800, 300, -650, 300
+            pin: 4, output, "SPI_IRQ", 800, -200, 650, -200
+            pin: 5, power, "VIN", 0, -500, 0, -350
+            pin: 6, power, "GND", 0, 600, 0, 450
+            pin: 7, input, "SPI_CLK", 800, 0, 650, 0
+            pin: 8, output, "SPI_MISO", 800, 100, 650, 100
+            pin: 9, input, "SPI_MOSI", 800, 200, 650, 200
+            pin: 10, input, "SPI_~{CS}", 800, 300, 650, 300
+            pin: 11, input, "~{BT_RESET}", -800, -200, -650, -200
+            label: params.refdes, -550, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ST_SPBTLE"
+            description: "Very Low Power network processor module for BLE v4.1, Hub capabilities"
+            datasheet: "http://www.st.com/resource/en/datasheet/spbtle-rf.pdf"
+            value: "SPBTLE-RF"
+            refdesPrefix: "U"
+
+# BLE LE Connectivity IC, QFN-32
+def nRF8001():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -650, -650, 1300, 1300
+            pin: 1, power, "VDD", -200, -800, -200, -650
+            pin: 2, io, "DEC1", -800, -500, -650, -500
+            pin: 3, io, "DEC2", -800, -400, -650, -400
+            pin: 4, io, "XL2", -800, -300, -650, -300
+            pin: 5, io, "XL1", -800, -200, -650, -200
+            pin: 6, io, "ACTIVE", -800, -100, -650, -100
+            pin: 7, output, "TXD", -800, 0, -650, 0
+            pin: 8, power, "VSS", -300, 800, -300, 650
+            pin: 9, power, "VDD", -100, -800, -100, -650
+            pin: 10, input, "RXD", -800, 100, -650, 100
+            pin: 11, input, "SCK", -800, 200, -650, 200
+            pin: 12, io, "REQN", -800, 300, -650, 300
+            pin: 13, input, "MOSI", -800, 400, -650, 400
+            pin: 14, output, "MISO", -800, 500, -650, 500
+            pin: 16, io, "RDYN", 800, 300, 650, 300
+            pin: 17, power, "VSS", -200, 800, -200, 650
+            pin: 18, power, "VSS", -100, 800, -100, 650
+            pin: 19, input, "RESET", 800, 200, 650, 200
+            pin: 20, output, "VDD_PA", 800, 100, 650, 100
+            pin: 21, io, "ANT1", 800, 0, 650, 0
+            pin: 22, io, "ANT2", 800, -100, 650, -100
+            pin: 23, power, "VSS", 0, 800, 0, 650
+            pin: 24, power, "AVDD", 0, -800, 0, -650
+            pin: 25, input, "IREF", 800, -200, 650, -200
+            pin: 26, power, "AVDD", 100, -800, 100, -650
+            pin: 27, io, "XC2", 800, -300, 650, -300
+            pin: 28, io, "XC1", 800, -400, 650, -400
+            pin: 29, power, "AVDD", 200, -800, 200, -650
+            pin: 30, power, "VSS", 100, 800, 100, 650
+            pin: 31, power, "VSS", 200, 800, 200, 650
+            pin: 32, io, "DCC", 800, -500, 650, -500
+            pin: 33, power, "EP", 300, 800, 300, 650
+            label: params.refdes, 0, 50, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm"
+            description: "BLE LE Connectivity IC, QFN-32"
+            datasheet: "https://www.nordicsemi.com/eng/nordic/content_download/2981/38488/file/nRF8001_PS_v1.3.pdf"
+            value: "nRF8001"
+            refdesPrefix: "U"
+
+# Bluetooth Dual-Mode, UART, Class 2
+def BM78SPPS5NC2():
+    comp = BM78SPPS5MC2()
+    comp.footprint = "RF_Module:BM78SPPS5XC2"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/60001380C.pdf"
+    return comp
+
+# Very Low Power network processor module for BLE v4.1
+def SPBTLENegativeRF0():
+    comp = SPBTLENegativeRF()
+    comp.footprint = "RF_Module:ST_SPBTLE"
+    comp.datasheet = "http://www.st.com/resource/en/datasheet/spbtle-rf0.pdf"
+    return comp

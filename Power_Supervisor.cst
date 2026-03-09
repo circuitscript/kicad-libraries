@@ -1,0 +1,1201 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Microprocessor Reset (active-low) circuit with manual reset and watchdog, 4.65Vnom threshold, SO-8
+def DIO705():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, "~{MR}", -400, 0, -300, 0
+            pin: 2, power, "V_{CC}", 0, -300, 0, -200
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, input, "PFI", -400, -100, -300, -100
+            pin: 5, output, "~{PFO}", 400, -100, 300, -100
+            pin: 6, input, "WDI", 400, 0, 300, 0
+            pin: 7, output, "~{RESET}", 400, 100, 300, 100
+            pin: 8, output, "~{WDO}", -400, 100, -300, 100
+            label: params.refdes, -280, 250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Microprocessor Reset (active-low) circuit with manual reset and watchdog, 4.65Vnom threshold, SO-8"
+            datasheet: "https://dioo.com/uploads/product/20210528/dae33bc3e6c4b6e07ca730d55ecc4c48.pdf"
+            value: "DIO705"
+            refdesPrefix: "U"
+
+# Simple Power Sequencer, SOT-23-6
+def LM3880():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, power, "VCC", 0, -300, 0, -200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "EN", -400, 0, -300, 0
+            pin: 4, output, "FLAG3", 400, 100, 300, 100
+            pin: 5, output, "FLAG2", 400, 0, 300, 0
+            pin: 6, output, "FLAG1", 400, -100, 300, -100
+            label: params.refdes, 50, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Simple Power Sequencer, SOT-23-6"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm3880.pdf"
+            value: "LM3880"
+            refdesPrefix: "U"
+
+# Microprocessor Reset (active-low) Circuit, SOT-23
+def LM809():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, output, "~{RESET}", 300, 0, 200, 0
+            pin: 3, power, "VCC", 0, -400, 0, -300
+            label: params.refdes, 100, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "Microprocessor Reset (active-low) Circuit, SOT-23"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm809.pdf"
+            value: "LM809"
+            refdesPrefix: "U"
+
+# Microprocessor Reset (active-high) Circuit, SOT-23
+def LM810():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, output, "RESET", 300, 0, 200, 0
+            pin: 3, power, "VCC", 0, -400, 0, -300
+            label: params.refdes, 100, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "Microprocessor Reset (active-high) Circuit, SOT-23"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm809.pdf"
+            value: "LM810"
+            refdesPrefix: "U"
+
+# 5 Voltage Monitor/Sequencer with Reverse-Sequencing Capability, WQFN-28
+def MAX16050xTI():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1200, 800, 2400
+            pin: 1, power, "VCC", 0, -1300, 0, -1200
+            pin: 2, power, "GND", 0, 1300, 0, 1200
+            pin: 3, "ABP", -500, 1100, -400, 1100
+            pin: 4, input, "EN", -500, -1100, -400, -1100
+            pin: 5, input, "SET4", -500, 600, -400, 600
+            pin: 6, output, "OUT4", 500, 600, 400, 600
+            pin: 7, input, "DISC4", -500, 700, -400, 700
+            pin: 8, input, "SET3", -500, 300, -400, 300
+            pin: 9, output, "OUT3", 500, 300, 400, 300
+            pin: 10, input, "DISC3", -500, 400, -400, 400
+            pin: 11, input, "SET2", -500, 0, -400, 0
+            pin: 12, output, "OUT2", 500, 0, 400, 0
+            pin: 13, input, "DISC2", -500, 100, -400, 100
+            pin: 14, input, "~{EN_HOLD}", -500, -1000, -400, -1000
+            pin: 15, output, "REM", 500, -1100, 400, -1100
+            pin: 16, input, "DISC1", -500, -200, -400, -200
+            pin: 17, output, "OUT1", 500, -300, 400, -300
+            pin: 18, input, "SET1", -500, -300, -400, -300
+            pin: 19, output, "~{OV_OUT}", 500, -1000, 400, -1000
+            pin: 20, output, "~{RESET}", 500, -900, 400, -900
+            pin: 21, io, "~{FAULT}", 500, -800, 400, -800
+            pin: 22, input, "~{SHDN}", -500, -900, -400, -900
+            pin: 23, "DELAY", -500, 1000, -400, 1000
+            pin: 24, "TIMEOUT", -500, 900, -400, 900
+            pin: 25, input, "SEQ1", -500, -700, -400, -700
+            pin: 26, input, "SEQ2", -500, -600, -400, -600
+            pin: 27, input, "SEQ3", -500, -500, -400, -500
+            pin: 28, power, "CP_OUT", 500, 900, 400, 900
+            label: params.refdes, -350, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm"
+            description: "5 Voltage Monitor/Sequencer with Reverse-Sequencing Capability, WQFN-28"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX16050-MAX16051.pdf"
+            value: "MAX16050xTI"
+            refdesPrefix: "U"
+
+# 6 Voltage Monitor/Sequencer with Reverse-Sequencing Capability, WQFN-28
+def MAX16051xTI():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1200, 800, 2400
+            pin: 1, power, "VCC", 0, -1300, 0, -1200
+            pin: 2, power, "GND", 0, 1300, 0, 1200
+            pin: 3, "ABP", -500, 1100, -400, 1100
+            pin: 4, input, "EN", -500, -1100, -400, -1100
+            pin: 5, input, "SET4", -500, 300, -400, 300
+            pin: 6, output, "OUT4", 500, 300, 400, 300
+            pin: 7, input, "DISC4", -500, 400, -400, 400
+            pin: 8, input, "SET3", -500, 0, -400, 0
+            pin: 9, output, "OUT3", 500, 0, 400, 0
+            pin: 10, input, "DISC3", -500, 100, -400, 100
+            pin: 11, input, "SET2", -500, -300, -400, -300
+            pin: 12, output, "OUT2", 500, -300, 400, -300
+            pin: 13, input, "DISC2", -500, -200, -400, -200
+            pin: 14, input, "~{EN_HOLD}", -500, -1000, -400, -1000
+            pin: 15, output, "REM", 500, -1100, 400, -1100
+            pin: 16, input, "DISC1", -500, -500, -400, -500
+            pin: 17, output, "OUT1", 500, -600, 400, -600
+            pin: 18, input, "SET1", -500, -600, -400, -600
+            pin: 19, output, "~{OV_OUT}", 500, -1000, 400, -1000
+            pin: 20, output, "~{RESET}", 500, -900, 400, -900
+            pin: 21, io, "~{FAULT}", 500, -800, 400, -800
+            pin: 22, input, "~{SHDN}", -500, -900, -400, -900
+            pin: 23, "DELAY", -500, 1000, -400, 1000
+            pin: 24, "TIMEOUT", -500, 900, -400, 900
+            pin: 25, input, "DISC5", -500, 700, -400, 700
+            pin: 26, output, "OUT5", 500, 600, 400, 600
+            pin: 27, input, "SET5", -500, 600, -400, 600
+            pin: 28, power, "CP_OUT", 500, 900, 400, 900
+            label: params.refdes, -350, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm"
+            description: "6 Voltage Monitor/Sequencer with Reverse-Sequencing Capability, WQFN-28"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX16050-MAX16051.pdf"
+            value: "MAX16051xTI"
+            refdesPrefix: "U"
+
+# Dual Voltage μP Supervisory Circuits, SOT-23-6
+def MAX6355():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -300, 1200, 600
+            pin: 1, output, "~{RST}", 700, 0, 600, 0
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, input, "~{MR}", -700, 200, -600, 200
+            pin: 4, power, "VCC2", 700, -200, 600, -200
+            pin: 5, input, "RSTIN", -700, 0, -600, 0
+            pin: 6, power, "VCC1", -700, -200, -600, -200
+            label: params.refdes, -550, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Dual Voltage μP Supervisory Circuits, SOT-23-6"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX6351-MAX6360.pdf"
+            value: "MAX6355"
+            refdesPrefix: "U"
+
+# Precision Pin-Selectable Watchdog Timer, 200us to 60s, SOT-23-8
+def MAX6369():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "WDI", -400, -200, -300, -200
+            pin: 2, power, "GND", 0, 500, 0, 400
+            pin: 4, input, "SET0", -400, 0, -300, 0
+            pin: 5, input, "SET1", -400, 100, -300, 100
+            pin: 6, input, "SET2", -400, 200, -300, 200
+            pin: 7, output, "~{WDO}", 400, -200, 300, -200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -140, -530, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-8"
+            description: "Precision Pin-Selectable Watchdog Timer, 200us to 60s, SOT-23-8"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX6369-MAX6374.pdf"
+            value: "MAX6369"
+            refdesPrefix: "U"
+
+# Precision Pin-Selectable Watchdog Timer, 200us to 60s, SOT-23-8
+def MAX6370():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "WDI", -400, -200, -300, -200
+            pin: 2, power, "GND", 0, 500, 0, 400
+            pin: 4, input, "SET0", -400, 0, -300, 0
+            pin: 5, input, "SET1", -400, 100, -300, 100
+            pin: 6, input, "SET2", -400, 200, -300, 200
+            pin: 7, output, "~{WDO}", 400, -200, 300, -200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -140, -530, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-8"
+            description: "Precision Pin-Selectable Watchdog Timer, 200us to 60s, SOT-23-8"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX6369-MAX6374.pdf"
+            value: "MAX6370"
+            refdesPrefix: "U"
+
+# Microprocessor Supervisory Circuit, Battery-Backup Power Switching, Power-Fail Comparator, VCC 4.75...5.5V, VBATT 2.0...4.25V, Reset Voltage Threshold 4.65V, Reset Timeout Delay 50ms, Watchdog Timeout 1.6s, DIP-8
+def MAX690xPA():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 500
+            pin: 1, power, "VOUT", 500, -200, 400, -200
+            pin: 2, power, "VCC", -100, -400, -100, -300
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, input, "PFI", -500, -100, -400, -100
+            pin: 5, output, "~{PFO}", 500, 100, 400, 100
+            pin: 6, input, "WDI", -500, -200, -400, -200
+            pin: 7, output, "~{RESET}", 500, 0, 400, 0
+            pin: 8, power, "VBATT", 0, -400, 0, -300
+            label: params.refdes, -360, -360, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Microprocessor Supervisory Circuit, Battery-Backup Power Switching, Power-Fail Comparator, VCC 4.75...5.5V, VBATT 2.0...4.25V, Reset Voltage Threshold 4.65V, Reset Timeout Delay 50ms, Watchdog Timeout 1.6s, DIP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/max690-max695.pdf"
+            value: "MAX690xPA"
+            refdesPrefix: "U"
+
+# Microprocessor Supervisory Circuit, DIP-16
+def MAX691xPE():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -650, -500, 1300, 1100
+            pin: 1, power, "VBATT", -750, 250, -650, 250
+            pin: 2, power, "VOUT", 750, 300, 650, 300
+            pin: 3, power, "VCC", 0, -600, 0, -500
+            pin: 4, power, "GND", 0, 700, 0, 600
+            pin: 5, output, "BATT_ON", 750, 200, 650, 200
+            pin: 6, output, "~{LOW_LINE}", 750, 0, 650, 0
+            pin: 7, input, "OSC_IN", -750, -150, -650, -150
+            pin: 8, input, "OSC_SEL", -750, -50, -650, -50
+            pin: 9, input, "PFI", -750, -250, -650, -250
+            pin: 10, output, "~{PFO}", 750, -100, 650, -100
+            pin: 11, input, "WDI", -750, 100, -650, 100
+            pin: 12, output, "~{CE_OUT}", 750, 400, 650, 400
+            pin: 13, input, "~{CE_IN}", -750, 400, -650, 400
+            pin: 14, output, "~{WDO}", 750, 100, 650, 100
+            pin: 15, output, "~{RESET}", 750, -300, 650, -300
+            pin: 16, output, "RESET", 750, -200, 650, -200
+            label: params.refdes, -600, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-16_W7.62mm"
+            description: "Microprocessor Supervisory Circuit, DIP-16"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX690-MAX695.pdf"
+            value: "MAX691xPE"
+            refdesPrefix: "U"
+
+# Microprocessor Supervisory Circuit, SOIC-16
+def MAX691xWE():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -650, -500, 1300, 1100
+            pin: 1, power, "VBATT", -750, 250, -650, 250
+            pin: 2, power, "VOUT", 750, 300, 650, 300
+            pin: 3, power, "VCC", 0, -600, 0, -500
+            pin: 4, power, "GND", 0, 700, 0, 600
+            pin: 5, output, "BATT_ON", 750, 200, 650, 200
+            pin: 6, output, "~{LOW_LINE}", 750, 0, 650, 0
+            pin: 7, input, "OSC_IN", -750, -150, -650, -150
+            pin: 8, input, "OSC_SEL", -750, -50, -650, -50
+            pin: 9, input, "PFI", -750, -250, -650, -250
+            pin: 10, output, "~{PFO}", 750, -100, 650, -100
+            pin: 11, input, "WDI", -750, 100, -650, 100
+            pin: 12, output, "~{CE_OUT}", 750, 400, 650, 400
+            pin: 13, input, "~{CE_IN}", -750, 400, -650, 400
+            pin: 14, output, "~{WDO}", 750, 100, 650, 100
+            pin: 15, output, "~{RESET}", 750, -300, 650, -300
+            pin: 16, output, "RESET", 750, -200, 650, -200
+            label: params.refdes, -600, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+            description: "Microprocessor Supervisory Circuit, SOIC-16"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX690-MAX695.pdf"
+            value: "MAX691xWE"
+            refdesPrefix: "U"
+
+# Microprocessor Supervisory Circuit, Battery-Backup Power Switching, Power-Fail Comparator, VCC / VBATT 1.1...5.5V, Reset Threshold 4.65V, Reset Pulse Width 200ms, Watchdog Timeout 1.60s, Reset active-high, SOIC-8
+def MAX805LCSA():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 500
+            pin: 1, power, "VOUT", 500, -200, 400, -200
+            pin: 2, power, "VCC", -100, -400, -100, -300
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, input, "PFI", -500, -100, -400, -100
+            pin: 5, output, "~{PFO}", 500, 100, 400, 100
+            pin: 6, input, "WDI", -500, -200, -400, -200
+            pin: 7, output, "RESET", 500, 0, 400, 0
+            pin: 8, power, "VBATT", 0, -400, 0, -300
+            label: params.refdes, -360, -360, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Microprocessor Supervisory Circuit, Battery-Backup Power Switching, Power-Fail Comparator, VCC / VBATT 1.1...5.5V, Reset Threshold 4.65V, Reset Pulse Width 200ms, Watchdog Timeout 1.60s, Reset active-high, SOIC-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX690A-MAX805L.pdf"
+            value: "MAX805LCSA"
+            refdesPrefix: "U"
+
+# Undervoltage Sensing Circuit, SOIC-8
+def MC34064D():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -250, -150, 500, 300
+            pin: 1, output, "~{RESET}", 350, -50, 250, -50
+            pin: 2, input, "IN", -350, -50, -250, -50
+            pin: 4, power, "GND", 0, 250, 0, 150
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Undervoltage Sensing Circuit, SOIC-8"
+            datasheet: "https://www.onsemi.com/pub/Collateral/MC34064-D.PDF"
+            value: "MC34064D"
+            refdesPrefix: "U"
+
+# Undervoltage Sensing Circuit, MSOP-8
+def MC34064DM():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -250, -150, 500, 300
+            pin: 1, output, "~{RESET}", 350, -50, 250, -50
+            pin: 2, input, "IN", -350, -50, -250, -50
+            pin: 4, power, "GND", 0, 250, 0, 150
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "Undervoltage Sensing Circuit, MSOP-8"
+            datasheet: "https://www.onsemi.com/pub/Collateral/MC34064-D.PDF"
+            value: "MC34064DM"
+            refdesPrefix: "U"
+
+# Undervoltage Sensing Circuit, TO-92
+def MC34064P():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -250, -150, 500, 350
+            pin: 1, output, "~{RESET}", 350, -50, 250, -50
+            pin: 2, input, "IN", -350, -50, -250, -50
+            pin: 3, input, "GND", 0, 300, 0, 200
+            label: params.refdes, -200, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92L_Inline"
+            description: "Undervoltage Sensing Circuit, TO-92"
+            datasheet: "https://www.onsemi.com/pub/Collateral/MC34064-D.PDF"
+            value: "MC34064P"
+            refdesPrefix: "U"
+
+# Undervoltage Sensing Circuit, TSOP-5
+def MC34064SN():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -250, -150, 500, 300
+            pin: 1, power, "GND", 0, 250, 0, 150
+            pin: 2, input, "IN", -350, -50, -250, -50
+            pin: 3, output, "~{RESET}", 350, -50, 250, -50
+            label: params.refdes, -200, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-5_1.65x3.05mm_P0.95mm"
+            description: "Undervoltage Sensing Circuit, TSOP-5"
+            datasheet: "https://www.onsemi.com/pub/Collateral/MC34064-D.PDF"
+            value: "MC34064SN"
+            refdesPrefix: "U"
+
+# Microcontroller reset monitor, 2.70V threshold, active low output
+def MCP100Negative270D():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, output, "~{RST}", 300, 0, 200, 0
+            pin: 2, power, "VDD", -100, -400, -100, -300
+            pin: 3, power, "VSS", -100, 400, -100, 300
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Microcontroller reset monitor, 2.70V threshold, active low output"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+            value: "MCP100-270D"
+            refdesPrefix: "U"
+
+# Microcontroller reset monitor, 2.70V threshold, active high output
+def MCP101Negative270D():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, output, "RST", 300, 0, 200, 0
+            pin: 2, power, "VDD", -100, -400, -100, -300
+            pin: 3, power, "VSS", -100, 400, -100, 300
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Microcontroller reset monitor, 2.70V threshold, active high output"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+            value: "MCP101-270D"
+            refdesPrefix: "U"
+
+# Microcontroller supervisory circuit, TO-92
+def MCP120NegativexxxDxTO():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, output, "~{RST}", 300, 0, 200, 0
+            pin: 2, power, "VDD", 0, -400, 0, -300
+            pin: 3, power, "VSS", 0, 400, 0, 300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "Microcontroller supervisory circuit, TO-92"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf"
+            value: "MCP120-xxxDxTO"
+            refdesPrefix: "U"
+
+# Microcontroller supervisory circuit, TO-92
+def MCP120NegativexxxGxTO():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, power, "VDD", 0, -400, 0, -300
+            pin: 2, power, "VSS", 0, 400, 0, 300
+            pin: 3, output, "~{RST}", 300, 0, 200, 0
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "Microcontroller supervisory circuit, TO-92"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf"
+            value: "MCP120-xxxGxTO"
+            refdesPrefix: "U"
+
+# Microcontroller supervisory circuit, TO-92
+def MCP120NegativexxxHxTO():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, power, "VDD", 0, -400, 0, -300
+            pin: 2, output, "~{RST}", 300, 0, 200, 0
+            pin: 3, power, "VSS", 0, 400, 0, 300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "Microcontroller supervisory circuit, TO-92"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf"
+            value: "MCP120-xxxHxTO"
+            refdesPrefix: "U"
+
+# Microcontroller supervisory circuit, SOIC-8
+def MCP120NegativexxxxSN():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, output, "~{RST}", 300, 0, 200, 0
+            pin: 2, power, "VDD", 0, -400, 0, -300
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Microcontroller supervisory circuit, SOIC-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf"
+            value: "MCP120-xxxxSN"
+            refdesPrefix: "U"
+
+# Microcontroller supervisory circuit, SOT-23
+def MCP120NegativexxxxTT():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, output, "~{RST}", 300, 0, 200, 0
+            pin: 2, power, "VDD", 0, -400, 0, -300
+            pin: 3, power, "VSS", 0, 400, 0, 300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "Microcontroller supervisory circuit, SOT-23"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf"
+            value: "MCP120-xxxxTT"
+            refdesPrefix: "U"
+
+# Microcontroller supervisory circuit with internal 5 kΩ pull-up, TO-92
+def MCP130NegativexxxFxTO():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, power, "VSS", 0, 400, 0, 300
+            pin: 2, output, "~{RST}", 300, 0, 200, 0
+            pin: 3, power, "VDD", 0, -400, 0, -300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "Microcontroller supervisory circuit with internal 5 kΩ pull-up, TO-92"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf"
+            value: "MCP130-xxxFxTO"
+            refdesPrefix: "U"
+
+# Voltage Monitor with Adjustable Hysteresis, Active-High, SOT-23-5
+def MIC2779HNegativexxM5():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, input, "HTH", -400, 100, -300, 100
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "LTH", -400, -100, -300, -100
+            pin: 4, output, "RST", 400, 0, 300, 0
+            pin: 5, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "Voltage Monitor with Adjustable Hysteresis, Active-High, SOT-23-5"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/MIC2779-Voltage-Monitor-with-Adjustable-Hysteresis-DS20006116A.pdf"
+            value: "MIC2779H-xxM5"
+            refdesPrefix: "U"
+
+# Voltage Monitor with Adjustable Hysteresis, Active-Low, SOT-23-5
+def MIC2779LNegativexxM5():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, input, "HTH", -400, 100, -300, 100
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "LTH", -400, -100, -300, -100
+            pin: 4, output, "~{RST}", 400, 0, 300, 0
+            pin: 5, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "Voltage Monitor with Adjustable Hysteresis, Active-Low, SOT-23-5"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/MIC2779-Voltage-Monitor-with-Adjustable-Hysteresis-DS20006116A.pdf"
+            value: "MIC2779L-xxM5"
+            refdesPrefix: "U"
+
+# Power supply supervisor, Manual reset, Threshold 4.63V, SOT-143
+def MIC811LUY():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 2, output, "~{RESET}", 400, 0, 300, 0
+            pin: 3, input, "~{MR}", -400, 0, -300, 0
+            pin: 4, power, "VCC", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-143"
+            description: "Power supply supervisor, Manual reset, Threshold 4.63V, SOT-143"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/mic811.pdf"
+            value: "MIC811LUY"
+            refdesPrefix: "U"
+
+# Microcontroller reset monitor, active low output
+def TCM809():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, power, "GND", -100, 400, -100, 300
+            pin: 2, output, "~{RESET}", 300, 0, 200, 0
+            pin: 3, power, "V_{DD}", -100, -400, -100, -300
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Microcontroller reset monitor, active low output"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21661E.pdf"
+            value: "TCM809"
+            refdesPrefix: "U"
+
+# Microcontroller reset monitor, active high output
+def TCM810():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, power, "GND", -100, 400, -100, 300
+            pin: 2, output, "RESET", 300, 0, 200, 0
+            pin: 3, power, "V_{DD}", -100, -400, -100, -300
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Microcontroller reset monitor, active high output"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21661E.pdf"
+            value: "TCM810"
+            refdesPrefix: "U"
+
+# Supply-Voltage Supervisors, 2.53V, PDIP-8/SOIC-8
+def TL7702A():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, output, "REF", 500, 200, 400, 200
+            pin: 2, input, "~{RESIN}", -500, 0, -400, 0
+            pin: 3, "CT", -500, 200, -400, 200
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, output, "~{RESET}", 500, -200, 400, -200
+            pin: 6, output, "RESET", 500, 0, 400, 0
+            pin: 7, input, "SENSE", -500, -200, -400, -200
+            pin: 8, power, "VCC", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Supply-Voltage Supervisors, 2.53V, PDIP-8/SOIC-8"
+            datasheet: "http://www.ti.com.cn/cn/lit/ds/symlink/tl7705a.pdf"
+            value: "TL7702A"
+            refdesPrefix: "U"
+
+# Supply-Voltage Supervisors, 4.55V, SOIC-8 (208 mil)
+def TL7705AxPS():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, output, "REF", 500, 200, 400, 200
+            pin: 2, input, "~{RESIN}", -500, 0, -400, 0
+            pin: 3, "CT", -500, 200, -400, 200
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, output, "~{RESET}", 500, -200, 400, -200
+            pin: 6, output, "RESET", 500, 0, 400, 0
+            pin: 7, input, "SENSE", -500, -200, -400, -200
+            pin: 8, power, "VCC", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_5.3x6.2mm_P1.27mm"
+            description: "Supply-Voltage Supervisors, 4.55V, SOIC-8 (208 mil)"
+            datasheet: "http://www.ti.com.cn/cn/lit/ds/symlink/tl7705a.pdf"
+            value: "TL7705AxPS"
+            refdesPrefix: "U"
+
+# Window watchdog timer with programmable reset delay
+def TPS3430WDRC():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, power, "VDD1", 0, -500, 0, -400
+            pin: 2, "CWD", -400, 0, -300, 0
+            pin: 3, input, "SET0", -400, 100, -300, 100
+            pin: 4, "CRST", -400, -100, -300, -100
+            pin: 5, power, "GND", 0, 500, 0, 400
+            pin: 6, input, "SET1", -400, 200, -300, 200
+            pin: 7, input, "WDI", -400, -300, -300, -300
+            pin: 8, output, "~{WDO}", 400, 0, 300, 0
+            pin: 10, power, "VDD2", 100, -500, 100, -400
+            label: params.refdes, 160, 450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm"
+            description: "Window watchdog timer with programmable reset delay"
+            datasheet: "https://www.ti.com/lit/gpn/TPS3430"
+            value: "TPS3430WDRC"
+            refdesPrefix: "U"
+
+# High-Accuracy, Overvoltage and Undervoltage Monitor, SOT-23-6
+def TPS3702():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, output, "UV", 400, 0, 300, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "SENSE", -400, -100, -300, -100
+            pin: 4, input, "SET", -400, 0, -300, 0
+            pin: 5, power, "VDD", 0, -300, 0, -200
+            pin: 6, output, "OV", 400, -100, 300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "High-Accuracy, Overvoltage and Undervoltage Monitor, SOT-23-6"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tps3702.pdf"
+            value: "TPS3702"
+            refdesPrefix: "U"
+
+# Low-Quiescent-Current, Programmable-Delay Supervisory Circuit, SOT-23-6
+def TPS3808DBV():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, output, "~{RESET}", 400, 0, 300, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "~{MR}", -400, 0, -300, 0
+            pin: 4, input, "CT", -400, 100, -300, 100
+            pin: 5, input, "SENSE", -400, -100, -300, -100
+            pin: 6, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Low-Quiescent-Current, Programmable-Delay Supervisory Circuit, SOT-23-6"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tps3808.pdf"
+            value: "TPS3808DBV"
+            refdesPrefix: "U"
+
+# Supervisory Circuit with watchdog & manual reset, push-pull ~{RESET} output, SOT-23-6
+def TPS3823NegativexxDBV():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, output, "~{RESET}", 400, 0, 300, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "~{MR}", -400, 100, -300, 100
+            pin: 4, input, "WDI", -400, -100, -300, -100
+            pin: 5, power, "V_{DD}", 0, -300, 0, -200
+            label: params.refdes, 225, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "Supervisory Circuit with watchdog & manual reset, push-pull ~{RESET} output, SOT-23-6"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tps3823.pdf"
+            value: "TPS3823-xxDBV"
+            refdesPrefix: "U"
+
+# 150-nA, Ultralow Power, Supply Voltage Monitor, X2SON-4
+def TPS3831():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 500, 400
+            pin: 1, output, "~{RESET}", 400, 0, 300, 0
+            pin: 2, input, "~{MR}", -300, 0, -200, 0
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, power, "VDD", 0, -300, 0, -200
+            pin: 5, power, "TP", 100, 300, 100, 200
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:Texas_X2SON-4_1x1mm_P0.65mm"
+            description: "150-nA, Ultralow Power, Supply Voltage Monitor, X2SON-4"
+            datasheet: "http://www.ti.com/lit/ds/sbvs193d/sbvs193d.pdf"
+            value: "TPS3831"
+            refdesPrefix: "U"
+
+# 150-nA, Ultralow Power, Supply Voltage Monitor, SOT-23
+def TPS3839DBZ():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -100, -200, 400, 400
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 2, output, "~{RESET}", 400, 0, 300, 0
+            pin: 3, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "150-nA, Ultralow Power, Supply Voltage Monitor, SOT-23"
+            datasheet: "http://www.ti.com/lit/ds/sbvs193d/sbvs193d.pdf"
+            value: "TPS3839DBZ"
+            refdesPrefix: "U"
+
+# 150-nA, Ultralow Power, Supply Voltage Monitor, X2SON-4
+def TPS3839DQN():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -100, -200, 400, 400
+            pin: 1, output, "~{RESET}", 400, 0, 300, 0
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, power, "VDD", 0, -300, 0, -200
+            pin: 5, power, "TP", 100, 300, 100, 200
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:Texas_X2SON-4_1x1mm_P0.65mm"
+            description: "150-nA, Ultralow Power, Supply Voltage Monitor, X2SON-4"
+            datasheet: "http://www.ti.com/lit/ds/sbvs193d/sbvs193d.pdf"
+            value: "TPS3839DQN"
+            refdesPrefix: "U"
+
+# Power supply supervisor, Manual reset, Threshold 4.00V, SOT-143
+def CAT811JTBINegativeGT3():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://www.onsemi.com/pub/Collateral/CAT811-D.PDF"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 4.63V, SOT-143
+def CAT811LTBINegativeGT3():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://www.onsemi.com/pub/Collateral/CAT811-D.PDF"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 4.38V, SOT-143
+def CAT811MTBINegativeGT3():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://www.onsemi.com/pub/Collateral/CAT811-D.PDF"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 2.63V, SOT-143
+def CAT811RTBINegativeGT3():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://www.onsemi.com/pub/Collateral/CAT811-D.PDF"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 2.93V, SOT-143
+def CAT811STBINegativeGT3():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://www.onsemi.com/pub/Collateral/CAT811-D.PDF"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 3.08V, SOT-143
+def CAT811TTBINegativeGT3():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://www.onsemi.com/pub/Collateral/CAT811-D.PDF"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 2.32V, SOT-143
+def CAT811ZTBINegativeGT3():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://www.onsemi.com/pub/Collateral/CAT811-D.PDF"
+    return comp
+
+# Microprocessor Reset (active-low) circuit with manual reset and watchdog, 4.4Vnom threshold, SO-8
+def DIO706():
+    comp = DIO705()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://dioo.com/uploads/product/20210528/dae33bc3e6c4b6e07ca730d55ecc4c48.pdf"
+    return comp
+
+# Microprocessor Reset (active-low) circuit with manual reset and watchdog, 4.0Vnom threshold, SO-8
+def DIO706J():
+    comp = DIO705()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://dioo.com/uploads/product/20210528/dae33bc3e6c4b6e07ca730d55ecc4c48.pdf"
+    return comp
+
+# Microprocessor Reset (active-low) circuit with manual reset and watchdog, 2.63Vnom threshold, SO-8
+def DIO706R():
+    comp = DIO705()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://dioo.com/uploads/product/20210528/dae33bc3e6c4b6e07ca730d55ecc4c48.pdf"
+    return comp
+
+# Microprocessor Reset (active-low) circuit with manual reset and watchdog, 2.93Vnom threshold, SO-8
+def DIO706S():
+    comp = DIO705()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://dioo.com/uploads/product/20210528/dae33bc3e6c4b6e07ca730d55ecc4c48.pdf"
+    return comp
+
+# Microprocessor Reset (active-low) circuit with manual reset and watchdog, 3.08Vnom threshold, SO-8
+def DIO706T():
+    comp = DIO705()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://dioo.com/uploads/product/20210528/dae33bc3e6c4b6e07ca730d55ecc4c48.pdf"
+    return comp
+
+# Precision Pin-Selectable Watchdog Timer, 200us to 60s, SOT-23-8
+def MAX6371():
+    comp = MAX6369()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-8"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX6369-MAX6374.pdf"
+    return comp
+
+# Precision Pin-Selectable Watchdog Timer, 200us to 60s, SOT-23-8
+def MAX6372():
+    comp = MAX6370()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-8"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX6369-MAX6374.pdf"
+    return comp
+
+# Precision Pin-Selectable Watchdog Timer, 200us to 60s, SOT-23-8
+def MAX6373():
+    comp = MAX6369()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-8"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX6369-MAX6374.pdf"
+    return comp
+
+# Precision Pin-Selectable Watchdog Timer, 200us to 60s, SOT-23-8
+def MAX6374():
+    comp = MAX6370()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-8"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX6369-MAX6374.pdf"
+    return comp
+
+# Microprocessor Supervisory Circuit, Battery-Backup Power Switching, Power-Fail Comparator, VCC / VBATT 1.0...5.5V, Reset Threshold 4.65V, Reset Pulse Width 200ms, Watchdog Timeout 1.60s, SOIC-8
+def MAX690ACSA():
+    comp = MAX690xPA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX690A-MAX805L.pdf"
+    return comp
+
+# Microprocessor Supervisory Circuit, Battery-Backup Power Switching, Power-Fail Comparator, VCC 4.5...5.5V, VBATT 2.0...4.0V, Reset Voltage Threshold 4.4V, Reset Timeout Delay 50ms, Watchdog Timeout 1.6s, DIP-8
+def MAX692xPA():
+    comp = MAX690xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max690-max695.pdf"
+    return comp
+
+# Microprocessor Supervisory Circuit, Battery-Backup Power Switching, Power-Fail Comparator, VCC 4.75...5.5V, VBATT 2.0...4.25V, Reset Voltage Threshold 4.65V, Reset Timeout Delay 200ms, Watchdog Timeout 1.6s, DIP-8
+def MAX694xPA():
+    comp = MAX690xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max690-max695.pdf"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 4.63V, SOT-143
+def MAX811LEUSNegativeT():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX811-MAX812.pdf"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 4.38V, SOT-143
+def MAX811MEUSNegativeT():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX811-MAX812.pdf"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 2.63V, SOT-143
+def MAX811REUSNegativeT():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX811-MAX812.pdf"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 2.93V, SOT-143
+def MAX811SEUSNegativeT():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX811-MAX812.pdf"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 3.08V, SOT-143
+def MAX811TEUSNegativeT():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX811-MAX812.pdf"
+    return comp
+
+# Microcontroller reset monitor, 3.00V threshold, active low output
+def MCP100Negative300D():
+    comp = MCP100Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller reset monitor, 3.15V threshold, active low output
+def MCP100Negative315D():
+    comp = MCP100Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller reset monitor, 4.50V threshold, active low output
+def MCP100Negative450D():
+    comp = MCP100Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller reset monitor, 4.60V threshold, active low output
+def MCP100Negative460D():
+    comp = MCP100Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller reset monitor, 4.75V threshold, active low output
+def MCP100Negative475D():
+    comp = MCP100Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller reset monitor, 4.85V threshold, active low output
+def MCP100Negative485D():
+    comp = MCP100Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller reset monitor, 3.00V threshold, active high output
+def MCP101Negative300D():
+    comp = MCP101Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller reset monitor, 3.15V threshold, active high output
+def MCP101Negative315D():
+    comp = MCP101Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller reset monitor, 4.50V threshold, active high output
+def MCP101Negative450D():
+    comp = MCP101Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller reset monitor, 4.60V threshold, active high output
+def MCP101Negative460D():
+    comp = MCP101Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller reset monitor, 4.75V threshold, active high output
+def MCP101Negative475D():
+    comp = MCP101Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller reset monitor, 4.85V threshold, active high output
+def MCP101Negative485D():
+    comp = MCP101Negative270D()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
+    return comp
+
+# Microcontroller supervisory circuit with internal 5 kΩ pull-up, TO-92
+def MCP130NegativexxxDxTO():
+    comp = MCP120NegativexxxDxTO()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf"
+    return comp
+
+# Microcontroller supervisory circuit with internal 5 kΩ pull-up, TO-92
+def MCP130NegativexxxHxTO():
+    comp = MCP120NegativexxxHxTO()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf"
+    return comp
+
+# Microcontroller supervisory circuit with internal 5 kΩ pull-up, SOIC-8
+def MCP130NegativexxxxSN():
+    comp = MCP120NegativexxxxSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf"
+    return comp
+
+# Microcontroller supervisory circuit with internal 5 kΩ pull-up, SOT-23
+def MCP130NegativexxxxTT():
+    comp = MCP120NegativexxxxTT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 4.00V, SOT-143
+def MIC811JUY():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/mic811.pdf"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 4.38V, SOT-143
+def MIC811MUY():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/mic811.pdf"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 2.63V, SOT-143
+def MIC811RUY():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/mic811.pdf"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 2.93V, SOT-143
+def MIC811SUY():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/mic811.pdf"
+    return comp
+
+# Power supply supervisor, Manual reset, Threshold 3.08V, SOT-143
+def MIC811TUY():
+    comp = MIC811LUY()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-143"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/mic811.pdf"
+    return comp
+
+# Supply-Voltage Supervisors, 2.53V, PDIP-8/SOIC-8
+def TL7702B():
+    comp = TL7702A()
+    comp.datasheet = "http://www.ti.com.cn/cn/lit/ds/symlink/tl7705b.pdf"
+    return comp
+
+# Supply-Voltage Supervisors, 4.55V, PDIP-8/SOIC-8
+def TL7705A():
+    comp = TL7702A()
+    comp.datasheet = "http://www.ti.com.cn/cn/lit/ds/symlink/tl7705a.pdf"
+    return comp
+
+# Supply-Voltage Supervisors, 4.55V, PDIP-8/SOIC-8
+def TL7705B():
+    comp = TL7702A()
+    comp.datasheet = "http://www.ti.com.cn/cn/lit/ds/symlink/tl7705b.pdf"
+    return comp
+
+# Supply-Voltage Supervisors, 7.6V, PDIP-8/SOIC-8
+def TL7709A():
+    comp = TL7702A()
+    comp.datasheet = "http://www.ti.com.cn/cn/lit/ds/symlink/tl7705a.pdf"
+    return comp
+
+# Supply-Voltage Supervisors, 10.8V, PDIP-8/SOIC-8
+def TL7712A():
+    comp = TL7702A()
+    comp.datasheet = "http://www.ti.com.cn/cn/lit/ds/symlink/tl7705a.pdf"
+    return comp
+
+# Supply-Voltage Supervisors, 13.5V, PDIP-8/SOIC-8
+def TL7715A():
+    comp = TL7702A()
+    comp.datasheet = "http://www.ti.com.cn/cn/lit/ds/symlink/tl7705a.pdf"
+    return comp
+
+# Supply-Voltage Supervisors, 3.08V, PDIP-8/SOIC-8
+def TL7733B():
+    comp = TL7702A()
+    comp.datasheet = "http://www.ti.com.cn/cn/lit/ds/symlink/tl7705b.pdf"
+    return comp
+
+# push-pull, active-high, 200mS reset delay, 2.93V threshold voltage, SOT-23
+def TLV810EA29DBZ():
+    comp = TCM810()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tlv803e.pdf"
+    return comp
+
+# Microprocessor Supervisory Circuit, Battery-Backup Power Switching, Power-Fail Comparator, VCC / VBATT 1.0...5.5V, Reset Threshold 4.40V, Reset Pulse Width 200ms, Watchdog Timeout 1.60s, SOIC-8
+def MAX692ACSA():
+    comp = MAX690ACSA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX690A-MAX805L.pdf"
+    return comp
+
+# Microprocessor Supervisory Circuit, Battery-Backup Power Switching, Power-Fail Comparator accuracy ±2%, VCC / VBATT 1.0...5.5V, Reset Threshold 4.65V, Reset Pulse Width 200ms, Watchdog Timeout 1.60s, SOIC-8
+def MAX802LCSA():
+    comp = MAX690ACSA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX690A-MAX805L.pdf"
+    return comp

@@ -1,0 +1,494 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# 400MHz Bandwidth Frequency Synthesizer, LFCSP-20
+def ADF4002BCPZ():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -600, 1000, 1200
+            pin: 1, power, "CPGND", 200, 700, 200, 600
+            pin: 2, power, "AGND", 0, 700, 0, 600
+            pin: 4, input, "RFINB", -600, -200, -500, -200
+            pin: 5, input, "RFINA", -600, -300, -500, -300
+            pin: 7, power, "AVDD", 0, -700, 0, -600
+            pin: 8, input, "REFIN", -600, -500, -500, -500
+            pin: 9, power, "DGND", -200, 700, -200, 600
+            pin: 11, input, "CE", -600, 400, -500, 400
+            pin: 12, input, "CLK", -600, 0, -500, 0
+            pin: 13, input, "DATA", -600, 100, -500, 100
+            pin: 14, input, "LE", -600, 200, -500, 200
+            pin: 15, output, "MUXOUT", 600, 200, 500, 200
+            pin: 16, power, "DVDD", -200, -700, -200, -600
+            pin: 18, power, "VP", 200, -700, 200, -600
+            pin: 19, input, "RSET", -600, 500, -500, 500
+            pin: 20, output, "CP", 600, -200, 500, -200
+            label: params.refdes, 500, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:LFCSP-20-1EP_4x4mm_P0.5mm_EP2.1x2.1mm"
+            description: "400MHz Bandwidth Frequency Synthesizer, LFCSP-20"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4002.pdf"
+            value: "ADF4002BCPZ"
+            refdesPrefix: "U"
+
+# 400MHz Bandwidth Frequency Synthesizer, TSSOP-16
+def ADF4002BRUZ():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -600, 1000, 1200
+            pin: 1, input, "RSET", -600, 500, -500, 500
+            pin: 2, output, "CP", 600, -200, 500, -200
+            pin: 3, power, "CPGND", 200, 700, 200, 600
+            pin: 4, power, "AGND", 0, 700, 0, 600
+            pin: 5, input, "RFINB", -600, -200, -500, -200
+            pin: 6, input, "RFINA", -600, -300, -500, -300
+            pin: 7, power, "AVDD", 0, -700, 0, -600
+            pin: 8, input, "REFIN", -600, -500, -500, -500
+            pin: 9, power, "DGND", -200, 700, -200, 600
+            pin: 10, input, "CE", -600, 400, -500, 400
+            pin: 11, input, "CLK", -600, 0, -500, 0
+            pin: 12, input, "DATA", -600, 100, -500, 100
+            pin: 13, input, "LE", -600, 200, -500, 200
+            pin: 14, output, "MUXOUT", 600, 200, 500, 200
+            pin: 15, power, "DVDD", -200, -700, -200, -600
+            pin: 16, power, "VP", 200, -700, 200, -600
+            label: params.refdes, 500, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "400MHz Bandwidth Frequency Synthesizer, TSSOP-16"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4002.pdf"
+            value: "ADF4002BRUZ"
+            refdesPrefix: "U"
+
+# 0.5-6.1GHz fractional-N PLL, LFCSP-24
+def ADF4158():
+    return create component:
+        pins: 21
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -600, 1200, 1200
+            pin: 1, power, "CPGND", -100, 700, -100, 600
+            pin: 2, power, "AGND", 0, 700, 0, 600
+            pin: 4, input, "RFINB", 700, 300, 600, 300
+            pin: 5, input, "RFINA", 700, 400, 600, 400
+            pin: 6, power, "AVDD", -100, -700, -100, -600
+            pin: 9, input, "REFIN", -700, -300, -600, -300
+            pin: 10, power, "DGND", 100, 700, 100, 600
+            pin: 11, power, "SDGND", 200, 700, 200, 600
+            pin: 12, input, "TXDATA", -700, -100, -600, -100
+            pin: 13, input, "CE", -700, -500, -600, -500
+            pin: 14, input, "CLK", -700, 100, -600, 100
+            pin: 15, input, "DATA", -700, 200, -600, 200
+            pin: 16, input, "LE", -700, 300, -600, 300
+            pin: 17, output, "MUXOUT", 700, 100, 600, 100
+            pin: 18, power, "SDVDD", 0, -700, 0, -600
+            pin: 19, power, "DVDD", 100, -700, 100, -600
+            pin: 20, "SW1", 700, -100, 600, -100
+            pin: 21, "SW2", 700, -500, 600, -500
+            pin: 22, power, "VP", 200, -700, 200, -600
+            pin: 23, "RSET", -700, 500, -600, 500
+            pin: 24, output, "CP", 700, -300, 600, -300
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:LFCSP-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
+            description: "0.5-6.1GHz fractional-N PLL, LFCSP-24"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4158.pdf"
+            value: "ADF4158"
+            refdesPrefix: "U"
+
+# 35-4400MHz fractional-N PLL, LFCSP-32
+def ADF4351():
+    return create component:
+        pins: 33
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1000, 1400, 2000
+            pin: 1, input, "CLK", -800, -600, -700, -600
+            pin: 2, input, "DATA", -800, -500, -700, -500
+            pin: 3, input, "LE", -800, -400, -700, -400
+            pin: 4, input, "CE", -800, -200, -700, -200
+            pin: 5, input, "SW", 800, 800, 700, 800
+            pin: 6, power, "Vp", -400, -1100, -400, -1000
+            pin: 7, input, "CPout", 800, 600, 700, 600
+            pin: 8, power, "CPGND", -400, 1100, -400, 1000
+            pin: 9, power, "AGND", -300, 1100, -300, 1000
+            pin: 10, power, "AVDD", -300, -1100, -300, -1000
+            pin: 11, power, "AGNDVCO", -200, 1100, -200, 1000
+            pin: 12, output, "RF_OUT_A+", 800, -300, 700, -300
+            pin: 13, output, "RF_OUT_A-", 800, -200, 700, -200
+            pin: 14, output, "RF_OUT_B+", 800, 100, 700, 100
+            pin: 15, output, "RF_OUT_B-", 800, 200, 700, 200
+            pin: 16, power, "VVCO", -100, -1100, -100, -1000
+            pin: 17, power, "VVCO", 0, -1100, 0, -1000
+            pin: 18, power, "AGNDVCO", -100, 1100, -100, 1000
+            pin: 19, input, "TEMP", -800, 300, -700, 300
+            pin: 20, input, "VTUNE", 800, 500, 700, 500
+            pin: 21, power, "AGNDVCO", 0, 1100, 0, 1000
+            pin: 22, input, "RSET", -800, 600, -700, 600
+            pin: 23, input, "VCOM", -800, 400, -700, 400
+            pin: 24, input, "VREF", -800, 500, -700, 500
+            pin: 25, input, "LD", 800, -700, 700, -700
+            pin: 26, input, "PDB_RF", -800, -100, -700, -100
+            pin: 27, power, "DGND", 100, 1100, 100, 1000
+            pin: 28, power, "DVDD", 100, -1100, 100, -1000
+            pin: 29, input, "REFIN", -800, 100, -700, 100
+            pin: 30, output, "MUXOUT", 800, -600, 700, -600
+            pin: 31, power, "SDGND", 200, 1100, 200, 1000
+            pin: 32, power, "SDVDD", 300, -1100, 300, -1000
+            pin: 33, power, "EP", 300, 1100, 300, 1000
+            label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.25x3.25mm"
+            description: "35-4400MHz fractional-N PLL, LFCSP-32"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4351.pdf"
+            value: "ADF4351"
+            refdesPrefix: "U"
+
+# Clock Phase-Lock Loop Clock Driver, 24-200MHz, 3.3V, SOIC-8/TSSOP-8
+def CDCVF2505():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "CLKIN", -500, 0, -400, 0
+            pin: 2, io, "1Y1", 500, 0, 400, 0
+            pin: 3, io, "1Y0", 500, -100, 400, -100
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, io, "1Y2", 500, 200, 400, 200
+            pin: 6, power, "VDD", 0, -400, 0, -300
+            pin: 7, io, "1Y3", 500, 100, 400, 100
+            pin: 8, io, "CLKOUT", 500, -200, 400, -200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Clock Phase-Lock Loop Clock Driver, 24-200MHz, 3.3V, SOIC-8/TSSOP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/cdcvf2505.pdf"
+            value: "CDCVF2505"
+            refdesPrefix: "U"
+
+# Fractional-N Clock Synthesizer & Clock Multiplier, MSOP-10
+def CS2000NegativeCP():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -500, 1200, 900
+            pin: 1, power, "VD", 0, -600, 0, -500
+            pin: 2, power, "GND", 0, 500, 0, 400
+            pin: 3, output, "CLK_OUT", 700, -100, 600, -100
+            pin: 4, output, "AUX_OUT", 700, 0, 600, 0
+            pin: 5, input, "CLK_IN", -700, 0, -600, 0
+            pin: 6, output, "XTO", -700, 300, -600, 300
+            pin: 7, input, "XTI/REF_CLK", -700, 200, -600, 200
+            pin: 8, input, "AD0/~{CS}", -700, -200, -600, -200
+            pin: 9, input, "SCL/CCLK", -700, -300, -600, -300
+            pin: 10, io, "SDA/CDIN", -700, -400, -600, -400
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
+            description: "Fractional-N Clock Synthesizer & Clock Multiplier, MSOP-10"
+            datasheet: "https://statics.cirrus.com/pubs/proDatasheet/CS2000-CP_F3.pdf"
+            value: "CS2000-CP"
+            refdesPrefix: "U"
+
+# User configurable clock up to 160 MHz, SSOP-28
+def ICS525Negative01R():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -1400, 600, 2800
+            pin: 1, input, "R5", -400, -400, -300, -400
+            pin: 2, input, "R6", -400, -300, -300, -300
+            pin: 3, input, "S0", -400, -100, -300, -100
+            pin: 4, input, "S1", -400, 0, -300, 0
+            pin: 5, input, "S2", -400, 100, -300, 100
+            pin: 6, power, "VDD", -100, -1500, -100, -1400
+            pin: 7, input, "X1/ICLK", -400, -1200, -300, -1200
+            pin: 8, output, "X2", -400, -1100, -300, -1100
+            pin: 9, power, "GND", 0, 1500, 0, 1400
+            pin: 10, input, "V0", -400, 300, -300, 300
+            pin: 11, input, "V1", -400, 400, -300, 400
+            pin: 12, input, "V2", -400, 500, -300, 500
+            pin: 13, input, "V3", -400, 600, -300, 600
+            pin: 14, input, "V4", -400, 700, -300, 700
+            pin: 15, input, "V5", -400, 800, -300, 800
+            pin: 16, input, "V6", -400, 900, -300, 900
+            pin: 17, input, "V7", -400, 1000, -300, 1000
+            pin: 18, input, "V8", -400, 1100, -300, 1100
+            pin: 19, input, "~{PD}", -400, 1300, -300, 1300
+            pin: 21, io, "CLK", 400, -100, 300, -100
+            pin: 22, io, "REF", 400, 100, 300, 100
+            pin: 23, power, "VDD", 100, -1500, 100, -1400
+            pin: 24, input, "R0", -400, -900, -300, -900
+            pin: 25, input, "R1", -400, -800, -300, -800
+            pin: 26, input, "R2", -400, -700, -300, -700
+            pin: 27, input, "R3", -400, -600, -300, -600
+            pin: 28, input, "R4", -400, -500, -300, -500
+            label: params.refdes, -200, -1450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-28_3.9x9.9mm_P0.635mm"
+            description: "User configurable clock up to 160 MHz, SSOP-28"
+            datasheet: "https://www.idt.com/document/dst/525-01-02-datasheet"
+            value: "ICS525-01R"
+            refdesPrefix: "U"
+
+# Jitter Attenuator/Clock Multiplier, 2 channel, Fractional, 0.001-1028 MHz, QFN-44
+def Si5342ANegativeD():
+    return create component:
+        pins: 38
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1500, 1400, 3000
+            pin: 1, input, "IN1", -800, -1100, -700, -1100
+            pin: 2, input, "IN1b", -800, -1000, -700, -1000
+            pin: 3, input, "IN_SEL0", -800, 700, -700, 700
+            pin: 4, input, "X1", -800, -200, -700, -200
+            pin: 5, input, "XA", -800, -100, -700, -100
+            pin: 6, input, "XB", -800, 100, -700, 100
+            pin: 7, input, "X2", -800, 200, -700, 200
+            pin: 8, power, "VDDA", -300, -1600, -300, -1500
+            pin: 10, input, "IN2", -800, -800, -700, -800
+            pin: 11, input, "IN2b", -800, -700, -700, -700
+            pin: 12, input, "~{OE}", -800, 500, -700, 500
+            pin: 13, io, "SDA/SDIO", -800, 1100, -700, 1100
+            pin: 14, input, "SCLK", -800, 1300, -700, 1300
+            pin: 15, io, "A1/SDO", -800, 1200, -700, 1200
+            pin: 16, input, "A0/~{CS}", -800, 1400, -700, 1400
+            pin: 17, input, "~{RST}", -800, 400, -700, 400
+            pin: 18, power, "VDDO0", 200, -1600, 200, -1500
+            pin: 19, output, "OUT0b", 800, -1300, 700, -1300
+            pin: 20, output, "OUT0", 800, -1400, 700, -1400
+            pin: 21, power, "VDD", -200, -1600, -200, -1500
+            pin: 23, power, "VDDO1", 300, -1600, 300, -1500
+            pin: 24, output, "OUT1b", 800, -1000, 700, -1000
+            pin: 25, output, "OUT1", 800, -1100, 700, -1100
+            pin: 26, power, "VDDS", 0, -1600, 0, -1500
+            pin: 27, output, "~{LOL}", 800, 0, 700, 0
+            pin: 28, output, "~{LOS_XAXB}", 800, -300, 700, -300
+            pin: 30, output, "~{LOS0}", 800, -800, 700, -800
+            pin: 31, output, "~{LOS1}", 800, -700, 700, -700
+            pin: 33, output, "~{INTR}", 800, -100, 700, -100
+            pin: 35, output, "~{LOS2}", 800, -600, 700, -600
+            pin: 36, output, "~{LOS3}", 800, -500, 700, -500
+            pin: 37, input, "IN_SEL1", -800, 800, -700, 800
+            pin: 38, input, "I2C_SEL", -800, 1000, -700, 1000
+            pin: 41, input, "IN3/FB_IN", -800, -500, -700, -500
+            pin: 42, input, "IN3b/FB_INb", -800, -400, -700, -400
+            pin: 43, input, "IN0", -800, -1400, -700, -1400
+            pin: 44, input, "IN0b", -800, -1300, -700, -1300
+            pin: 45, power, "GND", 0, 1600, 0, 1500
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm"
+            description: "Jitter Attenuator/Clock Multiplier, 2 channel, Fractional, 0.001-1028 MHz, QFN-44"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+            value: "Si5342A-D"
+            refdesPrefix: "U"
+
+# Jitter Attenuator/Clock Multiplier, 4 channel, Fractional, 0.001-1028 MHz, QFN-44
+def Si5344ANegativeD():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1500, 1600, 3000
+            pin: 1, input, "IN1", -900, -1100, -800, -1100
+            pin: 2, input, "IN1b", -900, -1000, -800, -1000
+            pin: 3, input, "IN_SEL0", -900, 700, -800, 700
+            pin: 4, input, "X1", -900, -200, -800, -200
+            pin: 5, input, "XA", -900, -100, -800, -100
+            pin: 6, input, "XB", -900, 100, -800, 100
+            pin: 7, input, "X2", -900, 200, -800, 200
+            pin: 8, power, "VDDA", -400, -1600, -400, -1500
+            pin: 10, input, "IN2", -900, -800, -800, -800
+            pin: 11, input, "IN2b", -900, -700, -800, -700
+            pin: 12, input, "~{OE}", -900, 500, -800, 500
+            pin: 13, io, "SDA/SDIO", -900, 1100, -800, 1100
+            pin: 14, input, "SCLK", -900, 1300, -800, 1300
+            pin: 15, io, "A1/SDO", -900, 1200, -800, 1200
+            pin: 16, input, "A0/~{CS}", -900, 1400, -800, 1400
+            pin: 17, input, "~{RST}", -900, 400, -800, 400
+            pin: 18, power, "VDDO0", 100, -1600, 100, -1500
+            pin: 19, output, "OUT0b", 900, -1300, 800, -1300
+            pin: 20, output, "OUT0", 900, -1400, 800, -1400
+            pin: 21, power, "VDD", -300, -1600, -300, -1500
+            pin: 23, power, "VDDO1", 200, -1600, 200, -1500
+            pin: 24, output, "OUT1b", 900, -1000, 800, -1000
+            pin: 25, output, "OUT1", 900, -1100, 800, -1100
+            pin: 26, power, "VDDS", -100, -1600, -100, -1500
+            pin: 27, output, "~{LOL}", 900, 100, 800, 100
+            pin: 28, output, "~{LOS_XAXB}", 900, -200, 800, -200
+            pin: 29, power, "VDDO2", 300, -1600, 300, -1500
+            pin: 30, output, "OUT2b", 900, -700, 800, -700
+            pin: 31, output, "OUT2", 900, -800, 800, -800
+            pin: 33, output, "~{INTR}", 900, 0, 800, 0
+            pin: 34, power, "VDDO3", 400, -1600, 400, -1500
+            pin: 35, output, "OUT3b", 900, -400, 800, -400
+            pin: 36, output, "OUT3", 900, -500, 800, -500
+            pin: 37, input, "IN_SEL1", -900, 800, -800, 800
+            pin: 38, input, "I2C_SEL", -900, 1000, -800, 1000
+            pin: 41, input, "IN3/FB_IN", -900, -500, -800, -500
+            pin: 42, input, "IN3b/FB_INb", -900, -400, -800, -400
+            pin: 43, input, "IN0", -900, -1400, -800, -1400
+            pin: 44, input, "IN0b", -900, -1300, -800, -1300
+            pin: 45, power, "GND", 0, 1600, 0, 1500
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm"
+            description: "Jitter Attenuator/Clock Multiplier, 4 channel, Fractional, 0.001-1028 MHz, QFN-44"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+            value: "Si5344A-D"
+            refdesPrefix: "U"
+
+# Jitter Attenuator/Clock Multiplier, 10-channel, Fractional, 0.001-1028 MHz, QFN-64
+def Si5345ANegativeD():
+    return create component:
+        pins: 58
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1000, -1700, 2000, 3400
+            pin: 1, input, "IN1", -1100, -1300, -1000, -1300
+            pin: 2, input, "IN1b", -1100, -1200, -1000, -1200
+            pin: 3, input, "IN_SEL0", -1100, 600, -1000, 600
+            pin: 4, input, "IN_SEL1", -1100, 700, -1000, 700
+            pin: 6, input, "~{RST}", -1100, 300, -1000, 300
+            pin: 7, input, "X1", -1100, -400, -1000, -400
+            pin: 8, input, "XA", -1100, -300, -1000, -300
+            pin: 9, input, "XB", -1100, 0, -1000, 0
+            pin: 10, input, "X2", -1100, 100, -1000, 100
+            pin: 11, input, "~{OE}", -1100, 400, -1000, 400
+            pin: 12, output, "~{INTR}", 1100, 1500, 1000, 1500
+            pin: 13, power, "VDDA", -600, -1800, -600, -1700
+            pin: 14, input, "IN2", -1100, -1000, -1000, -1000
+            pin: 15, input, "IN2b", -1100, -900, -1000, -900
+            pin: 16, input, "SCLK", -1100, 1500, -1000, 1500
+            pin: 17, io, "A1/SDO", -1100, 1400, -1000, 1400
+            pin: 18, io, "SDA/SDIO", -1100, 1300, -1000, 1300
+            pin: 19, input, "A0/~{CS}", -1100, 1600, -1000, 1600
+            pin: 22, power, "VDDO0", -300, -1800, -300, -1700
+            pin: 23, output, "OUT0b", 1100, -1500, 1000, -1500
+            pin: 24, output, "OUT0", 1100, -1600, 1000, -1600
+            pin: 25, input, "FDEC", -1100, 1000, -1000, 1000
+            pin: 26, power, "VDDO1", -200, -1800, -200, -1700
+            pin: 27, output, "OUT1b", 1100, -1200, 1000, -1200
+            pin: 28, output, "OUT1", 1100, -1300, 1000, -1300
+            pin: 29, power, "VDDO2", -100, -1800, -100, -1700
+            pin: 30, output, "OUT2b", 1100, -900, 1000, -900
+            pin: 31, output, "OUT2", 1100, -1000, 1000, -1000
+            pin: 32, power, "VDD", -500, -1800, -500, -1700
+            pin: 33, power, "VDDO3", 0, -1800, 0, -1700
+            pin: 34, output, "OUT3b", 1100, -600, 1000, -600
+            pin: 35, output, "OUT3", 1100, -700, 1000, -700
+            pin: 36, power, "VDDO4", 100, -1800, 100, -1700
+            pin: 37, output, "OUT4b", 1100, -300, 1000, -300
+            pin: 38, output, "OUT4", 1100, -400, 1000, -400
+            pin: 39, input, "I2C_SEL", -1100, 1200, -1000, 1200
+            pin: 40, power, "VDDO5", 200, -1800, 200, -1700
+            pin: 41, output, "OUT5b", 1100, 0, 1000, 0
+            pin: 42, output, "OUT5", 1100, -100, 1000, -100
+            pin: 43, power, "VDDO6", 300, -1800, 300, -1700
+            pin: 44, output, "OUT6b", 1100, 300, 1000, 300
+            pin: 45, output, "OUT6", 1100, 200, 1000, 200
+            pin: 47, output, "~{LOL}", 1100, 1600, 1000, 1600
+            pin: 48, input, "FINC", -1100, 900, -1000, 900
+            pin: 49, power, "VDDO7", 400, -1800, 400, -1700
+            pin: 50, output, "OUT7b", 1100, 600, 1000, 600
+            pin: 51, output, "OUT7", 1100, 500, 1000, 500
+            pin: 52, power, "VDDO8", 500, -1800, 500, -1700
+            pin: 53, output, "OUT8b", 1100, 900, 1000, 900
+            pin: 54, output, "OUT8", 1100, 800, 1000, 800
+            pin: 57, power, "VDDO9", 600, -1800, 600, -1700
+            pin: 58, output, "OUT9b", 1100, 1200, 1000, 1200
+            pin: 59, output, "OUT9", 1100, 1100, 1000, 1100
+            pin: 61, input, "IN3/FB_IN", -1100, -700, -1000, -700
+            pin: 62, input, "IN3b/FB_INb", -1100, -600, -1000, -600
+            pin: 63, input, "IN0", -1100, -1600, -1000, -1600
+            pin: 64, input, "IN0b", -1100, -1500, -1000, -1500
+            pin: 65, power, "GND", 0, 1800, 0, 1700
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP5.2x5.2mm"
+            description: "Jitter Attenuator/Clock Multiplier, 10-channel, Fractional, 0.001-1028 MHz, QFN-64"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+            value: "Si5345A-D"
+            refdesPrefix: "U"
+
+# 137.5-4400MHz fractional-N PLL, LFCSP-32
+def ADF4350():
+    comp = ADF4351()
+    comp.footprint = "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.25x3.25mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4350.pdf"
+    return comp
+
+# User configurable clock up to 200 MHz, SSOP-28
+def ICS525RNegative02():
+    comp = ICS525Negative01R()
+    comp.footprint = "Package_SO:SSOP-28_3.9x9.9mm_P0.635mm"
+    comp.datasheet = "https://www.idt.com/document/dst/525-01-02-datasheet"
+    return comp
+
+# Jitter Attenuator/Clock Multiplier, 2 channel, Fractional, 0.001-350 MHz, QFN-44
+def Si5342BNegativeD():
+    comp = Si5342ANegativeD()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+    return comp
+
+# Jitter Attenuator/Clock Multiplier, 2 channel, Integer, 0.001-1028 MHz, QFN-44
+def Si5342CNegativeD():
+    comp = Si5342ANegativeD()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+    return comp
+
+# Jitter Attenuator/Clock Multiplier, 2 channel, Integer, 0.001-350 MHz, QFN-44
+def Si5342DNegativeD():
+    comp = Si5342ANegativeD()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+    return comp
+
+# Jitter Attenuator/Clock Multiplier, 4 channel, Fractional, 0.001-350 MHz, QFN-44
+def Si5344BNegativeD():
+    comp = Si5344ANegativeD()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+    return comp
+
+# Jitter Attenuator/Clock Multiplier, 4 channel, Integer, 0.001-1028 MHz, QFN-44
+def Si5344CNegativeD():
+    comp = Si5344ANegativeD()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+    return comp
+
+# Jitter Attenuator/Clock Multiplier, 4 channel, Integer, 0.001-350 MHz, QFN-44
+def Si5344DNegativeD():
+    comp = Si5344ANegativeD()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+    return comp
+
+# Jitter Attenuator/Clock Multiplier, 10-channel, Fractional, 0.001-350 MHz, QFN-64
+def Si5345BNegativeD():
+    comp = Si5345ANegativeD()
+    comp.footprint = "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP5.2x5.2mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+    return comp
+
+# Jitter Attenuator/Clock Multiplier, 10-channel, Integer, 0.001-1028 MHz, QFN-64
+def Si5345CNegativeD():
+    comp = Si5345ANegativeD()
+    comp.footprint = "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP5.2x5.2mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+    return comp
+
+# Jitter Attenuator/Clock Multiplier, 10-channel, Integer, 0.001-350 MHz, QFN-64
+def Si5345DNegativeD():
+    comp = Si5345ANegativeD()
+    comp.footprint = "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP5.2x5.2mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si5345-44-42-D-DataSheet.pdf"
+    return comp

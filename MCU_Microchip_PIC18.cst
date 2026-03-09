@@ -1,0 +1,3416 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# 18-Pin Flash Microcontroller 4K Flash 256byte RAM
+def PIC18F1220NegativeSO():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1200, -600, 2400, 1100
+            pin: 1, input, "RA0/AN0", -1300, -300, -1200, -300
+            pin: 2, input, "RA1/AN1/LVDIN", -1300, -200, -1200, -200
+            pin: 3, input, "RA4/TOCKI", -1300, 100, -1200, 100
+            pin: 4, input, "~{MCLR}/Vpp/RA5", -1300, -400, -1200, -400
+            pin: 5, power, "Vss", 0, 600, 0, 500
+            pin: 6, input, "RA2/AN2/Vref-", -1300, -100, -1200, -100
+            pin: 7, input, "RA3/AN3/Vref+", -1300, 0, -1200, 0
+            pin: 8, input, "INT0/AN4/RB0", 1300, -400, 1200, -400
+            pin: 9, input, "INT1/CK/TX/AN5/RB1", 1300, -300, 1200, -300
+            pin: 10, input, "KBI0/DT/RX/AN6/RB4", 1300, 0, 1200, 0
+            pin: 11, input, "KBI1/PGM/RB5", 1300, 100, 1200, 100
+            pin: 12, input, "KBI2/P1C/T13CKI/T1OSO/PGC/RB6", 1300, 200, 1200, 200
+            pin: 13, input, "KBI3/P1D/T1OSI/PGD/RB7", 1300, 300, 1200, 300
+            pin: 14, power, "Vdd", 0, -700, 0, -600
+            pin: 15, input, "OSC2/CLKO/RA6", -1300, 300, -1200, 300
+            pin: 16, input, "OSC1/CLKI/RA7", -1300, 200, -1200, 200
+            pin: 17, input, "INT2/P1B/RB2", 1300, -200, 1200, -200
+            pin: 18, input, "P1A/CCP1/RB3", 1300, -100, 1200, -100
+            label: params.refdes, -550, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
+            description: "18-Pin Flash Microcontroller 4K Flash 256byte RAM"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39605F.pdf"
+            value: "PIC18F1220-SO"
+            refdesPrefix: "U"
+
+# 8K Flash, 512 SRAM, 256 EEPROM, USB, nanoWatt XLP, DIP20
+def PIC18F13K50NegativeEP():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1350, -650, 2700, 1300
+            pin: 1, power, "VDD", 0, -800, 0, -650
+            pin: 2, io, "RA5/IOCA5/OSC1/CLKIN", -1500, -100, -1350, -100
+            pin: 3, io, "RA4/IOCA3/AN3/OSC2/CLKOUT", -1500, -200, -1350, -200
+            pin: 4, input, "RA3/IOCA3/~{MCLR}/Vpp", -1500, -300, -1350, -300
+            pin: 5, io, "T0CKI/CCP1/P1A/RC5", 1500, 0, 1350, 0
+            pin: 6, io, "SRQ/C12OUT/P1B/RC4", 1500, -100, 1350, -100
+            pin: 7, io, "PGM/C12IN3-/P1C/AN7/RC3", 1500, -200, 1350, -200
+            pin: 8, io, "T1OSCI/T13CKI/SS/AN8/RC6", 1500, 100, 1350, 100
+            pin: 9, io, "T1OSCO/SDO/AN9/RC7", 1500, 200, 1350, 200
+            pin: 10, io, "RB7/IOCB7/TX/CK", -1500, 500, -1350, 500
+            pin: 11, io, "RB6/IOCB6/SCK/SCL", -1500, 400, -1350, 400
+            pin: 12, io, "RB5/IOCB5/AN11/RX/DT", -1500, 300, -1350, 300
+            pin: 13, io, "RB4/IOCB4/AN10/SDI/SDA", -1500, 200, -1350, 200
+            pin: 14, io, "INT2/CVREF/C12IN2-/P1D/AN6/RC2", 1500, -300, 1350, -300
+            pin: 15, io, "INT1/C12IN1-/VREF-AN5/RC1", 1500, -400, 1350, -400
+            pin: 16, io, "INT0/C12IN+/VREF+/AN4/RC0", 1500, -500, 1350, -500
+            pin: 17, "VUSB", 1500, 400, 1350, 400
+            pin: 18, io, "RA1/IOCA1/D-/PGC", -1500, -400, -1350, -400
+            pin: 19, io, "RA0/IOCA0/D+/PGD", -1500, -500, -1350, -500
+            pin: 20, power, "VSS", 0, 800, 0, 650
+            label: params.refdes, -1300, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-20_W7.62mm"
+            description: "8K Flash, 512 SRAM, 256 EEPROM, USB, nanoWatt XLP, DIP20"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+            value: "PIC18F13K50-EP"
+            refdesPrefix: "U"
+
+# 8K Flash, 512 SRAM, 256 EEPROM, USB, nanoWatt XLP, SOIC20
+def PIC18F13K50NegativeESO():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1350, -650, 2700, 1300
+            pin: 1, power, "VDD", 0, -800, 0, -650
+            pin: 2, io, "RA5/IOCA5/OSC1/CLKIN", -1500, -100, -1350, -100
+            pin: 3, io, "RA4/IOCA3/AN3/OSC2/CLKOUT", -1500, -200, -1350, -200
+            pin: 4, input, "RA3/IOCA3/~{MCLR}/Vpp", -1500, -300, -1350, -300
+            pin: 5, io, "T0CKI/CCP1/P1A/RC5", 1500, 0, 1350, 0
+            pin: 6, io, "SRQ/C12OUT/P1B/RC4", 1500, -100, 1350, -100
+            pin: 7, io, "PGM/C12IN3-/P1C/AN7/RC3", 1500, -200, 1350, -200
+            pin: 8, io, "T1OSCI/T13CKI/SS/AN8/RC6", 1500, 100, 1350, 100
+            pin: 9, io, "T1OSCO/SDO/AN9/RC7", 1500, 200, 1350, 200
+            pin: 10, io, "RB7/IOCB7/TX/CK", -1500, 500, -1350, 500
+            pin: 11, io, "RB6/IOCB6/SCK/SCL", -1500, 400, -1350, 400
+            pin: 12, io, "RB5/IOCB5/AN11/RX/DT", -1500, 300, -1350, 300
+            pin: 13, io, "RB4/IOCB4/AN10/SDI/SDA", -1500, 200, -1350, 200
+            pin: 14, io, "INT2/CVREF/C12IN2-/P1D/AN6/RC2", 1500, -300, 1350, -300
+            pin: 15, io, "INT1/C12IN1-/VREF-AN5/RC1", 1500, -400, 1350, -400
+            pin: 16, io, "INT0/C12IN+/VREF+/AN4/RC0", 1500, -500, 1350, -500
+            pin: 17, "VUSB", 1500, 400, 1350, 400
+            pin: 18, io, "RA1/IOCA1/D-/PGC", -1500, -400, -1350, -400
+            pin: 19, io, "RA0/IOCA0/D+/PGD", -1500, -500, -1350, -500
+            pin: 20, power, "VSS", 0, 800, 0, 650
+            label: params.refdes, -1300, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+            description: "8K Flash, 512 SRAM, 256 EEPROM, USB, nanoWatt XLP, SOIC20"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+            value: "PIC18F13K50-ESO"
+            refdesPrefix: "U"
+
+# 8K Flash, 512 SRAM, 256 EEPROM, USB, nanoWatt XLP, SSOP20
+def PIC18F13K50NegativeESS():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1350, -650, 2700, 1300
+            pin: 1, power, "VDD", 0, -800, 0, -650
+            pin: 2, io, "RA5/IOCA5/OSC1/CLKIN", -1500, -100, -1350, -100
+            pin: 3, io, "RA4/IOCA3/AN3/OSC2/CLKOUT", -1500, -200, -1350, -200
+            pin: 4, input, "RA3/IOCA3/~{MCLR}/Vpp", -1500, -300, -1350, -300
+            pin: 5, io, "T0CKI/CCP1/P1A/RC5", 1500, 0, 1350, 0
+            pin: 6, io, "SRQ/C12OUT/P1B/RC4", 1500, -100, 1350, -100
+            pin: 7, io, "PGM/C12IN3-/P1C/AN7/RC3", 1500, -200, 1350, -200
+            pin: 8, io, "T1OSCI/T13CKI/SS/AN8/RC6", 1500, 100, 1350, 100
+            pin: 9, io, "T1OSCO/SDO/AN9/RC7", 1500, 200, 1350, 200
+            pin: 10, io, "RB7/IOCB7/TX/CK", -1500, 500, -1350, 500
+            pin: 11, io, "RB6/IOCB6/SCK/SCL", -1500, 400, -1350, 400
+            pin: 12, io, "RB5/IOCB5/AN11/RX/DT", -1500, 300, -1350, 300
+            pin: 13, io, "RB4/IOCB4/AN10/SDI/SDA", -1500, 200, -1350, 200
+            pin: 14, io, "INT2/CVRef/C12IN2-/P1D/AN6/RC2", 1500, -300, 1350, -300
+            pin: 15, io, "INT1/C12IN1-/VREF-AN5/RC1", 1500, -400, 1350, -400
+            pin: 16, io, "INT0/C12IN+/VREF+/AN4/RC0", 1500, -500, 1350, -500
+            pin: 17, "VUSB", 1500, 400, 1350, 400
+            pin: 18, io, "RA1/IOCA1/D-/PGC", -1500, -400, -1350, -400
+            pin: 19, io, "RA0/IOCA0/D+/PGD", -1500, -500, -1350, -500
+            pin: 20, power, "VSS", 0, 800, 0, 650
+            label: params.refdes, -1300, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
+            description: "8K Flash, 512 SRAM, 256 EEPROM, USB, nanoWatt XLP, SSOP20"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+            value: "PIC18F13K50-ESS"
+            refdesPrefix: "U"
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, QFN28
+def PIC18F2331NegativeIML():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -1050, 2100, 2100
+            pin: 1, io, "RA2/AN2/Vref-/CAP1/INDX", -1200, -500, -1050, -500
+            pin: 2, io, "RA3/AN3/Vref+/CAP2/QEA", -1200, -400, -1050, -400
+            pin: 3, io, "RA4/AN4/CAP3/QEB", -1200, -300, -1050, -300
+            pin: 4, power, "AVDD", -100, -1200, -100, -1050
+            pin: 5, power, "AVSS", -100, 1200, -100, 1050
+            pin: 6, io, "RA7/OSC1/CLKI", -1200, -100, -1050, -100
+            pin: 7, io, "RA6/OSC2/CLKO", -1200, -200, -1050, -200
+            pin: 8, io, "T1OSO/T1CKI/RC0", 1200, -700, 1050, -700
+            pin: 9, io, "~{FLTA}/T1OSI/CCP2/RC1", 1200, -600, 1050, -600
+            pin: 10, io, "~{FLTB}/CCP1/RC2", 1200, -500, 1050, -500
+            pin: 11, io, "INT0/T5CKI/T0CKI/RC3", 1200, -400, 1050, -400
+            pin: 12, io, "INT1/SDI/SDA/RC4", 1200, -300, 1050, -300
+            pin: 13, io, "INT2/SCK/SCL/RC5", 1200, -200, 1050, -200
+            pin: 14, io, "TX/~{SS}/CK/RC6", 1200, -100, 1050, -100
+            pin: 15, io, "RX/SDO/DT/RC7", 1200, 0, 1050, 0
+            pin: 16, power, "VSS", 100, 1200, 100, 1050
+            pin: 17, power, "VDD", 100, -1200, 100, -1050
+            pin: 18, io, "RB0/PWM0", -1200, 100, -1050, 100
+            pin: 19, io, "RB1/PWM1", -1200, 200, -1050, 200
+            pin: 20, io, "RB2/PWM2", -1200, 300, -1050, 300
+            pin: 21, io, "RB3/PWM3", -1200, 400, -1050, 400
+            pin: 22, io, "RB4/KBI0/PWM5", -1200, 500, -1050, 500
+            pin: 23, io, "RB5/KBI1/PWM4/PGM", -1200, 600, -1050, 600
+            pin: 24, io, "RB6/KBI2/PGC", -1200, 700, -1050, 700
+            pin: 25, io, "RB7/KBI3/PGD", -1200, 800, -1050, 800
+            pin: 26, input, "~{MCLR}/Vpp", -1200, -900, -1050, -900
+            pin: 27, io, "RA0/AN0", -1200, -700, -1050, -700
+            pin: 28, io, "RA1/AN1", -1200, -600, -1050, -600
+            label: params.refdes, -1000, -1100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+            description: "8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, QFN28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+            value: "PIC18F2331-IML"
+            refdesPrefix: "U"
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, SOIC28
+def PIC18F2331NegativeISO():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -1050, 2100, 2100
+            pin: 1, input, "~{MCLR}/Vpp", -1200, -900, -1050, -900
+            pin: 2, io, "RA0/AN0", -1200, -700, -1050, -700
+            pin: 3, io, "RA1/AN1", -1200, -600, -1050, -600
+            pin: 4, io, "RA2/AN2/Vref-/CAP1/INDX", -1200, -500, -1050, -500
+            pin: 5, io, "RA3/AN3/Vref+/CAP2/QEA", -1200, -400, -1050, -400
+            pin: 6, io, "RA4/AN4/CAP3/QEB", -1200, -300, -1050, -300
+            pin: 7, power, "AVDD", -100, -1200, -100, -1050
+            pin: 8, power, "AVSS", -100, 1200, -100, 1050
+            pin: 9, io, "RA7/OSC1/CLKI", -1200, -100, -1050, -100
+            pin: 10, io, "RA6/OSC2/CLKO", -1200, -200, -1050, -200
+            pin: 11, io, "T1OSO/T1CKI/RC0", 1200, -700, 1050, -700
+            pin: 12, io, "~{FLTA}/T1OSI/CCP2/RC1", 1200, -600, 1050, -600
+            pin: 13, io, "~{FLTB}/CCP1/RC2", 1200, -500, 1050, -500
+            pin: 14, io, "INT0/T5CKI/T0CKI/RC3", 1200, -400, 1050, -400
+            pin: 15, io, "INT1/SDI/SDA/RC4", 1200, -300, 1050, -300
+            pin: 16, io, "INT2/SCK/SCL/RC5", 1200, -200, 1050, -200
+            pin: 17, io, "TX/~{SS}/CK/RC6", 1200, -100, 1050, -100
+            pin: 18, io, "RX/SDO/DT/RC7", 1200, 0, 1050, 0
+            pin: 19, power, "VSS", 100, 1200, 100, 1050
+            pin: 20, power, "VDD", 100, -1200, 100, -1050
+            pin: 21, io, "RB0/PWM0", -1200, 100, -1050, 100
+            pin: 22, io, "RB1/PWM1", -1200, 200, -1050, 200
+            pin: 23, io, "RB2/PWM2", -1200, 300, -1050, 300
+            pin: 24, io, "RB3/PWM3", -1200, 400, -1050, 400
+            pin: 25, io, "RB4/KBI0/PWM5", -1200, 500, -1050, 500
+            pin: 26, io, "RB5/KBI1/PWM4/PGM", -1200, 600, -1050, 600
+            pin: 27, io, "RB6/KBI2/PGC", -1200, 700, -1050, 700
+            pin: 28, io, "RB7/KBI3/PGD", -1200, 800, -1050, 800
+            label: params.refdes, -1000, -1100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+            description: "8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, SOIC28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+            value: "PIC18F2331-ISO"
+            refdesPrefix: "U"
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, SPDIP28
+def PIC18F2331NegativeISP():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -1050, 2100, 2100
+            pin: 1, input, "~{MCLR}/Vpp", -1200, -900, -1050, -900
+            pin: 2, io, "RA0/AN0", -1200, -700, -1050, -700
+            pin: 3, io, "RA1/AN1", -1200, -600, -1050, -600
+            pin: 4, io, "RA2/AN2/Vref-/CAP1/INDX", -1200, -500, -1050, -500
+            pin: 5, io, "RA3/AN3/Vref+/CAP2/QEA", -1200, -400, -1050, -400
+            pin: 6, io, "RA4/AN4/CAP3/QEB", -1200, -300, -1050, -300
+            pin: 7, power, "AVDD", -100, -1200, -100, -1050
+            pin: 8, power, "AVSS", -100, 1200, -100, 1050
+            pin: 9, io, "RA7/OSC1/CLKI", -1200, -100, -1050, -100
+            pin: 10, io, "RA6/OSC2/CLKO", -1200, -200, -1050, -200
+            pin: 11, io, "T1OSO/T1CKI/RC0", 1200, -700, 1050, -700
+            pin: 12, io, "~{FLTA}/T1OSI/CCP2/RC1", 1200, -600, 1050, -600
+            pin: 13, io, "~{FLTB}/CCP1/RC2", 1200, -500, 1050, -500
+            pin: 14, io, "INT0/T5CKI/T0CKI/RC3", 1200, -400, 1050, -400
+            pin: 15, io, "INT1/SDI/SDA/RC4", 1200, -300, 1050, -300
+            pin: 16, io, "INT2/SCK/SCL/RC5", 1200, -200, 1050, -200
+            pin: 17, io, "TX/~{SS}/CK/RC6", 1200, -100, 1050, -100
+            pin: 18, io, "RX/SDO/DT/RC7", 1200, 0, 1050, 0
+            pin: 19, power, "VSS", 100, 1200, 100, 1050
+            pin: 20, power, "VDD", 100, -1200, 100, -1050
+            pin: 21, io, "RB0/PWM0", -1200, 100, -1050, 100
+            pin: 22, io, "RB1/PWM1", -1200, 200, -1050, 200
+            pin: 23, io, "RB2/PWM2", -1200, 300, -1050, 300
+            pin: 24, io, "RB3/PWM3", -1200, 400, -1050, 400
+            pin: 25, io, "RB4/KBI0/PWM5", -1200, 500, -1050, 500
+            pin: 26, io, "RB5/KBI1/PWM4/PGM", -1200, 600, -1050, 600
+            pin: 27, io, "RB6/KBI2/PGC", -1200, 700, -1050, 700
+            pin: 28, io, "RB7/KBI3/PGD", -1200, 800, -1050, 800
+            label: params.refdes, -1000, -1100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W7.62mm"
+            description: "8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, SPDIP28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+            value: "PIC18F2331-ISP"
+            refdesPrefix: "U"
+
+# 8K Flash, 512Byte RAM, 256Byte EEPROM, PIC18 Microcontroller ADC PWM SPI I2C USART in SSOP28 package
+def PIC18F23K20_ISS():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -900, 1400, 1800
+            pin: 1, io, "~{MCLR}/RE3", -800, -100, -700, -100
+            pin: 2, io, "RA0/AN0", -800, -800, -700, -800
+            pin: 3, io, "RA1/AN1", -800, -700, -700, -700
+            pin: 4, io, "RA2/Vref-AN2", -800, -600, -700, -600
+            pin: 5, io, "RA3/Vref+AN3", -800, -500, -700, -500
+            pin: 6, power, "RA4", -800, -400, -700, -400
+            pin: 7, io, "RA5/AN4", -800, -300, -700, -300
+            pin: 8, power, "Vss", -200, 1000, -200, 900
+            pin: 9, input, "RA7/OSC1/CLKIN", -800, 200, -700, 200
+            pin: 10, input, "RA6/OSC2/CLKOUT", -800, 100, -700, 100
+            pin: 11, io, "RC0", 800, 100, 700, 100
+            pin: 12, io, "CCP2/RC1", 800, 200, 700, 200
+            pin: 13, io, "CCP1/RC2", 800, 300, 700, 300
+            pin: 14, io, "SCL/SCK/RC3", 800, 400, 700, 400
+            pin: 15, io, "SDA/SDI/RC4", 800, 500, 700, 500
+            pin: 16, io, "SDO/RC5", 800, 600, 700, 600
+            pin: 17, io, "TX/RC6", 800, 700, 700, 700
+            pin: 18, io, "RX/RC7", 800, 800, 700, 800
+            pin: 19, power, "Vss", -100, 1000, -100, 900
+            pin: 20, power, "Vdd", -100, -1000, -100, -900
+            pin: 21, io, "AN12/INT0/RB0", 800, -800, 700, -800
+            pin: 22, io, "AN10/INT1/RB1", 800, -700, 700, -700
+            pin: 23, io, "AN8/INT2/RB2", 800, -600, 700, -600
+            pin: 24, io, "AN9/RB3", 800, -500, 700, -500
+            pin: 25, io, "AN11/RB4", 800, -400, 700, -400
+            pin: 26, io, "PGM/RB5", 800, -300, 700, -300
+            pin: 27, io, "PGC/RB6", 800, -200, 700, -200
+            pin: 28, io, "PGD/RB7", 800, -100, 700, -100
+            label: params.refdes, -700, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+            description: "8K Flash, 512Byte RAM, 256Byte EEPROM, PIC18 Microcontroller ADC PWM SPI I2C USART in SSOP28 package"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/40001303H.pdf"
+            value: "PIC18F23K20_ISS"
+            refdesPrefix: "U"
+
+# 8K Flash, 512B SRAM, 256B EEPROM, nanoWatt XLP, 2.3V to 5.5V, SOIC28
+def PIC18F23K22NegativexSO():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, input, "~{MCLR}/VPP/RE3", -700, -600, -600, -600
+            pin: 2, io, "RA0", -700, -200, -600, -200
+            pin: 3, io, "RA1", -700, -100, -600, -100
+            pin: 4, io, "RA2", -700, 0, -600, 0
+            pin: 5, io, "RA3", -700, 100, -600, 100
+            pin: 6, io, "RA4", -700, 200, -600, 200
+            pin: 7, io, "RA5", -700, 300, -600, 300
+            pin: 8, power, "VSS", 0, 1000, 0, 900
+            pin: 9, io, "RA7/OSC1_CLKIN", -700, 500, -600, 500
+            pin: 10, io, "RA6/OSC2_CLKOUT", -700, 400, -600, 400
+            pin: 11, io, "RC0/SOSCO", 700, 100, 600, 100
+            pin: 12, io, "RC1/SOSCI", 700, 200, 600, 200
+            pin: 13, io, "RC2", 700, 300, 600, 300
+            pin: 14, io, "RC3", 700, 400, 600, 400
+            pin: 15, io, "RC4", 700, 500, 600, 500
+            pin: 16, io, "RC5", 700, 600, 600, 600
+            pin: 17, io, "RC6", 700, 700, 600, 700
+            pin: 18, io, "RC7", 700, 800, 600, 800
+            pin: 20, power, "VDD", 0, -1000, 0, -900
+            pin: 21, io, "RB0", 700, -800, 600, -800
+            pin: 22, io, "RB1", 700, -700, 600, -700
+            pin: 23, io, "RB2", 700, -600, 600, -600
+            pin: 24, io, "RB3", 700, -500, 600, -500
+            pin: 25, io, "RB4", 700, -400, 600, -400
+            pin: 26, io, "RB5", 700, -300, 600, -300
+            pin: 27, io, "RB6/PGC", 700, -200, 600, -200
+            pin: 28, io, "RB7/PGD", 700, -100, 600, -100
+            label: params.refdes, -500, -1000, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+            description: "8K Flash, 512B SRAM, 256B EEPROM, nanoWatt XLP, 2.3V to 5.5V, SOIC28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/40001412G.pdf"
+            value: "PIC18F23K22-xSO"
+            refdesPrefix: "U"
+
+# 8K Flash, 512B SRAM, 256B EEPROM, nanoWatt XLP, 2.3V to 5.5V, SPDIP28
+def PIC18F23K22NegativexSP():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, input, "~{MCLR}/VPP/RE3", -700, -600, -600, -600
+            pin: 2, io, "RA0", -700, -200, -600, -200
+            pin: 3, io, "RA1", -700, -100, -600, -100
+            pin: 4, io, "RA2", -700, 0, -600, 0
+            pin: 5, io, "RA3", -700, 100, -600, 100
+            pin: 6, io, "RA4", -700, 200, -600, 200
+            pin: 7, io, "RA5", -700, 300, -600, 300
+            pin: 8, power, "VSS", 0, 1000, 0, 900
+            pin: 9, io, "RA7/OSC1_CLKIN", -700, 500, -600, 500
+            pin: 10, io, "RA6/OSC2_CLKOUT", -700, 400, -600, 400
+            pin: 11, io, "RC0/SOSCO", 700, 100, 600, 100
+            pin: 12, io, "RC1/SOSCI", 700, 200, 600, 200
+            pin: 13, io, "RC2", 700, 300, 600, 300
+            pin: 14, io, "RC3", 700, 400, 600, 400
+            pin: 15, io, "RC4", 700, 500, 600, 500
+            pin: 16, io, "RC5", 700, 600, 600, 600
+            pin: 17, io, "RC6", 700, 700, 600, 700
+            pin: 18, io, "RC7", 700, 800, 600, 800
+            pin: 20, power, "VDD", 0, -1000, 0, -900
+            pin: 21, io, "RB0", 700, -800, 600, -800
+            pin: 22, io, "RB1", 700, -700, 600, -700
+            pin: 23, io, "RB2", 700, -600, 600, -600
+            pin: 24, io, "RB3", 700, -500, 600, -500
+            pin: 25, io, "RB4", 700, -400, 600, -400
+            pin: 26, io, "RB5", 700, -300, 600, -300
+            pin: 27, io, "RB6/PGC", 700, -200, 600, -200
+            pin: 28, io, "RB7/PGD", 700, -100, 600, -100
+            label: params.refdes, -500, -1000, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W7.62mm"
+            description: "8K Flash, 512B SRAM, 256B EEPROM, nanoWatt XLP, 2.3V to 5.5V, SPDIP28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/40001412G.pdf"
+            value: "PIC18F23K22-xSP"
+            refdesPrefix: "U"
+
+# MCU 16k Flash, 768B SRAM, 256B EEPROM, ADC, QFN-28
+def PIC18F2420NegativexML():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1000, 1000, 2000
+            pin: 1, input, "RE3/~{MCLR}", -600, -900, -500, -900
+            pin: 2, io, "RA0", -600, -700, -500, -700
+            pin: 3, io, "RA1", -600, -600, -500, -600
+            pin: 4, io, "RA2", -600, -500, -500, -500
+            pin: 5, io, "RA3", -600, -400, -500, -400
+            pin: 6, io, "RA4", -600, -300, -500, -300
+            pin: 7, io, "RA5", -600, -200, -500, -200
+            pin: 8, power, "VSS", 0, 1100, 0, 1000
+            pin: 9, io, "RA7", -600, 0, -500, 0
+            pin: 10, io, "RA6", -600, -100, -500, -100
+            pin: 11, io, "RC0", 600, -700, 500, -700
+            pin: 12, io, "RC1", 600, -600, 500, -600
+            pin: 13, io, "RC2", 600, -500, 500, -500
+            pin: 14, io, "RC3", 600, -400, 500, -400
+            pin: 15, io, "RC4", 600, -300, 500, -300
+            pin: 16, io, "RC5", 600, -200, 500, -200
+            pin: 17, io, "RC6", 600, -100, 500, -100
+            pin: 18, io, "RC7", 600, 0, 500, 0
+            pin: 20, power, "VDD", 0, -1100, 0, -1000
+            pin: 21, io, "RB0", -600, 200, -500, 200
+            pin: 22, io, "RB1", -600, 300, -500, 300
+            pin: 23, io, "RB2", -600, 400, -500, 400
+            pin: 24, io, "RB3", -600, 500, -500, 500
+            pin: 25, io, "RB4", -600, 600, -500, 600
+            pin: 26, io, "RB5", -600, 700, -500, 700
+            pin: 27, io, "RB6", -600, 800, -500, 800
+            pin: 28, io, "RB7", -600, 900, -500, 900
+            pin: 29, "EP", 100, 1100, 100, 1000
+            label: params.refdes, -450, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+            description: "MCU 16k Flash, 768B SRAM, 256B EEPROM, ADC, QFN-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39631E.pdf"
+            value: "PIC18F2420-xML"
+            refdesPrefix: "U"
+
+# MCU 16k Flash, 768B SRAM, 256B EEPROM, ADC, DIP-28
+def PIC18F2420NegativexSP():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1000, 1000, 2000
+            pin: 1, input, "RE3/~{MCLR}", -600, -900, -500, -900
+            pin: 2, io, "RA0", -600, -700, -500, -700
+            pin: 3, io, "RA1", -600, -600, -500, -600
+            pin: 4, io, "RA2", -600, -500, -500, -500
+            pin: 5, io, "RA3", -600, -400, -500, -400
+            pin: 6, io, "RA4", -600, -300, -500, -300
+            pin: 7, io, "RA5", -600, -200, -500, -200
+            pin: 8, power, "VSS", 0, 1100, 0, 1000
+            pin: 9, io, "RA7", -600, 0, -500, 0
+            pin: 10, io, "RA6", -600, -100, -500, -100
+            pin: 11, io, "RC0", 600, -700, 500, -700
+            pin: 12, io, "RC1", 600, -600, 500, -600
+            pin: 13, io, "RC2", 600, -500, 500, -500
+            pin: 14, io, "RC3", 600, -400, 500, -400
+            pin: 15, io, "RC4", 600, -300, 500, -300
+            pin: 16, io, "RC5", 600, -200, 500, -200
+            pin: 17, io, "RC6", 600, -100, 500, -100
+            pin: 18, io, "RC7", 600, 0, 500, 0
+            pin: 20, power, "VDD", 0, -1100, 0, -1000
+            pin: 21, io, "RB0", -600, 200, -500, 200
+            pin: 22, io, "RB1", -600, 300, -500, 300
+            pin: 23, io, "RB2", -600, 400, -500, 400
+            pin: 24, io, "RB3", -600, 500, -500, 500
+            pin: 25, io, "RB4", -600, 600, -500, 600
+            pin: 26, io, "RB5", -600, 700, -500, 700
+            pin: 27, io, "RB6", -600, 800, -500, 800
+            pin: 28, io, "RB7", -600, 900, -500, 900
+            label: params.refdes, -450, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W15.24mm"
+            description: "MCU 16k Flash, 768B SRAM, 256B EEPROM, ADC, DIP-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39631E.pdf"
+            value: "PIC18F2420-xSP"
+            refdesPrefix: "U"
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, QFN28
+def PIC18F2450NegativeIML():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -850, -1050, 1700, 2100
+            pin: 1, io, "RA2/AN2/Vref-", -1000, -700, -850, -700
+            pin: 2, io, "RA3/AN3/Vref+", -1000, -600, -850, -600
+            pin: 3, io, "RA4/T0CKI/RCV", -1000, -500, -850, -500
+            pin: 4, io, "RA5/AN4/HLVDIN", -1000, -400, -850, -400
+            pin: 5, power, "VSS", -100, 1200, -100, 1050
+            pin: 6, input, "OSC1/CLKI", -1000, -100, -850, -100
+            pin: 7, output, "RA6/OSC2/CLKO", -1000, -300, -850, -300
+            pin: 8, io, "T1OSO/T1CKI/RC0", 1000, -900, 850, -900
+            pin: 9, io, "~{UOE}/T1OSI/RC1", 1000, -800, 850, -800
+            pin: 10, io, "CCP1/RC2", 1000, -700, 850, -700
+            pin: 11, io, "VUSB", 1000, -100, 850, -100
+            pin: 12, io, "VM/D-/RC4", 1000, -600, 850, -600
+            pin: 13, io, "VP/D+/RC5", 1000, -500, 850, -500
+            pin: 14, io, "TX/CK/RC6", 1000, -400, 850, -400
+            pin: 15, io, "RX/DT/RC7", 1000, -300, 850, -300
+            pin: 16, power, "VSS", 0, 1200, 0, 1050
+            pin: 17, power, "VDD", 0, -1200, 0, -1050
+            pin: 18, io, "RB0/AN12/INT0", -1000, 100, -850, 100
+            pin: 19, io, "RB1/AN10/INT1", -1000, 200, -850, 200
+            pin: 20, io, "RB2/AN8/INT2/VMO", -1000, 300, -850, 300
+            pin: 21, io, "RB3/AN9/VPO", -1000, 400, -850, 400
+            pin: 22, io, "RB4/AN11/KBI0", -1000, 500, -850, 500
+            pin: 23, io, "RB5/KBI1/PGM", -1000, 600, -850, 600
+            pin: 24, io, "RB6/KBI2/PGC", -1000, 700, -850, 700
+            pin: 25, io, "RB7/KBI3/PGD", -1000, 800, -850, 800
+            pin: 26, input, "Vpp/~{MCLR}/RE3", 1000, 100, 850, 100
+            pin: 27, io, "RA0/AN0", -1000, -900, -850, -900
+            pin: 28, io, "RA1/AN1", -1000, -800, -850, -800
+            label: params.refdes, -800, -1100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+            description: "16K Flash, 8K SRAM, USB, nanoWatt XLP, QFN28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+            value: "PIC18F2450-IML"
+            refdesPrefix: "U"
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, SOIC28
+def PIC18F2450NegativeISO():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -850, -1050, 1700, 2100
+            pin: 1, input, "Vpp/~{MCLR}/RE3", 1000, 100, 850, 100
+            pin: 2, io, "RA0/AN0", -1000, -900, -850, -900
+            pin: 3, io, "RA1/AN1", -1000, -800, -850, -800
+            pin: 4, io, "RA2/AN2/Vref-", -1000, -700, -850, -700
+            pin: 5, io, "RA3/AN3/Vref+", -1000, -600, -850, -600
+            pin: 6, io, "RA4/T0CKI/RCV", -1000, -500, -850, -500
+            pin: 7, io, "RA5/AN4/HLVDIN", -1000, -400, -850, -400
+            pin: 8, power, "VSS", -100, 1200, -100, 1050
+            pin: 9, input, "OSC1/CLKI", -1000, -100, -850, -100
+            pin: 10, output, "RA6/OSC2/CLKO", -1000, -300, -850, -300
+            pin: 11, io, "T1OSO/T1CKI/RC0", 1000, -900, 850, -900
+            pin: 12, io, "~{UOE}/T1OSI/RC1", 1000, -800, 850, -800
+            pin: 13, io, "CCP1/RC2", 1000, -700, 850, -700
+            pin: 14, io, "VUSB", 1000, -100, 850, -100
+            pin: 15, io, "VM/D-/RC4", 1000, -600, 850, -600
+            pin: 16, io, "VP/D+/RC5", 1000, -500, 850, -500
+            pin: 17, io, "TX/CK/RC6", 1000, -400, 850, -400
+            pin: 18, io, "RX/DT/RC7", 1000, -300, 850, -300
+            pin: 19, power, "VSS", 0, 1200, 0, 1050
+            pin: 20, power, "VDD", 0, -1200, 0, -1050
+            pin: 21, io, "RB0/AN12/INT0", -1000, 100, -850, 100
+            pin: 22, io, "RB1/AN10/INT1", -1000, 200, -850, 200
+            pin: 23, io, "RB2/AN8/INT2/VMO", -1000, 300, -850, 300
+            pin: 24, io, "RB3/AN9/VPO", -1000, 400, -850, 400
+            pin: 25, io, "RB4/AN11/KBI0", -1000, 500, -850, 500
+            pin: 26, io, "RB5/KBI1/PGM", -1000, 600, -850, 600
+            pin: 27, io, "RB6/KBI2/PGC", -1000, 700, -850, 700
+            pin: 28, io, "RB7/KBI3/PGD", -1000, 800, -850, 800
+            label: params.refdes, -800, -1100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+            description: "16K Flash, 8K SRAM, USB, nanoWatt XLP, SOIC28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+            value: "PIC18F2450-ISO"
+            refdesPrefix: "U"
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, SPDIP28
+def PIC18F2450NegativeISP():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -850, -1050, 1700, 2100
+            pin: 1, input, "Vpp/~{MCLR}/RE3", 1000, 100, 850, 100
+            pin: 2, io, "RA0/AN0", -1000, -900, -850, -900
+            pin: 3, io, "RA1/AN1", -1000, -800, -850, -800
+            pin: 4, io, "RA2/AN2/Vref-", -1000, -700, -850, -700
+            pin: 5, io, "RA3/AN3/Vref+", -1000, -600, -850, -600
+            pin: 6, io, "RA4/T0CKI/RCV", -1000, -500, -850, -500
+            pin: 7, io, "RA5/AN4/HLVDIN", -1000, -400, -850, -400
+            pin: 8, power, "VSS", -100, 1200, -100, 1050
+            pin: 9, input, "OSC1/CLKI", -1000, -100, -850, -100
+            pin: 10, output, "RA6/OSC2/CLKO", -1000, -300, -850, -300
+            pin: 11, io, "T1OSO/T1CKI/RC0", 1000, -900, 850, -900
+            pin: 12, io, "~{UOE}/T1OSI/RC1", 1000, -800, 850, -800
+            pin: 13, io, "CCP1/RC2", 1000, -700, 850, -700
+            pin: 14, io, "VUSB", 1000, -100, 850, -100
+            pin: 15, io, "VM/D-/RC4", 1000, -600, 850, -600
+            pin: 16, io, "VP/D+/RC5", 1000, -500, 850, -500
+            pin: 17, io, "TX/CK/RC6", 1000, -400, 850, -400
+            pin: 18, io, "RX/DT/RC7", 1000, -300, 850, -300
+            pin: 19, power, "VSS", 0, 1200, 0, 1050
+            pin: 20, power, "VDD", 0, -1200, 0, -1050
+            pin: 21, io, "RB0/AN12/INT0", -1000, 100, -850, 100
+            pin: 22, io, "RB1/AN10/INT1", -1000, 200, -850, 200
+            pin: 23, io, "RB2/AN8/INT2/VMO", -1000, 300, -850, 300
+            pin: 24, io, "RB3/AN9/VPO", -1000, 400, -850, 400
+            pin: 25, io, "RB4/AN11/KBI0", -1000, 500, -850, 500
+            pin: 26, io, "RB5/KBI1/PGM", -1000, 600, -850, 600
+            pin: 27, io, "RB6/KBI2/PGC", -1000, 700, -850, 700
+            pin: 28, io, "RB7/KBI3/PGD", -1000, 800, -850, 800
+            label: params.refdes, -800, -1100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W7.62mm"
+            description: "16K Flash, 8K SRAM, USB, nanoWatt XLP, SPDIP28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+            value: "PIC18F2450-ISP"
+            refdesPrefix: "U"
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, SOIC28
+def PIC18F2455NegativeISO():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -950, 2100, 1900
+            pin: 1, input, "Vpp/~{MCLR}/RE3", 1200, 200, 1050, 200
+            pin: 2, io, "RA0/AN0", -1200, -800, -1050, -800
+            pin: 3, io, "RA1/AN1", -1200, -700, -1050, -700
+            pin: 4, io, "RA2/AN2/Vref-/CVref", -1200, -600, -1050, -600
+            pin: 5, io, "RA3/AN3/Vref+", -1200, -500, -1050, -500
+            pin: 6, io, "RA4/T0CKI/C1OUT/RCV", -1200, -400, -1050, -400
+            pin: 7, io, "RA5/AN4/~{SS}/HLVDIN/C2OUT", -1200, -300, -1050, -300
+            pin: 8, power, "VSS", -100, 1100, -100, 950
+            pin: 9, input, "OSC1/CLKI", -1200, -100, -1050, -100
+            pin: 10, output, "RA6/OSC2/CLKO", -1200, -200, -1050, -200
+            pin: 11, io, "T1OSO/T13CKI/RC0", 1200, -800, 1050, -800
+            pin: 12, io, "~{UOE}/CCP2/T1OSI/RC1", 1200, -700, 1050, -700
+            pin: 13, io, "CCP1/RC2", 1200, -600, 1050, -600
+            pin: 14, io, "VUSB", 1200, 0, 1050, 0
+            pin: 15, io, "VM/D-/RC4", 1200, -500, 1050, -500
+            pin: 16, io, "VP/D+/RC5", 1200, -400, 1050, -400
+            pin: 17, io, "TX/CK/RC6", 1200, -300, 1050, -300
+            pin: 18, io, "SDO/RX/DT/RC7", 1200, -200, 1050, -200
+            pin: 19, power, "VSS", 0, 1100, 0, 950
+            pin: 20, power, "VDD", 0, -1100, 0, -950
+            pin: 21, io, "RB0/AN12/INT0/FLT0/SDI/SDA", -1200, 100, -1050, 100
+            pin: 22, io, "RB1/AN10/INT1/SCK/SCL", -1200, 200, -1050, 200
+            pin: 23, io, "RB2/AN8/INT2/VMO", -1200, 300, -1050, 300
+            pin: 24, io, "RB3/AN9/CCP2/VPO", -1200, 400, -1050, 400
+            pin: 25, io, "RB4/AN11/KBI0", -1200, 500, -1050, 500
+            pin: 26, io, "RB5/KBI1/PGM", -1200, 600, -1050, 600
+            pin: 27, io, "RB6/KBI2/PGC", -1200, 700, -1050, 700
+            pin: 28, io, "RB7/KBI3/PGD", -1200, 800, -1050, 800
+            label: params.refdes, -1000, -1000, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+            description: "24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, SOIC28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/39632c.pdf"
+            value: "PIC18F2455-ISO"
+            refdesPrefix: "U"
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, SPDIP28
+def PIC18F2455NegativeISP():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -1050, 2100, 2100
+            pin: 1, input, "Vpp/~{MCLR}/RE3", 1200, 100, 1050, 100
+            pin: 2, io, "RA0/AN0", -1200, -900, -1050, -900
+            pin: 3, io, "RA1/AN1", -1200, -800, -1050, -800
+            pin: 4, io, "RA2/AN2/Vref-/CVref", -1200, -700, -1050, -700
+            pin: 5, io, "RA3/AN3/Vref+", -1200, -600, -1050, -600
+            pin: 6, io, "RA4/T0CKI/C1OUT/RCV", -1200, -500, -1050, -500
+            pin: 7, io, "RA5/AN4/~{SS}/HLVDIN/C2OUT", -1200, -400, -1050, -400
+            pin: 8, power, "VSS", -100, 1200, -100, 1050
+            pin: 9, input, "OSC1/CLKI", -1200, -100, -1050, -100
+            pin: 10, output, "RA6/OSC2/CLKO", -1200, -300, -1050, -300
+            pin: 11, io, "T1OSO/T13CKI/RC0", 1200, -900, 1050, -900
+            pin: 12, io, "~{UOE}/CCP2/T1OSI/RC1", 1200, -800, 1050, -800
+            pin: 13, io, "CCP1/RC2", 1200, -700, 1050, -700
+            pin: 14, io, "VUSB", 1200, -100, 1050, -100
+            pin: 15, io, "VM/D-/RC4", 1200, -600, 1050, -600
+            pin: 16, io, "VP/D+/RC5", 1200, -500, 1050, -500
+            pin: 17, io, "TX/CK/RC6", 1200, -400, 1050, -400
+            pin: 18, io, "SDO/RX/DT/RC7", 1200, -300, 1050, -300
+            pin: 19, power, "VSS", 0, 1200, 0, 1050
+            pin: 20, power, "VDD", 0, -1200, 0, -1050
+            pin: 21, io, "RB0/AN12/INT0/FLT0/SDI/SDA", -1200, 100, -1050, 100
+            pin: 22, io, "RB1/AN10/INT1/SCK/SCL", -1200, 200, -1050, 200
+            pin: 23, io, "RB2/AN8/INT2/VMO", -1200, 300, -1050, 300
+            pin: 24, io, "RB3/AN9/CCP2/VPO", -1200, 400, -1050, 400
+            pin: 25, io, "RB4/AN11/KBI0", -1200, 500, -1050, 500
+            pin: 26, io, "RB5/KBI1/PGM", -1200, 600, -1050, 600
+            pin: 27, io, "RB6/KBI2/PGC", -1200, 700, -1050, 700
+            pin: 28, io, "RB7/KBI3/PGD", -1200, 800, -1050, 800
+            label: params.refdes, -1000, -1100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W7.62mm"
+            description: "24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, SPDIP28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/39632c.pdf"
+            value: "PIC18F2455-ISP"
+            refdesPrefix: "U"
+
+# 16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, QFN28
+def PIC18F24K50NegativexML():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -850, -1150, 1700, 2200
+            pin: 1, io, "RA2", -1000, -700, -850, -700
+            pin: 2, io, "RA3", -1000, -600, -850, -600
+            pin: 3, io, "RA4", -1000, -500, -850, -500
+            pin: 4, io, "RA5", -1000, -400, -850, -400
+            pin: 5, power, "VSS", -100, 1200, -100, 1050
+            pin: 6, input, "RA7/OSC1/CLKI", -1000, -200, -850, -200
+            pin: 7, output, "RA6/OSC2/CLKO", -1000, -300, -850, -300
+            pin: 8, io, "RC0", -1000, 200, -850, 200
+            pin: 9, io, "RC1", -1000, 300, -850, 300
+            pin: 10, io, "RC2", -1000, 400, -850, 400
+            pin: 11, io, "VUSB3V3/VDDCORE", 1000, 200, 850, 200
+            pin: 12, io, "D-", 1000, 300, 850, 300
+            pin: 13, io, "D+", 1000, 400, 850, 400
+            pin: 14, io, "RC6", -1000, 500, -850, 500
+            pin: 15, io, "RC7", -1000, 600, -850, 600
+            pin: 16, power, "VSS", 0, 1200, 0, 1050
+            pin: 17, power, "VDD", 0, -1300, 0, -1150
+            pin: 18, io, "RB0", 1000, -200, 850, -200
+            pin: 19, io, "RB1", 1000, -300, 850, -300
+            pin: 20, io, "RB2", 1000, -400, 850, -400
+            pin: 21, io, "RB3", 1000, -500, 850, -500
+            pin: 22, io, "RB4", 1000, -600, 850, -600
+            pin: 23, io, "RB5", 1000, -700, 850, -700
+            pin: 24, io, "RB6/PGC", 1000, -800, 850, -800
+            pin: 25, io, "RB7/PGD", 1000, -900, 850, -900
+            pin: 26, input, "RE3/Vpp/~{MCLR}", 1000, 800, 850, 800
+            pin: 27, io, "RA0", -1000, -900, -850, -900
+            pin: 28, io, "RA1", -1000, -800, -850, -800
+            label: params.refdes, -800, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+            description: "16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, QFN28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+            value: "PIC18F24K50-xML"
+            refdesPrefix: "U"
+
+# 16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, SOIC28
+def PIC18F24K50NegativexSO():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -850, -1150, 1700, 2200
+            pin: 1, input, "RE3/Vpp/~{MCLR}", 1000, 800, 850, 800
+            pin: 2, io, "RA0", -1000, -900, -850, -900
+            pin: 3, io, "RA1", -1000, -800, -850, -800
+            pin: 4, io, "RA2", -1000, -700, -850, -700
+            pin: 5, io, "RA3", -1000, -600, -850, -600
+            pin: 6, io, "RA4", -1000, -500, -850, -500
+            pin: 7, io, "RA5", -1000, -400, -850, -400
+            pin: 8, power, "VSS", -100, 1200, -100, 1050
+            pin: 9, input, "RA7/OSC1/CLKI", -1000, -200, -850, -200
+            pin: 10, output, "RA6/OSC2/CLKO", -1000, -300, -850, -300
+            pin: 11, io, "RC0", -1000, 200, -850, 200
+            pin: 12, io, "RC1", -1000, 300, -850, 300
+            pin: 13, io, "RC2", -1000, 400, -850, 400
+            pin: 14, io, "VUSB3V3/VDDCORE", 1000, 200, 850, 200
+            pin: 15, io, "D-", 1000, 300, 850, 300
+            pin: 16, io, "D+", 1000, 400, 850, 400
+            pin: 17, io, "RC6", -1000, 500, -850, 500
+            pin: 18, io, "RC7", -1000, 600, -850, 600
+            pin: 19, power, "VSS", 0, 1200, 0, 1050
+            pin: 20, power, "VDD", 0, -1300, 0, -1150
+            pin: 21, io, "RB0", 1000, -200, 850, -200
+            pin: 22, io, "RB1", 1000, -300, 850, -300
+            pin: 23, io, "RB2", 1000, -400, 850, -400
+            pin: 24, io, "RB3", 1000, -500, 850, -500
+            pin: 25, io, "RB4", 1000, -600, 850, -600
+            pin: 26, io, "RB5", 1000, -700, 850, -700
+            pin: 27, io, "RB6/PGC", 1000, -800, 850, -800
+            pin: 28, io, "RB7/PGD", 1000, -900, 850, -900
+            label: params.refdes, -800, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+            description: "16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, SOIC28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+            value: "PIC18F24K50-xSO"
+            refdesPrefix: "U"
+
+# 16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, SPDIP28
+def PIC18F24K50NegativexSP():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -850, -1150, 1700, 2200
+            pin: 1, input, "RE3/Vpp/~{MCLR}", 1000, 800, 850, 800
+            pin: 2, io, "RA0", -1000, -900, -850, -900
+            pin: 3, io, "RA1", -1000, -800, -850, -800
+            pin: 4, io, "RA2", -1000, -700, -850, -700
+            pin: 5, io, "RA3", -1000, -600, -850, -600
+            pin: 6, io, "RA4", -1000, -500, -850, -500
+            pin: 7, io, "RA5", -1000, -400, -850, -400
+            pin: 8, power, "VSS", -100, 1200, -100, 1050
+            pin: 9, input, "RA7/OSC1/CLKI", -1000, -200, -850, -200
+            pin: 10, output, "RA6/OSC2/CLKO", -1000, -300, -850, -300
+            pin: 11, io, "RC0", -1000, 200, -850, 200
+            pin: 12, io, "RC1", -1000, 300, -850, 300
+            pin: 13, io, "RC2", -1000, 400, -850, 400
+            pin: 14, io, "VUSB3V3/VDDCORE", 1000, 200, 850, 200
+            pin: 15, io, "D-", 1000, 300, 850, 300
+            pin: 16, io, "D+", 1000, 400, 850, 400
+            pin: 17, io, "RC6", -1000, 500, -850, 500
+            pin: 18, io, "RC7", -1000, 600, -850, 600
+            pin: 19, power, "VSS", 0, 1200, 0, 1050
+            pin: 20, power, "VDD", 0, -1300, 0, -1150
+            pin: 21, io, "RB0", 1000, -200, 850, -200
+            pin: 22, io, "RB1", 1000, -300, 850, -300
+            pin: 23, io, "RB2", 1000, -400, 850, -400
+            pin: 24, io, "RB3", 1000, -500, 850, -500
+            pin: 25, io, "RB4", 1000, -600, 850, -600
+            pin: 26, io, "RB5", 1000, -700, 850, -700
+            pin: 27, io, "RB6/PGC", 1000, -800, 850, -800
+            pin: 28, io, "RB7/PGD", 1000, -900, 850, -900
+            label: params.refdes, -800, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W7.62mm"
+            description: "16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, SPDIP28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+            value: "PIC18F24K50-xSP"
+            refdesPrefix: "U"
+
+# 16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, SSOP28
+def PIC18F24K50NegativexSS():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -850, -1150, 1700, 2200
+            pin: 1, input, "RE3/Vpp/~{MCLR}", 1000, 800, 850, 800
+            pin: 2, io, "RA0", -1000, -900, -850, -900
+            pin: 3, io, "RA1", -1000, -800, -850, -800
+            pin: 4, io, "RA2", -1000, -700, -850, -700
+            pin: 5, io, "RA3", -1000, -600, -850, -600
+            pin: 6, io, "RA4", -1000, -500, -850, -500
+            pin: 7, io, "RA5", -1000, -400, -850, -400
+            pin: 8, power, "VSS", -100, 1200, -100, 1050
+            pin: 9, input, "RA7/OSC1/CLKI", -1000, -200, -850, -200
+            pin: 10, output, "RA6/OSC2/CLKO", -1000, -300, -850, -300
+            pin: 11, io, "RC0", -1000, 200, -850, 200
+            pin: 12, io, "RC1", -1000, 300, -850, 300
+            pin: 13, io, "RC2", -1000, 400, -850, 400
+            pin: 14, io, "VUSB3V3/VDDCORE", 1000, 200, 850, 200
+            pin: 15, io, "D-", 1000, 300, 850, 300
+            pin: 16, io, "D+", 1000, 400, 850, 400
+            pin: 17, io, "RC6", -1000, 500, -850, 500
+            pin: 18, io, "RC7", -1000, 600, -850, 600
+            pin: 19, power, "VSS", 0, 1200, 0, 1050
+            pin: 20, power, "VDD", 0, -1300, 0, -1150
+            pin: 21, io, "RB0", 1000, -200, 850, -200
+            pin: 22, io, "RB1", 1000, -300, 850, -300
+            pin: 23, io, "RB2", 1000, -400, 850, -400
+            pin: 24, io, "RB3", 1000, -500, 850, -500
+            pin: 25, io, "RB4", 1000, -600, 850, -600
+            pin: 26, io, "RB5", 1000, -700, 850, -700
+            pin: 27, io, "RB6/PGC", 1000, -800, 850, -800
+            pin: 28, io, "RB7/PGD", 1000, -900, 850, -900
+            label: params.refdes, -800, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+            description: "16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, SSOP28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+            value: "PIC18F24K50-xSS"
+            refdesPrefix: "U"
+
+# 32K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in QFN28 package
+def PIC18F25K80_IML():
+    return create component:
+        pins: 29
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -900, 1400, 1800
+            pin: 1, io, "RA2/Vref-/AN2", -800, -600, -700, -600
+            pin: 2, io, "RA3/Vref+/AN3", -800, -500, -700, -500
+            pin: 3, power, "Vcap", -800, 400, -700, 400
+            pin: 4, io, "RA5/AN4", -800, -400, -700, -400
+            pin: 5, power, "Vss", -800, 700, -700, 700
+            pin: 6, input, "OSC1/CLKIN", -800, 100, -700, 100
+            pin: 7, input, "OSC2/CLKOUT", -800, 0, -700, 0
+            pin: 8, io, "SOSCO/RC0", 800, 100, 700, 100
+            pin: 9, io, "SOSCI/RC1", 800, 200, 700, 200
+            pin: 10, io, "CCP2/RC2", 800, 300, 700, 300
+            pin: 11, io, "SCL/SCK/RC3", 800, 400, 700, 400
+            pin: 12, io, "SDA/SDI/RC4", 800, 500, 700, 500
+            pin: 13, io, "SDO/RC5", 800, 600, 700, 600
+            pin: 14, io, "CANTX/TX1/CCP3/RC6", 800, 700, 700, 700
+            pin: 15, io, "CANRX/RX1/CCP4/RC7", 800, 800, 700, 800
+            pin: 16, power, "Vss", -800, 600, -700, 600
+            pin: 17, power, "Vdd", -800, 300, -700, 300
+            pin: 18, io, "AN10/INT0/RB0", 800, -800, 700, -800
+            pin: 19, io, "AN8/INT1/RB1", 800, -700, 700, -700
+            pin: 20, io, "CANTX/INT2/RB2", 800, -600, 700, -600
+            pin: 21, io, "CANRX/INT3/RB3", 800, -500, 700, -500
+            pin: 22, io, "AN9/ECCP1/RB4", 800, -400, 700, -400
+            pin: 23, io, "CCP5/RB5", 800, -300, 700, -300
+            pin: 24, io, "PGC/TX2/RB6", 800, -200, 700, -200
+            pin: 25, io, "PGD/RX2/RB7", 800, -100, 700, -100
+            pin: 26, io, "~{MCLR}/RE3", -800, -200, -700, -200
+            pin: 27, io, "RA0/AN0", -800, -800, -700, -800
+            pin: 28, io, "RA1/AN1", -800, -700, -700, -700
+            pin: 29, power, "PAD", -800, 800, -700, 800
+            label: params.refdes, -700, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+            description: "32K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in QFN28 package"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+            value: "PIC18F25K80_IML"
+            refdesPrefix: "U"
+
+# 32K Flash, 3.5K RAM, 1K EEPROM, PIC18 Microcontroller ADC PWM CAN SPI I2C USART in SSOP28 package
+def PIC18F25K80_ISS():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -900, 1400, 1800
+            pin: 1, io, "~{MCLR}/RE3", -800, -200, -700, -200
+            pin: 2, io, "RA0/AN0", -800, -800, -700, -800
+            pin: 3, io, "RA1/AN1", -800, -700, -700, -700
+            pin: 4, io, "RA2/Vref-/AN2", -800, -600, -700, -600
+            pin: 5, io, "RA3/Vref+/AN3", -800, -500, -700, -500
+            pin: 6, power, "Vcap", -800, 400, -700, 400
+            pin: 7, io, "RA5/AN4", -800, -400, -700, -400
+            pin: 8, power, "Vss", -800, 600, -700, 600
+            pin: 9, input, "OSC1/CLKIN", -800, 100, -700, 100
+            pin: 10, input, "OSC2/CLKOUT", -800, 0, -700, 0
+            pin: 11, io, "SOSCO/RC0", 800, 100, 700, 100
+            pin: 12, io, "SOSCI/RC1", 800, 200, 700, 200
+            pin: 13, io, "CCP2/RC2", 800, 300, 700, 300
+            pin: 14, io, "SCL/SCK/RC3", 800, 400, 700, 400
+            pin: 15, io, "SDA/SDI/RC4", 800, 500, 700, 500
+            pin: 16, io, "SDO/RC5", 800, 600, 700, 600
+            pin: 17, io, "CANTX/TX1/CCP3/RC6", 800, 700, 700, 700
+            pin: 18, io, "CANRX/RX1/CCP4/RC7", 800, 800, 700, 800
+            pin: 19, power, "Vss", -800, 700, -700, 700
+            pin: 20, power, "Vdd", -800, 300, -700, 300
+            pin: 21, io, "AN10/INT0/RB0", 800, -800, 700, -800
+            pin: 22, io, "AN8/INT1/RB1", 800, -700, 700, -700
+            pin: 23, io, "CANTX/INT2/RB2", 800, -600, 700, -600
+            pin: 24, io, "CANRX/INT3/RB3", 800, -500, 700, -500
+            pin: 25, io, "AN9/ECCP1/RB4", 800, -400, 700, -400
+            pin: 26, io, "CCP5/RB5", 800, -300, 700, -300
+            pin: 27, io, "PGC/TX2/RB6", 800, -200, 700, -200
+            pin: 28, io, "PGD/RX2/RB7", 800, -100, 700, -100
+            label: params.refdes, -700, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+            description: "32K Flash, 3.5K RAM, 1K EEPROM, PIC18 Microcontroller ADC PWM CAN SPI I2C USART in SSOP28 package"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+            value: "PIC18F25K80_ISS"
+            refdesPrefix: "U"
+
+# 32K Flash, 2K RAM, 1K EEPROM, 2.3-5.5V, PIC18, low-power microcontroller with CAN, DIP-28
+def PIC18F25K83NegativexSP():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1000, 1000, 2000
+            pin: 1, input, "VPP/~{MCLR}/RE3", -600, -700, -500, -700
+            pin: 2, io, "RA0", -600, 0, -500, 0
+            pin: 3, io, "RA1", -600, 100, -500, 100
+            pin: 4, io, "RA2", -600, 200, -500, 200
+            pin: 5, io, "RA3", -600, 300, -500, 300
+            pin: 6, io, "RA4", -600, 400, -500, 400
+            pin: 7, io, "RA5", -600, 500, -500, 500
+            pin: 8, power, "VSS", 0, 1100, 0, 1000
+            pin: 9, io, "OSC1_CLKIN/RA7", -600, 700, -500, 700
+            pin: 10, io, "OSC2_CLKOUT/RA6", -600, 600, -500, 600
+            pin: 11, io, "RC0/SOSCO", 600, 0, 500, 0
+            pin: 12, io, "RC1/SOSCI", 600, 100, 500, 100
+            pin: 13, io, "RC2", 600, 200, 500, 200
+            pin: 14, io, "RC3", 600, 300, 500, 300
+            pin: 15, io, "RC4", 600, 400, 500, 400
+            pin: 16, io, "RC5", 600, 500, 500, 500
+            pin: 17, io, "RC6", 600, 600, 500, 600
+            pin: 18, io, "RC7", 600, 700, 500, 700
+            pin: 20, power, "VDD", 0, -1100, 0, -1000
+            pin: 21, io, "RB0", 600, -900, 500, -900
+            pin: 22, io, "RB1", 600, -800, 500, -800
+            pin: 23, io, "RB2", 600, -700, 500, -700
+            pin: 24, io, "RB3", 600, -600, 500, -600
+            pin: 25, io, "RB4", 600, -500, 500, -500
+            pin: 26, io, "RB5", 600, -400, 500, -400
+            pin: 27, io, "ICSPCLK/RB6", 600, -300, 500, -300
+            pin: 28, io, "ICSPDAT/RB7", 600, -200, 500, -200
+            label: params.refdes, -450, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W7.62mm"
+            description: "32K Flash, 2K RAM, 1K EEPROM, 2.3-5.5V, PIC18, low-power microcontroller with CAN, DIP-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/40001943A.pdf"
+            value: "PIC18F25K83-xSP"
+            refdesPrefix: "U"
+
+# 128K Flash, 3.8K RAM, PIC18 Microcontroller ADC PWM I2C USART USB RTCC, SSOP-28
+def PIC18F27J53_ISS():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -900, 1400, 1800
+            pin: 1, input, "~{MCLR}", -800, 100, -700, 100
+            pin: 2, io, "RA0/AN0", -800, -800, -700, -800
+            pin: 3, io, "RA1/AN1", -800, -700, -700, -700
+            pin: 4, io, "RA2/AN2", -800, -600, -700, -600
+            pin: 5, io, "RA3/AN3", -800, -500, -700, -500
+            pin: 6, power, "VDDCORE/VCAP", -100, -1000, -100, -900
+            pin: 7, io, "RA5/AN4", -800, -300, -700, -300
+            pin: 8, power, "VSS", 0, 1000, 0, 900
+            pin: 9, io, "OSC1/CLKI/RA7", -800, -100, -700, -100
+            pin: 10, io, "OSC2/CLKO/RA6", -800, -200, -700, -200
+            pin: 11, io, "RC0/T1OSO", 800, 100, 700, 100
+            pin: 12, io, "RC1/T1OSI", 800, 200, 700, 200
+            pin: 13, io, "RC2/AN11", 800, 300, 700, 300
+            pin: 14, power, "VUSB", 100, -1000, 100, -900
+            pin: 15, io, "RC4/D-", 800, 500, 700, 500
+            pin: 16, io, "RC5/D+", 800, 600, 700, 600
+            pin: 17, io, "RC6/TX1", 800, 700, 700, 700
+            pin: 18, io, "RC7/RX1", 800, 800, 700, 800
+            pin: 20, power, "VDD", 0, -1000, 0, -900
+            pin: 21, io, "RB0/AN12", 800, -800, 700, -800
+            pin: 22, io, "RB1/AN10", 800, -700, 700, -700
+            pin: 23, io, "RB2/AN8", 800, -600, 700, -600
+            pin: 24, io, "RB3/AN9", 800, -500, 700, -500
+            pin: 25, io, "RB4/SCL1", 800, -400, 700, -400
+            pin: 26, io, "RB5/SDA1", 800, -300, 700, -300
+            pin: 27, io, "RB6/PGC", 800, -200, 700, -200
+            pin: 28, io, "RB7/PGD", 800, -100, 700, -100
+            label: params.refdes, -650, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+            description: "128K Flash, 3.8K RAM, PIC18 Microcontroller ADC PWM I2C USART USB RTCC, SSOP-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/30009964C.pdf"
+            value: "PIC18F27J53_ISS"
+            refdesPrefix: "U"
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, QFN44
+def PIC18F4331NegativeIML():
+    return create component:
+        pins: 43
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1250, -1150, 2500, 2300
+            pin: 1, io, "RX/SDO/DT/RC7", 1400, -300, 1250, -300
+            pin: 2, io, "~{FLTA}/RD4", 1400, 300, 1250, 300
+            pin: 3, io, "PWM4/RD5", 1400, 400, 1250, 400
+            pin: 4, io, "PWM6/RD6", 1400, 500, 1250, 500
+            pin: 5, io, "PWM7/RD7", 1400, 600, 1250, 600
+            pin: 6, power, "VSS", 0, 1300, 0, 1150
+            pin: 7, power, "VDD", 100, -1300, 100, -1150
+            pin: 8, power, "AVDD", -200, -1300, -200, -1150
+            pin: 9, io, "RB0/PWM0", -1400, 100, -1250, 100
+            pin: 10, io, "RB1/PWM1", -1400, 200, -1250, 200
+            pin: 11, io, "RB2/PWM2", -1400, 300, -1250, 300
+            pin: 12, io, "RB3/PWM3", -1400, 400, -1250, 400
+            pin: 14, io, "RB4/KBI0/PWM5", -1400, 500, -1250, 500
+            pin: 15, io, "RB5/KBI1/PWM4/PGM", -1400, 600, -1250, 600
+            pin: 16, io, "RB6/KBI2/PGC", -1400, 700, -1250, 700
+            pin: 17, io, "RB7/KBI3/PGD", -1400, 800, -1250, 800
+            pin: 18, input, "Vpp/~{MCLR}/RE3", -1400, -1000, -1250, -1000
+            pin: 19, io, "RA0/AN0", -1400, -800, -1250, -800
+            pin: 20, io, "RA1/AN1", -1400, -700, -1250, -700
+            pin: 21, io, "RA2/AN2/Vref-/CAP1/INDX", -1400, -600, -1250, -600
+            pin: 22, io, "RA3/AN3/Vref+/CAP2/QEA", -1400, -500, -1250, -500
+            pin: 23, io, "RA4/AN4/CAP3/QEB", -1400, -400, -1250, -400
+            pin: 24, io, "RA5/AN5/LVDIN", -1400, -300, -1250, -300
+            pin: 25, io, "AN6/RE0", 1400, 800, 1250, 800
+            pin: 26, io, "AN7/RE1", 1400, 900, 1250, 900
+            pin: 27, io, "AN8/RE2", 1400, 1000, 1250, 1000
+            pin: 28, power, "VDD", 200, -1300, 200, -1150
+            pin: 29, power, "AVDD", -100, -1300, -100, -1150
+            pin: 30, power, "AVSS", -200, 1300, -200, 1150
+            pin: 31, power, "VSS", 100, 1300, 100, 1150
+            pin: 32, io, "RA7/OSC1/CLKI", -1400, -100, -1250, -100
+            pin: 33, io, "RA6/OSC2/CLKO", -1400, -200, -1250, -200
+            pin: 34, io, "T1OSO/T1CKI/RC0", 1400, -1000, 1250, -1000
+            pin: 35, io, "~{FLTA}/T1OSI/CCP2/RC1", 1400, -900, 1250, -900
+            pin: 36, io, "~{FLTB}/CCP1/RC2", 1400, -800, 1250, -800
+            pin: 37, io, "INT0/T5CKI/T0CKI/RC3", 1400, -700, 1250, -700
+            pin: 38, io, "T5CKI/T0CKI/RD0", 1400, -100, 1250, -100
+            pin: 39, io, "SDO/RD1", 1400, 0, 1250, 0
+            pin: 40, io, "SDA/SDI/RD2", 1400, 100, 1250, 100
+            pin: 41, io, "SCL/SCK/RD3", 1400, 200, 1250, 200
+            pin: 42, io, "INT1/SDI/SDA/RC4", 1400, -600, 1250, -600
+            pin: 43, io, "INT2/SCK/SCL/RC5", 1400, -500, 1250, -500
+            pin: 44, io, "TX/~{SS}/CK/RC6", 1400, -400, 1250, -400
+            label: params.refdes, -1200, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+            description: "8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, QFN44"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+            value: "PIC18F4331-IML"
+            refdesPrefix: "U"
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, DIP40
+def PIC18F4331NegativeIP():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1150, -1150, 2300, 2300
+            pin: 1, input, "Vpp/~{MCLR}/RE3", -1300, -1000, -1150, -1000
+            pin: 2, io, "RA0/AN0", -1300, -800, -1150, -800
+            pin: 3, io, "RA1/AN1", -1300, -700, -1150, -700
+            pin: 4, io, "RA2/AN2/Vref-/CAP1/INDX", -1300, -600, -1150, -600
+            pin: 5, io, "RA3/AN3/Vref+/CAP2/QEA", -1300, -500, -1150, -500
+            pin: 6, io, "RA4/AN4/CAP3/QEB", -1300, -400, -1150, -400
+            pin: 7, io, "RA5/AN5/LVDIN", -1300, -300, -1150, -300
+            pin: 8, io, "AN6/RE0", 1300, 800, 1150, 800
+            pin: 9, io, "AN7/RE1", 1300, 900, 1150, 900
+            pin: 10, io, "AN8/RE2", 1300, 1000, 1150, 1000
+            pin: 11, power, "AVDD", -100, -1300, -100, -1150
+            pin: 12, power, "AVSS", -100, 1300, -100, 1150
+            pin: 13, io, "RA7/OSC1/CLKI", -1300, -100, -1150, -100
+            pin: 14, io, "RA6/OSC2/CLKO", -1300, -200, -1150, -200
+            pin: 15, io, "T1OSO/T1CKI/RC0", 1300, -1000, 1150, -1000
+            pin: 16, io, "~{FLTA}/T1OSI/CCP2/RC1", 1300, -900, 1150, -900
+            pin: 17, io, "~{FLTB}/CCP1/RC2", 1300, -800, 1150, -800
+            pin: 18, io, "INT0/T5CKI/T0CKI/RC3", 1300, -700, 1150, -700
+            pin: 19, io, "T5CKI/T0CKI/RD0", 1300, -100, 1150, -100
+            pin: 20, io, "SDO/RD1", 1300, 0, 1150, 0
+            pin: 21, io, "SDA/SDI/RD2", 1300, 100, 1150, 100
+            pin: 22, io, "SCL/SCK/RD3", 1300, 200, 1150, 200
+            pin: 23, io, "INT1/SDI/SDA/RC4", 1300, -600, 1150, -600
+            pin: 24, io, "INT2/SCK/SCL/RC5", 1300, -500, 1150, -500
+            pin: 25, io, "TX/~{SS}/CK/RC6", 1300, -400, 1150, -400
+            pin: 26, io, "RX/SDO/DT/RC7", 1300, -300, 1150, -300
+            pin: 27, io, "~{FLTA}/RD4", 1300, 300, 1150, 300
+            pin: 28, io, "PWM4/RD5", 1300, 400, 1150, 400
+            pin: 29, io, "PWM6/RD6", 1300, 500, 1150, 500
+            pin: 30, io, "PWM7/RD7", 1300, 600, 1150, 600
+            pin: 31, power, "VSS", 100, 1300, 100, 1150
+            pin: 32, power, "VDD", 100, -1300, 100, -1150
+            pin: 33, io, "RB0/PWM0", -1300, 100, -1150, 100
+            pin: 34, io, "RB1/PWM1", -1300, 200, -1150, 200
+            pin: 35, io, "RB2/PWM2", -1300, 300, -1150, 300
+            pin: 36, io, "RB3/PWM3", -1300, 400, -1150, 400
+            pin: 37, io, "RB4/KBI0/PWM5", -1300, 500, -1150, 500
+            pin: 38, io, "RB5/KBI1/PWM4/PGM", -1300, 600, -1150, 600
+            pin: 39, io, "RB6/KBI2/PGC", -1300, 700, -1150, 700
+            pin: 40, io, "RB7/KBI3/PGD", -1300, 800, -1150, 800
+            label: params.refdes, -1100, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-40_W15.24mm"
+            description: "8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, DIP40"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+            value: "PIC18F4331-IP"
+            refdesPrefix: "U"
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, TQFP44
+def PIC18F4331NegativeIPT():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -1150, 2100, 2300
+            pin: 1, io, "RX/SDO/DT/RC7", 1200, -300, 1050, -300
+            pin: 2, io, "~{FLTA}/RD4", 1200, 300, 1050, 300
+            pin: 3, io, "PWM4/RD5", 1200, 400, 1050, 400
+            pin: 4, io, "PWM6/RD6", 1200, 500, 1050, 500
+            pin: 5, io, "PWM7/RD7", 1200, 600, 1050, 600
+            pin: 6, power, "VSS", 100, 1300, 100, 1150
+            pin: 7, power, "VDD", 100, -1300, 100, -1150
+            pin: 8, io, "RB0/PWM0", -1200, 100, -1050, 100
+            pin: 9, io, "RB1/PWM1", -1200, 200, -1050, 200
+            pin: 10, io, "RB2/PWM2", -1200, 300, -1050, 300
+            pin: 11, io, "RB3/PWM3", -1200, 400, -1050, 400
+            pin: 14, io, "RB4/KBI0/PWM5", -1200, 500, -1050, 500
+            pin: 15, io, "RB5/KBI1/PWM4/PGM", -1200, 600, -1050, 600
+            pin: 16, io, "RB6/KBI2/PGC", -1200, 700, -1050, 700
+            pin: 17, io, "RB7/KBI3/PGD", -1200, 800, -1050, 800
+            pin: 18, input, "Vpp/~{MCLR}/RE3", -1200, -1000, -1050, -1000
+            pin: 19, io, "RA0/AN0", -1200, -800, -1050, -800
+            pin: 20, io, "RA1/AN1", -1200, -700, -1050, -700
+            pin: 21, io, "RA2/AN2/Vref-/CAP1/INDX", -1200, -600, -1050, -600
+            pin: 22, io, "RA3/AN3/Vref+/CAP2/QEA", -1200, -500, -1050, -500
+            pin: 23, io, "RA4/AN4/CAP3/QEB", -1200, -400, -1050, -400
+            pin: 24, io, "RA5/AN5/LVDIN", -1200, -300, -1050, -300
+            pin: 25, io, "AN6/RE0", 1200, 800, 1050, 800
+            pin: 26, io, "AN7/RE1", 1200, 900, 1050, 900
+            pin: 27, io, "AN8/RE2", 1200, 1000, 1050, 1000
+            pin: 28, power, "AVDD", -100, -1300, -100, -1150
+            pin: 29, power, "AVSS", -100, 1300, -100, 1150
+            pin: 30, io, "RA7/OSC1/CLKI", -1200, -100, -1050, -100
+            pin: 31, io, "RA6/OSC2/CLKO", -1200, -200, -1050, -200
+            pin: 32, io, "T1OSO/T1CKI/RC0", 1200, -1000, 1050, -1000
+            pin: 35, io, "~{FLTA}/T1OSI/CCP2/RC1", 1200, -900, 1050, -900
+            pin: 36, io, "~{FLTB}/CCP1/RC2", 1200, -800, 1050, -800
+            pin: 37, io, "INT0/T5CKI/T0CKI/RC3", 1200, -700, 1050, -700
+            pin: 38, io, "T5CKI/T0CKI/RD0", 1200, -100, 1050, -100
+            pin: 39, io, "SDO/RD1", 1200, 0, 1050, 0
+            pin: 40, io, "SDA/SDI/RD2", 1200, 100, 1050, 100
+            pin: 41, io, "SCL/SCK/RD3", 1200, 200, 1050, 200
+            pin: 42, io, "INT1/SDI/SDA/RC4", 1200, -600, 1050, -600
+            pin: 43, io, "INT2/SCK/SCL/RC5", 1200, -500, 1050, -500
+            pin: 44, io, "TX/~{SS}/CK/RC6", 1200, -400, 1050, -400
+            label: params.refdes, -1000, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+            description: "8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, TQFP44"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+            value: "PIC18F4331-IPT"
+            refdesPrefix: "U"
+
+# 16K Flash, 768B SRAM, 256 EEPROM, ADC, DIP40
+def PIC18F442NegativeIP():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -850, -1150, 1700, 2300
+            pin: 1, input, "~{MCLR}/VPP", -1000, -1000, -850, -1000
+            pin: 2, io, "RA0/AN0", -1000, -800, -850, -800
+            pin: 3, io, "RA1/AN1", -1000, -700, -850, -700
+            pin: 4, io, "RA2/AN2/Vref-", -1000, -600, -850, -600
+            pin: 5, io, "RA3/AN3/Vref+", -1000, -500, -850, -500
+            pin: 6, io, "RA4/TOCKI", -1000, -400, -850, -400
+            pin: 7, io, "RA5/AN4/~{SS}/LVDIN", -1000, -300, -850, -300
+            pin: 8, io, "~{RD}/AN5/RE0", 1000, 800, 850, 800
+            pin: 9, io, "~{WR}/AN6/RE1", 1000, 900, 850, 900
+            pin: 10, io, "~{CS}/AN7/RE2", 1000, 1000, 850, 1000
+            pin: 11, power, "VDD", -100, -1300, -100, -1150
+            pin: 12, power, "VSS", -100, 1300, -100, 1150
+            pin: 13, input, "OSC1/CLKIN", -1000, 0, -850, 0
+            pin: 14, output, "RA6/OSC2/CLKO", -1000, -200, -850, -200
+            pin: 15, io, "T10S0/T1CKI/RC0", 1000, -1000, 850, -1000
+            pin: 16, io, "CCP2/T1OSI/RC1", 1000, -900, 850, -900
+            pin: 17, io, "CCP1/RC2", 1000, -800, 850, -800
+            pin: 18, io, "SCK/SCL/RC3", 1000, -700, 850, -700
+            pin: 19, io, "PSP0/RD0", 1000, -100, 850, -100
+            pin: 20, io, "PSP1/RD1", 1000, 0, 850, 0
+            pin: 21, io, "PSP2/RD2", 1000, 100, 850, 100
+            pin: 22, io, "PSP3/RD3", 1000, 200, 850, 200
+            pin: 23, io, "SDI/SDA/RC4", 1000, -600, 850, -600
+            pin: 24, io, "SDO/RC5", 1000, -500, 850, -500
+            pin: 25, io, "TX/CK/RC6", 1000, -400, 850, -400
+            pin: 26, io, "RX/DT/RC7", 1000, -300, 850, -300
+            pin: 27, io, "PSP4/RD4", 1000, 300, 850, 300
+            pin: 28, io, "PSP5/RD5", 1000, 400, 850, 400
+            pin: 29, io, "PSP6/RD6", 1000, 500, 850, 500
+            pin: 30, io, "PSP7/RD7", 1000, 600, 850, 600
+            pin: 31, power, "VSS", 0, 1300, 0, 1150
+            pin: 32, power, "VDD", 0, -1300, 0, -1150
+            pin: 33, io, "RB0/INT0", -1000, 200, -850, 200
+            pin: 34, io, "RB1/INT1", -1000, 300, -850, 300
+            pin: 35, io, "RB2/INT2", -1000, 400, -850, 400
+            pin: 36, io, "RB3/CCP2", -1000, 500, -850, 500
+            pin: 37, io, "RB4", -1000, 600, -850, 600
+            pin: 38, io, "RB5/PGM", -1000, 700, -850, 700
+            pin: 39, io, "RB6/PGC", -1000, 800, -850, 800
+            pin: 40, io, "RB7/PGD", -1000, 900, -850, 900
+            label: params.refdes, -800, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-40_W15.24mm"
+            description: "16K Flash, 768B SRAM, 256 EEPROM, ADC, DIP40"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39564c.pdf"
+            value: "PIC18F442-IP"
+            refdesPrefix: "U"
+
+# 16K Flash, 768B SRAM, 256 EEPROM, ADC, TQFP-44
+def PIC18F442NegativeIPT():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -850, -1150, 1700, 2300
+            pin: 1, io, "DT/RX/RC7", 1000, -300, 850, -300
+            pin: 2, io, "PSP4/RD4", 1000, 300, 850, 300
+            pin: 3, io, "PSP5/RD5", 1000, 400, 850, 400
+            pin: 4, io, "PSP6/RD6", 1000, 500, 850, 500
+            pin: 5, io, "PSP7/RD7", 1000, 600, 850, 600
+            pin: 6, power, "VSS", -100, 1300, -100, 1150
+            pin: 7, power, "VDD", -100, -1300, -100, -1150
+            pin: 8, io, "RB0/INT0", -1000, 200, -850, 200
+            pin: 9, io, "RB1/INT1", -1000, 300, -850, 300
+            pin: 10, io, "RB2/INT2", -1000, 400, -850, 400
+            pin: 11, io, "RB3/CCP2", -1000, 500, -850, 500
+            pin: 14, io, "RB4", -1000, 600, -850, 600
+            pin: 15, io, "RB5/PGM", -1000, 700, -850, 700
+            pin: 16, io, "RB6/PGC", -1000, 800, -850, 800
+            pin: 17, io, "RB7/PGD", -1000, 900, -850, 900
+            pin: 18, input, "~{MCLR}/Vpp", -1000, -1000, -850, -1000
+            pin: 19, io, "RA0/AN0", -1000, -800, -850, -800
+            pin: 20, io, "RA1/AN1", -1000, -700, -850, -700
+            pin: 21, io, "RA2/AN2/Vref-", -1000, -600, -850, -600
+            pin: 22, io, "RA3/AN3/Vref+", -1000, -500, -850, -500
+            pin: 23, io, "RA4/T0CKI", -1000, -400, -850, -400
+            pin: 24, io, "RA5/AN4/~{SS}/LVDin", -1000, -300, -850, -300
+            pin: 25, io, "~{RD}/AN5/RE0", 1000, 800, 850, 800
+            pin: 26, io, "~{WR}/AN6/RE1", 1000, 900, 850, 900
+            pin: 27, io, "~{CS}/AN7/RE2", 1000, 1000, 850, 1000
+            pin: 28, power, "VDD", 0, -1300, 0, -1150
+            pin: 29, power, "VSS", 0, 1300, 0, 1150
+            pin: 30, input, "OSC1/CLKI", -1000, 0, -850, 0
+            pin: 31, io, "RA6/OSC2/CLKO", -1000, -200, -850, -200
+            pin: 32, io, "T1OSO/T1CKI/RC0", 1000, -1000, 850, -1000
+            pin: 35, io, "T1OSI/CCP2/RC1", 1000, -900, 850, -900
+            pin: 36, io, "CCP1/RC2", 1000, -800, 850, -800
+            pin: 37, io, "SCK/SCL/RC3", 1000, -700, 850, -700
+            pin: 38, io, "PSP0/RD0", 1000, -100, 850, -100
+            pin: 39, io, "PSP1/RD1", 1000, 0, 850, 0
+            pin: 40, io, "PSP2/RD2", 1000, 100, 850, 100
+            pin: 41, io, "PSP3/RD3", 1000, 200, 850, 200
+            pin: 42, io, "SDI/SDA/RC4", 1000, -600, 850, -600
+            pin: 43, io, "SDO/RC5", 1000, -500, 850, -500
+            pin: 44, io, "CK/TX/RC6", 1000, -400, 850, -400
+            label: params.refdes, -850, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+            description: "16K Flash, 768B SRAM, 256 EEPROM, ADC, TQFP-44"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39564c.pdf"
+            value: "PIC18F442-IPT"
+            refdesPrefix: "U"
+
+# 16K Flash, 768B SRAM, 256B EEPROM, ADC, DIP-40
+def PIC18F4420NegativexP():
+    return create component:
+        pins: 38
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1200, 1000, 2400
+            pin: 1, input, "RE3/~{MCLR}", -600, -1100, -500, -1100
+            pin: 2, io, "RA0", -600, -600, -500, -600
+            pin: 3, io, "RA1", -600, -500, -500, -500
+            pin: 4, io, "RA2", -600, -400, -500, -400
+            pin: 5, io, "RA3", -600, -300, -500, -300
+            pin: 6, io, "RA4", -600, -200, -500, -200
+            pin: 7, io, "RA5", -600, -100, -500, -100
+            pin: 8, io, "RE0", -600, -800, -500, -800
+            pin: 9, io, "RE1", -600, -900, -500, -900
+            pin: 10, io, "RE2", -600, -1000, -500, -1000
+            pin: 13, io, "RA7", -600, 100, -500, 100
+            pin: 14, io, "RA6", -600, 0, -500, 0
+            pin: 15, io, "RC0", 600, -600, 500, -600
+            pin: 16, io, "RC1", 600, -500, 500, -500
+            pin: 17, io, "RC2", 600, -400, 500, -400
+            pin: 18, io, "RC3", 600, -300, 500, -300
+            pin: 19, io, "RD0", 600, 300, 500, 300
+            pin: 20, io, "RD1", 600, 400, 500, 400
+            pin: 21, io, "RD2", 600, 500, 500, 500
+            pin: 22, io, "RD3", 600, 600, 500, 600
+            pin: 23, io, "RC4", 600, -200, 500, -200
+            pin: 24, io, "RC5", 600, -100, 500, -100
+            pin: 25, io, "RC6", 600, 0, 500, 0
+            pin: 26, io, "RC7", 600, 100, 500, 100
+            pin: 27, io, "RD4", 600, 700, 500, 700
+            pin: 28, io, "RD5", 600, 800, 500, 800
+            pin: 29, io, "RD6", 600, 900, 500, 900
+            pin: 30, io, "RD7", 600, 1000, 500, 1000
+            pin: 31, power, "VSS", 0, 1300, 0, 1200
+            pin: 32, power, "VDD", 0, -1300, 0, -1200
+            pin: 33, io, "RB0", -600, 300, -500, 300
+            pin: 34, io, "RB1", -600, 400, -500, 400
+            pin: 35, io, "RB2", -600, 500, -500, 500
+            pin: 36, io, "RB3", -600, 600, -500, 600
+            pin: 37, io, "RB4", -600, 700, -500, 700
+            pin: 38, io, "RB5", -600, 800, -500, 800
+            pin: 39, io, "RB6", -600, 900, -500, 900
+            pin: 40, io, "RB7", -600, 1000, -500, 1000
+            label: params.refdes, -550, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-40_W15.24mm"
+            description: "16K Flash, 768B SRAM, 256B EEPROM, ADC, DIP-40"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39631E.pdf"
+            value: "PIC18F4420-xP"
+            refdesPrefix: "U"
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, QFN44
+def PIC18F4450NegativeIML():
+    return create component:
+        pins: 43
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -950, -1250, 1900, 2500
+            pin: 1, io, "RX/DT/RC7", 1100, -500, 950, -500
+            pin: 2, io, "RD4", 1100, 300, 950, 300
+            pin: 3, io, "RD5", 1100, 400, 950, 400
+            pin: 4, io, "RD6", 1100, 500, 950, 500
+            pin: 5, io, "RD7", 1100, 600, 950, 600
+            pin: 6, power, "VSS", -100, 1400, -100, 1250
+            pin: 7, power, "AVDD", -300, -1400, -300, -1250
+            pin: 8, power, "VDD", 0, -1400, 0, -1250
+            pin: 9, io, "RB0/AN12/INT0", -1100, -100, -950, -100
+            pin: 10, io, "RB1/AN10/INT1", -1100, 0, -950, 0
+            pin: 11, io, "RB2/AN8/INT2/VMO", -1100, 100, -950, 100
+            pin: 12, io, "RB3/AN9/VPO", -1100, 200, -950, 200
+            pin: 14, io, "RB4/AN11/KBI0", -1100, 300, -950, 300
+            pin: 15, io, "RB5/KBI1/PGM", -1100, 400, -950, 400
+            pin: 16, io, "RB6/KBI2/PGC", -1100, 500, -950, 500
+            pin: 17, io, "RB7/KBI3/PGD", -1100, 600, -950, 600
+            pin: 18, input, "Vpp/~{MCLR}/RE3", 1100, 1100, 950, 1100
+            pin: 19, io, "RA0/AN0", -1100, -1100, -950, -1100
+            pin: 20, io, "RA1/AN1", -1100, -1000, -950, -1000
+            pin: 21, io, "RA2/AN2/Vref-", -1100, -900, -950, -900
+            pin: 22, io, "RA3/AN3/Vref+", -1100, -800, -950, -800
+            pin: 23, io, "RA4/T0CKI/RCV", -1100, -700, -950, -700
+            pin: 24, io, "RA5/AN4/HLVDIN", -1100, -600, -950, -600
+            pin: 25, io, "AN5/RE0", 1100, 800, 950, 800
+            pin: 26, io, "AN6/RE1", 1100, 900, 950, 900
+            pin: 27, io, "AN7/RE2", 1100, 1000, 950, 1000
+            pin: 28, power, "AVDD", -200, -1400, -200, -1250
+            pin: 29, power, "VDD", 100, -1400, 100, -1250
+            pin: 30, power, "AVSS", -300, 1400, -300, 1250
+            pin: 31, power, "VSS", 0, 1400, 0, 1250
+            pin: 32, input, "OSC1/CLKI", -1100, -300, -950, -300
+            pin: 33, output, "RA6/OSC2/CLKO", -1100, -500, -950, -500
+            pin: 34, io, "T1OSO/T1CKI/RC0", 1100, -1100, 950, -1100
+            pin: 35, io, "~{UOE}/T1OSI/RC1", 1100, -1000, 950, -1000
+            pin: 36, io, "CCP1/RC2", 1100, -900, 950, -900
+            pin: 37, io, "VUSB", 1100, -300, 950, -300
+            pin: 38, io, "RD0", 1100, -100, 950, -100
+            pin: 39, io, "RD1", 1100, 0, 950, 0
+            pin: 40, io, "RD2", 1100, 100, 950, 100
+            pin: 41, io, "RD3", 1100, 200, 950, 200
+            pin: 42, io, "VM/D-/RC4", 1100, -800, 950, -800
+            pin: 43, io, "VP/D+/RC5", 1100, -700, 950, -700
+            pin: 44, io, "TX/CK/RC6", 1100, -600, 950, -600
+            label: params.refdes, -900, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+            description: "16K Flash, 8K SRAM, USB, nanoWatt XLP, QFN44"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+            value: "PIC18F4450-IML"
+            refdesPrefix: "U"
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, PDIP40
+def PIC18F4450NegativeIP():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -950, -1250, 1900, 2500
+            pin: 1, input, "Vpp/~{MCLR}/RE3", 1100, 1100, 950, 1100
+            pin: 2, io, "RA0/AN0", -1100, -1100, -950, -1100
+            pin: 3, io, "RA1/AN1", -1100, -1000, -950, -1000
+            pin: 4, io, "RA2/AN2/Vref-", -1100, -900, -950, -900
+            pin: 5, io, "RA3/AN3/Vref+", -1100, -800, -950, -800
+            pin: 6, io, "RA4/T0CKI/RCV", -1100, -700, -950, -700
+            pin: 7, io, "RA5/AN4/HLVDIN", -1100, -600, -950, -600
+            pin: 8, io, "AN5/RE0", 1100, 800, 950, 800
+            pin: 9, io, "AN6/RE1", 1100, 900, 950, 900
+            pin: 10, io, "AN7/RE2", 1100, 1000, 950, 1000
+            pin: 11, power, "VDD", -100, -1400, -100, -1250
+            pin: 12, power, "VSS", -100, 1400, -100, 1250
+            pin: 13, input, "OSC1/CLKI", -1100, -300, -950, -300
+            pin: 14, output, "RA6/OSC2/CLKO", -1100, -500, -950, -500
+            pin: 15, io, "T1OSO/T1CKI/RC0", 1100, -1100, 950, -1100
+            pin: 16, io, "~{UOE}/T1OSI/RC1", 1100, -1000, 950, -1000
+            pin: 17, io, "CCP1/RC2", 1100, -900, 950, -900
+            pin: 18, io, "VUSB", 1100, -300, 950, -300
+            pin: 19, io, "RD0", 1100, -100, 950, -100
+            pin: 20, io, "RD1", 1100, 0, 950, 0
+            pin: 21, io, "RD2", 1100, 100, 950, 100
+            pin: 22, io, "RD3", 1100, 200, 950, 200
+            pin: 23, io, "VM/D-/RC4", 1100, -800, 950, -800
+            pin: 24, io, "VP/D+/RC5", 1100, -700, 950, -700
+            pin: 25, io, "TX/CK/RC6", 1100, -600, 950, -600
+            pin: 26, io, "RX/DT/RC7", 1100, -500, 950, -500
+            pin: 27, io, "RD4", 1100, 300, 950, 300
+            pin: 28, io, "RD5", 1100, 400, 950, 400
+            pin: 29, io, "RD6", 1100, 500, 950, 500
+            pin: 30, io, "RD7", 1100, 600, 950, 600
+            pin: 31, power, "VSS", 0, 1400, 0, 1250
+            pin: 32, power, "VDD", 0, -1400, 0, -1250
+            pin: 33, io, "RB0/AN12/INT0", -1100, -100, -950, -100
+            pin: 34, io, "RB1/AN10/INT1", -1100, 0, -950, 0
+            pin: 35, io, "RB2/AN8/INT2/VMO", -1100, 100, -950, 100
+            pin: 36, io, "RB3/AN9/VPO", -1100, 200, -950, 200
+            pin: 37, io, "RB4/AN11/KBI0", -1100, 300, -950, 300
+            pin: 38, io, "RB5/KBI1/PGM", -1100, 400, -950, 400
+            pin: 39, io, "RB6/KBI2/PGC", -1100, 500, -950, 500
+            pin: 40, io, "RB7/KBI3/PGD", -1100, 600, -950, 600
+            label: params.refdes, -900, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-40_W15.24mm"
+            description: "16K Flash, 8K SRAM, USB, nanoWatt XLP, PDIP40"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+            value: "PIC18F4450-IP"
+            refdesPrefix: "U"
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, TQFP44
+def PIC18F4450NegativeIPT():
+    return create component:
+        pins: 44
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -950, -1250, 1900, 2500
+            pin: 1, io, "RX/DT/RC7", 1100, -500, 950, -500
+            pin: 2, io, "RD4", 1100, 300, 950, 300
+            pin: 3, io, "RD5", 1100, 400, 950, 400
+            pin: 4, io, "RD6", 1100, 500, 950, 500
+            pin: 5, io, "RD7", 1100, 600, 950, 600
+            pin: 6, power, "VSS", -100, 1400, -100, 1250
+            pin: 7, power, "VDD", -100, -1400, -100, -1250
+            pin: 8, io, "RB0/AN12/INT0", -1100, -100, -950, -100
+            pin: 9, io, "RB1/AN10/INT1", -1100, 0, -950, 0
+            pin: 10, io, "RB2/AN8/INT2/VMO", -1100, 100, -950, 100
+            pin: 11, io, "RB3/AN9/VPO", -1100, 200, -950, 200
+            pin: 12, io, "(ICCK/ICPGC)", -1100, 900, -950, 900
+            pin: 13, io, "(ICDT/ICPGD)", -1100, 1000, -950, 1000
+            pin: 14, io, "RB4/AN11/KBI0", -1100, 300, -950, 300
+            pin: 15, io, "RB5/KBI1/PGM", -1100, 400, -950, 400
+            pin: 16, io, "RB6/KBI2/PGC", -1100, 500, -950, 500
+            pin: 17, io, "RB7/KBI3/PGD", -1100, 600, -950, 600
+            pin: 18, input, "Vpp/~{MCLR}/RE3", 1100, 1100, 950, 1100
+            pin: 19, io, "RA0/AN0", -1100, -1100, -950, -1100
+            pin: 20, io, "RA1/AN1", -1100, -1000, -950, -1000
+            pin: 21, io, "RA2/AN2/Vref-", -1100, -900, -950, -900
+            pin: 22, io, "RA3/AN3/Vref+", -1100, -800, -950, -800
+            pin: 23, io, "RA4/T0CKI/RCV", -1100, -700, -950, -700
+            pin: 24, io, "RA5/AN4/HLVDIN", -1100, -600, -950, -600
+            pin: 25, io, "AN5/RE0", 1100, 800, 950, 800
+            pin: 26, io, "AN6/RE1", 1100, 900, 950, 900
+            pin: 27, io, "AN7/RE2", 1100, 1000, 950, 1000
+            pin: 28, power, "VDD", 0, -1400, 0, -1250
+            pin: 29, power, "VSS", 0, 1400, 0, 1250
+            pin: 30, input, "OSC1/CLKI", -1100, -300, -950, -300
+            pin: 31, output, "RA6/OSC2/CLKO", -1100, -500, -950, -500
+            pin: 32, io, "T1OSO/T1CKI/RC0", 1100, -1100, 950, -1100
+            pin: 33, input, "(~{ICRST}/ICVpp)", -1100, 800, -950, 800
+            pin: 34, io, "(ICPORTS)", -1100, 1100, -950, 1100
+            pin: 35, io, "~{UOE}/T1OSI/RC1", 1100, -1000, 950, -1000
+            pin: 36, io, "CCP1/RC2", 1100, -900, 950, -900
+            pin: 37, io, "VUSB", 1100, -300, 950, -300
+            pin: 38, io, "RD0", 1100, -100, 950, -100
+            pin: 39, io, "RD1", 1100, 0, 950, 0
+            pin: 40, io, "RD2", 1100, 100, 950, 100
+            pin: 41, io, "RD3", 1100, 200, 950, 200
+            pin: 42, io, "VM/D-/RC4", 1100, -800, 950, -800
+            pin: 43, io, "VP/D+/RC5", 1100, -700, 950, -700
+            pin: 44, io, "TX/CK/RC6", 1100, -600, 950, -600
+            label: params.refdes, -900, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+            description: "16K Flash, 8K SRAM, USB, nanoWatt XLP, TQFP44"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+            value: "PIC18F4450-IPT"
+            refdesPrefix: "U"
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, QFN44
+def PIC18F4455NegativeIML():
+    return create component:
+        pins: 43
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -1250, 2100, 2500
+            pin: 1, io, "SDO/RX/DT/RC7", 1200, -500, 1050, -500
+            pin: 2, io, "SPP4/RD4", 1200, 300, 1050, 300
+            pin: 3, io, "P1B/SPP5/RD5", 1200, 400, 1050, 400
+            pin: 4, io, "P1C/SPP6/RD6", 1200, 500, 1050, 500
+            pin: 5, io, "P1D/SPP7/RD7", 1200, 600, 1050, 600
+            pin: 6, power, "VSS", -100, 1400, -100, 1250
+            pin: 7, power, "VDD", -300, -1400, -300, -1250
+            pin: 8, power, "VDD", -200, -1400, -200, -1250
+            pin: 9, io, "RB0/AN12/INT0/FLT0/SDI/SDA", -1200, -100, -1050, -100
+            pin: 10, io, "RB1/AN10/INT1/SCK/SCL", -1200, 0, -1050, 0
+            pin: 11, io, "RB2/AN8/INT2/VMO", -1200, 100, -1050, 100
+            pin: 12, io, "RB3/AN9/CCP2/VPO", -1200, 200, -1050, 200
+            pin: 14, io, "RB4/AN11/KBI0/CSSPP", -1200, 300, -1050, 300
+            pin: 15, io, "RB5/KBI1/PGM", -1200, 400, -1050, 400
+            pin: 16, io, "RB6/KBI2/PGC", -1200, 500, -1050, 500
+            pin: 17, io, "RB7/KBI3/PGD", -1200, 600, -1050, 600
+            pin: 18, input, "Vpp/~{MCLR}/RE3", 1200, 1100, 1050, 1100
+            pin: 19, io, "RA0/AN0", -1200, -1100, -1050, -1100
+            pin: 20, io, "RA1/AN1", -1200, -1000, -1050, -1000
+            pin: 21, io, "RA2/AN2/Vref-/CVref", -1200, -900, -1050, -900
+            pin: 22, io, "RA3/AN3/Vref+", -1200, -800, -1050, -800
+            pin: 23, io, "RA4/T0CKI/C1OUT/RCV", -1200, -700, -1050, -700
+            pin: 24, io, "RA5/AN4/~{SS}/HLVDIN/C2OUT", -1200, -600, -1050, -600
+            pin: 25, io, "CK1SPP/AN5/RE0", 1200, 800, 1050, 800
+            pin: 26, io, "CK2SPP/AN6/RE1", 1200, 900, 1050, 900
+            pin: 27, io, "OESPP/AN7/RE2", 1200, 1000, 1050, 1000
+            pin: 28, power, "VDD", -100, -1400, -100, -1250
+            pin: 29, power, "VDD", 0, -1400, 0, -1250
+            pin: 30, power, "VSS", 0, 1400, 0, 1250
+            pin: 31, power, "VSS", 100, 1400, 100, 1250
+            pin: 32, input, "OSC1/CLKI", -1200, -300, -1050, -300
+            pin: 33, output, "RA6/OSC2/CLKO", -1200, -500, -1050, -500
+            pin: 34, io, "T1OSO/T13CKI/RC0", 1200, -1100, 1050, -1100
+            pin: 35, io, "~{UOE}/CCP2/T1OSI/RC1", 1200, -1000, 1050, -1000
+            pin: 36, io, "P1A/CCP1/RC2", 1200, -900, 1050, -900
+            pin: 37, io, "VUSB", 1200, -300, 1050, -300
+            pin: 38, io, "SPP0/RD0", 1200, -100, 1050, -100
+            pin: 39, io, "SPP1/RD1", 1200, 0, 1050, 0
+            pin: 40, io, "SPP2/RD2", 1200, 100, 1050, 100
+            pin: 41, io, "SPP3/RD3", 1200, 200, 1050, 200
+            pin: 42, io, "VM/D-/RC4", 1200, -800, 1050, -800
+            pin: 43, io, "VP/D+/RC5", 1200, -700, 1050, -700
+            pin: 44, io, "TX/CK/RC6", 1200, -600, 1050, -600
+            label: params.refdes, -1000, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+            description: "24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, QFN44"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+            value: "PIC18F4455-IML"
+            refdesPrefix: "U"
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, DIP40
+def PIC18F4455NegativeIP():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -950, -1250, 1900, 2500
+            pin: 1, input, "Vpp/~{MCLR}/RE3", 1100, 1100, 950, 1100
+            pin: 2, io, "RA0/AN0", -1100, -1100, -950, -1100
+            pin: 3, io, "RA1/AN1", -1100, -1000, -950, -1000
+            pin: 4, io, "RA2/AN2/Vref-/CVref", -1100, -900, -950, -900
+            pin: 5, io, "RA3/AN3/Vref+", -1100, -800, -950, -800
+            pin: 6, io, "RA4/T0CKI/C1OUT/RCV", -1100, -700, -950, -700
+            pin: 7, io, "RA5/AN4/~{SS}/HLVDIN/C2OUT", -1100, -600, -950, -600
+            pin: 8, io, "CK1SPP/AN5/RE0", 1100, 800, 950, 800
+            pin: 9, io, "CK2SPP/AN6/RE1", 1100, 900, 950, 900
+            pin: 10, io, "OESPP/AN7/RE2", 1100, 1000, 950, 1000
+            pin: 11, power, "VDD", -100, -1400, -100, -1250
+            pin: 12, power, "VSS", -100, 1400, -100, 1250
+            pin: 13, input, "OSC1/CLKI", -1100, -300, -950, -300
+            pin: 14, output, "RA6/OSC2/CLKO", -1100, -500, -950, -500
+            pin: 15, io, "T1OSO/T13CKI/RC0", 1100, -1100, 950, -1100
+            pin: 16, io, "~{UOE}/CCP2/T1OSI/RC1", 1100, -1000, 950, -1000
+            pin: 17, io, "P1A/CCP1/RC2", 1100, -900, 950, -900
+            pin: 18, io, "VUSB", 1100, -300, 950, -300
+            pin: 19, io, "SPP0/RD0", 1100, -100, 950, -100
+            pin: 20, io, "SPP1/RD1", 1100, 0, 950, 0
+            pin: 21, io, "SPP2/RD2", 1100, 100, 950, 100
+            pin: 22, io, "SPP3/RD3", 1100, 200, 950, 200
+            pin: 23, io, "VM/D-/RC4", 1100, -800, 950, -800
+            pin: 24, io, "VP/D+/RC5", 1100, -700, 950, -700
+            pin: 25, io, "TX/CK/RC6", 1100, -600, 950, -600
+            pin: 26, io, "SDO/RX/DT/RC7", 1100, -500, 950, -500
+            pin: 27, io, "SPP4/RD4", 1100, 300, 950, 300
+            pin: 28, io, "P1B/SPP5/RD5", 1100, 400, 950, 400
+            pin: 29, io, "P1C/SPP6/RD6", 1100, 500, 950, 500
+            pin: 30, io, "P1D/SPP7/RD7", 1100, 600, 950, 600
+            pin: 31, power, "VSS", 0, 1400, 0, 1250
+            pin: 32, power, "VDD", 0, -1400, 0, -1250
+            pin: 33, io, "RB0/AN12/INT0/FLT0/SDI/SDA", -1100, -100, -950, -100
+            pin: 34, io, "RB1/AN10/INT1/SCK/SCL", -1100, 0, -950, 0
+            pin: 35, io, "RB2/AN8/INT2/VMO", -1100, 100, -950, 100
+            pin: 36, io, "RB3/AN9/CCP2/VPO", -1100, 200, -950, 200
+            pin: 37, io, "RB4/AN11/KBI0/CSSPP", -1100, 300, -950, 300
+            pin: 38, io, "RB5/KBI1/PGM", -1100, 400, -950, 400
+            pin: 39, io, "RB6/KBI2/PGC", -1100, 500, -950, 500
+            pin: 40, io, "RB7/KBI3/PGD", -1100, 600, -950, 600
+            label: params.refdes, -900, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-40_W15.24mm"
+            description: "24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, DIP40"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+            value: "PIC18F4455-IP"
+            refdesPrefix: "U"
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, TQFP44
+def PIC18F4455NegativeIPT():
+    return create component:
+        pins: 44
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -1250, 2100, 2500
+            pin: 1, io, "SDO/RX/DT/RC7", 1200, -500, 1050, -500
+            pin: 2, io, "SPP4/RD4", 1200, 300, 1050, 300
+            pin: 3, io, "P1B/SPP5/RD5", 1200, 400, 1050, 400
+            pin: 4, io, "P1C/SPP6/RD6", 1200, 500, 1050, 500
+            pin: 5, io, "P1D/SPP7/RD7", 1200, 600, 1050, 600
+            pin: 6, power, "VSS", -100, 1400, -100, 1250
+            pin: 7, power, "VDD", -100, -1400, -100, -1250
+            pin: 8, io, "RB0/AN12/INT0/FLT0/SDI/SDA", -1200, -100, -1050, -100
+            pin: 9, io, "RB1/AN10/INT1/SCK/SCL", -1200, 0, -1050, 0
+            pin: 10, io, "RB2/AN8/INT2/VMO", -1200, 100, -1050, 100
+            pin: 11, io, "RB3/AN9/CCP2/VPO", -1200, 200, -1050, 200
+            pin: 12, io, "(ICCK/ICPGC)", -1200, 800, -1050, 800
+            pin: 13, io, "(ICDT/ICPGD)", -1200, 900, -1050, 900
+            pin: 14, io, "RB4/AN11/KBI0/CSSPP", -1200, 300, -1050, 300
+            pin: 15, io, "RB5/KBI1/PGM", -1200, 400, -1050, 400
+            pin: 16, io, "RB6/KBI2/PGC", -1200, 500, -1050, 500
+            pin: 17, io, "RB7/KBI3/PGD", -1200, 600, -1050, 600
+            pin: 18, input, "Vpp/~{MCLR}/RE3", 1200, 1100, 1050, 1100
+            pin: 19, io, "RA0/AN0", -1200, -1100, -1050, -1100
+            pin: 20, io, "RA1/AN1", -1200, -1000, -1050, -1000
+            pin: 21, io, "RA2/AN2/Vref-/CVref", -1200, -900, -1050, -900
+            pin: 22, io, "RA3/AN3/Vref+", -1200, -800, -1050, -800
+            pin: 23, io, "RA4/T0CKI/C1OUT/RCV", -1200, -700, -1050, -700
+            pin: 24, io, "RA5/AN4/~{SS}/HLVDIN/C2OUT", -1200, -600, -1050, -600
+            pin: 25, io, "CK1SPP/AN5/RE0", 1200, 800, 1050, 800
+            pin: 26, io, "CK2SPP/AN6/RE1", 1200, 900, 1050, 900
+            pin: 27, io, "OESPP/AN7/RE2", 1200, 1000, 1050, 1000
+            pin: 28, power, "VDD", 0, -1400, 0, -1250
+            pin: 29, power, "VSS", 0, 1400, 0, 1250
+            pin: 30, input, "OSC1/CLKI", -1200, -300, -1050, -300
+            pin: 31, output, "RA6/OSC2/CLKO", -1200, -500, -1050, -500
+            pin: 32, io, "T1OSO/T13CKI/RC0", 1200, -1100, 1050, -1100
+            pin: 33, input, "(~{ICRST}/ICVpp)", -1200, 1100, -1050, 1100
+            pin: 34, io, "(ICPORTS)", -1200, 1000, -1050, 1000
+            pin: 35, io, "~{UOE}/CCP2/T1OSI/RC1", 1200, -1000, 1050, -1000
+            pin: 36, io, "P1A/CCP1/RC2", 1200, -900, 1050, -900
+            pin: 37, io, "VUSB", 1200, -300, 1050, -300
+            pin: 38, io, "SPP0/RD0", 1200, -100, 1050, -100
+            pin: 39, io, "SPP1/RD1", 1200, 0, 1050, 0
+            pin: 40, io, "SPP2/RD2", 1200, 100, 1050, 100
+            pin: 41, io, "SPP3/RD3", 1200, 200, 1050, 200
+            pin: 42, io, "VM/D-/RC4", 1200, -800, 1050, -800
+            pin: 43, io, "VP/D+/RC5", 1200, -700, 1050, -700
+            pin: 44, io, "TX/CK/RC6", 1200, -600, 1050, -600
+            label: params.refdes, -1000, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+            description: "24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, TQFP44"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+            value: "PIC18F4455-IPT"
+            refdesPrefix: "U"
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, QFN44
+def PIC18F4458NegativeIML():
+    return create component:
+        pins: 44
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -1250, 2100, 2500
+            pin: 1, io, "SDO/RX/DT/RC7", 1200, -500, 1050, -500
+            pin: 2, io, "SPP4/RD4", 1200, 300, 1050, 300
+            pin: 3, io, "P1B/SPP5/RD5", 1200, 400, 1050, 400
+            pin: 4, io, "P1C/SPP6/RD6", 1200, 500, 1050, 500
+            pin: 5, io, "P1D/SPP7/RD7", 1200, 600, 1050, 600
+            pin: 6, power, "VSS", -200, 1400, -200, 1250
+            pin: 7, power, "VDD", -300, -1400, -300, -1250
+            pin: 8, power, "VDD", -200, -1400, -200, -1250
+            pin: 9, io, "RB0/AN12/INT0/FLT0/SDI/SDA", -1200, -100, -1050, -100
+            pin: 10, io, "RB1/AN10/INT1/SCK/SCL", -1200, 0, -1050, 0
+            pin: 11, io, "RB2/AN8/INT2/VMO", -1200, 100, -1050, 100
+            pin: 12, io, "RB3/AN9/CCP2/VPO", -1200, 200, -1050, 200
+            pin: 14, io, "RB4/AN11/KBI0/CSSPP", -1200, 300, -1050, 300
+            pin: 15, io, "RB5/KBI1/PGM", -1200, 400, -1050, 400
+            pin: 16, io, "RB6/KBI2/PGC", -1200, 500, -1050, 500
+            pin: 17, io, "RB7/KBI3/PGD", -1200, 600, -1050, 600
+            pin: 18, input, "Vpp/~{MCLR}/RE3", 1200, 1100, 1050, 1100
+            pin: 19, io, "RA0/AN0", -1200, -1100, -1050, -1100
+            pin: 20, io, "RA1/AN1", -1200, -1000, -1050, -1000
+            pin: 21, io, "RA2/AN2/Vref-/CVref", -1200, -900, -1050, -900
+            pin: 22, io, "RA3/AN3/Vref+", -1200, -800, -1050, -800
+            pin: 23, io, "RA4/T0CKI/C1OUT/RCV", -1200, -700, -1050, -700
+            pin: 24, io, "RA5/AN4/~{SS}/HLVDIN/C2OUT", -1200, -600, -1050, -600
+            pin: 25, io, "CK1SPP/AN5/RE0", 1200, 800, 1050, 800
+            pin: 26, io, "CK2SPP/AN6/RE1", 1200, 900, 1050, 900
+            pin: 27, io, "OESPP/AN7/RE2", 1200, 1000, 1050, 1000
+            pin: 28, power, "VDD", -100, -1400, -100, -1250
+            pin: 29, power, "VDD", 0, -1400, 0, -1250
+            pin: 30, power, "VSS", -100, 1400, -100, 1250
+            pin: 31, power, "VSS", 0, 1400, 0, 1250
+            pin: 32, input, "OSC1/CLKI", -1200, -300, -1050, -300
+            pin: 33, io, "RA6/OSC2/CLKO", -1200, -500, -1050, -500
+            pin: 34, io, "T1OSO/T13CKI/RC0", 1200, -1100, 1050, -1100
+            pin: 35, io, "~{UOE}/CCP2/T1OSI/RC1", 1200, -1000, 1050, -1000
+            pin: 36, io, "P1A/CCP1/RC2", 1200, -900, 1050, -900
+            pin: 37, io, "VUSB", 1200, -300, 1050, -300
+            pin: 38, io, "SPP0/RD0", 1200, -100, 1050, -100
+            pin: 39, io, "SPP1/RD1", 1200, 0, 1050, 0
+            pin: 40, io, "SPP2/RD2", 1200, 100, 1050, 100
+            pin: 41, io, "SPP3/RD3", 1200, 200, 1050, 200
+            pin: 42, io, "VM/D-/RC4", 1200, -800, 1050, -800
+            pin: 43, io, "VP/D+/RC5", 1200, -700, 1050, -700
+            pin: 44, io, "TX/CK/RC6", 1200, -600, 1050, -600
+            pin: 45, power, "PAD", 100, 1400, 100, 1250
+            label: params.refdes, -1000, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+            description: "24K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, QFN44"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+            value: "PIC18F4458-IML"
+            refdesPrefix: "U"
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, DIP40
+def PIC18F4458NegativeIP():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -950, -1250, 1900, 2500
+            pin: 1, input, "Vpp/~{MCLR}/RE3", 1100, 1100, 950, 1100
+            pin: 2, io, "RA0/AN0", -1100, -1100, -950, -1100
+            pin: 3, io, "RA1/AN1", -1100, -1000, -950, -1000
+            pin: 4, io, "RA2/AN2/Vref-/CVref", -1100, -900, -950, -900
+            pin: 5, io, "RA3/AN3/Vref+", -1100, -800, -950, -800
+            pin: 6, io, "RA4/T0CKI/C1OUT/RCV", -1100, -700, -950, -700
+            pin: 7, io, "RA5/AN4/~{SS}/HLVDIN/C2OUT", -1100, -600, -950, -600
+            pin: 8, io, "CK1SPP/AN5/RE0", 1100, 800, 950, 800
+            pin: 9, io, "CK2SPP/AN6/RE1", 1100, 900, 950, 900
+            pin: 10, io, "OESPP/AN7/RE2", 1100, 1000, 950, 1000
+            pin: 11, power, "VDD", -100, -1400, -100, -1250
+            pin: 12, power, "VSS", -100, 1400, -100, 1250
+            pin: 13, input, "OSC1/CLKI", -1100, -300, -950, -300
+            pin: 14, io, "RA6/OSC2/CLKO", -1100, -500, -950, -500
+            pin: 15, io, "T1OSO/T13CKI/RC0", 1100, -1100, 950, -1100
+            pin: 16, io, "~{UOE}/CCP2/T1OSI/RC1", 1100, -1000, 950, -1000
+            pin: 17, io, "P1A/CCP1/RC2", 1100, -900, 950, -900
+            pin: 18, io, "VUSB", 1100, -300, 950, -300
+            pin: 19, io, "SPP0/RD0", 1100, -100, 950, -100
+            pin: 20, io, "SPP1/RD1", 1100, 0, 950, 0
+            pin: 21, io, "SPP2/RD2", 1100, 100, 950, 100
+            pin: 22, io, "SPP3/RD3", 1100, 200, 950, 200
+            pin: 23, io, "VM/D-/RC4", 1100, -800, 950, -800
+            pin: 24, io, "VP/D+/RC5", 1100, -700, 950, -700
+            pin: 25, io, "TX/CK/RC6", 1100, -600, 950, -600
+            pin: 26, io, "SDO/RX/DT/RC7", 1100, -500, 950, -500
+            pin: 27, io, "SPP4/RD4", 1100, 300, 950, 300
+            pin: 28, io, "P1B/SPP5/RD5", 1100, 400, 950, 400
+            pin: 29, io, "P1C/SPP6/RD6", 1100, 500, 950, 500
+            pin: 30, io, "P1D/SPP7/RD7", 1100, 600, 950, 600
+            pin: 31, power, "VSS", 0, 1400, 0, 1250
+            pin: 32, power, "VDD", 0, -1400, 0, -1250
+            pin: 33, io, "RB0/AN12/INT0/FLT0/SDI/SDA", -1100, -100, -950, -100
+            pin: 34, io, "RB1/AN10/INT1/SCK/SCL", -1100, 0, -950, 0
+            pin: 35, io, "RB2/AN8/INT2/VMO", -1100, 100, -950, 100
+            pin: 36, io, "RB3/AN9/CCP2/VPO", -1100, 200, -950, 200
+            pin: 37, io, "RB4/AN11/KBI0/CSSPP", -1100, 300, -950, 300
+            pin: 38, io, "RB5/KBI1/PGM", -1100, 400, -950, 400
+            pin: 39, io, "RB6/KBI2/PGC", -1100, 500, -950, 500
+            pin: 40, io, "RB7/KBI3/PGD", -1100, 600, -950, 600
+            label: params.refdes, -900, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-40_W15.24mm"
+            description: "24K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, DIP40"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+            value: "PIC18F4458-IP"
+            refdesPrefix: "U"
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, TQFP44
+def PIC18F4458NegativeIPT():
+    return create component:
+        pins: 44
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -1250, 2100, 2500
+            pin: 1, io, "SDO/RX/DT/RC7", 1200, -500, 1050, -500
+            pin: 2, io, "SPP4/RD4", 1200, 300, 1050, 300
+            pin: 3, io, "P1B/SPP5/RD5", 1200, 400, 1050, 400
+            pin: 4, io, "P1C/SPP6/RD6", 1200, 500, 1050, 500
+            pin: 5, io, "P1D/SPP7/RD7", 1200, 600, 1050, 600
+            pin: 6, power, "VSS", -100, 1400, -100, 1250
+            pin: 7, power, "VDD", -100, -1400, -100, -1250
+            pin: 8, io, "RB0/AN12/INT0/FLT0/SDI/SDA", -1200, -100, -1050, -100
+            pin: 9, io, "RB1/AN10/INT1/SCK/SCL", -1200, 0, -1050, 0
+            pin: 10, io, "RB2/AN8/INT2/VMO", -1200, 100, -1050, 100
+            pin: 11, io, "RB3/AN9/CCP2/VPO", -1200, 200, -1050, 200
+            pin: 12, io, "(ICCK/ICPGC)", -1200, 800, -1050, 800
+            pin: 13, io, "(ICDT/ICPGD)", -1200, 900, -1050, 900
+            pin: 14, io, "RB4/AN11/KBI0/CSSPP", -1200, 300, -1050, 300
+            pin: 15, io, "RB5/KBI1/PGM", -1200, 400, -1050, 400
+            pin: 16, io, "RB6/KBI2/PGC", -1200, 500, -1050, 500
+            pin: 17, io, "RB7/KBI3/PGD", -1200, 600, -1050, 600
+            pin: 18, input, "Vpp/~{MCLR}/RE3", 1200, 1100, 1050, 1100
+            pin: 19, io, "RA0/AN0", -1200, -1100, -1050, -1100
+            pin: 20, io, "RA1/AN1", -1200, -1000, -1050, -1000
+            pin: 21, io, "RA2/AN2/Vref-/CVref", -1200, -900, -1050, -900
+            pin: 22, io, "RA3/AN3/Vref+", -1200, -800, -1050, -800
+            pin: 23, io, "RA4/T0CKI/C1OUT/RCV", -1200, -700, -1050, -700
+            pin: 24, io, "RA5/AN4/~{SS}/HLVDIN/C2OUT", -1200, -600, -1050, -600
+            pin: 25, io, "CK1SPP/AN5/RE0", 1200, 800, 1050, 800
+            pin: 26, io, "CK2SPP/AN6/RE1", 1200, 900, 1050, 900
+            pin: 27, io, "OESPP/AN7/RE2", 1200, 1000, 1050, 1000
+            pin: 28, power, "VDD", 0, -1400, 0, -1250
+            pin: 29, power, "VSS", 0, 1400, 0, 1250
+            pin: 30, input, "OSC1/CLKI", -1200, -300, -1050, -300
+            pin: 31, io, "RA6/OSC2/CLKO", -1200, -500, -1050, -500
+            pin: 32, io, "T1OSO/T13CKI/RC0", 1200, -1100, 1050, -1100
+            pin: 33, input, "(~{ICRST}/ICVpp)", -1200, 1100, -1050, 1100
+            pin: 34, input, "(ICPORTS)", -1200, 1000, -1050, 1000
+            pin: 35, io, "~{UOE}/CCP2/T1OSI/RC1", 1200, -1000, 1050, -1000
+            pin: 36, io, "P1A/CCP1/RC2", 1200, -900, 1050, -900
+            pin: 37, io, "VUSB", 1200, -300, 1050, -300
+            pin: 38, io, "SPP0/RD0", 1200, -100, 1050, -100
+            pin: 39, io, "SPP1/RD1", 1200, 0, 1050, 0
+            pin: 40, io, "SPP2/RD2", 1200, 100, 1050, 100
+            pin: 41, io, "SPP3/RD3", 1200, 200, 1050, 200
+            pin: 42, io, "VM/D-/RC4", 1200, -800, 1050, -800
+            pin: 43, io, "VP/D+/RC5", 1200, -700, 1050, -700
+            pin: 44, io, "TX/CK/RC6", 1200, -600, 1050, -600
+            label: params.refdes, -1000, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+            description: "24K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, TQFP44"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+            value: "PIC18F4458-IPT"
+            refdesPrefix: "U"
+
+# 16K Flash, 768B SRAM, 256 EEPROM, CAN, DIP40
+def PIC18F448NegativeIP():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -950, -1150, 1900, 2300
+            pin: 1, input, "~{MCLR}/VPP", -1100, -1000, -950, -1000
+            pin: 2, io, "RA0/AN0/CVref", -1100, -800, -950, -800
+            pin: 3, io, "RA1/AN1", -1100, -700, -950, -700
+            pin: 4, io, "RA2/AN2/Vref-", -1100, -600, -950, -600
+            pin: 5, io, "RA3/AN3/Vref+", -1100, -500, -950, -500
+            pin: 6, io, "RA4/TOCKI", -1100, -400, -950, -400
+            pin: 7, io, "RA5/AN4/~{SS}/LVDIN", -1100, -300, -950, -300
+            pin: 8, io, "~{RD}/AN5/RE0", 1100, 800, 950, 800
+            pin: 9, io, "C1OUT/~{WR}/AN6/RE1", 1100, 900, 950, 900
+            pin: 10, io, "C2OUT/~{CS}/AN7/RE2", 1100, 1000, 950, 1000
+            pin: 11, power, "VDD", -100, -1300, -100, -1150
+            pin: 12, power, "VSS", -100, 1300, -100, 1150
+            pin: 13, input, "OSC1/CLKIN", -1100, 0, -950, 0
+            pin: 14, output, "RA6/OSC2/CLKO", -1100, -200, -950, -200
+            pin: 15, io, "T10S0/T1CKI/RC0", 1100, -1000, 950, -1000
+            pin: 16, io, "T1OSI/RC1", 1100, -900, 950, -900
+            pin: 17, io, "CCP1/RC2", 1100, -800, 950, -800
+            pin: 18, io, "SCK/SCL/RC3", 1100, -700, 950, -700
+            pin: 19, io, "C1IN+/PSP0/RD0", 1100, -100, 950, -100
+            pin: 20, io, "C1IN-/PSP1/RD1", 1100, 0, 950, 0
+            pin: 21, io, "C2IN+/PSP2/RD2", 1100, 100, 950, 100
+            pin: 22, io, "C2IN-/PSP3/RD3", 1100, 200, 950, 200
+            pin: 23, io, "SDI/SDA/RC4", 1100, -600, 950, -600
+            pin: 24, io, "SDO/RC5", 1100, -500, 950, -500
+            pin: 25, io, "TX/CK/RC6", 1100, -400, 950, -400
+            pin: 26, io, "RX/DT/RC7", 1100, -300, 950, -300
+            pin: 27, io, "P1A/ECCP1/PSP4/RD4", 1100, 300, 950, 300
+            pin: 28, io, "P1B/PSP5/RD5", 1100, 400, 950, 400
+            pin: 29, io, "P1C/PSP6/RD6", 1100, 500, 950, 500
+            pin: 30, io, "P1D/PSP7/RD7", 1100, 600, 950, 600
+            pin: 31, power, "VSS", 0, 1300, 0, 1150
+            pin: 32, power, "VDD", 0, -1300, 0, -1150
+            pin: 33, io, "RB0/INT0", -1100, 200, -950, 200
+            pin: 34, io, "RB1/INT1", -1100, 300, -950, 300
+            pin: 35, io, "RB2/INT2/CANTX", -1100, 400, -950, 400
+            pin: 36, io, "RB3/CANRX", -1100, 500, -950, 500
+            pin: 37, io, "RB4", -1100, 600, -950, 600
+            pin: 38, io, "RB5/PGM", -1100, 700, -950, 700
+            pin: 39, io, "RB6/PGC", -1100, 800, -950, 800
+            pin: 40, io, "RB7/PGD", -1100, 900, -950, 900
+            label: params.refdes, -900, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-40_W15.24mm"
+            description: "16K Flash, 768B SRAM, 256 EEPROM, CAN, DIP40"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/41159e.pdf"
+            value: "PIC18F448-IP"
+            refdesPrefix: "U"
+
+# 16K Flash, 1K SRAM, ADC, DIP40
+def PIC18F44J10NegativeIP():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -1150, 2100, 2300
+            pin: 1, input, "~{MCLR}", -1200, -1000, -1050, -1000
+            pin: 2, io, "RA0/AN0", -1200, -800, -1050, -800
+            pin: 3, io, "RA1/AN1", -1200, -700, -1050, -700
+            pin: 4, io, "RA2/AN2/Vref-/CVref", -1200, -600, -1050, -600
+            pin: 5, io, "RA3/AN3/Vref+", -1200, -500, -1050, -500
+            pin: 6, "VDDCORE/VCAP", -100, -1300, -100, -1150
+            pin: 7, io, "RA5/AN4/~{SS1}/C2OUT", -1200, -400, -1050, -400
+            pin: 8, io, "~{RD}/AN5/RE0", 1200, 800, 1050, 800
+            pin: 9, io, "~{WR}/AN6/RE1", 1200, 900, 1050, 900
+            pin: 10, io, "~{CS}/AN7/RE2", 1200, 1000, 1050, 1000
+            pin: 11, power, "VDD", 100, -1300, 100, -1150
+            pin: 12, power, "VSS", -100, 1300, -100, 1150
+            pin: 13, input, "OSC1/CLKI", -1200, 800, -1050, 800
+            pin: 14, output, "OSC2/CLK0", -1200, 1000, -1050, 1000
+            pin: 15, io, "T1OSO/T1CKI/RC0", 1200, -1000, 1050, -1000
+            pin: 16, io, "T1OSI/CCP2/RC1", 1200, -900, 1050, -900
+            pin: 17, io, "P1A/CCP1/RC2", 1200, -800, 1050, -800
+            pin: 18, io, "SCK1/SCL1/RC3", 1200, -700, 1050, -700
+            pin: 19, io, "PSP0/SCK2/SCL2/RD0", 1200, -100, 1050, -100
+            pin: 20, io, "PSP1/SDI2/SDA2/RD1", 1200, 0, 1050, 0
+            pin: 21, io, "PSP2/SDO2/RD2", 1200, 100, 1050, 100
+            pin: 22, io, "PSP3/~{SS2}/RD3", 1200, 200, 1050, 200
+            pin: 23, io, "SDI1/SDA1/RC4", 1200, -600, 1050, -600
+            pin: 24, io, "SDO1/RC5", 1200, -500, 1050, -500
+            pin: 25, io, "TX/CK/RC6", 1200, -400, 1050, -400
+            pin: 26, io, "RX/DT/RC7", 1200, -300, 1050, -300
+            pin: 27, io, "PSP4/RD4", 1200, 300, 1050, 300
+            pin: 28, io, "PSP5/P1B/RD5", 1200, 400, 1050, 400
+            pin: 29, io, "PSP6/P1C/RD6", 1200, 500, 1050, 500
+            pin: 30, io, "PSP7/P1D/RD7", 1200, 600, 1050, 600
+            pin: 31, power, "VSS", 0, 1300, 0, 1150
+            pin: 32, power, "VDD", 200, -1300, 200, -1150
+            pin: 33, io, "RB0/INT0/FLT0/AN12", -1200, -200, -1050, -200
+            pin: 34, io, "RB1/INT1/AN10", -1200, -100, -1050, -100
+            pin: 35, io, "RB2/INT2/AN8", -1200, 0, -1050, 0
+            pin: 36, io, "RB3/CCP2/AN9", -1200, 100, -1050, 100
+            pin: 37, io, "RB4/KBI0/AN11", -1200, 200, -1050, 200
+            pin: 38, io, "RB5/KBI1/T0CKI/C1OUT", -1200, 300, -1050, 300
+            pin: 39, io, "RB6/KBI2/PGC", -1200, 400, -1050, 400
+            pin: 40, io, "RB7/KBI3/PGD", -1200, 500, -1050, 500
+            label: params.refdes, -1000, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-40_W15.24mm"
+            description: "16K Flash, 1K SRAM, ADC, DIP40"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39682E.pdf"
+            value: "PIC18F44J10-IP"
+            refdesPrefix: "U"
+
+# 32K Flash, 1536B SRAM, 256 EEPROM, ECAN, DIP40
+def PIC18F4580NegativeIP():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -950, -1150, 1900, 2300
+            pin: 1, input, "~{MCLR}/VPP/RE3", -1100, -1000, -950, -1000
+            pin: 2, io, "RA0/AN0/CVref", -1100, -800, -950, -800
+            pin: 3, io, "RA1/AN1", -1100, -700, -950, -700
+            pin: 4, io, "RA2/AN2/Vref-", -1100, -600, -950, -600
+            pin: 5, io, "RA3/AN3/Vref+", -1100, -500, -950, -500
+            pin: 6, io, "RA4/TOCKI", -1100, -400, -950, -400
+            pin: 7, io, "RA5/ANA4/~{SS}/HLVDIN", -1100, -300, -950, -300
+            pin: 8, io, "AN5/~{RD}/RE0", 1100, 800, 950, 800
+            pin: 9, io, "C1OUT/AN6/~{WR}/RE1", 1100, 900, 950, 900
+            pin: 10, io, "C2OUT/AN7/~{CS}/RE2", 1100, 1000, 950, 1000
+            pin: 11, power, "VDD", -100, -1300, -100, -1150
+            pin: 12, power, "VSS", -100, 1300, -100, 1150
+            pin: 13, input, "OSC1/CLKI/RA7", -1100, -100, -950, -100
+            pin: 14, output, "OSC2/CLKO/RA6", -1100, 0, -950, 0
+            pin: 15, io, "T13CKI/T1OSO/RC0", 1100, -1000, 950, -1000
+            pin: 16, io, "T1OSI/RC1", 1100, -900, 950, -900
+            pin: 17, io, "CCP1/RC2", 1100, -800, 950, -800
+            pin: 18, io, "SCL/SCK/RC3", 1100, -700, 950, -700
+            pin: 19, io, "C1IN+/PSP0/RD0", 1100, -100, 950, -100
+            pin: 20, io, "C1IN-/PSP1/RD1", 1100, 0, 950, 0
+            pin: 21, io, "C2IN+/PSP2/RD2", 1100, 100, 950, 100
+            pin: 22, io, "C2IN-/PSP3/RD3", 1100, 200, 950, 200
+            pin: 23, io, "SDA/SDI/RC4", 1100, -600, 950, -600
+            pin: 24, io, "SDO/RC5", 1100, -500, 950, -500
+            pin: 25, io, "CK/TX/RC6", 1100, -400, 950, -400
+            pin: 26, io, "DT/RX/RC7", 1100, -300, 950, -300
+            pin: 27, io, "P1A/ECCP1/PSP4/RD4", 1100, 300, 950, 300
+            pin: 28, io, "P1B/PSP5/RD5", 1100, 400, 950, 400
+            pin: 29, io, "P1C/PSP6/RD6", 1100, 500, 950, 500
+            pin: 30, io, "P1D/PSP7/RD7", 1100, 600, 950, 600
+            pin: 31, power, "VSS", 0, 1300, 0, 1150
+            pin: 32, power, "VDD", 0, -1300, 0, -1150
+            pin: 33, io, "RB0/INT0/FLT0/AN10", -1100, 200, -950, 200
+            pin: 34, io, "RB1/INT1/AN8", -1100, 300, -950, 300
+            pin: 35, io, "RB2/INT2/CANTX", -1100, 400, -950, 400
+            pin: 36, io, "RB3/CANRX", -1100, 500, -950, 500
+            pin: 37, io, "RB4/KBI0/AN9", -1100, 600, -950, 600
+            pin: 38, io, "RB5/KBI1/PGM", -1100, 700, -950, 700
+            pin: 39, io, "RB6/KBI2/PGC", -1100, 800, -950, 800
+            pin: 40, io, "RB7/KBI3/PGD", -1100, 900, -950, 900
+            label: params.refdes, -900, -1200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-40_W15.24mm"
+            description: "32K Flash, 1536B SRAM, 256 EEPROM, ECAN, DIP40"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39637d.pdf"
+            value: "PIC18F4580-IP"
+            refdesPrefix: "U"
+
+# 32K Flash, 2K RAM, 256B EEPROM, Microchip PIC18F series enhanced flash microcontroller with USB in TQFP-44 package
+def PIC18F45K50_QFP():
+    return create component:
+        pins: 43
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1550, -1250, 3100, 2600
+            pin: 1, io, "RC7/AN19/RX/DT/IOCC7", -1700, 600, -1550, 600
+            pin: 2, io, "RD4/AN24", -1700, -300, -1550, -300
+            pin: 3, io, "RD5/P1B/AN25", -1700, -200, -1550, -200
+            pin: 4, io, "RD6/P1C/AN26", -1700, -100, -1550, -100
+            pin: 5, io, "RD7/P1D/AN27", -1700, 0, -1550, 0
+            pin: 6, power, "VSS", 100, 1500, 100, 1350
+            pin: 7, power, "VDD", 100, -1400, 100, -1250
+            pin: 8, io, "AN12/SRI/~{FLT0}/SDI/SDA/INT0/RB0", 1700, 100, 1550, 100
+            pin: 9, io, "AN10/C12IN3-/SCK/SCL/INT1/RB1", 1700, 200, 1550, 200
+            pin: 10, io, "AN8/CTED1/INT2/RB2", 1700, 300, 1550, 300
+            pin: 11, io, "AN9/C12IN2-/CTED2/CCP2/SDO/RB3", 1700, 400, 1550, 400
+            pin: 12, io, "ICPGC/ICCK/NC", 1700, 1000, 1550, 1000
+            pin: 13, io, "ICPGD/ICDT/NC", 1700, 1100, 1550, 1100
+            pin: 14, io, "AN11/IOCB4/RB4", 1700, 500, 1550, 500
+            pin: 15, io, "AN13/T1G/T3CKI/IOCB5/RB5", 1700, 600, 1550, 600
+            pin: 16, io, "PGC/IOCB6/RB6", 1700, 700, 1550, 700
+            pin: 17, io, "PGD/IOCB7/RB7", 1700, 800, 1550, 800
+            pin: 18, input, "~{MCLR}/VPP/RE3", 1700, -1100, 1550, -1100
+            pin: 19, io, "AN0/C12IN0-/RA0", 1700, -600, 1550, -600
+            pin: 20, io, "AN1/C12IN1-/CTCMP/RA1", 1700, -500, 1550, -500
+            pin: 21, io, "VREF-/DACOUT/AN2/C2IN+/RA2", 1700, -400, 1550, -400
+            pin: 22, io, "VREF+/AN3/C1IN+/RA3", 1700, -300, 1550, -300
+            pin: 23, io, "C1OUT/SRQ/T0CKI/RA4", 1700, -200, 1550, -200
+            pin: 24, io, "AN4/HLVDIN/SRNQ/C2OUT/~{SS}/RA5", 1700, -100, 1550, -100
+            pin: 25, io, "RE0/AN5", -1700, -1100, -1550, -1100
+            pin: 26, io, "RE1/AN6", -1700, -1000, -1550, -1000
+            pin: 27, io, "RE2/AN7", -1700, -900, -1550, -900
+            pin: 28, power, "VDD", 0, -1400, 0, -1250
+            pin: 29, power, "VSS", 0, 1500, 0, 1350
+            pin: 30, io, "OSC1/CLKI/RA7", 1700, -800, 1550, -800
+            pin: 31, io, "OSC2/CLKO/RA6", 1700, -900, 1550, -900
+            pin: 32, io, "RC0/SOSCO/T1CKI/T3CKI/T3G/IOCC0", -1700, 200, -1550, 200
+            pin: 33, io, "ICVPP/ICRST/NC", 1700, 1200, 1550, 1200
+            pin: 35, io, "RC1/SOSCI/CCP2/IOCC1", -1700, 300, -1550, 300
+            pin: 36, io, "RC2/AN14/CTPLS/CCP1/P1A/IOCC2", -1700, 400, -1550, 400
+            pin: 37, power, "VUSB3V3/VDDCORE", -1700, 800, -1550, 800
+            pin: 38, io, "RD0/AN20", -1700, -700, -1550, -700
+            pin: 39, io, "RD1/AN21", -1700, -600, -1550, -600
+            pin: 40, io, "RD2/AN22", -1700, -500, -1550, -500
+            pin: 41, io, "RD3/AN23", -1700, -400, -1550, -400
+            pin: 42, io, "D-/IOCC4", -1700, 900, -1550, 900
+            pin: 43, io, "D+/IOCC5", -1700, 1000, -1550, 1000
+            pin: 44, io, "RC6/AN18/TX/CK/IOCC6", -1700, 500, -1550, 500
+            label: params.refdes, -1450, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+            description: "32K Flash, 2K RAM, 256B EEPROM, Microchip PIC18F series enhanced flash microcontroller with USB in TQFP-44 package"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/30000684B.pdf"
+            value: "PIC18F45K50_QFP"
+            refdesPrefix: "U"
+
+# 32K Flash, 3.5K RAM, 1K EEPROM, Microchip PIC18F series enhanced flash microcontroller with ECAN and nanoWatt XLP Technology in QFN-44 package
+def PIC18F45K80NegativeIML():
+    return create component:
+        pins: 41
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -900, -1100, 1800, 2200
+            pin: 1, io, "CANRX/RX1/CCP4/RC7", 1000, -300, 900, -300
+            pin: 2, io, "ECCP1/PSP4/RD4", 1000, 300, 900, 300
+            pin: 3, io, "PSP5/RD5", 1000, 400, 900, 400
+            pin: 4, io, "TX2/PSP6/RD6", 1000, 500, 900, 500
+            pin: 5, io, "RX2/PSP7/RD7", 1000, 600, 900, 600
+            pin: 6, power, "Vss", 0, 1200, 0, 1100
+            pin: 7, power, "Vdd", 100, -1200, 100, -1100
+            pin: 8, io, "RB0/AN10/INT0", -1000, -400, -900, -400
+            pin: 9, io, "RB1/AN8/INT1", -1000, -300, -900, -300
+            pin: 10, io, "RB2/CANTX/INT2", -1000, -200, -900, -200
+            pin: 11, io, "RB3/CANRX/INT3", -1000, -100, -900, -100
+            pin: 14, io, "RB4/AN9", -1000, 0, -900, 0
+            pin: 15, io, "RB5/CCP5", -1000, 100, -900, 100
+            pin: 16, io, "RB6/PGC", -1000, 200, -900, 200
+            pin: 17, io, "RB7/PGD", -1000, 300, -900, 300
+            pin: 18, io, "~{MLCR}/RE3", -1000, 800, -900, 800
+            pin: 19, io, "RA0/CVref/AN0", -1000, -1000, -900, -1000
+            pin: 20, io, "RA1/AN1", -1000, -900, -900, -900
+            pin: 21, io, "RA2/Vref-/AN2", -1000, -800, -900, -800
+            pin: 22, io, "RA3/Vref+/AN3", -1000, -700, -900, -700
+            pin: 23, power, "Vddcore/Vcap", -1000, 1000, -900, 1000
+            pin: 24, io, "RA5/AN4", -1000, -600, -900, -600
+            pin: 25, io, "RE0/AN5", 1000, 1000, 900, 1000
+            pin: 26, io, "RE1/AN6", 1000, 900, 900, 900
+            pin: 27, io, "RE2/AN7", 1000, 800, 900, 800
+            pin: 28, power, "Vdd", 0, -1200, 0, -1100
+            pin: 29, power, "Vss", 100, 1200, 100, 1100
+            pin: 30, input, "OSC1/CLKIN/RA7", -1000, 500, -900, 500
+            pin: 31, input, "OSC2/CLKOUT/RA6", -1000, 600, -900, 600
+            pin: 32, io, "RC0", 1000, -1000, 900, -1000
+            pin: 35, io, "RC1", 1000, -900, 900, -900
+            pin: 36, io, "CCP2/RC2", 1000, -800, 900, -800
+            pin: 37, io, "SCL/SCK/RC3", 1000, -700, 900, -700
+            pin: 38, io, "C1INA/PSP0/RD0", 1000, -100, 900, -100
+            pin: 39, io, "C1INB/PSP1/RD1", 1000, 0, 900, 0
+            pin: 40, io, "C2INA/PSP2/RD2", 1000, 100, 900, 100
+            pin: 41, io, "C2INB/PSP3/RD3", 1000, 200, 900, 200
+            pin: 42, io, "SDA/SDI/RC4", 1000, -600, 900, -600
+            pin: 43, io, "SDO/RC5", 1000, -500, 900, -500
+            pin: 44, io, "CANTX/TX1/CCP3/RC6", 1000, -400, 900, -400
+            pin: 45, power, "PAD", 300, 1200, 300, 1100
+            label: params.refdes, -900, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+            description: "32K Flash, 3.5K RAM, 1K EEPROM, Microchip PIC18F series enhanced flash microcontroller with ECAN and nanoWatt XLP Technology in QFN-44 package"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/PIC18F66K80%20FAMILY%20Enhanced%20Flash%20MCU%20with%20ECAN%20XLP%20Technology%2030009977G.pdf"
+            value: "PIC18F45K80-IML"
+            refdesPrefix: "U"
+
+# 32K Flash, 3.5K RAM, 1K EEPROM, Microchip PIC18F series enhanced flash microcontroller with ECAN and nanoWatt XLP Technology in TQFP-44 package
+def PIC18F45K80NegativeIPT():
+    return create component:
+        pins: 44
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1250, -1250, 2500, 2500
+            pin: 1, io, "RC7/CANRX/RX1/DT1/CCP4", -1400, 900, -1250, 900
+            pin: 2, io, "RD4/ECCP1/P1A/PSP4", -1400, -300, -1250, -300
+            pin: 3, io, "RD5/P1B/PSP5", -1400, -200, -1250, -200
+            pin: 4, io, "RD6/TX2/CK2/P1C/PSP6", -1400, -100, -1250, -100
+            pin: 5, io, "RD7/RX2/DT2/P1D/PSP7", -1400, 0, -1250, 0
+            pin: 6, power, "VSS", 100, 1400, 100, 1250
+            pin: 7, power, "VDD", 100, -1400, 100, -1250
+            pin: 8, io, "AN10/FLT0/INT0/RB0", 1400, 200, 1250, 200
+            pin: 9, io, "AN8/CTDIN/INT1/RB1", 1400, 300, 1250, 300
+            pin: 10, io, "CANTX/CTED1/INT2/RB2", 1400, 400, 1250, 400
+            pin: 11, io, "CANRX/CTED2/INT3/RB3", 1400, 500, 1250, 500
+            pin: 12, io, "N/C", -900, 1400, -900, 1250
+            pin: 13, io, "N/C", -800, 1400, -800, 1250
+            pin: 14, io, "AN9/CTPLS/KBI0/RB4", 1400, 600, 1250, 600
+            pin: 15, io, "T0CKI/T3CKI/CCP5/KBI1/RB5", 1400, 700, 1250, 700
+            pin: 16, io, "PGC/KBI2/RB6", 1400, 800, 1250, 800
+            pin: 17, io, "PGD/T3G/KBI3/RB7", 1400, 900, 1250, 900
+            pin: 18, input, "~{MCLR}/RE3", 1400, -1100, 1250, -1100
+            pin: 19, io, "CVref/AN0/ULPWU/RA0", 1400, -400, 1250, -400
+            pin: 20, io, "AN1/C1INC/RA1", 1400, -300, 1250, -300
+            pin: 21, io, "VREF-/AN2/C2INC/RA2", 1400, -200, 1250, -200
+            pin: 22, io, "Vref+/AN3/RA3", 1400, -100, 1250, -100
+            pin: 23, "VDDCORE/VCAP", 1400, -600, 1250, -600
+            pin: 24, io, "AN4/HLVDIN/T1CKI/~{SS}/RA5", 1400, 0, 1250, 0
+            pin: 25, io, "RE0/AN5/~{RD}", -1400, -1100, -1250, -1100
+            pin: 26, io, "RE1/AN6/C1OUT/~{WR}", -1400, -1000, -1250, -1000
+            pin: 27, power, "RE2/AN7/C2OUT/~{CS}", -1400, -900, -1250, -900
+            pin: 28, power, "VDD", 0, -1400, 0, -1250
+            pin: 29, power, "VSS", 0, 1400, 0, 1250
+            pin: 30, input, "OSC1/CLKIN/RA7", 1400, -900, 1250, -900
+            pin: 31, output, "OSC2/CLKOUT/RA6", 1400, -800, 1250, -800
+            pin: 32, io, "RC0/SOSCO/SCLKI", -1400, 200, -1250, 200
+            pin: 33, io, "N/C", -700, 1400, -700, 1250
+            pin: 34, io, "N/C", -600, 1400, -600, 1250
+            pin: 35, io, "RC1/SOSCI", -1400, 300, -1250, 300
+            pin: 36, io, "RC2/T1G/CCP2", -1400, 400, -1250, 400
+            pin: 37, io, "RC3/REFO/SCL/SCK", -1400, 500, -1250, 500
+            pin: 38, io, "RD0/C1INA/PSP0", -1400, -700, -1250, -700
+            pin: 39, io, "RD1/C1INB/PSP1", -1400, -600, -1250, -600
+            pin: 40, io, "RD2/C2INA/PSP2", -1400, -500, -1250, -500
+            pin: 41, io, "RD3/C2INB/CTMUI/PSP3", -1400, -400, -1250, -400
+            pin: 42, io, "RC4/SDA/SDI", -1400, 600, -1250, 600
+            pin: 43, io, "RC5/SDO", -1400, 700, -1250, 700
+            pin: 44, io, "RC6/CANTX/TX1/CK1/CCP3", -1400, 800, -1250, 800
+            label: params.refdes, -1200, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+            description: "32K Flash, 3.5K RAM, 1K EEPROM, Microchip PIC18F series enhanced flash microcontroller with ECAN and nanoWatt XLP Technology in TQFP-44 package"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+            value: "PIC18F45K80-IPT"
+            refdesPrefix: "U"
+
+# 64K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM SPI I2C USART in TQFP44 package
+def PIC18F46K22NegativexPT():
+    return create component:
+        pins: 38
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1300, -1100, 2500, 2200
+            pin: 1, io, "RC7/RX1/DT1/AN19", -1400, 1000, -1300, 1000
+            pin: 2, io, "RD4/P2D/SDO2/AN24", -1400, -200, -1300, -200
+            pin: 3, io, "RD5/P1B/AN25", -1400, -100, -1300, -100
+            pin: 4, io, "RD6/TX2/CK2/P1C/AN26", -1400, 0, -1300, 0
+            pin: 5, io, "RD7/RX2/DT2/P1D/AN27", -1400, 100, -1300, 100
+            pin: 6, power, "VSS", 0, 1200, 0, 1100
+            pin: 7, power, "VDD", 0, -1200, 0, -1100
+            pin: 8, io, "AN12/FLT0/INT0/RB0", 1300, 300, 1200, 300
+            pin: 9, io, "AN10/C12IN3-/CTDIN/INT1/RB1", 1300, 400, 1200, 400
+            pin: 10, io, "AN8/CTED1/INT2/RB2", 1300, 500, 1200, 500
+            pin: 11, io, "AN9/C12IN2-/CTED2/RB3", 1300, 600, 1200, 600
+            pin: 14, io, "AN11/T5G/IOC/RB4", 1300, 700, 1200, 700
+            pin: 15, io, "AN13/CCP3/IOC/RB5", 1300, 800, 1200, 800
+            pin: 16, io, "PGC/IOC/RB6", 1300, 900, 1200, 900
+            pin: 17, io, "PGD/IOC/RB7", 1300, 1000, 1200, 1000
+            pin: 18, io, "~{MCLR}/VPP/RE3", 1300, -1000, 1200, -1000
+            pin: 19, io, "AN0/C12IN0-/RA0", 1300, -400, 1200, -400
+            pin: 20, io, "AN1/C12INC1-/RA1", 1300, -300, 1200, -300
+            pin: 21, io, "VREF-/AN2/C2IN+/RA2", 1300, -200, 1200, -200
+            pin: 22, io, "VREF+/AN3/C1IN+/RA3", 1300, -100, 1200, -100
+            pin: 23, io, "C1OUT/SRQ/T0CKI/RA4", 1300, 0, 1200, 0
+            pin: 24, io, "AN4/C2OUT/SRQN/~{SS1}/RA5", 1300, 100, 1200, 100
+            pin: 25, io, "RE0/P3A/AN5", -1400, -1000, -1300, -1000
+            pin: 26, io, "RE1/P3B/AN6", -1400, -900, -1300, -900
+            pin: 27, io, "RE2/CCP5/AN7", -1400, -800, -1300, -800
+            pin: 30, io, "OSC1/CLKIN/RA7", 1300, -800, 1200, -800
+            pin: 31, io, "OSC2/CLKOUT/RA6", 1300, -700, 1200, -700
+            pin: 32, io, "RC0/P2B/SOSCO/SCLKI", -1400, 300, -1300, 300
+            pin: 35, io, "RC1/SOSCI/P2A", -1400, 400, -1300, 400
+            pin: 36, io, "RC2/T1G/CCP2/AN14", -1400, 500, -1300, 500
+            pin: 37, io, "RC3/REFO/SCL1/SCK1/AN15", -1400, 600, -1300, 600
+            pin: 38, io, "RD0/SCL2/SCK2/AN20", -1400, -600, -1300, -600
+            pin: 39, io, "RD1/SDI1/SDA2/AN21", -1400, -500, -1300, -500
+            pin: 40, io, "RD2/P2B/AN22", -1400, -400, -1300, -400
+            pin: 41, io, "RD3/P2C/~{SS2}/AN23", -1400, -300, -1300, -300
+            pin: 42, io, "RC4/SDA1/SDI1/AN16", -1400, 700, -1300, 700
+            pin: 43, io, "RC5/SDO1/AN17", -1400, 800, -1300, 800
+            pin: 44, io, "RC6/TX1/CK1/AN18", -1400, 900, -1300, 900
+            label: params.refdes, -1150, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+            description: "64K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM SPI I2C USART in TQFP44 package"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/40001412G.pdf"
+            value: "PIC18F46K22-xPT"
+            refdesPrefix: "U"
+
+# 64K Flash, 3.7K SRAM, Ethernet Controller with PHY, 8K Buffer, TQFP64
+def PIC18F66J60NegativeIPT():
+    return create component:
+        pins: 64
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1050, -1850, 2100, 3700
+            pin: 1, io, "RE1/P2C", -1200, -200, -1050, -200
+            pin: 2, io, "RE0/P2D", -1200, -300, -1050, -300
+            pin: 3, io, "INT0/FLT0/RB0", 1200, 100, 1050, 100
+            pin: 4, io, "INT1/RB1", 1200, 200, 1050, 200
+            pin: 5, io, "INT2/RB2", 1200, 300, 1050, 300
+            pin: 6, io, "INT3/RB3", 1200, 400, 1050, 400
+            pin: 7, input, "~{MCLR}", -1200, -1700, -1050, -1700
+            pin: 8, io, "RG4/CCP5/P1D", -1200, 1200, -1050, 1200
+            pin: 9, power, "VSS", -200, 2000, -200, 1850
+            pin: 10, "VDDCORE/VCAP", -1200, -900, -1050, -900
+            pin: 11, io, "RF7/~{SS1}", -1200, 1000, -1050, 1000
+            pin: 12, io, "RF6/AN11", -1200, 900, -1050, 900
+            pin: 13, io, "RF5/AN10/CVref", -1200, 800, -1050, 800
+            pin: 14, io, "RF4/AN9", -1200, 700, -1050, 700
+            pin: 15, io, "RF3/AN8", -1200, 600, -1050, 600
+            pin: 16, io, "RF2/AN7/C1OUT", -1200, 500, -1050, 500
+            pin: 17, io, "RF1/AN6/C2OUT", -1200, 400, -1050, 400
+            pin: 18, "ENVREG", -1200, -1100, -1050, -1100
+            pin: 19, power, "AVDD", -300, -2000, -300, -1850
+            pin: 20, power, "AVSS", -400, 2000, -400, 1850
+            pin: 21, io, "Vref+/AN3/RA3", 1200, -300, 1050, -300
+            pin: 22, io, "Vref-/AN2/RA2", 1200, -400, 1050, -400
+            pin: 23, io, "LEDB/AN1/RA1", 1200, -500, 1050, -500
+            pin: 24, io, "LEDA/AN0/RA0", 1200, -600, 1050, -600
+            pin: 25, power, "VSS", -100, 2000, -100, 1850
+            pin: 26, power, "VDD", -100, -2000, -100, -1850
+            pin: 27, io, "AN4/RA5", 1200, -100, 1050, -100
+            pin: 28, io, "T0CKI/RA4", 1200, -200, 1050, -200
+            pin: 29, io, "T1OSI/ECCP2/P2A/RC1", 1200, 1100, 1050, 1100
+            pin: 30, io, "T13CKI/T1OSO/RC0", 1200, 1000, 1050, 1000
+            pin: 31, io, "TX1/CK1/RC6", 1200, 1600, 1050, 1600
+            pin: 32, io, "RX1/DT1/RC7", 1200, 1700, 1050, 1700
+            pin: 33, io, "ECCP1/P1A/RC2", 1200, 1200, 1050, 1200
+            pin: 34, io, "SCK1/SCL1/RC3", 1200, 1300, 1050, 1300
+            pin: 35, io, "SDI1/SDA1/RC4", 1200, 1400, 1050, 1400
+            pin: 36, io, "SDO1/RC5", 1200, 1500, 1050, 1500
+            pin: 37, io, "PGD/KBI3/RB7", 1200, 800, 1050, 800
+            pin: 38, power, "VDD", 0, -2000, 0, -1850
+            pin: 39, input, "OSC1/CLKI", -1200, -1400, -1050, -1400
+            pin: 40, output, "OSC2/CLK2", -1200, -1300, -1050, -1300
+            pin: 41, power, "VSS", 0, 2000, 0, 1850
+            pin: 42, io, "PGC/KBI2/RB6", 1200, 700, 1050, 700
+            pin: 43, io, "KBI1/RB5", 1200, 600, 1050, 600
+            pin: 44, io, "KBI0/RB4", 1200, 500, 1050, 500
+            pin: 45, power, "VSSRX", 1200, -1500, 1050, -1500
+            pin: 46, "TPIN-", 1200, -1600, 1050, -1600
+            pin: 47, "TPIN+", 1200, -1700, 1050, -1700
+            pin: 48, power, "VDDRX", 1200, -1800, 1050, -1800
+            pin: 49, power, "VDDTX", 1200, -1300, 1050, -1300
+            pin: 50, "TPOUT-", 1200, -1100, 1050, -1100
+            pin: 51, "TPOUT+", 1200, -1200, 1050, -1200
+            pin: 52, power, "VSSTX", 1200, -1000, 1050, -1000
+            pin: 53, "RBIAS", 1200, -800, 1050, -800
+            pin: 54, power, "VDDPLL", 300, -2000, 300, -1850
+            pin: 55, power, "VSSPLL", 300, 2000, 300, 1850
+            pin: 56, power, "VSS", 100, 2000, 100, 1850
+            pin: 57, power, "VDD", 100, -2000, 100, -1850
+            pin: 58, io, "RD2/CCP4/P3D", -1200, -500, -1050, -500
+            pin: 59, io, "RD1/ECCP3/P3A", -1200, -600, -1050, -600
+            pin: 60, io, "RD0/P1B", -1200, -700, -1050, -700
+            pin: 61, io, "RE5/P1C", -1200, 200, -1050, 200
+            pin: 62, io, "RE4/P3B", -1200, 100, -1050, 100
+            pin: 63, io, "RE3/P3C", -1200, 0, -1050, 0
+            pin: 64, io, "RE2/P2B", -1200, -100, -1050, -100
+            label: params.refdes, -1000, -1900, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-64_10x10mm_P0.5mm"
+            description: "64K Flash, 3.7K SRAM, Ethernet Controller with PHY, 8K Buffer, TQFP64"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39762f.pdf"
+            value: "PIC18F66J60-IPT"
+            refdesPrefix: "U"
+
+# PIC18F nanoWatt XLP Technology MCU, 64MHz, 128KB Flash, 4KB RAM, 1KB EEPROM, 1.8-5.5V, 69 GPIO, TQFP-80
+def PIC18F87K22NegativexPT():
+    return create component:
+        pins: 77
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -2600, 1000, 5200
+            pin: 1, io, "RH2/AN21", -600, 600, -500, 600
+            pin: 2, io, "RH3/AN20", -600, 700, -500, 700
+            pin: 3, io, "RE1", 600, 1400, 500, 1400
+            pin: 4, io, "RE0", 600, 1300, 500, 1300
+            pin: 5, io, "RG0", -600, -500, -500, -500
+            pin: 6, io, "RG1/AN19", -600, -400, -500, -400
+            pin: 7, io, "RG2/AN18", -600, -300, -500, -300
+            pin: 8, io, "RG3/AN17", -600, -200, -500, -200
+            pin: 9, io, "RG5/~{MCLR}", -600, 0, -500, 0
+            pin: 10, io, "RG4/AN16", -600, -100, -500, -100
+            pin: 11, power, "VSS", 0, 2700, 0, 2600
+            pin: 12, "VDDCORE/VCAP", -600, 2200, -500, 2200
+            pin: 13, io, "RF7/AN5", -600, -700, -500, -700
+            pin: 14, io, "RF6/AN11", -600, -800, -500, -800
+            pin: 15, io, "RF5/AN10", -600, -900, -500, -900
+            pin: 16, io, "RF4/AN9", -600, -1000, -500, -1000
+            pin: 17, io, "RF3/AN8", -600, -1100, -500, -1100
+            pin: 18, io, "RF2/AN7", -600, -1200, -500, -1200
+            pin: 19, io, "RH7/AN15", -600, 1100, -500, 1100
+            pin: 20, io, "RH6/AN14", -600, 1000, -500, 1000
+            pin: 21, io, "RH5/AN13", -600, 900, -500, 900
+            pin: 22, io, "RH4/AN12", -600, 800, -500, 800
+            pin: 23, io, "RF1/AN6", -600, -1300, -500, -1300
+            pin: 24, input, "ENVREG", 600, -1700, 500, -1700
+            pin: 25, power, "AVDD", 300, -2700, 300, -2600
+            pin: 26, power, "AVSS", 200, 2700, 200, 2600
+            pin: 27, io, "RA3/AN3/Vref+", -600, -2000, -500, -2000
+            pin: 28, io, "RA2/AN2/Vref-", -600, -2100, -500, -2100
+            pin: 29, io, "RA1/AN1", -600, -2200, -500, -2200
+            pin: 30, io, "RA0/AN0", -600, -2300, -500, -2300
+            pin: 32, power, "VDD", -100, -2700, -100, -2600
+            pin: 33, io, "RA5/AN4", -600, -1800, -500, -1800
+            pin: 34, io, "RA4", -600, -1900, -500, -1900
+            pin: 35, io, "RC1", 600, -400, 500, -400
+            pin: 36, io, "RC0", 600, -500, 500, -500
+            pin: 37, io, "RC6", 600, 100, 500, 100
+            pin: 38, io, "RC7", 600, 200, 500, 200
+            pin: 39, io, "RJ4", -600, 1700, -500, 1700
+            pin: 40, io, "RJ5", -600, 1800, -500, 1800
+            pin: 41, io, "RJ6", -600, 1900, -500, 1900
+            pin: 42, io, "RJ7", -600, 2000, -500, 2000
+            pin: 43, io, "RC2", 600, -300, 500, -300
+            pin: 44, io, "RC3", 600, -200, 500, -200
+            pin: 45, io, "RC4", 600, -100, 500, -100
+            pin: 46, io, "RC5", 600, 0, 500, 0
+            pin: 47, io, "RB7", 600, -700, 500, -700
+            pin: 48, power, "VDD", 0, -2700, 0, -2600
+            pin: 49, io, "RA7/OSC1", -600, -1600, -500, -1600
+            pin: 50, io, "RA6/OSC2", -600, -1700, -500, -1700
+            pin: 52, io, "RB6", 600, -800, 500, -800
+            pin: 53, io, "RB5", 600, -900, 500, -900
+            pin: 54, io, "RB4", 600, -1000, 500, -1000
+            pin: 55, io, "RB3", 600, -1100, 500, -1100
+            pin: 56, io, "RB2", 600, -1200, 500, -1200
+            pin: 57, io, "RB1", 600, -1300, 500, -1300
+            pin: 58, io, "RB0", 600, -1400, 500, -1400
+            pin: 59, io, "RJ3", -600, 1600, -500, 1600
+            pin: 60, io, "RJ2", -600, 1500, -500, 1500
+            pin: 61, io, "RJ1", -600, 1400, -500, 1400
+            pin: 62, io, "RJ0", -600, 1300, -500, 1300
+            pin: 63, io, "RD7", 600, 1100, 500, 1100
+            pin: 64, io, "RD6", 600, 1000, 500, 1000
+            pin: 65, io, "RD5", 600, 900, 500, 900
+            pin: 66, io, "RD4", 600, 800, 500, 800
+            pin: 67, io, "RD3", 600, 700, 500, 700
+            pin: 68, io, "RD2", 600, 600, 500, 600
+            pin: 69, io, "RD1", 600, 500, 500, 500
+            pin: 71, power, "VDD", 100, -2700, 100, -2600
+            pin: 72, io, "RD0", 600, 400, 500, 400
+            pin: 73, io, "RE7", 600, 2000, 500, 2000
+            pin: 74, io, "RE6", 600, 1900, 500, 1900
+            pin: 75, io, "RE5", 600, 1800, 500, 1800
+            pin: 76, io, "RE4", 600, 1700, 500, 1700
+            pin: 77, io, "RE3", 600, 1600, 500, 1600
+            pin: 78, io, "RE2", 600, 1500, 500, 1500
+            pin: 79, io, "RH0/AN23", -600, 400, -500, 400
+            pin: 80, io, "RH1/AN22", -600, 500, -500, 500
+            label: params.refdes, -450, -2650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-80_12x12mm_P0.5mm"
+            description: "PIC18F nanoWatt XLP Technology MCU, 64MHz, 128KB Flash, 4KB RAM, 1KB EEPROM, 1.8-5.5V, 69 GPIO, TQFP-80"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39960d.pdf"
+            value: "PIC18F87K22-xPT"
+            refdesPrefix: "U"
+
+# 64K Flash, 3.7K SRAM, Ethernet Controller with PHY, 8K Buffer, TQFP100
+def PIC18F96J60NegativeIPT():
+    return create component:
+        pins: 99
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1450, -2750, 2900, 5500
+            pin: 1, io, "RH2/A18", -1600, 500, -1450, 500
+            pin: 2, io, "RH3/A19", -1600, 600, -1450, 600
+            pin: 3, io, "~{WR}/AD9/P2C/RE1", 1600, 2000, 1450, 2000
+            pin: 4, io, "~{RD}/AD8/P2D/RE0", 1600, 1900, 1450, 1900
+            pin: 5, io, "INT0/FLT0/RB0", 1600, -800, 1450, -800
+            pin: 6, io, "INT1/RB1", 1600, -700, 1450, -700
+            pin: 7, io, "INT2/RB2", 1600, -600, 1450, -600
+            pin: 8, io, "INT3/ECCP2/P2A/RB3", 1600, -500, 1450, -500
+            pin: 10, io, "RG6", -1600, 0, -1450, 0
+            pin: 11, io, "RG5", -1600, -100, -1450, -100
+            pin: 12, io, "RF0/AN5", -1600, -1500, -1450, -1500
+            pin: 13, input, "~{MCLR}", -1600, -2600, -1450, -2600
+            pin: 14, io, "RG4/CCP5/P1D", -1600, -200, -1450, -200
+            pin: 15, power, "VSS", -300, 2900, -300, 2750
+            pin: 16, "VDDCORE/VCAP", -1600, -1700, -1450, -1700
+            pin: 17, power, "VDD", -200, -2900, -200, -2750
+            pin: 18, io, "RF7/~{SS1}", -1600, -800, -1450, -800
+            pin: 19, io, "RF6/AN11", -1600, -900, -1450, -900
+            pin: 20, io, "RF5/AN10/CVref", -1600, -1000, -1450, -1000
+            pin: 21, io, "RF4/AN9", -1600, -1100, -1450, -1100
+            pin: 22, io, "RF3/AN8", -1600, -1200, -1450, -1200
+            pin: 23, io, "RF2/AN7/C1OUT", -1600, -1300, -1450, -1300
+            pin: 24, io, "RH7/AN15/P1B", -1600, 1000, -1450, 1000
+            pin: 25, io, "RH6/AN14/P1C", -1600, 900, -1450, 900
+            pin: 26, io, "RH5/AN13/P3B", -1600, 800, -1450, 800
+            pin: 27, io, "RH4/AN12/P3C", -1600, 700, -1450, 700
+            pin: 28, io, "RF1/AN6/C2OUT", -1600, -1400, -1450, -1400
+            pin: 29, "ENVREG", -1600, -1900, -1450, -1900
+            pin: 30, power, "AVDD", -500, -2900, -500, -2750
+            pin: 31, power, "AVSS", -600, 2900, -600, 2750
+            pin: 32, io, "Vref+/AN3/RA3", 1600, -1100, 1450, -1100
+            pin: 33, io, "Vref-/AN2/RA2", 1600, -1200, 1450, -1200
+            pin: 34, io, "LEDB/AN1/RA1", 1600, -1300, 1450, -1300
+            pin: 35, io, "LEDA/AN0/RA0", 1600, -1400, 1450, -1400
+            pin: 36, power, "VSS", -200, 2900, -200, 2750
+            pin: 37, power, "VDD", -100, -2900, -100, -2750
+            pin: 38, io, "RG7", -1600, 100, -1450, 100
+            pin: 39, io, "RJ7/~{UB}", -1600, 1900, -1450, 1900
+            pin: 40, power, "VSS", -100, 2900, -100, 2750
+            pin: 41, io, "AN4/RA5", 1600, -900, 1450, -900
+            pin: 42, io, "TOCKI/RA4", 1600, -1000, 1450, -1000
+            pin: 43, io, "T1OSI/ECCP2/P2A/RC1", 1600, 200, 1450, 200
+            pin: 44, io, "T13CKI/T1OSO/RC0", 1600, 100, 1450, 100
+            pin: 45, io, "TX1/CK1/RC6", 1600, 700, 1450, 700
+            pin: 46, io, "RX1/DT1/RC7", 1600, 800, 1450, 800
+            pin: 47, io, "RJ4/BA0", -1600, 1600, -1450, 1600
+            pin: 48, io, "RJ5/~{CE}", -1600, 1700, -1450, 1700
+            pin: 49, io, "RJ0/ALE", -1600, 1200, -1450, 1200
+            pin: 50, io, "RJ1/~{OE}", -1600, 1300, -1450, 1300
+            pin: 51, io, "RG3/CCP4/P3D", -1600, -300, -1450, -300
+            pin: 52, io, "RG2/RX2/DT2", -1600, -400, -1450, -400
+            pin: 53, io, "ECCP1/P1A/RC2", 1600, 300, 1450, 300
+            pin: 54, io, "SCK1/SCL1/RC3", 1600, 400, 1450, 400
+            pin: 55, io, "SDI1/SDA1/RC4", 1600, 500, 1450, 500
+            pin: 56, io, "SDO1/RC5", 1600, 600, 1450, 600
+            pin: 57, io, "PGD/KBI3/RB7", 1600, -100, 1450, -100
+            pin: 58, io, "RJ6/~{LB}", -1600, 1800, -1450, 1800
+            pin: 59, power, "VDD", 0, -2900, 0, -2750
+            pin: 60, power, "VSS", 0, 2900, 0, 2750
+            pin: 61, io, "RJ3/~{WRH}", -1600, 1500, -1450, 1500
+            pin: 62, power, "VDD", 100, -2900, 100, -2750
+            pin: 63, input, "OSC1/CLKI", -1600, -2300, -1450, -2300
+            pin: 64, output, "OSC2/CLK0", -1600, -2100, -1450, -2100
+            pin: 65, power, "VSS", 100, 2900, 100, 2750
+            pin: 66, io, "RJ2/~{WRL}", -1600, 1400, -1450, 1400
+            pin: 67, io, "PGC/KBI2/RB6", 1600, -200, 1450, -200
+            pin: 68, io, "KBI1/RB5", 1600, -300, 1450, -300
+            pin: 69, io, "KBI0/RB4", 1600, -400, 1450, -400
+            pin: 70, io, "RG1/TX2/CK2", -1600, -500, -1450, -500
+            pin: 71, io, "RG0/ECCP3/P3A", -1600, -600, -1450, -600
+            pin: 72, power, "VSSRX", 1600, -2300, 1450, -2300
+            pin: 73, "TPIN-", 1600, -2400, 1450, -2400
+            pin: 74, "TPIN+", 1600, -2500, 1450, -2500
+            pin: 75, power, "VDDRX", 1600, -2600, 1450, -2600
+            pin: 76, power, "VDDTX", 1600, -2100, 1450, -2100
+            pin: 77, "TPOUT-", 1600, -1900, 1450, -1900
+            pin: 78, "TP0UT+", 1600, -2000, 1450, -2000
+            pin: 79, power, "VSSTX", 1600, -1800, 1450, -1800
+            pin: 80, "RBIAS", 1600, -1600, 1450, -1600
+            pin: 81, power, "VDDPLL", 500, -2900, 500, -2750
+            pin: 82, power, "VSSPLL", 400, 2900, 400, 2750
+            pin: 83, io, "AD7/PSP7/~{SS2}/RD7", 1600, 1700, 1450, 1700
+            pin: 84, io, "AD6/PSP6/SCK2/SCL2/RD6", 1600, 1600, 1450, 1600
+            pin: 85, power, "VSS", 200, 2900, 200, 2750
+            pin: 86, power, "VDD", 200, -2900, 200, -2750
+            pin: 87, io, "AD5/PSP5/SDI2/SDA2/RD5", 1600, 1500, 1450, 1500
+            pin: 88, io, "SD02/AD4/PSP4/RD4", 1600, 1400, 1450, 1400
+            pin: 89, io, "AD3/PSP3/RD3", 1600, 1300, 1450, 1300
+            pin: 90, io, "AD2/PSP2/RD2", 1600, 1200, 1450, 1200
+            pin: 91, io, "AD1/PSP1/RD1", 1600, 1100, 1450, 1100
+            pin: 92, io, "AD0/PSP0/RD0", 1600, 1000, 1450, 1000
+            pin: 93, io, "ECCP2/AD15/P2A/RE7", 1600, 2600, 1450, 2600
+            pin: 94, io, "AD14/P1B/RE6", 1600, 2500, 1450, 2500
+            pin: 95, io, "AD13/P1C/RE5", 1600, 2400, 1450, 2400
+            pin: 96, io, "AD12/P3B/RE4", 1600, 2300, 1450, 2300
+            pin: 97, io, "AD11/P3C/RE3", 1600, 2200, 1450, 2200
+            pin: 98, io, "~{CS}/AD10/P2B/RE2", 1600, 2100, 1450, 2100
+            pin: 99, io, "RH0/A16", -1600, 300, -1450, 300
+            pin: 100, io, "RH1/A17", -1600, 400, -1450, 400
+            label: params.refdes, -1350, -2800, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-100_12x12mm_P0.4mm"
+            description: "64K Flash, 3.7K SRAM, Ethernet Controller with PHY, 8K Buffer, TQFP100"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/39762f.pdf"
+            value: "PIC18F96J60-IPT"
+            refdesPrefix: "U"
+
+# 18-Pin Flash Microcontroller 8K Flash 256byte RAM
+def PIC18F1320NegativeSO():
+    comp = PIC18F1220NegativeSO()
+    comp.footprint = "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39605F.pdf"
+    return comp
+
+# 16K Flash, 768 SRAM, 256 EEPROM, USB, nanoWatt XLP, DIP20
+def PIC18F14K50NegativeEP():
+    comp = PIC18F13K50NegativeEP()
+    comp.footprint = "Package_DIP:DIP-20_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+    return comp
+
+# 16K Flash, 768 SRAM, 256 EEPROM, USB, nanoWatt XLP, SOIC20
+def PIC18F14K50NegativeESO():
+    comp = PIC18F13K50NegativeESO()
+    comp.footprint = "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+    return comp
+
+# 16K Flash, 768 SRAM, 256 EEPROM, USB, nanoWatt XLP, SSOP20
+def PIC18F14K50NegativeESS():
+    comp = PIC18F13K50NegativeESS()
+    comp.footprint = "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, QFN28
+def PIC18F2431NegativeIML():
+    comp = PIC18F2331NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, SOIC28
+def PIC18F2431NegativeISO():
+    comp = PIC18F2331NegativeISO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, SPDIP28
+def PIC18F2431NegativeISP():
+    comp = PIC18F2331NegativeISP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 768Byte RAM, 256Byte EEPROM, PIC18 Microcontroller ADC PWM SPI I2C USART in SSOP28 package
+def PIC18F24K20_ISS():
+    comp = PIC18F23K20_ISS()
+    comp.footprint = "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001303H.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, 2.3V to 5.5V, SOIC28
+def PIC18F24K22NegativexSO():
+    comp = PIC18F23K22NegativexSO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001412G.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, 2.3V to 5.5V, SPDIP28
+def PIC18F24K22NegativexSP():
+    comp = PIC18F23K22NegativexSP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001412G.pdf"
+    return comp
+
+# MCU 32k Flash, 1536B SRAM, 256B EEPROM, ADC, QFN-28
+def PIC18F2520NegativexML():
+    comp = PIC18F2420NegativexML()
+    comp.footprint = "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39631E.pdf"
+    return comp
+
+# MCU 32k Flash, 1536B SRAM, 256B EEPROM, ADC, DIP-28
+def PIC18F2520NegativexSP():
+    comp = PIC18F2420NegativexSP()
+    comp.footprint = "Package_DIP:DIP-28_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39631E.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, SOIC28
+def PIC18F2550NegativeISO():
+    comp = PIC18F2455NegativeISO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/39632c.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, SPDIP28
+def PIC18F2550NegativeISP():
+    comp = PIC18F2455NegativeISP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/39632c.pdf"
+    return comp
+
+# 32K Flash, 1536Byte RAM, 256Byte EEPROM, PIC18 Microcontroller ADC PWM SPI I2C USART in SSOP28 package
+def PIC18F25K20_ISS():
+    comp = PIC18F23K20_ISS()
+    comp.footprint = "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001303H.pdf"
+    return comp
+
+# 32K Flash, 1536B SRAM, 256B EEPROM, nanoWatt XLP, 2.3V to 5.5V, SOIC28
+def PIC18F25K22NegativexSO():
+    comp = PIC18F23K22NegativexSO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001412G.pdf"
+    return comp
+
+# 32K Flash, 1536B SRAM, 256B EEPROM, nanoWatt XLP, 2.3V to 5.5V, SPDIP28
+def PIC18F25K22NegativexSP():
+    comp = PIC18F23K22NegativexSP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001412G.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, QFN28
+def PIC18F25K50NegativexML():
+    comp = PIC18F24K50NegativexML()
+    comp.footprint = "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, SOIC28
+def PIC18F25K50NegativexSO():
+    comp = PIC18F24K50NegativexSO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, SPDIP28
+def PIC18F25K50NegativexSP():
+    comp = PIC18F24K50NegativexSP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 2.3V to 5.5V, SSOP28
+def PIC18F25K50NegativexSS():
+    comp = PIC18F24K50NegativexSS()
+    comp.footprint = "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 64K Flash, 3936Byte RAM, 1KByte EEPROM, PIC18 Microcontroller ADC PWM SPI I2C USART in SSOP28 package
+def PIC18F26K20_ISS():
+    comp = PIC18F23K20_ISS()
+    comp.footprint = "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001303H.pdf"
+    return comp
+
+# 64K Flash, 3896B SRAM, 1024B EEPROM, nanoWatt XLP, 2.3V to 5.5V, SOIC28
+def PIC18F26K22NegativexSO():
+    comp = PIC18F23K22NegativexSO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001412G.pdf"
+    return comp
+
+# 64K Flash, 3896B SRAM, 1024B EEPROM, nanoWatt XLP, 2.3V to 5.5V, SPDIP28
+def PIC18F26K22NegativexSP():
+    comp = PIC18F23K22NegativexSP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001412G.pdf"
+    return comp
+
+# 64K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in QFN28 package
+def PIC18F26K80_IML():
+    comp = PIC18F25K80_IML()
+    comp.footprint = "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp
+
+# 64K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in SSOP28 package
+def PIC18F26K80_ISS():
+    comp = PIC18F25K80_ISS()
+    comp.footprint = "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp
+
+# 64K Flash, 4K RAM, 1K EEPROM, 2.3-5.5V, PIC18, low-power microcontroller with CAN, DIP-28
+def PIC18F26K83NegativexSP():
+    comp = PIC18F25K83NegativexSP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001943A.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, QFN44
+def PIC18F4431NegativeIML():
+    comp = PIC18F4331NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, DIP40
+def PIC18F4431NegativeIP():
+    comp = PIC18F4331NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, TQFP44
+def PIC18F4431NegativeIPT():
+    comp = PIC18F4331NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 32K Flash, 768B SRAM, 256 EEPROM, ECAN, DIP40
+def PIC18F4480NegativeIP():
+    comp = PIC18F4580NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39637d.pdf"
+    return comp
+
+# 32K Flash, 1536B SRAM, 256 EEPROM, ADC, DIP40
+def PIC18F452NegativeIP():
+    comp = PIC18F442NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39564c.pdf"
+    return comp
+
+# 32K Flash, 1536B SRAM, 256 EEPROM, ADC, TQFP-44
+def PIC18F452NegativeIPT():
+    comp = PIC18F442NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39564c.pdf"
+    return comp
+
+# 32K Flash, 1536b SRAM, 256b EEPROM, ADC, DIP-40
+def PIC18F4520NegativexP():
+    comp = PIC18F4420NegativexP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39631E.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, QFN44
+def PIC18F4550NegativeIML():
+    comp = PIC18F4455NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, DIP40
+def PIC18F4550NegativeIP():
+    comp = PIC18F4455NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, TQFP44
+def PIC18F4550NegativeIPT():
+    comp = PIC18F4455NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, QFN44
+def PIC18F4553NegativeIML():
+    comp = PIC18F4458NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, DIP40
+def PIC18F4553NegativeIP():
+    comp = PIC18F4458NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, TQFP44
+def PIC18F4553NegativeIPT():
+    comp = PIC18F4458NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+    return comp
+
+# 32K Flash, 1536B SRAM, 256 EEPROM, CAN, DIP40
+def PIC18F458NegativeIP():
+    comp = PIC18F448NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/41159e.pdf"
+    return comp
+
+# 32K Flash, 1K SRAM, ADC, DIP40
+def PIC18F45J10NegativeIP():
+    comp = PIC18F44J10NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39682E.pdf"
+    return comp
+
+# 64K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in QFN44 package
+def PIC18F46K80NegativeIML():
+    comp = PIC18F45K80NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp
+
+# 64K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in TQFP44 package
+def PIC18F46K80NegativeIPT():
+    comp = PIC18F45K80NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp
+
+# 96K Flash, 3.7K SRAM, Ethernet Controller with PHY, 8K Buffer, TQFP64
+def PIC18F66J65NegativeIPT():
+    comp = PIC18F66J60NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-64_10x10mm_P0.5mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39762f.pdf"
+    return comp
+
+# 128K Flash, 3.7K SRAM, Ethernet Controller with PHY, 8K Buffer, TQFP64
+def PIC18F67J60NegativeIPT():
+    comp = PIC18F66J60NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-64_10x10mm_P0.5mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39762f.pdf"
+    return comp
+
+# 64K Flash, 3.7K SRAM, Ethernet Controller with PHY, 8K Buffer, TQFP100 (14x14mm)
+def PIC18F96J60NegativeIPF():
+    comp = PIC18F96J60NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-100_12x12mm_P0.4mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39762f.pdf"
+    return comp
+
+# 96K Flash, 3.7K SRAM, Ethernet Controller with PHY, 8K Buffer, TQFP100 (14x14mm)
+def PIC18F96J65NegativeIPF():
+    comp = PIC18F96J60NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-100_12x12mm_P0.4mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39762f.pdf"
+    return comp
+
+# 96K Flash, 3.7K SRAM, Ethernet Controller with PHY, 8K Buffer, TQFP100
+def PIC18F96J65NegativeIPT():
+    comp = PIC18F96J60NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-100_12x12mm_P0.4mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39762f.pdf"
+    return comp
+
+# 128K Flash, 3.7K SRAM, Ethernet Controller with PHY, 8K Buffer, TQFP100 (14x14mm)
+def PIC18F97J60NegativeIPF():
+    comp = PIC18F96J60NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-100_12x12mm_P0.4mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39762f.pdf"
+    return comp
+
+# 128K Flash, 3.7K SRAM, Ethernet Controller with PHY, 8K Buffer, TQFP100
+def PIC18F97J60NegativeIPT():
+    comp = PIC18F96J60NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-100_12x12mm_P0.4mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39762f.pdf"
+    return comp
+
+# 18-Pin Flash Microcontroller 4K Flash 256byte RAM
+def PIC18LF1220NegativeSO():
+    comp = PIC18F1220NegativeSO()
+    comp.footprint = "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39605F.pdf"
+    return comp
+
+# 18-Pin Flash Microcontroller 8K Flash 256byte RAM
+def PIC18LF1320NegativeSO():
+    comp = PIC18F1220NegativeSO()
+    comp.footprint = "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39605F.pdf"
+    return comp
+
+# 8K Flash, 512 SRAM, 256 EEPROM, USB, nanoWatt XLP, DIP20
+def PIC18LF13K50NegativeEP():
+    comp = PIC18F13K50NegativeEP()
+    comp.footprint = "Package_DIP:DIP-20_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+    return comp
+
+# 8K Flash, 512 SRAM, 256 EEPROM, USB, nanoWatt XLP, SOIC20
+def PIC18LF13K50NegativeESO():
+    comp = PIC18F13K50NegativeESO()
+    comp.footprint = "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+    return comp
+
+# 8K Flash, 512 SRAM, 256 EEPROM, USB, nanoWatt XLP, SSOP20
+def PIC18LF13K50NegativeESS():
+    comp = PIC18F13K50NegativeESS()
+    comp.footprint = "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+    return comp
+
+# 16K Flash, 768 SRAM, 256 EEPROM, USB, nanoWatt XLP, DIP20
+def PIC18LF14K50NegativeEP():
+    comp = PIC18F13K50NegativeEP()
+    comp.footprint = "Package_DIP:DIP-20_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+    return comp
+
+# 16K Flash, 768 SRAM, 256 EEPROM, USB, nanoWatt XLP, SOIC20
+def PIC18LF14K50NegativeESO():
+    comp = PIC18F13K50NegativeESO()
+    comp.footprint = "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+    return comp
+
+# 16K Flash, 768 SRAM, 256 EEPROM, USB, nanoWatt XLP, SSOP20
+def PIC18LF14K50NegativeESS():
+    comp = PIC18F13K50NegativeESS()
+    comp.footprint = "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/41350c.pdf"
+    return comp
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, QFN28
+def PIC18LF2331NegativeIML():
+    comp = PIC18F2331NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, SOIC28
+def PIC18LF2331NegativeISO():
+    comp = PIC18F2331NegativeISO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, SPDIP28
+def PIC18LF2331NegativeISP():
+    comp = PIC18F2331NegativeISP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, QFN28
+def PIC18LF2431NegativeIML():
+    comp = PIC18F2331NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, SOIC28
+def PIC18LF2431NegativeISO():
+    comp = PIC18F2331NegativeISO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, SPDIP28
+def PIC18LF2431NegativeISP():
+    comp = PIC18F2331NegativeISP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, QFN28
+def PIC18LF2450NegativeIML():
+    comp = PIC18F2450NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, SOIC28
+def PIC18LF2450NegativeISO():
+    comp = PIC18F2450NegativeISO()
+    comp.footprint = "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, SPDIP28
+def PIC18LF2450NegativeISP():
+    comp = PIC18F2450NegativeISP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, SOIC28
+def PIC18LF2455NegativeISO():
+    comp = PIC18F2455NegativeISO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/39632c.pdf"
+    return comp
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, SPDIP28
+def PIC18LF2455NegativeISP():
+    comp = PIC18F2455NegativeISP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/39632c.pdf"
+    return comp
+
+# 16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 1.8V to 3.6V, QFN28
+def PIC18LF24K50NegativexML():
+    comp = PIC18F24K50NegativexML()
+    comp.footprint = "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 1.8V to 3.6V, SOIC28
+def PIC18LF24K50NegativexSO():
+    comp = PIC18F24K50NegativexSO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 1.8V to 3.6V, SPDIP28
+def PIC18LF24K50NegativexSP():
+    comp = PIC18F24K50NegativexSP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 16K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 1.8V to 3.6V, SSOP28
+def PIC18LF24K50NegativexSS():
+    comp = PIC18F24K50NegativexSS()
+    comp.footprint = "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, SOIC28
+def PIC18LF2550NegativeISO():
+    comp = PIC18F2455NegativeISO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/39632c.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, SPDIP28
+def PIC18LF2550NegativeISP():
+    comp = PIC18F2455NegativeISP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/39632c.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 1.8V to 3.6V, QFN28
+def PIC18LF25K50NegativexML():
+    comp = PIC18F24K50NegativexML()
+    comp.footprint = "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 1.8V to 3.6V, SOIC28
+def PIC18LF25K50NegativexSO():
+    comp = PIC18F24K50NegativexSO()
+    comp.footprint = "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 1.8V to 3.6V, SPDIP28
+def PIC18LF25K50NegativexSP():
+    comp = PIC18F24K50NegativexSP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, 1.8V to 3.6V, SSOP28
+def PIC18LF25K50NegativexSS():
+    comp = PIC18F24K50NegativexSS()
+    comp.footprint = "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/30000684B.pdf"
+    return comp
+
+# 32K Flash, 3.5K RAM, 1K EEPROM 28-Pin QFN Flash Microcontroller with ECAN and nanoWatt XLP Technology
+def PIC18LF25K80_IML():
+    comp = PIC18F25K80_IML()
+    comp.footprint = "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp
+
+# 32K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in SSOP28 package
+def PIC18LF25K80_ISS():
+    comp = PIC18F25K80_ISS()
+    comp.footprint = "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp
+
+# 32K Flash, 2K RAM, 1K EEPROM, 1.8-3.6V, PIC18, low-power microcontroller with CAN, DIP-28
+def PIC18LF25K83NegativexSP():
+    comp = PIC18F25K83NegativexSP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001943A.pdf"
+    return comp
+
+# 64K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in QFN28 package
+def PIC18LF26K80_IML():
+    comp = PIC18F25K80_IML()
+    comp.footprint = "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp
+
+# 64K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in SSOP28 package
+def PIC18LF26K80_ISS():
+    comp = PIC18F25K80_ISS()
+    comp.footprint = "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp
+
+# 64K Flash, 4K RAM, 1K EEPROM, 1.8-3.6V, PIC18, low-power microcontroller with CAN, DIP-28
+def PIC18LF26K83NegativexSP():
+    comp = PIC18F25K83NegativexSP()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/40001943A.pdf"
+    return comp
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, QFN44
+def PIC18LF4331NegativeIML():
+    comp = PIC18F4331NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, DIP40
+def PIC18LF4331NegativeIP():
+    comp = PIC18F4331NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 8K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, TQFP44
+def PIC18LF4331NegativeIPT():
+    comp = PIC18F4331NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256 EEPROM, ADC, DIP40
+def PIC18LF442NegativeIP():
+    comp = PIC18F442NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39564c.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256 EEPROM, ADC, TQFP-44
+def PIC18LF442NegativeIPT():
+    comp = PIC18F442NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39564c.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, QFN44
+def PIC18LF4431NegativeIML():
+    comp = PIC18F4331NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, DIP40
+def PIC18LF4431NegativeIP():
+    comp = PIC18F4331NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256B EEPROM, nanoWatt XLP, ADC, PWM, TQFP44
+def PIC18LF4431NegativeIPT():
+    comp = PIC18F4331NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39616d.pdf"
+    return comp
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, QFN44
+def PIC18LF4450NegativeIML():
+    comp = PIC18F4450NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, PDIP40
+def PIC18LF4450NegativeIP():
+    comp = PIC18F4450NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 16K Flash, 8K SRAM, USB, nanoWatt XLP, TQFP44
+def PIC18LF4450NegativeIPT():
+    comp = PIC18F4450NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, QFN44
+def PIC18LF4455NegativeIML():
+    comp = PIC18F4455NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, DIP40
+def PIC18LF4455NegativeIP():
+    comp = PIC18F4455NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, TQFP44
+def PIC18LF4455NegativeIPT():
+    comp = PIC18F4455NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, QFN44
+def PIC18LF4458NegativeIML():
+    comp = PIC18F4458NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+    return comp
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, DIP40
+def PIC18LF4458NegativeIP():
+    comp = PIC18F4458NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+    return comp
+
+# 24K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, TQFP44
+def PIC18LF4458NegativeIPT():
+    comp = PIC18F4458NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+    return comp
+
+# 16K Flash, 768B SRAM, 256 EEPROM, CAN, DIP40
+def PIC18LF448NegativeIP():
+    comp = PIC18F448NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/41159e.pdf"
+    return comp
+
+# 32K Flash, 768B SRAM, 256 EEPROM, ECAN, DIP40
+def PIC18LF4480NegativeIP():
+    comp = PIC18F4580NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39637d.pdf"
+    return comp
+
+# 16K Flash, 1K SRAM, ADC, DIP40
+def PIC18LF44J10NegativeIP():
+    comp = PIC18F44J10NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39682E.pdf"
+    return comp
+
+# 32K Flash, 1536B SRAM, 256 EEPROM, ADC, DIP40
+def PIC18LF452NegativeIP():
+    comp = PIC18F442NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39564c.pdf"
+    return comp
+
+# 32K Flash, 1536B SRAM, 256 EEPROM, ADC, TQFP-44
+def PIC18LF452NegativeIPT():
+    comp = PIC18F442NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39564c.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, QFN44
+def PIC18LF4550NegativeIML():
+    comp = PIC18F4455NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, DIP40
+def PIC18LF4550NegativeIP():
+    comp = PIC18F4455NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, nanoWatt XLP, TQFP44
+def PIC18LF4550NegativeIPT():
+    comp = PIC18F4455NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39760d.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, QFN44
+def PIC18LF4553NegativeIML():
+    comp = PIC18F4458NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, DIP40
+def PIC18LF4553NegativeIP():
+    comp = PIC18F4458NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+    return comp
+
+# 32K Flash, 2K SRAM, 256 EEPROM, USB, 12-Bit A/D, nanoWatt XLP, TQFP44
+def PIC18LF4553NegativeIPT():
+    comp = PIC18F4458NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39887c.pdf"
+    return comp
+
+# 32K Flash, 1536B SRAM, 256 EEPROM, CAN, DIP40
+def PIC18LF458NegativeIP():
+    comp = PIC18F448NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/41159e.pdf"
+    return comp
+
+# 32K Flash, 1536B SRAM, 256 EEPROM, ECAN, DIP40
+def PIC18LF4580NegativeIP():
+    comp = PIC18F4580NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39637d.pdf"
+    return comp
+
+# 32K Flash, 1K SRAM, ADC, DIP40
+def PIC18LF45J10NegativeIP():
+    comp = PIC18F44J10NegativeIP()
+    comp.footprint = "Package_DIP:DIP-40_W15.24mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39682E.pdf"
+    return comp
+
+# 32K Flash, 2K RAM, 256B EEPROM, Microchip PIC18F series enhanced flash microcontroller with USB and nanoWatt XLP Technology in TQFP-44 package
+def PIC18LF45K50_QFP():
+    comp = PIC18F45K50_QFP()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/30000684B.pdf"
+    return comp
+
+# 32K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in QFN44 package
+def PIC18LF45K80NegativeIML():
+    comp = PIC18F45K80NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp
+
+# 32K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in TQFP44 package
+def PIC18LF45K80NegativeIPT():
+    comp = PIC18F45K80NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp
+
+# 64K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in QFN44 package
+def PIC18LF46K80NegativeIML():
+    comp = PIC18F45K80NegativeIML()
+    comp.footprint = "Package_DFN_QFN:QFN-44-1EP_8x8mm_P0.65mm_EP6.45x6.45mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp
+
+# 64K Flash, 3.5K RAM, 1K EEPROM PIC18 Microcontroller ADC PWM CAN SPI I2C USART in TQFP44 package
+def PIC18LF46K80NegativeIPT():
+    comp = PIC18F45K80NegativeIPT()
+    comp.footprint = "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/39977f.pdf"
+    return comp

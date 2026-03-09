@@ -1,0 +1,1378 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Sub-GHz Impedance Matched Balun + LPF integrated Passive
+def _0850BM14E0016():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, "UBP", 400, -100, 300, -100
+            pin: 2, "RX/TX", -400, 100, -300, 100
+            pin: 3, "RF_N", -400, 0, -300, 0
+            pin: 4, "RF_P", -400, -100, -300, -100
+            pin: 5, power, "GND", 100, 300, 100, 200
+            label: params.refdes, -250, 250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Converter:Balun_Johanson_1.6x0.8mm"
+            description: "Sub-GHz Impedance Matched Balun + LPF integrated Passive"
+            datasheet: "https://www.johansontechnology.com/datasheets/0850BM14E0016/0850BM14E0016.pdf"
+            value: "0850BM14E0016"
+            refdesPrefix: "FL"
+
+# 868MHz/915MHz Sub-GHz Impedance Matched Filter integrated passive for Semtech SX1261, SX1262, LLCC68
+def _0900FM15K0039():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, "RFO", -400, -100, -300, -100
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, "RFI_N", -400, 0, -300, 0
+            pin: 4, "RFI_P", -400, 100, -300, 100
+            pin: 6, "SW_RFI", 400, 0, 300, 0
+            pin: 8, "SW_RFO", 400, -100, 300, -100
+            label: params.refdes, -250, 250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Converter:Balun_Johanson_0900FM15K0039"
+            description: "868MHz/915MHz Sub-GHz Impedance Matched Filter integrated passive for Semtech SX1261, SX1262, LLCC68"
+            datasheet: "https://www.johansontechnology.com/datasheets/0900FM15K0039/0900FM15K0039.pdf"
+            value: "0900FM15K0039"
+            refdesPrefix: "FL"
+
+# 0.5A, 250VAC, 50/60Hz line filter
+def _1FP45Negative0R():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -150, 800, 300
+            rect: -190, -20, 80, 10
+            rect: -190, 10, 80, 10
+            rect: 110, -20, 80, 10
+            rect: 110, 10, 80, 10
+            line: -270, -50, -230, -50
+            line: -270, 50, -270, -50
+            line: -270, 50, -230, 50
+            line: -250, -50, -250, -100
+            line: -250, 50, -250, 100
+            line: -230, 50, -230, -50
+            line: -150, -20, -150, -100
+            line: -150, 20, -150, 100
+            line: -60, -100, -300, -100
+            line: -60, 100, -300, 100
+            line: 60, 100, 280, 100
+            line: 150, -20, 150, -100
+            line: 150, 20, 150, 100
+            line: 280, -100, 60, -100
+            circle: 0, 0, 71
+            arc: -45, -99.937, 15, 180.241, 359.759
+            arc: -45, 100.063, 15, 180.241, 359.759
+            arc: -15, -99.937, 15, 180.241, 359.759
+            arc: -15, 100.063, 15, 180.241, 359.759
+            arc: 15, -99.937, 15, 180.241, 359.759
+            arc: 15, 100.063, 15, 180.241, 359.759
+            arc: 45, -99.937, 15, 180.241, 359.759
+            arc: 45, 100.063, 15, 180.241, 359.759
+            pin: 1, "P", -500, -100, -400, -100
+            pin: 2, "P'", 500, -100, 400, -100
+            pin: 3, "N", -500, 100, -400, 100
+            pin: 4, "N'", 500, 100, 400, 100
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Filter:Filter_FILTERCON_1FPxx"
+            description: "0.5A, 250VAC, 50/60Hz line filter"
+            datasheet: "https://filtercon.com.pl/wp-content/uploads/2019/07/Karta-katalogowa-FP-12-1.pdf"
+            value: "1FP45-0R"
+            refdesPrefix: "FL"
+
+# 1582.47MHz SAW filter, SMD 1109
+def B39162B8813P810():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            line: -60, 30, -50, 30
+            path: "M", -60, 50, "L", -80, 50, "L", -80, 0, "L", 90, 0
+            line: 60, 30, -50, 30
+            path: "M", 60, 30, "L", 80, 30, "L", 80, 80, "L", -90, 80
+            line: 60, 50, -60, 50
+            arc: -55.129, -109.078, 55.137, 359.041, 62.886
+            arc: 57.226, -110.335, 57.227, 118.408, 179.664
+            pin: 1, -300, -100, -200, -100
+            pin: 2, -300, 100, -200, 100
+            pin: 3, 300, 100, 200, 100
+            pin: 4, 300, -100, 200, -100
+            label: params.refdes, 100, 250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Filter:Filter_1109-5_1.1x0.9mm"
+            description: "1582.47MHz SAW filter, SMD 1109"
+            datasheet: "https://product.tdk.com/search-template/en/documents/data_sheet/40/ds/mc/B9482.pdf"
+            value: "B39162B8813P810"
+            refdesPrefix: "FL"
+
+# EMI Filter SMD, Murata BNX025
+def BNX025():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            rect: -300, -150, 600, 300
+            rect: -20, -30, 80, 10
+            rect: -20, -55, 80, 10
+            line: -195, -100, -225, -100
+            line: -130, 100, -115, 100
+            line: 5, 100, 20, 100
+            line: 15, -100, -75, -100
+            line: 20, -100, 20, -50
+            line: 20, 100, 20, -20
+            line: 45, -100, 20, -100
+            line: 125, -100, 155, -100
+            line: 155, -100, 155, -50
+            line: 155, -100, 175, -100
+            line: 155, 100, 20, 100
+            line: 155, 100, 155, -20
+            line: 155, 100, 175, 100
+            circle: 20, -100, 10
+            arc: -95, 100.087, 20, 180.249, 359.751
+            arc: -55, 100.087, 20, 180.249, 359.751
+            arc: -15, 100.087, 20, 180.249, 359.751
+            arc: 65, -99.913, 20, 180.249, 359.751
+            arc: 105, -99.913, 20, 180.249, 359.751
+            rect: 115, -30, 80, 10
+            rect: 115, -55, 80, 10
+            circle: 20, 100, 10
+            circle: 155, -100, 10
+            circle: 155, 100, 10
+            arc: -175, -99.913, 20, 180.249, 359.751
+            arc: -135, -99.913, 20, 180.249, 359.751
+            arc: -95, -99.913, 20, 180.249, 359.751
+            pin: 1, "B", -400, -100, -300, -100
+            pin: 2, "CB", 400, -100, 300, -100
+            pin: 3, "PSG", -400, 100, -300, 100
+            pin: 4, "CG", 400, 100, 300, 100
+            label: params.refdes, -250, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Filter:Filter_Murata_BNX025"
+            description: "EMI Filter SMD, Murata BNX025"
+            datasheet: "https://www.murata.com/en-us/products/productdetail.aspx?cate=luNoiseSupprFilteBlockType&partno=BNX025H01%23"
+            value: "BNX025"
+            refdesPrefix: "FL"
+
+# Generic common-mode choke, ferrite core, 1234 pin order
+def Choke_CommonMode_FerriteCore_1234():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            line: -110, -15, -90, -15
+            line: -110, 15, -90, 15
+            line: -100, -80, -100, -100
+            line: -100, 80, -100, 100
+            line: -70, -15, -50, -15
+            line: -70, 15, -50, 15
+            line: -30, -15, -10, -15
+            line: -30, 15, -10, 15
+            line: 10, -15, 30, -15
+            line: 10, 15, 30, 15
+            line: 50, -15, 70, -15
+            line: 50, 15, 70, 15
+            line: 90, -15, 110, -15
+            line: 90, 15, 110, 15
+            line: 100, -100, 100, -80
+            line: 100, 80, 100, 100
+            circle: -110, -50, 10
+            circle: -110, 50, 10
+            lineWidth: 10
+            arc: -80, -80.087, 20, 0.249, 179.751
+            arc: -80, 80.087, 20, 180.249, 359.751
+            arc: -40, -80.087, 20, 0.249, 179.751
+            arc: -40, 80.087, 20, 180.249, 359.751
+            arc: 0, -80.087, 20, 0.249, 179.751
+            arc: 0, 80.087, 20, 180.249, 359.751
+            arc: 40, -80.087, 20, 0.249, 179.751
+            arc: 40, 80.087, 20, 180.249, 359.751
+            arc: 80, -80.087, 20, 0.249, 179.751
+            arc: 80, 80.087, 20, 180.249, 359.751
+            pin: 1, "1", -200, -100, -100, -100
+            pin: 2, "2", 200, -100, 100, -100
+            pin: 3, "3", -200, 100, -100, 100
+            pin: 4, "4", 200, 100, 100, 100
+            label: params.refdes, 0, -175, anchor="middle", vanchor="middle"
+        params:
+            description: "Generic common-mode choke, ferrite core, 1234 pin order"
+            value: "Choke_CommonMode_FerriteCore_1234"
+            refdesPrefix: "FL"
+
+# Generic common-mode choke, ferrite core, 1243 pin order
+def Choke_CommonMode_FerriteCore_1243():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            line: -110, -15, -90, -15
+            line: -110, 15, -90, 15
+            line: -100, -80, -100, -100
+            line: -100, 80, -100, 100
+            line: -70, -15, -50, -15
+            line: -70, 15, -50, 15
+            line: -30, -15, -10, -15
+            line: -30, 15, -10, 15
+            line: 10, -15, 30, -15
+            line: 10, 15, 30, 15
+            line: 50, -15, 70, -15
+            line: 50, 15, 70, 15
+            line: 90, -15, 110, -15
+            line: 90, 15, 110, 15
+            line: 100, -100, 100, -80
+            line: 100, 80, 100, 100
+            circle: -110, -50, 10
+            circle: -110, 50, 10
+            lineWidth: 10
+            arc: -80, -80.087, 20, 0.249, 179.751
+            arc: -80, 80.087, 20, 180.249, 359.751
+            arc: -40, -80.087, 20, 0.249, 179.751
+            arc: -40, 80.087, 20, 180.249, 359.751
+            arc: 0, -80.087, 20, 0.249, 179.751
+            arc: 0, 80.087, 20, 180.249, 359.751
+            arc: 40, -80.087, 20, 0.249, 179.751
+            arc: 40, 80.087, 20, 180.249, 359.751
+            arc: 80, -80.087, 20, 0.249, 179.751
+            arc: 80, 80.087, 20, 180.249, 359.751
+            pin: 1, "1", -200, -100, -100, -100
+            pin: 2, "2", 200, -100, 100, -100
+            pin: 3, "3", 200, 100, 100, 100
+            pin: 4, "4", -200, 100, -100, 100
+            label: params.refdes, 0, -175, anchor="middle", vanchor="middle"
+        params:
+            description: "Generic common-mode choke, ferrite core, 1243 pin order"
+            value: "Choke_CommonMode_FerriteCore_1243"
+            refdesPrefix: "FL"
+
+# Generic common-mode choke, ferrite core, 1324 pin order
+def Choke_CommonMode_FerriteCore_1324():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            line: -110, -15, -90, -15
+            line: -110, 15, -90, 15
+            line: -100, -80, -100, -100
+            line: -100, 80, -100, 100
+            line: -70, -15, -50, -15
+            line: -70, 15, -50, 15
+            line: -30, -15, -10, -15
+            line: -30, 15, -10, 15
+            line: 10, -15, 30, -15
+            line: 10, 15, 30, 15
+            line: 50, -15, 70, -15
+            line: 50, 15, 70, 15
+            line: 90, -15, 110, -15
+            line: 90, 15, 110, 15
+            line: 100, -100, 100, -80
+            line: 100, 80, 100, 100
+            circle: -110, -50, 10
+            circle: -110, 50, 10
+            lineWidth: 10
+            arc: -80, -80.087, 20, 0.249, 179.751
+            arc: -80, 80.087, 20, 180.249, 359.751
+            arc: -40, -80.087, 20, 0.249, 179.751
+            arc: -40, 80.087, 20, 180.249, 359.751
+            arc: 0, -80.087, 20, 0.249, 179.751
+            arc: 0, 80.087, 20, 180.249, 359.751
+            arc: 40, -80.087, 20, 0.249, 179.751
+            arc: 40, 80.087, 20, 180.249, 359.751
+            arc: 80, -80.087, 20, 0.249, 179.751
+            arc: 80, 80.087, 20, 180.249, 359.751
+            pin: 1, "1", -200, -100, -100, -100
+            pin: 2, "2", -200, 100, -100, 100
+            pin: 3, "3", 200, -100, 100, -100
+            pin: 4, "4", 200, 100, 100, 100
+            label: params.refdes, 0, -175, anchor="middle", vanchor="middle"
+        params:
+            description: "Generic common-mode choke, ferrite core, 1324 pin order"
+            value: "Choke_CommonMode_FerriteCore_1324"
+            refdesPrefix: "FL"
+
+# Generic common-mode choke, ferrite core, 1342 pin order
+def Choke_CommonMode_FerriteCore_1342():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            line: -110, -15, -90, -15
+            line: -110, 15, -90, 15
+            line: -100, -80, -100, -100
+            line: -100, 80, -100, 100
+            line: -70, -15, -50, -15
+            line: -70, 15, -50, 15
+            line: -30, -15, -10, -15
+            line: -30, 15, -10, 15
+            line: 10, -15, 30, -15
+            line: 10, 15, 30, 15
+            line: 50, -15, 70, -15
+            line: 50, 15, 70, 15
+            line: 90, -15, 110, -15
+            line: 90, 15, 110, 15
+            line: 100, -100, 100, -80
+            line: 100, 80, 100, 100
+            circle: -110, -50, 10
+            circle: -110, 50, 10
+            lineWidth: 10
+            arc: -80, -80.087, 20, 0.249, 179.751
+            arc: -80, 80.087, 20, 180.249, 359.751
+            arc: -40, -80.087, 20, 0.249, 179.751
+            arc: -40, 80.087, 20, 180.249, 359.751
+            arc: 0, -80.087, 20, 0.249, 179.751
+            arc: 0, 80.087, 20, 180.249, 359.751
+            arc: 40, -80.087, 20, 0.249, 179.751
+            arc: 40, 80.087, 20, 180.249, 359.751
+            arc: 80, -80.087, 20, 0.249, 179.751
+            arc: 80, 80.087, 20, 180.249, 359.751
+            pin: 1, "1", -200, -100, -100, -100
+            pin: 2, "2", 200, 100, 100, 100
+            pin: 3, "3", 200, -100, 100, -100
+            pin: 4, "4", -200, 100, -100, 100
+            label: params.refdes, 0, -175, anchor="middle", vanchor="middle"
+        params:
+            description: "Generic common-mode choke, ferrite core, 1342 pin order"
+            value: "Choke_CommonMode_FerriteCore_1342"
+            refdesPrefix: "FL"
+
+# Generic common-mode choke, ferrite core, 1423 pin order
+def Choke_CommonMode_FerriteCore_1423():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            line: -110, -15, -90, -15
+            line: -110, 15, -90, 15
+            line: -100, -80, -100, -100
+            line: -100, 80, -100, 100
+            line: -70, -15, -50, -15
+            line: -70, 15, -50, 15
+            line: -30, -15, -10, -15
+            line: -30, 15, -10, 15
+            line: 10, -15, 30, -15
+            line: 10, 15, 30, 15
+            line: 50, -15, 70, -15
+            line: 50, 15, 70, 15
+            line: 90, -15, 110, -15
+            line: 90, 15, 110, 15
+            line: 100, -100, 100, -80
+            line: 100, 80, 100, 100
+            circle: -110, -50, 10
+            circle: -110, 50, 10
+            lineWidth: 10
+            arc: -80, -80.087, 20, 0.249, 179.751
+            arc: -80, 80.087, 20, 180.249, 359.751
+            arc: -40, -80.087, 20, 0.249, 179.751
+            arc: -40, 80.087, 20, 180.249, 359.751
+            arc: 0, -80.087, 20, 0.249, 179.751
+            arc: 0, 80.087, 20, 180.249, 359.751
+            arc: 40, -80.087, 20, 0.249, 179.751
+            arc: 40, 80.087, 20, 180.249, 359.751
+            arc: 80, -80.087, 20, 0.249, 179.751
+            arc: 80, 80.087, 20, 180.249, 359.751
+            pin: 1, "1", -200, -100, -100, -100
+            pin: 2, "2", -200, 100, -100, 100
+            pin: 3, "3", 200, 100, 100, 100
+            pin: 4, "4", 200, -100, 100, -100
+            label: params.refdes, 0, -175, anchor="middle", vanchor="middle"
+        params:
+            description: "Generic common-mode choke, ferrite core, 1423 pin order"
+            value: "Choke_CommonMode_FerriteCore_1423"
+            refdesPrefix: "FL"
+
+# Common mode choke, 22A, 380VAC, 1mH, 2.1 mOhm, PH9455x105NL
+def Choke_CommonMode_PulseElectronics_PH9455x105NL():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            line: -100, -80, -100, -100
+            line: -100, -20, 100, -20
+            line: -100, 80, -100, 100
+            line: 100, -100, 100, -80
+            line: 100, 20, -100, 20
+            line: 100, 80, 100, 100
+            circle: -120, -60, 10
+            circle: -120, 50, 10
+            arc: -80, -80.087, 20, 0.249, 179.751
+            arc: -80, 80.087, 20, 180.249, 359.751
+            arc: -40, -80.087, 20, 0.249, 179.751
+            arc: -40, 80.087, 20, 180.249, 359.751
+            arc: 0, -80.087, 20, 0.249, 179.751
+            arc: 0, 80.087, 20, 180.249, 359.751
+            arc: 40, -80.087, 20, 0.249, 179.751
+            arc: 40, 80.087, 20, 180.249, 359.751
+            arc: 80, -80.087, 20, 0.249, 179.751
+            arc: 80, 80.087, 20, 180.249, 359.751
+            pin: 1, "1", -200, -100, -100, -100
+            pin: 2, "2", -200, 100, -100, 100
+            pin: 3, "3", 200, 100, 100, 100
+            pin: 4, "4", 200, -100, 100, -100
+            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x105NL_1"
+            description: "Common mode choke, 22A, 380VAC, 1mH, 2.1 mOhm, PH9455x105NL"
+            datasheet: "https://productfinder.pulseelectronics.com/api/open/product-attachments/datasheet/ph9455.105nl"
+            value: "Choke_CommonMode_PulseElectronics_PH9455x105NL"
+            refdesPrefix: "FL"
+
+# Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102
+def Choke_Schaffner_RN102Negative0_3Negative02Negative22M():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            line: -100, -80, -100, -100
+            line: -100, -20, 100, -20
+            line: -100, 80, -100, 100
+            line: 100, -100, 100, -80
+            line: 100, 20, -100, 20
+            line: 100, 80, 100, 100
+            circle: -120, -60, 10
+            circle: -120, 50, 10
+            arc: -80, -80.087, 20, 0.249, 179.751
+            arc: -80, 80.087, 20, 180.249, 359.751
+            arc: -40, -80.087, 20, 0.249, 179.751
+            arc: -40, 80.087, 20, 180.249, 359.751
+            arc: 0, -80.087, 20, 0.249, 179.751
+            arc: 0, 80.087, 20, 180.249, 359.751
+            arc: 40, -80.087, 20, 0.249, 179.751
+            arc: 40, 80.087, 20, 180.249, 359.751
+            arc: 80, -80.087, 20, 0.249, 179.751
+            arc: 80, 80.087, 20, 180.249, 359.751
+            pin: 1, "1", -200, -100, -100, -100
+            pin: 2, "2", 200, -100, 100, -100
+            pin: 3, "3", -200, 100, -100, 100
+            pin: 4, "4", 200, 100, 100, 100
+            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
+            description: "Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102"
+            datasheet: "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
+            value: "Choke_Schaffner_RN102-0.3-02-22M"
+            refdesPrefix: "FL"
+
+# Common mode choke, 370 mA, 125VDC, USB2.0, 111 nH
+def Choke_Wurth_WENegativeCNSW_744232090():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            line: -100, -80, -100, -100
+            line: -100, -20, 100, -20
+            line: -100, 80, -100, 100
+            line: 100, -100, 100, -80
+            line: 100, 20, -100, 20
+            line: 100, 80, 100, 100
+            circle: -120, -60, 10
+            circle: -120, 50, 10
+            arc: -80, -80.087, 20, 0.249, 179.751
+            arc: -80, 80.087, 20, 180.249, 359.751
+            arc: -40, -80.087, 20, 0.249, 179.751
+            arc: -40, 80.087, 20, 180.249, 359.751
+            arc: 0, -80.087, 20, 0.249, 179.751
+            arc: 0, 80.087, 20, 180.249, 359.751
+            arc: 40, -80.087, 20, 0.249, 179.751
+            arc: 40, 80.087, 20, 180.249, 359.751
+            arc: 80, -80.087, 20, 0.249, 179.751
+            arc: 80, 80.087, 20, 180.249, 359.751
+            pin: 1, -200, -100, -100, -100
+            pin: 2, 200, -100, 100, -100
+            pin: 3, 200, 100, 100, 100
+            pin: 4, -200, 100, -100, 100
+            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Inductor_SMD:L_CommonMode_Wurth_WE-CNSW-1206"
+            description: "Common mode choke, 370 mA, 125VDC, USB2.0, 111 nH"
+            datasheet: "https://www.we-online.com/components/products/datasheet/744232090.pdf"
+            value: "Choke_Wurth_WE-CNSW_744232090"
+            refdesPrefix: "L"
+
+# 0.5A, 250VAC, 50/60Hz line filter
+def FN405Negative0_5Negative02():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -150, 600, 300
+            rect: -190, -20, 80, 10
+            rect: -190, 10, 80, 10
+            rect: 110, -70, 80, 10
+            rect: 110, -40, 80, 10
+            rect: 110, 30, 80, 10
+            rect: 110, 60, 80, 10
+            line: -150, -20, -150, -100
+            line: -150, 20, -150, 100
+            line: -60, -100, -220, -100
+            line: -60, 100, -220, 100
+            line: 60, 100, 200, 100
+            line: 150, -70, 150, -100
+            line: 150, -30, 150, 30
+            line: 150, 0, 230, 0
+            line: 150, 70, 150, 100
+            line: 200, -100, 60, -100
+            circle: 0, 0, 71
+            arc: -45, -99.937, 15, 180.241, 359.759
+            arc: -45, 100.063, 15, 180.241, 359.759
+            arc: -15, -99.937, 15, 180.241, 359.759
+            arc: -15, 100.063, 15, 180.241, 359.759
+            arc: 15, -99.937, 15, 180.241, 359.759
+            arc: 15, 100.063, 15, 180.241, 359.759
+            arc: 45, -99.937, 15, 180.241, 359.759
+            arc: 45, 100.063, 15, 180.241, 359.759
+            pin: 1, "N", -400, 100, -300, 100
+            pin: 2, "N'", 400, 100, 300, 100
+            pin: 3, "E", 400, 0, 300, 0
+            pin: 4, "P'", 400, -100, 300, -100
+            pin: 5, "P", -400, -100, -300, -100
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Filter:Filter_Schaffner_FN405"
+            description: "0.5A, 250VAC, 50/60Hz line filter"
+            datasheet: "https://www.schaffner.com/de/produkte/download/product/datasheet/fn-405-pcb-mounting-filter/"
+            value: "FN405-0.5-02"
+            refdesPrefix: "FL"
+
+# 0.5A ultra compact EMI Filter
+def FN406Negative0_5Negative02():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -150, 400, 300
+            pin: 1, "P", -300, -100, -200, -100
+            pin: 2, "N", -300, 100, -200, 100
+            pin: 3, "PE", -300, 0, -200, 0
+            pin: 4, "N'", 300, 100, 200, 100
+            pin: 5, "P'", 300, -100, 200, -100
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Filter:Filter_Schaffner_FN406"
+            description: "0.5A ultra compact EMI Filter"
+            datasheet: "https://www.schaffner.com/products/download/product/datasheet/fn-406-ultra-compact-emc-filter/"
+            value: "FN406-0.5-02"
+            refdesPrefix: "FL"
+
+# 5th-Order Active Low Pass Filter, 0.0003 to 50kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, Low DC offset, 8V Max dual supply, DIP-8
+def LTC1065xN8():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "V_{IN}", -400, -200, -300, -200
+            pin: 2, power, "GND", -100, 400, -100, 300
+            pin: 3, power, "V-", 100, 400, 100, 300
+            pin: 4, output, "CLK_{OUT}", 400, 0, 300, 0
+            pin: 5, input, "CLK_{IN}", -400, 0, -300, 0
+            pin: 6, power, "V+", 0, -400, 0, -300
+            pin: 7, output, "V_{OUT}", 400, -200, 300, -200
+            pin: 8, input, "Vos_ADJ", -400, 100, -300, 100
+            label: params.refdes, -310, -340, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "5th-Order Active Low Pass Filter, 0.0003 to 50kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, Low DC offset, 8V Max dual supply, DIP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1065fb.pdf"
+            value: "LTC1065xN8"
+            refdesPrefix: "U"
+
+# 5th-Order Active Low Pass Filter, 0.0003 to 50kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, Low DC offset, 8V Max dual supply, SOIC-16
+def LTC1065xSW():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, "NC", -200, 400, -200, 300
+            pin: 2, input, "V_{IN}", -400, -200, -300, -200
+            pin: 3, power, "GND", -100, 400, -100, 300
+            pin: 5, power, "V-", 100, 400, 100, 300
+            pin: 8, output, "CLK_{OUT}", 400, 0, 300, 0
+            pin: 9, input, "CLK_{IN}", -400, 0, -300, 0
+            pin: 12, power, "V+", 0, -400, 0, -300
+            pin: 14, output, "V_{OUT}", 400, -200, 300, -200
+            pin: 16, input, "Vos_ADJ", -400, 100, -300, 100
+            label: params.refdes, -320, -340, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+            description: "5th-Order Active Low Pass Filter, 0.0003 to 50kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, Low DC offset, 8V Max dual supply, SOIC-16"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1065fb.pdf"
+            value: "LTC1065xSW"
+            refdesPrefix: "U"
+
+# Active RC Quad Universal Filter, 10kHz to 150kHz, Low Noise, Low Distortion, SSOP-20
+def LTC1562xxG():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -600, 600, 1200
+            pin: 1, input, "INV_B", -400, -300, -300, -300
+            pin: 2, output, "V1_B", -400, -200, -300, -200
+            pin: 3, output, "V2_B", -400, -100, -300, -100
+            pin: 5, power, "V+", 0, -700, 0, -600
+            pin: 6, input, "SHDN", -400, 500, -300, 500
+            pin: 8, output, "V2_A", -400, 100, -300, 100
+            pin: 9, output, "V1_A", -400, 200, -300, 200
+            pin: 10, input, "INV_A", -400, 300, -300, 300
+            pin: 11, input, "INV_D", 400, 300, 300, 300
+            pin: 12, output, "V1_D", 400, 200, 300, 200
+            pin: 13, output, "V2_D", 400, 100, 300, 100
+            pin: 15, power, "AGND", 100, 700, 100, 600
+            pin: 16, power, "V-", 0, 700, 0, 600
+            pin: 18, output, "V2_C", 400, -100, 300, -100
+            pin: 19, output, "V1_C", 400, -200, 300, -200
+            pin: 20, input, "INV_C", 400, -300, 300, -300
+            label: params.refdes, -300, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
+            description: "Active RC Quad Universal Filter, 10kHz to 150kHz, Low Noise, Low Distortion, SSOP-20"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1562fa.pdf"
+            value: "LTC1562xxG"
+            refdesPrefix: "U"
+
+# 8th-Order Active Low Pass Filter, 0.001 to 10kHz, Elliptic Response, 1.5 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, SOIC-8
+def MAX7400xSA():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 700
+            pin: 1, "COM", 400, 200, 300, 200
+            pin: 2, input, "IN", -400, 0, -300, 0
+            pin: 3, power, "GND", 0, 500, 0, 400
+            pin: 4, power, "V_{DD}", 0, -400, 0, -300
+            pin: 5, output, "OUT", 400, 0, 300, 0
+            pin: 6, "OS", 400, 300, 300, 300
+            pin: 7, input, "~{SHDN}", -400, -200, -300, -200
+            pin: 8, input, "CLK", -400, 200, -300, 200
+            label: params.refdes, -280, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "8th-Order Active Low Pass Filter, 0.001 to 10kHz, Elliptic Response, 1.5 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, SOIC-8"
+            datasheet: "https://www.analog.com/en/max7400/datasheet"
+            value: "MAX7400xSA"
+            refdesPrefix: "U"
+
+# EMI suppression capacitor PZB300 series, metallized paper, X2 and Y2 classes, 275 VAC, Cx 0.10uF, Cy 2.2nF, legacy P/N: PZB300MC11xxx
+def P300PL104M275xC222():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -220, -162.5, 440, 187.5
+            rect: -190, -70, 80, 10
+            rect: -190, -35, 80, 10
+            rect: -20, -140, 10, 80
+            rect: 10, -140, 10, 80
+            rect: 110, -40, 80, 10
+            rect: 110, -70, 80, 10
+            line: -150, -100, -220, -100
+            path: "M", -150, -25, "L", -150, 0, "L", 150, 0, "L", 150, -30
+            path: "M", -20, -100, "L", -150, -100, "L", -150, -70
+            path: "M", 20, -100, "L", 150, -100, "L", 150, -70
+            line: 150, -100, 220, -100
+            circle: -150, -100, 10
+            circle: 0, 0, 10
+            circle: 150, -100, 10
+            label: "Cy", -70, -40, anchor="middle", vanchor="middle"
+            label: "Cx", 60, -130, anchor="middle", vanchor="middle"
+            label: "Cy", 70, -40, anchor="middle", vanchor="middle"
+            pin: 1, "1", -300, -100, -200, -100
+            pin: 2, "2", 300, -100, 200, -100
+            pin: 3, "3", 0, 100, 0, 0
+            label: params.refdes, 0, -290, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Filter:Filter_KEMET_PZB300_24.0x12.5mm_P10.0mm"
+            description: "EMI suppression capacitor PZB300 series, metallized paper, X2 and Y2 classes, 275 VAC, Cx 0.10uF, Cy 2.2nF, legacy P/N: PZB300MC11xxx"
+            datasheet: "https://content.kemet.com/datasheets/KEM_F3019_PZB300X2_2XY2_275.pdf"
+            value: "P300PL104M275xC222"
+            refdesPrefix: "FL"
+
+# 1575MHz SAW filter, SMD 1411
+def SF14Negative1575F5UUA1():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            line: -60, 30, -50, 30
+            path: "M", -60, 50, "L", -80, 50, "L", -80, 0, "L", 90, 0
+            line: 60, 30, -50, 30
+            path: "M", 60, 30, "L", 80, 30, "L", 80, 80, "L", -90, 80
+            line: 60, 50, -60, 50
+            arc: -55.129, -109.078, 55.137, 359.041, 62.886
+            arc: 57.226, -110.335, 57.227, 118.408, 179.664
+            pin: 1, -300, -100, -200, -100
+            pin: 2, -300, 100, -200, 100
+            pin: 3, 300, 100, 200, 100
+            pin: 4, 300, -100, 200, -100
+            label: params.refdes, 100, 250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Filter:Filter_1411-5_1.4x1.1mm"
+            description: "1575MHz SAW filter, SMD 1411"
+            datasheet: "https://global.kyocera.com/prdct/electro/product/pdf/sf14_gnss.pdf"
+            value: "SF14-1575F5UUA1"
+            refdesPrefix: "FL"
+
+# Coilcraft common mode choke, 500mA, 250VAC, 98nH, 174mohm, 1.9Ghz
+def _0603USBNegative142():
+    comp = Choke_CommonMode_FerriteCore_1243()
+    comp.footprint = "Inductor_SMD:L_CommonModeChoke_Coilcraft_0603USB"
+    comp.datasheet = "https://www.coilcraft.com/pdfs/0603usb.pdf"
+    return comp
+
+# Coilcraft common mode choke, 500mA, 250VAC, 150nH, 209mohm, 0.96Ghz
+def _0603USBNegative222():
+    comp = Choke_CommonMode_FerriteCore_1243()
+    comp.footprint = "Inductor_SMD:L_CommonModeChoke_Coilcraft_0603USB"
+    comp.datasheet = "https://www.coilcraft.com/pdfs/0603usb.pdf"
+    return comp
+
+# Coilcraft common mode choke, 500mA, 250VAC, 18nH, 77 mohm, 3.8Ghz
+def _0603USBNegative251():
+    comp = Choke_CommonMode_FerriteCore_1243()
+    comp.footprint = "Inductor_SMD:L_CommonModeChoke_Coilcraft_0603USB"
+    comp.datasheet = "https://www.coilcraft.com/pdfs/0603usb.pdf"
+    return comp
+
+# Coilcraft common mode choke, 500mA, 250VAC, 37nH, 109mohm, 3.4Ghz
+def _0603USBNegative601():
+    comp = Choke_CommonMode_FerriteCore_1243()
+    comp.footprint = "Inductor_SMD:L_CommonModeChoke_Coilcraft_0603USB"
+    comp.datasheet = "https://www.coilcraft.com/pdfs/0603usb.pdf"
+    return comp
+
+# Coilcraft common mode choke, 500mA, 250VAC, 63nH, 142mohm, 2.8Ghz
+def _0603USBNegative951():
+    comp = Choke_CommonMode_FerriteCore_1243()
+    comp.footprint = "Inductor_SMD:L_CommonModeChoke_Coilcraft_0603USB"
+    comp.datasheet = "https://www.coilcraft.com/pdfs/0603usb.pdf"
+    return comp
+
+# 4A, 250VAC, 50/60Hz line filter
+def _1FP41Negative4R():
+    comp = _1FP45Negative0R()
+    comp.footprint = "Filter:Filter_FILTERCON_1FPxx"
+    comp.datasheet = "https://filtercon.com.pl/wp-content/uploads/2019/07/Karta-katalogowa-FP-12-1.pdf"
+    return comp
+
+# 3A, 250VAC, 50/60Hz line filter
+def _1FP42Negative3R():
+    comp = _1FP45Negative0R()
+    comp.footprint = "Filter:Filter_FILTERCON_1FPxx"
+    comp.datasheet = "https://filtercon.com.pl/wp-content/uploads/2019/07/Karta-katalogowa-FP-12-1.pdf"
+    return comp
+
+# 2A, 250VAC, 50/60Hz line filter
+def _1FP44Negative2R():
+    comp = _1FP45Negative0R()
+    comp.footprint = "Filter:Filter_FILTERCON_1FPxx"
+    comp.datasheet = "https://filtercon.com.pl/wp-content/uploads/2019/07/Karta-katalogowa-FP-12-1.pdf"
+    return comp
+
+# 1A, 250VAC, 50/60Hz line filter
+def _1FP45Negative1R():
+    comp = _1FP45Negative0R()
+    comp.footprint = "Filter:Filter_FILTERCON_1FPxx"
+    comp.datasheet = "https://filtercon.com.pl/wp-content/uploads/2019/07/Karta-katalogowa-FP-12-1.pdf"
+    return comp
+
+# 4A, 250VAC, 50/60Hz line filter
+def _1FP61Negative4R():
+    comp = _1FP45Negative0R()
+    comp.footprint = "Filter:Filter_FILTERCON_1FPxx"
+    comp.datasheet = "https://filtercon.com.pl/wp-content/uploads/2019/07/Karta-katalogowa-FP-12-1.pdf"
+    return comp
+
+# 3A, 250VAC, 50/60Hz line filter
+def _1FP62Negative3R():
+    comp = _1FP45Negative0R()
+    comp.footprint = "Filter:Filter_FILTERCON_1FPxx"
+    comp.datasheet = "https://filtercon.com.pl/wp-content/uploads/2019/07/Karta-katalogowa-FP-12-1.pdf"
+    return comp
+
+# 2A, 250VAC, 50/60Hz line filter
+def _1FP64Negative2R():
+    comp = _1FP45Negative0R()
+    comp.footprint = "Filter:Filter_FILTERCON_1FPxx"
+    comp.datasheet = "https://filtercon.com.pl/wp-content/uploads/2019/07/Karta-katalogowa-FP-12-1.pdf"
+    return comp
+
+# 0.5A, 250VAC, 50/60Hz line filter
+def _1FP65Negative0R():
+    comp = _1FP45Negative0R()
+    comp.footprint = "Filter:Filter_FILTERCON_1FPxx"
+    comp.datasheet = "https://filtercon.com.pl/wp-content/uploads/2019/07/Karta-katalogowa-FP-12-1.pdf"
+    return comp
+
+# 1A, 250VAC, 50/60Hz line filter
+def _1FP65Negative1R():
+    comp = _1FP45Negative0R()
+    comp.footprint = "Filter:Filter_FILTERCON_1FPxx"
+    comp.datasheet = "https://filtercon.com.pl/wp-content/uploads/2019/07/Karta-katalogowa-FP-12-1.pdf"
+    return comp
+
+# Common mode choke, 19A, 380VAC, 1.62mH, 3.2 mOhm, PH9455x155NL
+def Choke_CommonMode_PulseElectronics_PH9455x155NL():
+    comp = Choke_CommonMode_PulseElectronics_PH9455x105NL()
+    comp.footprint = "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x155NL_1"
+    comp.datasheet = "https://productfinder.pulseelectronics.com/api/open/product-attachments/datasheet/ph9455.105nl"
+    return comp
+
+# Common mode choke, 6A, 380VAC, 15mH, 30 mOhm, PH9455x156NL
+def Choke_CommonMode_PulseElectronics_PH9455x156NL():
+    comp = Choke_CommonMode_PulseElectronics_PH9455x105NL()
+    comp.footprint = "Inductor_THT:L_CommonMode_PulseElectronics_PH9455xxx6NL_2"
+    comp.datasheet = "https://productfinder.pulseelectronics.com/api/open/product-attachments/datasheet/ph9455.105nl"
+    return comp
+
+# Common mode choke, 16A, 380VAC, 2.2mH, 4.5 mOhm, PH9455x205NL
+def Choke_CommonMode_PulseElectronics_PH9455x205NL():
+    comp = Choke_CommonMode_PulseElectronics_PH9455x105NL()
+    comp.footprint = "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x205NL_1"
+    comp.datasheet = "https://productfinder.pulseelectronics.com/api/open/product-attachments/datasheet/ph9455.105nl"
+    return comp
+
+# Common mode choke, 4A, 380VAC, 35mH, 80 mOhm, PH9455x356NL
+def Choke_CommonMode_PulseElectronics_PH9455x356NL():
+    comp = Choke_CommonMode_PulseElectronics_PH9455x105NL()
+    comp.footprint = "Inductor_THT:L_CommonMode_PulseElectronics_PH9455xxx6NL_2"
+    comp.datasheet = "https://productfinder.pulseelectronics.com/api/open/product-attachments/datasheet/ph9455.105nl"
+    return comp
+
+# Common mode choke, 12A, 380VAC, 4.5mH, 8.5 mOhm, PH9455x405NL
+def Choke_CommonMode_PulseElectronics_PH9455x405NL():
+    comp = Choke_CommonMode_PulseElectronics_PH9455x105NL()
+    comp.footprint = "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x405NL_1"
+    comp.datasheet = "https://productfinder.pulseelectronics.com/api/open/product-attachments/datasheet/ph9455.105nl"
+    return comp
+
+# Common mode choke, 9A, 380VAC, 6.5mH, 14 mOhm, PH9455x705NL
+def Choke_CommonMode_PulseElectronics_PH9455x705NL():
+    comp = Choke_CommonMode_PulseElectronics_PH9455x105NL()
+    comp.footprint = "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x705NL_1"
+    comp.datasheet = "https://productfinder.pulseelectronics.com/api/open/product-attachments/datasheet/ph9455.105nl"
+    return comp
+
+# Common mode choke, 3A, 380VAC, 82mH, 150 mOhm, PH9455x826NL
+def Choke_CommonMode_PulseElectronics_PH9455x826NL():
+    comp = Choke_CommonMode_PulseElectronics_PH9455x105NL()
+    comp.footprint = "Inductor_THT:L_CommonMode_PulseElectronics_PH9455xxx6NL_2"
+    comp.datasheet = "https://productfinder.pulseelectronics.com/api/open/product-attachments/datasheet/ph9455.105nl"
+    return comp
+
+# Common mode choke, 300mA, 300VAC, 12mH, 1.1 ohm, RN-102
+def Choke_Schaffner_RN102Negative0_3Negative02Negative12M():
+    comp = Choke_Schaffner_RN102Negative0_3Negative02Negative22M()
+    comp.footprint = "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
+    return comp
+
+# Common mode choke, 600mA, 300VAC, 4.4mH, 380mohm, RN-102
+def Choke_Schaffner_RN102Negative0_6Negative02Negative4M4():
+    comp = Choke_Schaffner_RN102Negative0_3Negative02Negative22M()
+    comp.footprint = "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
+    return comp
+
+# Common mode choke, 1A, 300VAC, 3mH, 210mohm, RN-102
+def Choke_Schaffner_RN102Negative1Negative02Negative3M0():
+    comp = Choke_Schaffner_RN102Negative0_3Negative02Negative22M()
+    comp.footprint = "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
+    return comp
+
+# Common mode choke, 1.5A, 300VAC, 1.6mH, 94mohm, RN-102
+def Choke_Schaffner_RN102Negative1_5Negative02Negative1M6():
+    comp = Choke_Schaffner_RN102Negative0_3Negative02Negative22M()
+    comp.footprint = "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
+    return comp
+
+# Common mode choke, 2A, 300VAC, 1.1mH, 70mohm, RN-102
+def Choke_Schaffner_RN102Negative2Negative02Negative1M1():
+    comp = Choke_Schaffner_RN102Negative0_3Negative02Negative22M()
+    comp.footprint = "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
+    return comp
+
+# 1A, 250VAC, 50/60Hz line filter
+def FN405Negative1Negative02():
+    comp = FN405Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN405"
+    comp.datasheet = "https://www.schaffner.com/de/produkte/download/product/datasheet/fn-405-pcb-mounting-filter/"
+    return comp
+
+# 10A, 250VAC, 50/60Hz line filter
+def FN405Negative10Negative02():
+    comp = FN405Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN405"
+    comp.datasheet = "https://www.schaffner.com/de/produkte/download/product/datasheet/fn-405-pcb-mounting-filter/"
+    return comp
+
+# 3A, 250VAC, 50/60Hz line filter
+def FN405Negative3Negative02():
+    comp = FN405Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN405"
+    comp.datasheet = "https://www.schaffner.com/de/produkte/download/product/datasheet/fn-405-pcb-mounting-filter/"
+    return comp
+
+# 6A, 250VAC, 50/60Hz line filter
+def FN405Negative6Negative02():
+    comp = FN405Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN405"
+    comp.datasheet = "https://www.schaffner.com/de/produkte/download/product/datasheet/fn-405-pcb-mounting-filter/"
+    return comp
+
+# 1A ultra compact EMI Filter
+def FN406Negative1Negative02():
+    comp = FN406Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN406"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/fn-406-ultra-compact-emc-filter/"
+    return comp
+
+# 3A ultra compact EMI Filter
+def FN406Negative3Negative02():
+    comp = FN406Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN406"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/fn-406-ultra-compact-emc-filter/"
+    return comp
+
+# 6A ultra compact EMI Filter
+def FN406Negative6Negative02():
+    comp = FN406Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN406"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/fn-406-ultra-compact-emc-filter/"
+    return comp
+
+# 8.4A ultra compact EMI Filter
+def FN406Negative8_4Negative02():
+    comp = FN406Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN406"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/fn-406-ultra-compact-emc-filter/"
+    return comp
+
+# 0.5A ultra compact EMI Filter, medical version
+def FN406BNegative0_5Negative02():
+    comp = FN406Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN406"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/fn-406-ultra-compact-emc-filter/"
+    return comp
+
+# 1A ultra compact EMI Filter, medical version
+def FN406BNegative1Negative02():
+    comp = FN406Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN406"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/fn-406-ultra-compact-emc-filter/"
+    return comp
+
+# 3A ultra compact EMI Filter, medical version
+def FN406BNegative3Negative02():
+    comp = FN406Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN406"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/fn-406-ultra-compact-emc-filter/"
+    return comp
+
+# 6A ultra compact EMI Filter, medical version
+def FN406BNegative6Negative02():
+    comp = FN406Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN406"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/fn-406-ultra-compact-emc-filter/"
+    return comp
+
+# 8.4A ultra compact EMI Filter, medical version
+def FN406BNegative8_4Negative02():
+    comp = FN406Negative0_5Negative02()
+    comp.footprint = "Filter:Filter_Schaffner_FN406"
+    comp.datasheet = "https://www.schaffner.com/products/download/product/datasheet/fn-406-ultra-compact-emc-filter/"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.0003 to 50kHz, Butterworth Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, Low DC offset, 8V Max dual supply, DIP-8
+def LTC1063xN8():
+    comp = LTC1065xN8()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/en/ltc1063/datasheet"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.0003 to 50kHz, Butterworth Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, Low DC offset, 8V Max dual supply, SOIC-16
+def LTC1063xSW():
+    comp = LTC1065xSW()
+    comp.footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/en/ltc1063/datasheet"
+    return comp
+
+# Active RC Quad Universal Filter, 20kHz to 300kHz, Low Noise, Low Distortion, SSOP-20
+def LTC1562xGNegative2():
+    comp = LTC1562xxG()
+    comp.footprint = "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/15622fa.pdf"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 10kHz, Elliptic Response, 1.5 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, DIP-8
+def MAX7400xPA():
+    comp = MAX7400xSA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/en/max7400/datasheet"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 5kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, SOIC-8
+def MAX7401xSA():
+    comp = MAX7400xSA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7401-MAX7405.pdf"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 10kHz, Elliptic Response, 1.2 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, SOIC-8
+def MAX7403xSA():
+    comp = MAX7400xSA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/en/max7400/datasheet"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 10kHz, Elliptic Response, 1.5 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, SOIC-8
+def MAX7404xSA():
+    comp = MAX7400xSA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/en/max7400/datasheet"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 5kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, SOIC-8
+def MAX7405xSA():
+    comp = MAX7400xSA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7401-MAX7405.pdf"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 10kHz, Elliptic Response, 1.2 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, SOIC-8
+def MAX7407xSA():
+    comp = MAX7400xSA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/en/max7400/datasheet"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 30kHz, Elliptic Response, 1.6 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, MSOP-8
+def MAX7418xUA():
+    comp = MAX7400xSA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max7418-max7425.pdf"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 2kHz, Butterworth Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, SOIC-8
+def MAX7480xSA():
+    comp = MAX7400xSA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7480.pdf"
+    return comp
+
+# EMI suppression capacitor PZB300 series, metallized paper, X2 and Y2 classes, 275 VAC, Cx 0.10uF, Cy 3.3nF, legacy P/N: PZB300MC12xxx
+def P300PL104M275xC332():
+    comp = P300PL104M275xC222()
+    comp.footprint = "Filter:Filter_KEMET_PZB300_24.0x12.5mm_P10.0mm"
+    comp.datasheet = "https://content.kemet.com/datasheets/KEM_F3019_PZB300X2_2XY2_275.pdf"
+    return comp
+
+# EMI suppression capacitor PZB300 series, metallized paper, X2 and Y2 classes, 275 VAC, Cx 0.10uF, Cy 4.7nF, legacy P/N: PZB300MC13xxx
+def P300PL104M275xC472():
+    comp = P300PL104M275xC222()
+    comp.footprint = "Filter:Filter_KEMET_PZB300_24.0x12.5mm_P10.0mm"
+    comp.datasheet = "https://content.kemet.com/datasheets/KEM_F3019_PZB300X2_2XY2_275.pdf"
+    return comp
+
+# EMI suppression capacitor PZB300 series, metallized paper, X2 and Y2 classes, 275 VAC, Cx 0.15uF, Cy 2.2nF, legacy P/N: PZB300MC21xxx
+def P300PL154M275xC222():
+    comp = P300PL104M275xC222()
+    comp.footprint = "Filter:Filter_KEMET_PZB300_24.0x12.5mm_P10.0mm"
+    comp.datasheet = "https://content.kemet.com/datasheets/KEM_F3019_PZB300X2_2XY2_275.pdf"
+    return comp
+
+# EMI suppression capacitor PZB300 series, metallized paper, X2 and Y2 classes, 275 VAC, Cx 0.15uF, Cy 3.3nF, legacy P/N: PZB300MC22xxx
+def P300PL154M275xC332():
+    comp = P300PL104M275xC222()
+    comp.footprint = "Filter:Filter_KEMET_PZB300_24.0x12.5mm_P10.0mm"
+    comp.datasheet = "https://content.kemet.com/datasheets/KEM_F3019_PZB300X2_2XY2_275.pdf"
+    return comp
+
+# EMI suppression capacitor PZB300 series, metallized paper, X2 and Y2 classes, 275 VAC, Cx 0.15uF, Cy 4.7nF, legacy P/N: PZB300MC23xxx
+def P300PL154M275xC472():
+    comp = P300PL104M275xC222()
+    comp.footprint = "Filter:Filter_KEMET_PZB300_24.0x12.5mm_P10.0mm"
+    comp.datasheet = "https://content.kemet.com/datasheets/KEM_F3019_PZB300X2_2XY2_275.pdf"
+    return comp
+
+# Murata 1575.42/1602MHz SAW filter, SMD 1411
+def SAFFA1G58KA0F0A():
+    comp = SF14Negative1575F5UUA1()
+    comp.footprint = "Filter:Filter_1411-5_1.4x1.1mm"
+    comp.datasheet = "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/filter/rf/p73e.ashx?la=en"
+    return comp
+
+# Murata 1960MHz SAW filter, SMD 1411
+def SAFFA1G96FN0F0A():
+    comp = SF14Negative1575F5UUA1()
+    comp.footprint = "Filter:Filter_1411-5_1.4x1.1mm"
+    comp.datasheet = "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/filter/rf/p73e.ashx?la=en"
+    return comp
+
+# Murata 2140MHz SAW filter, SMD 1411
+def SAFFA2G14FA0F0A():
+    comp = SF14Negative1575F5UUA1()
+    comp.footprint = "Filter:Filter_1411-5_1.4x1.1mm"
+    comp.datasheet = "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/filter/rf/p73e.ashx?la=en"
+    return comp
+
+# Murata 881.5MHz SAW filter, SMD 1411
+def SAFFA881MFL0F0A():
+    comp = SF14Negative1575F5UUA1()
+    comp.footprint = "Filter:Filter_1411-5_1.4x1.1mm"
+    comp.datasheet = "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/filter/rf/p73e.ashx?la=en"
+    return comp
+
+# Murata 942.5MHz SAW filter, SMD 1411
+def SAFFA942MFM0F0A():
+    comp = SF14Negative1575F5UUA1()
+    comp.footprint = "Filter:Filter_1411-5_1.4x1.1mm"
+    comp.datasheet = "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/filter/rf/p73e.ashx?la=en"
+    return comp
+
+# Murata 1575.42/1602MHz SAW filter, SMD 1109
+def SAFFB1G58KA0F0A():
+    comp = B39162B8813P810()
+    comp.footprint = "Filter:Filter_1109-5_1.1x0.9mm"
+    comp.datasheet = "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/filter/rf/p73e.ashx?la=en"
+    return comp
+
+# Murata 1960MHz SAW filter, SMD 1109
+def SAFFB1G96FN0F0A():
+    comp = B39162B8813P810()
+    comp.footprint = "Filter:Filter_1109-5_1.1x0.9mm"
+    comp.datasheet = "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/filter/rf/p73e.ashx?la=en"
+    return comp
+
+# Murata 2140MHz SAW filter, SMD 1109
+def SAFFB2G14FA0F0A():
+    comp = B39162B8813P810()
+    comp.footprint = "Filter:Filter_1109-5_1.1x0.9mm"
+    comp.datasheet = "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/filter/rf/p73e.ashx?la=en"
+    return comp
+
+# Murata 881.5MHz SAW filter, SMD 1109
+def SAFFB881MFL0F0A():
+    comp = B39162B8813P810()
+    comp.footprint = "Filter:Filter_1109-5_1.1x0.9mm"
+    comp.datasheet = "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/filter/rf/p73e.ashx?la=en"
+    return comp
+
+# Murata 942.5MHz SAW filter, SMD 1109
+def SAFFB942MFM0F0A():
+    comp = B39162B8813P810()
+    comp.footprint = "Filter:Filter_1109-5_1.1x0.9mm"
+    comp.datasheet = "https://www.murata.com/~/media/webrenewal/support/library/catalog/products/filter/rf/p73e.ashx?la=en"
+    return comp
+
+# 1575MHz SAW filter, SMD 1411
+def SF14Negative1575F5UUC1():
+    comp = SF14Negative1575F5UUA1()
+    comp.footprint = "Filter:Filter_1411-5_1.4x1.1mm"
+    comp.datasheet = "https://global.kyocera.com/prdct/electro/product/pdf/sf14_gnss.pdf"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 5kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, DIP-8
+def MAX7401xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7401-MAX7405.pdf"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 10kHz, Elliptic Response, 1.2 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, DIP-8
+def MAX7403xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/en/max7400/datasheet"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 10kHz, Elliptic Response, 1.5 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, DIP-8
+def MAX7404xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/en/max7400/datasheet"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 5kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, DIP-8
+def MAX7405xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7401-MAX7405.pdf"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 10kHz, Elliptic Response, 1.2 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, DIP-8
+def MAX7407xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/en/max7400/datasheet"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Elliptic Response, 1.6 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, DIP-8
+def MAX7408xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7408-MAX7415.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, DIP-8
+def MAX7409xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7409-MAX7414.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Butterworth Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, DIP-8
+def MAX7410xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7409-MAX7414.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Elliptic Response, 1.25 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, DIP-8
+def MAX7411xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7408-MAX7415.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Elliptic Response, 1.6 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, DIP-8
+def MAX7412xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7408-MAX7415.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, DIP-8
+def MAX7413xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7409-MAX7414.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Butterworth Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, DIP-8
+def MAX7414xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7409-MAX7414.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Elliptic Response, 1.25 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, DIP-8
+def MAX7415xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7408-MAX7415.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 30kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, MSOP-8
+def MAX7419xUA():
+    comp = MAX7418xUA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max7418-max7425.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 30kHz, Butterworth Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, MSOP-8
+def MAX7420xUA():
+    comp = MAX7418xUA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max7418-max7425.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 30kHz, Elliptic Response, 1.25 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, MSOP-8
+def MAX7421xUA():
+    comp = MAX7418xUA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max7418-max7425.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 45kHz, Elliptic Response, 1.6 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, MSOP-8
+def MAX7422xUA():
+    comp = MAX7418xUA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max7418-max7425.pdf"
+    return comp
+
+# 8th-Order Active Low Pass Filter, 0.001 to 2kHz, Butterworth Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, DIP-8
+def MAX7480xPA():
+    comp = MAX7400xPA()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7480.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Elliptic Response, 1.6 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, MSOP-8
+def MAX7408xUA():
+    comp = MAX7408xPA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7408-MAX7415.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Elliptic Response, 1.25 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, MSOP-8
+def MAX7411xUA():
+    comp = MAX7411xPA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7408-MAX7415.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Elliptic Response, 1.6 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, MSOP-8
+def MAX7412xUA():
+    comp = MAX7412xPA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7408-MAX7415.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Elliptic Response, 1.25 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, MSOP-8
+def MAX7415xUA():
+    comp = MAX7415xPA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7408-MAX7415.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 45kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, MSOP-8
+def MAX7423xUA():
+    comp = MAX7419xUA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max7418-max7425.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 45kHz, Butterworth Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, MSOP-8
+def MAX7424xUA():
+    comp = MAX7420xUA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max7418-max7425.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 45kHz, Elliptic Response, 1.25 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, MSOP-8
+def MAX7425xUA():
+    comp = MAX7421xUA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max7418-max7425.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, MSOP-8
+def MAX7409xUA():
+    comp = MAX7408xUA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7409-MAX7414.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Butterworth Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, MSOP-8
+def MAX7410xUA():
+    comp = MAX7408xUA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7409-MAX7414.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, MSOP-8
+def MAX7413xUA():
+    comp = MAX7408xUA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7409-MAX7414.pdf"
+    return comp
+
+# 5th-Order Active Low Pass Filter, 0.001 to 15kHz, Butterworth Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, 3V Max supply, MSOP-8
+def MAX7414xUA():
+    comp = MAX7408xUA()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX7409-MAX7414.pdf"
+    return comp

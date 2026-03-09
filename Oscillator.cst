@@ -1,0 +1,1828 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Programmable Clock Generator, I2C interface, 1kHz-350MHz, QFN-24
+def _5P49V6965():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1100, 800, 2100
+            pin: 1, input, "CLKIN", -500, -300, -400, -300
+            pin: 2, input, "CLKINB", -500, -200, -400, -200
+            pin: 3, output, "XOUT", -500, -700, -400, -700
+            pin: 4, input, "XIN/REF", -500, -500, -400, -500
+            pin: 5, power, "VDDA", -300, -1200, -300, -1100
+            pin: 6, input, "CLKSEL", -500, 0, -400, 0
+            pin: 7, input, "SD/OE", -500, 500, -400, 500
+            pin: 8, io, "SEL1/SDA", -500, 200, -400, 200
+            pin: 9, input, "SEL0/SCL", -500, 300, -400, 300
+            pin: 10, power, "VDDO4", 300, -1200, 300, -1100
+            pin: 11, output, "OUT4", 500, 400, 400, 400
+            pin: 12, output, "OUT4B", 500, 500, 400, 500
+            pin: 13, output, "OUT3B", 500, 200, 400, 200
+            pin: 14, output, "OUT3", 500, 100, 400, 100
+            pin: 15, power, "VDDO3", 200, -1200, 200, -1100
+            pin: 16, output, "OUT2B", 500, -100, 400, -100
+            pin: 17, output, "OUT2", 500, -200, 400, -200
+            pin: 18, power, "VDDO2", 100, -1200, 100, -1100
+            pin: 19, output, "OUT1B", 500, -400, 400, -400
+            pin: 20, output, "OUT1", 500, -500, 400, -500
+            pin: 21, power, "VDDO1", 0, -1200, 0, -1100
+            pin: 22, power, "VDDD", -200, -1200, -200, -1100
+            pin: 23, power, "VDDO0", -100, -1200, -100, -1100
+            pin: 24, io, "OUT0_SEL_I2CB", 500, 700, 400, 700
+            pin: 25, power, "GND", 0, 1100, 0, 1000
+            label: params.refdes, -450, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.8x2.8mm"
+            description: "Programmable Clock Generator, I2C interface, 1kHz-350MHz, QFN-24"
+            datasheet: "https://www.renesas.com/us/en/document/dst/5p49v6965-datasheet"
+            value: "5P49V6965"
+            refdesPrefix: "Y"
+
+# LVCMOS Ultra Low Phase Noise XO / VCXO, Abracon ABLNO
+def ABLNO():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", -225, -75, "L", -200, -75, "L", -200, -125, "L", -175, -125, "L", -175, -75, "L", -150, -75, "L", -150, -125, "L", -125, -125, "L", -125, -75
+            pin: 1, input, "Vctrl", -400, 0, -300, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "RFout", 400, 0, 300, 0
+            pin: 4, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -350, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Abracon_ABLNO"
+            description: "LVCMOS Ultra Low Phase Noise XO / VCXO, Abracon ABLNO"
+            datasheet: "https://abracon.com/Precisiontiming/ABLNO.pdf"
+            value: "ABLNO"
+            refdesPrefix: "Y"
+
+# HCMOS Crystal Clock Oscillator, DIP14-style metal package
+def ACONegativexxxMHzNegativeA():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 600, 400
+            path: "M", -275, -100, "L", -250, -100, "L", -250, -150, "L", -225, -150, "L", -225, -100, "L", -200, -100, "L", -200, -150, "L", -175, -150, "L", -175, -100
+            pin: 1, input, "Tri-State", -500, 0, -400, 0
+            pin: 7, power, "GND", 0, 300, 0, 200
+            pin: 8, output, "OUT", 300, 0, 200, 0
+            pin: 14, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_DIP-14"
+            description: "HCMOS Crystal Clock Oscillator, DIP14-style metal package"
+            datasheet: "http://www.conwin.com/datasheets/cx/cx030.pdf"
+            value: "ACO-xxxMHz-A"
+            refdesPrefix: "Y"
+
+# Crystal Clock Oscillator, Abracon ASCO
+def ASCO():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", -225, -100, "L", -200, -100, "L", -200, -150, "L", -175, -150, "L", -175, -100, "L", -150, -100, "L", -150, -150, "L", -125, -150, "L", -125, -100
+            pin: 1, input, "Tri-State", -400, 0, -300, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Abracon_ASCO-4Pin_1.6x1.2mm"
+            description: "Crystal Clock Oscillator, Abracon ASCO"
+            datasheet: "https://abracon.com/Oscillators/ASCO.pdf"
+            value: "ASCO"
+            refdesPrefix: "Y"
+
+# 1.8-3.3V SMD Ultra Miniature Crystal Clock Oscillator, Abracon
+def ASDMBNegativexxxMHz():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", -175, -100, "L", -150, -100, "L", -150, -150, "L", -125, -150, "L", -125, -100, "L", -100, -100, "L", -100, -150, "L", -75, -150, "L", -75, -100
+            pin: 1, input, "Standby", -400, 0, -300, 0
+            pin: 2, power, "GND", 100, 300, 100, 200
+            pin: 3, output, "Out", 400, 0, 300, 0
+            pin: 4, power, "VDD", 100, -300, 100, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm"
+            description: "1.8-3.3V SMD Ultra Miniature Crystal Clock Oscillator, Abracon"
+            datasheet: "https://abracon.com/Oscillators/ASDMB.pdf"
+            value: "ASDMB-xxxMHz"
+            refdesPrefix: "Y"
+
+# 3.3V CMOS SMD Crystal Clock Oscillator, Abracon
+def ASENegativexxxMHz():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "EN", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vdd", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
+            description: "3.3V CMOS SMD Crystal Clock Oscillator, Abracon"
+            datasheet: "http://www.abracon.com/Oscillators/ASV.pdf"
+            value: "ASE-xxxMHz"
+            refdesPrefix: "Y"
+
+# 3.3V HCMOS SMD Crystal Clock Oscillator, Abracon
+def ASVNegativexxxMHz():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "EN", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vdd", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Abracon_ASV-4Pin_7.0x5.1mm"
+            description: "3.3V HCMOS SMD Crystal Clock Oscillator, Abracon"
+            datasheet: "http://www.abracon.com/Oscillators/ASV.pdf"
+            value: "ASV-xxxMHz"
+            refdesPrefix: "Y"
+
+# 500kHz-100MHz 5V Crystal Oscillator, IQD CFPS-72
+def CFPSNegative72():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 0.039
+            rect: -300, -200, 600, 400
+            lineWidth: 0.02
+            path: "M", -225, 125, "L", -200, 125, "L", -200, 75, "L", -175, 75, "L", -175, 125, "L", -150, 125, "L", -150, 75, "L", -125, 75, "L", -125, 125
+            pin: 1, input, "EN", -400, 0, -300, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "Output", 400, 0, 300, 0
+            pin: 4, power, "+Vs", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_IQD_IQXO70-4Pin_7.5x5.0mm"
+            description: "500kHz-100MHz 5V Crystal Oscillator, IQD CFPS-72"
+            datasheet: "https://www.iqdfrequencyproducts.com/products/details/cfps-72-14-01.pdf"
+            value: "CFPS-72"
+            refdesPrefix: "Y"
+
+# Voltage Controlled Oscillator, Crystek, 0.50\" SQ SMD
+def CVCO55xx():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            arc: -225, -100.107, 25, 0.244, 179.756
+            arc: -175, -99.893, 25, 180.244, 359.756
+            arc: -125, -100.107, 25, 0.244, 179.756
+            arc: -75, -99.893, 25, 180.244, 359.756
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 2, "Vtune", -400, 0, -300, 0
+            pin: 10, output, "RFout", 400, 0, 300, 0
+            pin: 14, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Mini-Circuits:Mini-Circuits_CK605_LandPatternPL-012"
+            description: "Voltage Controlled Oscillator, Crystek, 0.50\" SQ SMD"
+            datasheet: "https://www.crystek.com/home/vco/cvco55.aspx"
+            value: "CVCO55xx"
+            refdesPrefix: "Y"
+
+# Crystal Clock Oscillator, DIP14-style metal package
+def CXO_DIP14():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
+            pin: 1, input, "EN", -300, 0, -200, 0
+            pin: 7, power, "GND", 0, 300, 0, 200
+            pin: 8, output, "OUT", 300, 0, 200, 0
+            pin: 14, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_DIP-14"
+            description: "Crystal Clock Oscillator, DIP14-style metal package"
+            datasheet: "http://cdn-reichelt.de/documents/datenblatt/B400/OSZI.pdf"
+            value: "CXO_DIP14"
+            refdesPrefix: "Y"
+
+# Crystal Clock Oscillator, DIP8-style metal package
+def CXO_DIP8():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
+            pin: 1, input, "EN", -300, 0, -200, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, output, "OUT", 300, 0, 200, 0
+            pin: 8, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_DIP-8"
+            description: "Crystal Clock Oscillator, DIP8-style metal package"
+            datasheet: "http://cdn-reichelt.de/documents/datenblatt/B400/OSZI.pdf"
+            value: "CXO_DIP8"
+            refdesPrefix: "Y"
+
+# Temperature compensated Crystal Clock Oscillator
+def DFANegativeS11():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 500, 400
+            path: "M", 25, 25, "L", 50, 25, "L", 50, -25, "L", 75, -25, "L", 75, 25, "L", 100, 25, "L", 100, -25, "L", 125, -25
+            pin: 1, input, "Vctrl", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, power, "V+", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Fordahl_DFAS11-4Pin_7.0x5.0mm"
+            description: "Temperature compensated Crystal Clock Oscillator"
+            datasheet: "http://www.metatech.com.hk/product/fordahl/pdf/2002%20TCXO%20Page%2043-58.pdf"
+            value: "DFA-S11"
+            refdesPrefix: "Y"
+
+# Temperature compensated Crystal Clock Oscillator
+def DFANegativeS15():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 500, 400
+            path: "M", 25, 25, "L", 50, 25, "L", 50, -25, "L", 75, -25, "L", 75, 25, "L", 100, 25, "L", 100, -25, "L", 125, -25
+            pin: 1, input, "Vctrl", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, power, "V+", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Fordahl_DFAS15-4Pin_5.0x3.2mm"
+            description: "Temperature compensated Crystal Clock Oscillator"
+            datasheet: "http://www.metatech.com.hk/product/fordahl/pdf/2002%20TCXO%20Page%2043-58.pdf"
+            value: "DFA-S15"
+            refdesPrefix: "Y"
+
+# Temperature compensated Crystal Clock Oscillator
+def DFANegativeS2():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 500, 400
+            path: "M", 25, 25, "L", 50, 25, "L", 50, -25, "L", 75, -25, "L", 75, 25, "L", 100, 25, "L", 100, -25, "L", 125, -25
+            pin: 1, input, "Vctrl", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, power, "V+", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Fordahl_DFAS2-4Pin_7.3x5.1mm"
+            description: "Temperature compensated Crystal Clock Oscillator"
+            datasheet: "http://www.metatech.com.hk/product/fordahl/pdf/2002%20TCXO%20Page%2043-58.pdf"
+            value: "DFA-S2"
+            refdesPrefix: "Y"
+
+# Temperature compensated Crystal Clock Oscillator
+def DFANegativeS3():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 500, 400
+            path: "M", 25, 25, "L", 50, 25, "L", 50, -25, "L", 75, -25, "L", 75, 25, "L", 100, 25, "L", 100, -25, "L", 125, -25
+            pin: 1, input, "Vctrl", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, power, "V+", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Fordahl_DFAS3-4Pin_9.1x7.2mm"
+            description: "Temperature compensated Crystal Clock Oscillator"
+            datasheet: "http://www.metatech.com.hk/product/fordahl/pdf/2002%20TCXO%20Page%2043-58.pdf"
+            value: "DFA-S3"
+            refdesPrefix: "Y"
+
+# HCMOS Crystal Clock Oscillator, DIP14-style metal package
+def DGOF5S3():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -100, 25, "L", -75, 25, "L", -75, -25, "L", -50, -25, "L", -50, 25, "L", -25, 25, "L", -25, -25, "L", 0, -25, "L", 0, 25
+            pin: 7, power, "GND", 0, 300, 0, 200
+            pin: 8, output, "OUT", 300, 0, 200, 0
+            pin: 14, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_DIP-14"
+            description: "HCMOS Crystal Clock Oscillator, DIP14-style metal package"
+            datasheet: "http://www.conwin.com/datasheets/cx/cx030.pdf"
+            value: "DGOF5S3"
+            refdesPrefix: "Y"
+
+# HCMOS Crystal Clock Oscillator, 2.5x2.0 mm SMD
+def ECSNegative2520MVNegativexxxNegativexx():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", -175, -100, "L", -150, -100, "L", -150, -150, "L", -125, -150, "L", -125, -100, "L", -100, -100, "L", -100, -150, "L", -75, -150, "L", -75, -100
+            pin: 1, input, "Tri-State", -400, 0, -300, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm"
+            description: "HCMOS Crystal Clock Oscillator, 2.5x2.0 mm SMD"
+            datasheet: "https://www.ecsxtal.com/store/pdf/ECS-2520MV.pdf"
+            value: "ECS-2520MV-xxx-xx"
+            refdesPrefix: "Y"
+
+# HCMOS temperature compensated oscillator
+def FT5HN():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", 25, -100, "L", 50, -100, "L", 50, -150, "L", 75, -150, "L", 75, -100, "L", 100, -100, "L", 100, -150, "L", 125, -150, "L", 125, -100
+            pin: 1, power, "GND", -100, 300, -100, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "VDD", -100, -300, -100, -200
+            label: params.refdes, 50, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Fox_FT5H_5.0x3.2mm"
+            description: "HCMOS temperature compensated oscillator"
+            datasheet: "https://foxonline.com/wp-content/uploads/pdfs/T5HN_T5HV.pdf"
+            value: "FT5HN"
+            refdesPrefix: "Y"
+
+# HCMOS temperature compensated voltage controlled oscillator
+def FT5HV():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -175, -100, "L", -150, -100, "L", -150, -150, "L", -125, -150, "L", -125, -100, "L", -100, -100, "L", -100, -150, "L", -75, -150, "L", -75, -100
+            pin: 1, input, "VC", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, 200, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Fox_FT5H_5.0x3.2mm"
+            description: "HCMOS temperature compensated voltage controlled oscillator"
+            datasheet: "https://foxonline.com/wp-content/uploads/pdfs/T5HN_T5HV.pdf"
+            value: "FT5HV"
+            refdesPrefix: "Y"
+
+# Crystal Clock Oscillator, SMD package 7.5x5.0mm²
+def IQXONegative70():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -40, 30, "L", -30, 30, "L", -30, -30, "L", -10, -30, "L", -10, 30, "L", 10, 30, "L", 10, -30, "L", 30, -30, "L", 30, 30, "L", 40, 30
+            pin: 1, input, "E/B", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "V+", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_IQD_IQXO70-4Pin_7.5x5.0mm"
+            description: "Crystal Clock Oscillator, SMD package 7.5x5.0mm²"
+            datasheet: "http://www.iqdfrequencyproducts.com/products/details/iqxo-70-11-30.pdf"
+            value: "IQXO-70"
+            refdesPrefix: "Y"
+
+# Voltage Controlled Oscillator, 25 to 47 MHz, Mini-Circuits BK377
+def JTOSNegative50():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            arc: -225, -100.107, 25, 0.244, 179.756
+            arc: -175, -99.893, 25, 180.244, 359.756
+            arc: -125, -100.107, 25, 0.244, 179.756
+            arc: -75, -99.893, 25, 180.244, 359.756
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 2, power, "VCC", 0, -300, 0, -200
+            pin: 5, input, "Vtune", -400, 0, -300, 0
+            pin: 13, output, "RFout", 400, 0, 300, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Mini-Circuits:Mini-Circuits_BK377_LandPatternPL-005"
+            description: "Voltage Controlled Oscillator, 25 to 47 MHz, Mini-Circuits BK377"
+            datasheet: "https://www.minicircuits.com/pdfs/JTOS-50+.pdf"
+            value: "JTOS-50"
+            refdesPrefix: "Y"
+
+# 1.8432MHz ~ 125MHz Crystal Oscillator
+def KC2520Z():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", 70, -80, "L", 100, -80, "L", 100, -130, "L", 130, -130, "L", 130, -80, "L", 160, -80, "L", 160, -130, "L", 190, -130, "L", 190, -80
+            pin: 1, input, "INH", -400, 0, -300, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "CLK", 400, 0, 300, 0
+            pin: 4, power, "VCC", 0, -300, 0, -200
+            label: params.refdes, 100, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Kyocera_KC2520Z-4Pin_2.5x2.0mm"
+            description: "1.8432MHz ~ 125MHz Crystal Oscillator"
+            datasheet: "https://global.kyocera.com/prdct/electro/product/pdf/clock_z_xz_e.pdf"
+            value: "KC2520Z"
+            refdesPrefix: "Y"
+
+# 10-60MHz Temperature Compensated Crystal Oscillator, Kyocera 2520
+def KT2520KNegativeT():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -180, 20, "L", -150, 20, "L", -150, -30, "L", -120, -30, "L", -120, 20, "L", -90, 20, "L", -90, -30, "L", -60, -30, "L", -60, 20
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 4, output, "OUT", 300, 0, 200, 0
+            pin: 6, power, "VCC", 0, -300, 0, -200
+            label: params.refdes, -160, -240, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Kyocera_2520-6Pin_2.5x2.0mm"
+            description: "10-60MHz Temperature Compensated Crystal Oscillator, Kyocera 2520"
+            datasheet: "https://global.kyocera.com/prdct/electro/product/pdf/kt2520_e.pdf"
+            value: "KT2520K-T"
+            refdesPrefix: "Y"
+
+# 2.7-5.5V 80MHz Precision Fixed Frequency Silicon Oscillator, TSOT-23-5
+def LTC6905xS5Negative80():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", 125, -50, "L", 150, -50, "L", 150, -100, "L", 175, -100, "L", 175, -50, "L", 200, -50, "L", 200, -100, "L", 225, -100, "L", 225, -50
+            pin: 1, power, "VDD", 0, -300, 0, -200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "OE", -400, -100, -300, -100
+            pin: 4, input, "DIV", -400, 100, -300, 100
+            pin: 5, output, "OUT", 400, 0, 300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:TSOT-23-5"
+            description: "2.7-5.5V 80MHz Precision Fixed Frequency Silicon Oscillator, TSOT-23-5"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/6905xfa.pdf"
+            value: "LTC6905xS5-80"
+            refdesPrefix: "Y"
+
+# Silicon Clock Oscillator 8MHz, SC-70-3
+def MAX7375AXR805():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 500, 400
+            path: "M", -125, 25, "L", -100, 25, "L", -100, -25, "L", -75, -25, "L", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25
+            pin: 1, power, "V+", 0, -300, 0, -200
+            pin: 2, output, "CLOCK", 400, 0, 300, 0
+            pin: 3, power, "GND", 0, 300, 0, 200
+            label: params.refdes, -100, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-323_SC-70"
+            description: "Silicon Clock Oscillator 8MHz, SC-70-3"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX7375.pdf"
+            value: "MAX7375AXR805"
+            refdesPrefix: "Y"
+
+# 5/10 MHz Low Phase-Noise Precision OCXO, Morion MV267
+def MV267():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            arc: -175, -0.107, 25, 0.244, 179.756
+            arc: -125, 0.107, 25, 180.244, 359.756
+            arc: -75, -0.107, 25, 0.244, 179.756
+            arc: -25, 0.107, 25, 180.244, 359.756
+            pin: 1, output, "Uref", -400, -100, -300, -100
+            pin: 2, power, "Us", 0, -300, 0, -200
+            pin: 3, output, "RF", 400, 0, 300, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, input, "Uin", -400, 100, -300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_OCXO_Morion_MV267"
+            description: "5/10 MHz Low Phase-Noise Precision OCXO, Morion MV267"
+            datasheet: "http://www.morion.com.ru/catalog_pdf/MV267.pdf"
+            value: "MV267"
+            refdesPrefix: "Y"
+
+# 60, 80, 100, 120 & 122.76 MHz OCXO, Morion MV317
+def MV317():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            arc: -175, -0.107, 25, 0.244, 179.756
+            arc: -125, 0.107, 25, 180.244, 359.756
+            arc: -75, -0.107, 25, 0.244, 179.756
+            arc: -25, 0.107, 25, 180.244, 359.756
+            pin: 1, output, "Uref", -400, -100, -300, -100
+            pin: 2, power, "Us", 0, -300, 0, -200
+            pin: 3, output, "RF", 400, 0, 300, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, input, "Uin", -400, 100, -300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_OCXO_Morion_MV317"
+            description: "60, 80, 100, 120 & 122.76 MHz OCXO, Morion MV317"
+            datasheet: "https://www.morion-us.com/catalog_pdf/mv317.pdf"
+            value: "MV317"
+            refdesPrefix: "Y"
+
+# 3.3V / 5.0V 14 MHz to 190 MHz PLL Clock Multiplier, SOIC-8
+def NB3N502():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "X1/CLK", -400, -100, -300, -100
+            pin: 2, power, "VDD", 0, -500, 0, -400
+            pin: 3, power, "GND", 0, 500, 0, 400
+            pin: 4, output, "REF", 400, 0, 300, 0
+            pin: 5, output, "CLKOUT", 400, 100, 300, 100
+            pin: 6, input, "S0", -400, 100, -300, 100
+            pin: 7, input, "S1", -400, 200, -300, 200
+            pin: 8, output, "X2", -400, 0, -300, 0
+            label: params.refdes, 100, -600, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "3.3V / 5.0V 14 MHz to 190 MHz PLL Clock Multiplier, SOIC-8"
+            datasheet: "http://www.onsemi.com/pub/Collateral/NB3N502-D.PDF"
+            value: "NB3N502"
+            refdesPrefix: "Y"
+
+# 3.3V / 5.0V 14 MHz to 200 MHz PLL Clock Multiplier, SOIC-8
+def NB3N511():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 700
+            pin: 1, input, "X1/ICLK", -400, -200, -300, -200
+            pin: 2, power, "VDD", 0, -500, 0, -400
+            pin: 3, power, "GND", 0, 400, 0, 300
+            pin: 4, input, "S1", -400, 100, -300, 100
+            pin: 5, output, "CLKOUT", 400, 0, 300, 0
+            pin: 6, input, "S0", -400, 0, -300, 0
+            pin: 7, input, "OE", -400, 200, -300, 200
+            pin: 8, "X2", -400, -100, -300, -100
+            label: params.refdes, 100, -600, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "3.3V / 5.0V 14 MHz to 200 MHz PLL Clock Multiplier, SOIC-8"
+            datasheet: "http://www.onsemi.com/pub/Collateral/NB3N511-D.PDF"
+            value: "NB3N511"
+            refdesPrefix: "Y"
+
+# Voltage-Controlled Crystal Clock Oscillator, DIP14-style metal package
+def OCXONegative14():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 600, 400
+            path: "M", -275, -75, "L", -250, -75, "L", -250, -125, "L", -225, -125, "L", -225, -75, "L", -200, -75, "L", -200, -125, "L", -175, -125, "L", -175, -75
+            pin: 1, input, "Vcontrol", -500, 0, -400, 0
+            pin: 7, power, "GND", 0, 300, 0, 200
+            pin: 8, output, "OUT", 300, 0, 200, 0
+            pin: 14, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_DIP-14"
+            description: "Voltage-Controlled Crystal Clock Oscillator, DIP14-style metal package"
+            datasheet: "http://www.petermann-technik.de/fileadmin/petermann/pdf/crystal-oscillators/OCXO-14_PETERMANN-TECHNIK.pdf"
+            value: "OCXO-14"
+            refdesPrefix: "Y"
+
+# 100MHz Sinewave output OCXO, low phase-noise, high stability, Connor-Winfield OH300
+def OH300():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            arc: -225, -100.107, 25, 0.244, 179.756
+            arc: -175, -99.893, 25, 180.244, 359.756
+            arc: -125, -100.107, 25, 0.244, 179.756
+            arc: -75, -99.893, 25, 180.244, 359.756
+            pin: 1, input, "Vcontrol", -400, 0, -300, 0
+            pin: 3, power, "VCC", 0, -300, 0, -200
+            pin: 4, output, "OUT", 400, 0, 300, 0
+            pin: 7, power, "GND", 0, 300, 0, 200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_OCXO_ConnorWinfield_OH300"
+            description: "100MHz Sinewave output OCXO, low phase-noise, high stability, Connor-Winfield OH300"
+            datasheet: "http://www.conwin.com/datasheets/cx/cx282.pdf"
+            value: "OH300"
+            refdesPrefix: "Y"
+
+# Crystal Oscillator Low Profile / High Stability SPXO
+def SGNegative210SED():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
+            pin: 1, input, "OE", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm"
+            description: "Crystal Oscillator Low Profile / High Stability SPXO"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-210SED"
+            value: "SG-210SED"
+            refdesPrefix: "Y"
+
+# CMOS Crystal Oscillator SPXO
+def SGNegative210STF():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
+            pin: 1, input, "~{ST}", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm"
+            description: "CMOS Crystal Oscillator SPXO"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-210STF"
+            value: "SG-210STF"
+            refdesPrefix: "Y"
+
+# 32.768kHz Crystal Oscillator (SPXO)
+def SGNegative3030CM():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
+            pin: 1, power, "VIO", 100, -300, 100, -200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vcc", -100, -300, -100, -200
+            label: params.refdes, -200, 250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG3030CM"
+            description: "32.768kHz Crystal Oscillator (SPXO)"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-3030CM"
+            value: "SG-3030CM"
+            refdesPrefix: "Y"
+
+# CMOS Clock Oscillator 1 to 75 MHz
+def SGNegative5032CAN():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "~{ST}", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "VCC", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002LB-4Pin_5.0x3.2mm"
+            description: "CMOS Clock Oscillator 1 to 75 MHz"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?dl=brief_SG5032CAN&lang=en"
+            value: "SG-5032CAN"
+            refdesPrefix: "Y"
+
+# CMOS Clock Oscillator 1 to 75 MHz
+def SGNegative7050CAN():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "~{ST}", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "VCC", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002CA-4Pin_7.0x5.0mm"
+            description: "CMOS Clock Oscillator 1 to 75 MHz"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?dl=brief_SG7050CAN&lang=en"
+            value: "SG-7050CAN"
+            refdesPrefix: "Y"
+
+# CMOS Clock Oscillator 1 to 125 MHz
+def SGNegative8002CA():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "OE", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002CA-4Pin_7.0x5.0mm"
+            description: "CMOS Clock Oscillator 1 to 125 MHz"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-8002DC"
+            value: "SG-8002CA"
+            refdesPrefix: "Y"
+
+# CMOS Clock Oscillator
+def SGNegative8002CE():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "OE", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002CE-4Pin_3.2x2.5mm"
+            description: "CMOS Clock Oscillator"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-8002DC"
+            value: "SG-8002CE"
+            refdesPrefix: "Y"
+
+# Crystal Clock Oscillator, DIP14-style plastic package
+def SGNegative8002DB():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
+            pin: 1, input, "OE", -300, 0, -200, 0
+            pin: 7, power, "GND", 0, 300, 0, 200
+            pin: 8, output, "OUT", 300, 0, 200, 0
+            pin: 14, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SeikoEpson_SG-8002DB"
+            description: "Crystal Clock Oscillator, DIP14-style plastic package"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?dl=brief_SG-8002DB&lang=en"
+            value: "SG-8002DB"
+            refdesPrefix: "Y"
+
+# Crystal Clock Oscillator, DIP8-style plastic package
+def SGNegative8002DC():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
+            pin: 1, input, "OE", -300, 0, -200, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, output, "OUT", 300, 0, 200, 0
+            pin: 8, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SeikoEpson_SG-8002DC"
+            description: "Crystal Clock Oscillator, DIP8-style plastic package"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-8002DC"
+            value: "SG-8002DC"
+            refdesPrefix: "Y"
+
+# CMOS Clock Oscillator
+def SGNegative8002JA():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "OE", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002JA-4Pin_14.0x8.7mm"
+            description: "CMOS Clock Oscillator"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-8002DC"
+            value: "SG-8002JA"
+            refdesPrefix: "Y"
+
+# CMOS Clock Oscillator
+def SGNegative8002JC():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "OE", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002JC-4Pin_10.5x5.0mm"
+            description: "CMOS Clock Oscillator"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-8002DC"
+            value: "SG-8002JC"
+            refdesPrefix: "Y"
+
+# CMOS Clock Oscillator 1 to 125 MHz
+def SGNegative8002LB():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "OE", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002LB-4Pin_5.0x3.2mm"
+            description: "CMOS Clock Oscillator 1 to 125 MHz"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?dl=brief_SG-8002LB&lang=en"
+            value: "SG-8002LB"
+            refdesPrefix: "Y"
+
+# Dual frequency crystal oscillator (XO) 100 kHz to 250 MHz, Single-ended CMOS output
+def Si512A_2_5x3_2mm():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "FS", -400, -100, -300, -100
+            pin: 2, input, "OE", -400, 100, -300, 100
+            pin: 3, power, "GND", 0, 400, 0, 300
+            pin: 4, output, "CLK", 400, 100, 300, 100
+            pin: 6, power, "VDD", 0, -400, 0, -300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Silicon_Labs_LGA-6_2.5x3.2mm_P1.25mm"
+            description: "Dual frequency crystal oscillator (XO) 100 kHz to 250 MHz, Single-ended CMOS output"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/si512-13.pdf"
+            value: "Si512A_2.5x3.2mm"
+            refdesPrefix: "Y"
+
+# Dual frequency crystal oscillator (XO) 100 kHz to 250 MHz, Single-ended CMOS output
+def Si513A_2_5x3_2mm():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "OE", -400, -100, -300, -100
+            pin: 2, input, "FS", -400, 100, -300, 100
+            pin: 3, power, "GND", 0, 400, 0, 300
+            pin: 4, output, "CLK", 400, 100, 300, 100
+            pin: 6, power, "VDD", 0, -400, 0, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_Silicon_Labs_LGA-6_2.5x3.2mm_P1.25mm"
+            description: "Dual frequency crystal oscillator (XO) 100 kHz to 250 MHz, Single-ended CMOS output"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/si512-13.pdf"
+            value: "Si513A_2.5x3.2mm"
+            refdesPrefix: "Y"
+
+# I2C Programmable Any-Frequency CMOS Clock Generator, QFN-20
+def Si5351ANegativeBNegativeGM():
+    return create component:
+        pins: 21
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -800, 1000, 1600
+            pin: 1, input, "XA", -600, -700, -500, -700
+            pin: 2, input, "XB", -600, -500, -500, -500
+            pin: 3, input, "A0", -600, 100, -500, 100
+            pin: 4, input, "SCL", -600, 300, -500, 300
+            pin: 5, io, "SDA", -600, 200, -500, 200
+            pin: 6, input, "SSEN", -600, 700, -500, 700
+            pin: 7, input, "OEB", -600, 600, -500, 600
+            pin: 8, output, "CLK3", 600, -100, 500, -100
+            pin: 9, output, "CLK2", 600, -300, 500, -300
+            pin: 10, power, "VDDOB", 0, -900, 0, -800
+            pin: 11, power, "VDDOA", -100, -900, -100, -800
+            pin: 12, output, "CLK1", 600, -500, 500, -500
+            pin: 13, output, "CLK0", 600, -700, 500, -700
+            pin: 14, power, "VDDOD", 200, -900, 200, -800
+            pin: 15, output, "CLK7", 600, 700, 500, 700
+            pin: 16, output, "CLK6", 600, 500, 500, 500
+            pin: 17, output, "CLK5", 600, 300, 500, 300
+            pin: 18, power, "VDDOC", 100, -900, 100, -800
+            pin: 19, output, "CLK4", 600, 100, 500, 100
+            pin: 20, power, "VDD", -200, -900, -200, -800
+            pin: 21, power, "GND", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
+            description: "I2C Programmable Any-Frequency CMOS Clock Generator, QFN-20"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/Si5351-B.pdf"
+            value: "Si5351A-B-GM"
+            refdesPrefix: "Y"
+
+# I2C Programmable Any-Frequency CMOS Clock Generator, MSOP-10
+def Si5351ANegativeBNegativeGT():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, power, "VDD", -100, -500, -100, -400
+            pin: 2, input, "XA", -500, -300, -400, -300
+            pin: 3, input, "XB", -500, -100, -400, -100
+            pin: 4, input, "SCL", -500, 200, -400, 200
+            pin: 5, io, "SDA", -500, 300, -400, 300
+            pin: 6, output, "CLK2", 500, 200, 400, 200
+            pin: 7, power, "VDDO", 100, -500, 100, -400
+            pin: 8, power, "GND", 0, 500, 0, 400
+            pin: 9, output, "CLK1", 500, 0, 400, 0
+            pin: 10, output, "CLK0", 500, -200, 400, -200
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
+            description: "I2C Programmable Any-Frequency CMOS Clock Generator, MSOP-10"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/Si5351-B.pdf"
+            value: "Si5351A-B-GT"
+            refdesPrefix: "Y"
+
+# I2C Programmable Any-Frequency CMOS Clock Generator + VCXO, QFN-20
+def Si5351BNegativeBNegativeGM():
+    return create component:
+        pins: 21
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -800, 1000, 1600
+            pin: 1, input, "XA", -600, -700, -500, -700
+            pin: 2, input, "XB", -600, -500, -500, -500
+            pin: 3, input, "VC", -600, -200, -500, -200
+            pin: 4, input, "SCL", -600, 300, -500, 300
+            pin: 5, io, "SDA", -600, 200, -500, 200
+            pin: 6, input, "SSEN", -600, 700, -500, 700
+            pin: 7, input, "OEB", -600, 600, -500, 600
+            pin: 8, output, "CLK3", 600, -100, 500, -100
+            pin: 9, output, "CLK2", 600, -300, 500, -300
+            pin: 10, power, "VDDOB", 0, -900, 0, -800
+            pin: 11, power, "VDDOA", -100, -900, -100, -800
+            pin: 12, output, "CLK1", 600, -500, 500, -500
+            pin: 13, output, "CLK0", 600, -700, 500, -700
+            pin: 14, power, "VDDOD", 200, -900, 200, -800
+            pin: 15, output, "CLK7", 600, 700, 500, 700
+            pin: 16, output, "CLK6", 600, 500, 500, 500
+            pin: 17, output, "CLK5", 600, 300, 500, 300
+            pin: 18, power, "VDDOC", 100, -900, 100, -800
+            pin: 19, output, "CLK4", 600, 100, 500, 100
+            pin: 20, power, "VDD", -200, -900, -200, -800
+            pin: 21, power, "GND", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
+            description: "I2C Programmable Any-Frequency CMOS Clock Generator + VCXO, QFN-20"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/Si5351-B.pdf"
+            value: "Si5351B-B-GM"
+            refdesPrefix: "Y"
+
+# I2C Programmable Any-Frequency CMOS Clock Generator, QFN-20
+def Si5351CNegativeBNegativeGM():
+    return create component:
+        pins: 21
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -800, 1000, 1600
+            pin: 1, input, "XA", -600, -700, -500, -700
+            pin: 2, input, "XB", -600, -500, -500, -500
+            pin: 3, output, "INTR", -600, 400, -500, 400
+            pin: 4, input, "SCL", -600, 300, -500, 300
+            pin: 5, io, "SDA", -600, 200, -500, 200
+            pin: 6, input, "CLKIN", -600, -200, -500, -200
+            pin: 7, input, "OEB", -600, 600, -500, 600
+            pin: 8, output, "CLK3", 600, -100, 500, -100
+            pin: 9, output, "CLK2", 600, -300, 500, -300
+            pin: 10, power, "VDDOB", 0, -900, 0, -800
+            pin: 11, power, "VDDOA", -100, -900, -100, -800
+            pin: 12, output, "CLK1", 600, -500, 500, -500
+            pin: 13, output, "CLK0", 600, -700, 500, -700
+            pin: 14, power, "VDDOD", 200, -900, 200, -800
+            pin: 15, output, "CLK7", 600, 700, 500, 700
+            pin: 16, output, "CLK6", 600, 500, 500, 500
+            pin: 17, output, "CLK5", 600, 300, 500, 300
+            pin: 18, power, "VDDOC", 100, -900, 100, -800
+            pin: 19, output, "CLK4", 600, 100, 500, 100
+            pin: 20, power, "VDD", -200, -900, -200, -800
+            pin: 21, power, "GND", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
+            description: "I2C Programmable Any-Frequency CMOS Clock Generator, QFN-20"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/Si5351-B.pdf"
+            value: "Si5351C-B-GM"
+            refdesPrefix: "Y"
+
+# 10 MHZ TO 1.4 GHZ I2C PROGRAMMABLE XO/VCXO
+def Si570():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            path: "M", -75, 50, "L", -50, 50, "L", -50, -50, "L", 0, -50, "L", 0, 50, "L", 50, 50, "L", 50, -50, "L", 100, -50, "L", 100, 50, "L", 125, 50
+            pin: 2, input, "OE", -500, -100, -400, -100
+            pin: 3, power, "GND", 0, 400, 0, 300
+            pin: 4, output, "CLK+", 500, -100, 400, -100
+            pin: 5, output, "CLK-", 500, 100, 400, 100
+            pin: 6, power, "Vcc", 0, -400, 0, -300
+            pin: 7, io, "SDA", -500, 100, -400, 100
+            pin: 8, input, "SCL", -500, 200, -400, 200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SI570_SI571_Standard"
+            description: "10 MHZ TO 1.4 GHZ I2C PROGRAMMABLE XO/VCXO"
+            datasheet: "http://www.silabs.com/Support%20Documents/TechnicalDocs/si570.pdf"
+            value: "Si570"
+            refdesPrefix: "Y"
+
+# 10 MHZ TO 1.4 GHZ I2C PROGRAMMABLE XO/VCXO
+def Si571():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -450, -350, 900, 700
+            path: "M", -75, 50, "L", -50, 50, "L", -50, -50, "L", 0, -50, "L", 0, 50, "L", 50, 50, "L", 50, -50, "L", 100, -50, "L", 100, 50, "L", 125, 50
+            pin: 1, input, "Vc", -600, -200, -450, -200
+            pin: 2, input, "OE", -600, -100, -450, -100
+            pin: 3, power, "GND", 0, 500, 0, 350
+            pin: 4, output, "CLK+", 600, -100, 450, -100
+            pin: 5, output, "CLK-", 600, 100, 450, 100
+            pin: 6, power, "Vcc", 0, -500, 0, -350
+            pin: 7, io, "SDA", -600, 100, -450, 100
+            pin: 8, input, "SCL", -600, 200, -450, 200
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SI570_SI571_Standard"
+            description: "10 MHZ TO 1.4 GHZ I2C PROGRAMMABLE XO/VCXO"
+            datasheet: "http://www.silabs.com/Support%20Documents/TechnicalDocs/si570.pdf"
+            value: "Si571"
+            refdesPrefix: "Y"
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.0x1.6mm (with output enable pin)
+def SiT8008xxNegative7xNegativexxE():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "OE", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vdd", 0, -300, 0, -200
+            label: params.refdes, 160, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_2.0x1.6mm"
+            description: "SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.0x1.6mm (with output enable pin)"
+            datasheet: "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+            value: "SiT8008xx-7x-xxE"
+            refdesPrefix: "Y"
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.0x1.6mm (with NC pin)
+def SiT8008xxNegative7xNegativexxN():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vdd", 0, -300, 0, -200
+            label: params.refdes, 160, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_2.0x1.6mm"
+            description: "SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.0x1.6mm (with NC pin)"
+            datasheet: "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+            value: "SiT8008xx-7x-xxN"
+            refdesPrefix: "Y"
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.0x1.6mm (with standby pin)
+def SiT8008xxNegative7xNegativexxS():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "~{ST}", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vdd", 0, -300, 0, -200
+            label: params.refdes, 160, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_2.0x1.6mm"
+            description: "SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.0x1.6mm (with standby pin)"
+            datasheet: "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+            value: "SiT8008xx-7x-xxS"
+            refdesPrefix: "Y"
+
+# SiTime Standard Frequency Ultra-low Jitter Differential Oscillator, 25-325MHz, PQFD-6, 3.2x2.5mm (with enable pin)
+def SiT9365xxNegativexBxNegativexxE():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", 50, 30, "L", 75, 30, "L", 75, -25, "L", 125, -25, "L", 125, 30, "L", 175, 30, "L", 175, -25, "L", 225, -25, "L", 225, 30, "L", 245, 30
+            pin: 1, input, "OE", -400, 0, -300, 0
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, output, "OUT+", 400, -100, 300, -100
+            pin: 5, output, "OUT-", 400, 100, 300, 100
+            pin: 6, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SiTime_PQFD-6L_3.2x2.5mm"
+            description: "SiTime Standard Frequency Ultra-low Jitter Differential Oscillator, 25-325MHz, PQFD-6, 3.2x2.5mm (with enable pin)"
+            datasheet: "https://www.sitime.com/datasheet/SiT9365"
+            value: "SiT9365xx-xBx-xxE"
+            refdesPrefix: "Y"
+
+# SiTime Standard Frequency Ultra-low Jitter Differential Oscillator, 25-325MHz, PQFD-6, 3.2x2.5mm
+def SiT9365xxNegativexBxNegativexxN():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", 50, 30, "L", 75, 30, "L", 75, -25, "L", 125, -25, "L", 125, 30, "L", 175, 30, "L", 175, -25, "L", 225, -25, "L", 225, 30, "L", 245, 30
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, output, "OUT+", 400, -100, 300, -100
+            pin: 5, output, "OUT-", 400, 100, 300, 100
+            pin: 6, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SiTime_PQFD-6L_3.2x2.5mm"
+            description: "SiTime Standard Frequency Ultra-low Jitter Differential Oscillator, 25-325MHz, PQFD-6, 3.2x2.5mm"
+            datasheet: "https://www.sitime.com/datasheet/SiT9365"
+            value: "SiT9365xx-xBx-xxN"
+            refdesPrefix: "Y"
+
+# Temperature compensated crystal oscillator
+def TCXO3():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -300, 900, 500
+            path: "M", -100, 0, "L", -75, 0, "L", -75, -100, "L", -25, -100, "L", -25, 0, "L", 25, 0, "L", 25, -100, "L", 75, -100, "L", 75, 0, "L", 100, 0
+            pin: 1, output, "FREQ", 500, -100, 400, -100
+            pin: 3, power, "URef", -200, -400, -200, -300
+            pin: 10, power, "GND", -200, 300, -200, 200
+            pin: 11, power, "GND", -100, 300, -100, 200
+            pin: 12, power, "GND", 0, 300, 0, 200
+            pin: 15, power, "+5V", 0, -400, 0, -300
+            pin: 18, input, "Vctrl", -600, -100, -500, -100
+            pin: 23, power, "GND", 100, 300, 100, 200
+            label: params.refdes, 325, -450, anchor="middle", vanchor="middle"
+        params:
+            description: "Temperature compensated crystal oscillator"
+            datasheet: "http://www.hcelectronics.cz/PDF/TCXO3_A.pdf"
+            value: "TCXO3"
+            refdesPrefix: "Y"
+
+# Crystal Oscillator Low Profile / High Stability TCXO
+def TG2520SMNNegativexx_xxxxxxMhzNegativexxxxNM():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_SeikoEpson_TG2520SMN-xxx-xxxxxx-4Pin_2.5x2.0mm"
+            description: "Crystal Oscillator Low Profile / High Stability TCXO"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?dl=app_TG2520SMN&lang=en"
+            value: "TG2520SMN-xx.xxxxxxMhz-xxxxNM"
+            refdesPrefix: "Y"
+
+# CMOS SMD Crystal Clock Oscillator, TXC
+def TXCNegative7C():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "EN", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "Vdd", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_TXC_7C-4Pin_5.0x3.2mm"
+            description: "CMOS SMD Crystal Clock Oscillator, TXC"
+            datasheet: "http://www.txccorp.com/download/products/osc/7C_o.pdf"
+            value: "TXC-7C"
+            refdesPrefix: "Y"
+
+# Voltage-Controlled Crystal Clock Oscillator, DIP8-style metal package
+def VCNegative81():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 600, 400
+            path: "M", -275, -75, "L", -250, -75, "L", -250, -125, "L", -225, -125, "L", -225, -75, "L", -200, -75, "L", -200, -125, "L", -175, -125, "L", -175, -75
+            pin: 1, input, "Vcontrol", -500, 0, -400, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, output, "OUT", 300, 0, 200, 0
+            pin: 8, power, "Vcc", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_DIP-8"
+            description: "Voltage-Controlled Crystal Clock Oscillator, DIP8-style metal package"
+            datasheet: "http://www.scsiglobal.com/Hosonic/Documents/SCSI-VC-81&83.pdf"
+            value: "VC-81"
+            refdesPrefix: "Y"
+
+# HCMOS Clock Oscillator
+def XO32():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
+            pin: 1, input, "EN", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "V+", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_EuroQuartz_XO32-4Pin_3.2x2.5mm"
+            description: "HCMOS Clock Oscillator"
+            datasheet: "http://cdn-reichelt.de/documents/datenblatt/B400/XO32.pdf"
+            value: "XO32"
+            refdesPrefix: "Y"
+
+# Low Power Consumption Clock Oscillator
+def XO53():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", 30, 30, "L", 20, 30, "L", 20, -30, "L", 0, -30, "L", 0, 30, "L", -20, 30, "L", -20, -30, "L", -40, -30, "L", -40, 30, "L", -50, 30
+            pin: 1, input, "EN", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "V+", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_EuroQuartz_XO53-4Pin_5.0x3.2mm"
+            description: "Low Power Consumption Clock Oscillator"
+            datasheet: "http://cdn-reichelt.de/documents/datenblatt/B400/XO53.pdf"
+            value: "XO53"
+            refdesPrefix: "Y"
+
+# HCMOS Clock Oscillator
+def XO91():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", 30, 30, "L", 20, 30, "L", 20, -30, "L", 0, -30, "L", 0, 30, "L", -20, 30, "L", -20, -30, "L", -40, -30, "L", -40, 30, "L", -50, 30
+            pin: 1, input, "EN", -300, 0, -200, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 300, 0, 200, 0
+            pin: 4, power, "V+", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_EuroQuartz_XO91-4Pin_7.0x5.0mm"
+            description: "HCMOS Clock Oscillator"
+            datasheet: "http://cdn-reichelt.de/documents/datenblatt/B400/XO91.pdf"
+            value: "XO91"
+            refdesPrefix: "Y"
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUX51():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", -200, -100, "L", -175, -100, "L", -175, -150, "L", -150, -150, "L", -150, -100, "L", -125, -100, "L", -125, -150, "L", -100, -150, "L", -100, -100
+            pin: 1, input, "E/D", -400, 0, -300, 0
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, output, "OUT", 400, 0, 300, 0
+            pin: 5, output, "OUT2", 400, 100, 300, 100
+            pin: 6, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm"
+            description: "Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output"
+            datasheet: "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+            value: "XUX51"
+            refdesPrefix: "Y"
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUX71():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", -200, -100, "L", -175, -100, "L", -175, -150, "L", -150, -150, "L", -150, -100, "L", -125, -100, "L", -125, -150, "L", -100, -150, "L", -100, -100
+            pin: 1, input, "E/D", -400, 0, -300, 0
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, output, "OUT", 400, 0, 300, 0
+            pin: 5, output, "OUT2", 400, 100, 300, 100
+            pin: 6, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_IDT_JU6-6_7.0x5.0mm_P2.54mm"
+            description: "Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output"
+            datasheet: "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+            value: "XUX71"
+            refdesPrefix: "Y"
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUY51():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", -200, -100, "L", -175, -100, "L", -175, -150, "L", -150, -150, "L", -150, -100, "L", -125, -100, "L", -125, -150, "L", -100, -150, "L", -100, -100
+            pin: 2, input, "E/D", -400, 0, -300, 0
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, output, "OUT", 400, 0, 300, 0
+            pin: 5, output, "OUT2", 400, 100, 300, 100
+            pin: 6, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm"
+            description: "Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output"
+            datasheet: "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+            value: "XUY51"
+            refdesPrefix: "Y"
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUY71():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            path: "M", -200, -100, "L", -175, -100, "L", -175, -150, "L", -150, -150, "L", -150, -100, "L", -125, -100, "L", -125, -150, "L", -100, -150, "L", -100, -100
+            pin: 2, input, "E/D", -400, 0, -300, 0
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, output, "OUT", 400, 0, 300, 0
+            pin: 5, output, "OUT2", 400, 100, 300, 100
+            pin: 6, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Oscillator:Oscillator_SMD_IDT_JU6-6_7.0x5.0mm_P2.54mm"
+            description: "Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output"
+            datasheet: "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+            value: "XUY71"
+            refdesPrefix: "Y"
+
+# HCMOS Crystal Clock Oscillator, DIP14-style metal package
+def ACONegativexxxMHz():
+    comp = DGOF5S3()
+    comp.footprint = "Oscillator:Oscillator_DIP-14"
+    comp.datasheet = "http://www.conwin.com/datasheets/cx/cx030.pdf"
+    return comp
+
+# Crystal Clock Oscillator, DIP14-style metal package
+def GTXONegative14T():
+    comp = CXO_DIP14()
+    comp.footprint = "Oscillator:Oscillator_DIP-14"
+    comp.datasheet = "http://www.golledge.com/pdf/products/tcxos/gtxo14.pdf"
+    return comp
+
+# Voltage-Controlled Crystal Clock Oscillator, DIP14-style metal package
+def GTXONegative14V():
+    comp = OCXONegative14()
+    comp.footprint = "Oscillator:Oscillator_DIP-14"
+    comp.datasheet = "http://www.golledge.com/pdf/products/tcxos/gtxo14.pdf"
+    return comp
+
+# 3.3 & 5V Stratum 3 Sinewave TCXO, DIP14-style metal package
+def GTXONegativeS14T():
+    comp = DGOF5S3()
+    comp.footprint = "Oscillator:Oscillator_DIP-14"
+    comp.datasheet = "http://www.golledge.com/pdf/products/tcxos/gtxos14.pdf"
+    return comp
+
+# 3.3 & 5V Stratum 3 Sinewave TCXO, DIP14-style metal package
+def GTXONegativeS14V():
+    comp = OCXONegative14()
+    comp.footprint = "Oscillator:Oscillator_DIP-14"
+    comp.datasheet = "http://www.golledge.com/pdf/products/tcxos/gtxos14.pdf"
+    return comp
+
+# Voltage Controlled Oscillator, 12.5 to 25 MHz, Mini-Circuits BK377
+def JTOSNegative25():
+    comp = JTOSNegative50()
+    comp.footprint = "RF_Mini-Circuits:Mini-Circuits_BK377_LandPatternPL-005"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/JTOS-25+.pdf"
+    return comp
+
+# 2.7-5.5V 100MHz Precision Fixed Frequency Silicon Oscillator, TSOT-23-5
+def LTC6905xS5Negative100():
+    comp = LTC6905xS5Negative80()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-5"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/6905xfa.pdf"
+    return comp
+
+# 2.7-5.5V 133MHz Precision Fixed Frequency Silicon Oscillator, TSOT-23-5
+def LTC6905xS5Negative133():
+    comp = LTC6905xS5Negative80()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-5"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/6905xfa.pdf"
+    return comp
+
+# 2.7-5.5V 96MHz Precision Fixed Frequency Silicon Oscillator, TSOT-23-5
+def LTC6905xS5Negative96():
+    comp = LTC6905xS5Negative80()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-5"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/6905xfa.pdf"
+    return comp
+
+# Silicon Clock Oscillator 1MHz, SC-70-3
+def MAX7375AXR105():
+    comp = MAX7375AXR805()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-323_SC-70"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX7375.pdf"
+    return comp
+
+# Silicon Clock Oscillator 1.84MHz, SC-70-3
+def MAX7375AXR185():
+    comp = MAX7375AXR805()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-323_SC-70"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX7375.pdf"
+    return comp
+
+# Silicon Clock Oscillator 3.58MHz, SC-70-3
+def MAX7375AXR365():
+    comp = MAX7375AXR805()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-323_SC-70"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX7375.pdf"
+    return comp
+
+# Silicon Clock Oscillator 3.69MHz, SC-70-3
+def MAX7375AXR375():
+    comp = MAX7375AXR805()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-323_SC-70"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX7375.pdf"
+    return comp
+
+# Silicon Clock Oscillator 4MHz, SC-70-3
+def MAX7375AXR405():
+    comp = MAX7375AXR805()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-323_SC-70"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX7375.pdf"
+    return comp
+
+# Silicon Clock Oscillator 4.19MHz, SC-70-3
+def MAX7375AXR425():
+    comp = MAX7375AXR805()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-323_SC-70"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX7375.pdf"
+    return comp
+
+# Crystal Oscillator Low Profile / High Stability SPXO
+def SGNegative210SCD():
+    comp = SGNegative210SED()
+    comp.footprint = "Oscillator:Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm"
+    comp.datasheet = "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-210SED"
+    return comp
+
+# Crystal Oscillator Low Profile / High Stability SPXO
+def SGNegative210SDD():
+    comp = SGNegative210SED()
+    comp.footprint = "Oscillator:Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm"
+    comp.datasheet = "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-210SED"
+    return comp
+
+# CMOS Crystal Oscillator SPXO
+def SGNegative211():
+    comp = SGNegative210STF()
+    comp.footprint = "Oscillator:Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm"
+    comp.datasheet = "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-211SEE"
+    return comp
+
+# CMOS Clock Oscillator 80 to 170 MHz
+def SGNegative5032CBN():
+    comp = SGNegative5032CAN()
+    comp.footprint = "Oscillator:Oscillator_SMD_SeikoEpson_SG8002LB-4Pin_5.0x3.2mm"
+    comp.datasheet = "https://support.epson.biz/td/api/doc_check.php?dl=brief_SG5032CBN&lang=en"
+    return comp
+
+# CMOS Clock Oscillator 2.5 to 50 MHz
+def SGNegative5032CCN():
+    comp = SGNegative8002LB()
+    comp.footprint = "Oscillator:Oscillator_SMD_SeikoEpson_SG8002LB-4Pin_5.0x3.2mm"
+    comp.datasheet = "https://support.epson.biz/td/api/doc_check.php?dl=brief_SG5032CCN&lang=en"
+    return comp
+
+# CMOS Crystal Clock Oscillator, DIP14-style plastic package
+def SGNegative51():
+    comp = SGNegative8002DB()
+    comp.footprint = "Oscillator:Oscillator_SeikoEpson_SG-8002DB"
+    comp.datasheet = "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-51P"
+    return comp
+
+# CMOS Crystal Clock Oscillator, DIP8-style plastic package
+def SGNegative531():
+    comp = SGNegative8002DC()
+    comp.footprint = "Oscillator:Oscillator_SeikoEpson_SG-8002DC"
+    comp.datasheet = "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-51P"
+    return comp
+
+# CMOS Clock Oscillator
+def SGNegative615():
+    comp = SGNegative8002JA()
+    comp.footprint = "Oscillator:Oscillator_SMD_SeikoEpson_SG8002JA-4Pin_14.0x8.7mm"
+    comp.datasheet = "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-51P"
+    return comp
+
+# CMOS Clock Oscillator 80 to 170 MHz
+def SGNegative7050CBN():
+    comp = SGNegative7050CAN()
+    comp.footprint = "Oscillator:Oscillator_SMD_SeikoEpson_SG8002CA-4Pin_7.0x5.0mm"
+    comp.datasheet = "https://support.epson.biz/td/api/doc_check.php?dl=brief_SG7050CBN&lang=en"
+    return comp
+
+# CMOS Clock Oscillator 2.5 to 50 MHz
+def SGNegative7050CCN():
+    comp = SGNegative8002CA()
+    comp.footprint = "Oscillator:Oscillator_SMD_SeikoEpson_SG8002CA-4Pin_7.0x5.0mm"
+    comp.datasheet = "https://support.epson.biz/td/api/doc_check.php?dl=brief_SG7050CAN&lang=en"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.5x2.0mm (with output enable pin)
+def SiT8008xxNegative1xNegativexxE():
+    comp = SiT8008xxNegative7xNegativexxE()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_2.5x2.0mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.5x2.0mm (with NC pin)
+def SiT8008xxNegative1xNegativexxN():
+    comp = SiT8008xxNegative7xNegativexxN()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_2.5x2.0mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.5x2.0mm (with standby pin)
+def SiT8008xxNegative1xNegativexxS():
+    comp = SiT8008xxNegative7xNegativexxS()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_2.5x2.0mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 3.2x2.5mm (with output enable pin)
+def SiT8008xxNegative2xNegativexxE():
+    comp = SiT8008xxNegative7xNegativexxE()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_3.2x2.5mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 3.2x2.5mm (with NC pin)
+def SiT8008xxNegative2xNegativexxN():
+    comp = SiT8008xxNegative7xNegativexxN()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_3.2x2.5mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 3.2x2.5mm (with standby pin)
+def SiT8008xxNegative2xNegativexxS():
+    comp = SiT8008xxNegative7xNegativexxS()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_3.2x2.5mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 5.0x3.2mm (with output enable pin)
+def SiT8008xxNegative3xNegativexxE():
+    comp = SiT8008xxNegative7xNegativexxE()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_5.0x3.2mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 5.0x3.2mm (with NC pin)
+def SiT8008xxNegative3xNegativexxN():
+    comp = SiT8008xxNegative7xNegativexxN()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_5.0x3.2mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 5.0x3.2mm (with standby pin)
+def SiT8008xxNegative3xNegativexxS():
+    comp = SiT8008xxNegative7xNegativexxS()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_5.0x3.2mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 7.0x5.0mm (with output enable pin)
+def SiT8008xxNegative8xNegativexxE():
+    comp = SiT8008xxNegative7xNegativexxE()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_7.0x5.0mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 7.0x5.0mm (with NC pin)
+def SiT8008xxNegative8xNegativexxN():
+    comp = SiT8008xxNegative7xNegativexxN()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_7.0x5.0mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 7.0x5.0mm (with standby pin)
+def SiT8008xxNegative8xNegativexxS():
+    comp = SiT8008xxNegative7xNegativexxS()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_7.0x5.0mm"
+    comp.datasheet = "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet"
+    return comp
+
+# SiTime Standard Frequency Ultra-low Jitter Differential Oscillator, 1 MHz and 220MHz, PQFD-6, 3.2x2.5mm (with enable pin)
+def SiT9366xxNegativexBxNegativexxE():
+    comp = SiT9365xxNegativexBxNegativexxE()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiTime_PQFD-6L_3.2x2.5mm"
+    comp.datasheet = "https://www.sitime.com/datasheet/SiT9366"
+    return comp
+
+# SiTime Standard Frequency Ultra-low Jitter Differential Oscillator, 1 MHz and 220MHz, PQFD-6, 3.2x2.5mm
+def SiT9366xxNegativexBxNegativexxN():
+    comp = SiT9365xxNegativexBxNegativexxN()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiTime_PQFD-6L_3.2x2.5mm"
+    comp.datasheet = "https://www.sitime.com/datasheet/SiT9366"
+    return comp
+
+# SiTime Standard Frequency Ultra-low Jitter Differential Oscillator, 220.000001-725MHz, PQFD-6, 3.2x2.5mm (with enable pin)
+def SiT9367xxNegativexBxNegativexxE():
+    comp = SiT9365xxNegativexBxNegativexxE()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiTime_PQFD-6L_3.2x2.5mm"
+    comp.datasheet = "https://www.sitime.com/datasheet/SiT9367"
+    return comp
+
+# SiTime Standard Frequency Ultra-low Jitter Differential Oscillator, 220.000001-725MHz, PQFD-6, 3.2x2.5mm
+def SiT9367xxNegativexBxNegativexxN():
+    comp = SiT9365xxNegativexBxNegativexxN()
+    comp.footprint = "Oscillator:Oscillator_SMD_SiTime_PQFD-6L_3.2x2.5mm"
+    comp.datasheet = "https://www.sitime.com/datasheet/SiT9367"
+    return comp
+
+# Temperature Compensated Crystal Clock Oscillator, DIP14-style metal package
+def TCXONegative14():
+    comp = DGOF5S3()
+    comp.footprint = "Oscillator:Oscillator_DIP-14"
+    comp.datasheet = "http://www.golledge.com/pdf/products/tcxos/gtxos14.pdf"
+    return comp
+
+# Crystal Clock Oscillator, DIP8-style metal package
+def TFT660():
+    comp = CXO_DIP8()
+    comp.footprint = "Oscillator:Oscillator_DIP-8"
+    comp.datasheet = "http://cdn-reichelt.de/documents/datenblatt/B400/OSZI.pdf"
+    return comp
+
+# Crystal Clock Oscillator, DIP14-style metal package
+def TFT680():
+    comp = CXO_DIP14()
+    comp.footprint = "Oscillator:Oscillator_DIP-14"
+    comp.datasheet = "http://cdn-reichelt.de/documents/datenblatt/B400/OSZI.pdf"
+    return comp
+
+# Voltage-Controlled Crystal Clock Oscillator, DIP8-style metal package
+def VCNegative83():
+    comp = VCNegative81()
+    comp.footprint = "Oscillator:Oscillator_DIP-8"
+    comp.datasheet = "http://www.scsiglobal.com/Hosonic/Documents/SCSI-VC-81&83.pdf"
+    return comp
+
+# Voltage-Controlled Crystal Clock Oscillator, DIP14-style metal package
+def VTCXONegative14():
+    comp = OCXONegative14()
+    comp.footprint = "Oscillator:Oscillator_DIP-14"
+    comp.datasheet = "http://www.golledge.com/pdf/products/tcxos/gtxos14.pdf"
+    return comp
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUX52():
+    comp = XUX51()
+    comp.footprint = "Oscillator:Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm"
+    comp.datasheet = "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+    return comp
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUX53():
+    comp = XUX51()
+    comp.footprint = "Oscillator:Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm"
+    comp.datasheet = "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+    return comp
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUX72():
+    comp = XUX71()
+    comp.footprint = "Oscillator:Oscillator_SMD_IDT_JU6-6_7.0x5.0mm_P2.54mm"
+    comp.datasheet = "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+    return comp
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUX73():
+    comp = XUX71()
+    comp.footprint = "Oscillator:Oscillator_SMD_IDT_JU6-6_7.0x5.0mm_P2.54mm"
+    comp.datasheet = "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+    return comp
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUY52():
+    comp = XUY51()
+    comp.footprint = "Oscillator:Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm"
+    comp.datasheet = "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+    return comp
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUY53():
+    comp = XUY51()
+    comp.footprint = "Oscillator:Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm"
+    comp.datasheet = "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+    return comp
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUY72():
+    comp = XUY71()
+    comp.footprint = "Oscillator:Oscillator_SMD_IDT_JU6-6_7.0x5.0mm_P2.54mm"
+    comp.datasheet = "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+    return comp
+
+# Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output
+def XUY73():
+    comp = XUY71()
+    comp.footprint = "Oscillator:Oscillator_SMD_IDT_JU6-6_7.0x5.0mm_P2.54mm"
+    comp.datasheet = "https://www.renesas.com/us/en/document/dst/xu-family-low-phase-noise-quartz-based-pll-oscillators-datasheet"
+    return comp

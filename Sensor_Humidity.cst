@@ -1,0 +1,210 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Relative Humidity and Temperature Sensor with I2C Interface
+def ENS210():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 1, power, "VDD", 100, -300, 100, -200
+            pin: 2, input, "SCL", -300, -100, -200, -100
+            pin: 3, io, "SDA", -300, 100, -200, 100
+            pin: 4, power, "GND", 100, 300, 100, 200
+            label: params.refdes, -300, -400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:AMS_QFN-4-1EP_2x2mm_P0.95mm_EP0.7x1.6mm"
+            description: "Relative Humidity and Temperature Sensor with I2C Interface"
+            datasheet: "http://ams.com/eng/Products/Environmental-Sensors/Relative-Humidity-and-Temperature-Sensors/ENS210"
+            value: "ENS210"
+            refdesPrefix: "U"
+
+# Relative Humidity and Temperature Sensor, I2C Interface, 1.62..5.5V supply, DFN-6
+def GXHTC3():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 800, 400
+            pin: 1, power, "VDD", 0, -300, 0, -200
+            pin: 3, io, "SCL", -500, -100, -400, -100
+            pin: 4, io, "SDA", -500, 100, -400, 100
+            pin: 6, power, "GND", -100, 300, -100, 200
+            pin: 7, "EPAD", 100, 300, 100, 200
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-6-1EP_2x2mm_P0.5mm_EP0.7x1.6mm"
+            description: "Relative Humidity and Temperature Sensor, I2C Interface, 1.62..5.5V supply, DFN-6"
+            datasheet: "http://www.junmintech.com/UploadFiles/Product/20211129145204_37021.pdf"
+            value: "GXHTC3"
+            refdesPrefix: "U"
+
+# Low Power,High Accuracy Digital Humidity Sensor with Temperature Sensor
+def HDC1080():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 500, 400
+            pin: 1, io, "SDA", 300, 0, 200, 0
+            pin: 2, power, "GND", -100, 300, -100, 200
+            pin: 5, power, "VCC", -100, -300, -100, -200
+            pin: 6, input, "SCL", 300, -100, 200, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:Texas_PWSON-N6"
+            description: "Low Power,High Accuracy Digital Humidity Sensor with Temperature Sensor"
+            datasheet: "http://www.ti.com/lit/ds/symlink/hdc1080.pdf"
+            value: "HDC1080"
+            refdesPrefix: "U"
+
+# Low Power Humidity and Temperature Sensor
+def HDC2080():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 500, 600
+            pin: 1, io, "SDA", 300, 0, 200, 0
+            pin: 2, power, "GND", -100, 400, -100, 300
+            pin: 3, input, "ADDR", -400, 0, -300, 0
+            pin: 4, output, "DRDY", 300, 100, 200, 100
+            pin: 5, power, "VDD", -100, -400, -100, -300
+            pin: 6, input, "SCL", 300, -100, 200, -100
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Humidity:Texas_S-PWSON-N6-HDC2080"
+            description: "Low Power Humidity and Temperature Sensor"
+            datasheet: "http://www.ti.com/lit/ds/symlink/hdc2080.pdf"
+            value: "HDC2080"
+            refdesPrefix: "U"
+
+# I²C humidity and temperature sensor, ±2%RH, ±0.2°C, DFN-8
+def SHT31NegativeDIS():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, io, "SDA", 400, -100, 300, -100
+            pin: 2, input, "ADDR", -400, -100, -300, -100
+            pin: 3, output, "ALERT", 400, 100, 300, 100
+            pin: 4, input, "SCL", 400, 0, 300, 0
+            pin: 5, power, "VDD", 0, -300, 0, -200
+            pin: 6, input, "~{RESET}", -400, 0, -300, 0
+            pin: 7, "R", -400, 100, -300, 100
+            pin: 8, power, "VSS", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Humidity:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm"
+            description: "I²C humidity and temperature sensor, ±2%RH, ±0.2°C, DFN-8"
+            datasheet: "https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/2_Humidity_Sensors/Datasheets/Sensirion_Humidity_Sensors_SHT3x_Datasheet_digital.pdf"
+            value: "SHT31-DIS"
+            refdesPrefix: "U"
+
+# Digital Humidity and Temperature Sensor, ±1%RH, ±0.1°C, I2C, 1.08-3.6V, 16bit, DFN-4
+def SHT4x():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 1, io, "SDA", -300, 100, -200, 100
+            pin: 2, input, "SCL", -300, -100, -200, -100
+            pin: 3, power, "VDD", 100, -300, 100, -200
+            pin: 4, power, "VSS", 100, 300, 100, 200
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad"
+            description: "Digital Humidity and Temperature Sensor, ±1%RH, ±0.1°C, I2C, 1.08-3.6V, 16bit, DFN-4"
+            datasheet: "https://sensirion.com/media/documents/33FD6951/624C4357/Datasheet_SHT4x.pdf"
+            value: "SHT4x"
+            refdesPrefix: "U"
+
+# Humidity and Temperature Sensor, ±3%RH, ±0.3°C, I2C, 1.62-1.98V, DFN-4
+def SHTC1():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 1, power, "VDD", 100, -300, 100, -200
+            pin: 2, input, "SCL", -300, -100, -200, -100
+            pin: 3, io, "SDA", -300, 100, -200, 100
+            pin: 4, power, "VSS", 100, 300, 100, 200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Humidity:Sensirion_DFN-4-1EP_2x2mm_P1mm_EP0.7x1.6mm"
+            description: "Humidity and Temperature Sensor, ±3%RH, ±0.3°C, I2C, 1.62-1.98V, DFN-4"
+            datasheet: "https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Humidity/Sensirion_Humidity_Sensors_SHTC1_Datasheet.pdf"
+            value: "SHTC1"
+            refdesPrefix: "U"
+
+# I2C Humidity and Temperature Sensor, DFN-6
+def Si7020NegativeA20():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 800, 400
+            pin: 1, io, "SDA", -500, -100, -400, -100
+            pin: 2, power, "GND", -100, 300, -100, 200
+            pin: 5, power, "VDD", 0, -300, 0, -200
+            pin: 6, input, "SCL", -500, 100, -400, 100
+            pin: 7, "PAD", 100, 300, 100, 200
+            label: params.refdes, -200, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-6-1EP_3x3mm_P1mm_EP1.5x2.4mm"
+            description: "I2C Humidity and Temperature Sensor, DFN-6"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/Si7020-A20.pdf"
+            value: "Si7020-A20"
+            refdesPrefix: "U"
+
+# I²C humidity and temperature sensor, ±2%RH, ±0.2°C, DFN-8
+def SHT30NegativeDIS():
+    comp = SHT31NegativeDIS()
+    comp.footprint = "Sensor_Humidity:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm"
+    comp.datasheet = "https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/2_Humidity_Sensors/Datasheets/Sensirion_Humidity_Sensors_SHT3x_Datasheet_digital.pdf"
+    return comp
+
+# I²C humidity and temperature sensor, ±3%RH, ±0.3°C, AEQ-100, DFN-8
+def SHT30ANegativeDIS():
+    comp = SHT31NegativeDIS()
+    comp.footprint = "Sensor_Humidity:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm"
+    comp.datasheet = "https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/2_Humidity_Sensors/Datasheets/Sensirion_Humidity_Sensors_SHT3xA_Datasheet.pdf"
+    return comp
+
+# I²C humidity and temperature sensor, ±2%RH, ±0.3°C, AEQ-100, DFN-8
+def SHT31ANegativeDIS():
+    comp = SHT31NegativeDIS()
+    comp.footprint = "Sensor_Humidity:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm"
+    comp.datasheet = "https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/2_Humidity_Sensors/Datasheets/Sensirion_Humidity_Sensors_SHT3xA_Datasheet.pdf"
+    return comp
+
+# I²C humidity and temperature sensor, ±1.5%RH, ±0.1°C, DFN-8
+def SHT35NegativeDIS():
+    comp = SHT31NegativeDIS()
+    comp.footprint = "Sensor_Humidity:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm"
+    comp.datasheet = "https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/2_Humidity_Sensors/Datasheets/Sensirion_Humidity_Sensors_SHT3x_Datasheet_digital.pdf"
+    return comp
+
+# I²C humidity and temperature sensor, ±1.5%RH, ±0.2°C, AEQ-100, DFN-8
+def SHT35ANegativeDIS():
+    comp = SHT31NegativeDIS()
+    comp.footprint = "Sensor_Humidity:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm"
+    comp.datasheet = "https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/2_Humidity_Sensors/Datasheets/Sensirion_Humidity_Sensors_SHT3xA_Datasheet.pdf"
+    return comp
+
+# Humidity and Temperature Sensor, ±2%RH, ±0.2°C, I2C, 1.62-3.6V, DFN-4
+def SHTC3():
+    comp = SHTC1()
+    comp.footprint = "Sensor_Humidity:Sensirion_DFN-4-1EP_2x2mm_P1mm_EP0.7x1.6mm"
+    comp.datasheet = "https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/0_Datasheets/Humidity/Sensirion_Humidity_Sensors_SHTC3_Datasheet.pdf"
+    return comp
+
+# I2C Humidity and Temperature Sensor, DFN-6
+def Si7021NegativeA20():
+    comp = Si7020NegativeA20()
+    comp.footprint = "Package_DFN_QFN:DFN-6-1EP_3x3mm_P1mm_EP1.5x2.4mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si7021-A20.pdf"
+    return comp

@@ -1,0 +1,154 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# MicroConverter, Dual-Channel 16-bit ADCs with Embedded Flash MCU, 12-bit DAC, 256 Bytes User RAM, 8KB Flash/EE Program Memory, 640 Bytes Flash/EE Data Memory, PQFP-52 (MQFP-52, case S-52-2)
+def ADUC816BSZ():
+    return create component:
+        pins: 48
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -750, -1650, 1500, 3300
+            pin: 1, io, "P1.0/T2", -900, -1300, -750, -1300
+            pin: 2, io, "P1.1/T2EX", -900, -1200, -750, -1200
+            pin: 3, io, "P1.2/DAC/IEXC1", -900, -1100, -750, -1100
+            pin: 4, io, "P1.3/AIN5/IEXC2", -900, -1000, -750, -1000
+            pin: 5, power, "AV_{DD}", -100, -1800, -100, -1650
+            pin: 6, power, "AGND", -100, 1800, -100, 1650
+            pin: 7, "REFIN(-)", -900, -200, -750, -200
+            pin: 8, "REFIN(+)", -900, -400, -750, -400
+            pin: 9, input, "P1.4/AIN1", -900, -900, -750, -900
+            pin: 10, input, "P1.5/AIN2", -900, -800, -750, -800
+            pin: 11, input, "P1.6/AIN3", -900, -700, -750, -700
+            pin: 12, io, "P1.7/AIN4/DAC", -900, -600, -750, -600
+            pin: 13, input, "~{SS}", -900, 600, -750, 600
+            pin: 14, input, "MISO", -900, 500, -750, 500
+            pin: 15, input, "RESET", -900, -1500, -750, -1500
+            pin: 16, io, "RXD/P3.0", 900, 300, 750, 300
+            pin: 17, io, "TXD/P3.1", 900, 400, 750, 400
+            pin: 18, io, "~{INT0}/P3.2", 900, 500, 750, 500
+            pin: 19, io, "~{INT1}/P3.3", 900, 600, 750, 600
+            pin: 20, power, "DV_{DD}", 100, -1800, 100, -1650
+            pin: 21, power, "DGND", 100, 1800, 100, 1650
+            pin: 22, io, "T0/P3.4", 900, 700, 750, 700
+            pin: 23, io, "T1/P3.5", 900, 800, 750, 800
+            pin: 24, io, "~{WR}/P3.6", 900, 1000, 750, 1000
+            pin: 25, io, "~{RD}/P3.7", 900, 1100, 750, 1100
+            pin: 26, io, "SCLOCK", -900, 300, -750, 300
+            pin: 27, io, "SDATA/MOSI", -900, 400, -750, 400
+            pin: 28, io, "A8/P2.0", 900, -600, 750, -600
+            pin: 29, io, "A9/P2.1", 900, -500, 750, -500
+            pin: 30, io, "A10/P2.2", 900, -400, 750, -400
+            pin: 31, io, "A11/P2.3", 900, -300, 750, -300
+            pin: 32, input, "XTAL1", -900, 1300, -750, 1300
+            pin: 33, output, "XTAL2", -900, 1500, -750, 1500
+            pin: 36, io, "A12/P2.4", 900, -200, 750, -200
+            pin: 37, io, "A13/P2.5", 900, -100, 750, -100
+            pin: 38, io, "A14/P2.6", 900, 0, 750, 0
+            pin: 39, io, "A15/P2.7", 900, 100, 750, 100
+            pin: 40, io, "~{EA}", 900, 1500, 750, 1500
+            pin: 41, output, "~{PSEN}", 900, 1300, 750, 1300
+            pin: 42, output, "ALE", 900, 1200, 750, 1200
+            pin: 43, io, "AD0/P0.0", 900, -1500, 750, -1500
+            pin: 44, io, "AD1/P0.1", 900, -1400, 750, -1400
+            pin: 45, io, "AD2/P0.2", 900, -1300, 750, -1300
+            pin: 46, io, "AD3/P0.3", 900, -1200, 750, -1200
+            pin: 49, io, "AD4/P0.4", 900, -1100, 750, -1100
+            pin: 50, io, "AD5/P0.5", 900, -1000, 750, -1000
+            pin: 51, io, "AD6/P0.6", 900, -900, 750, -900
+            pin: 52, io, "AD7/P0.7", 900, -800, 750, -800
+            label: params.refdes, -740, -1820, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:MO112AC1_PQFP-52_10x10mm_P0.65mm"
+            description: "MicroConverter, Dual-Channel 16-bit ADCs with Embedded Flash MCU, 12-bit DAC, 256 Bytes User RAM, 8KB Flash/EE Program Memory, 640 Bytes Flash/EE Data Memory, PQFP-52 (MQFP-52, case S-52-2)"
+            datasheet: "https://www.analog.com/static/imported-files/data_sheets/ADUC816.pdf"
+            value: "ADUC816BSZ"
+            refdesPrefix: "U"
+
+# Cortex-M4 Microcontroller, TQFN-20
+def MAX32660GTP():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -650, -850, 1300, 1700
+            pin: 1, io, "P0.1", 800, -600, 650, -600
+            pin: 2, io, "P0.0", 800, -700, 650, -700
+            pin: 3, io, "P0.13", 800, 600, 650, 600
+            pin: 4, io, "P0.12", 800, 500, 650, 500
+            pin: 5, input, "~{RSTN}", -800, -700, -650, -700
+            pin: 6, power, "V_{SS}", 0, 1000, 0, 850
+            pin: 7, output, "32KOUT", -800, 700, -650, 700
+            pin: 8, input, "32KIN", -800, 500, -650, 500
+            pin: 9, power, "VDD", 0, -1000, 0, -850
+            pin: 10, "VCORE", 100, -1000, 100, -850
+            pin: 11, io, "P0.9", 800, 200, 650, 200
+            pin: 12, io, "P0.8", 800, 100, 650, 100
+            pin: 13, io, "P0.11", 800, 400, 650, 400
+            pin: 14, io, "P0.10", 800, 300, 650, 300
+            pin: 15, io, "P0.7", 800, 0, 650, 0
+            pin: 16, io, "P0.6", 800, -100, 650, -100
+            pin: 17, io, "P0.5", 800, -200, 650, -200
+            pin: 18, io, "P0.4", 800, -300, 650, -300
+            pin: 19, io, "P0.3", 800, -400, 650, -400
+            pin: 20, io, "P0.2", 800, -500, 650, -500
+            label: params.refdes, -650, -1000, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:TQFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
+            description: "Cortex-M4 Microcontroller, TQFN-20"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/max32660.pdf"
+            value: "MAX32660GTP"
+            refdesPrefix: "U"
+
+# Cortex-M4 Microcontroller, TQFN-40
+def MAX32670GTL():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -750, -1650, 1500, 3300
+            pin: 1, io, "P0.20", 900, 500, 750, 500
+            pin: 2, io, "P0.21", 900, 600, 750, 600
+            pin: 3, io, "P0.22", 900, 700, 750, 700
+            pin: 4, io, "P0.0", 900, -1500, 750, -1500
+            pin: 5, io, "P0.1", 900, -1400, 750, -1400
+            pin: 6, io, "P0.2", 900, -1300, 750, -1300
+            pin: 7, io, "P0.3", 900, -1200, 750, -1200
+            pin: 8, io, "P0.4", 900, -1100, 750, -1100
+            pin: 9, io, "P0.5", 900, -1000, 750, -1000
+            pin: 10, io, "P0.6", 900, -900, 750, -900
+            pin: 11, io, "P0.7", 900, -800, 750, -800
+            pin: 12, io, "P0.23", 900, 800, 750, 800
+            pin: 13, io, "P0.24", 900, 900, 750, 900
+            pin: 14, io, "P0.25", 900, 1000, 750, 1000
+            pin: 15, io, "P0.26", 900, 1100, 750, 1100
+            pin: 16, io, "P0.27", 900, 1200, 750, 1200
+            pin: 17, io, "P0.28", 900, 1300, 750, 1300
+            pin: 18, io, "P0.29", 900, 1400, 750, 1400
+            pin: 19, io, "P0.30", 900, 1500, 750, 1500
+            pin: 20, io, "P0.8", 900, -700, 750, -700
+            pin: 21, io, "P0.9", 900, -600, 750, -600
+            pin: 22, io, "P0.10", 900, -500, 750, -500
+            pin: 23, io, "P0.11", 900, -400, 750, -400
+            pin: 24, io, "P0.12", 900, -300, 750, -300
+            pin: 25, io, "P0.13", 900, -200, 750, -200
+            pin: 26, io, "P0.14", 900, -100, 750, -100
+            pin: 27, io, "P0.15", 900, 0, 750, 0
+            pin: 28, io, "P0.16", 900, 100, 750, 100
+            pin: 29, io, "P0.17", 900, 200, 750, 200
+            pin: 30, io, "P0.18", 900, 300, 750, 300
+            pin: 31, io, "P0.19", 900, 400, 750, 400
+            pin: 32, "VREG1", 200, -1800, 200, -1650
+            pin: 33, input, "HFXIN", -900, -400, -750, -400
+            pin: 34, output, "HFXOUT", -900, -200, -750, -200
+            pin: 35, input, "~{RSTN}", -900, -1500, -750, -1500
+            pin: 36, power, "V_{SS}", 0, 1800, 0, 1650
+            pin: 37, power, "VDD", 0, -1800, 0, -1650
+            pin: 38, output, "32KOUT", -900, -800, -750, -800
+            pin: 39, input, "32KIN", -900, -1000, -750, -1000
+            pin: 40, "VCORE", 100, -1800, 100, -1650
+            label: params.refdes, -750, -1800, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:TQFN-40-1EP_5x5mm_P0.4mm_EP3.5x3.5mm"
+            description: "Cortex-M4 Microcontroller, TQFN-40"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/max32670-max32671.pdf"
+            value: "MAX32670GTL"
+            refdesPrefix: "U"

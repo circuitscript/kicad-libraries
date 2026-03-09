@@ -1,0 +1,269 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# ZigBee  transceiver, 2.4GHz, AES, SPI, 1.8 to 3.6V, QFN-32
+def AT86RF233NegativeZ():
+    return create component:
+        pins: 23
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -800, 1000, 1600
+            pin: 1, output, "DIG3", 600, -300, 500, -300
+            pin: 2, output, "DIG4", 600, -200, 500, -200
+            pin: 3, power, "AVSS", -100, 900, -100, 800
+            pin: 4, "RFP", 600, 200, 500, 200
+            pin: 5, "RFN", 600, 600, 500, 600
+            pin: 7, power, "DVSS", 0, 900, 0, 800
+            pin: 8, input, "~{RST}", -600, -700, -500, -700
+            pin: 9, output, "DIG1", 600, -500, 500, -500
+            pin: 10, output, "DIG2", 600, -400, 500, -400
+            pin: 11, input, "SLP_TR", -600, 200, -500, 200
+            pin: 13, power, "DVDD", 200, -900, 200, -800
+            pin: 15, power, "DEVDD", 0, -900, 0, -800
+            pin: 17, output, "CLKM", -600, 300, -500, 300
+            pin: 19, input, "SCLK", -600, -300, -500, -300
+            pin: 20, output, "MISO", -600, -100, -500, -100
+            pin: 22, input, "MOSI", -600, -200, -500, -200
+            pin: 23, input, "~{SEL}", -600, 0, -500, 0
+            pin: 24, output, "IRQ", -600, -500, -500, -500
+            pin: 25, "XTAL2", -600, 700, -500, 700
+            pin: 26, "XTAL1", -600, 500, -500, 500
+            pin: 28, power, "EVDD", -100, -900, -100, -800
+            pin: 29, power, "AVDD", 100, -900, 100, -800
+            pin: 33, power, "EPAD", 100, 900, 100, 800
+            label: params.refdes, -500, -900, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm"
+            description: "ZigBee  transceiver, 2.4GHz, AES, SPI, 1.8 to 3.6V, QFN-32"
+            datasheet: "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8351-MCU_Wireless-AT86RF233_Datasheet.pdf"
+            value: "AT86RF233-Z"
+            refdesPrefix: "U"
+
+# 2.4 GHz ZigBee/IEEE 802.15.4 RF transceiver
+def CC2520():
+    return create component:
+        pins: 26
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -900, 1400, 1800
+            pin: 1, output, "SO", -800, -200, -700, -200
+            pin: 2, input, "SI", -800, -300, -700, -300
+            pin: 3, input, "~{CS}", -800, -500, -700, -500
+            pin: 4, io, "GPIO5", -800, 500, -700, 500
+            pin: 5, io, "GPIO4", -800, 400, -700, 400
+            pin: 6, io, "GPIO3", -800, 300, -700, 300
+            pin: 7, io, "GPIO2", -800, 200, -700, 200
+            pin: 8, power, "DVDD", -200, -1000, -200, -900
+            pin: 9, io, "GPIO1", -800, 100, -700, 100
+            pin: 10, io, "GPIO0", -800, 0, -700, 0
+            pin: 11, power, "AVDD5", 400, -1000, 400, -900
+            pin: 12, "XOSC_Q2", -800, 800, -700, 800
+            pin: 13, "XOSC_Q1", -800, 700, -700, 700
+            pin: 14, power, "AVDD3", 200, -1000, 200, -900
+            pin: 16, power, "AVDD2", 100, -1000, 100, -900
+            pin: 17, "RF_P", 800, 0, 700, 0
+            pin: 19, "RF_N", 800, 100, 700, 100
+            pin: 20, power, "AVDD1", 0, -1000, 0, -900
+            pin: 22, power, "AVDD4", 300, -1000, 300, -900
+            pin: 23, "RBIAS", 800, 800, 700, 800
+            pin: 24, power, "AVDD_GUARD", 500, -1000, 500, -900
+            pin: 25, input, "~{RESET}", -800, -800, -700, -800
+            pin: 26, input, "VREG_EN", -800, -700, -700, -700
+            pin: 27, "DCOUPL", 800, 600, 700, 600
+            pin: 28, input, "SCLK", -800, -400, -700, -400
+            pin: 29, power, "AGND", 0, 1000, 0, 900
+            label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm"
+            description: "2.4 GHz ZigBee/IEEE 802.15.4 RF transceiver"
+            datasheet: "http://www.ti.com/lit/gpn/cc2520"
+            value: "CC2520"
+            refdesPrefix: "U"
+
+# 2.4 GHz, Low Power Transceiver for 802.15.4 (Zigbee controller)
+def MC13192():
+    return create component:
+        pins: 33
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1000, 1500, 2100
+            pin: 1, input, "RFIN-", 1000, -800, 700, -800
+            pin: 2, input, "RFIN+", 1000, -500, 700, -500
+            pin: 3, input, "TINJ_P", 1000, -100, 700, -100
+            pin: 4, input, "TINJ_M", 1000, 0, 700, 0
+            pin: 5, output, "PAO_P", 1000, 200, 700, 200
+            pin: 6, output, "PAO_M", 1000, 400, 700, 400
+            pin: 7, input, "SM", 1000, 600, 700, 600
+            pin: 8, io, "GPIO4", -1100, -500, -800, -500
+            pin: 9, io, "GPIO3", -1100, -600, -800, -600
+            pin: 10, io, "GPIO2", -1100, -700, -800, -700
+            pin: 11, io, "GPIO1", -1100, -800, -800, -800
+            pin: 12, input, "RSTBi", -1100, 800, -800, 800
+            pin: 13, input, "RXTXENi", -1100, 700, -800, 700
+            pin: 14, input, "ATTNBi", -1100, 600, -800, 600
+            pin: 15, output, "CLKOo", -1100, 1000, -800, 1000
+            pin: 16, input, "SPICLKi", -1100, 300, -800, 300
+            pin: 17, input, "MOSIi", -1100, 200, -800, 200
+            pin: 18, io, "MISOo", -1100, 100, -800, 100
+            pin: 19, input, "CEBi", -1100, 0, -800, 0
+            pin: 20, output, "IRQBo", -1100, 400, -800, 400
+            pin: 21, power, "VDDD", -400, -1300, -400, -1000
+            pin: 22, power, "VDDIN", 300, -1300, 300, -1000
+            pin: 23, io, "GPIO5", -1100, -400, -800, -400
+            pin: 24, io, "GPIO6", -1100, -300, -800, -300
+            pin: 25, io, "GPIO7", -1100, -200, -800, -200
+            pin: 26, input, "XTALin", 1000, 800, 700, 800
+            pin: 27, output, "XTALout", 1000, 1000, 700, 1000
+            pin: 28, power, "VDDLO2", -300, -1300, -300, -1000
+            pin: 29, power, "VDDLO1", -200, -1300, -200, -1000
+            pin: 30, power, "VDDVCO", -500, -1300, -500, -1000
+            pin: 31, input, "VBATT", 400, -1300, 400, -1000
+            pin: 32, power, "VDDA", 0, -1300, 0, -1000
+            pin: 33, power, "GND", 0, 1400, 0, 1100
+            label: params.refdes, -750, -1050, anchor="middle", vanchor="middle"
+        params:
+            description: "2.4 GHz, Low Power Transceiver for 802.15.4 (Zigbee controller)"
+            datasheet: "https://www.nxp.com/products/no-longer-manufactured/2.4-ghz-low-power-transceiver-for-802.15.4:MC13192"
+            value: "MC13192"
+            refdesPrefix: "U"
+
+# NXP JN5164/JN5169 breakout module, DIP
+def TWENegativeLNegativeDPNegativeW():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -800, 1200, 1600
+            pin: 1, power, "GND", 0, 900, 0, 800
+            pin: 2, io, "DIO14/SCL", 700, 400, 600, 400
+            pin: 3, io, "DIO7/RX", 700, 200, 600, 200
+            pin: 4, io, "DIO5/PWM1", 700, -300, 600, -300
+            pin: 5, io, "DIO18/DO1", 700, -700, 600, -700
+            pin: 6, output, "DO0/PWM2", 700, -200, 600, -200
+            pin: 7, io, "DO1/PWM3", 700, -100, 600, -100
+            pin: 8, io, "DIO19/DO2", 700, -600, 600, -600
+            pin: 9, io, "DIO4/DO3", 700, -500, 600, -500
+            pin: 10, io, "DIO6/TX", 700, 300, 600, 300
+            pin: 11, io, "DIO8/PWM4", 700, 0, 600, 0
+            pin: 12, io, "DIO9/DO4", 700, -400, 600, -400
+            pin: 13, io, "DIO10/M1", -700, -700, -600, -700
+            pin: 15, io, "DIO12/DI1", -700, 0, -600, 0
+            pin: 16, io, "DIO13/DI2", -700, 100, -600, 100
+            pin: 17, io, "DIO11/DI3", -700, 200, -600, 200
+            pin: 18, io, "DIO16/DI4", -700, 300, -600, 300
+            pin: 19, io, "DIO15/SDA", 700, 500, 600, 500
+            pin: 20, io, "DIO17/BPS", -700, -200, -600, -200
+            pin: 21, input, "~{RESET}", -700, -300, -600, -300
+            pin: 22, input, "ADC1/AI1", -700, 400, -600, 400
+            pin: 23, io, "DIO0/AI2", -700, 500, -600, 500
+            pin: 24, input, "ADC2/AI3", -700, 600, -600, 600
+            pin: 25, io, "DIO1/AI4", -700, 700, -600, 700
+            pin: 26, io, "DIO2/M2", -700, -600, -600, -600
+            pin: 27, io, "DIO3/M3", -700, -500, -600, -500
+            pin: 28, power, "VCC", 0, -900, 0, -800
+            label: params.refdes, -450, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W15.24mm"
+            description: "NXP JN5164/JN5169 breakout module, DIP"
+            datasheet: "https://www.mono-wireless.com/jp/products/TWE-Lite-DIP/MW-PDS-TWELITEDIP-JP.pdf"
+            value: "TWE-L-DP-W"
+            refdesPrefix: "U"
+
+# NXP JN5164/JN5169 breakout module, SMD
+def TWENegativeLNegativeWX():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -800, 1200, 1600
+            pin: 1, output, "DO0/PWM2", 700, -200, 600, -200
+            pin: 2, io, "DO1/PWM3", 700, -100, 600, -100
+            pin: 3, io, "DIO18/DO1", 700, -700, 600, -700
+            pin: 4, io, "DIO19/DO2", 700, -600, 600, -600
+            pin: 5, power, "VCC", 0, -900, 0, -800
+            pin: 6, io, "DIO4/DO3", 700, -500, 600, -500
+            pin: 7, io, "DIO5/PWM1", 700, -300, 600, -300
+            pin: 8, io, "DIO6/TX", 700, 300, 600, 300
+            pin: 9, io, "DIO7/RX", 700, 200, 600, 200
+            pin: 10, io, "DIO8/PWM4", 700, 0, 600, 0
+            pin: 11, io, "DIO9/DO4", 700, -400, 600, -400
+            pin: 12, io, "DIO10/M1", -700, -700, -600, -700
+            pin: 13, io, "DIO12/DI1", -700, 0, -600, 0
+            pin: 14, io, "DIO14/SCL", 700, 400, 600, 400
+            pin: 15, io, "DIO13/DI2", -700, 100, -600, 100
+            pin: 16, io, "DIO11/DI3", -700, 200, -600, 200
+            pin: 17, io, "DIO15/SDA", 700, 500, 600, 500
+            pin: 18, io, "DIO16/DI4", -700, 300, -600, 300
+            pin: 19, io, "DIO17/BPS", -700, -200, -600, -200
+            pin: 20, power, "GND", 0, 900, 0, 800
+            pin: 21, input, "~{RESET}", -700, -300, -600, -300
+            pin: 22, input, "ADC2/AI3", -700, 600, -600, 600
+            pin: 23, input, "ADC1/AI1", -700, 400, -600, 400
+            pin: 24, io, "DIO0/AI2", -700, 500, -600, 500
+            pin: 25, io, "DIO1/AI4", -700, 700, -600, 700
+            pin: 26, io, "DIO2/M2", -700, -600, -600, -600
+            pin: 27, io, "DIO3/M3", -700, -500, -600, -500
+            label: params.refdes, -450, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:MonoWireless_TWE-L-WX"
+            description: "NXP JN5164/JN5169 breakout module, SMD"
+            datasheet: "https://www.mono-wireless.com/jp/products/TWE-LITE/MW-PDS-TWELITE-JP.pdf"
+            value: "TWE-L-WX"
+            refdesPrefix: "U"
+
+# Digi Xbee SMT RF module
+def XBee_SMT():
+    return create component:
+        pins: 29
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1000, -900, 2000, 1900
+            pin: 1, power, "GND", -200, 1100, -200, 1000
+            pin: 2, power, "VCC", 0, -1000, 0, -900
+            pin: 3, io, "DIO13/UART_TX", -1100, -800, -1000, -800
+            pin: 4, io, "DIO14/UART_RX/~{CONFIG}", -1100, -700, -1000, -700
+            pin: 5, io, "DIO12", 1100, -800, 1000, -800
+            pin: 6, io, "RESET/OD_OUT", -1100, 200, -1000, 200
+            pin: 7, io, "DIO10/RSSI/PWM0", 1100, -700, 1000, -700
+            pin: 8, io, "DIO11/PWM1", 1100, -600, 1000, -600
+            pin: 10, io, "DIO8/SLEEP_REQUEST", -1100, 300, -1000, 300
+            pin: 11, power, "GND", -100, 1100, -100, 1000
+            pin: 12, output, "DIO19/SPI_~{ATTN}", -1100, 500, -1000, 500
+            pin: 13, power, "GND", 0, 1100, 0, 1000
+            pin: 14, input, "DIO18/SPI_CLK", -1100, 600, -1000, 600
+            pin: 15, input, "DIO17/SPI_~{SSEL}", -1100, 700, -1000, 700
+            pin: 16, input, "DIO16/SPI_MOSI", -1100, 800, -1000, 800
+            pin: 17, output, "DIO15/SPI_MISO", -1100, 900, -1000, 900
+            pin: 22, power, "GND", 100, 1100, 100, 1000
+            pin: 24, io, "DIO4", 1100, -500, 1000, -500
+            pin: 25, io, "DIO7/~{CTS}", -1100, -600, -1000, -600
+            pin: 26, io, "DIO9/ON/~{SLEEP}", 1100, -400, 1000, -400
+            pin: 27, input, "VREF", 100, -1000, 100, -900
+            pin: 28, io, "DIO5/ASSOCIATE", 1100, -300, 1000, -300
+            pin: 29, io, "DIO6/~{RTS}", -1100, -500, -1000, -500
+            pin: 30, io, "DIO3/AD3", -1100, -300, -1000, -300
+            pin: 31, io, "DIO2/AD2", -1100, -200, -1000, -200
+            pin: 32, io, "DIO1/AD1", -1100, -100, -1000, -100
+            pin: 33, io, "DIO0/AD0", -1100, 0, -1000, 0
+            pin: 35, power, "GND", 200, 1100, 200, 1000
+            pin: 36, io, "RF", 1100, 0, 1000, 0
+            label: params.refdes, -960, -1030, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Digi_XBee_SMT"
+            description: "Digi Xbee SMT RF module"
+            datasheet: "http://www.digi.com/resources/documentation/digidocs/pdfs/90002126.pdf"
+            value: "XBee_SMT"
+            refdesPrefix: "U"
+
+# NXP JN5164/JN5169 breakout module, DIP
+def MWNegativeRNegativeDPNegativeW():
+    comp = TWENegativeLNegativeDPNegativeW()
+    comp.footprint = "Package_DIP:DIP-28_W15.24mm"
+    comp.datasheet = "https://www.mono-wireless.com/jp/products/TWE-Lite-DIP/MW-PDS-TWELITEDIP-JP.pdf"
+    return comp
+
+# NXP JN5164/JN5169 breakout module, SMD
+def MWNegativeRNegativeWX():
+    comp = TWENegativeLNegativeWX()
+    comp.footprint = "RF_Module:MonoWireless_TWE-L-WX"
+    comp.datasheet = "https://www.mono-wireless.com/jp/products/TWE-LITE/MW-PDS-TWELITE-JP.pdf"
+    return comp

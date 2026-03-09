@@ -1,0 +1,68 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# 5m distance ranging ToF sensor, 3x3 zones, LGA-12
+def TMF8820():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            pin: 1, power, "VDD", 0, -600, 0, -500
+            pin: 2, power, "GND", 0, 600, 0, 500
+            pin: 3, io, "GPIO0", -400, -300, -300, -300
+            pin: 4, output, "INT", -400, 200, -300, 200
+            pin: 5, input, "SCL", -400, 100, -300, 100
+            pin: 6, io, "SDA", -400, 0, -300, 0
+            pin: 9, input, "EN", -400, 300, -300, 300
+            pin: 10, io, "GPIO1", -400, -200, -300, -200
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Distance:AMS_OLGA12"
+            description: "5m distance ranging ToF sensor, 3x3 zones, LGA-12"
+            datasheet: "https://ams.com/documents/20143/6015057/TMF882X_DS000693_8-00.pdf"
+            value: "TMF8820"
+            refdesPrefix: "U"
+
+# 4m distance ranging ToF sensor, Optical LGA12
+def VL53L1CXV0FY1():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            pin: 1, power, "AVDDVCSEL", 100, -600, 100, -500
+            pin: 2, power, "AVSSVCSEL", 100, 600, 100, 500
+            pin: 3, power, "GND", 0, 600, 0, 500
+            pin: 5, input, "XSHUT", -400, 300, -300, 300
+            pin: 7, output, "GPIO1", -400, -200, -300, -200
+            pin: 9, io, "SDA", -400, 0, -300, 0
+            pin: 10, input, "SCL", -400, 100, -300, 100
+            pin: 11, power, "AVDD", 0, -600, 0, -500
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Distance:ST_VL53L1x"
+            description: "4m distance ranging ToF sensor, Optical LGA12"
+            datasheet: "https://www.st.com/resource/en/datasheet/vl53l1x.pdf"
+            value: "VL53L1CXV0FY1"
+            refdesPrefix: "U"
+
+# 5m distance ranging ToF sensor, 3x3, 4x4, 3x6 zones, LGA-12
+def TMF8821():
+    comp = TMF8820()
+    comp.footprint = "Sensor_Distance:AMS_OLGA12"
+    comp.datasheet = "https://ams.com/documents/20143/6015057/TMF882X_DS000693_8-00.pdf"
+    return comp
+
+# 5m distance ranging ToF sensor, 3x3, 4x4, 3x6, 8x8 zones, LGA-12
+def TMF8828():
+    comp = TMF8820()
+    comp.footprint = "Sensor_Distance:AMS_OLGA12"
+    comp.datasheet = "https://ams.com/documents/20143/6015057/TMF882X_DS000693_8-00.pdf"
+    return comp
+
+# 2m distance ranging ToF sensor, Optical LGA12
+def VL53L0CXV0DH1():
+    comp = VL53L1CXV0FY1()
+    comp.footprint = "Sensor_Distance:ST_VL53L1x"
+    comp.datasheet = "https://www.st.com/resource/en/datasheet/vl53l0x.pdf"
+    return comp

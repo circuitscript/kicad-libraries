@@ -1,0 +1,2325 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Precision Thermocouple Amplifiers with Cold Junction Compensation, J-Type Thermocouple, 0 to 50C, MSOP-8
+def AD8494():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -300, -300, "L", 300, 0, "L", -300, 300, "L", -300, -300
+            pin: 1, input, "-IN", -400, -100, -300, -100
+            pin: 2, input, "REF", 100, 300, 100, 100
+            pin: 3, power, "-Vs", -100, 300, -100, 200
+            pin: 5, "SENSE", 0, 300, 0, 150
+            pin: 6, output, 400, 0, 300, 0
+            pin: 7, power, "+Vs", -100, -300, -100, -200
+            pin: 8, input, "+IN", -400, 100, -300, 100
+            label: params.refdes, 200, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "Precision Thermocouple Amplifiers with Cold Junction Compensation, J-Type Thermocouple, 0 to 50C, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ad8494_8495_8496_8497.pdf"
+            value: "AD8494"
+            refdesPrefix: "U"
+
+# Analog Output Temperature Sensor
+def BD1020HFV():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -30, 0, 50, 75
+            line: -30, -125, -30, 0
+            line: -30, -125, -5, -125
+            line: -30, -100, -5, -100
+            line: -30, -75, -5, -75
+            line: -30, -50, -5, -50
+            line: -30, -25, -5, -25
+            line: 20, -125, 20, 0
+            circle: -5, 100, 50
+            arc: -5, -124.893, 25, 180.244, 359.756
+            pin: 2, "PG", -400, 0, -300, 0
+            pin: 3, output, "OUT", 400, -100, 300, -100
+            pin: 4, power, "VDD", -400, -100, -300, -100
+            pin: 5, power, "GND", 400, 100, 300, 100
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:HVSOF5"
+            description: "Analog Output Temperature Sensor"
+            datasheet: "http://rohmfs.rohm.com/en/products/databook/datasheet/ic/sensor/temperature/bd1020hfv-e.pdf"
+            value: "BD1020HFV"
+            refdesPrefix: "U"
+
+# 1-Wire Digital Thermometer and Thermostat, DIP-8
+def DS1621():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            rect: -155, 0, 50, 75
+            line: -155, -125, -155, 0
+            line: -155, -125, -130, -125
+            line: -155, -100, -130, -100
+            line: -155, -75, -130, -75
+            line: -155, -50, -130, -50
+            line: -155, -25, -130, -25
+            line: -105, -125, -105, 0
+            circle: -130, 100, 50
+            arc: -130, -124.893, 25, 180.244, 359.756
+            pin: 1, io, "SDA", -500, -200, -400, -200
+            pin: 2, input, "SCL", -500, -100, -400, -100
+            pin: 3, output, "T_{OUT}", 500, 0, 400, 0
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, input, "A2", -500, 200, -400, 200
+            pin: 6, input, "A1", -500, 100, -400, 100
+            pin: 7, input, "A0", -500, 0, -400, 0
+            pin: 8, power, "V_{DD}", 0, -400, 0, -300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "1-Wire Digital Thermometer and Thermostat, DIP-8"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/DS1621.pdf"
+            value: "DS1621"
+            refdesPrefix: "U"
+
+# Nonvolatile Trimmer Potentiometer, DIP-8
+def DS1804():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -250, -200, 500, 400
+            path: "M", -80, -100, "L", -10, -100, "L", 50, -30
+            path: "M", 40, -60, "L", 50, -30, "L", 20, -40
+            path: "M", 80, -60, "L", 80, -150, "L", 150, -150
+            line: 80, 60, 80, 150
+            path: "M", 100, 0, "L", 80, -20, "L", 100, -40, "L", 80, -60
+            path: "M", 100, 0, "L", 80, 20, "L", 100, 40, "L", 80, 60
+            path: "M", 120, 10, "L", 100, 0, "L", 120, -10
+            line: 140, 150, 80, 150
+            line: 150, 0, 120, 0
+            pin: 1, input, "~{INC}", -450, -100, -250, -100
+            pin: 2, input, "U/~{D}", -450, 0, -250, 0
+            pin: 3, "H", 450, -150, 250, -150
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, "W", 450, 0, 250, 0
+            pin: 6, "L", 450, 150, 250, 150
+            pin: 7, input, "~{CS}", -450, 100, -250, 100
+            pin: 8, power, "V_{CC}", 0, -300, 0, -200
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Nonvolatile Trimmer Potentiometer, DIP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/DS1804.pdf"
+            value: "DS1804"
+            refdesPrefix: "U"
+
+# Econo 1-Wire Digital Thermometer SOIC-8
+def DS1822Z():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            rect: -155, 0, 50, 75
+            line: -155, -125, -155, 0
+            line: -155, -125, -130, -125
+            line: -155, -100, -130, -100
+            line: -155, -75, -130, -75
+            line: -155, -50, -130, -50
+            line: -155, -25, -130, -25
+            line: -105, -125, -105, 0
+            circle: -130, 100, 50
+            arc: -130, -124.893, 25, 180.244, 359.756
+            pin: 3, power, "V_{DD}", 0, -300, 0, -200
+            pin: 4, io, "DQ", 300, 0, 200, 0
+            pin: 5, power, "GND", 0, 300, 0, 200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Econo 1-Wire Digital Thermometer SOIC-8"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/DS1822.pdf"
+            value: "DS1822Z"
+            refdesPrefix: "U"
+
+# Programmable Resolution 1-Wire Digital Thermometer MSOP-8
+def DS18B20U():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            rect: -155, 0, 50, 75
+            line: -155, -125, -155, 0
+            line: -155, -125, -130, -125
+            line: -155, -100, -130, -100
+            line: -155, -75, -130, -75
+            line: -155, -50, -130, -50
+            line: -155, -25, -130, -25
+            line: -105, -125, -105, 0
+            circle: -130, 100, 50
+            arc: -130, -124.893, 25, 180.244, 359.756
+            pin: 1, io, "DQ", 300, 0, 200, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 8, power, "V_{DD}", 0, -300, 0, -200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "Programmable Resolution 1-Wire Digital Thermometer MSOP-8"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/DS18B20.pdf"
+            value: "DS18B20U"
+            refdesPrefix: "U"
+
+# 1-Wire Digital Thermometer with Sequence Detect and PIO
+def DS28EA00():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, io, "IO", -400, -100, -300, -100
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 6, io, "PIOA", 400, 100, 300, 100
+            pin: 7, io, "PIOB", -400, 100, -300, 100
+            pin: 8, power, "V_{DD}", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "1-Wire Digital Thermometer with Sequence Detect and PIO"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/DS28EA00.pdf"
+            value: "DS28EA00"
+            refdesPrefix: "U"
+
+# KTY81 series silicon temperature sensors
+def KTY81():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -40, -100, 80, 200
+            line: -100, -85, -100, -110
+            path: "M", -100, 145, "L", -100, 55, "L", -110, 85, "L", -90, 85, "L", -100, 55, "L", -100, 65
+            path: "M", -70, -100, "L", -70, -60, "L", 70, 60, "L", 70, 100
+            path: "M", -70, 145, "L", -70, 55, "L", -80, 85, "L", -60, 85, "L", -70, 55, "L", -70, 65
+            arc: -126.513, -87.994, 7.168, 282.182, 24.688
+            arc: -109.999, -109.999, 10.001, 180.004, 269.996
+            arc: -110.001, -109.999, 10.001, 270.004, 359.996
+            arc: -109.999, -110.001, 10.001, 90.004, 179.996
+            arc: -109.999, -85.001, 10.001, 90.004, 179.996
+            arc: -110.001, -85.001, 10.001, 0.004, 89.996
+            arc: -104.137, -121.593, 22.375, 31.207, 105.19
+            pin: 1, 0, -150, 0, -100
+            pin: 2, 0, 150, 0, 100
+            label: params.refdes, -175, 0, anchor="middle", vanchor="middle"
+        params:
+            description: "KTY81 series silicon temperature sensors"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/KTY81_SER.pdf"
+            value: "KTY81"
+            refdesPrefix: "TH"
+
+# KTY82 series silicon temperature sensors, SOT-23
+def KTY82():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -40, -100, 80, 200
+            line: -100, -85, -100, -110
+            path: "M", -100, 145, "L", -100, 55, "L", -110, 85, "L", -90, 85, "L", -100, 55, "L", -100, 65
+            path: "M", -70, -100, "L", -70, -60, "L", 70, 60, "L", 70, 100
+            path: "M", -70, 145, "L", -70, 55, "L", -80, 85, "L", -60, 85, "L", -70, 55, "L", -70, 65
+            arc: -126.513, -87.994, 7.168, 282.182, 24.688
+            arc: -109.999, -109.999, 10.001, 180.004, 269.996
+            arc: -110.001, -109.999, 10.001, 270.004, 359.996
+            arc: -109.999, -110.001, 10.001, 90.004, 179.996
+            arc: -109.999, -85.001, 10.001, 90.004, 179.996
+            arc: -110.001, -85.001, 10.001, 0.004, 89.996
+            arc: -104.137, -121.593, 22.375, 31.207, 105.19
+            pin: 1, 0, -150, 0, -100
+            pin: 2, 0, 150, 0, 100
+            label: params.refdes, -175, 0, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "KTY82 series silicon temperature sensors, SOT-23"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/KTY82_SER.pdf"
+            value: "KTY82"
+            refdesPrefix: "TH"
+
+# KTY83 series silicon temperature sensors, polarized, SOD68
+def KTY83():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            line: -78, 56, -78, 32
+            lineWidth: 8
+            line: -50, -50, -50, 50
+            line: 50, 0, -50, 0
+            lineWidth: 8
+            path: "M", 50, 50, "L", 50, -50, "L", -50, 0, "L", 50, 50
+            arc: -104.513, 54.006, 7.168, 282.182, 24.688
+            arc: -87.999, 32.001, 10.001, 180.004, 269.996
+            arc: -88.001, 32.001, 10.001, 270.004, 359.996
+            arc: -87.999, 31.999, 10.001, 90.004, 179.996
+            arc: -87.999, 56.999, 10.001, 90.004, 179.996
+            arc: -88.001, 56.999, 10.001, 0.004, 89.996
+            arc: -82.137, 20.407, 22.375, 31.207, 105.19
+            pin: 1, "K", -150, 0, -50, 0
+            pin: 2, "A", 150, 0, 50, 0
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal"
+            description: "KTY83 series silicon temperature sensors, polarized, SOD68"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/KTY83_SER.pdf"
+            value: "KTY83"
+            refdesPrefix: "TH"
+
+# KTY85 series silicon temperature sensors, polarized, SOD80
+def KTY85():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            line: -78, 56, -78, 32
+            lineWidth: 8
+            line: -50, -50, -50, 50
+            line: 50, 0, -50, 0
+            lineWidth: 8
+            path: "M", 50, 50, "L", 50, -50, "L", -50, 0, "L", 50, 50
+            arc: -104.513, 54.006, 7.168, 282.182, 24.688
+            arc: -87.999, 32.001, 10.001, 180.004, 269.996
+            arc: -88.001, 32.001, 10.001, 270.004, 359.996
+            arc: -87.999, 31.999, 10.001, 90.004, 179.996
+            arc: -87.999, 56.999, 10.001, 90.004, 179.996
+            arc: -88.001, 56.999, 10.001, 0.004, 89.996
+            arc: -82.137, 20.407, 22.375, 31.207, 105.19
+            pin: 1, "K", -150, 0, -50, 0
+            pin: 2, "A", 150, 0, 50, 0
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Diode_SMD:D_MiniMELF"
+            description: "KTY85 series silicon temperature sensors, polarized, SOD80"
+            datasheet: "http://www.nxp.com/documents/other/SC17_GENERAL_TEMP_1996_3.pdf"
+            value: "KTY85"
+            refdesPrefix: "TH"
+
+# Precision Temperature Sensor, Accuracy at 30°C ±1.5°C to ±4°C Maximum, SC70
+def LM20BIM7():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 2, "GND/DIE", 100, 300, 100, 200
+            pin: 3, output, "VO", 400, 0, 300, 0
+            pin: 4, power, "V+", 0, -300, 0, -200
+            pin: 5, power, "GND", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+            description: "Precision Temperature Sensor, Accuracy at 30°C ±1.5°C to ±4°C Maximum, SC70"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm20.pdf"
+            value: "LM20BIM7"
+            refdesPrefix: "U"
+
+# Precision centigrade temperature sensor, SOIC-8
+def LM35NegativeD():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 1, output, "V_{OUT}", 400, 0, 300, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 8, power, "+V_{S}", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Precision centigrade temperature sensor, SOIC-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm35.pdf"
+            value: "LM35-D"
+            refdesPrefix: "U"
+
+# Precision centigrade temperature sensor, TO-92
+def LM35NegativeLP():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "+V_{S}", 0, -300, 0, -200
+            pin: 2, output, "V_{OUT}", 400, 0, 300, 0
+            pin: 3, power, "GND", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "Precision centigrade temperature sensor, TO-92"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm35.pdf"
+            value: "LM35-LP"
+            refdesPrefix: "U"
+
+# Precision centigrade temperature sensor, TO-220
+def LM35NegativeNEB():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "+V_{S}", 0, -300, 0, -200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "V_{OUT}", 400, 0, 300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-3_Vertical"
+            description: "Precision centigrade temperature sensor, TO-220"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm35.pdf"
+            value: "LM35-NEB"
+            refdesPrefix: "U"
+
+# 11 to 14 Bit digital temperature sensor with 2 wire interface, SOT23-6
+def LM73():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -300, 1000, 600
+            rect: 120, 0, 50, 75
+            line: 120, -125, 120, 0
+            line: 120, -125, 145, -125
+            line: 120, -100, 145, -100
+            line: 120, -75, 145, -75
+            line: 120, -50, 145, -50
+            line: 120, -25, 145, -25
+            line: 170, -125, 170, 0
+            circle: 145, 100, 50
+            arc: 145, -124.893, 25, 180.244, 359.756
+            pin: 1, input, "ADDR", 600, -100, 500, -100
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, power, "V_{DD}", 0, -400, 0, -300
+            pin: 4, input, "SMBCLK", -600, 100, -500, 100
+            pin: 5, output, "~{ALERT}", 600, 100, 500, 100
+            pin: 6, io, "SMBDAT", -600, -100, -500, -100
+            label: params.refdes, -500, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "11 to 14 Bit digital temperature sensor with 2 wire interface, SOT23-6"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm73.pdf"
+            value: "LM73"
+            refdesPrefix: "U"
+
+# 12-Bit plus sign digital temperature sensor with SPI/Microwire, SOIC-8
+def LM74CIM():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            rect: -30, 0, 50, 75
+            line: -30, -125, -30, 0
+            line: -30, -125, -5, -125
+            line: -30, -100, -5, -100
+            line: -30, -75, -5, -75
+            line: -30, -50, -5, -50
+            line: -30, -25, -5, -25
+            line: 20, -125, 20, 0
+            circle: -5, 100, 50
+            arc: -5, -124.893, 25, 180.244, 359.756
+            pin: 1, io, "SI/O", -400, -100, -300, -100
+            pin: 2, input, "SC", -400, 0, -300, 0
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 7, input, "~{CS}", -400, 100, -300, 100
+            pin: 8, power, "V^{+}", 0, -500, 0, -400
+            label: params.refdes, 180, -530, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "12-Bit plus sign digital temperature sensor with SPI/Microwire, SOIC-8"
+            datasheet: "https://www.ti.com/lit/ds/symlink/lm74.pdf"
+            value: "LM74CIM"
+            refdesPrefix: "U"
+
+# 12-Bit plus sign digital temperature sensor with SPI/Microwire, DSBGA-5
+def LM74CITP():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            rect: -30, 0, 50, 75
+            line: -30, -125, -30, 0
+            line: -30, -125, -5, -125
+            line: -30, -100, -5, -100
+            line: -30, -75, -5, -75
+            line: -30, -50, -5, -50
+            line: -30, -25, -5, -25
+            line: 20, -125, 20, 0
+            circle: -5, 100, 50
+            arc: -5, -124.893, 25, 180.244, 359.756
+            pin: 1, io, "SI/O", -400, -100, -300, -100
+            pin: 2, input, "SC", -400, 0, -300, 0
+            pin: 3, input, "~{CS}", -400, 100, -300, 100
+            pin: 4, power, "V^{+}", 0, -500, 0, -400
+            pin: 5, power, "GND", 0, 500, 0, 400
+            label: params.refdes, 130, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:Texas_DSBGA-5_1.5855x1.6365mm_Layout3x2_P0.5mm"
+            description: "12-Bit plus sign digital temperature sensor with SPI/Microwire, DSBGA-5"
+            datasheet: "https://www.ti.com/lit/ds/symlink/lm74.pdf"
+            value: "LM74CITP"
+            refdesPrefix: "U"
+
+# Digital Temperature Sensor & Thermal Watchdog, SOIC-8 and VSSOP-8
+def LM75C():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -140, 0, 50, 75
+            line: -140, -125, -140, 0
+            line: -140, -125, -115, -125
+            line: -140, -100, -115, -100
+            line: -140, -75, -115, -75
+            line: -140, -50, -115, -50
+            line: -140, -25, -115, -25
+            line: -90, -125, -90, 0
+            circle: -115, 100, 50
+            arc: -115, -124.893, 25, 180.244, 359.756
+            pin: 1, io, "SDA", 400, -100, 300, -100
+            pin: 2, input, "SCL", 400, 0, 300, 0
+            pin: 3, output, "O.S.", 400, 100, 300, 100
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, input, "A2", -400, 100, -300, 100
+            pin: 6, input, "A1", -400, 0, -300, 0
+            pin: 7, input, "A0", -400, -100, -300, -100
+            pin: 8, power, "+Vs", 0, -300, 0, -200
+            label: params.refdes, -260, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "Digital Temperature Sensor & Thermal Watchdog, SOIC-8 and VSSOP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm75b.pdf"
+            value: "LM75C"
+            refdesPrefix: "U"
+
+# Digital Temperature Sensor and Thermal Window Comparator With Two-Wire (I2C) Interface, SOIC-8
+def LM92CIM():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            rect: -30, 0, 50, 75
+            line: -30, -125, -30, 0
+            line: -30, -125, -5, -125
+            line: -30, -100, -5, -100
+            line: -30, -75, -5, -75
+            line: -30, -50, -5, -50
+            line: -30, -25, -5, -25
+            line: 20, -125, 20, 0
+            circle: -5, 100, 50
+            arc: -5, -124.893, 25, 180.244, 359.756
+            pin: 1, io, "SDA", -400, -200, -300, -200
+            pin: 2, input, "SCL", -400, -100, -300, -100
+            pin: 3, output, "T_CRIT_A", 400, -200, 300, -200
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, output, "INT", 400, -100, 300, -100
+            pin: 6, input, "A1", -400, 200, -300, 200
+            pin: 7, input, "A0", -400, 100, -300, 100
+            pin: 8, power, "+Vs", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Digital Temperature Sensor and Thermal Window Comparator With Two-Wire (I2C) Interface, SOIC-8"
+            datasheet: "https://www.ti.com/lit/ds/symlink/lm92.pdf"
+            value: "LM92CIM"
+            refdesPrefix: "U"
+
+# Analog, selectable coefficient -5.5/-8.2/-10.9/-13.6mV/°C, ±2C accuracy, 1.5-5.5V supply, -50C to +150C, SOT-323
+def LM94021():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 700, 400
+            rect: -150, 0, 50, 75
+            line: -150, -125, -150, 0
+            line: -150, -125, -125, -125
+            line: -150, -100, -125, -100
+            line: -150, -75, -125, -75
+            line: -150, -50, -125, -50
+            line: -150, -25, -125, -25
+            line: -100, -125, -100, 0
+            circle: -125, 100, 50
+            arc: -125, -124.893, 25, 180.244, 359.756
+            pin: 1, input, "GS0", -500, -100, -400, -100
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, power, "V_{DD}", 0, -300, 0, -200
+            pin: 5, input, "GS1", -500, 100, -400, 100
+            label: params.refdes, -275, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:Texas_R-PDSO-G5_DCK-5"
+            description: "Analog, selectable coefficient -5.5/-8.2/-10.9/-13.6mV/°C, ±2C accuracy, 1.5-5.5V supply, -50C to +150C, SOT-323"
+            datasheet: "https://www.ti.com/lit/ds/symlink/lm94021-q1.pdf"
+            value: "LM94021"
+            refdesPrefix: "U"
+
+# 0.5°C Accurate 2-Pin Digital Output Temperature Sensor With Pulse Count Interface. DQX (WSON-2) package
+def LMT01DQX():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -155, 0, 50, 75
+            line: -155, -125, -155, 0
+            line: -155, -125, -130, -125
+            line: -155, -100, -130, -100
+            line: -155, -75, -130, -75
+            line: -155, -50, -130, -50
+            line: -155, -25, -130, -25
+            line: -105, -125, -105, 0
+            circle: -130, 100, 50
+            arc: -130, -124.893, 25, 180.244, 359.756
+            rect: -200, -200, 400, 400
+            pin: 1, io, "VP", 0, -300, 0, -200
+            pin: 2, io, "VN", 0, 300, 0, 200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:Texas_DQX002A"
+            description: "0.5°C Accurate 2-Pin Digital Output Temperature Sensor With Pulse Count Interface. DQX (WSON-2) package"
+            datasheet: "https://www.ti.com/lit/ds/symlink/lmt01.pdf"
+            value: "LMT01DQX"
+            refdesPrefix: "U"
+
+# 0.5°C Accurate 2-Pin Digital Output Temperature Sensor With Pulse Count Interface. TO-92-2 package
+def LMT01LPG():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -155, 0, 50, 75
+            line: -155, -125, -155, 0
+            line: -155, -125, -130, -125
+            line: -155, -100, -130, -100
+            line: -155, -75, -130, -75
+            line: -155, -50, -130, -50
+            line: -155, -25, -130, -25
+            line: -105, -125, -105, 0
+            circle: -130, 100, 50
+            arc: -130, -124.893, 25, 180.244, 359.756
+            rect: -200, -200, 400, 400
+            pin: 1, io, "VN", 0, 300, 0, 200
+            pin: 2, io, "VP", 0, -300, 0, -200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92-2"
+            description: "0.5°C Accurate 2-Pin Digital Output Temperature Sensor With Pulse Count Interface. TO-92-2 package"
+            datasheet: "https://www.ti.com/lit/ds/symlink/lmt01.pdf"
+            value: "LMT01LPG"
+            refdesPrefix: "U"
+
+# Analog temperature sensor, NTC, 0.4C accuracy, -5.5mV/C, -50C to +150C, 1.5 to 5.5V, SC-70-5
+def LMT84DCK():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "GND", -100, 300, -100, 200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, power, "V_{DD}", 0, -300, 0, -200
+            pin: 5, power, "GND", 100, 300, 100, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+            description: "Analog temperature sensor, NTC, 0.4C accuracy, -5.5mV/C, -50C to +150C, 1.5 to 5.5V, SC-70-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lmt84.pdf"
+            value: "LMT84DCK"
+            refdesPrefix: "U"
+
+# Analog temperature sensor, NTC, 0.3C accuracy, -8.2mV/C, -50C to +150C, 1.8 to 5.5V, SC-70-5
+def LMT85DCK():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "V_{DD}", -100, -300, -100, -200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, power, "V_{DD}", 0, -300, 0, -200
+            pin: 5, power, "GND", 100, 300, 100, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+            description: "Analog temperature sensor, NTC, 0.3C accuracy, -8.2mV/C, -50C to +150C, 1.8 to 5.5V, SC-70-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lmt85-q1.pdf"
+            value: "LMT85DCK"
+            refdesPrefix: "U"
+
+# Analog temperature sensor, NTC, 0.25C accuracy, -10.9mV/C, -50C to +150C, 2.2 to 5.5V, SC-70-5
+def LMT86DCK():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "GND", 100, 300, 100, 200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, power, "V_{DD}", 0, -300, 0, -200
+            pin: 5, power, "V_{DD}", -100, -300, -100, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+            description: "Analog temperature sensor, NTC, 0.25C accuracy, -10.9mV/C, -50C to +150C, 2.2 to 5.5V, SC-70-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lmt86-q1.pdf"
+            value: "LMT86DCK"
+            refdesPrefix: "U"
+
+# Analog temperature sensor, NTC, 0.3C accuracy, -13.6mV/C, -50C to +150C, 2.7 to 5.5V, SC-70-5
+def LMT87DCK():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "V_{DD}", 100, -300, 100, -200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, power, "V_{DD}", 0, -300, 0, -200
+            pin: 5, power, "V_{DD}", -100, -300, -100, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+            description: "Analog temperature sensor, NTC, 0.3C accuracy, -13.6mV/C, -50C to +150C, 2.7 to 5.5V, SC-70-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lmt87-q1.pdf"
+            value: "LMT87DCK"
+            refdesPrefix: "U"
+
+# Multi-Sensor Temperature Measurement System, High Accuracy, LQFP-48 (7x7mm)
+def LTC2983():
+    return create component:
+        pins: 47
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -650, -1250, 1300, 2400
+            pin: 1, power, "GND", -400, 1300, -400, 1150
+            pin: 2, power, "V_{DD}", -200, -1400, -200, -1250
+            pin: 3, power, "GND", -300, 1300, -300, 1150
+            pin: 4, power, "V_{DD}", -100, -1400, -100, -1250
+            pin: 5, power, "GND", -200, 1300, -200, 1150
+            pin: 6, power, "V_{DD}", 0, -1400, 0, -1250
+            pin: 7, power, "GND", -100, 1300, -100, 1150
+            pin: 8, power, "V_{DD}", 100, -1400, 100, -1250
+            pin: 9, power, "GND", 0, 1300, 0, 1150
+            pin: 11, "V_{REF_BYP}", 800, -200, 650, -200
+            pin: 12, power, "GND", 100, 1300, 100, 1150
+            pin: 13, "V_{REFOUT}", 800, -500, 650, -500
+            pin: 14, "V_{REFP}", 800, -400, 650, -400
+            pin: 15, power, "GND", 200, 1300, 200, 1150
+            pin: 16, "CH1", -800, -1100, -650, -1100
+            pin: 17, "CH2", -800, -1000, -650, -1000
+            pin: 18, "CH3", -800, -900, -650, -900
+            pin: 19, "CH4", -800, -800, -650, -800
+            pin: 20, "CH5", -800, -700, -650, -700
+            pin: 21, "CH6", -800, -600, -650, -600
+            pin: 22, "CH7", -800, -500, -650, -500
+            pin: 23, "CH8", -800, -400, -650, -400
+            pin: 24, "CH9", -800, -300, -650, -300
+            pin: 25, "CH10", -800, -200, -650, -200
+            pin: 26, "CH11", -800, -100, -650, -100
+            pin: 27, "CH12", -800, 0, -650, 0
+            pin: 28, "CH13", -800, 100, -650, 100
+            pin: 29, "CH14", -800, 200, -650, 200
+            pin: 30, "CH15", -800, 300, -650, 300
+            pin: 31, "CH16", -800, 400, -650, 400
+            pin: 32, "CH17", -800, 500, -650, 500
+            pin: 33, "CH18", -800, 600, -650, 600
+            pin: 34, "CH19", -800, 700, -650, 700
+            pin: 35, "CH20", -800, 800, -650, 800
+            pin: 36, "COM", -800, 1000, -650, 1000
+            pin: 37, output, "INTERRUPT", 800, 300, 650, 300
+            pin: 38, input, "SCK", 800, 900, 650, 900
+            pin: 39, io, "SDO", 800, 700, 650, 700
+            pin: 40, input, "SDI", 800, 800, 650, 800
+            pin: 41, input, "~{CS}", 800, 1000, 650, 1000
+            pin: 42, input, "~{RESET}", 800, 500, 650, 500
+            pin: 43, "LDO", 800, 0, 650, 0
+            pin: 44, power, "GND", 300, 1300, 300, 1150
+            pin: 45, power, "V_{DD}", 200, -1400, 200, -1250
+            pin: 46, "Q3", 800, -700, 650, -700
+            pin: 47, "Q2", 800, -800, 650, -800
+            pin: 48, "Q1", 800, -1100, 650, -1100
+            label: params.refdes, -650, -1300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+            description: "Multi-Sensor Temperature Measurement System, High Accuracy, LQFP-48 (7x7mm)"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/2983fc.pdf"
+            value: "LTC2983"
+            refdesPrefix: "U"
+
+# 1-Wire Ambient Temperature Sensor TO-92
+def MAX31820():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            rect: -155, 0, 50, 75
+            line: -155, -125, -155, 0
+            line: -155, -125, -130, -125
+            line: -155, -100, -130, -100
+            line: -155, -75, -130, -75
+            line: -155, -50, -130, -50
+            line: -155, -25, -130, -25
+            line: -105, -125, -105, 0
+            circle: -130, 100, 50
+            arc: -130, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 2, io, "DQ", 300, 0, 200, 0
+            pin: 3, power, "V_{DD}", 0, -300, 0, -200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "1-Wire Ambient Temperature Sensor TO-92"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX31820.pdf"
+            value: "MAX31820"
+            refdesPrefix: "U"
+
+# 1-Wire, Parasite-Power, Ambient Temperature Sensor TO-92
+def MAX31820PAR():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            rect: -155, 0, 50, 75
+            line: -155, -125, -155, 0
+            line: -155, -125, -130, -125
+            line: -155, -100, -130, -100
+            line: -155, -75, -130, -75
+            line: -155, -50, -130, -50
+            line: -155, -25, -130, -25
+            line: -105, -125, -105, 0
+            circle: -130, 100, 50
+            arc: -130, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 2, io, "DQ", 300, 0, 200, 0
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "1-Wire, Parasite-Power, Ambient Temperature Sensor TO-92"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX31820PAR.pdf"
+            value: "MAX31820PAR"
+            refdesPrefix: "U"
+
+# 1-Wire Digital Temperature Sensor with 1Kb Lockable EEPROM MSOP-8
+def MAX31826():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            rect: 70, 0, 50, 75
+            line: 70, -125, 70, 0
+            line: 70, -125, 95, -125
+            line: 70, -100, 95, -100
+            line: 70, -75, 95, -75
+            line: 70, -50, 95, -50
+            line: 70, -25, 95, -25
+            line: 120, -125, 120, 0
+            circle: 95, 100, 50
+            arc: 95, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "V_{DD}", 0, -400, 0, -300
+            pin: 2, io, "DQ", 400, 0, 300, 0
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, input, "AD0", -400, -200, -300, -200
+            pin: 6, input, "AD1", -400, -100, -300, -100
+            pin: 7, input, "AD2", -400, 0, -300, 0
+            pin: 8, input, "AD3", -400, 100, -300, 100
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "1-Wire Digital Temperature Sensor with 1Kb Lockable EEPROM MSOP-8"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX31826.pdf"
+            value: "MAX31826"
+            refdesPrefix: "U"
+
+# Cold Junction K-type Thermocouple Interface, SPI, SOIC-8
+def MAX31855KASA():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 500
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 2, "T-", -400, 100, -300, 100
+            pin: 3, "T+", -400, -100, -300, -100
+            pin: 4, power, "V_{CC}", 0, -400, 0, -300
+            pin: 5, input, "SCK", 400, -200, 300, -200
+            pin: 6, input, "~{CS}", 400, 100, 300, 100
+            pin: 7, io, "SO", 400, -100, 300, -100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Cold Junction K-type Thermocouple Interface, SPI, SOIC-8"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX31855.pdf"
+            value: "MAX31855KASA"
+            refdesPrefix: "U"
+
+# Precision Thermocouple to Digital Converter with Linearization, TSSOP-14
+def MAX31856():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            rect: -30, 0, 50, 75
+            line: -30, -125, -30, 0
+            line: -30, -125, -5, -125
+            line: -30, -100, -5, -100
+            line: -30, -75, -5, -75
+            line: -30, -50, -5, -50
+            line: -30, -25, -5, -25
+            line: 20, -125, 20, 0
+            circle: -5, 100, 50
+            arc: -5, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "AGND", -100, 600, -100, 500
+            pin: 2, input, "BIAS", -500, 100, -400, 100
+            pin: 3, input, "T-", -500, 0, -400, 0
+            pin: 4, input, "T+", -500, -100, -400, -100
+            pin: 5, power, "AVDD", -100, -600, -100, -500
+            pin: 7, output, "~{DRDY}", 500, -300, 400, -300
+            pin: 8, power, "DVDD", 100, -600, 100, -500
+            pin: 9, input, "~{CS}", 500, 0, 400, 0
+            pin: 10, input, "SCK", 500, 100, 400, 100
+            pin: 11, output, "SDO", 500, 200, 400, 200
+            pin: 12, input, "SDI", 500, 300, 400, 300
+            pin: 13, output, "~{FAULT}", 500, -200, 400, -200
+            pin: 14, power, "DGND", 100, 600, 100, 500
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+            description: "Precision Thermocouple to Digital Converter with Linearization, TSSOP-14"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX31856.pdf"
+            value: "MAX31856"
+            refdesPrefix: "U"
+
+# RTD-to-Digital Converter, SSOP-20
+def MAX31865xAP():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -700, 1000, 1300
+            pin: 1, output, "~{DRDY}", -600, -600, -500, -600
+            pin: 2, power, "DVDD", -100, -800, -100, -700
+            pin: 3, power, "VDD", 100, -800, 100, -700
+            pin: 4, power, "BIAS", 600, -600, 500, -600
+            pin: 5, input, "REFIN+", 600, -500, 500, -500
+            pin: 6, input, "REFIN-", 600, -300, 500, -300
+            pin: 7, "ISENSOR", 600, -200, 500, -200
+            pin: 8, "FORCE+", 600, 0, 500, 0
+            pin: 9, input, "FORCE2", 600, 100, 500, 100
+            pin: 10, input, "RTDIN+", 600, 200, 500, 200
+            pin: 11, input, "RTDIN-", 600, 400, 500, 400
+            pin: 12, power, "FORCE-", 600, 500, 500, 500
+            pin: 13, power, "GND", 100, 700, 100, 600
+            pin: 14, input, "SDI", -600, -500, -500, -500
+            pin: 15, input, "SCLK", -600, -400, -500, -400
+            pin: 16, input, "~{CS}", -600, -300, -500, -300
+            pin: 17, io, "SDO", -600, -200, -500, -200
+            pin: 18, power, "DGND", -100, 700, -100, 600
+            label: params.refdes, -450, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
+            description: "RTD-to-Digital Converter, SSOP-20"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX31865.pdf"
+            value: "MAX31865xAP"
+            refdesPrefix: "U"
+
+# RTD-to-Digital Converter, TQFN-20
+def MAX31865xTP():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -700, 1000, 1300
+            pin: 1, power, "BIAS", 600, -600, 500, -600
+            pin: 2, input, "REFIN+", 600, -500, 500, -500
+            pin: 3, input, "REFIN-", 600, -300, 500, -300
+            pin: 4, "ISENSOR", 600, -200, 500, -200
+            pin: 5, "FORCE+", 600, 0, 500, 0
+            pin: 6, input, "FORCE2", 600, 100, 500, 100
+            pin: 7, input, "RTDIN+", 600, 200, 500, 200
+            pin: 8, input, "RTDIN-", 600, 400, 500, 400
+            pin: 9, power, "FORCE-", 600, 500, 500, 500
+            pin: 10, power, "GND", 100, 700, 100, 600
+            pin: 11, input, "SDI", -600, -500, -500, -500
+            pin: 12, input, "SCLK", -600, -400, -500, -400
+            pin: 13, input, "~{CS}", -600, -300, -500, -300
+            pin: 14, io, "SDO", -600, -200, -500, -200
+            pin: 15, power, "DGND", -100, 700, -100, 600
+            pin: 18, output, "~{DRDY}", -600, -600, -500, -600
+            pin: 19, power, "DVDD", -100, -800, -100, -700
+            pin: 20, power, "VDD", 100, -800, 100, -700
+            label: params.refdes, -450, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:TQFN-20-1EP_5x5mm_P0.65mm_EP3.25x3.25mm"
+            description: "RTD-to-Digital Converter, TQFN-20"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX31865.pdf"
+            value: "MAX31865xTP"
+            refdesPrefix: "U"
+
+# Remote and Local Temperature Sensor, SSOP-16
+def MAX6654():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 2, power, "Vcc", 0, -500, 0, -400
+            pin: 3, input, "DXP", -400, 100, -300, 100
+            pin: 4, input, "DXN", -400, 200, -300, 200
+            pin: 6, input, "ADD1", -400, -200, -300, -200
+            pin: 7, power, "GND", 0, 500, 0, 400
+            pin: 10, input, "ADD0", -400, -300, -300, -300
+            pin: 11, output, "~{ALERT}", 400, 200, 300, 200
+            pin: 12, io, "SMBDATA", 400, -200, 300, -200
+            pin: 14, input, "SMBCLK", 400, -100, 300, -100
+            pin: 15, input, "~{STBY}", 400, -300, 300, -300
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
+            description: "Remote and Local Temperature Sensor, SSOP-16"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX6654.pdf"
+            value: "MAX6654"
+            refdesPrefix: "U"
+
+# Temperature Switch with Selectable Hysteresis, Open-Drain, Active-Low Output (Hot Option), SOT-23-5
+def MCP9501():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -100, -300, 400, 600
+            rect: -75, -135, 30, 65
+            rect: -75, -15, 30, 65
+            line: -75, 150, -45, 150
+            line: -70, 160, -50, 160
+            line: -60, -175, -60, -180
+            line: -60, -160, -60, -165
+            line: -60, -135, -60, -150
+            line: -60, -40, -60, -15
+            path: "M", -60, 50, "L", -60, 130, "L", -10, 130
+            line: -60, 130, -60, 150
+            line: -25, 95, 5, 95
+            line: -10, -15, -10, -20
+            line: -10, 0, -10, -5
+            path: "M", -10, 40, "L", -10, 15, "L", -10, 10
+            path: "M", 5, 70, "L", -25, 70, "L", -10, 95, "L", 5, 70
+            path: "M", 25, -40, "L", -60, -40, "L", -60, -70
+            path: "M", 25, 40, "L", -10, 40, "L", -10, 130
+            path: "M", 50, -20, "L", 70, -20, "L", 80, 20, "L", 90, 20
+            path: "M", 60, -20, "L", 70, 20, "L", 80, 20
+            line: 145, 0, 165, 0
+            path: "M", 150, 0, "L", 25, -75, "L", 25, 75, "L", 150, 0
+            path: "M", 195, -135, "L", 195, -75, "L", 85, -75, "L", 85, -40
+            circle: -60, -40, 7
+            circle: -10, 40, 7
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, power, "GND", 100, 400, 100, 300
+            pin: 3, input, "Hyst", 200, -400, 200, -300
+            pin: 4, power, "VDD", 0, -400, 0, -300
+            pin: 5, output, "Out", 400, 0, 300, 0
+            label: params.refdes, -250, 0, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "Temperature Switch with Selectable Hysteresis, Open-Drain, Active-Low Output (Hot Option), SOT-23-5"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20002268B.pdf"
+            value: "MCP9501"
+            refdesPrefix: "U"
+
+# Temperature Switch with Selectable Hysteresis, Push-Pull, Active-High Output (Hot Option), SOT-23-5
+def MCP9502():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -100, -300, 400, 600
+            rect: -75, -135, 30, 65
+            rect: -75, -15, 30, 65
+            line: -75, 150, -45, 150
+            line: -70, 160, -50, 160
+            line: -60, -175, -60, -180
+            line: -60, -160, -60, -165
+            line: -60, -135, -60, -150
+            line: -60, -40, -60, -15
+            path: "M", -60, 50, "L", -60, 130, "L", -10, 130
+            line: -60, 130, -60, 150
+            line: -25, 95, 5, 95
+            line: -10, -15, -10, -20
+            line: -10, 0, -10, -5
+            path: "M", -10, 40, "L", -10, 15, "L", -10, 10
+            path: "M", 5, 70, "L", -25, 70, "L", -10, 95, "L", 5, 70
+            path: "M", 25, -40, "L", -60, -40, "L", -60, -70
+            path: "M", 25, 40, "L", -10, 40, "L", -10, 130
+            path: "M", 50, -20, "L", 70, -20, "L", 80, 20, "L", 90, 20
+            path: "M", 60, -20, "L", 70, 20, "L", 80, 20
+            line: 145, 0, 165, 0
+            path: "M", 150, 0, "L", 25, -75, "L", 25, 75, "L", 150, 0
+            path: "M", 195, -135, "L", 195, -75, "L", 85, -75, "L", 85, -40
+            circle: -60, -40, 7
+            circle: -10, 40, 7
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, power, "GND", 100, 400, 100, 300
+            pin: 3, input, "Hyst", 200, -400, 200, -300
+            pin: 4, power, "VDD", 0, -400, 0, -300
+            pin: 5, output, "Out", 400, 0, 300, 0
+            label: params.refdes, -250, 0, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "Temperature Switch with Selectable Hysteresis, Push-Pull, Active-High Output (Hot Option), SOT-23-5"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20002268B.pdf"
+            value: "MCP9502"
+            refdesPrefix: "U"
+
+# Low power, analog thermistor temperature sensor, ±2C accuracy, -40C to +125C, in SC-70-5
+def MCP9700AxNegativeELT():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "V_{OUT}", 400, 0, 300, 0
+            pin: 4, power, "V_{DD}", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+            description: "Low power, analog thermistor temperature sensor, ±2C accuracy, -40C to +125C, in SC-70-5"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20001942G.pdf"
+            value: "MCP9700Ax-ELT"
+            refdesPrefix: "U"
+
+# Low power, analog thermistor temperature sensor, ±4C accuracy, -40C to +150C, in SOT-23-3
+def MCP9700xNegativeHTT():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "V_{DD}", 0, -300, 0, -200
+            pin: 2, output, "V_{OUT}", 400, 0, 300, 0
+            pin: 3, power, "GND", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "Low power, analog thermistor temperature sensor, ±4C accuracy, -40C to +150C, in SOT-23-3"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/20001942g.pdf"
+            value: "MCP9700x-HTT"
+            refdesPrefix: "U"
+
+# 2-Wire High-Accuracy Temperature Sensor, No Serial Bus time-out, SOT-23-5
+def MCP9800AxNegativexOT():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, power, "V_{DD}", 0, -300, 0, -200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "ALERT", 400, 0, 300, 0
+            pin: 4, input, "SCLK", -400, 0, -300, 0
+            pin: 5, io, "SDA", -400, -100, -300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "2-Wire High-Accuracy Temperature Sensor, No Serial Bus time-out, SOT-23-5"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/21909d.pdf"
+            value: "MCP9800Ax-xOT"
+            refdesPrefix: "U"
+
+# ±0.25°C (±1°C) Typical (Maximum), Digital Temperature Sensor, DFN-8
+def MCP9804_DFN():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, io, "SDA", -400, -300, -300, -300
+            pin: 2, input, "SCL", -400, -200, -300, -200
+            pin: 3, output, "Alert", 400, 0, 300, 0
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, input, "A2", -400, 300, -300, 300
+            pin: 6, input, "A1", -400, 200, -300, 200
+            pin: 7, input, "A0", -400, 100, -300, 100
+            pin: 8, power, "V_{DD}", 0, -500, 0, -400
+            pin: 9, power, "EP/GND", 100, 500, 100, 400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.7x1.4mm"
+            description: "±0.25°C (±1°C) Typical (Maximum), Digital Temperature Sensor, DFN-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/22203b.pdf"
+            value: "MCP9804_DFN"
+            refdesPrefix: "U"
+
+# ±0.25°C (±1°C) Typical (Maximum), Digital Temperature Sensor, MSOP-8
+def MCP9804_MSOP():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, io, "SDA", -400, -300, -300, -300
+            pin: 2, input, "SCL", -400, -200, -300, -200
+            pin: 3, output, "Alert", 400, 0, 300, 0
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, input, "A2", -400, 300, -300, 300
+            pin: 6, input, "A1", -400, 200, -300, 200
+            pin: 7, input, "A0", -400, 100, -300, 100
+            pin: 8, power, "V_{DD}", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "±0.25°C (±1°C) Typical (Maximum), Digital Temperature Sensor, MSOP-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/22203b.pdf"
+            value: "MCP9804_MSOP"
+            refdesPrefix: "U"
+
+# ±1°C Accurate, 1.8V Digital Temperature Sensor, I²C, DFN-8
+def MCP9844xNegativexMN():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "A0", -400, 100, -300, 100
+            pin: 2, input, "A1", -400, 200, -300, 200
+            pin: 3, input, "A2", -400, 300, -300, 300
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "SDA", -400, -300, -300, -300
+            pin: 6, input, "SCL", -400, -200, -300, -200
+            pin: 7, output, "Event", 400, 0, 300, 0
+            pin: 8, power, "V_{DD}", 0, -500, 0, -400
+            pin: 9, power, "EP/GND", 100, 500, 100, 400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.36x1.46mm"
+            description: "±1°C Accurate, 1.8V Digital Temperature Sensor, I²C, DFN-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20005192B.pdf"
+            value: "MCP9844x-xMN"
+            refdesPrefix: "U"
+
+# NXP I2C-bus Fm+ digital temperature sensor and thermal watchdog, SO-8
+def PCT2075D():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, io, "SDA", 400, -100, 300, -100
+            pin: 2, input, "SCL", 400, 0, 300, 0
+            pin: 3, output, "OS", 400, 100, 300, 100
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, input, "A2", -400, 100, -300, 100
+            pin: 6, input, "A1", -400, 0, -300, 0
+            pin: 7, input, "A0", -400, -100, -300, -100
+            pin: 8, power, "VCC", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
+            description: "NXP I2C-bus Fm+ digital temperature sensor and thermal watchdog, SO-8"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCT2075.pdf"
+            value: "PCT2075D"
+            refdesPrefix: "U"
+
+# NXP I2C-bus Fm+ digital temperature sensor and thermal watchdog, TSSOP-8
+def PCT2075DP():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, io, "SDA", 400, -100, 300, -100
+            pin: 2, input, "SCL", 400, 0, 300, 0
+            pin: 3, output, "OS", 400, 100, 300, 100
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, input, "A2", -400, 100, -300, 100
+            pin: 6, input, "A1", -400, 0, -300, 0
+            pin: 7, input, "A0", -400, -100, -300, -100
+            pin: 8, power, "VCC", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-8_3x3mm_P0.65mm"
+            description: "NXP I2C-bus Fm+ digital temperature sensor and thermal watchdog, TSSOP-8"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCT2075.pdf"
+            value: "PCT2075DP"
+            refdesPrefix: "U"
+
+# PT100 platinum temperature sensor (RTD)
+def PT100():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -40, -100, 80, 200
+            line: -100, -85, -100, -110
+            path: "M", -100, 145, "L", -100, 55, "L", -110, 85, "L", -90, 85, "L", -100, 55, "L", -100, 65
+            path: "M", -70, -100, "L", -70, -60, "L", 70, 60, "L", 70, 100
+            path: "M", -70, 145, "L", -70, 55, "L", -80, 85, "L", -60, 85, "L", -70, 55, "L", -70, 65
+            arc: -126.513, -87.994, 7.168, 282.182, 24.688
+            arc: -109.999, -109.999, 10.001, 180.004, 269.996
+            arc: -110.001, -109.999, 10.001, 270.004, 359.996
+            arc: -109.999, -110.001, 10.001, 90.004, 179.996
+            arc: -109.999, -85.001, 10.001, 90.004, 179.996
+            arc: -110.001, -85.001, 10.001, 0.004, 89.996
+            arc: -104.137, -121.593, 22.375, 31.207, 105.19
+            pin: 1, 0, -150, 0, -100
+            pin: 2, 0, 150, 0, 100
+            label: params.refdes, -175, 0, anchor="middle", vanchor="middle"
+        params:
+            description: "PT100 platinum temperature sensor (RTD)"
+            datasheet: "https://www.heraeus.com/media/media/group/doc_group/products_1/hst/sot_to/de_15/to_92_d.pdf"
+            value: "PT100"
+            refdesPrefix: "TH"
+
+# I2C Temperature Sensor, ±1.0ºC, DFN-6
+def Si7050NegativeA20():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: 120, 0, 50, 75
+            line: 120, -125, 120, 0
+            line: 120, -125, 145, -125
+            line: 120, -100, 145, -100
+            line: 120, -75, 145, -75
+            line: 120, -50, 145, -50
+            line: 120, -25, 145, -25
+            line: 170, -125, 170, 0
+            circle: 145, 100, 50
+            arc: 145, -124.893, 25, 180.244, 359.756
+            pin: 1, io, "SDA", -400, 0, -300, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 5, power, "VDD", 0, -300, 0, -200
+            pin: 6, input, "SCL", -400, -100, -300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-6-1EP_3x3mm_P1mm_EP1.65x2.55mm"
+            description: "I2C Temperature Sensor, ±1.0ºC, DFN-6"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/Si7050-1-3-4-5-A20.pdf"
+            value: "Si7050-A20"
+            refdesPrefix: "U"
+
+# Temperature Sensor with I2C/SMBus Interface, SOT-23-6
+def TMP100():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            rect: 95, 50, 50, 75
+            line: 95, -75, 95, 50
+            line: 95, -75, 120, -75
+            line: 95, -50, 120, -50
+            line: 95, -25, 120, -25
+            line: 95, 0, 120, 0
+            line: 95, 25, 120, 25
+            line: 145, -75, 145, 50
+            circle: 120, 150, 50
+            arc: 120, -74.893, 25, 180.244, 359.756
+            pin: 1, input, "SCL", -400, -100, -300, -100
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, input, "ADD1", -400, 200, -300, 200
+            pin: 4, power, "V+", 0, -400, 0, -300
+            pin: 5, input, "ADD0", -400, 100, -300, 100
+            pin: 6, io, "SDA", -400, -200, -300, -200
+            label: params.refdes, 400, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Temperature Sensor with I2C/SMBus Interface, SOT-23-6"
+            datasheet: "http://www.ti.com/lit/gpn/tmp100"
+            value: "TMP100"
+            refdesPrefix: "U"
+
+# Digital Temperature Sensor with I2C/SMBus Interface, ±2°C, one-shot conversion, alert, SOT-23-6
+def TMP101():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            rect: 95, 50, 50, 75
+            line: 95, -75, 95, 50
+            line: 95, -75, 120, -75
+            line: 95, -50, 120, -50
+            line: 95, -25, 120, -25
+            line: 95, 0, 120, 0
+            line: 95, 25, 120, 25
+            line: 145, -75, 145, 50
+            circle: 120, 150, 50
+            arc: 120, -74.893, 25, 180.244, 359.756
+            pin: 1, input, "SCL", -400, -100, -300, -100
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, output, "ALERT", 400, -200, 300, -200
+            pin: 4, power, "V+", 0, -400, 0, -300
+            pin: 5, input, "ADD0", -400, 100, -300, 100
+            pin: 6, io, "SDA", -400, -200, -300, -200
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Digital Temperature Sensor with I2C/SMBus Interface, ±2°C, one-shot conversion, alert, SOT-23-6"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tmp101.pdf"
+            value: "TMP101"
+            refdesPrefix: "U"
+
+# Digital Temperature Sensor, ±3°C, low-Power, SMBus, 12 bit, Two-Wire Serial Interface, SOT-563
+def TMP102xxDRL():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            rect: 95, 50, 50, 75
+            line: 95, -75, 95, 50
+            line: 95, -75, 120, -75
+            line: 95, -50, 120, -50
+            line: 95, -25, 120, -25
+            line: 95, 0, 120, 0
+            line: 95, 25, 120, 25
+            line: 145, -75, 145, 50
+            circle: 120, 150, 50
+            arc: 120, -74.893, 25, 180.244, 359.756
+            pin: 1, input, "SCL", -400, -100, -300, -100
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, output, "ALERT", 400, -200, 300, -200
+            pin: 4, input, "ADD0", -400, 100, -300, 100
+            pin: 5, power, "V+", 0, -400, 0, -300
+            pin: 6, io, "SDA", -400, -200, -300, -200
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-563"
+            description: "Digital Temperature Sensor, ±3°C, low-Power, SMBus, 12 bit, Two-Wire Serial Interface, SOT-563"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tmp102.pdf"
+            value: "TMP102xxDRL"
+            refdesPrefix: "U"
+
+# I2C-bus digital temperature sensor and thermal watchdog, SO-8
+def TMP1075D():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, io, "SDA", 400, -100, 300, -100
+            pin: 2, input, "SCL", 400, 0, 300, 0
+            pin: 3, output, "ALERT", 400, 100, 300, 100
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, input, "A2", -400, 100, -300, 100
+            pin: 6, input, "A1", -400, 0, -300, 0
+            pin: 7, input, "A0", -400, -100, -300, -100
+            pin: 8, power, "V+", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
+            description: "I2C-bus digital temperature sensor and thermal watchdog, SO-8"
+            datasheet: "https://www.ti.com/lit/gpn/tmp1075"
+            value: "TMP1075D"
+            refdesPrefix: "U"
+
+# I2C-bus digital temperature sensor and thermal watchdog, VSSOP-8
+def TMP1075DGK():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, io, "SDA", 400, -100, 300, -100
+            pin: 2, input, "SCL", 400, 0, 300, 0
+            pin: 3, output, "ALERT", 400, 100, 300, 100
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, input, "A2", -400, 100, -300, 100
+            pin: 6, input, "A1", -400, 0, -300, 0
+            pin: 7, input, "A0", -400, -100, -300, -100
+            pin: 8, power, "V+", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+            description: "I2C-bus digital temperature sensor and thermal watchdog, VSSOP-8"
+            datasheet: "https://www.ti.com/lit/gpn/tmp1075"
+            value: "TMP1075DGK"
+            refdesPrefix: "U"
+
+# I2C-bus digital temperature sensor and thermal watchdog, WSON-8
+def TMP1075DSG():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, io, "SDA", 400, -100, 300, -100
+            pin: 2, input, "SCL", 400, 0, 300, 0
+            pin: 3, output, "ALERT", 400, 100, 300, 100
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, input, "A2", -400, 100, -300, 100
+            pin: 6, input, "A1", -400, 0, -300, 0
+            pin: 7, input, "A0", -400, -100, -300, -100
+            pin: 8, power, "V+", 0, -300, 0, -200
+            pin: 9, "EP", -100, 300, -100, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias"
+            description: "I2C-bus digital temperature sensor and thermal watchdog, WSON-8"
+            datasheet: "https://www.ti.com/lit/gpn/tmp1075"
+            value: "TMP1075DSG"
+            refdesPrefix: "U"
+
+# Digital Temperature Sensor with I2C/SMBus Interface, +/-1° C accurate, address pin, X2SON
+def TMP110D():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            rect: 95, 50, 50, 75
+            line: 95, -75, 95, 50
+            line: 95, -75, 120, -75
+            line: 95, -50, 120, -50
+            line: 95, -25, 120, -25
+            line: 95, 0, 120, 0
+            line: 95, 25, 120, 25
+            line: 145, -75, 145, 50
+            circle: 120, 150, 50
+            arc: 120, -74.893, 25, 180.244, 359.756
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, input, "SCL", -400, -100, -300, -100
+            pin: 3, input, "ADD0", -400, 100, -300, 100
+            pin: 4, io, "SDA", -400, -200, -300, -200
+            pin: 5, power, "V+", 0, -400, 0, -300
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:Texas_X2SON-5_0.8x0.8mm_P0.48mm"
+            description: "Digital Temperature Sensor with I2C/SMBus Interface, +/-1° C accurate, address pin, X2SON"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tmp110.pdf"
+            value: "TMP110D"
+            refdesPrefix: "U"
+
+# Ultra-Small 0.76x0.76x0.15mm, 1.08..1.98V Supply, High Accuracy I2C 16-bit Digital Temperature Sensor, BGA-4
+def TMP114():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            rect: 95, 50, 50, 75
+            line: 95, -75, 95, 50
+            line: 95, -75, 120, -75
+            line: 95, -50, 120, -50
+            line: 95, -25, 120, -25
+            line: 95, 0, 120, 0
+            line: 95, 25, 120, 25
+            line: 145, -75, 145, 50
+            circle: 120, 150, 50
+            arc: 120, -74.893, 25, 180.244, 359.756
+            pin: 1, io, "SDA", -400, -200, -300, -200
+            pin: 2, input, "SCL", -400, -100, -300, -100
+            pin: 3, power, "V+", 0, -400, 0, -300
+            pin: 4, power, "GND", 0, 400, 0, 300
+            label: params.refdes, 100, 400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:Texas_PicoStar_BGA-4_0.758x0.758mm_Layout2x2_P0.4mm"
+            description: "Ultra-Small 0.76x0.76x0.15mm, 1.08..1.98V Supply, High Accuracy I2C 16-bit Digital Temperature Sensor, BGA-4"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tmp114.pdf"
+            value: "TMP114"
+            refdesPrefix: "U"
+
+# Digital Temperature Sensor with I2C/SMBus Interface, 16 bits, ±0.3°C, one-shot conversion, alert, nist traceable, EEPROM, DSBGA
+def TMP117xxYBG():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            rect: 95, 50, 50, 75
+            line: 95, -75, 95, 50
+            line: 95, -75, 120, -75
+            line: 95, -50, 120, -50
+            line: 95, -25, 120, -25
+            line: 95, 0, 120, 0
+            line: 95, 25, 120, 25
+            line: 145, -75, 145, 50
+            circle: 120, 150, 50
+            arc: 120, -74.893, 25, 180.244, 359.756
+            pin: 1, io, "SDA", -400, -200, -300, -200
+            pin: 2, input, "SCL", -400, -100, -300, -100
+            pin: 3, input, "ADD0", -400, 100, -300, 100
+            pin: 4, power, "V+", 0, -400, 0, -300
+            pin: 5, power, "GND", 0, 400, 0, 300
+            pin: 6, output, "ALERT", 400, -200, 300, -200
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:Texas_DSBGA-6_0.95x1.488mm_Layout2x3_P0.4mm"
+            description: "Digital Temperature Sensor with I2C/SMBus Interface, 16 bits, ±0.3°C, one-shot conversion, alert, nist traceable, EEPROM, DSBGA"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tmp117.pdf"
+            value: "TMP117xxYBG"
+            refdesPrefix: "U"
+
+# 1-Wire digital temperature sensor and thermal watchdog with EEPROM, VSSOP-8
+def TMP1826DGK():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            rect: 45, 0, 50, 75
+            line: 45, -125, 45, 0
+            line: 45, -125, 70, -125
+            line: 45, -100, 70, -100
+            line: 45, -75, 70, -75
+            line: 45, -50, 70, -50
+            line: 45, -25, 70, -25
+            line: 95, -125, 95, 0
+            circle: 70, 100, 50
+            arc: 70, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "V+", 0, -400, 0, -300
+            pin: 2, io, "SDQ", -400, -200, -300, -200
+            pin: 3, input, "ADDR", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, output, "IO3", 400, 200, 300, 200
+            pin: 6, output, "IO0", 400, 0, 300, 0
+            pin: 7, output, "IO1", 400, 100, 300, 100
+            pin: 8, output, "~{ALERT}", 400, -200, 300, -200
+            label: params.refdes, -260, -360, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+            description: "1-Wire digital temperature sensor and thermal watchdog with EEPROM, VSSOP-8"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tmp1826.pdf"
+            value: "TMP1826DGK"
+            refdesPrefix: "U"
+
+# Analog thermistor temperature sensor, ±2.5C accuracy, -55C to +130C, SC-70-5
+def TMP20AIDCK():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "V_{OUT}", 400, 0, 300, 0
+            pin: 4, power, "V_{DD}", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+            description: "Analog thermistor temperature sensor, ±2.5C accuracy, -55C to +130C, SC-70-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tmp20.pdf"
+            value: "TMP20AIDCK"
+            refdesPrefix: "U"
+
+# Analog thermistor temperature sensor, ±2.5C accuracy, -55C to +130C, SOT-563-6
+def TMP20AIDRL():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "V_{OUT}", 400, 0, 300, 0
+            pin: 4, power, "V_{DD}", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-563"
+            description: "Analog thermistor temperature sensor, ±2.5C accuracy, -55C to +130C, SOT-563-6"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tmp20.pdf"
+            value: "TMP20AIDRL"
+            refdesPrefix: "U"
+
+# Low Voltage Temperature Sensor, SOIC-8
+def TMP36xS():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, output, "V_{OUT}", 500, 0, 400, 0
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, input, "~{SHUTDOWN}", -500, 0, -400, 0
+            pin: 8, power, "+Vs", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Low Voltage Temperature Sensor, SOIC-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/TMP35_36_37.pdf"
+            value: "TMP36xS"
+            refdesPrefix: "U"
+
+# - Remote and Local TEMPERATURE SENSOR
+def TMP411():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "V+", 0, -400, 0, -300
+            pin: 2, "D+", -400, 100, -300, 100
+            pin: 3, "D-", -400, 200, -300, 200
+            pin: 4, output, "~{THERM}", 400, 100, 300, 100
+            pin: 5, power, "GND", 0, 400, 0, 300
+            pin: 6, output, "~{ALERT}", 400, 200, 300, 200
+            pin: 7, io, "SDA", 400, -200, 300, -200
+            pin: 8, input, "SCL", 400, -100, 300, -100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "- Remote and Local TEMPERATURE SENSOR"
+            datasheet: "http://www.ti.com.cn/cn/lit/ds/symlink/tmp411.pdf"
+            value: "TMP411"
+            refdesPrefix: "U"
+
+# Texas Instruments High-Accuracy Remote and Local Temperature Sensor with Pin-Programmable Bus Address, WQFN-10
+def TMP461xxRUN():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            rect: 100, -175, 50, 75
+            line: 100, -300, 100, -175
+            line: 100, -300, 125, -300
+            line: 100, -275, 125, -275
+            line: 100, -250, 125, -250
+            line: 100, -225, 125, -225
+            line: 100, -200, 125, -200
+            line: 150, -300, 150, -175
+            circle: 125, -75, 50
+            arc: 125, -299.893, 25, 180.244, 359.756
+            pin: 1, power, "V+", 0, -500, 0, -400
+            pin: 2, "D+", 500, -300, 400, -300
+            pin: 3, "D-", 500, 200, 400, 200
+            pin: 4, output, "~{THERM}", -500, 0, -400, 0
+            pin: 5, "A0", -500, 200, -400, 200
+            pin: 6, power, "GND", 0, 500, 0, 400
+            pin: 7, output, "~{ALERT/THERM2}", -500, 100, -400, 100
+            pin: 8, io, "SDA", -500, -300, -400, -300
+            pin: 9, input, "SCL", -500, -200, -400, -200
+            pin: 10, "A1", -500, 300, -400, 300
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:Texas_RUN0010A_WQFN-10_2x2mm_P0.5mm"
+            description: "Texas Instruments High-Accuracy Remote and Local Temperature Sensor with Pin-Programmable Bus Address, WQFN-10"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tmp461.pdf"
+            value: "TMP461xxRUN"
+            refdesPrefix: "U"
+
+# Texas Instruments 5-Channel (4-Remote and 1-Local), High-Accuracy Temperature Sensor with Pin-Programmable Bus Address, VQFN-16
+def TMP464xxRGT():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            rect: 100, -175, 50, 75
+            line: 100, -300, 100, -175
+            line: 100, -300, 125, -300
+            line: 100, -275, 125, -275
+            line: 100, -250, 125, -250
+            line: 100, -225, 125, -225
+            line: 100, -200, 125, -200
+            line: 150, -300, 150, -175
+            circle: 125, -75, 50
+            arc: 125, -299.893, 25, 180.244, 359.756
+            pin: 3, "D4+", 500, 0, 400, 0
+            pin: 4, "D3+", 500, -100, 400, -100
+            pin: 5, "D2+", 500, -200, 400, -200
+            pin: 6, "D1+", 500, -300, 400, -300
+            pin: 7, "D-", 500, 200, 400, 200
+            pin: 8, power, "GND", 0, 500, 0, 400
+            pin: 9, "ADD", -500, 300, -400, 300
+            pin: 10, output, "~{THERM}", -500, 0, -400, 0
+            pin: 11, output, "~{THERM2}", -500, 100, -400, 100
+            pin: 12, io, "SDA", -500, -300, -400, -300
+            pin: 13, input, "SCL", -500, -200, -400, -200
+            pin: 14, power, "V+", 0, -500, 0, -400
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm"
+            description: "Texas Instruments 5-Channel (4-Remote and 1-Local), High-Accuracy Temperature Sensor with Pin-Programmable Bus Address, VQFN-16"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tmp464.pdf"
+            value: "TMP464xxRGT"
+            refdesPrefix: "U"
+
+# Texas Instruments 9-Channel (8-Remote and 1-Local), High-Accuracy Temperature Sensor with Pin-Programmable Bus Address, VQFN-16
+def TMP468xxRGT():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1200
+            rect: 100, -375, 50, 75
+            line: 100, -500, 100, -375
+            line: 100, -500, 125, -500
+            line: 100, -475, 125, -475
+            line: 100, -450, 125, -450
+            line: 100, -425, 125, -425
+            line: 100, -400, 125, -400
+            line: 150, -500, 150, -375
+            circle: 125, -275, 50
+            arc: 125, -499.893, 25, 180.244, 359.756
+            pin: 1, "D6+", 500, 300, 400, 300
+            pin: 2, "D5+", 500, 200, 400, 200
+            pin: 3, "D4+", 500, -200, 400, -200
+            pin: 4, "D3+", 500, -300, 400, -300
+            pin: 5, "D2+", 500, -400, 400, -400
+            pin: 6, "D1+", 500, -500, 400, -500
+            pin: 7, "D-", 500, 0, 400, 0
+            pin: 8, power, "GND", 0, 700, 0, 600
+            pin: 9, "ADD", -500, 100, -400, 100
+            pin: 10, output, "~{THERM}", -500, -200, -400, -200
+            pin: 11, output, "~{THERM2}", -500, -100, -400, -100
+            pin: 12, io, "SDA", -500, -500, -400, -500
+            pin: 13, input, "SCL", -500, -400, -400, -400
+            pin: 14, power, "V+", 0, -700, 0, -600
+            pin: 15, "D8+", 500, 500, 400, 500
+            pin: 16, "D7+", 500, 400, 400, 400
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm"
+            description: "Texas Instruments 9-Channel (8-Remote and 1-Local), High-Accuracy Temperature Sensor with Pin-Programmable Bus Address, VQFN-16"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tmp468.pdf"
+            value: "TMP468xxRGT"
+            refdesPrefix: "U"
+
+# Digital temperature sensor, range -50 ... +150 °C, 0.5 K accuracy, SO-8
+def TSIC206NegativeSO8():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "V+", 0, -300, 0, -200
+            pin: 2, output, "Signal", 400, 0, 300, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Digital temperature sensor, range -50 ... +150 °C, 0.5 K accuracy, SO-8"
+            datasheet: "https://shop.bb-sensors.com/out/media/Datasheet_Digital_Semiconductor_temperatur_sensor_TSIC.pdf"
+            value: "TSIC206-SO8"
+            refdesPrefix: "U"
+
+# Digital temperature sensor, range -50 ... +150 °C, 0.5 K accuracy, TO-92
+def TSIC206NegativeTO92():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            rect: -200, 0, 50, 75
+            line: -200, -125, -200, 0
+            line: -200, -125, -175, -125
+            line: -200, -100, -175, -100
+            line: -200, -75, -175, -75
+            line: -200, -50, -175, -50
+            line: -200, -25, -175, -25
+            line: -150, -125, -150, 0
+            circle: -175, 100, 50
+            arc: -175, -124.893, 25, 180.244, 359.756
+            pin: 1, power, "V+", 0, -300, 0, -200
+            pin: 2, output, "Signal", 400, 0, 300, 0
+            pin: 3, power, "GND", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "Digital temperature sensor, range -50 ... +150 °C, 0.5 K accuracy, TO-92"
+            datasheet: "https://shop.bb-sensors.com/out/media/Datasheet_Digital_Semiconductor_temperatur_sensor_TSIC.pdf"
+            value: "TSIC206-TO92"
+            refdesPrefix: "U"
+
+# Precision Thermocouple Amplifiers with Cold Junction Compensation, K-Type Thermocouple, 0 to 50C, MSOP-8
+def AD8495():
+    comp = AD8494()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ad8494_8495_8496_8497.pdf"
+    return comp
+
+# Precision Thermocouple Amplifiers with Cold Junction Compensation, J-Type Thermocouple, 25 to 100C, MSOP-8
+def AD8496():
+    comp = AD8494()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ad8494_8495_8496_8497.pdf"
+    return comp
+
+# Precision Thermocouple Amplifiers with Cold Junction Compensation, K-Type Thermocouple, 25 to 100C, MSOP-8
+def AD8497():
+    comp = AD8494()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ad8494_8495_8496_8497.pdf"
+    return comp
+
+# 1-Wire Digital Thermometer and Thermostat, SOIC-8 (150 mil)
+def DS1621S():
+    comp = DS1621()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/DS1621.pdf"
+    return comp
+
+# 1-Wire Digital Thermometer and Thermostat, SOIC-8 (208 mil)
+def DS1621V():
+    comp = DS1621()
+    comp.footprint = "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/DS1621.pdf"
+    return comp
+
+# Programmable Digital Thermostat and Thermometer TO-92
+def DS1821C():
+    comp = MAX31820()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/DS1821.pdf"
+    return comp
+
+# Econo 1-Wire Digital Thermometer TO-92
+def DS1822():
+    comp = MAX31820()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/DS1822.pdf"
+    return comp
+
+# Econo 1-Wire Parasite-Power Digital Thermometer TO-92
+def DS1822NegativePAR():
+    comp = MAX31820PAR()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/DS1822-PAR.pdf"
+    return comp
+
+# Programmable Resolution 1-Wire Digital Thermometer With 4-Bit ID MSOP-8
+def DS1825():
+    comp = MAX31826()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/DS1825.pdf"
+    return comp
+
+# Programmable Resolution 1-Wire Digital Thermometer TO-92
+def DS18B20():
+    comp = MAX31820()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/DS18B20.pdf"
+    return comp
+
+# 1-Wire Parasite-Power Digital Thermometer TO-92
+def DS18B20NegativePAR():
+    comp = MAX31820PAR()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/DS18B20-PAR.pdf"
+    return comp
+
+# Programmable Resolution 1-Wire Digital Thermometer SOIC-8
+def DS18B20Z():
+    comp = DS1822Z()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/DS18B20.pdf"
+    return comp
+
+# High-Precision 1-Wire Digital Thermometer TO-92
+def DS18S20():
+    comp = MAX31820()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/DS18S20.pdf"
+    return comp
+
+# 1-Wire Parasite-Power Digital Thermometer TO-92
+def DS18S20NegativePAR():
+    comp = MAX31820PAR()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/DS18S20-PAR.pdf"
+    return comp
+
+# High-Precision 1-Wire Digital Thermometer SOIC-8
+def DS18S20Z():
+    comp = DS1822Z()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/DS18S20.pdf"
+    return comp
+
+# KTY10/KT100 series silicon temperature sensors
+def KT100():
+    comp = KTY81()
+    comp.datasheet = "http://www.b-kainka.de/Daten/Sensor/kty10.pdf"
+    return comp
+
+# KTY10/KT100 series silicon temperature sensors
+def KTY10():
+    comp = KTY81()
+    comp.datasheet = "http://www.b-kainka.de/Daten/Sensor/kty10.pdf"
+    return comp
+
+# KTY84 series silicon temperature sensors, polarized, SOD68
+def KTY84():
+    comp = KTY83()
+    comp.footprint = "Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/KTY84_SER.pdf"
+    return comp
+
+# Precision Temperature Sensor, Accuracy at 30°C ±4°C to ±5°C Maximum, SC70
+def LM20CIM7():
+    comp = LM20BIM7()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm20.pdf"
+    return comp
+
+# 11 to 14 Bit digital temperature sensor with 2 wire interface, SOT23-6
+def LM73Negative1():
+    comp = LM73()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm73.pdf"
+    return comp
+
+# Digital Temperature Sensor & Thermal Watchdog with LP on I2C and bus fault timeout, SOIC-8 and VSSOP-8
+def LM75B():
+    comp = LM75C()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm75b.pdf"
+    return comp
+
+# Cold Junction E-type Thermocouple Interface, SPI, SOIC-8
+def MAX31855EASA():
+    comp = MAX31855KASA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX31855.pdf"
+    return comp
+
+# Cold Junction J-type Thermocouple Interface, SPI, SOIC-8
+def MAX31855JASA():
+    comp = MAX31855KASA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX31855.pdf"
+    return comp
+
+# Cold Junction N-type Thermocouple Interface, SPI, SOIC-8
+def MAX31855NASA():
+    comp = MAX31855KASA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX31855.pdf"
+    return comp
+
+# Cold Junction R-type Thermocouple Interface, SPI, SOIC-8
+def MAX31855RASA():
+    comp = MAX31855KASA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX31855.pdf"
+    return comp
+
+# Cold Junction S-type Thermocouple Interface, SPI, SOIC-8
+def MAX31855SASA():
+    comp = MAX31855KASA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX31855.pdf"
+    return comp
+
+# Cold Junction T-type Thermocouple Interface, SPI, SOIC-8
+def MAX31855TASA():
+    comp = MAX31855KASA()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX31855.pdf"
+    return comp
+
+# Temperature Switch with Selectable Hysteresis, Open-Drain, Active-Low Output (Cold Option), SOT-23-5
+def MCP9503():
+    comp = MCP9501()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20002268B.pdf"
+    return comp
+
+# Temperature Switch with Selectable Hysteresis, Push-Pull, Active-High Output (Cold Option), SOT-23-5
+def MCP9504():
+    comp = MCP9502()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20002268B.pdf"
+    return comp
+
+# Low power, analog thermistor temperature sensor, ±2C accuracy, -40C to +125C, in SOT-23-3
+def MCP9700AxNegativeETT():
+    comp = MCP9700xNegativeHTT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/20001942g.pdf"
+    return comp
+
+# Low power, analog thermistor temperature sensor, ±2C accuracy, -40C to +150C, in SC-70-5
+def MCP9700AxNegativeHLT():
+    comp = MCP9700AxNegativeELT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/20001942g.pdf"
+    return comp
+
+# Low power, analog thermistor temperature sensor, ±2C accuracy, -40C to +150C, in SOT-23-3
+def MCP9700AxNegativeHTT():
+    comp = MCP9700xNegativeHTT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/20001942g.pdf"
+    return comp
+
+# Low power, analog thermistor temperature sensor, ±4C accuracy, -40C to +125C, in SC-70-5
+def MCP9700xNegativeELT():
+    comp = MCP9700AxNegativeELT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/20001942g.pdf"
+    return comp
+
+# Low power, analog thermistor temperature sensor, ±4C accuracy, -40C to +125C, in SOT-23-3
+def MCP9700xNegativeETT():
+    comp = MCP9700xNegativeHTT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/20001942g.pdf"
+    return comp
+
+# Low power, analog thermistor temperature sensor, ±4C accuracy, -40C to +150C, in SC-70-5
+def MCP9700xNegativeHLT():
+    comp = MCP9700AxNegativeELT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/20001942g.pdf"
+    return comp
+
+# 2-Wire High-Accuracy Temperature Sensor, Serial Bus time-out 35 ms, SOT-23-5
+def MCP9802AxNegativexOT():
+    comp = MCP9800AxNegativexOT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/21909d.pdf"
+    return comp
+
+# ±0.25°C (±0.5°C) Typical (Maximum), Digital Temperature Sensor, DFN-8
+def MCP9808_DFN():
+    comp = MCP9804_DFN()
+    comp.footprint = "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.7x1.4mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/MCP9808-0.5C-Maximum-Accuracy-Digital-Temperature-Sensor-Data-Sheet-DS20005095B.pdf"
+    return comp
+
+# ±0.25°C (±0.5°C) Typical (Maximum), Digital Temperature Sensor, MSOP-8
+def MCP9808_MSOP():
+    comp = MCP9804_MSOP()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/22203b.pdf"
+    return comp
+
+# PT1000 platinum temperature sensor (RTD)
+def PT1000():
+    comp = PT100()
+    comp.datasheet = "https://www.heraeus.com/media/media/group/doc_group/products_1/hst/sot_to/de_15/to_92_d.pdf"
+    return comp
+
+# PT500 platinum temperature sensor (RTD)
+def PT500():
+    comp = PT100()
+    comp.datasheet = "https://www.heraeus.com/media/media/group/doc_group/products_1/hst/sot_to/de_15/to_92_d.pdf"
+    return comp
+
+# I2C Temperature Sensor, ±0.1ºC, DFN-6
+def Si7051NegativeA20():
+    comp = Si7050NegativeA20()
+    comp.footprint = "Package_DFN_QFN:DFN-6-1EP_3x3mm_P1mm_EP1.65x2.55mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si7050-1-3-4-5-A20.pdf"
+    return comp
+
+# I2C Temperature Sensor, ±0.3ºC, DFN-6
+def Si7053NegativeA20():
+    comp = Si7050NegativeA20()
+    comp.footprint = "Package_DFN_QFN:DFN-6-1EP_3x3mm_P1mm_EP1.65x2.55mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si7050-1-3-4-5-A20.pdf"
+    return comp
+
+# I2C Temperature Sensor, ±0.4ºC, DFN-6
+def Si7054NegativeA20():
+    comp = Si7050NegativeA20()
+    comp.footprint = "Package_DFN_QFN:DFN-6-1EP_3x3mm_P1mm_EP1.65x2.55mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si7050-1-3-4-5-A20.pdf"
+    return comp
+
+# I2C Temperature Sensor, ±0.5ºC, DFN-6
+def Si7055NegativeA20():
+    comp = Si7050NegativeA20()
+    comp.footprint = "Package_DFN_QFN:DFN-6-1EP_3x3mm_P1mm_EP1.65x2.55mm"
+    comp.datasheet = "https://www.silabs.com/documents/public/data-sheets/Si7050-1-3-4-5-A20.pdf"
+    return comp
+
+# Precision Temperature-to-Voltage Converter, 10mV/ºC, -40ºC to +125ºC, ±2.0ºC (max), 2.5V to 5.5V, SOT-23
+def TC1047AxNB():
+    comp = MCP9700xNegativeHTT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/21498D.pdf"
+    return comp
+
+# Precision Temperature-to-Voltage Converter, 10mV/ºC, -40ºC to +125ºC, ±2.0ºC (max), 2.7V to 4.4V, SOT-23
+def TC1047xNB():
+    comp = MCP9700xNegativeHTT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/21498D.pdf"
+    return comp
+
+# Digital Temperature Sensor with I2C/SMBus/Two-wire Interface, 12 bits, ±1°C, one-shot conversion, alert, nist traceable, SOT-563
+def TMP112xxDRL():
+    comp = TMP102xxDRL()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-563"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tmp112.pdf"
+    return comp
+
+# Digital Temperature Sensor with I2C/SMBus Interface, 16 bits, ±0.3°C,  one-shot conversion, alert, nist traceable, EEPROM, WSON
+def TMP116xxDRV():
+    comp = TMP102xxDRL()
+    comp.footprint = "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tmp116.pdf"
+    return comp
+
+# Digital Temperature Sensor with I2C/SMBus Interface, 16 bits, ±0.3°C, one-shot conversion, alert, nist traceable, EEPROM, WSON
+def TMP117xxDRV():
+    comp = TMP102xxDRL()
+    comp.footprint = "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tmp117.pdf"
+    return comp
+
+# Ultra-High Accuracy, Low-Power, Digital Temperature Sensor With SMBus and I2C-Compatible Interface, DSBGA-6
+def TMP119AIYBGR():
+    comp = TMP117xxYBG()
+    comp.footprint = "Package_BGA:Texas_DSBGA-6_0.95x1.488mm_Layout2x3_P0.4mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tmp119.pdf"
+    return comp
+
+# Digital temperature sensor, range -50 ... +150 °C, 0.3 K accuracy, SO-8
+def TSIC306NegativeSO8():
+    comp = TSIC206NegativeSO8()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://shop.bb-sensors.com/out/media/Datasheet_Digital_Semiconductor_temperatur_sensor_TSIC.pdf"
+    return comp
+
+# Digital temperature sensor, range -50 ... +150 °C, 0.3 K accuracy, TO-92
+def TSIC306NegativeTO92():
+    comp = TSIC206NegativeTO92()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "https://shop.bb-sensors.com/out/media/Datasheet_Digital_Semiconductor_temperatur_sensor_TSIC.pdf"
+    return comp

@@ -1,0 +1,76 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# HITAG RF Reader Device, SOIC-14
+def HTRC11001T():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -450, -650, 900, 1300
+            pin: 1, power, "VSS", 0, 800, 0, 650
+            pin: 2, output, "TX2", 600, -300, 450, -300
+            pin: 3, power, "VDD", 0, -800, 0, -650
+            pin: 4, output, "TX1", 600, -500, 450, -500
+            pin: 5, input, "MODE", -600, 0, -450, 0
+            pin: 6, input, "XTAL1", -600, 300, -450, 300
+            pin: 7, output, "XTAL2", -600, 500, -450, 500
+            pin: 8, input, "SCLK", -600, -500, -450, -500
+            pin: 9, input, "DIN", -600, -300, -450, -300
+            pin: 10, output, "DOUT", -600, -200, -450, -200
+            pin: 12, "CEXT", 600, 300, 450, 300
+            pin: 13, "QGND", 600, 500, 450, 500
+            pin: 14, input, "RX", 600, 0, 450, 0
+            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+            description: "HITAG RF Reader Device, SOIC-14"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/037031.pdf"
+            value: "HTRC11001T"
+            refdesPrefix: "U"
+
+# NFC frontend.  ISO/IEC 14443A&B, MIFARE®, FeliCa and NFC Forum tag types, HVQFN-32
+def PN5120A0HN1():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, input, "A1", -700, 0, -600, 0
+            pin: 2, power, "PVDD", -200, -1000, -200, -900
+            pin: 3, power, "DVDD", -100, -1000, -100, -900
+            pin: 4, power, "DVSS", -100, 1000, -100, 900
+            pin: 5, power, "PVSS", -200, 1000, -200, 900
+            pin: 6, input, "~{NRSTPD}", -700, -700, -600, -700
+            pin: 7, input, "SIGIN", 700, -300, 600, -300
+            pin: 8, output, "SIGOUT", 700, -200, 600, -200
+            pin: 9, power, "SVDD", 0, -1000, 0, -900
+            pin: 10, power, "TVSS", 100, 1000, 100, 900
+            pin: 11, output, "TX1", 700, 0, 600, 0
+            pin: 12, power, "TVDD", 100, -1000, 100, -900
+            pin: 13, output, "TX2", 700, 100, 600, 100
+            pin: 15, power, "AVDD", 200, -1000, 200, -900
+            pin: 16, power, "VMID", 400, -1000, 400, -900
+            pin: 17, input, "RX", -700, -500, -600, -500
+            pin: 18, power, "AVSS", 200, 1000, 200, 900
+            pin: 19, output, "AUX1", 700, 300, 600, 300
+            pin: 20, output, "AUX2", 700, 400, 600, 400
+            pin: 21, input, "OSCIN", 700, 700, 600, 700
+            pin: 22, output, "OSCOUT", 700, 600, 600, 600
+            pin: 23, output, "IRQ", 700, -500, 600, -500
+            pin: 24, input, "ALE", -700, -300, -600, -300
+            pin: 25, io, "D1", -700, 200, -600, 200
+            pin: 26, io, "D2", -700, 300, -600, 300
+            pin: 27, io, "D3", -700, 400, -600, 400
+            pin: 28, io, "D4", -700, 500, -600, 500
+            pin: 29, io, "D5", -700, 600, -600, 600
+            pin: 30, io, "D6", -700, 700, -600, 700
+            pin: 31, io, "D7", -700, 800, -600, 800
+            pin: 32, input, "A0", -700, -100, -600, -100
+            pin: 33, "EP", 0, 1000, 0, 900
+            label: params.refdes, -600, -1000, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:HVQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+            description: "NFC frontend.  ISO/IEC 14443A&B, MIFARE®, FeliCa and NFC Forum tag types, HVQFN-32"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PN512.pdf"
+            value: "PN5120A0HN1"
+            refdesPrefix: "U"

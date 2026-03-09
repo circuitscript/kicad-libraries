@@ -1,0 +1,3004 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# 64 LEDs, I2C Interfaced LED Driver with Keyscan, TQFN-24
+def AS1115NegativeBQFT():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1100, 1000, 2200
+            pin: 1, output, "DIG2", 600, 200, 500, 200
+            pin: 2, output, "DIG3", 600, 300, 500, 300
+            pin: 3, power, "GND", 0, 1200, 0, 1100
+            pin: 4, output, "DIG4", 600, 400, 500, 400
+            pin: 5, output, "DIG5", 600, 500, 500, 500
+            pin: 6, output, "DIG6", 600, 600, 500, 600
+            pin: 7, output, "DIG7", 600, 700, 500, 700
+            pin: 8, output, "KEYA", 600, 900, 500, 900
+            pin: 9, output, "KEYB", 600, 1000, 500, 1000
+            pin: 10, "ISET", -600, -600, -500, -600
+            pin: 11, input, "SCL", -600, -400, -500, -400
+            pin: 12, output, "SEGA", 600, -1000, 500, -1000
+            pin: 13, output, "SEGF", 600, -500, 500, -500
+            pin: 14, output, "SEGB", 600, -900, 500, -900
+            pin: 15, output, "SEGG", 600, -400, 500, -400
+            pin: 16, power, "VDD", 0, -1200, 0, -1100
+            pin: 17, output, "SEGC", 600, -800, 500, -800
+            pin: 18, output, "SEGE", 600, -600, 500, -600
+            pin: 19, output, "SEGDP", 600, -200, 500, -200
+            pin: 20, output, "SEGD", 600, -700, 500, -700
+            pin: 21, output, "IRQ", -600, -100, -500, -100
+            pin: 22, io, "SDA", -600, -300, -500, -300
+            pin: 23, output, "DIG0", 600, 0, 500, 0
+            pin: 24, output, "DIG1", 600, 100, 500, 100
+            pin: 25, "EP", -100, 1200, -100, 1100
+            label: params.refdes, -400, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:TQFN-24-1EP_4x4mm_P0.5mm_EP2.8x2.8mm_PullBack_ThermalVias"
+            description: "64 LEDs, I2C Interfaced LED Driver with Keyscan, TQFN-24"
+            datasheet: "https://ams.com/documents/20143/36005/AS1115_DS000206_1-00.pdf/3d3e6d35-b184-1329-adf9-2d769eb2404f"
+            value: "AS1115-BQFT"
+            refdesPrefix: "U"
+
+# 64 LEDs, I2C Interfaced LED Driver with Keyscan, QSOP-24
+def AS1115NegativeBSST():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1100, 1000, 2200
+            pin: 1, io, "SDA", -600, -300, -500, -300
+            pin: 2, output, "DIG0", 600, 0, 500, 0
+            pin: 3, output, "DIG1", 600, 100, 500, 100
+            pin: 4, output, "DIG2", 600, 200, 500, 200
+            pin: 5, output, "DIG3", 600, 300, 500, 300
+            pin: 6, power, "GND", 0, 1200, 0, 1100
+            pin: 7, output, "DIG4", 600, 400, 500, 400
+            pin: 8, output, "DIG5", 600, 500, 500, 500
+            pin: 9, output, "DIG6", 600, 600, 500, 600
+            pin: 10, output, "DIG7", 600, 700, 500, 700
+            pin: 11, output, "KEYA", 600, 900, 500, 900
+            pin: 12, output, "KEYB", 600, 1000, 500, 1000
+            pin: 13, "ISET", -600, -600, -500, -600
+            pin: 14, input, "SCL", -600, -400, -500, -400
+            pin: 15, output, "SEGA", 600, -1000, 500, -1000
+            pin: 16, output, "SEGF", 600, -500, 500, -500
+            pin: 17, output, "SEGB", 600, -900, 500, -900
+            pin: 18, output, "SEGG", 600, -400, 500, -400
+            pin: 19, power, "VDD", 0, -1200, 0, -1100
+            pin: 20, output, "SEGC", 600, -800, 500, -800
+            pin: 21, output, "SEGE", 600, -600, 500, -600
+            pin: 22, output, "SEGDP", 600, -200, 500, -200
+            pin: 23, output, "SEGD", 600, -700, 500, -700
+            pin: 24, output, "IRQ", -600, -100, -500, -100
+            label: params.refdes, -400, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:QSOP-24_3.9x8.7mm_P0.635mm"
+            description: "64 LEDs, I2C Interfaced LED Driver with Keyscan, QSOP-24"
+            datasheet: "https://ams.com/documents/20143/36005/AS1115_DS000206_1-00.pdf/3d3e6d35-b184-1329-adf9-2d769eb2404f"
+            value: "AS1115-BSST"
+            refdesPrefix: "U"
+
+# 16 multi-function led driver and gpio controller with i2c interface
+def AW9523B():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -900, 600, 1800
+            pin: 1, io, "P1_0", 400, 100, 300, 100
+            pin: 2, io, "P1_1", 400, 200, 300, 200
+            pin: 3, io, "P1_2", 400, 300, 300, 300
+            pin: 4, io, "P1_3", 400, 400, 300, 400
+            pin: 5, io, "P0_0", 400, -800, 300, -800
+            pin: 6, io, "P0_1", 400, -700, 300, -700
+            pin: 7, io, "P0_2", 400, -600, 300, -600
+            pin: 8, io, "P0_3", 400, -500, 300, -500
+            pin: 9, power, "GND", 0, 1000, 0, 900
+            pin: 10, io, "P0_4", 400, -400, 300, -400
+            pin: 11, io, "P0_5", 400, -300, 300, -300
+            pin: 12, io, "P0_6", 400, -200, 300, -200
+            pin: 13, io, "P0_7", 400, -100, 300, -100
+            pin: 14, io, "P1_4", 400, 500, 300, 500
+            pin: 15, io, "P1_5", 400, 600, 300, 600
+            pin: 16, io, "P1_6", 400, 700, 300, 700
+            pin: 17, io, "P1_7", 400, 800, 300, 800
+            pin: 18, input, "AD0", -400, 400, -300, 400
+            pin: 19, input, "SCL", -400, -500, -300, -500
+            pin: 20, io, "SDA", -400, -400, -300, -400
+            pin: 21, power, "VCC", 0, -1000, 0, -900
+            pin: 22, output, "~{INT}", -400, -200, -300, -200
+            pin: 23, input, "~{RST}", -400, -100, -300, -100
+            pin: 24, input, "AD1", -400, 600, -300, 600
+            label: params.refdes, -200, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
+            description: "16 multi-function led driver and gpio controller with i2c interface"
+            datasheet: "https://cdn-shop.adafruit.com/product-files/4886/AW9523+English+Datasheet.pdf"
+            value: "AW9523B"
+            refdesPrefix: "U"
+
+# I2C to 1-Wire bridge, single-channel (master device), adjustable timing and sleep mode, WSON-8 (Maxim TDFN-8 / T823+1)
+def DS2484Q():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "SCL", -400, 0, -300, 0
+            pin: 2, io, "SDA", -400, 100, -300, 100
+            pin: 3, input, "~{SLPZ}", -400, -200, -300, -200
+            pin: 6, power, "V_{CC}", 0, -400, 0, -300
+            pin: 7, io, "IO", 400, 0, 300, 0
+            pin: 8, power, "GND", 0, 400, 0, 300
+            pin: 9, "EP", 100, 400, 100, 300
+            label: params.refdes, -300, -400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:Maxim_WSON-8-1EP_3x2mm_P0.5mm_EP1.75x1.63mm"
+            description: "I2C to 1-Wire bridge, single-channel (master device), adjustable timing and sleep mode, WSON-8 (Maxim TDFN-8 / T823+1)"
+            datasheet: "https://www.analog.com/DS2484/datasheet"
+            value: "DS2484Q"
+            refdesPrefix: "U"
+
+# I2C to 1-Wire bridge, single-channel (master device), adjustable timing and sleep mode, SOT-23-6
+def DS2484R():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "~{SLPZ}", -400, -200, -300, -200
+            pin: 2, io, "SDA", -400, 100, -300, 100
+            pin: 3, input, "SCL", -400, 0, -300, 0
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, io, "IO", 400, 0, 300, 0
+            pin: 6, power, "V_{CC}", 0, -400, 0, -300
+            label: params.refdes, -300, -400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "I2C to 1-Wire bridge, single-channel (master device), adjustable timing and sleep mode, SOT-23-6"
+            datasheet: "https://www.analog.com/DS2484/datasheet"
+            value: "DS2484R"
+            refdesPrefix: "U"
+
+# Pin-Selectable, 4-Channel, 2-Wire Multiplexer with Bus Buffers, SSOP-20
+def LTC4314xGN():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1600
+            pin: 1, input, "DISCEN", -500, 400, -400, 400
+            pin: 2, power, "VCC", -200, -900, -200, -800
+            pin: 3, io, "SCLOUT1", 500, -500, 400, -500
+            pin: 4, io, "SDAOUT1", 500, -400, 400, -400
+            pin: 5, io, "SDAIN", -500, -400, -400, -400
+            pin: 6, io, "SCLIN", -500, -500, -400, -500
+            pin: 7, io, "SCLOUT2", 500, -200, 400, -200
+            pin: 8, io, "SDAOUT2", 500, -100, 400, -100
+            pin: 9, input, "ENABLE4", -500, 100, -400, 100
+            pin: 10, input, "ENABLE3", -500, 0, -400, 0
+            pin: 11, input, "ENABLE2", -500, -100, -400, -100
+            pin: 12, input, "ENABLE1", -500, -200, -400, -200
+            pin: 13, io, "SCLOUT3", 500, 100, 400, 100
+            pin: 14, io, "SDAOUT3", 500, 200, 400, 200
+            pin: 15, output, "~{FAULT}", -500, 500, -400, 500
+            pin: 16, power, "VCC2", 200, -900, 200, -800
+            pin: 17, io, "SCLOUT4", 500, 400, 400, 400
+            pin: 18, io, "SDAOUT4", 500, 500, 400, 500
+            pin: 19, power, "GND", 0, 900, 0, 800
+            pin: 20, input, "~{ACC}", -500, 300, -400, 300
+            label: params.refdes, -350, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-20_3.9x8.7mm_P0.635mm"
+            description: "Pin-Selectable, 4-Channel, 2-Wire Multiplexer with Bus Buffers, SSOP-20"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/4314f.pdf"
+            value: "LTC4314xGN"
+            refdesPrefix: "U"
+
+# Pin-Selectable, 4-Channel, 2-Wire Multiplexer with Bus Buffers, QFN-20
+def LTC4314xUDC():
+    return create component:
+        pins: 21
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1600
+            pin: 1, io, "SCLOUT1", 500, -500, 400, -500
+            pin: 2, io, "SDAOUT1", 500, -400, 400, -400
+            pin: 3, io, "SDAIN", -500, -400, -400, -400
+            pin: 4, io, "SCLIN", -500, -500, -400, -500
+            pin: 5, io, "SCLOUT2", 500, -200, 400, -200
+            pin: 6, io, "SDAOUT2", 500, -100, 400, -100
+            pin: 7, input, "ENABLE4", -500, 100, -400, 100
+            pin: 8, input, "ENABLE3", -500, 0, -400, 0
+            pin: 9, input, "ENABLE2", -500, -100, -400, -100
+            pin: 10, input, "ENABLE1", -500, -200, -400, -200
+            pin: 11, io, "SCLOUT3", 500, 100, 400, 100
+            pin: 12, io, "SDAOUT3", 500, 200, 400, 200
+            pin: 13, output, "~{FAULT}", -500, 500, -400, 500
+            pin: 14, power, "VCC2", 200, -900, 200, -800
+            pin: 15, io, "SCLOUT4", 500, 400, 400, 400
+            pin: 16, io, "SDAOUT4", 500, 500, 400, 500
+            pin: 17, power, "GND", 0, 900, 0, 800
+            pin: 18, input, "~{ACC}", -500, 300, -400, 300
+            pin: 19, input, "DISCEN", -500, 400, -400, 400
+            pin: 20, power, "VCC", -200, -900, -200, -800
+            pin: 21, "EP", 100, 900, 100, 800
+            label: params.refdes, -350, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-20-1EP_3x4mm_P0.5mm_EP1.65x2.65mm"
+            description: "Pin-Selectable, 4-Channel, 2-Wire Multiplexer with Bus Buffers, QFN-20"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/4314f.pdf"
+            value: "LTC4314xUDC"
+            refdesPrefix: "U"
+
+# Single I2C/SMBus Address-Translator, DFN-10
+def LTC4316xDD():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1200
+            pin: 1, power, "GND", 0, 700, 0, 600
+            pin: 2, input, "XORH", -500, 100, -400, 100
+            pin: 3, input, "XORL", -500, 400, -400, 400
+            pin: 4, power, "V_{CC}", 0, -700, 0, -600
+            pin: 5, input, "ENABLE", -500, -500, -400, -500
+            pin: 6, output, "READY", 500, -500, 400, -500
+            pin: 7, io, "SDAIN", -500, -100, -400, -100
+            pin: 8, io, "SDAOUT", 500, -100, 400, -100
+            pin: 9, output, "SCLOUT", 500, -200, 400, -200
+            pin: 10, input, "SCLIN", -500, -200, -400, -200
+            pin: 11, "EP", 100, 700, 100, 600
+            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm"
+            description: "Single I2C/SMBus Address-Translator, DFN-10"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/4316fa.pdf"
+            value: "LTC4316xDD"
+            refdesPrefix: "U"
+
+# Dual I2C/SMBus Address-Translator, DFN-16
+def LTC4317():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1200
+            pin: 1, power, "GND", 0, 700, 0, 600
+            pin: 2, input, "ENABLE2", -500, -400, -400, -400
+            pin: 3, input, "XORH2", -500, 200, -400, 200
+            pin: 4, input, "XORL2", -500, 500, -400, 500
+            pin: 5, input, "XORH1", -500, 100, -400, 100
+            pin: 6, input, "XORL1", -500, 400, -400, 400
+            pin: 7, power, "VCC", 0, -700, 0, -600
+            pin: 8, input, "ENABLE1", -500, -500, -400, -500
+            pin: 9, output, "READY2", 500, -400, 400, -400
+            pin: 10, output, "READY1", 500, -500, 400, -500
+            pin: 11, io, "SDAOUT2", 500, 200, 400, 200
+            pin: 12, io, "SDAIN", -500, -100, -400, -100
+            pin: 13, io, "SDAOUT1", 500, -100, 400, -100
+            pin: 14, output, "SCLOUT1", 500, -200, 400, -200
+            pin: 15, input, "SCLIN", -500, -200, -400, -200
+            pin: 16, output, "SCLOUT2", 500, 100, 400, 100
+            pin: 17, "EP", 100, 700, 100, 600
+            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-16-1EP_3x5mm_P0.5mm_EP1.66x4.4mm"
+            description: "Dual I2C/SMBus Address-Translator, DFN-16"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/4317fa.pdf"
+            value: "LTC4317"
+            refdesPrefix: "U"
+
+# Ultra-Low Power Industrial, Octal, Digital Input Translator/Serializer, SPI interface, TSSOP-28
+def MAX31910xUI():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1900
+            pin: 1, input, "DB0", 500, -600, 400, -600
+            pin: 2, input, "DB1", 500, -500, 400, -500
+            pin: 3, input, "IN1", -500, -800, -400, -800
+            pin: 4, output, "RT1", -500, -700, -400, -700
+            pin: 5, input, "IN2", -500, -600, -400, -600
+            pin: 6, output, "RT2", -500, -500, -400, -500
+            pin: 7, input, "IN3", -500, -400, -400, -400
+            pin: 8, output, "RT3", -500, -300, -400, -300
+            pin: 9, input, "IN4", -500, -200, -400, -200
+            pin: 10, output, "RT4", -500, -100, -400, -100
+            pin: 11, input, "IN5", -500, 0, -400, 0
+            pin: 12, output, "RT5", -500, 100, -400, 100
+            pin: 13, "RIREF", -500, 900, -400, 900
+            pin: 14, power, "V_{CC24V}", -100, -1000, -100, -900
+            pin: 15, power, "5VOUT", 100, -1000, 100, -900
+            pin: 16, output, "~{FAULT}", 500, 100, 400, 100
+            pin: 17, output, "RT6", -500, 300, -400, 300
+            pin: 18, input, "IN6", -500, 200, -400, 200
+            pin: 19, output, "RT7", -500, 500, -400, 500
+            pin: 20, input, "IN7", -500, 400, -400, 400
+            pin: 21, output, "RT8", -500, 700, -400, 700
+            pin: 22, input, "IN8", -500, 600, -400, 600
+            pin: 23, output, "SOUT", 500, 600, 400, 600
+            pin: 24, input, "~{CS}", 500, 400, 400, 400
+            pin: 25, input, "CLK", 500, 500, 400, 500
+            pin: 26, input, "MODESEL", 500, -200, 400, -200
+            pin: 27, input, "SIN", 500, 700, 400, 700
+            pin: 28, power, "GND", 0, 1100, 0, 1000
+            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x6.7mm"
+            description: "Ultra-Low Power Industrial, Octal, Digital Input Translator/Serializer, SPI interface, TSSOP-28"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/max31910.pdf"
+            value: "MAX31910xUI"
+            refdesPrefix: "U"
+
+# I2C Port Expander with 8 Push-Pull and 8 Open-Drain I/Os, QSOP-24
+def MAX7325AEGPositive():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, output, "~{INT}", -700, -500, -500, -500
+            pin: 2, input, "~{RST}", -700, -600, -500, -600
+            pin: 3, input, "AD2", -700, 800, -500, 800
+            pin: 4, io, "P0", 700, 800, 500, 800
+            pin: 5, io, "P1", 700, 700, 500, 700
+            pin: 6, io, "P2", 700, 600, 500, 600
+            pin: 7, io, "P3", 700, 500, 500, 500
+            pin: 8, io, "P4", 700, 400, 500, 400
+            pin: 9, io, "P5", 700, 300, 500, 300
+            pin: 10, io, "P6", 700, 200, 500, 200
+            pin: 11, io, "P7", 700, 100, 500, 100
+            pin: 12, power, "GND", 0, 1100, 0, 900
+            pin: 13, output, "O8", 700, -100, 500, -100
+            pin: 14, output, "O9", 700, -200, 500, -200
+            pin: 15, output, "O10", 700, -300, 500, -300
+            pin: 16, output, "O11", 700, -400, 500, -400
+            pin: 17, output, "O12", 700, -500, 500, -500
+            pin: 18, output, "O13", 700, -600, 500, -600
+            pin: 19, output, "O14", 700, -700, 500, -700
+            pin: 20, output, "O15", 700, -800, 500, -800
+            pin: 21, input, "AD0", -700, 700, -500, 700
+            pin: 22, input, "SCL", -700, -800, -500, -800
+            pin: 23, io, "SDA", -700, -700, -500, -700
+            pin: 24, power, "V+", 0, -1100, 0, -900
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:QSOP-24_3.9x8.7mm_P0.635mm"
+            description: "I2C Port Expander with 8 Push-Pull and 8 Open-Drain I/Os, QSOP-24"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX7325.pdf"
+            value: "MAX7325AEG+"
+            refdesPrefix: "U"
+
+# 8-bit I/O expander, I2C, interrupts, QFN-20
+def MCP23008NegativexML():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, input, "A2", -500, 200, -400, 200
+            pin: 2, input, "A1", -500, 300, -400, 300
+            pin: 3, input, "A0", -500, 400, -400, 400
+            pin: 4, input, "~{RESET}", -500, -400, -400, -400
+            pin: 7, output, "INT", -500, 0, -400, 0
+            pin: 9, io, "GP0", 500, -400, 400, -400
+            pin: 10, io, "GP1", 500, -300, 400, -300
+            pin: 11, io, "GP2", 500, -200, 400, -200
+            pin: 12, io, "GP3", 500, -100, 400, -100
+            pin: 13, io, "GP4", 500, 0, 400, 0
+            pin: 14, io, "GP5", 500, 100, 400, 100
+            pin: 15, io, "GP6", 500, 200, 400, 200
+            pin: 16, io, "GP7", 500, 300, 400, 300
+            pin: 17, power, "VSS", 0, 600, 0, 500
+            pin: 18, power, "VDD", 0, -600, 0, -500
+            pin: 19, input, "SCL", -500, -300, -400, -300
+            pin: 20, io, "SDA", -500, -200, -400, -200
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
+            description: "8-bit I/O expander, I2C, interrupts, QFN-20"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/MCP23008-MCP23S08-Data-Sheet-20001919F.pdf"
+            value: "MCP23008-xML"
+            refdesPrefix: "U"
+
+# 8-bit I/O expander, I2C, interrupts, PDIP-18
+def MCP23008NegativexP():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, input, "SCL", -500, -300, -400, -300
+            pin: 2, io, "SDA", -500, -200, -400, -200
+            pin: 3, input, "A2", -500, 200, -400, 200
+            pin: 4, input, "A1", -500, 300, -400, 300
+            pin: 5, input, "A0", -500, 400, -400, 400
+            pin: 6, input, "~{RESET}", -500, -400, -400, -400
+            pin: 8, output, "INT", -500, 0, -400, 0
+            pin: 9, power, "VSS", 0, 600, 0, 500
+            pin: 10, io, "GP0", 500, -400, 400, -400
+            pin: 11, io, "GP1", 500, -300, 400, -300
+            pin: 12, io, "GP2", 500, -200, 400, -200
+            pin: 13, io, "GP3", 500, -100, 400, -100
+            pin: 14, io, "GP4", 500, 0, 400, 0
+            pin: 15, io, "GP5", 500, 100, 400, 100
+            pin: 16, io, "GP6", 500, 200, 400, 200
+            pin: 17, io, "GP7", 500, 300, 400, 300
+            pin: 18, power, "VDD", 0, -600, 0, -500
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-18_W7.62mm"
+            description: "8-bit I/O expander, I2C, interrupts, PDIP-18"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/MCP23008-MCP23S08-Data-Sheet-20001919F.pdf"
+            value: "MCP23008-xP"
+            refdesPrefix: "U"
+
+# 8-bit I/O expander, I2C, interrupts, SOIC-18
+def MCP23008NegativexSO():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, input, "SCL", -500, -300, -400, -300
+            pin: 2, io, "SDA", -500, -200, -400, -200
+            pin: 3, input, "A2", -500, 200, -400, 200
+            pin: 4, input, "A1", -500, 300, -400, 300
+            pin: 5, input, "A0", -500, 400, -400, 400
+            pin: 6, input, "~{RESET}", -500, -400, -400, -400
+            pin: 8, output, "INT", -500, 0, -400, 0
+            pin: 9, power, "VSS", 0, 600, 0, 500
+            pin: 10, io, "GP0", 500, -400, 400, -400
+            pin: 11, io, "GP1", 500, -300, 400, -300
+            pin: 12, io, "GP2", 500, -200, 400, -200
+            pin: 13, io, "GP3", 500, -100, 400, -100
+            pin: 14, io, "GP4", 500, 0, 400, 0
+            pin: 15, io, "GP5", 500, 100, 400, 100
+            pin: 16, io, "GP6", 500, 200, 400, 200
+            pin: 17, io, "GP7", 500, 300, 400, 300
+            pin: 18, power, "VDD", 0, -600, 0, -500
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
+            description: "8-bit I/O expander, I2C, interrupts, SOIC-18"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/MCP23008-MCP23S08-Data-Sheet-20001919F.pdf"
+            value: "MCP23008-xSO"
+            refdesPrefix: "U"
+
+# 8-bit I/O expander, I2C, interrupts, SSOP-20
+def MCP23008NegativexSS():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, input, "SCL", -500, -300, -400, -300
+            pin: 2, io, "SDA", -500, -200, -400, -200
+            pin: 3, input, "A2", -500, 200, -400, 200
+            pin: 4, input, "A1", -500, 300, -400, 300
+            pin: 5, input, "A0", -500, 400, -400, 400
+            pin: 6, input, "~{RESET}", -500, -400, -400, -400
+            pin: 8, output, "INT", -500, 0, -400, 0
+            pin: 9, power, "VSS", 0, 600, 0, 500
+            pin: 12, io, "GP0", 500, -400, 400, -400
+            pin: 13, io, "GP1", 500, -300, 400, -300
+            pin: 14, io, "GP2", 500, -200, 400, -200
+            pin: 15, io, "GP3", 500, -100, 400, -100
+            pin: 16, io, "GP4", 500, 0, 400, 0
+            pin: 17, io, "GP5", 500, 100, 400, 100
+            pin: 18, io, "GP6", 500, 200, 400, 200
+            pin: 19, io, "GP7", 500, 300, 400, 300
+            pin: 20, power, "VDD", 0, -600, 0, -500
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
+            description: "8-bit I/O expander, I2C, interrupts, SSOP-20"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/MCP23008-MCP23S08-Data-Sheet-20001919F.pdf"
+            value: "MCP23008-xSS"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C, interrupts, w pull-ups, GPA7/GPB7 output only (https://microchip.my.site.com/s/article/GPA7---GPB7-Cannot-Be-Used-as-Inputs-In-MCP23017), QFN-28
+def MCP23017xNegativexNegativeML():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, io, "GPB4", 500, 500, 400, 500
+            pin: 2, io, "GPB5", 500, 600, 400, 600
+            pin: 3, io, "GPB6", 500, 700, 400, 700
+            pin: 4, output, "GPB7", 500, 800, 400, 800
+            pin: 5, power, "V_{DD}", 0, -1000, 0, -900
+            pin: 6, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 8, input, "SCK", -500, -800, -400, -800
+            pin: 9, io, "SDA", -500, -700, -400, -700
+            pin: 11, input, "A0", -500, 600, -400, 600
+            pin: 12, input, "A1", -500, 700, -400, 700
+            pin: 13, input, "A2", -500, 800, -400, 800
+            pin: 14, input, "~{RESET}", -500, 100, -400, 100
+            pin: 15, io, "INTB", -500, -100, -400, -100
+            pin: 16, io, "INTA", -500, -200, -400, -200
+            pin: 17, io, "GPA0", 500, -800, 400, -800
+            pin: 18, io, "GPA1", 500, -700, 400, -700
+            pin: 19, io, "GPA2", 500, -600, 400, -600
+            pin: 20, io, "GPA3", 500, -500, 400, -500
+            pin: 21, io, "GPA4", 500, -400, 400, -400
+            pin: 22, io, "GPA5", 500, -300, 400, -300
+            pin: 23, io, "GPA6", 500, -200, 400, -200
+            pin: 24, output, "GPA7", 500, -100, 400, -100
+            pin: 25, io, "GPB0", 500, 100, 400, 100
+            pin: 26, io, "GPB1", 500, 200, 400, 200
+            pin: 27, io, "GPB2", 500, 300, 400, 300
+            pin: 28, io, "GPB3", 500, 400, 400, 400
+            pin: 29, "EP", -100, 1000, -100, 900
+            label: params.refdes, -370, -970, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+            description: "16-bit I/O expander, I2C, interrupts, w pull-ups, GPA7/GPB7 output only (https://microchip.my.site.com/s/article/GPA7---GPB7-Cannot-Be-Used-as-Inputs-In-MCP23017), QFN-28"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf"
+            value: "MCP23017x-x-ML"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C, interrupts, w pull-ups, GPA7/GPB7 output only (https://microchip.my.site.com/s/article/GPA7---GPB7-Cannot-Be-Used-as-Inputs-In-MCP23017),  SOIC-28
+def MCP23017xNegativexNegativeSO():
+    return create component:
+        pins: 26
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, io, "GPB0", 500, 100, 400, 100
+            pin: 2, io, "GPB1", 500, 200, 400, 200
+            pin: 3, io, "GPB2", 500, 300, 400, 300
+            pin: 4, io, "GPB3", 500, 400, 400, 400
+            pin: 5, io, "GPB4", 500, 500, 400, 500
+            pin: 6, io, "GPB5", 500, 600, 400, 600
+            pin: 7, io, "GPB6", 500, 700, 400, 700
+            pin: 8, output, "GPB7", 500, 800, 400, 800
+            pin: 9, power, "V_{DD}", 0, -1000, 0, -900
+            pin: 10, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 12, input, "SCK", -500, -800, -400, -800
+            pin: 13, io, "SDA", -500, -700, -400, -700
+            pin: 15, input, "A0", -500, 600, -400, 600
+            pin: 16, input, "A1", -500, 700, -400, 700
+            pin: 17, input, "A2", -500, 800, -400, 800
+            pin: 18, input, "~{RESET}", -500, 100, -400, 100
+            pin: 19, io, "INTB", -500, -100, -400, -100
+            pin: 20, io, "INTA", -500, -200, -400, -200
+            pin: 21, io, "GPA0", 500, -800, 400, -800
+            pin: 22, io, "GPA1", 500, -700, 400, -700
+            pin: 23, io, "GPA2", 500, -600, 400, -600
+            pin: 24, io, "GPA3", 500, -500, 400, -500
+            pin: 25, io, "GPA4", 500, -400, 400, -400
+            pin: 26, io, "GPA5", 500, -300, 400, -300
+            pin: 27, io, "GPA6", 500, -200, 400, -200
+            pin: 28, output, "GPA7", 500, -100, 400, -100
+            label: params.refdes, -370, -970, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+            description: "16-bit I/O expander, I2C, interrupts, w pull-ups, GPA7/GPB7 output only (https://microchip.my.site.com/s/article/GPA7---GPB7-Cannot-Be-Used-as-Inputs-In-MCP23017),  SOIC-28"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf"
+            value: "MCP23017x-x-SO"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C interface, open-drain outpus (with configurable pull-up resistors), 2 interrupt outputs, VQFN-24
+def MCP23018xNegativexNegativeMJ():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, io, "GPB1", 500, 200, 400, 200
+            pin: 2, io, "GPB2", 500, 300, 400, 300
+            pin: 3, io, "GPB3", 500, 400, 400, 400
+            pin: 4, io, "GPB4", 500, 500, 400, 500
+            pin: 5, io, "GPB5", 500, 600, 400, 600
+            pin: 6, io, "GPB6", 500, 700, 400, 700
+            pin: 7, io, "GPB7", 500, 800, 400, 800
+            pin: 8, power, "V_{DD}", 0, -1000, 0, -900
+            pin: 9, input, "SCL", -500, -800, -400, -800
+            pin: 10, io, "SDA", -500, -700, -400, -700
+            pin: 11, input, "ADDR", -500, -500, -400, -500
+            pin: 12, input, "~{RESET}", -500, 100, -400, 100
+            pin: 13, output, "INTB", -500, -100, -400, -100
+            pin: 14, output, "INTA", -500, -200, -400, -200
+            pin: 15, io, "GPA0", 500, -800, 400, -800
+            pin: 16, io, "GPA1", 500, -700, 400, -700
+            pin: 17, io, "GPA2", 500, -600, 400, -600
+            pin: 18, io, "GPA3", 500, -500, 400, -500
+            pin: 19, io, "GPA4", 500, -400, 400, -400
+            pin: 20, io, "GPA5", 500, -300, 400, -300
+            pin: 21, io, "GPA6", 500, -200, 400, -200
+            pin: 22, io, "GPA7", 500, -100, 400, -100
+            pin: 23, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 24, io, "GPB0", 500, 100, 400, 100
+            pin: 25, "EP", -100, 1000, -100, 900
+            label: params.refdes, -370, -970, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm_ThermalVias"
+            description: "16-bit I/O expander, I2C interface, open-drain outpus (with configurable pull-up resistors), 2 interrupt outputs, VQFN-24"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23018-Data-Sheet-DS20002103.pdf"
+            value: "MCP23018x-x-MJ"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C interface, open-drain outpus (with configurable pull-up resistors), 2 interrupt outputs, SOIC-28
+def MCP23018xNegativexNegativeSO():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 3, io, "GPB0", 500, 100, 400, 100
+            pin: 4, io, "GPB1", 500, 200, 400, 200
+            pin: 5, io, "GPB2", 500, 300, 400, 300
+            pin: 6, io, "GPB3", 500, 400, 400, 400
+            pin: 7, io, "GPB4", 500, 500, 400, 500
+            pin: 8, io, "GPB5", 500, 600, 400, 600
+            pin: 9, io, "GPB6", 500, 700, 400, 700
+            pin: 10, io, "GPB7", 500, 800, 400, 800
+            pin: 11, power, "V_{DD}", 0, -1000, 0, -900
+            pin: 12, input, "SCL", -500, -800, -400, -800
+            pin: 13, io, "SDA", -500, -700, -400, -700
+            pin: 15, input, "ADDR", -500, -500, -400, -500
+            pin: 16, input, "~{RESET}", -500, 100, -400, 100
+            pin: 18, output, "INTB", -500, -100, -400, -100
+            pin: 19, output, "INTA", -500, -200, -400, -200
+            pin: 20, io, "GPA0", 500, -800, 400, -800
+            pin: 21, io, "GPA1", 500, -700, 400, -700
+            pin: 22, io, "GPA2", 500, -600, 400, -600
+            pin: 23, io, "GPA3", 500, -500, 400, -500
+            pin: 24, io, "GPA4", 500, -400, 400, -400
+            pin: 25, io, "GPA5", 500, -300, 400, -300
+            pin: 26, io, "GPA6", 500, -200, 400, -200
+            pin: 27, io, "GPA7", 500, -100, 400, -100
+            label: params.refdes, -370, -970, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+            description: "16-bit I/O expander, I2C interface, open-drain outpus (with configurable pull-up resistors), 2 interrupt outputs, SOIC-28"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23018-Data-Sheet-DS20002103.pdf"
+            value: "MCP23018x-x-SO"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C interface, open-drain outpus (with configurable pull-up resistors), 2 interrupt outputs, SSOP-24
+def MCP23018xNegativexNegativeSS():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 2, io, "GPB0", 500, 100, 400, 100
+            pin: 3, io, "GPB1", 500, 200, 400, 200
+            pin: 4, io, "GPB2", 500, 300, 400, 300
+            pin: 5, io, "GPB3", 500, 400, 400, 400
+            pin: 6, io, "GPB4", 500, 500, 400, 500
+            pin: 7, io, "GPB5", 500, 600, 400, 600
+            pin: 8, io, "GPB6", 500, 700, 400, 700
+            pin: 9, io, "GPB7", 500, 800, 400, 800
+            pin: 10, power, "V_{DD}", 0, -1000, 0, -900
+            pin: 11, input, "SCL", -500, -800, -400, -800
+            pin: 12, io, "SDA", -500, -700, -400, -700
+            pin: 13, input, "ADDR", -500, -500, -400, -500
+            pin: 14, input, "~{RESET}", -500, 100, -400, 100
+            pin: 15, output, "INTB", -500, -100, -400, -100
+            pin: 16, output, "INTA", -500, -200, -400, -200
+            pin: 17, io, "GPA0", 500, -800, 400, -800
+            pin: 18, io, "GPA1", 500, -700, 400, -700
+            pin: 19, io, "GPA2", 500, -600, 400, -600
+            pin: 20, io, "GPA3", 500, -500, 400, -500
+            pin: 21, io, "GPA4", 500, -400, 400, -400
+            pin: 22, io, "GPA5", 500, -300, 400, -300
+            pin: 23, io, "GPA6", 500, -200, 400, -200
+            pin: 24, io, "GPA7", 500, -100, 400, -100
+            label: params.refdes, -370, -970, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-24_5.3x8.2mm_P0.65mm"
+            description: "16-bit I/O expander, I2C interface, open-drain outpus (with configurable pull-up resistors), 2 interrupt outputs, SSOP-24"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23018-Data-Sheet-DS20002103.pdf"
+            value: "MCP23018x-x-SS"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, SPI, interrupts, w pull-ups, QFN-28
+def MCP23S17xNegativexNegativeML():
+    return create component:
+        pins: 29
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, io, "GPB4", 500, 500, 400, 500
+            pin: 2, io, "GPB5", 500, 600, 400, 600
+            pin: 3, io, "GPB6", 500, 700, 400, 700
+            pin: 4, io, "GPB7", 500, 800, 400, 800
+            pin: 5, power, "V_{DD}", 0, -1000, 0, -900
+            pin: 6, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 7, input, "~{CS}", -500, -800, -400, -800
+            pin: 8, input, "SCK", -500, -700, -400, -700
+            pin: 9, input, "SI", -500, -600, -400, -600
+            pin: 10, output, "SO", -500, -500, -400, -500
+            pin: 11, input, "A0", -500, 600, -400, 600
+            pin: 12, input, "A1", -500, 700, -400, 700
+            pin: 13, input, "A2", -500, 800, -400, 800
+            pin: 14, input, "~{RESET}", -500, 100, -400, 100
+            pin: 15, io, "INTB", -500, -100, -400, -100
+            pin: 16, io, "INTA", -500, -200, -400, -200
+            pin: 17, io, "GPA0", 500, -800, 400, -800
+            pin: 18, io, "GPA1", 500, -700, 400, -700
+            pin: 19, io, "GPA2", 500, -600, 400, -600
+            pin: 20, io, "GPA3", 500, -500, 400, -500
+            pin: 21, io, "GPA4", 500, -400, 400, -400
+            pin: 22, io, "GPA5", 500, -300, 400, -300
+            pin: 23, io, "GPA6", 500, -200, 400, -200
+            pin: 24, io, "GPA7", 500, -100, 400, -100
+            pin: 25, io, "GPB0", 500, 100, 400, 100
+            pin: 26, io, "GPB1", 500, 200, 400, 200
+            pin: 27, io, "GPB2", 500, 300, 400, 300
+            pin: 28, io, "GPB3", 500, 400, 400, 400
+            pin: 29, "EP", -100, 1000, -100, 900
+            label: params.refdes, -370, -970, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
+            description: "16-bit I/O expander, SPI, interrupts, w pull-ups, QFN-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf"
+            value: "MCP23S17x-x-ML"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, SPI, interrupts, w pull-ups, SOIC-28
+def MCP23S17xNegativexNegativeSO():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, io, "GPB0", 500, 100, 400, 100
+            pin: 2, io, "GPB1", 500, 200, 400, 200
+            pin: 3, io, "GPB2", 500, 300, 400, 300
+            pin: 4, io, "GPB3", 500, 400, 400, 400
+            pin: 5, io, "GPB4", 500, 500, 400, 500
+            pin: 6, io, "GPB5", 500, 600, 400, 600
+            pin: 7, io, "GPB6", 500, 700, 400, 700
+            pin: 8, io, "GPB7", 500, 800, 400, 800
+            pin: 9, power, "V_{DD}", 0, -1000, 0, -900
+            pin: 10, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 11, input, "~{CS}", -500, -800, -400, -800
+            pin: 12, input, "SCK", -500, -700, -400, -700
+            pin: 13, input, "SI", -500, -600, -400, -600
+            pin: 14, output, "SO", -500, -500, -400, -500
+            pin: 15, input, "A0", -500, 600, -400, 600
+            pin: 16, input, "A1", -500, 700, -400, 700
+            pin: 17, input, "A2", -500, 800, -400, 800
+            pin: 18, input, "~{RESET}", -500, 100, -400, 100
+            pin: 19, io, "INTB", -500, -100, -400, -100
+            pin: 20, io, "INTA", -500, -200, -400, -200
+            pin: 21, io, "GPA0", 500, -800, 400, -800
+            pin: 22, io, "GPA1", 500, -700, 400, -700
+            pin: 23, io, "GPA2", 500, -600, 400, -600
+            pin: 24, io, "GPA3", 500, -500, 400, -500
+            pin: 25, io, "GPA4", 500, -400, 400, -400
+            pin: 26, io, "GPA5", 500, -300, 400, -300
+            pin: 27, io, "GPA6", 500, -200, 400, -200
+            pin: 28, io, "GPA7", 500, -100, 400, -100
+            label: params.refdes, -370, -970, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+            description: "16-bit I/O expander, SPI, interrupts, w pull-ups, SOIC-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf"
+            value: "MCP23S17x-x-SO"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, SPI interface, open-drain outpus (with configurable pull-up resistors), 1 interrupt output, VQFN-24
+def MCP23S18xNegativexNegativeMJ():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, io, "GPB1", 500, 200, 400, 200
+            pin: 2, io, "GPB2", 500, 300, 400, 300
+            pin: 3, io, "GPB3", 500, 400, 400, 400
+            pin: 4, io, "GPB4", 500, 500, 400, 500
+            pin: 5, io, "GPB5", 500, 600, 400, 600
+            pin: 6, io, "GPB6", 500, 700, 400, 700
+            pin: 7, io, "GPB7", 500, 800, 400, 800
+            pin: 8, power, "V_{DD}", 0, -1000, 0, -900
+            pin: 9, input, "~{CS}", -500, -800, -400, -800
+            pin: 10, input, "SCK", -500, -700, -400, -700
+            pin: 11, input, "SI", -500, -600, -400, -600
+            pin: 12, output, "SO", -500, -500, -400, -500
+            pin: 13, input, "~{RESET}", -500, 100, -400, 100
+            pin: 14, output, "INTA", -500, -200, -400, -200
+            pin: 15, io, "GPA0", 500, -800, 400, -800
+            pin: 16, io, "GPA1", 500, -700, 400, -700
+            pin: 17, io, "GPA2", 500, -600, 400, -600
+            pin: 18, io, "GPA3", 500, -500, 400, -500
+            pin: 19, io, "GPA4", 500, -400, 400, -400
+            pin: 20, io, "GPA5", 500, -300, 400, -300
+            pin: 21, io, "GPA6", 500, -200, 400, -200
+            pin: 22, io, "GPA7", 500, -100, 400, -100
+            pin: 23, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 24, io, "GPB0", 500, 100, 400, 100
+            pin: 25, "EP", -100, 1000, -100, 900
+            label: params.refdes, -370, -970, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm_ThermalVias"
+            description: "16-bit I/O expander, SPI interface, open-drain outpus (with configurable pull-up resistors), 1 interrupt output, VQFN-24"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23018-Data-Sheet-DS20002103.pdf"
+            value: "MCP23S18x-x-MJ"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, SPI interface, open-drain outpus (with configurable pull-up resistors), 2 interrupt outputs, SOIC-28
+def MCP23S18xNegativexNegativeSO():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 3, io, "GPB0", 500, 100, 400, 100
+            pin: 4, io, "GPB1", 500, 200, 400, 200
+            pin: 5, io, "GPB2", 500, 300, 400, 300
+            pin: 6, io, "GPB3", 500, 400, 400, 400
+            pin: 7, io, "GPB4", 500, 500, 400, 500
+            pin: 8, io, "GPB5", 500, 600, 400, 600
+            pin: 9, io, "GPB6", 500, 700, 400, 700
+            pin: 10, io, "GPB7", 500, 800, 400, 800
+            pin: 11, power, "V_{DD}", 0, -1000, 0, -900
+            pin: 12, input, "~{CS}", -500, -800, -400, -800
+            pin: 13, input, "SCK", -500, -700, -400, -700
+            pin: 14, input, "SI", -500, -600, -400, -600
+            pin: 15, output, "SO", -500, -500, -400, -500
+            pin: 16, input, "~{RESET}", -500, 100, -400, 100
+            pin: 18, output, "INTB", -500, -100, -400, -100
+            pin: 19, output, "INTA", -500, -200, -400, -200
+            pin: 20, io, "GPA0", 500, -800, 400, -800
+            pin: 21, io, "GPA1", 500, -700, 400, -700
+            pin: 22, io, "GPA2", 500, -600, 400, -600
+            pin: 23, io, "GPA3", 500, -500, 400, -500
+            pin: 24, io, "GPA4", 500, -400, 400, -400
+            pin: 25, io, "GPA5", 500, -300, 400, -300
+            pin: 26, io, "GPA6", 500, -200, 400, -200
+            pin: 27, io, "GPA7", 500, -100, 400, -100
+            label: params.refdes, -370, -970, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+            description: "16-bit I/O expander, SPI interface, open-drain outpus (with configurable pull-up resistors), 2 interrupt outputs, SOIC-28"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23018-Data-Sheet-DS20002103.pdf"
+            value: "MCP23S18x-x-SO"
+            refdesPrefix: "U"
+
+# Dual I2C Bus Buffer, DIP8/SO8/TSSOP8
+def P82B96():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -450, 1000, 900
+            path: "M", -250, -100, "L", -250, -300, "L", -200, -300, "L", -200, -300
+            path: "M", -200, -400, "L", -200, -200, "L", 0, -300, "L", -200, -400, "L", -200, -400
+            path: "M", -200, -100, "L", -300, -100, "L", -300, -100
+            path: "M", -200, 0, "L", -200, 200, "L", 0, 100, "L", -200, 0, "L", -200, 0
+            line: -200, 100, -300, 100
+            path: "M", -200, 300, "L", -250, 300, "L", -250, 100
+            path: "M", 0, -300, "L", 100, -300, "L", 100, -300
+            path: "M", 0, -200, "L", -200, -100, "L", 0, 0, "L", 0, -200, "L", 0, -200
+            line: 0, 100, 100, 100
+            path: "M", 0, 200, "L", -200, 300, "L", 0, 400, "L", 0, 200, "L", 0, 200
+            line: 0, 300, 100, 300
+            path: "M", 100, -100, "L", 0, -100, "L", 0, -100
+            circle: -250, -100, 5
+            circle: -250, -100, 10
+            circle: -250, 100, 5
+            circle: -250, 100, 10
+            pin: 1, io, "SDA", -600, -100, -500, -100
+            pin: 2, input, "RXD-SDA", 600, -100, 500, -100
+            pin: 3, output, "TXD-SDA", 600, -300, 500, -300
+            pin: 4, power, "GND", -600, 300, -500, 300
+            pin: 5, output, "TXD-SCL", 600, 100, 500, 100
+            pin: 6, input, "RXD-SCL", 600, 300, 500, 300
+            pin: 7, io, "SCL", -600, 100, -500, 100
+            pin: 8, power, "VCC", -600, -300, -500, -300
+            label: params.refdes, -500, -500, anchor="middle", vanchor="middle"
+        params:
+            description: "Dual I2C Bus Buffer, DIP8/SO8/TSSOP8"
+            datasheet: "http://www.nxp.com/docs/en/data-sheet/P82B96.pdf"
+            value: "P82B96"
+            refdesPrefix: "U"
+
+# IO expander 40 GPIO, I2C 400kHz, Interrupt, Reset, OE, 2.3 - 5.5V, HVQFN-56
+def PCA9506BS():
+    return create component:
+        pins: 50
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -2300, 800, 4500
+            pin: 1, io, "IO0_4", 500, -1800, 400, -1800
+            pin: 2, io, "IO0_5", 500, -1700, 400, -1700
+            pin: 3, io, "IO0_6", 500, -1600, 400, -1600
+            pin: 4, power, "V_{SS}", 0, 2300, 0, 2200
+            pin: 5, io, "IO0_7", 500, -1500, 400, -1500
+            pin: 6, io, "IO1_0", 500, -1300, 400, -1300
+            pin: 7, io, "IO1_1", 500, -1200, 400, -1200
+            pin: 8, io, "IO1_2", 500, -1100, 400, -1100
+            pin: 9, io, "IO1_3", 500, -1000, 400, -1000
+            pin: 10, io, "IO1_4", 500, -900, 400, -900
+            pin: 11, power, "V_{DD}", 0, -2400, 0, -2300
+            pin: 12, io, "IO1_5", 500, -800, 400, -800
+            pin: 13, io, "IO1_6", 500, -700, 400, -700
+            pin: 14, io, "IO1_7", 500, -600, 400, -600
+            pin: 15, io, "IO2_0", 500, -400, 400, -400
+            pin: 17, io, "IO2_1", 500, -300, 400, -300
+            pin: 18, io, "IO2_2", 500, -200, 400, -200
+            pin: 19, io, "IO2_3", 500, -100, 400, -100
+            pin: 20, input, "A0", -500, 1900, -400, 1900
+            pin: 21, input, "A1", -500, 2000, -400, 2000
+            pin: 22, input, "A2", -500, 2100, -400, 2100
+            pin: 23, input, "~{OE}", -500, -1800, -400, -1800
+            pin: 24, io, "IO2_4", 500, 0, 400, 0
+            pin: 25, io, "IO2_5", 500, 100, 400, 100
+            pin: 26, io, "IO2_6", 500, 200, 400, 200
+            pin: 28, io, "IO2_7", 500, 300, 400, 300
+            pin: 29, io, "IO3_0", 500, 500, 400, 500
+            pin: 30, io, "IO3_1", 500, 600, 400, 600
+            pin: 31, io, "IO3_2", 500, 700, 400, 700
+            pin: 33, io, "IO3_3", 500, 800, 400, 800
+            pin: 34, io, "IO3_4", 500, 900, 400, 900
+            pin: 35, io, "IO3_5", 500, 1000, 400, 1000
+            pin: 36, io, "IO3_6", 500, 1100, 400, 1100
+            pin: 37, io, "IO3_7", 500, 1200, 400, 1200
+            pin: 38, io, "IO4_0", 500, 1400, 400, 1400
+            pin: 40, io, "IO4_1", 500, 1500, 400, 1500
+            pin: 41, io, "IO4_2", 500, 1600, 400, 1600
+            pin: 42, io, "IO4_3", 500, 1700, 400, 1700
+            pin: 43, io, "IO4_4", 500, 1800, 400, 1800
+            pin: 45, io, "IO4_5", 500, 1900, 400, 1900
+            pin: 46, io, "IO4_6", 500, 2000, 400, 2000
+            pin: 47, io, "IO4_7", 500, 2100, 400, 2100
+            pin: 48, output, "~{INT}", -500, -1900, -400, -1900
+            pin: 49, input, "~{RESET}", -500, -2000, -400, -2000
+            pin: 50, io, "SDA", -500, -2100, -400, -2100
+            pin: 51, input, "SCL", -500, -2200, -400, -2200
+            pin: 52, io, "IO0_0", 500, -2200, 400, -2200
+            pin: 53, io, "IO0_1", 500, -2100, 400, -2100
+            pin: 54, io, "IO0_2", 500, -2000, 400, -2000
+            pin: 56, io, "IO0_3", 500, -1900, 400, -1900
+            label: params.refdes, -350, -2350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-56-1EP_8x8mm_P0.5mm_EP4.3x4.3mm"
+            description: "IO expander 40 GPIO, I2C 400kHz, Interrupt, Reset, OE, 2.3 - 5.5V, HVQFN-56"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9505_9506.pdf"
+            value: "PCA9506BS"
+            refdesPrefix: "U"
+
+# 5 channels I2C Hub, SO/TSSOP16
+def PCA9516():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -450, -650, 900, 1300
+            pin: 1, io, "SCL0", -600, -500, -450, -500
+            pin: 2, io, "SDA0", -600, -400, -450, -400
+            pin: 3, io, "SCL1", -600, -100, -450, -100
+            pin: 4, io, "SDA1", -600, 0, -450, 0
+            pin: 5, input, "EN1", -600, 200, -450, 200
+            pin: 6, io, "SCL2", 600, -500, 450, -500
+            pin: 7, io, "SDA2", 600, -400, 450, -400
+            pin: 8, power, "GND", 0, 800, 0, 650
+            pin: 9, input, "EN2", -600, 300, -450, 300
+            pin: 10, io, "SCL3", 600, -100, 450, -100
+            pin: 11, io, "SDA3", 600, 0, 450, 0
+            pin: 12, input, "EN3", -600, 400, -450, 400
+            pin: 13, io, "SCL4", 600, 300, 450, 300
+            pin: 14, io, "SDA4", 600, 400, 450, 400
+            pin: 15, input, "EN4", -600, 500, -450, 500
+            pin: 16, power, "VCC", 0, -800, 0, -650
+            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
+        params:
+            description: "5 channels I2C Hub, SO/TSSOP16"
+            datasheet: "http://www.nxp.com/docs/en/data-sheet/PCA9518.pdf"
+            value: "PCA9516"
+            refdesPrefix: "U"
+
+# 4-bit I2C-bus and SMBus IO port, SOIC-8
+def PCA9536D():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 800, 500
+            pin: 1, io, "IO0", 500, -100, 400, -100
+            pin: 2, io, "IO1", 500, 0, 400, 0
+            pin: 3, io, "IO2", 500, 100, 400, 100
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            pin: 5, io, "IO3", 500, 200, 400, 200
+            pin: 6, input, "SCL", -500, 200, -400, 200
+            pin: 7, io, "SDA", -500, 100, -400, 100
+            pin: 8, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -350, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "4-bit I2C-bus and SMBus IO port, SOIC-8"
+            datasheet: "http://www.nxp.com/docs/en/data-sheet/PCA9536.pdf"
+            value: "PCA9536D"
+            refdesPrefix: "U"
+
+# 4-bit I2C-bus and SMBus IO port, TSSOP-8
+def PCA9536DP():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 800, 500
+            pin: 1, io, "IO0", 500, -100, 400, -100
+            pin: 2, io, "IO1", 500, 0, 400, 0
+            pin: 3, io, "IO2", 500, 100, 400, 100
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            pin: 5, io, "IO3", 500, 200, 400, 200
+            pin: 6, input, "SCL", -500, 200, -400, 200
+            pin: 7, io, "SDA", -500, 100, -400, 100
+            pin: 8, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -350, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-8_3x3mm_P0.65mm"
+            description: "4-bit I2C-bus and SMBus IO port, TSSOP-8"
+            datasheet: "http://www.nxp.com/docs/en/data-sheet/PCA9536.pdf"
+            value: "PCA9536DP"
+            refdesPrefix: "U"
+
+# 4-bit I2C-bus and SMBus IO port with interrupt and reset, TSSOP-10
+def PCA9537():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 800, 500
+            pin: 1, io, "IO0", 500, -100, 400, -100
+            pin: 2, io, "IO1", 500, 0, 400, 0
+            pin: 3, io, "IO2", 500, 100, 400, 100
+            pin: 4, io, "IO3", 500, 200, 400, 200
+            pin: 5, power, "VSS", 0, 400, 0, 300
+            pin: 6, input, "~{RESET}", -500, -100, -400, -100
+            pin: 7, output, "~{INT}", -500, 0, -400, 0
+            pin: 8, input, "SCL", -500, 200, -400, 200
+            pin: 9, io, "SDA", -500, 100, -400, 100
+            pin: 10, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -350, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+            description: "4-bit I2C-bus and SMBus IO port with interrupt and reset, TSSOP-10"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9537.pdf"
+            value: "PCA9537"
+            refdesPrefix: "U"
+
+# 8-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, VQFN-16
+def PCA9538BS():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 900
+            pin: 1, input, "~{RESET}", -400, 0, -300, 0
+            pin: 2, io, "IO0", 400, -400, 300, -400
+            pin: 3, io, "IO1", 400, -300, 300, -300
+            pin: 4, io, "IO2", 400, -200, 300, -200
+            pin: 5, io, "IO3", 400, -100, 300, -100
+            pin: 6, power, "V_{SS}", 0, 500, 0, 400
+            pin: 7, io, "IO4", 400, 0, 300, 0
+            pin: 8, io, "IO5", 400, 100, 300, 100
+            pin: 9, io, "IO6", 400, 200, 300, 200
+            pin: 10, io, "IO7", 400, 300, 300, 300
+            pin: 11, output, "~{INT}", -400, -100, -300, -100
+            pin: 12, input, "SCL", -400, -400, -300, -400
+            pin: 13, io, "SDA", -400, -300, -300, -300
+            pin: 14, power, "V_{DD}", 0, -600, 0, -500
+            pin: 15, input, "A0", -400, 200, -300, 200
+            pin: 16, input, "A1", -400, 300, -300, 300
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:NXP_VQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm"
+            description: "8-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, VQFN-16"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9538.pdf"
+            value: "PCA9538BS"
+            refdesPrefix: "U"
+
+# 8-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, SOIC-16
+def PCA9538D():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 900
+            pin: 1, input, "A0", -400, 200, -300, 200
+            pin: 2, input, "A1", -400, 300, -300, 300
+            pin: 3, input, "~{RESET}", -400, 0, -300, 0
+            pin: 4, io, "IO0", 400, -400, 300, -400
+            pin: 5, io, "IO1", 400, -300, 300, -300
+            pin: 6, io, "IO2", 400, -200, 300, -200
+            pin: 7, io, "IO3", 400, -100, 300, -100
+            pin: 8, power, "V_{SS}", 0, 500, 0, 400
+            pin: 9, io, "IO4", 400, 0, 300, 0
+            pin: 10, io, "IO5", 400, 100, 300, 100
+            pin: 11, io, "IO6", 400, 200, 300, 200
+            pin: 12, io, "IO7", 400, 300, 300, 300
+            pin: 13, output, "~{INT}", -400, -100, -300, -100
+            pin: 14, input, "SCL", -400, -400, -300, -400
+            pin: 15, io, "SDA", -400, -300, -300, -300
+            pin: 16, power, "V_{DD}", 0, -600, 0, -500
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SO-16_3.9x9.9mm_P1.27mm"
+            description: "8-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, SOIC-16"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9538.pdf"
+            value: "PCA9538D"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, VQFN-24
+def PCA9539xBS():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, io, "IO0_0", 500, -800, 400, -800
+            pin: 2, io, "IO0_1", 500, -700, 400, -700
+            pin: 3, io, "IO0_2", 500, -600, 400, -600
+            pin: 4, io, "IO0_3", 500, -500, 400, -500
+            pin: 5, io, "IO0_4", 500, -400, 400, -400
+            pin: 6, io, "IO0_5", 500, -300, 400, -300
+            pin: 7, io, "IO0_6", 500, -200, 400, -200
+            pin: 8, io, "IO0_7", 500, -100, 400, -100
+            pin: 9, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 10, io, "IO1_0", 500, 100, 400, 100
+            pin: 11, io, "IO1_1", 500, 200, 400, 200
+            pin: 12, io, "IO1_2", 500, 300, 400, 300
+            pin: 13, io, "IO1_3", 500, 400, 400, 400
+            pin: 14, io, "IO1_4", 500, 500, 400, 500
+            pin: 15, io, "IO1_5", 500, 600, 400, 600
+            pin: 16, io, "IO1_6", 500, 700, 400, 700
+            pin: 17, io, "IO1_7", 500, 800, 400, 800
+            pin: 18, input, "A0", -500, 700, -400, 700
+            pin: 19, input, "SCL", -500, -800, -400, -800
+            pin: 20, io, "SDA", -500, -700, -400, -700
+            pin: 21, power, "V_{DD}", 0, -1000, 0, -900
+            pin: 22, output, "~{INT}", -500, -100, -400, -100
+            pin: 23, input, "A1", -500, 800, -400, 800
+            pin: 24, input, "~{RESET}", -500, 100, -400, 100
+            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm"
+            description: "16-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, VQFN-24"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9539_PCA9539R.pdf"
+            value: "PCA9539xBS"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, SOIC-24
+def PCA9539xD():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, output, "~{INT}", -500, -100, -400, -100
+            pin: 2, input, "A1", -500, 800, -400, 800
+            pin: 3, input, "~{RESET}", -500, 100, -400, 100
+            pin: 4, io, "IO0_0", 500, -800, 400, -800
+            pin: 5, io, "IO0_1", 500, -700, 400, -700
+            pin: 6, io, "IO0_2", 500, -600, 400, -600
+            pin: 7, io, "IO0_3", 500, -500, 400, -500
+            pin: 8, io, "IO0_4", 500, -400, 400, -400
+            pin: 9, io, "IO0_5", 500, -300, 400, -300
+            pin: 10, io, "IO0_6", 500, -200, 400, -200
+            pin: 11, io, "IO0_7", 500, -100, 400, -100
+            pin: 12, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 13, io, "IO1_0", 500, 100, 400, 100
+            pin: 14, io, "IO1_1", 500, 200, 400, 200
+            pin: 15, io, "IO1_2", 500, 300, 400, 300
+            pin: 16, io, "IO1_3", 500, 400, 400, 400
+            pin: 17, io, "IO1_4", 500, 500, 400, 500
+            pin: 18, io, "IO1_5", 500, 600, 400, 600
+            pin: 19, io, "IO1_6", 500, 700, 400, 700
+            pin: 20, io, "IO1_7", 500, 800, 400, 800
+            pin: 21, input, "A0", -500, 700, -400, 700
+            pin: 22, input, "SCL", -500, -800, -400, -800
+            pin: 23, io, "SDA", -500, -700, -400, -700
+            pin: 24, power, "V_{DD}", 0, -1000, 0, -900
+            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm"
+            description: "16-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, SOIC-24"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9539_PCA9539R.pdf"
+            value: "PCA9539xD"
+            refdesPrefix: "U"
+
+# 4-channel I2C-bus multiplexer with interrupt logic, SOIC-20
+def PCA9544AD():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1600
+            pin: 1, input, "A0", -500, 500, -400, 500
+            pin: 2, input, "A1", -500, 600, -400, 600
+            pin: 3, input, "A2", -500, 700, -400, 700
+            pin: 4, input, "~{INT0}", 500, -500, 400, -500
+            pin: 5, io, "SD0", 500, -700, 400, -700
+            pin: 6, output, "SC0", 500, -600, 400, -600
+            pin: 7, input, "~{INT1}", 500, -100, 400, -100
+            pin: 8, io, "SD1", 500, -300, 400, -300
+            pin: 9, output, "SC1", 500, -200, 400, -200
+            pin: 10, power, "VSS", 0, 900, 0, 800
+            pin: 11, input, "~{INT2}", 500, 300, 400, 300
+            pin: 12, io, "SD2", 500, 100, 400, 100
+            pin: 13, output, "SC2", 500, 200, 400, 200
+            pin: 14, input, "~{INT3}", 500, 700, 400, 700
+            pin: 15, io, "SD3", 500, 500, 400, 500
+            pin: 16, output, "SC3", 500, 600, 400, 600
+            pin: 17, output, "~{INT}", -500, 300, -400, 300
+            pin: 18, input, "SCL", -500, 200, -400, 200
+            pin: 19, io, "SDA", -500, 100, -400, 100
+            pin: 20, power, "VDD", 0, -900, 0, -800
+            label: params.refdes, -350, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+            description: "4-channel I2C-bus multiplexer with interrupt logic, SOIC-20"
+            datasheet: "http://www.nxp.com/docs/en/data-sheet/PCA9544A.pdf"
+            value: "PCA9544AD"
+            refdesPrefix: "U"
+
+# 4-channel I2C-bus multiplexer with interrupt logic, TSSOP-20
+def PCA9544APW():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1600
+            pin: 1, input, "A0", -500, 500, -400, 500
+            pin: 2, input, "A1", -500, 600, -400, 600
+            pin: 3, input, "A2", -500, 700, -400, 700
+            pin: 4, input, "~{INT0}", 500, -500, 400, -500
+            pin: 5, io, "SD0", 500, -700, 400, -700
+            pin: 6, output, "SC0", 500, -600, 400, -600
+            pin: 7, input, "~{INT1}", 500, -100, 400, -100
+            pin: 8, io, "SD1", 500, -300, 400, -300
+            pin: 9, output, "SC1", 500, -200, 400, -200
+            pin: 10, power, "VSS", 0, 900, 0, 800
+            pin: 11, input, "~{INT2}", 500, 300, 400, 300
+            pin: 12, io, "SD2", 500, 100, 400, 100
+            pin: 13, output, "SC2", 500, 200, 400, 200
+            pin: 14, input, "~{INT3}", 500, 700, 400, 700
+            pin: 15, io, "SD3", 500, 500, 400, 500
+            pin: 16, output, "SC3", 500, 600, 400, 600
+            pin: 17, output, "~{INT}", -500, 300, -400, 300
+            pin: 18, input, "SCL", -500, 200, -400, 200
+            pin: 19, io, "SDA", -500, 100, -400, 100
+            pin: 20, power, "VDD", 0, -900, 0, -800
+            label: params.refdes, -350, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+            description: "4-channel I2C-bus multiplexer with interrupt logic, TSSOP-20"
+            datasheet: "http://www.nxp.com/docs/en/data-sheet/PCA9544A.pdf"
+            value: "PCA9544APW"
+            refdesPrefix: "U"
+
+# Low voltage 8-channel I2C switch with reset, HVQFN-24
+def PCA9547BS():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -800, 600, 1700
+            pin: 1, io, "SD0", 400, -600, 300, -600
+            pin: 2, output, "SC0", 400, -700, 300, -700
+            pin: 3, io, "SD1", 400, -400, 300, -400
+            pin: 4, output, "SC1", 400, -500, 300, -500
+            pin: 5, io, "SD2", 400, -200, 300, -200
+            pin: 6, output, "SC2", 400, -300, 300, -300
+            pin: 7, io, "SD3", 400, 0, 300, 0
+            pin: 8, output, "SC3", 400, -100, 300, -100
+            pin: 9, power, "GND", 0, 1000, 0, 900
+            pin: 10, io, "SD4", 400, 200, 300, 200
+            pin: 11, output, "SC4", 400, 100, 300, 100
+            pin: 12, io, "SD5", 400, 400, 300, 400
+            pin: 13, output, "SC5", 400, 300, 300, 300
+            pin: 14, io, "SD6", 400, 600, 300, 600
+            pin: 15, output, "SC6", 400, 500, 300, 500
+            pin: 16, io, "SD7", 400, 800, 300, 800
+            pin: 17, output, "SC7", 400, 700, 300, 700
+            pin: 18, input, "A2", -400, 300, -300, 300
+            pin: 19, input, "SCL", -400, -700, -300, -700
+            pin: 20, io, "SDA", -400, -600, -300, -600
+            pin: 21, power, "VCC", 0, -900, 0, -800
+            pin: 22, input, "A0", -400, 500, -300, 500
+            pin: 23, input, "A1", -400, 400, -300, 400
+            pin: 24, input, "~{RESET}", -400, -200, -300, -200
+            label: params.refdes, -300, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm"
+            description: "Low voltage 8-channel I2C switch with reset, HVQFN-24"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9547.pdf"
+            value: "PCA9547BS"
+            refdesPrefix: "U"
+
+# Low voltage 8-channel I2C switch with reset, SSOP-24
+def PCA9548ADB():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -800, 600, 1700
+            pin: 1, input, "A0", -400, 500, -300, 500
+            pin: 2, input, "A1", -400, 400, -300, 400
+            pin: 3, input, "~{RESET}", -400, -200, -300, -200
+            pin: 4, io, "SD0", 400, -600, 300, -600
+            pin: 5, output, "SC0", 400, -700, 300, -700
+            pin: 6, io, "SD1", 400, -400, 300, -400
+            pin: 7, output, "SC1", 400, -500, 300, -500
+            pin: 8, io, "SD2", 400, -200, 300, -200
+            pin: 9, output, "SC2", 400, -300, 300, -300
+            pin: 10, io, "SD3", 400, 0, 300, 0
+            pin: 11, output, "SC3", 400, -100, 300, -100
+            pin: 12, power, "GND", 0, 1000, 0, 900
+            pin: 13, io, "SD4", 400, 200, 300, 200
+            pin: 14, output, "SC4", 400, 100, 300, 100
+            pin: 15, io, "SD5", 400, 400, 300, 400
+            pin: 16, output, "SC5", 400, 300, 300, 300
+            pin: 17, io, "SD6", 400, 600, 300, 600
+            pin: 18, output, "SC6", 400, 500, 300, 500
+            pin: 19, io, "SD7", 400, 800, 300, 800
+            pin: 20, output, "SC7", 400, 700, 300, 700
+            pin: 21, input, "A2", -400, 300, -300, 300
+            pin: 22, input, "SCL", -400, -700, -300, -700
+            pin: 23, io, "SDA", -400, -600, -300, -600
+            pin: 24, power, "VCC", 0, -900, 0, -800
+            label: params.refdes, -300, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-24_5.3x8.2mm_P0.65mm"
+            description: "Low voltage 8-channel I2C switch with reset, SSOP-24"
+            datasheet: "http://www.ti.com/lit/ds/symlink/pca9548a.pdf"
+            value: "PCA9548ADB"
+            refdesPrefix: "U"
+
+# Low voltage 8-channel I2C switch with reset, SOIC-24
+def PCA9548ADW():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -800, 600, 1700
+            pin: 1, input, "A0", -400, 500, -300, 500
+            pin: 2, input, "A1", -400, 400, -300, 400
+            pin: 3, input, "~{RESET}", -400, -200, -300, -200
+            pin: 4, io, "SD0", 400, -600, 300, -600
+            pin: 5, output, "SC0", 400, -700, 300, -700
+            pin: 6, io, "SD1", 400, -400, 300, -400
+            pin: 7, output, "SC1", 400, -500, 300, -500
+            pin: 8, io, "SD2", 400, -200, 300, -200
+            pin: 9, output, "SC2", 400, -300, 300, -300
+            pin: 10, io, "SD3", 400, 0, 300, 0
+            pin: 11, output, "SC3", 400, -100, 300, -100
+            pin: 12, power, "GND", 0, 1000, 0, 900
+            pin: 13, io, "SD4", 400, 200, 300, 200
+            pin: 14, output, "SC4", 400, 100, 300, 100
+            pin: 15, io, "SD5", 400, 400, 300, 400
+            pin: 16, output, "SC5", 400, 300, 300, 300
+            pin: 17, io, "SD6", 400, 600, 300, 600
+            pin: 18, output, "SC6", 400, 500, 300, 500
+            pin: 19, io, "SD7", 400, 800, 300, 800
+            pin: 20, output, "SC7", 400, 700, 300, 700
+            pin: 21, input, "A2", -400, 300, -300, 300
+            pin: 22, input, "SCL", -400, -700, -300, -700
+            pin: 23, io, "SDA", -400, -600, -300, -600
+            pin: 24, power, "VCC", 0, -900, 0, -800
+            label: params.refdes, -300, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm"
+            description: "Low voltage 8-channel I2C switch with reset, SOIC-24"
+            datasheet: "http://www.ti.com/lit/ds/symlink/pca9548a.pdf"
+            value: "PCA9548ADW"
+            refdesPrefix: "U"
+
+# IO expander 16 GPIO, I2C 400kHz, Interrupt, 2.3 - 5.5V, SOIC-24
+def PCA9555D():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, output, "~{INT}", -500, -500, -400, -500
+            pin: 2, input, "A1", -500, 700, -400, 700
+            pin: 3, input, "A2", -500, 800, -400, 800
+            pin: 4, io, "IO0_0", 500, -800, 400, -800
+            pin: 5, io, "IO0_1", 500, -700, 400, -700
+            pin: 6, io, "IO0_2", 500, -600, 400, -600
+            pin: 7, io, "IO0_3", 500, -500, 400, -500
+            pin: 8, io, "IO0_4", 500, -400, 400, -400
+            pin: 9, io, "IO0_5", 500, -300, 400, -300
+            pin: 10, io, "IO0_6", 500, -200, 400, -200
+            pin: 11, io, "IO0_7", 500, -100, 400, -100
+            pin: 12, power, "VSS", 0, 1000, 0, 900
+            pin: 13, io, "IO1_0", 500, 100, 400, 100
+            pin: 14, io, "IO1_1", 500, 200, 400, 200
+            pin: 15, io, "IO1_2", 500, 300, 400, 300
+            pin: 16, io, "IO1_3", 500, 400, 400, 400
+            pin: 17, io, "IO1_4", 500, 500, 400, 500
+            pin: 18, io, "IO1_5", 500, 600, 400, 600
+            pin: 19, io, "IO1_6", 500, 700, 400, 700
+            pin: 20, io, "IO1_7", 500, 800, 400, 800
+            pin: 21, input, "A0", -500, 600, -400, 600
+            pin: 22, input, "SCL", -500, -800, -400, -800
+            pin: 23, io, "SDA", -500, -700, -400, -700
+            pin: 24, power, "VDD", 0, -1000, 0, -900
+            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm"
+            description: "IO expander 16 GPIO, I2C 400kHz, Interrupt, 2.3 - 5.5V, SOIC-24"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9555.pdf"
+            value: "PCA9555D"
+            refdesPrefix: "U"
+
+# IO expander 16 GPIO, I2C 400kHz, Interrupt, 2.3 - 5.5V, SSOP-24
+def PCA9555DB():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, output, "~{INT}", -500, -500, -400, -500
+            pin: 2, input, "A1", -500, 700, -400, 700
+            pin: 3, input, "A2", -500, 800, -400, 800
+            pin: 4, io, "IO0_0", 500, -800, 400, -800
+            pin: 5, io, "IO0_1", 500, -700, 400, -700
+            pin: 6, io, "IO0_2", 500, -600, 400, -600
+            pin: 7, io, "IO0_3", 500, -500, 400, -500
+            pin: 8, io, "IO0_4", 500, -400, 400, -400
+            pin: 9, io, "IO0_5", 500, -300, 400, -300
+            pin: 10, io, "IO0_6", 500, -200, 400, -200
+            pin: 11, io, "IO0_7", 500, -100, 400, -100
+            pin: 12, power, "VSS", 0, 1000, 0, 900
+            pin: 13, io, "IO1_0", 500, 100, 400, 100
+            pin: 14, io, "IO1_1", 500, 200, 400, 200
+            pin: 15, io, "IO1_2", 500, 300, 400, 300
+            pin: 16, io, "IO1_3", 500, 400, 400, 400
+            pin: 17, io, "IO1_4", 500, 500, 400, 500
+            pin: 18, io, "IO1_5", 500, 600, 400, 600
+            pin: 19, io, "IO1_6", 500, 700, 400, 700
+            pin: 20, io, "IO1_7", 500, 800, 400, 800
+            pin: 21, input, "A0", -500, 600, -400, 600
+            pin: 22, input, "SCL", -500, -800, -400, -800
+            pin: 23, io, "SDA", -500, -700, -400, -700
+            pin: 24, power, "VDD", 0, -1000, 0, -900
+            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-24_5.3x8.2mm_P0.65mm"
+            description: "IO expander 16 GPIO, I2C 400kHz, Interrupt, 2.3 - 5.5V, SSOP-24"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9555.pdf"
+            value: "PCA9555DB"
+            refdesPrefix: "U"
+
+# IO expander 16 GPIO, I2C 400kHz, Interrupt, 2.3 - 5.5V, TSSOP-24
+def PCA9555PW():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, output, "~{INT}", -500, -500, -400, -500
+            pin: 2, input, "A1", -500, 700, -400, 700
+            pin: 3, input, "A2", -500, 800, -400, 800
+            pin: 4, io, "IO0_0", 500, -800, 400, -800
+            pin: 5, io, "IO0_1", 500, -700, 400, -700
+            pin: 6, io, "IO0_2", 500, -600, 400, -600
+            pin: 7, io, "IO0_3", 500, -500, 400, -500
+            pin: 8, io, "IO0_4", 500, -400, 400, -400
+            pin: 9, io, "IO0_5", 500, -300, 400, -300
+            pin: 10, io, "IO0_6", 500, -200, 400, -200
+            pin: 11, io, "IO0_7", 500, -100, 400, -100
+            pin: 12, power, "VSS", 0, 1000, 0, 900
+            pin: 13, io, "IO1_0", 500, 100, 400, 100
+            pin: 14, io, "IO1_1", 500, 200, 400, 200
+            pin: 15, io, "IO1_2", 500, 300, 400, 300
+            pin: 16, io, "IO1_3", 500, 400, 400, 400
+            pin: 17, io, "IO1_4", 500, 500, 400, 500
+            pin: 18, io, "IO1_5", 500, 600, 400, 600
+            pin: 19, io, "IO1_6", 500, 700, 400, 700
+            pin: 20, io, "IO1_7", 500, 800, 400, 800
+            pin: 21, input, "A0", -500, 600, -400, 600
+            pin: 22, input, "SCL", -500, -800, -400, -800
+            pin: 23, io, "SDA", -500, -700, -400, -700
+            pin: 24, power, "VDD", 0, -1000, 0, -900
+            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+            description: "IO expander 16 GPIO, I2C 400kHz, Interrupt, 2.3 - 5.5V, TSSOP-24"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9555.pdf"
+            value: "PCA9555PW"
+            refdesPrefix: "U"
+
+# 8-bit I2C-bus and SMBus I/O port with reset, HVQFN-16
+def PCA9557BS():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 900
+            pin: 1, input, "A0", -400, 200, -300, 200
+            pin: 2, input, "A1", -400, 300, -300, 300
+            pin: 3, input, "A2", -400, 400, -300, 400
+            pin: 4, io, "IO0", 400, -300, 300, -300
+            pin: 5, io, "IO1", 400, -200, 300, -200
+            pin: 6, power, "VSS", 0, 600, 0, 500
+            pin: 7, io, "IO2", 400, -100, 300, -100
+            pin: 8, io, "IO3", 400, 0, 300, 0
+            pin: 9, io, "IO4", 400, 100, 300, 100
+            pin: 10, io, "IO5", 400, 200, 300, 200
+            pin: 11, io, "IO6", 400, 300, 300, 300
+            pin: 12, io, "IO7", 400, 400, 300, 400
+            pin: 13, input, "~{RESET}", -400, -100, -300, -100
+            pin: 14, power, "VDD", 0, -500, 0, -400
+            pin: 15, input, "SCL", -400, -300, -300, -300
+            pin: 16, io, "SDA", -400, -200, -300, -200
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:HVQFN-16-1EP_3x3mm_P0.5mm_EP1.5x1.5mm"
+            description: "8-bit I2C-bus and SMBus I/O port with reset, HVQFN-16"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9557.pdf"
+            value: "PCA9557BS"
+            refdesPrefix: "U"
+
+# 8-bit I2C-bus and SMBus I/O port with reset, SO-16
+def PCA9557D():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 900
+            pin: 1, input, "SCL", -400, -300, -300, -300
+            pin: 2, io, "SDA", -400, -200, -300, -200
+            pin: 3, input, "A0", -400, 200, -300, 200
+            pin: 4, input, "A1", -400, 300, -300, 300
+            pin: 5, input, "A2", -400, 400, -300, 400
+            pin: 6, io, "IO0", 400, -300, 300, -300
+            pin: 7, io, "IO1", 400, -200, 300, -200
+            pin: 8, power, "VSS", 0, 600, 0, 500
+            pin: 9, io, "IO2", 400, -100, 300, -100
+            pin: 10, io, "IO3", 400, 0, 300, 0
+            pin: 11, io, "IO4", 400, 100, 300, 100
+            pin: 12, io, "IO5", 400, 200, 300, 200
+            pin: 13, io, "IO6", 400, 300, 300, 300
+            pin: 14, io, "IO7", 400, 400, 300, 400
+            pin: 15, input, "~{RESET}", -400, -100, -300, -100
+            pin: 16, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SO-16_3.9x9.9mm_P1.27mm"
+            description: "8-bit I2C-bus and SMBus I/O port with reset, SO-16"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9557.pdf"
+            value: "PCA9557D"
+            refdesPrefix: "U"
+
+# 8-bit I2C-bus and SMBus I/O port with reset, TSSOP-16
+def PCA9557PW():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 900
+            pin: 1, input, "SCL", -400, -300, -300, -300
+            pin: 2, io, "SDA", -400, -200, -300, -200
+            pin: 3, input, "A0", -400, 200, -300, 200
+            pin: 4, input, "A1", -400, 300, -300, 300
+            pin: 5, input, "A2", -400, 400, -300, 400
+            pin: 6, io, "IO0", 400, -300, 300, -300
+            pin: 7, io, "IO1", 400, -200, 300, -200
+            pin: 8, power, "VSS", 0, 600, 0, 500
+            pin: 9, io, "IO2", 400, -100, 300, -100
+            pin: 10, io, "IO3", 400, 0, 300, 0
+            pin: 11, io, "IO4", 400, 100, 300, 100
+            pin: 12, io, "IO5", 400, 200, 300, 200
+            pin: 13, io, "IO6", 400, 300, 300, 300
+            pin: 14, io, "IO7", 400, 400, 300, 400
+            pin: 15, input, "~{RESET}", -400, -100, -300, -100
+            pin: 16, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "8-bit I2C-bus and SMBus I/O port with reset, TSSOP-16"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9557.pdf"
+            value: "PCA9557PW"
+            refdesPrefix: "U"
+
+# Ultra low voltage 8-channel I2C switch with reset, TSSOP-24
+def PCA9847PW():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -800, 600, 1700
+            pin: 1, power, "V_{DD1}", -100, -900, -100, -800
+            pin: 2, input, "A0", -400, 500, -300, 500
+            pin: 3, input, "~{RESET}", -400, -200, -300, -200
+            pin: 4, io, "SD0", 400, -600, 300, -600
+            pin: 5, output, "SC0", 400, -700, 300, -700
+            pin: 6, io, "SD1", 400, -400, 300, -400
+            pin: 7, output, "SC1", 400, -500, 300, -500
+            pin: 8, io, "SD2", 400, -200, 300, -200
+            pin: 9, output, "SC2", 400, -300, 300, -300
+            pin: 10, io, "SD3", 400, 0, 300, 0
+            pin: 11, output, "SC3", 400, -100, 300, -100
+            pin: 12, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 13, io, "SD4", 400, 200, 300, 200
+            pin: 14, output, "SC4", 400, 100, 300, 100
+            pin: 15, io, "SD5", 400, 400, 300, 400
+            pin: 16, output, "SC5", 400, 300, 300, 300
+            pin: 17, io, "SD6", 400, 600, 300, 600
+            pin: 18, output, "SC6", 400, 500, 300, 500
+            pin: 19, io, "SD7", 400, 800, 300, 800
+            pin: 20, output, "SC7", 400, 700, 300, 700
+            pin: 21, input, "A1", -400, 400, -300, 400
+            pin: 22, input, "SCL", -400, -700, -300, -700
+            pin: 23, io, "SDA", -400, -600, -300, -600
+            pin: 24, power, "V_{DD2}", 100, -900, 100, -800
+            label: params.refdes, -300, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+            description: "Ultra low voltage 8-channel I2C switch with reset, TSSOP-24"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9847.pdf"
+            value: "PCA9847PW"
+            refdesPrefix: "U"
+
+# 8-bit I2C-bus/SMBus I/O expander, 100 / 400 kHz (standard / fast-mode), interrupt output, 1.65 - 5.5V supply, VQFN-16
+def PCAL6408ABS():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 900
+            pin: 1, input, "~{RESET}", -500, 100, -400, 100
+            pin: 2, io, "P0", 500, -400, 400, -400
+            pin: 3, io, "P1", 500, -300, 400, -300
+            pin: 4, io, "P2", 500, -200, 400, -200
+            pin: 5, io, "P3", 500, -100, 400, -100
+            pin: 6, power, "V_{SS}", 0, 500, 0, 400
+            pin: 7, io, "P4", 500, 0, 400, 0
+            pin: 8, io, "P5", 500, 100, 400, 100
+            pin: 9, io, "P6", 500, 200, 400, 200
+            pin: 10, io, "P7", 500, 300, 400, 300
+            pin: 11, output, "~{INT}", -500, -100, -400, -100
+            pin: 12, input, "SCL", -500, -400, -400, -400
+            pin: 13, io, "SDA", -500, -300, -400, -300
+            pin: 14, power, "V_{DD(P)}", 100, -600, 100, -500
+            pin: 15, power, "V_{DD(I2C)}", -100, -600, -100, -500
+            pin: 16, input, "ADDR", -500, 300, -400, 300
+            label: params.refdes, -730, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm"
+            description: "8-bit I2C-bus/SMBus I/O expander, 100 / 400 kHz (standard / fast-mode), interrupt output, 1.65 - 5.5V supply, VQFN-16"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCAL6408A.pdf"
+            value: "PCAL6408ABS"
+            refdesPrefix: "U"
+
+# 8-bit I2C-bus/SMBus I/O expander, 100 / 400 kHz (standard / fast-mode), interrupt output, 1.65 - 5.5V supply, X1QFN-16
+def PCAL6408AHK():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 900
+            pin: 1, input, "~{RESET}", -500, 100, -400, 100
+            pin: 2, io, "P0", 500, -400, 400, -400
+            pin: 3, io, "P1", 500, -300, 400, -300
+            pin: 4, io, "P2", 500, -200, 400, -200
+            pin: 5, io, "P3", 500, -100, 400, -100
+            pin: 6, power, "V_{SS}", 0, 500, 0, 400
+            pin: 7, io, "P4", 500, 0, 400, 0
+            pin: 8, io, "P5", 500, 100, 400, 100
+            pin: 9, io, "P6", 500, 200, 400, 200
+            pin: 10, io, "P7", 500, 300, 400, 300
+            pin: 11, output, "~{INT}", -500, -100, -400, -100
+            pin: 12, input, "SCL", -500, -400, -400, -400
+            pin: 13, io, "SDA", -500, -300, -400, -300
+            pin: 14, power, "V_{DD(P)}", 100, -600, 100, -500
+            pin: 15, power, "V_{DD(I2C)}", -100, -600, -100, -500
+            pin: 16, input, "ADDR", -500, 300, -400, 300
+            label: params.refdes, -730, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:UQFN-16_1.8x2.6mm_P0.4mm"
+            description: "8-bit I2C-bus/SMBus I/O expander, 100 / 400 kHz (standard / fast-mode), interrupt output, 1.65 - 5.5V supply, X1QFN-16"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCAL6408A.pdf"
+            value: "PCAL6408AHK"
+            refdesPrefix: "U"
+
+# 8-bit I2C-bus/SMBus I/O expander, 100 / 400 kHz (standard / fast-mode), interrupt output, 1.65 - 5.5V supply, TSSOP-16
+def PCAL6408APW():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 900
+            pin: 1, power, "V_{DD(I2C)}", -100, -600, -100, -500
+            pin: 2, input, "ADDR", -500, 300, -400, 300
+            pin: 3, input, "~{RESET}", -500, 100, -400, 100
+            pin: 4, io, "P0", 500, -400, 400, -400
+            pin: 5, io, "P1", 500, -300, 400, -300
+            pin: 6, io, "P2", 500, -200, 400, -200
+            pin: 7, io, "P3", 500, -100, 400, -100
+            pin: 8, power, "V_{SS}", 0, 500, 0, 400
+            pin: 9, io, "P4", 500, 0, 400, 0
+            pin: 10, io, "P5", 500, 100, 400, 100
+            pin: 11, io, "P6", 500, 200, 400, 200
+            pin: 12, io, "P7", 500, 300, 400, 300
+            pin: 13, output, "~{INT}", -500, -100, -400, -100
+            pin: 14, input, "SCL", -500, -400, -400, -400
+            pin: 15, io, "SDA", -500, -300, -400, -300
+            pin: 16, power, "V_{DD(P)}", 100, -600, 100, -500
+            label: params.refdes, -730, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "8-bit I2C-bus/SMBus I/O expander, 100 / 400 kHz (standard / fast-mode), interrupt output, 1.65 - 5.5V supply, TSSOP-16"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCAL6408A.pdf"
+            value: "PCAL6408APW"
+            refdesPrefix: "U"
+
+# IO expander 16 GPIO, I2C 400kHz, Interrupt, 1.65 - 5.5V, HWQFN-24
+def PCAL6416AHF():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, io, "P0_0", 500, -800, 400, -800
+            pin: 2, io, "P0_1", 500, -700, 400, -700
+            pin: 3, io, "P0_2", 500, -600, 400, -600
+            pin: 4, io, "P0_3", 500, -500, 400, -500
+            pin: 5, io, "P0_4", 500, -400, 400, -400
+            pin: 6, io, "P0_5", 500, -300, 400, -300
+            pin: 7, io, "P0_6", 500, -200, 400, -200
+            pin: 8, io, "P0_7", 500, -100, 400, -100
+            pin: 9, power, "V_{SS}", 0, 1000, 0, 900
+            pin: 10, io, "P1_0", 500, 100, 400, 100
+            pin: 11, io, "P1_1", 500, 200, 400, 200
+            pin: 12, io, "P1_2", 500, 300, 400, 300
+            pin: 13, io, "P1_3", 500, 400, 400, 400
+            pin: 14, io, "P1_4", 500, 500, 400, 500
+            pin: 15, io, "P1_5", 500, 600, 400, 600
+            pin: 16, io, "P1_6", 500, 700, 400, 700
+            pin: 17, io, "P1_7", 500, 800, 400, 800
+            pin: 18, input, "ADDR", -500, -200, -400, -200
+            pin: 19, input, "SCL", -500, -800, -400, -800
+            pin: 20, io, "SDA", -500, -700, -400, -700
+            pin: 21, power, "V_{DD(P)}", 100, -1000, 100, -900
+            pin: 22, output, "~{INT}", -500, -600, -400, -600
+            pin: 23, power, "V_{DD(I2C-bus)}", -100, -1000, -100, -900
+            pin: 24, input, "~{RESET}", -500, -400, -400, -400
+            pin: 25, "EP", -100, 1000, -100, 900
+            label: params.refdes, -400, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm"
+            description: "IO expander 16 GPIO, I2C 400kHz, Interrupt, 1.65 - 5.5V, HWQFN-24"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCAL6416A.pdf"
+            value: "PCAL6416AHF"
+            refdesPrefix: "U"
+
+# IO expander 16 GPIO, I2C 400kHz, Interrupt, 1.65 - 5.5V, TSSOP-24
+def PCAL6416APW():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, output, "~{INT}", -500, -600, -400, -600
+            pin: 2, power, "VDD_I2C", -100, -1000, -100, -900
+            pin: 3, input, "~{RESET}", -500, -400, -400, -400
+            pin: 4, io, "P0_0", 500, -800, 400, -800
+            pin: 5, io, "P0_1", 500, -700, 400, -700
+            pin: 6, io, "P0_2", 500, -600, 400, -600
+            pin: 7, io, "P0_3", 500, -500, 400, -500
+            pin: 8, io, "P0_4", 500, -400, 400, -400
+            pin: 9, io, "P0_5", 500, -300, 400, -300
+            pin: 10, io, "P0_6", 500, -200, 400, -200
+            pin: 11, io, "P0_7", 500, -100, 400, -100
+            pin: 12, power, "VSS", 0, 1000, 0, 900
+            pin: 13, io, "P1_0", 500, 100, 400, 100
+            pin: 14, io, "P1_1", 500, 200, 400, 200
+            pin: 15, io, "P1_2", 500, 300, 400, 300
+            pin: 16, io, "P1_3", 500, 400, 400, 400
+            pin: 17, io, "P1_4", 500, 500, 400, 500
+            pin: 18, io, "P1_5", 500, 600, 400, 600
+            pin: 19, io, "P1_6", 500, 700, 400, 700
+            pin: 20, io, "P1_7", 500, 800, 400, 800
+            pin: 21, input, "ADDR", -500, -200, -400, -200
+            pin: 22, input, "SCL", -500, -800, -400, -800
+            pin: 23, io, "SDA", -500, -700, -400, -700
+            pin: 24, power, "VDD_P", 100, -1000, 100, -900
+            label: params.refdes, -400, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+            description: "IO expander 16 GPIO, I2C 400kHz, Interrupt, 1.65 - 5.5V, TSSOP-24"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCAL6416A.pdf"
+            value: "PCAL6416APW"
+            refdesPrefix: "U"
+
+# Ultra low-voltage translating 34-bit Fm+ I2C-bus/SMBus I/O expander with Agile I/O features, interrupt output and reset
+def PCAL6534EV():
+    return create component:
+        pins: 42
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1900, 800, 3900
+            pin: 1, input, "SCL", -500, -1800, -400, -1800
+            pin: 2, io, "SDA", -500, -1700, -400, -1700
+            pin: 3, output, "~{INT}", -500, -1600, -400, -1600
+            pin: 4, input, "~{RESET}", -500, -1400, -400, -1400
+            pin: 5, input, "ADDR", -500, -1200, -400, -1200
+            pin: 6, power, "V_{DD(I2C-bus)}", -100, -2000, -100, -1900
+            pin: 7, power, "V_{SS}", 0, 2100, 0, 2000
+            pin: 8, power, "V_{DD(P)}", 100, -2000, 100, -1900
+            pin: 9, io, "P0_0", 500, -1800, 400, -1800
+            pin: 10, io, "P0_1", 500, -1700, 400, -1700
+            pin: 11, io, "P0_2", 500, -1600, 400, -1600
+            pin: 12, io, "P0_3", 500, -1500, 400, -1500
+            pin: 13, io, "P0_4", 500, -1400, 400, -1400
+            pin: 14, io, "P0_5", 500, -1300, 400, -1300
+            pin: 15, io, "P0_6", 500, -1200, 400, -1200
+            pin: 16, io, "P0_7", 500, -1100, 400, -1100
+            pin: 17, io, "P1_0", 500, -900, 400, -900
+            pin: 18, io, "P1_1", 500, -800, 400, -800
+            pin: 19, io, "P1_2", 500, -700, 400, -700
+            pin: 20, io, "P1_3", 500, -600, 400, -600
+            pin: 21, io, "P1_4", 500, -500, 400, -500
+            pin: 22, io, "P1_5", 500, -400, 400, -400
+            pin: 23, io, "P1_6", 500, -300, 400, -300
+            pin: 24, io, "P1_7", 500, -200, 400, -200
+            pin: 25, io, "P2_0", 500, 0, 400, 0
+            pin: 26, io, "P2_1", 500, 100, 400, 100
+            pin: 27, io, "P2_2", 500, 200, 400, 200
+            pin: 28, io, "P2_3", 500, 300, 400, 300
+            pin: 29, io, "P2_4", 500, 400, 400, 400
+            pin: 30, io, "P2_5", 500, 500, 400, 500
+            pin: 31, io, "P2_6", 500, 600, 400, 600
+            pin: 32, io, "P2_7", 500, 700, 400, 700
+            pin: 33, io, "P3_0", 500, 900, 400, 900
+            pin: 34, io, "P3_1", 500, 1000, 400, 1000
+            pin: 35, io, "P3_2", 500, 1100, 400, 1100
+            pin: 36, io, "P3_3", 500, 1200, 400, 1200
+            pin: 37, io, "P3_4", 500, 1300, 400, 1300
+            pin: 38, io, "P3_5", 500, 1400, 400, 1400
+            pin: 39, io, "P3_6", 500, 1500, 400, 1500
+            pin: 40, io, "P3_7", 500, 1600, 400, 1600
+            pin: 41, io, "P4_0", 500, 1800, 400, 1800
+            pin: 42, io, "P4_1", 500, 1900, 400, 1900
+            label: params.refdes, -400, -1950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:NXP_VFBGA-42_2.6x3mm_Layout6x7_P0.4mm"
+            description: "Ultra low-voltage translating 34-bit Fm+ I2C-bus/SMBus I/O expander with Agile I/O features, interrupt output and reset"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCAL6534.pdf"
+            value: "PCAL6534EV"
+            refdesPrefix: "U"
+
+# 8-bit I/O Expander, I2C interface, interrupt output, fixed address bits 0b0100xxx, SSOP-20
+def PCF8574TS():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 900
+            pin: 1, output, "~{INT}", -400, -100, -300, -100
+            pin: 2, input, "SCL", -400, -400, -300, -400
+            pin: 4, io, "SDA", -400, -300, -300, -300
+            pin: 5, power, "VDD", 0, -600, 0, -500
+            pin: 6, input, "A0", -400, 100, -300, 100
+            pin: 7, input, "A1", -400, 200, -300, 200
+            pin: 9, input, "A2", -400, 300, -300, 300
+            pin: 10, io, "P0", 400, -400, 300, -400
+            pin: 11, io, "P1", 400, -300, 300, -300
+            pin: 12, io, "P2", 400, -200, 300, -200
+            pin: 14, io, "P3", 400, -100, 300, -100
+            pin: 15, power, "VSS", 0, 500, 0, 400
+            pin: 16, io, "P4", 400, 0, 300, 0
+            pin: 17, io, "P5", 400, 100, 300, 100
+            pin: 19, io, "P6", 400, 200, 300, 200
+            pin: 20, io, "P7", 400, 300, 300, 300
+            label: params.refdes, -280, -580, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-20_4.4x6.5mm_P0.65mm"
+            description: "8-bit I/O Expander, I2C interface, interrupt output, fixed address bits 0b0100xxx, SSOP-20"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf"
+            value: "PCF8574TS"
+            refdesPrefix: "U"
+
+# 16 Bits Port/Expander to I2C Bus, SSOP-24
+def PCF8575DBR():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -900, 600, 1800
+            pin: 1, output, "~{INT}", -400, 0, -300, 0
+            pin: 2, input, "A1", -400, -400, -300, -400
+            pin: 3, input, "A2", -400, -300, -300, -300
+            pin: 4, io, "P0", 400, -800, 300, -800
+            pin: 5, io, "P1", 400, -700, 300, -700
+            pin: 6, io, "P2", 400, -600, 300, -600
+            pin: 7, io, "P3", 400, -500, 300, -500
+            pin: 8, io, "P4", 400, -400, 300, -400
+            pin: 9, io, "P5", 400, -300, 300, -300
+            pin: 10, io, "P6", 400, -200, 300, -200
+            pin: 11, io, "P7", 400, -100, 300, -100
+            pin: 12, power, "GND", 0, 1000, 0, 900
+            pin: 13, io, "P10", 400, 100, 300, 100
+            pin: 14, io, "P11", 400, 200, 300, 200
+            pin: 15, io, "P12", 400, 300, 300, 300
+            pin: 16, io, "P13", 400, 400, 300, 400
+            pin: 17, io, "P14", 400, 500, 300, 500
+            pin: 18, io, "P15", 400, 600, 300, 600
+            pin: 19, io, "P16", 400, 700, 300, 700
+            pin: 20, io, "P17", 400, 800, 300, 800
+            pin: 21, input, "A0", -400, -500, -300, -500
+            pin: 22, input, "SCL", -400, -800, -300, -800
+            pin: 23, io, "SDA", -400, -700, -300, -700
+            pin: 24, power, "VCC", 0, -1000, 0, -900
+            label: params.refdes, -250, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-24_5.3x8.2mm_P0.65mm"
+            description: "16 Bits Port/Expander to I2C Bus, SSOP-24"
+            datasheet: "https://www.ti.com/lit/ds/symlink/pcf8575.pdf"
+            value: "PCF8575DBR"
+            refdesPrefix: "U"
+
+# I2C Bus Controller, DIP/SOIC-20
+def PCF8584():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -450, -850, 900, 1700
+            pin: 1, input, "CLK", -600, 700, -450, 700
+            pin: 2, io, "SDA", 600, -500, 450, -500
+            pin: 3, io, "SCL", 600, -300, 450, -300
+            pin: 4, input, "~{IACK}", 600, 400, 450, 400
+            pin: 5, output, "~{INT}", 600, 500, 450, 500
+            pin: 6, input, "A0", -600, -700, -450, -700
+            pin: 7, io, "D0", -600, -500, -450, -500
+            pin: 8, io, "D1", -600, -400, -450, -400
+            pin: 9, io, "D2", -600, -300, -450, -300
+            pin: 10, power, "VSS", 0, 1000, 0, 850
+            pin: 11, io, "D3", -600, -200, -450, -200
+            pin: 12, io, "D4", -600, -100, -450, -100
+            pin: 13, io, "D5", -600, 0, -450, 0
+            pin: 14, io, "D6", -600, 100, -450, 100
+            pin: 15, io, "D7", -600, 200, -450, 200
+            pin: 16, "~{RD}", -600, 500, -450, 500
+            pin: 17, input, "~{CS}", -600, 400, -450, 400
+            pin: 18, input, "~{WR}", -600, 600, -450, 600
+            pin: 19, io, "~{RST}", 600, 700, 450, 700
+            pin: 20, power, "VDD", 0, -1000, 0, -850
+            label: params.refdes, -450, -900, anchor="middle", vanchor="middle"
+        params:
+            description: "I2C Bus Controller, DIP/SOIC-20"
+            datasheet: "http://www.nxp.com/docs/en/data-sheet/PCF8584.pdf"
+            value: "PCF8584"
+            refdesPrefix: "U"
+
+# 4ch ADC, 1 DAC, I2C Bus Interface, DIP/SOIC-16
+def PCF8591():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -450, -650, 900, 1300
+            pin: 1, "AIN0", -600, -500, -450, -500
+            pin: 2, "AIN1", -600, -400, -450, -400
+            pin: 3, "AIN2", -600, -300, -450, -300
+            pin: 4, "AIN3", -600, -200, -450, -200
+            pin: 5, input, "A0", -600, 300, -450, 300
+            pin: 6, input, "A1", -600, 400, -450, 400
+            pin: 7, input, "A2", -600, 500, -450, 500
+            pin: 8, power, "VSS", 0, 800, 0, 650
+            pin: 9, io, "SDA", -600, 100, -450, 100
+            pin: 10, input, "SCL", -600, 0, -450, 0
+            pin: 11, io, "OSC", 600, 400, 450, 400
+            pin: 12, input, "EXT", 600, 500, 450, 500
+            pin: 13, power, "AGND", 600, 100, 450, 100
+            pin: 14, "VREF", 600, -100, 450, -100
+            pin: 15, "AOUT", 600, -400, 450, -400
+            pin: 16, power, "VDD", 0, -800, 0, -650
+            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
+        params:
+            description: "4ch ADC, 1 DAC, I2C Bus Interface, DIP/SOIC-16"
+            datasheet: "http://www.nxp.com/docs/en/data-sheet/PCF8591.pdf"
+            value: "PCF8591"
+            refdesPrefix: "U"
+
+# SPI to I2C interface, 5 GPIO, +1.71 to +3.6V supply, TSSOP-16
+def SC18IS604PW():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 900
+            pin: 1, io, "SDA", 500, -200, 400, -200
+            pin: 2, output, "SCL", 500, -300, 400, -300
+            pin: 3, output, "~{INT}", -500, -100, -400, -100
+            pin: 4, input, "~{RESET}", -500, -300, -400, -300
+            pin: 5, input, "GPIO4", 500, 400, 400, 400
+            pin: 6, io, "GPIO3", 500, 300, 400, 300
+            pin: 7, io, "GPIO2", 500, 200, 400, 200
+            pin: 8, input, "~{CS}", -500, 400, -400, 400
+            pin: 9, io, "GPIO0", 500, 0, 400, 0
+            pin: 10, input, "MOSI", -500, 200, -400, 200
+            pin: 11, input, "SCLK", -500, 100, -400, 100
+            pin: 12, power, "V_{DD}", 0, -500, 0, -400
+            pin: 13, power, "V_{SS}", 0, 600, 0, 500
+            pin: 14, output, "MISO", -500, 300, -400, 300
+            pin: 15, input, "VREFP", 100, -500, 100, -400
+            pin: 16, io, "GPIO1", 500, 100, 400, 100
+            label: params.refdes, -400, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "SPI to I2C interface, 5 GPIO, +1.71 to +3.6V supply, TSSOP-16"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/SC18IS604.pdf"
+            value: "SC18IS604PW"
+            refdesPrefix: "U"
+
+# I2C to SPI bridge, 1.71 to 3.6V supply, TSSOP-16
+def SC18IS606PW():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, io, "SDA", -500, -300, -400, -300
+            pin: 2, input, "SCL", -500, -400, -400, -400
+            pin: 3, output, "~{INT}", -500, -100, -400, -100
+            pin: 4, input, "~{RESET}", -500, 0, -400, 0
+            pin: 5, input, "A2", -500, 400, -400, 400
+            pin: 6, input, "A1", -500, 300, -400, 300
+            pin: 7, input, "A0", -500, 200, -400, 200
+            pin: 8, io, "~{SS2}/GPIO2", 500, 200, 400, 200
+            pin: 9, io, "~{SS0}/GPIO0", 500, 0, 400, 0
+            pin: 10, output, "MOSI", 500, -300, 400, -300
+            pin: 11, output, "SPICLK", 500, -400, 400, -400
+            pin: 12, power, "V_{DD}", -100, -600, -100, -500
+            pin: 13, power, "V_{SS}", 0, 600, 0, 500
+            pin: 14, input, "MISO", 500, -200, 400, -200
+            pin: 15, input, "VREFP", 0, -600, 0, -500
+            pin: 16, io, "~{SS1}/GPIO1", 500, 100, 400, 100
+            label: params.refdes, -400, -560, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "I2C to SPI bridge, 1.71 to 3.6V supply, TSSOP-16"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/SC18IS606.pdf"
+            value: "SC18IS606PW"
+            refdesPrefix: "U"
+
+# IO expander 16 GPIO, I2C 400kHz, Interrupt, 1.65 - 3.6V, QFN-24
+def STMPE1600():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1700
+            pin: 1, io, "GPIO_0", 500, -700, 400, -700
+            pin: 2, io, "GPIO_1", 500, -600, 400, -600
+            pin: 3, io, "GPIO_2", 500, -500, 400, -500
+            pin: 4, io, "GPIO_3", 500, -400, 400, -400
+            pin: 5, io, "GPIO_4", 500, -300, 400, -300
+            pin: 6, io, "GPIO_5", 500, -200, 400, -200
+            pin: 7, io, "GPIO_6", 500, -100, 400, -100
+            pin: 8, io, "GPIO_7", 500, 0, 400, 0
+            pin: 9, power, "GND", 0, 1000, 0, 900
+            pin: 10, io, "GPIO_8", 500, 100, 400, 100
+            pin: 11, io, "GPIO_9", 500, 200, 400, 200
+            pin: 12, io, "GPIO_10", 500, 300, 400, 300
+            pin: 13, io, "GPIO_11", 500, 400, 400, 400
+            pin: 14, io, "GPIO_12", 500, 500, 400, 500
+            pin: 15, io, "GPIO_13", 500, 600, 400, 600
+            pin: 16, io, "GPIO_14", 500, 700, 400, 700
+            pin: 17, io, "GPIO_15", 500, 800, 400, 800
+            pin: 18, input, "A0", -500, -200, -400, -200
+            pin: 19, input, "SCL", -500, -700, -400, -700
+            pin: 20, io, "SDA", -500, -600, -400, -600
+            pin: 21, power, "VCC", 0, -900, 0, -800
+            pin: 22, output, "INT", -500, -400, -400, -400
+            pin: 23, input, "A1", -500, -100, -400, -100
+            pin: 24, input, "A2", -500, 0, -400, 0
+            label: params.refdes, -360, -840, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+            description: "IO expander 16 GPIO, I2C 400kHz, Interrupt, 1.65 - 3.6V, QFN-24"
+            datasheet: "http://www.st.com/resource/en/datasheet/stmpe1600.pdf"
+            value: "STMPE1600"
+            refdesPrefix: "U"
+
+# Low-Voltage 8-bit I2C and SMBus I/O Expander, TSSOP-16
+def TCA6408APW():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 700, 900
+            pin: 1, power, "V_{CCI}", 0, -500, 0, -400
+            pin: 2, input, "ADDR", -400, 400, -300, 400
+            pin: 3, input, "~{RESET}", -400, 200, -300, 200
+            pin: 4, io, "P0", 500, -300, 400, -300
+            pin: 5, io, "P1", 500, -200, 400, -200
+            pin: 6, io, "P2", 500, -100, 400, -100
+            pin: 7, io, "P3", 500, 0, 400, 0
+            pin: 8, power, "GND", 100, 600, 100, 500
+            pin: 9, io, "P4", 500, 100, 400, 100
+            pin: 10, io, "P5", 500, 200, 400, 200
+            pin: 11, io, "P6", 500, 300, 400, 300
+            pin: 12, io, "P7", 500, 400, 400, 400
+            pin: 13, output, "~{INT}", -400, 0, -300, 0
+            pin: 14, input, "SCL", -400, -300, -300, -300
+            pin: 15, io, "SDA", -400, -200, -300, -200
+            pin: 16, power, "V_{CCP}", 100, -500, 100, -400
+            label: params.refdes, -250, -470, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "Low-Voltage 8-bit I2C and SMBus I/O Expander, TSSOP-16"
+            datasheet: "https://www.ti.com/lit/gpn/tca6408a"
+            value: "TCA6408APW"
+            refdesPrefix: "U"
+
+# Low-Voltage 8-bit I2C and SMBus I/O Expander, VQFN-16
+def TCA6408ARGT():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 700, 900
+            pin: 1, input, "~{RESET}", -400, 200, -300, 200
+            pin: 2, io, "P0", 500, -300, 400, -300
+            pin: 3, io, "P1", 500, -200, 400, -200
+            pin: 4, io, "P2", 500, -100, 400, -100
+            pin: 5, io, "P3", 500, 0, 400, 0
+            pin: 6, power, "GND", 100, 600, 100, 500
+            pin: 7, io, "P4", 500, 100, 400, 100
+            pin: 8, io, "P5", 500, 200, 400, 200
+            pin: 9, io, "P6", 500, 300, 400, 300
+            pin: 10, io, "P7", 500, 400, 400, 400
+            pin: 11, output, "~{INT}", -400, 0, -300, 0
+            pin: 12, input, "SCL", -400, -300, -300, -300
+            pin: 13, io, "SDA", -400, -200, -300, -200
+            pin: 14, power, "V_{CCP}", 100, -500, 100, -400
+            pin: 15, power, "V_{CCI}", 0, -500, 0, -400
+            pin: 16, input, "ADDR", -400, 400, -300, 400
+            pin: 17, "EPAD", 0, 600, 0, 500
+            label: params.refdes, -250, -470, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.45x1.45mm"
+            description: "Low-Voltage 8-bit I2C and SMBus I/O Expander, VQFN-16"
+            datasheet: "https://www.ti.com/lit/gpn/tca6408a"
+            value: "TCA6408ARGT"
+            refdesPrefix: "U"
+
+# Low-Voltage 8-bit I2C and SMBus I/O Expander, UQFN-16
+def TCA6408ARSV():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 700, 900
+            pin: 1, input, "~{RESET}", -400, 200, -300, 200
+            pin: 2, io, "P0", 500, -300, 400, -300
+            pin: 3, io, "P1", 500, -200, 400, -200
+            pin: 4, io, "P2", 500, -100, 400, -100
+            pin: 5, io, "P3", 500, 0, 400, 0
+            pin: 6, power, "GND", 100, 600, 100, 500
+            pin: 7, io, "P4", 500, 100, 400, 100
+            pin: 8, io, "P5", 500, 200, 400, 200
+            pin: 9, io, "P6", 500, 300, 400, 300
+            pin: 10, io, "P7", 500, 400, 400, 400
+            pin: 11, output, "~{INT}", -400, 0, -300, 0
+            pin: 12, input, "SCL", -400, -300, -300, -300
+            pin: 13, io, "SDA", -400, -200, -300, -200
+            pin: 14, power, "V_{CCP}", 100, -500, 100, -400
+            pin: 15, power, "V_{CCI}", 0, -500, 0, -400
+            pin: 16, input, "ADDR", -400, 400, -300, 400
+            label: params.refdes, -250, -470, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:UQFN-16_1.8x2.6mm_P0.4mm"
+            description: "Low-Voltage 8-bit I2C and SMBus I/O Expander, UQFN-16"
+            datasheet: "https://www.ti.com/lit/gpn/tca6408a"
+            value: "TCA6408ARSV"
+            refdesPrefix: "U"
+
+# 8-bit I/O Expander, I2C / SMBus interface, interrupt output, fixed address bits 0b0100xxx, TSSOP-16 / SOIC-16
+def TCA9534():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 900
+            pin: 1, input, "A0", -400, 100, -300, 100
+            pin: 2, input, "A1", -400, 200, -300, 200
+            pin: 3, input, "A2", -400, 300, -300, 300
+            pin: 4, io, "P0", 400, -400, 300, -400
+            pin: 5, io, "P1", 400, -300, 300, -300
+            pin: 6, io, "P2", 400, -200, 300, -200
+            pin: 7, io, "P3", 400, -100, 300, -100
+            pin: 8, power, "GND", 0, 500, 0, 400
+            pin: 9, io, "P4", 400, 0, 300, 0
+            pin: 10, io, "P5", 400, 100, 300, 100
+            pin: 11, io, "P6", 400, 200, 300, 200
+            pin: 12, io, "P7", 400, 300, 300, 300
+            pin: 13, output, "~{INT}", -400, -100, -300, -100
+            pin: 14, input, "SCL", -400, -400, -300, -400
+            pin: 15, io, "SDA", -400, -300, -300, -300
+            pin: 16, power, "VDD", 0, -600, 0, -500
+            label: params.refdes, -280, -580, anchor="middle", vanchor="middle"
+        params:
+            description: "8-bit I/O Expander, I2C / SMBus interface, interrupt output, fixed address bits 0b0100xxx, TSSOP-16 / SOIC-16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9534.pdf"
+            value: "TCA9534"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/o pull-ups, SSOP-24
+def TCA9535DBR():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, output, "~{INT}", -700, -600, -500, -600
+            pin: 2, input, "A1", -700, 700, -500, 700
+            pin: 3, input, "A2", -700, 600, -500, 600
+            pin: 4, io, "P00", 700, -800, 500, -800
+            pin: 5, io, "P01", 700, -700, 500, -700
+            pin: 6, io, "P02", 700, -600, 500, -600
+            pin: 7, io, "P03", 700, -500, 500, -500
+            pin: 8, io, "P04", 700, -400, 500, -400
+            pin: 9, io, "P05", 700, -300, 500, -300
+            pin: 10, io, "P06", 700, -200, 500, -200
+            pin: 11, io, "P07", 700, -100, 500, -100
+            pin: 12, power, "GND", 0, 1100, 0, 900
+            pin: 13, io, "P10", 700, 100, 500, 100
+            pin: 14, io, "P11", 700, 200, 500, 200
+            pin: 15, io, "P12", 700, 300, 500, 300
+            pin: 16, io, "P13", 700, 400, 500, 400
+            pin: 17, io, "P14", 700, 500, 500, 500
+            pin: 18, io, "P15", 700, 600, 500, 600
+            pin: 19, io, "P16", 700, 700, 500, 700
+            pin: 20, io, "P17", 700, 800, 500, 800
+            pin: 21, input, "A0", -700, 800, -500, 800
+            pin: 22, input, "SCL", -700, -700, -500, -700
+            pin: 23, io, "SDA", -700, -800, -500, -800
+            pin: 24, power, "VCC", 0, -1100, 0, -900
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-24_5.3x8.2mm_P0.65mm"
+            description: "16-bit I/O expander, I2C and SMBus interface, interrupts, w/o pull-ups, SSOP-24"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9535.pdf"
+            value: "TCA9535DBR"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/o pull-ups, TSSOP-24 package
+def TCA9535PWR():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, output, "~{INT}", -700, -600, -500, -600
+            pin: 2, input, "A1", -700, 700, -500, 700
+            pin: 3, input, "A2", -700, 600, -500, 600
+            pin: 4, io, "P00", 700, -800, 500, -800
+            pin: 5, io, "P01", 700, -700, 500, -700
+            pin: 6, io, "P02", 700, -600, 500, -600
+            pin: 7, io, "P03", 700, -500, 500, -500
+            pin: 8, io, "P04", 700, -400, 500, -400
+            pin: 9, io, "P05", 700, -300, 500, -300
+            pin: 10, io, "P06", 700, -200, 500, -200
+            pin: 11, io, "P07", 700, -100, 500, -100
+            pin: 12, power, "GND", 0, 1100, 0, 900
+            pin: 13, io, "P10", 700, 100, 500, 100
+            pin: 14, io, "P11", 700, 200, 500, 200
+            pin: 15, io, "P12", 700, 300, 500, 300
+            pin: 16, io, "P13", 700, 400, 500, 400
+            pin: 17, io, "P14", 700, 500, 500, 500
+            pin: 18, io, "P15", 700, 600, 500, 600
+            pin: 19, io, "P16", 700, 700, 500, 700
+            pin: 20, io, "P17", 700, 800, 500, 800
+            pin: 21, input, "A0", -700, 800, -500, 800
+            pin: 22, input, "SCL", -700, -700, -500, -700
+            pin: 23, io, "SDA", -700, -800, -500, -800
+            pin: 24, power, "VCC", 0, -1100, 0, -900
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+            description: "16-bit I/O expander, I2C and SMBus interface, interrupts, w/o pull-ups, TSSOP-24 package"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9535.pdf"
+            value: "TCA9535PWR"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/o pull-ups, QFN-24
+def TCA9535RGER():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, io, "P00", 700, -800, 500, -800
+            pin: 2, io, "P01", 700, -700, 500, -700
+            pin: 3, io, "P02", 700, -600, 500, -600
+            pin: 4, io, "P03", 700, -500, 500, -500
+            pin: 5, io, "P04", 700, -400, 500, -400
+            pin: 6, io, "P05", 700, -300, 500, -300
+            pin: 7, io, "P06", 700, -200, 500, -200
+            pin: 8, io, "P07", 700, -100, 500, -100
+            pin: 9, power, "GND", 0, 1100, 0, 900
+            pin: 10, io, "P10", 700, 100, 500, 100
+            pin: 11, io, "P11", 700, 200, 500, 200
+            pin: 12, io, "P12", 700, 300, 500, 300
+            pin: 13, io, "P13", 700, 400, 500, 400
+            pin: 14, io, "P14", 700, 500, 500, 500
+            pin: 15, io, "P15", 700, 600, 500, 600
+            pin: 16, io, "P16", 700, 700, 500, 700
+            pin: 17, io, "P17", 700, 800, 500, 800
+            pin: 18, input, "A0", -700, 800, -500, 800
+            pin: 19, input, "SCL", -700, -700, -500, -700
+            pin: 20, io, "SDA", -700, -800, -500, -800
+            pin: 21, power, "VCC", 0, -1100, 0, -900
+            pin: 22, output, "~{INT}", -700, -600, -500, -600
+            pin: 23, input, "A1", -700, 700, -500, 700
+            pin: 24, input, "A2", -700, 600, -500, 600
+            pin: 25, input, "EPAD", 100, 1100, 100, 900
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+            description: "16-bit I/O expander, I2C and SMBus interface, interrupts, w/o pull-ups, QFN-24"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9535.pdf"
+            value: "TCA9535RGER"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/o pull-ups, QFN-24
+def TCA9535RTWR():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, io, "P00", 700, -800, 500, -800
+            pin: 2, io, "P01", 700, -700, 500, -700
+            pin: 3, io, "P02", 700, -600, 500, -600
+            pin: 4, io, "P03", 700, -500, 500, -500
+            pin: 5, io, "P04", 700, -400, 500, -400
+            pin: 6, io, "P05", 700, -300, 500, -300
+            pin: 7, io, "P06", 700, -200, 500, -200
+            pin: 8, io, "P07", 700, -100, 500, -100
+            pin: 9, power, "GND", 0, 1100, 0, 900
+            pin: 10, io, "P10", 700, 100, 500, 100
+            pin: 11, io, "P11", 700, 200, 500, 200
+            pin: 12, io, "P12", 700, 300, 500, 300
+            pin: 13, io, "P13", 700, 400, 500, 400
+            pin: 14, io, "P14", 700, 500, 500, 500
+            pin: 15, io, "P15", 700, 600, 500, 600
+            pin: 16, io, "P16", 700, 700, 500, 700
+            pin: 17, io, "P17", 700, 800, 500, 800
+            pin: 18, input, "A0", -700, 800, -500, 800
+            pin: 19, input, "SCL", -700, -700, -500, -700
+            pin: 20, io, "SDA", -700, -800, -500, -800
+            pin: 21, power, "VCC", 0, -1100, 0, -900
+            pin: 22, output, "~{INT}", -700, -600, -500, -600
+            pin: 23, input, "A1", -700, 700, -500, 700
+            pin: 24, input, "A2", -700, 600, -500, 600
+            pin: 25, input, "EPAD", 100, 1100, 100, 900
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:WQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+            description: "16-bit I/O expander, I2C and SMBus interface, interrupts, w/o pull-ups, QFN-24"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9535.pdf"
+            value: "TCA9535RTWR"
+            refdesPrefix: "U"
+
+# I2C Hub, 4 Channels, Interrupts, TSSOP-20
+def TCA9544A():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -250, -750, 600, 1600
+            pin: 1, input, "A0", -400, 700, -250, 700
+            pin: 2, input, "A1", -400, 600, -250, 600
+            pin: 3, input, "A2", -400, 500, -250, 500
+            pin: 4, input, "~{INT0}", 500, -500, 350, -500
+            pin: 5, io, "SD0", 500, -600, 350, -600
+            pin: 6, io, "SC0", 500, -700, 350, -700
+            pin: 7, input, "~{INT1}", 500, -100, 350, -100
+            pin: 8, io, "SD1", 500, -200, 350, -200
+            pin: 9, io, "SC1", 500, -300, 350, -300
+            pin: 10, power, "GND", 0, 1000, 0, 850
+            pin: 11, input, "~{INT2}", 500, 300, 350, 300
+            pin: 12, io, "SD2", 500, 200, 350, 200
+            pin: 13, io, "SC2", 500, 100, 350, 100
+            pin: 14, input, "~{INT3}", 500, 700, 350, 700
+            pin: 15, io, "SD3", 500, 600, 350, 600
+            pin: 16, io, "SC3", 500, 500, 350, 500
+            pin: 17, output, "~{INT}", -400, -500, -250, -500
+            pin: 18, io, "SCL", -400, -700, -250, -700
+            pin: 19, io, "SDA", -400, -600, -250, -600
+            pin: 20, power, "VCC", 0, -900, 0, -750
+            label: params.refdes, -200, -800, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+            description: "I2C Hub, 4 Channels, Interrupts, TSSOP-20"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9544a.pdf"
+            value: "TCA9544A"
+            refdesPrefix: "U"
+
+# I2C SMBus Hub, 4 Channels, Reset, Multiple Addresses, SOIC-16
+def TCA9546AD():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -850, 700, 1700
+            pin: 1, input, "A0", -500, 700, -350, 700
+            pin: 2, input, "A1", -500, 600, -350, 600
+            pin: 3, input, "~{RESET}", -500, -400, -350, -400
+            pin: 4, io, "SD0", 500, -700, 350, -700
+            pin: 5, io, "SC0", 500, -600, 350, -600
+            pin: 6, io, "SD1", 500, -300, 350, -300
+            pin: 7, io, "SC1", 500, -200, 350, -200
+            pin: 8, power, "GND", 0, 1000, 0, 850
+            pin: 9, io, "SD2", 500, 100, 350, 100
+            pin: 10, io, "SC2", 500, 200, 350, 200
+            pin: 11, io, "SD3", 500, 500, 350, 500
+            pin: 12, io, "SC3", 500, 600, 350, 600
+            pin: 13, input, "A2", -500, 500, -350, 500
+            pin: 14, io, "SCL", -500, -600, -350, -600
+            pin: 15, io, "SDA", -500, -700, -350, -700
+            pin: 16, power, "VCC", 0, -1000, 0, -850
+            label: params.refdes, -200, -900, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+            description: "I2C SMBus Hub, 4 Channels, Reset, Multiple Addresses, SOIC-16"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tca9546a.pdf"
+            value: "TCA9546AD"
+            refdesPrefix: "U"
+
+# Low voltage 8-channel I2C switch with reset, VQFN-24
+def TCA9548AMRGER():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -800, 600, 1700
+            pin: 1, io, "SD0", 400, -600, 300, -600
+            pin: 2, output, "SC0", 400, -700, 300, -700
+            pin: 3, io, "SD1", 400, -400, 300, -400
+            pin: 4, output, "SC1", 400, -500, 300, -500
+            pin: 5, io, "SD2", 400, -200, 300, -200
+            pin: 6, output, "SC2", 400, -300, 300, -300
+            pin: 7, io, "SD3", 400, 0, 300, 0
+            pin: 8, output, "SC3", 400, -100, 300, -100
+            pin: 9, power, "GND", 0, 1000, 0, 900
+            pin: 10, io, "SD4", 400, 200, 300, 200
+            pin: 11, output, "SC4", 400, 100, 300, 100
+            pin: 12, io, "SD5", 400, 400, 300, 400
+            pin: 13, output, "SC5", 400, 300, 300, 300
+            pin: 14, io, "SD6", 400, 600, 300, 600
+            pin: 15, output, "SC6", 400, 500, 300, 500
+            pin: 16, io, "SD7", 400, 800, 300, 800
+            pin: 17, output, "SC7", 400, 700, 300, 700
+            pin: 18, input, "A2", -400, 300, -300, 300
+            pin: 19, input, "SCL", -400, -700, -300, -700
+            pin: 20, io, "SDA", -400, -600, -300, -600
+            pin: 21, power, "VCC", 0, -900, 0, -800
+            pin: 22, input, "A0", -400, 500, -300, 500
+            pin: 23, input, "A1", -400, 400, -300, 400
+            pin: 24, input, "~{RESET}", -400, -200, -300, -200
+            label: params.refdes, -300, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:Texas_RGE0024C_VQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm"
+            description: "Low voltage 8-channel I2C switch with reset, VQFN-24"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9548a.pdf"
+            value: "TCA9548AMRGER"
+            refdesPrefix: "U"
+
+# Low voltage 8-channel I2C switch with reset, TSSOP-24
+def TCA9548APWR():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -800, 600, 1700
+            pin: 1, input, "A0", -400, 500, -300, 500
+            pin: 2, input, "A1", -400, 400, -300, 400
+            pin: 3, input, "~{RESET}", -400, -200, -300, -200
+            pin: 4, io, "SD0", 400, -600, 300, -600
+            pin: 5, output, "SC0", 400, -700, 300, -700
+            pin: 6, io, "SD1", 400, -400, 300, -400
+            pin: 7, output, "SC1", 400, -500, 300, -500
+            pin: 8, io, "SD2", 400, -200, 300, -200
+            pin: 9, output, "SC2", 400, -300, 300, -300
+            pin: 10, io, "SD3", 400, 0, 300, 0
+            pin: 11, output, "SC3", 400, -100, 300, -100
+            pin: 12, power, "GND", 0, 1000, 0, 900
+            pin: 13, io, "SD4", 400, 200, 300, 200
+            pin: 14, output, "SC4", 400, 100, 300, 100
+            pin: 15, io, "SD5", 400, 400, 300, 400
+            pin: 16, output, "SC5", 400, 300, 300, 300
+            pin: 17, io, "SD6", 400, 600, 300, 600
+            pin: 18, output, "SC6", 400, 500, 300, 500
+            pin: 19, io, "SD7", 400, 800, 300, 800
+            pin: 20, output, "SC7", 400, 700, 300, 700
+            pin: 21, input, "A2", -400, 300, -300, 300
+            pin: 22, input, "SCL", -400, -700, -300, -700
+            pin: 23, io, "SDA", -400, -600, -300, -600
+            pin: 24, power, "VCC", 0, -900, 0, -800
+            label: params.refdes, -300, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+            description: "Low voltage 8-channel I2C switch with reset, TSSOP-24"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9548a.pdf"
+            value: "TCA9548APWR"
+            refdesPrefix: "U"
+
+# 8 Bit Port/Expander, I2C SMBUS, Interrupt output, SSOP-16
+def TCA9554DB():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 900
+            pin: 1, input, "A0", -400, 200, -300, 200
+            pin: 2, input, "A1", -400, 300, -300, 300
+            pin: 3, input, "A2", -400, 400, -300, 400
+            pin: 4, io, "P0", 400, -300, 300, -300
+            pin: 5, io, "P1", 400, -200, 300, -200
+            pin: 6, io, "P2", 400, -100, 300, -100
+            pin: 7, io, "P3", 400, 0, 300, 0
+            pin: 8, power, "GND", 0, 600, 0, 500
+            pin: 9, io, "P4", 400, 100, 300, 100
+            pin: 10, io, "P5", 400, 200, 300, 200
+            pin: 11, io, "P6", 400, 300, 300, 300
+            pin: 12, io, "P7", 400, 400, 300, 400
+            pin: 13, output, "~{INT}", -400, -100, -300, -100
+            pin: 14, input, "SCL", -400, -300, -300, -300
+            pin: 15, io, "SDA", -400, -200, -300, -200
+            pin: 16, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-16_5.3x6.2mm_P0.65mm"
+            description: "8 Bit Port/Expander, I2C SMBUS, Interrupt output, SSOP-16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9554.pdf"
+            value: "TCA9554DB"
+            refdesPrefix: "U"
+
+# 8 Bit Port/Expander, I2C SMBUS, Interrupt output, SSOP-16
+def TCA9554DBQ():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 900
+            pin: 1, input, "A0", -400, 200, -300, 200
+            pin: 2, input, "A1", -400, 300, -300, 300
+            pin: 3, input, "A2", -400, 400, -300, 400
+            pin: 4, io, "P0", 400, -300, 300, -300
+            pin: 5, io, "P1", 400, -200, 300, -200
+            pin: 6, io, "P2", 400, -100, 300, -100
+            pin: 7, io, "P3", 400, 0, 300, 0
+            pin: 8, power, "GND", 0, 600, 0, 500
+            pin: 9, io, "P4", 400, 100, 300, 100
+            pin: 10, io, "P5", 400, 200, 300, 200
+            pin: 11, io, "P6", 400, 300, 300, 300
+            pin: 12, io, "P7", 400, 400, 300, 400
+            pin: 13, output, "~{INT}", -400, -100, -300, -100
+            pin: 14, input, "SCL", -400, -300, -300, -300
+            pin: 15, io, "SDA", -400, -200, -300, -200
+            pin: 16, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
+            description: "8 Bit Port/Expander, I2C SMBUS, Interrupt output, SSOP-16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9554.pdf"
+            value: "TCA9554DBQ"
+            refdesPrefix: "U"
+
+# 8 Bit Port/Expander, I2C SMBUS, Interrupt output, SOIC-16
+def TCA9554DW():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 900
+            pin: 1, input, "A0", -400, 200, -300, 200
+            pin: 2, input, "A1", -400, 300, -300, 300
+            pin: 3, input, "A2", -400, 400, -300, 400
+            pin: 4, io, "P0", 400, -300, 300, -300
+            pin: 5, io, "P1", 400, -200, 300, -200
+            pin: 6, io, "P2", 400, -100, 300, -100
+            pin: 7, io, "P3", 400, 0, 300, 0
+            pin: 8, power, "GND", 0, 600, 0, 500
+            pin: 9, io, "P4", 400, 100, 300, 100
+            pin: 10, io, "P5", 400, 200, 300, 200
+            pin: 11, io, "P6", 400, 300, 300, 300
+            pin: 12, io, "P7", 400, 400, 300, 400
+            pin: 13, output, "~{INT}", -400, -100, -300, -100
+            pin: 14, input, "SCL", -400, -300, -300, -300
+            pin: 15, io, "SDA", -400, -200, -300, -200
+            pin: 16, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+            description: "8 Bit Port/Expander, I2C SMBUS, Interrupt output, SOIC-16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9554.pdf"
+            value: "TCA9554DW"
+            refdesPrefix: "U"
+
+# 8 Bit Port/Expander, I2C SMBUS, Interrupt output, TSSOP-16
+def TCA9554PW():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 900
+            pin: 1, input, "A0", -400, 200, -300, 200
+            pin: 2, input, "A1", -400, 300, -300, 300
+            pin: 3, input, "A2", -400, 400, -300, 400
+            pin: 4, io, "P0", 400, -300, 300, -300
+            pin: 5, io, "P1", 400, -200, 300, -200
+            pin: 6, io, "P2", 400, -100, 300, -100
+            pin: 7, io, "P3", 400, 0, 300, 0
+            pin: 8, power, "GND", 0, 600, 0, 500
+            pin: 9, io, "P4", 400, 100, 300, 100
+            pin: 10, io, "P5", 400, 200, 300, 200
+            pin: 11, io, "P6", 400, 300, 300, 300
+            pin: 12, io, "P7", 400, 400, 300, 400
+            pin: 13, output, "~{INT}", -400, -100, -300, -100
+            pin: 14, input, "SCL", -400, -300, -300, -300
+            pin: 15, io, "SDA", -400, -200, -300, -200
+            pin: 16, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "8 Bit Port/Expander, I2C SMBUS, Interrupt output, TSSOP-16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tca9554.pdf"
+            value: "TCA9554PW"
+            refdesPrefix: "U"
+
+# Power Logic 8-bit Shift Register, DIP-8/SOIC-8
+def TPIC6595():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1100
+            pin: 1, power, "PGND", -100, 700, -100, 600
+            pin: 2, power, "VCC", 0, -600, 0, -500
+            pin: 3, input, "SER_IN", -500, -400, -400, -400
+            pin: 4, output, "DRAIN0", 500, -400, 400, -400
+            pin: 5, output, "DRAIN1", 500, -300, 400, -300
+            pin: 6, output, "DRAIN2", 500, -200, 400, -200
+            pin: 7, output, "DRAIN3", 500, -100, 400, -100
+            pin: 8, input, "~{SRCLR}", -500, -100, -400, -100
+            pin: 9, input, "~{G}", -500, 200, -400, 200
+            pin: 12, input, "RCLK", -500, 100, -400, 100
+            pin: 13, input, "SRCK", -500, -200, -400, -200
+            pin: 14, output, "DRAIN4", 500, 0, 400, 0
+            pin: 15, output, "DRAIN5", 500, 100, 400, 100
+            pin: 16, output, "DRAIN6", 500, 200, 400, 200
+            pin: 17, output, "DRAIN7", 500, 300, 400, 300
+            pin: 18, output, "SER_OUT", 500, 500, 400, 500
+            pin: 19, power, "LGND", -300, 700, -300, 600
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
+        params:
+            description: "Power Logic 8-bit Shift Register, DIP-8/SOIC-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tpic6595.pdf"
+            value: "TPIC6595"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/ optional pull-ups, TSSOP-24 package
+def XRA1201IG24():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, output, "~{INT}", -700, -600, -500, -600
+            pin: 2, input, "A1", -700, 700, -500, 700
+            pin: 3, input, "A2", -700, 600, -500, 600
+            pin: 4, io, "P0", 700, -800, 500, -800
+            pin: 5, io, "P1", 700, -700, 500, -700
+            pin: 6, io, "P2", 700, -600, 500, -600
+            pin: 7, io, "P3", 700, -500, 500, -500
+            pin: 8, io, "P4", 700, -400, 500, -400
+            pin: 9, io, "P5", 700, -300, 500, -300
+            pin: 10, io, "P6", 700, -200, 500, -200
+            pin: 11, io, "P7", 700, -100, 500, -100
+            pin: 12, power, "GND", 0, 1100, 0, 900
+            pin: 13, io, "P8", 700, 100, 500, 100
+            pin: 14, io, "P9", 700, 200, 500, 200
+            pin: 15, io, "P10", 700, 300, 500, 300
+            pin: 16, io, "P11", 700, 400, 500, 400
+            pin: 17, io, "P12", 700, 500, 500, 500
+            pin: 18, io, "P13", 700, 600, 500, 600
+            pin: 19, io, "P14", 700, 700, 500, 700
+            pin: 20, io, "P15", 700, 800, 500, 800
+            pin: 21, input, "A0", -700, 800, -500, 800
+            pin: 22, input, "SCL", -700, -700, -500, -700
+            pin: 23, io, "SDA", -700, -800, -500, -800
+            pin: 24, power, "VCC", 0, -1100, 0, -900
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+            description: "16-bit I/O expander, I2C and SMBus interface, interrupts, w/ optional pull-ups, TSSOP-24 package"
+            datasheet: "https://maxlinear-assets.azureedge.net/web/documents/xra1201.pdf"
+            value: "XRA1201IG24"
+            refdesPrefix: "U"
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/ optional pull-ups, QFN-24 package
+def XRA1201IL24():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, output, "~{INT}", -700, -600, -500, -600
+            pin: 2, input, "A1", -700, 700, -500, 700
+            pin: 3, input, "A2", -700, 600, -500, 600
+            pin: 4, io, "P0", 700, -800, 500, -800
+            pin: 5, io, "P1", 700, -700, 500, -700
+            pin: 6, io, "P2", 700, -600, 500, -600
+            pin: 7, io, "P3", 700, -500, 500, -500
+            pin: 8, io, "P4", 700, -400, 500, -400
+            pin: 9, io, "P5", 700, -300, 500, -300
+            pin: 10, io, "P6", 700, -200, 500, -200
+            pin: 11, io, "P7", 700, -100, 500, -100
+            pin: 12, power, "GND", 0, 1100, 0, 900
+            pin: 13, io, "P8", 700, 100, 500, 100
+            pin: 14, io, "P9", 700, 200, 500, 200
+            pin: 15, io, "P10", 700, 300, 500, 300
+            pin: 16, io, "P11", 700, 400, 500, 400
+            pin: 17, io, "P12", 700, 500, 500, 500
+            pin: 18, io, "P13", 700, 600, 500, 600
+            pin: 19, io, "P14", 700, 700, 500, 700
+            pin: 20, io, "P15", 700, 800, 500, 800
+            pin: 21, input, "A0", -700, 800, -500, 800
+            pin: 22, input, "SCL", -700, -700, -500, -700
+            pin: 23, io, "SDA", -700, -800, -500, -800
+            pin: 24, power, "VCC", 0, -1100, 0, -900
+            pin: 25, power, "EPAD", 100, 1100, 100, 900
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+            description: "16-bit I/O expander, I2C and SMBus interface, interrupts, w/ optional pull-ups, QFN-24 package"
+            datasheet: "https://maxlinear-assets.azureedge.net/web/documents/xra1201.pdf"
+            value: "XRA1201IL24"
+            refdesPrefix: "U"
+
+# Industrial, Octal, Digital Input Translator/Serializer, SPI interface, TSSOP-28
+def MAX31911xUI():
+    comp = MAX31910xUI()
+    comp.footprint = "Package_SO:TSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x6.7mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max31911.pdf"
+    return comp
+
+# Ultra-Low Power Industrial, Octal, Digital Input Translator/Serializer, 8 integrated energy-less LED drivers, SPI interface, TSSOP-28
+def MAX31912xUI():
+    comp = MAX31910xUI()
+    comp.footprint = "Package_SO:TSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x6.7mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max31912.pdf"
+    return comp
+
+# Industrial, Octal, Digital Input Translator/Serializer, 8 integrated energy-less LED drivers, SPI interface, TSSOP-28
+def MAX31913xUI():
+    comp = MAX31910xUI()
+    comp.footprint = "Package_SO:TSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x6.7mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max31913.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C, interrupts, w pull-ups, SPDIP-28
+def MCP23017xNegativexNegativeSP():
+    comp = MCP23017xNegativexNegativeSO()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C, interrupts, w pull-ups, SSOP-28
+def MCP23017xNegativexNegativeSS():
+    comp = MCP23017xNegativexNegativeSO()
+    comp.footprint = "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C interface, open-drain outpus (with configurable pull-up resistors), 2 interrupt outputs, DIP-28
+def MCP23018xNegativexNegativeSP():
+    comp = MCP23018xNegativexNegativeSO()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23018-Data-Sheet-DS20002103.pdf"
+    return comp
+
+# 16-bit I/O expander, SPI, interrupts, w pull-ups, SPDIP-28
+def MCP23S17xNegativexNegativeSP():
+    comp = MCP23S17xNegativexNegativeSO()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf"
+    return comp
+
+# 16-bit I/O expander, SPI, interrupts, w pull-ups, SSOP-28
+def MCP23S17xNegativexNegativeSS():
+    comp = MCP23S17xNegativexNegativeSO()
+    comp.footprint = "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf"
+    return comp
+
+# 16-bit I/O expander, SPI interface, open-drain outpus (with configurable pull-up resistors), 2 interrupt outputs, DIP-28
+def MCP23S18xNegativexNegativeSP():
+    comp = MCP23S18xNegativexNegativeSO()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23018-Data-Sheet-DS20002103.pdf"
+    return comp
+
+# 8-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, TSSOP-16
+def PCA9538PW():
+    comp = PCA9538D()
+    comp.footprint = "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/PCA9538.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, TSSOP-24
+def PCA9539xPW():
+    comp = PCA9539xD()
+    comp.footprint = "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/PCA9539_PCA9539R.pdf"
+    return comp
+
+# Low voltage 8-channel I2C switch with reset, SO-24
+def PCA9547D():
+    comp = PCA9548ADB()
+    comp.footprint = "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/PCA9547.pdf"
+    return comp
+
+# Low voltage 8-channel I2C switch with reset, TSSOP-24
+def PCA9547PW():
+    comp = PCA9548ADB()
+    comp.footprint = "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/PCA9547.pdf"
+    return comp
+
+# Low voltage 8-channel I2C switch with reset, TSSOP-24
+def PCA9548APW():
+    comp = TCA9548APWR()
+    comp.footprint = "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/pca9548a.pdf"
+    return comp
+
+# Low voltage 8-channel I2C switch with reset, VQFN-24
+def PCA9548ARGE():
+    comp = TCA9548AMRGER()
+    comp.footprint = "Package_DFN_QFN:Texas_RGE0024C_VQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/pca9548a.pdf"
+    return comp
+
+# 8-bit I/O Expander, I2C interface, interrupt output, fixed address bits 0b0111xxx, DIP-16
+def PCF8574AP():
+    comp = TCA9534()
+    comp.footprint = "Package_DIP:DIP-16_W7.62mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf"
+    return comp
+
+# 8-bit I/O Expander, I2C interface, interrupt output, fixed address bits 0b0111xxx, SOIC-16
+def PCF8574AT():
+    comp = TCA9534()
+    comp.footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf"
+    return comp
+
+# 8-bit I/O Expander, I2C interface, interrupt output, fixed address bits 0b0111xxx, SSOP-20
+def PCF8574ATS():
+    comp = PCF8574TS()
+    comp.footprint = "Package_SO:SSOP-20_4.4x6.5mm_P0.65mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf"
+    return comp
+
+# 8-bit I/O Expander, I2C interface, interrupt output, fixed address bits 0b0100xxx, DIP-16
+def PCF8574P():
+    comp = TCA9534()
+    comp.footprint = "Package_DIP:DIP-16_W7.62mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf"
+    return comp
+
+# 8-bit I/O Expander, I2C interface, interrupt output, fixed address bits 0b0100xxx, SOIC-16
+def PCF8574T():
+    comp = TCA9534()
+    comp.footprint = "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/o pull-ups, SSOP-24
+def TCA9535DBT():
+    comp = TCA9535DBR()
+    comp.footprint = "Package_SO:SSOP-24_5.3x8.2mm_P0.65mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tca9535.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/o pull-ups, QFN-24
+def TCA9535MRGER():
+    comp = TCA9535RGER()
+    comp.footprint = "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tca9535.pdf"
+    return comp
+
+# I2C SMBus Hub, 4 Channels, Reset, Multiple Addresses,TSSOP-16
+def TCA9546APW():
+    comp = TCA9546AD()
+    comp.footprint = "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tca9546a.pdf"
+    return comp
+
+# Low voltage 8-channel I2C switch with reset, QFN-24
+def TCA9548ARGER():
+    comp = TCA9548AMRGER()
+    comp.footprint = "Package_DFN_QFN:Texas_RGE0024C_VQFN-24-1EP_4x4mm_P0.5mm_EP2.1x2.1mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tca9548a.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/ pull-ups, SSOP-24
+def TCA9555DBR():
+    comp = TCA9535DBR()
+    comp.footprint = "Package_SO:SSOP-24_5.3x8.2mm_P0.65mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tca9555.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/ pull-ups, SSOP-24
+def TCA9555DBT():
+    comp = TCA9535DBR()
+    comp.footprint = "Package_SO:SSOP-24_5.3x8.2mm_P0.65mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tca9555.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/ pull-ups, TSSOP-24 package
+def TCA9555PWR():
+    comp = TCA9535PWR()
+    comp.footprint = "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tca9555.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/ pull-ups, QFN-24
+def TCA9555RGER():
+    comp = TCA9535RGER()
+    comp.footprint = "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tca9555.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/ pull-ups, QFN-24
+def TCA9555RTWR():
+    comp = TCA9535RTWR()
+    comp.footprint = "Package_DFN_QFN:WQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tca9555.pdf"
+    return comp
+
+# 8-bit I2C/SMBus I/O expander, 100 / 400 / 1000 kHz (standard / fast-mode / fast-mode-plus), interrupt output, 1.08 - 3.6V supply, TSSOP-16
+def TCAL6408PW():
+    comp = TCA6408APW()
+    comp.footprint = "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tcal6408.pdf"
+    return comp
+
+# 8-bit I2C/SMBus I/O expander, 100 / 400 / 1000 kHz (standard / fast-mode / fast-mode-plus), interrupt output, 1.08 - 3.6V supply, UQFN-16
+def TCAL6408RSV():
+    comp = TCA6408ARSV()
+    comp.footprint = "Package_DFN_QFN:UQFN-16_1.8x2.6mm_P0.4mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tcal6408.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/ pull-ups, TSSOP-24 package
+def XRA1201PIG24():
+    comp = XRA1201IG24()
+    comp.footprint = "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+    comp.datasheet = "https://maxlinear-assets.azureedge.net/web/documents/xra1201.pdf"
+    return comp
+
+# 16-bit I/O expander, I2C and SMBus interface, interrupts, w/ pull-ups, QFN-24 package
+def XRA1201PIL24():
+    comp = XRA1201IL24()
+    comp.footprint = "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+    comp.datasheet = "https://maxlinear-assets.azureedge.net/web/documents/xra1201.pdf"
+    return comp

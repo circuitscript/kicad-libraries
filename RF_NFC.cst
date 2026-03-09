@@ -1,0 +1,182 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Near Field Communication (NFC) controller, QFN-40
+def PN5321A3HN_C1xx():
+    return create component:
+        pins: 37
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1200, 1400, 2400
+            pin: 1, power, "DVSS", -200, 1300, -200, 1200
+            pin: 2, output, "LOADMOD", 800, -500, 700, -500
+            pin: 3, power, "TVSS1", 0, 1300, 0, 1200
+            pin: 4, output, "TX1", 800, -900, 700, -900
+            pin: 5, power, "TVDD", 0, -1300, 0, -1200
+            pin: 6, output, "TX2", 800, -800, 700, -800
+            pin: 7, power, "TVSS2", 100, 1300, 100, 1200
+            pin: 8, power, "AVDD", -100, -1300, -100, -1200
+            pin: 9, output, "VMID", 800, -400, 700, -400
+            pin: 10, input, "RX", 800, -700, 700, -700
+            pin: 11, power, "AVSS", -100, 1300, -100, 1200
+            pin: 12, output, "AUX1", 800, -200, 700, -200
+            pin: 13, output, "AUX2", 800, -100, 700, -100
+            pin: 14, input, "OSCIN", -800, 600, -700, 600
+            pin: 15, output, "OSCOUT", -800, 700, -700, 700
+            pin: 16, "I0", -800, 900, -700, 900
+            pin: 17, "I1", -800, 1000, -700, 1000
+            pin: 18, "TESTEN", 200, 1300, 200, 1200
+            pin: 19, io, "P35", -800, 400, -700, 400
+            pin: 23, power, "PVDD", 100, -1300, 100, -1200
+            pin: 24, io, "P30/UART_RX", -800, 0, -700, 0
+            pin: 25, io, "P70_IRQ", -800, -700, -700, -700
+            pin: 26, output, "~{RSTOUT}", -800, -800, -700, -800
+            pin: 27, io, "NSS/P50_SCL/HSU_RX", -800, -500, -700, -500
+            pin: 28, io, "MOSI/SDA/HSU_TX", -800, -400, -700, -400
+            pin: 29, io, "MISO/P71", -800, -300, -700, -300
+            pin: 30, io, "SCK/P72", -800, -200, -700, -200
+            pin: 31, io, "P31/UART_TX", -800, 100, -700, 100
+            pin: 32, io, "P32_INT0", -800, 200, -700, 200
+            pin: 33, io, "P33_INT1", -800, 300, -700, 300
+            pin: 34, io, "SIC_CLK/P34", 800, 800, 700, 800
+            pin: 35, output, "SIGOUT", 800, 600, 700, 600
+            pin: 36, input, "SIGIN", 800, 700, 700, 700
+            pin: 37, output, "SVDD", 800, 500, 700, 500
+            pin: 38, input, "~{RSTPD}", -800, -900, -700, -900
+            pin: 39, power, "DVDD", 200, -1300, 200, -1200
+            pin: 40, power, "VBAT", -200, -1300, -200, -1200
+            label: params.refdes, -600, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:HVQFN-40-1EP_6x6mm_P0.5mm_EP4.1x4.1mm"
+            description: "Near Field Communication (NFC) controller, QFN-40"
+            datasheet: "https://www.nxp.com/docs/en/nxp/data-sheets/PN532_C1.pdf"
+            value: "PN5321A3HN_C1xx"
+            refdesPrefix: "U"
+
+# Dynamic NFC/RFID tag IC with 4-Kbit EEPROM, UFDFPN-8
+def ST25DV04KNegativeIER8C3():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            rect: -300, -200, 600, 400
+            pin: 1, power, "V_EH", 400, -100, 300, -100
+            pin: 2, "AC0", 400, 0, 300, 0
+            pin: 3, "AC1", 400, 100, 300, 100
+            pin: 4, power, "VSS", 0, 300, 0, 200
+            pin: 5, io, "SDA", -400, -100, -300, -100
+            pin: 6, input, "SCL", -400, 0, -300, 0
+            pin: 7, output, "GPO", -400, 100, -300, 100
+            pin: 8, power, "VCC", 0, -300, 0, -200
+            label: params.refdes, 250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.36x1.46mm"
+            description: "Dynamic NFC/RFID tag IC with 4-Kbit EEPROM, UFDFPN-8"
+            datasheet: "https://www.st.com/resource/en/datasheet/st25dv04k.pdf"
+            value: "ST25DV04K-IER8C3"
+            refdesPrefix: "U"
+
+# Dynamic NFC/RFID tag IC with 16-Kbit EEPROM, UFDFPN-12
+def ST25DV16KNegativeJFR6D3():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            rect: -400, -300, 800, 600
+            pin: 1, input, "LPD", -500, 200, -400, 200
+            pin: 3, power, "V_EH", 500, -200, 400, -200
+            pin: 4, "AC0", 500, 100, 400, 100
+            pin: 5, "AC1", 500, 200, 400, 200
+            pin: 6, power, "VSS", 0, 400, 0, 300
+            pin: 7, io, "SDA", -500, -200, -400, -200
+            pin: 8, input, "SCL", -500, -100, -400, -100
+            pin: 10, power, "VDCG", 100, -400, 100, -300
+            pin: 11, output, "GPO", 500, -100, 400, -100
+            pin: 12, power, "VCC", -100, -400, -100, -300
+            label: params.refdes, 350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:ST_UFDFPN-12-1EP_3x3mm_P0.5mm_EP1.4x2.55mm"
+            description: "Dynamic NFC/RFID tag IC with 16-Kbit EEPROM, UFDFPN-12"
+            datasheet: "https://www.st.com/resource/en/datasheet/st25dv04k.pdf"
+            value: "ST25DV16K-JFR6D3"
+            refdesPrefix: "U"
+
+# High performance HR reader/NFC initiator with 1.4W supporting VHBR and AAT, VFQFPN32
+def ST25R3911BNegativeAQW():
+    return create component:
+        pins: 33
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1000, 1200, 2000
+            pin: 1, power, "VDD_IO", -100, -1100, -100, -1000
+            pin: 2, output, "CSO", -700, 600, -600, 600
+            pin: 3, power, "VSP_D", 700, -900, 600, -900
+            pin: 4, output, "XTO", -700, 200, -600, 200
+            pin: 5, "XTI", -700, 300, -600, 300
+            pin: 6, power, "VSN_D", 100, 1100, 100, 1000
+            pin: 7, power, "VSP_A", 700, -800, 600, -800
+            pin: 8, power, "VDD", 0, -1100, 0, -1000
+            pin: 9, power, "VSP_RF", 700, -700, 600, -700
+            pin: 10, output, "RFO1", 700, 200, 600, 200
+            pin: 11, output, "RFO2", 700, 300, 600, 300
+            pin: 12, power, "VSN_RF", -100, 1100, -100, 1000
+            pin: 13, "TRIM1_3", 700, -100, 600, -100
+            pin: 14, "TRIM2_3", 700, 900, 600, 900
+            pin: 15, "TRIM1_2", 700, -200, 600, -200
+            pin: 16, "TRIM2_2", 700, 800, 600, 800
+            pin: 17, "TRIM1_1", 700, -300, 600, -300
+            pin: 18, "TRIM2_1", 700, 700, 600, 700
+            pin: 19, "TRIM1_0", 700, -400, 600, -400
+            pin: 20, "TRIM2_0", 700, 600, 600, 600
+            pin: 21, power, "VSS", 200, 1100, 200, 1000
+            pin: 22, "RFI1", 700, 100, 600, 100
+            pin: 23, "RFI2", 700, 400, 600, 400
+            pin: 24, "AGD", 700, -600, 600, -600
+            pin: 25, "CSI", -700, 500, -600, 500
+            pin: 26, power, "VSN_A", -200, 1100, -200, 1000
+            pin: 27, output, "IRQ", -700, -100, -600, -100
+            pin: 28, output, "MCU_CLK", -700, 0, -600, 0
+            pin: 29, output, "MISO", -700, -600, -600, -600
+            pin: 30, input, "MOSI", -700, -500, -600, -500
+            pin: 31, input, "SCLK", -700, -400, -600, -400
+            pin: 32, input, "/SS", -700, -300, -600, -300
+            pin: 33, power, "EP", 0, 1100, 0, 1000
+            label: params.refdes, -550, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm_ThermalVias"
+            description: "High performance HR reader/NFC initiator with 1.4W supporting VHBR and AAT, VFQFPN32"
+            datasheet: "https://www.st.com/resource/en/datasheet/st25r3911b.pdf"
+            value: "ST25R3911B-AQW"
+            refdesPrefix: "U"
+
+# Dynamic NFC/RFID tag IC with 4-Kbit EEPROM, UFDFPN-12
+def ST25DV04KNegativeJFR6D3():
+    comp = ST25DV16KNegativeJFR6D3()
+    comp.footprint = "Package_DFN_QFN:ST_UFDFPN-12-1EP_3x3mm_P0.5mm_EP1.4x2.55mm"
+    comp.datasheet = "https://www.st.com/resource/en/datasheet/st25dv04k.pdf"
+    return comp
+
+# Dynamic NFC/RFID tag IC with 16-Kbit EEPROM, UFDFPN-8
+def ST25DV16KNegativeIER8C3():
+    comp = ST25DV04KNegativeIER8C3()
+    comp.footprint = "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.36x1.46mm"
+    comp.datasheet = "https://www.st.com/resource/en/datasheet/st25dv04k.pdf"
+    return comp
+
+# Dynamic NFC/RFID tag IC with 64-Kbit EEPROM, UFDFPN-8
+def ST25DV64KNegativeIER8C3():
+    comp = ST25DV04KNegativeIER8C3()
+    comp.footprint = "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.36x1.46mm"
+    comp.datasheet = "https://www.st.com/resource/en/datasheet/st25dv04k.pdf"
+    return comp
+
+# Dynamic NFC/RFID tag IC with 64-Kbit EEPROM, UFDFPN-12
+def ST25DV64KNegativeJFR6D3():
+    comp = ST25DV16KNegativeJFR6D3()
+    comp.footprint = "Package_DFN_QFN:ST_UFDFPN-12-1EP_3x3mm_P0.5mm_EP1.4x2.55mm"
+    comp.datasheet = "https://www.st.com/resource/en/datasheet/st25dv04k.pdf"
+    return comp
+
+# High performance HR reader/NFC initiator with 1.4W supporting VHBR and AAT, QFN32
+def ST25R3911BNegativeAQF():
+    comp = ST25R3911BNegativeAQW()
+    comp.footprint = "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm_ThermalVias"
+    comp.datasheet = "https://www.st.com/resource/en/datasheet/st25r3911b.pdf"
+    return comp

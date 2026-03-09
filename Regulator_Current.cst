@@ -1,0 +1,26 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Hot-Swap Current Limiter Controller, SOT223
+def HV100K5NegativeG():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, power, "VPP", 0, -400, 0, -300
+            pin: 2, power, "VNN", 0, 400, 0, 300
+            pin: 3, output, "GATE", 300, 0, 200, 0
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+            description: "Hot-Swap Current Limiter Controller, SOT223"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/hv100%20b060513.pdf"
+            value: "HV100K5-G"
+            refdesPrefix: "U"
+
+# Hot-Swap Current Limiter Controller, SOT223
+def HV101K5NegativeG():
+    comp = HV100K5NegativeG()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+    comp.datasheet = "http://www.supertex.com/pdf/datasheets/HV100.pdf"
+    return comp

@@ -1,0 +1,1088 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Capacitance to digital converter for proximity sensing, 2-channel, 12 bit, 0..13pF range, 2.7..3.6V supply, I²C interface, MSOP-8
+def AD7150BRMZ():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, power, "VDD", 0, -400, 0, -300
+            pin: 3, "CIN2", 400, 200, 300, 200
+            pin: 4, "CIN1", 400, -100, 300, -100
+            pin: 5, output, "EXC2", 400, 100, 300, 100
+            pin: 6, output, "EXC1", 400, -200, 300, -200
+            pin: 7, output, "OUT1", -400, 100, -300, 100
+            pin: 8, output, "OUT2", -400, 200, -300, 200
+            pin: 9, input, "SCL", -400, -200, -300, -200
+            pin: 10, io, "SDA", -400, -100, -300, -100
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
+            description: "Capacitance to digital converter for proximity sensing, 2-channel, 12 bit, 0..13pF range, 2.7..3.6V supply, I²C interface, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD7150.pdf"
+            value: "AD7150BRMZ"
+            refdesPrefix: "U"
+
+# Capacitance to digital converter for proximity sensing, 1-channel, 12 bit, 0..13pF range, 2.7..3.6V supply, I²C interface, MSOP-8
+def AD7151BRMZ():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, power, "VDD", 0, -400, 0, -300
+            pin: 4, "CIN", 400, -100, 300, -100
+            pin: 6, output, "EXC", 400, -200, 300, -200
+            pin: 7, output, "OUT", -400, 100, -300, 100
+            pin: 9, input, "SCL", -400, -200, -300, -200
+            pin: 10, io, "SDA", -400, -100, -300, -100
+            label: params.refdes, -275, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
+            description: "Capacitance to digital converter for proximity sensing, 1-channel, 12 bit, 0..13pF range, 2.7..3.6V supply, I²C interface, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD7151.pdf"
+            value: "AD7151BRMZ"
+            refdesPrefix: "U"
+
+# Proximity Sensor, I2C interface, 1.7-3.6V, LGA-8
+def APDSNegative9160Negative003():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            path: "M", 120, 60, "L", 70, 10, "L", -55, 10, "L", -90, 60, "L", -55, 110, "L", 80, 110, "L", 120, 60
+            label: "ADC", 10, 60, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -500, -300, 1000, 600
+            path: "M", 150, -115, "L", 150, -95, "L", 280, -95
+            line: 150, -110, 150, -195
+            path: "M", 280, -215, "L", 150, -215, "L", 150, -195
+            line: 285, -55, 285, 110
+            line: 285, -35, 295, -45
+            line: 285, -15, 295, -25
+            line: 285, 5, 295, -5
+            line: 285, 25, 295, 15
+            line: 285, 45, 295, 35
+            line: 285, 65, 295, 55
+            line: 285, 85, 295, 75
+            line: 285, 105, 295, 95
+            path: "M", -140, 170, "L", -140, 60, "L", -90, 60
+            path: "M", 170, 170, "L", 170, 60, "L", 120, 60
+            line: -210, 60, -245, 25
+            line: -210, 60, -230, 60
+            line: -210, 60, -210, 40
+            line: -170, 65, -205, 30
+            line: -170, 65, -190, 65
+            line: -170, 65, -170, 45
+            line: -170, 85, -110, 85
+            path: "M", -170, 150, "L", -110, 150, "L", -140, 85, "L", -170, 150
+            line: -130, 170, -150, 170
+            line: 160, 170, 180, 170
+            path: "M", 180, -185, "L", 120, -185, "L", 150, -120, "L", 180, -185
+            line: 180, -120, 120, -120
+            line: 200, 85, 140, 85
+            path: "M", 200, 150, "L", 140, 150, "L", 170, 85, "L", 200, 150
+            line: 230, 140, 230, 120
+            line: 230, 140, 250, 140
+            line: 230, 140, 265, 105
+            line: 232.5, -27.5, 197.5, -62.5
+            line: 232.5, -27.5, 212.5, -27.5
+            line: 232.5, -27.5, 232.5, -47.5
+            line: 235, 100, 235, 80
+            line: 235, 100, 255, 100
+            line: 235, 100, 270, 65
+            line: 265, -25, 230, -60
+            line: 265, -25, 245, -25
+            line: 265, -25, 265, -45
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, output, "INT", -600, 100, -500, 100
+            pin: 3, input, "LDR", 600, 0, 500, 0
+            pin: 4, output, "LEDK", 600, -100, 500, -100
+            pin: 5, input, "LEDA", 600, -200, 500, -200
+            pin: 6, power, "VDD", 0, -400, 0, -300
+            pin: 7, io, "SDA", -600, -200, -500, -200
+            pin: 8, input, "SCL", -600, -100, -500, -100
+            label: params.refdes, -505, -355, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Broadcom_APDS-9160-003"
+            description: "Proximity Sensor, I2C interface, 1.7-3.6V, LGA-8"
+            datasheet: "https://docs.broadcom.com/docs/APDS-9160-003-DS"
+            value: "APDS-9160-003"
+            refdesPrefix: "U"
+
+# Subminiature Reflective Optical Sensor, Darlington photo transistor, SMD-package with PCB-cutout
+def BPRNegative205():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, "K", -300, 100, -200, 100
+            pin: 2, "A", -300, -100, -200, -100
+            pin: 3, output, "C", 300, -100, 200, -100
+            pin: 4, output, "E", 300, 100, 200, 100
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Everlight_ITR8307"
+            description: "Subminiature Reflective Optical Sensor, Darlington photo transistor, SMD-package with PCB-cutout"
+            datasheet: "http://www.ystone.com.tw/en/data/goods/IRPT/Photo%20Interrupters-Reflective%20Type.pdf"
+            value: "BPR-205"
+            refdesPrefix: "U"
+
+# Reflective Optical Sensor with Transistor Output
+def CNY70():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, "A", -300, -100, -200, -100
+            pin: 2, "K", -300, 100, -200, 100
+            pin: 3, output, "C", 300, -100, 200, -100
+            pin: 4, output, "E", 300, 100, 200, 100
+            label: params.refdes, -200, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Vishay_CNY70"
+            description: "Reflective Optical Sensor with Transistor Output"
+            datasheet: "https://www.vishay.com/docs/83751/cny70.pdf"
+            value: "CNY70"
+            refdesPrefix: "U"
+
+# Reflective Optical Sensor 0.217\" (5.5mm) 4-SMD
+def GP2S700HCP():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, output, 300, 100, 200, 100
+            pin: 2, output, 300, -100, 200, -100
+            pin: 3, "K", -300, 100, -200, 100
+            pin: 4, "A", -300, -100, -200, -100
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Sharp_GP2S700HCP"
+            description: "Reflective Optical Sensor 0.217\" (5.5mm) 4-SMD"
+            datasheet: "https://www.sharpsde.com/fileadmin/products/Optoelectronics/Isolation%20Devices/Specs_Photointerrupter/GP2S700HCP_03Oct05_DS_D3-A02201FEN.pdf"
+            value: "GP2S700HCP"
+            refdesPrefix: "U"
+
+# Miniature Reflective Optical Object Sensor, SMD-4
+def ITR1201SR10AR():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, "K", -300, 100, -200, 100
+            pin: 2, "A", -300, -100, -200, -100
+            pin: 3, output, 300, -100, 200, -100
+            pin: 4, output, 300, 100, 200, 100
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Everlight_ITR1201SR10AR"
+            description: "Miniature Reflective Optical Object Sensor, SMD-4"
+            datasheet: "http://www.everlight.com/file/ProductFile/ITR1201SR10AR-TR.pdf"
+            value: "ITR1201SR10AR"
+            refdesPrefix: "U"
+
+# Subminiature Reflective Optical Sensor, SMD-package with PCB-cutout
+def ITR8307():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, "K", -300, 100, -200, 100
+            pin: 2, "A", -300, -100, -200, -100
+            pin: 3, output, "C", 300, -100, 200, -100
+            pin: 4, output, "E", 300, 100, 200, 100
+            label: params.refdes, -200, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Everlight_ITR8307"
+            description: "Subminiature Reflective Optical Sensor, SMD-package with PCB-cutout"
+            datasheet: "http://www.everlight.com/file/ProductFile/ITR8307.pdf"
+            value: "ITR8307"
+            refdesPrefix: "U"
+
+# Subminiature Reflective Optical Sensor, DIP-like THT-package
+def ITR8307NegativeF43():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, "K", -300, 100, -200, 100
+            pin: 2, "A", -300, -100, -200, -100
+            pin: 3, output, "C", 300, -100, 200, -100
+            pin: 4, output, "E", 300, 100, 200, 100
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Everlight_ITR8307F43"
+            description: "Subminiature Reflective Optical Sensor, DIP-like THT-package"
+            datasheet: "https://everlighteurope.com/index.php?controller=attachment&id_attachment=5385"
+            value: "ITR8307-F43"
+            refdesPrefix: "U"
+
+# Photointerrupter infrared LED with photo IC, -25 to +85 degree Celsius
+def ITR9608NegativeF():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            label: "A", -175, -125, anchor="middle", vanchor="middle"
+            label: "K", -175, 70, anchor="middle", vanchor="middle"
+            label: "E", 175, -125, anchor="middle", vanchor="middle"
+            label: "C", 175, 70, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            path: "M", -200, -150, "L", -200, 150, "L", 200, 150, "L", 200, -150, "L", 50, -150, "L", 50, 50, "L", -100, 50, "L", -100, -150, "L", -200, -150
+            path: "M", -200, -100, "L", -150, -100, "L", -150, -25
+            path: "M", -200, 100, "L", -150, 100, "L", -150, 25
+            lineWidth: 10
+            line: -175, 25, -125, 25
+            path: "M", -150, 25, "L", -175, -25, "L", -125, -25, "L", -150, 25
+            path: "M", -70, -10, "L", -49, -30, "L", -49, -10, "L", -19, -40
+            path: "M", -70, 30, "L", -49, 10, "L", -49, 30, "L", -19, 0, "L", -39, 10, "L", -29, 20, "L", -19, 0
+            path: "M", -19, -40, "L", -39, -30, "L", -29, -20, "L", -19, -40
+            line: 100, 25, 175, 100
+            lineWidth: 20
+            line: 100, 75, 100, -75
+            path: "M", 120, -65, "L", 140, -45, "L", 160, -85, "L", 120, -65
+            line: 175, -100, 100, -25
+            line: 175, -100, 200, -100
+            line: 175, 100, 200, 100
+            pin: 1, -300, -100, -200, -100
+            pin: 2, -300, 100, -200, 100
+            pin: 3, output, 300, 100, 200, 100
+            pin: 4, output, 300, -100, 200, -100
+            label: params.refdes, -200, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Everlight_ITR9608-F"
+            description: "Photointerrupter infrared LED with photo IC, -25 to +85 degree Celsius"
+            datasheet: "https://www.everlighteurope.com/custom/files/datasheets/DRX-0000076.pdf"
+            value: "ITR9608-F"
+            refdesPrefix: "U"
+
+# Subminiature Reflective Optical Sensor
+def KRC011():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, "A", -300, -100, -200, -100
+            pin: 2, "K", -300, 100, -200, 100
+            pin: 3, output, "C", 300, -100, 200, -100
+            pin: 4, output, "E", 300, 100, 200, 100
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Kingbright_KRC011_Vertical"
+            description: "Subminiature Reflective Optical Sensor"
+            datasheet: "http://www.kingbright.com/attachments/file/psearch/000/00/00/KRC011(Ver.15).pdf"
+            value: "KRC011"
+            refdesPrefix: "U"
+
+# Inductance to digital converter, 2-channel 12-bit, WSON-12
+def LDC1312():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, input, "SCL", 500, 200, 400, 200
+            pin: 2, io, "SDA", 500, 100, 400, 100
+            pin: 3, input, "CLKIN", -500, -300, -400, -300
+            pin: 4, input, "ADDR", 500, 300, 400, 300
+            pin: 5, output, "INTB", 500, -200, 400, -200
+            pin: 6, input, "SD", 500, -300, 400, -300
+            pin: 7, power, "VDD", 0, -500, 0, -400
+            pin: 8, power, "GND", 0, 500, 0, 400
+            pin: 9, input, "IN0A", -500, -100, -400, -100
+            pin: 10, input, "IN0B", -500, 0, -400, 0
+            pin: 11, input, "IN1A", -500, 200, -400, 200
+            pin: 12, input, "IN1B", -500, 300, -400, 300
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-12-1EP_4x4mm_P0.5mm_EP2.6x3mm_ThermalVias"
+            description: "Inductance to digital converter, 2-channel 12-bit, WSON-12"
+            datasheet: "http://www.ti.com/lit/ds/symlink/ldc1312.pdf"
+            value: "LDC1312"
+            refdesPrefix: "U"
+
+# Inductance to digital converter, 4-channel 12-bit, WQFN-16
+def LDC1314():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -700, 800, 1400
+            pin: 1, input, "SCL", 500, -100, 400, -100
+            pin: 2, io, "SDA", 500, -200, 400, -200
+            pin: 3, input, "CLKIN", -500, -600, -400, -600
+            pin: 4, input, "ADDR", 500, 0, 400, 0
+            pin: 5, output, "INTB", 500, -500, 400, -500
+            pin: 6, input, "SD", 500, -600, 400, -600
+            pin: 7, power, "VDD", 0, -800, 0, -700
+            pin: 8, power, "GND", 0, 800, 0, 700
+            pin: 9, input, "IN0A", -500, -400, -400, -400
+            pin: 10, input, "IN0B", -500, -300, -400, -300
+            pin: 11, input, "IN1A", -500, -100, -400, -100
+            pin: 12, input, "IN1B", -500, 0, -400, 0
+            pin: 13, input, "IN2A", -500, 200, -400, 200
+            pin: 14, input, "IN2B", -500, 300, -400, 300
+            pin: 15, input, "IN3A", -500, 500, -400, 500
+            pin: 16, input, "IN3B", -500, 600, -400, 600
+            label: params.refdes, -350, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:WQFN-16-1EP_4x4mm_P0.5mm_EP2.6x2.6mm_ThermalVias"
+            description: "Inductance to digital converter, 4-channel 12-bit, WQFN-16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/ldc1312.pdf"
+            value: "LDC1314"
+            refdesPrefix: "U"
+
+# Photointerrupter infrared LED with photo IC, non-inverting output, -0.5V to 17V VDD, -20 to +85 degree Celsius, LG206D
+def LG206D():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -500, 300, "L", 500, 300, "L", 500, -300, "L", -300, -300, "L", -300, 100, "L", -400, 100, "L", -400, -300, "L", -500, -300, "L", -500, 300
+            path: "M", -469, -50, "L", -419, -50, "L", -444, 0, "L", -469, -50
+            line: -469, 0, -419, 0
+            line: -444, 150, -444, -125
+            path: "M", -368, -45, "L", -308, -45, "L", -324, -53
+            path: "M", -368, 5, "L", -308, 5, "L", -324, -3
+            path: "M", -324, -53, "L", -324, -37, "L", -308, -45
+            path: "M", -324, -3, "L", -324, 13, "L", -308, 5
+            line: -275, -45, -225, -45
+            path: "M", -275, 5, "L", -225, 5, "L", -250, -45, "L", -275, 5
+            path: "M", -250, -45, "L", -250, -70, "L", -175, -70
+            path: "M", -250, 5, "L", -250, 30, "L", -175, 30
+            path: "M", -175, -95, "L", -175, 55, "L", -50, -20, "L", -175, -95
+            line: -115, -90, 50, -90
+            line: -115, -60, -115, -90
+            line: -50, -20, 0, -20
+            line: -4, 99, -4, 82
+            line: 0, -70, 100, -70
+            path: "M", 0, -70, "L", 0, 30, "L", 100, 30
+            line: 1, -91, 1, -107
+            path: "M", 25, 5, "L", 75, 5, "L", 75, -45, "L", 100, -45
+            line: 50, -76, 50, -90
+            path: "M", 50, 30, "L", 50, 80, "L", 200, 80, "L", 200, 5
+            path: "M", 50, 80, "L", -115, 80, "L", -115, 20
+            path: "M", 75, -45, "L", 50, -45, "L", 50, 5
+            line: 125, -20, 175, -20
+            line: 175, -45, 175, 5
+            line: 175, -20, 200, -45
+            line: 175, -20, 200, 5
+            path: "M", 200, -45, "L", 200, -105, "L", 250, -105
+            path: "M", 200, 5, "L", 190, 3, "L", 198, -5, "L", 200, 5
+            arc: 75, -20, 55.902, 296.565, 63.435
+            pin: 1, power, "VCC", 0, -400, 0, -300
+            pin: 2, output, "VOUT", 600, -100, 500, -100
+            pin: 3, power, "GND", 0, 400, 0, 300
+            pin: 4, "A", -600, -200, -500, -200
+            pin: 5, "K", -600, 200, -500, 200
+            label: params.refdes, -450, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Kodenshi_LG206D"
+            description: "Photointerrupter infrared LED with photo IC, non-inverting output, -0.5V to 17V VDD, -20 to +85 degree Celsius, LG206D"
+            datasheet: "http://kodenshi.co.jp/products/pdf/sensor/photointerrupter_ic/LG206D.pdf"
+            value: "LG206D"
+            refdesPrefix: "U"
+
+# Photointerrupter infrared LED with photo IC, inverting output, -0.5V to 17V VDD, -20 to +85 degree Celsius, LG206X
+def LG206L():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -500, 300, "L", 500, 300, "L", 500, -300, "L", -300, -300, "L", -300, 100, "L", -400, 100, "L", -400, -300, "L", -500, -300, "L", -500, 300
+            path: "M", -469, -50, "L", -419, -50, "L", -444, 0, "L", -469, -50
+            line: -469, 0, -419, 0
+            line: -444, 150, -444, -125
+            path: "M", -368, -45, "L", -308, -45, "L", -324, -53
+            path: "M", -368, 5, "L", -308, 5, "L", -324, -3
+            path: "M", -324, -53, "L", -324, -37, "L", -308, -45
+            path: "M", -324, -3, "L", -324, 13, "L", -308, 5
+            line: -275, -45, -225, -45
+            path: "M", -275, 5, "L", -225, 5, "L", -250, -45, "L", -275, 5
+            path: "M", -250, -45, "L", -250, -70, "L", -175, -70
+            path: "M", -250, 5, "L", -250, 30, "L", -175, 30
+            path: "M", -175, -95, "L", -175, 55, "L", -50, -20, "L", -175, -95
+            line: -115, -90, 50, -90
+            line: -115, -60, -115, -90
+            line: -50, -20, 0, -20
+            line: -4, 99, -4, 82
+            line: 0, -70, 100, -70
+            path: "M", 0, -70, "L", 0, 30, "L", 100, 30
+            line: 1, -91, 1, -107
+            path: "M", 25, 5, "L", 75, 5, "L", 75, -45, "L", 100, -45
+            line: 50, -76, 50, -90
+            path: "M", 50, 30, "L", 50, 80, "L", 200, 80, "L", 200, 5
+            path: "M", 50, 80, "L", -115, 80, "L", -115, 20
+            path: "M", 75, -45, "L", 50, -45, "L", 50, 5
+            line: 125, -20, 175, -20
+            line: 175, -45, 175, 5
+            line: 175, -20, 200, -45
+            line: 175, -20, 200, 5
+            path: "M", 200, -45, "L", 200, -105, "L", 250, -105
+            path: "M", 200, 5, "L", 190, 3, "L", 198, -5, "L", 200, 5
+            arc: 75, -20, 55.902, 296.565, 63.435
+            pin: 1, power, "VCC", 0, -400, 0, -300
+            pin: 2, output, "VOUT", 600, -100, 500, -100
+            pin: 3, power, "GND", 0, 400, 0, 300
+            pin: 4, "A", -600, -200, -500, -200
+            pin: 5, "K", -600, 200, -500, 200
+            label: params.refdes, -450, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Kodenshi_LG206L"
+            description: "Photointerrupter infrared LED with photo IC, inverting output, -0.5V to 17V VDD, -20 to +85 degree Celsius, LG206X"
+            datasheet: "http://kodenshi.co.jp/products/pdf/sensor/photointerrupter_ic/LG206L.pdf"
+            value: "LG206L"
+            refdesPrefix: "U"
+
+# Miniature Reflective Optical Object Sensor, DIP-like THT-package
+def QRE1113():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, "A", -300, -100, -200, -100
+            pin: 2, "K", -300, 100, -200, 100
+            pin: 3, output, 300, -100, 200, -100
+            pin: 4, output, 300, 100, 200, 100
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:OnSemi_CASE100AQ"
+            description: "Miniature Reflective Optical Object Sensor, DIP-like THT-package"
+            datasheet: "http://www.onsemi.com/pub/Collateral/QRE1113-D.PDF"
+            value: "QRE1113"
+            refdesPrefix: "U"
+
+# Miniature Reflective Optical Object Sensor, SMD-4
+def QRE1113GR():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, "A", -300, -100, -200, -100
+            pin: 2, "K", -300, 100, -200, 100
+            pin: 3, output, 300, -100, 200, -100
+            pin: 4, output, 300, 100, 200, 100
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:OnSemi_CASE100CY"
+            description: "Miniature Reflective Optical Object Sensor, SMD-4"
+            datasheet: "http://www.onsemi.com/pub/Collateral/QRE1113-D.PDF"
+            value: "QRE1113GR"
+            refdesPrefix: "U"
+
+# Proximity Sensor, I2C interface, 2x1x0.55mm, 1-15mm, 2.5-3.6V, LGA-6
+def RPRNegative0720():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            path: "M", 120, 60, "L", 70, 10, "L", -55, 10, "L", -55, 60, "L", -55, 110, "L", 80, 110, "L", 120, 60
+            label: "ADC", 20, 60, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            path: "M", 148, -195, "L", 200, -195, "L", 200, -175
+            line: 200, -100, 200, -175
+            line: 285, -55, 285, 110
+            line: 285, -35, 295, -45
+            line: 285, -15, 295, -25
+            line: 285, 5, 295, -5
+            line: 285, 25, 295, 15
+            line: 285, 45, 295, 35
+            line: 285, 65, 295, 55
+            line: 285, 85, 295, 75
+            line: 285, 105, 295, 95
+            path: "M", 170, 170, "L", 170, 60, "L", 120, 60
+            line: 160, 170, 180, 170
+            line: 200, 85, 140, 85
+            path: "M", 200, 150, "L", 140, 150, "L", 170, 85, "L", 200, 150
+            path: "M", 230, -165, "L", 170, -165, "L", 200, -100, "L", 230, -165
+            line: 230, -100, 170, -100
+            line: 230, 140, 230, 120
+            line: 230, 140, 250, 140
+            line: 230, 140, 265, 105
+            line: 232.5, -27.5, 197.5, -62.5
+            line: 232.5, -27.5, 212.5, -27.5
+            line: 232.5, -27.5, 232.5, -47.5
+            line: 235, 100, 235, 80
+            line: 235, 100, 255, 100
+            line: 235, 100, 270, 65
+            line: 265, -25, 230, -60
+            line: 265, -25, 245, -25
+            line: 265, -25, 265, -45
+            pin: 1, power, "VCSELA", 100, -400, 100, -300
+            pin: 2, input, "SCL", -500, -100, -400, -100
+            pin: 3, io, "SDA", -500, -200, -400, -200
+            pin: 4, output, "INT", -500, 100, -400, 100
+            pin: 5, power, "VCC", -100, -400, -100, -300
+            pin: 6, power, "GND", 0, 400, 0, 300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Rohm_RPR-0720"
+            description: "Proximity Sensor, I2C interface, 2x1x0.55mm, 1-15mm, 2.5-3.6V, LGA-6"
+            datasheet: "https://fscdn.rohm.com/en/products/databook/datasheet/opto/optical_sensor/photosensor/rpr-0720-e.pdf"
+            value: "RPR-0720"
+            refdesPrefix: "U"
+
+# Miniature Light Reflection Switches
+def SFH900():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -200, -100, "L", -125, -100, "L", -125, 100, "L", 150, 100, "L", 150, 50
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 0, 100, 0, 200
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            circle: 0, 100, 14
+            pin: 1, "A", -300, -100, -200, -100
+            pin: 2, "K", 0, 300, 0, 200
+            pin: 3, output, "C", 300, -100, 200, -100
+            label: params.refdes, -200, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Siemens_SFH900"
+            description: "Miniature Light Reflection Switches"
+            datasheet: "https://www.batronix.com/pdf/sfh900.pdf"
+            value: "SFH900"
+            refdesPrefix: "U"
+
+# Reflective Opto Interrupter/Coupler, SMD-6
+def SFH9206():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, "A", -300, -100, -200, -100
+            pin: 3, output, "E", 300, 100, 200, 100
+            pin: 4, output, "C", 300, -100, 200, -100
+            pin: 6, "K", -300, 100, -200, 100
+            label: params.refdes, -200, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Osram_SFH9x0x"
+            description: "Reflective Opto Interrupter/Coupler, SMD-6"
+            datasheet: "http://www.osram-os.com/Graphics/XPic6/00200860_0.pdf"
+            value: "SFH9206"
+            refdesPrefix: "U"
+
+# Subminiature Reflective Optical Sensor, SMD-package with PCB-cutout
+def SGNegative105():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, "A", -300, -100, -200, -100
+            pin: 2, "K", -300, 100, -200, 100
+            pin: 3, output, "C", 300, -100, 200, -100
+            pin: 4, output, "E", 300, 100, 200, 100
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Kodenshi_SG105"
+            description: "Subminiature Reflective Optical Sensor, SMD-package with PCB-cutout"
+            datasheet: "http://www.kodenshi.co.jp/products/pdf/sensor/photointerrupter_ref/SG-105.pdf"
+            value: "SG-105"
+            refdesPrefix: "U"
+
+# Subminiature Reflective Optical Sensor, DIP-lie THT-package
+def SGNegative105F():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            path: "M", -200, 100, "L", -125, 100, "L", -125, -100, "L", -200, -100
+            lineWidth: 10
+            path: "M", -200, 150, "L", 200, 150, "L", 200, -150, "L", -200, -150, "L", -200, 150
+            line: -150, 25, -100, 25
+            path: "M", -125, 25, "L", -150, -25, "L", -100, -25, "L", -125, 25
+            path: "M", -100, -65, "L", -60, -105, "L", -80, -100
+            line: -90, -115, -80, -125
+            path: "M", -85, -35, "L", -45, -75, "L", -65, -70
+            line: -70, -115, -60, -125
+            line: -60, -105, -65, -85
+            line: -50, -115, -40, -125
+            line: -45, -75, -50, -55
+            line: -30, -115, -20, -125
+            line: -10, -115, 0, -125
+            line: 10, -115, 20, -125
+            path: "M", 25, -75, "L", 65, -35, "L", 60, -55
+            line: 30, -115, 40, -125
+            path: "M", 40, -105, "L", 80, -65, "L", 75, -85
+            line: 50, -115, 60, -125
+            line: 65, -35, 45, -40
+            line: 70, -115, -95, -115
+            line: 80, -65, 60, -70
+            lineWidth: 14
+            line: 105, -40, 105, 40
+            line: 105, -5, 150, -50
+            line: 105, 5, 150, 50
+            path: "M", 145, 45, "L", 135, 25, "L", 125, 35, "L", 145, 45
+            path: "M", 150, -50, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 50, "L", 150, 100, "L", 200, 100
+            pin: 1, "A", -300, -100, -200, -100
+            pin: 2, "K", -300, 100, -200, 100
+            pin: 3, output, "C", 300, -100, 200, -100
+            pin: 4, output, "E", 300, 100, 200, 100
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Kodenshi_SG105F"
+            description: "Subminiature Reflective Optical Sensor, DIP-lie THT-package"
+            datasheet: "http://www.kodenshi.co.jp/products/pdf/sensor/photointerrupter_ref/SG-105F.pdf"
+            value: "SG-105F"
+            refdesPrefix: "U"
+
+# Photo Modules for PCM Remote Control Systems
+def TSSP58P38():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            line: 75, -200, 5, -200
+            line: 75, 200, 5, 200
+            lineWidth: 10
+            arc: -359.017, 7.5, 77.593, 126.343, 233.657
+            label: "DEMOD", -125, -10, anchor="middle", vanchor="middle"
+            rect: -240, -220, 245, 440
+            rect: 50, -175, 50, 125
+            lineWidth: 10
+            rect: -400, -250, 700, 500
+            line: -345, -15, -380, -50
+            line: -345, -15, -365, -15
+            line: -345, -15, -345, -35
+            line: -340, 25, -375, -10
+            line: -340, 25, -360, 25
+            line: -340, 25, -340, 5
+            path: "M", -330, -25, "L", -265, -25, "L", -300, 40, "L", -330, -25
+            line: -330, 40, -265, 40
+            path: "M", -240, -55, "L", -300, -55, "L", -300, 70, "L", -240, 70
+            line: 50, 75, 50, 150
+            path: "M", 50, 100, "L", 75, 75, "L", 75, 0, "L", 100, 0
+            line: 50, 115, 5, 115
+            path: "M", 50, 125, "L", 75, 150, "L", 75, 200, "L", 100, 200
+            line: 55, 140, 60, 140
+            line: 65, 140, 60, 140
+            line: 65, 140, 65, 130
+            path: "M", 75, -175, "L", 75, -200, "L", 100, -200
+            line: 75, 0, 75, -50
+            pin: 1, output, "OUT", 400, 0, 300, 0
+            pin: 2, power, "GND", 400, 200, 300, 200
+            pin: 3, power, "Vs", 400, -200, 300, -200
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "OptoDevice:Vishay_MINICAST-3Pin"
+            description: "Photo Modules for PCM Remote Control Systems"
+            datasheet: "http://www.vishay.com/docs/82462/tsop581.pdf"
+            value: "TSSP58P38"
+            refdesPrefix: "U"
+
+# Subminiature Reflective Optical Sensor, SMD-package with PCB-cutout
+def BPRNegative105():
+    comp = ITR8307()
+    comp.footprint = "OptoDevice:Everlight_ITR8307"
+    comp.datasheet = "http://www.ystone.com.tw/en/data/goods/IRPT/Photo%20Interrupters-Reflective%20Type.pdf"
+    return comp
+
+# Subminiature Reflective Optical Sensor, DIP-like THT-package
+def BPRNegative105F():
+    comp = ITR8307NegativeF43()
+    comp.footprint = "OptoDevice:Everlight_ITR8307F43"
+    comp.datasheet = "http://www.ystone.com.tw/en/data/goods/IRPT/Photo%20Interrupters-Reflective%20Type.pdf"
+    return comp
+
+# Miniature Reflective Optical Object Sensor, SMD-4
+def ITR8307NegativeL24NegativeTR8():
+    comp = ITR1201SR10AR()
+    comp.footprint = "OptoDevice:Everlight_ITR1201SR10AR"
+    comp.datasheet = "https://www.everlight.com/file/ProductFile/ITR8307-L24-TR8.pdf"
+    return comp
+
+# Miniature Reflective Optical Object Sensor, SMD-4
+def ITR8307NegativeS17NegativeTR8():
+    comp = ITR1201SR10AR()
+    comp.footprint = "OptoDevice:Everlight_ITR1201SR10AR"
+    comp.datasheet = "https://datasheet.lcsc.com/szlcsc/1810010232_Everlight-Elec-ITR8307-S17-TR8-B_C81632.pdf"
+    return comp
+
+# Inductance to digital converter, 2-channel 28-bit, WSON-12
+def LDC1612():
+    comp = LDC1312()
+    comp.footprint = "Package_SON:WSON-12-1EP_4x4mm_P0.5mm_EP2.6x3mm_ThermalVias"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ldc1612.pdf"
+    return comp
+
+# Inductance to digital converter, 4-channel 28-bit, WQFN-16
+def LDC1614():
+    comp = LDC1314()
+    comp.footprint = "Package_DFN_QFN:WQFN-16-1EP_4x4mm_P0.5mm_EP2.6x2.6mm_ThermalVias"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ldc1612.pdf"
+    return comp
+
+# Reflective Opto Interrupter/Coupler, SMD-6
+def SFH9201():
+    comp = SFH9206()
+    comp.footprint = "OptoDevice:Osram_SFH9x0x"
+    comp.datasheet = "https://media.digikey.com/pdf/Data%20Sheets/Osram%20PDFs/SFH_9201.pdf"
+    return comp
+
+# Reflective Opto Interrupter/Coupler, SMD-6
+def SFH9202():
+    comp = SFH9206()
+    comp.footprint = "OptoDevice:Osram_SFH9x0x"
+    comp.datasheet = "http://www.osram-os.com/Graphics/XPic0/00083379_0.pdf/SFH%209202,%20Lead%20%28Pb%29%20Free%20Product%20-%20RoHS%20Compliant.pdf"
+    return comp
+
+# Subminiature Reflective Optical Sensor, SMD-package with PCB-cutout
+def SGNegative107():
+    comp = SGNegative105()
+    comp.footprint = "OptoDevice:Kodenshi_SG105"
+    comp.datasheet = "http://www.kodenshi.co.jp/products/pdf/sensor/photointerrupter_ref/SG-107.pdf"
+    return comp
+
+# Subminiature Reflective Optical Sensor, DIP-lie THT-package
+def SGNegative107F():
+    comp = SGNegative105F()
+    comp.footprint = "OptoDevice:Kodenshi_SG105F"
+    comp.datasheet = "https://www.pacer.co.uk/Assets/User/1055-SG-107F.pdf"
+    return comp
+
+# IR Detector for Mid Range Proximity Sensor
+def TSSP58038():
+    comp = TSSP58P38()
+    comp.footprint = "OptoDevice:Vishay_MINICAST-3Pin"
+    comp.datasheet = "http://www.vishay.com/docs/82476/tssp58p38.pdf"
+    return comp
+
+# IR Receiver Module for Light Barrier Systems
+def TSSP58038SS1XB():
+    comp = TSSP58P38()
+    comp.footprint = "OptoDevice:Vishay_MINICAST-3Pin"
+    comp.datasheet = "http://www.vishay.com/docs/82740/tssp58038ss1xb.pdf"
+    return comp

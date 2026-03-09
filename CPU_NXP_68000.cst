@@ -1,0 +1,437 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# 16/32-bit microprocessor, 16-bit external data bus, 23-bit external address bus (effectively 24-bit), PLCC-68 (case 779-01)
+def MC68000FN():
+    return create component:
+        pins: 62
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -2100, 1000, 4100
+            pin: 1, io, "D4", 600, 800, 500, 800
+            pin: 2, io, "D3", 600, 700, 500, 700
+            pin: 3, io, "D2", 600, 600, 500, 600
+            pin: 4, io, "D1", 600, 500, 500, 500
+            pin: 5, io, "D0", 600, 400, 500, 400
+            pin: 6, io, "~{AS}", -600, -1700, -500, -1700
+            pin: 7, io, "~{UDS}", -600, -1500, -500, -1500
+            pin: 8, io, "~{LDS}", -600, -1400, -500, -1400
+            pin: 9, io, "R/~{W}", -600, -1600, -500, -1600
+            pin: 10, input, "~{DTACK}", -600, -1300, -500, -1300
+            pin: 11, output, "~{BG}", -600, -900, -500, -900
+            pin: 12, input, "~{BGACK}", -600, -800, -500, -800
+            pin: 13, input, "~{BR}", -600, -1000, -500, -1000
+            pin: 14, power, "V_{CC}", 0, -2200, 0, -2100
+            pin: 15, input, "CLK", -600, -2000, -500, -2000
+            pin: 16, power, "GND", 0, 2100, 0, 2000
+            pin: 19, io, "~{HALT}", -600, 1700, -500, 1700
+            pin: 20, io, "~{RESET}", -600, 1900, -500, 1900
+            pin: 21, io, "~{VMA}", -600, -400, -500, -400
+            pin: 22, output, "E", -600, -500, -500, -500
+            pin: 23, input, "~{VPA}", -600, -300, -500, -300
+            pin: 24, input, "~{BERR}", -600, 1600, -500, 1600
+            pin: 25, input, "~{IPL2}", -600, 1100, -500, 1100
+            pin: 26, input, "~{IPL1}", -600, 1000, -500, 1000
+            pin: 27, input, "~{IPL0}", -600, 900, -500, 900
+            pin: 28, io, "FC2", -600, 600, -500, 600
+            pin: 29, io, "FC1", -600, 500, -500, 500
+            pin: 30, io, "FC0", -600, 400, -500, 400
+            pin: 32, io, "A1", 600, -2000, 500, -2000
+            pin: 33, io, "A2", 600, -1900, 500, -1900
+            pin: 34, io, "A3", 600, -1800, 500, -1800
+            pin: 35, io, "A4", 600, -1700, 500, -1700
+            pin: 36, io, "A5", 600, -1600, 500, -1600
+            pin: 37, io, "A6", 600, -1500, 500, -1500
+            pin: 38, io, "A7", 600, -1400, 500, -1400
+            pin: 39, io, "A8", 600, -1300, 500, -1300
+            pin: 40, io, "A9", 600, -1200, 500, -1200
+            pin: 41, io, "A10", 600, -1100, 500, -1100
+            pin: 42, io, "A11", 600, -1000, 500, -1000
+            pin: 43, io, "A12", 600, -900, 500, -900
+            pin: 44, io, "A13", 600, -800, 500, -800
+            pin: 45, io, "A14", 600, -700, 500, -700
+            pin: 46, io, "A15", 600, -600, 500, -600
+            pin: 47, io, "A16", 600, -500, 500, -500
+            pin: 48, io, "A17", 600, -400, 500, -400
+            pin: 49, io, "A18", 600, -300, 500, -300
+            pin: 50, io, "A19", 600, -200, 500, -200
+            pin: 51, io, "A20", 600, -100, 500, -100
+            pin: 53, io, "A21", 600, 0, 500, 0
+            pin: 54, io, "A22", 600, 100, 500, 100
+            pin: 55, io, "A23", 600, 200, 500, 200
+            pin: 58, io, "D15", 600, 1900, 500, 1900
+            pin: 59, io, "D14", 600, 1800, 500, 1800
+            pin: 60, io, "D13", 600, 1700, 500, 1700
+            pin: 61, io, "D12", 600, 1600, 500, 1600
+            pin: 62, io, "D11", 600, 1500, 500, 1500
+            pin: 63, io, "D10", 600, 1400, 500, 1400
+            pin: 64, io, "D9", 600, 1300, 500, 1300
+            pin: 65, io, "D8", 600, 1200, 500, 1200
+            pin: 66, io, "D7", 600, 1100, 500, 1100
+            pin: 67, io, "D6", 600, 1000, 500, 1000
+            pin: 68, io, "D5", 600, 900, 500, 900
+            label: params.refdes, -460, -2160, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LCC:PLCC-68_24.2x24.2mm_P1.27mm"
+            description: "16/32-bit microprocessor, 16-bit external data bus, 23-bit external address bus (effectively 24-bit), PLCC-68 (case 779-01)"
+            datasheet: "https://www.nxp.com/docs/en/reference-manual/MC68000UM.pdf"
+            value: "MC68000FN"
+            refdesPrefix: "U"
+
+# 16/32-bit microprocessor, 16-bit external data bus, 23-bit external address bus (effectively 24-bit), DIP-64 (900 mil, case 754-01)
+def MC68000P():
+    return create component:
+        pins: 62
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -2100, 1000, 4100
+            pin: 1, io, "D4", 600, 800, 500, 800
+            pin: 2, io, "D3", 600, 700, 500, 700
+            pin: 3, io, "D2", 600, 600, 500, 600
+            pin: 4, io, "D1", 600, 500, 500, 500
+            pin: 5, io, "D0", 600, 400, 500, 400
+            pin: 6, io, "~{AS}", -600, -1700, -500, -1700
+            pin: 7, io, "~{UDS}", -600, -1500, -500, -1500
+            pin: 8, io, "~{LDS}", -600, -1400, -500, -1400
+            pin: 9, io, "R/~{W}", -600, -1600, -500, -1600
+            pin: 10, input, "~{DTACK}", -600, -1300, -500, -1300
+            pin: 11, output, "~{BG}", -600, -900, -500, -900
+            pin: 12, input, "~{BGACK}", -600, -800, -500, -800
+            pin: 13, input, "~{BR}", -600, -1000, -500, -1000
+            pin: 14, power, "V_{CC}", 0, -2200, 0, -2100
+            pin: 15, input, "CLK", -600, -2000, -500, -2000
+            pin: 16, power, "GND", 0, 2100, 0, 2000
+            pin: 17, io, "~{HALT}", -600, 1700, -500, 1700
+            pin: 18, io, "~{RESET}", -600, 1900, -500, 1900
+            pin: 19, io, "~{VMA}", -600, -400, -500, -400
+            pin: 20, output, "E", -600, -500, -500, -500
+            pin: 21, input, "~{VPA}", -600, -300, -500, -300
+            pin: 22, input, "~{BERR}", -600, 1600, -500, 1600
+            pin: 23, input, "~{IPL2}", -600, 1100, -500, 1100
+            pin: 24, input, "~{IPL1}", -600, 1000, -500, 1000
+            pin: 25, input, "~{IPL0}", -600, 900, -500, 900
+            pin: 26, io, "FC2", -600, 600, -500, 600
+            pin: 27, io, "FC1", -600, 500, -500, 500
+            pin: 28, io, "FC0", -600, 400, -500, 400
+            pin: 29, io, "A1", 600, -2000, 500, -2000
+            pin: 30, io, "A2", 600, -1900, 500, -1900
+            pin: 31, io, "A3", 600, -1800, 500, -1800
+            pin: 32, io, "A4", 600, -1700, 500, -1700
+            pin: 33, io, "A5", 600, -1600, 500, -1600
+            pin: 34, io, "A6", 600, -1500, 500, -1500
+            pin: 35, io, "A7", 600, -1400, 500, -1400
+            pin: 36, io, "A8", 600, -1300, 500, -1300
+            pin: 37, io, "A9", 600, -1200, 500, -1200
+            pin: 38, io, "A10", 600, -1100, 500, -1100
+            pin: 39, io, "A11", 600, -1000, 500, -1000
+            pin: 40, io, "A12", 600, -900, 500, -900
+            pin: 41, io, "A13", 600, -800, 500, -800
+            pin: 42, io, "A14", 600, -700, 500, -700
+            pin: 43, io, "A15", 600, -600, 500, -600
+            pin: 44, io, "A16", 600, -500, 500, -500
+            pin: 45, io, "A17", 600, -400, 500, -400
+            pin: 46, io, "A18", 600, -300, 500, -300
+            pin: 47, io, "A19", 600, -200, 500, -200
+            pin: 48, io, "A20", 600, -100, 500, -100
+            pin: 50, io, "A21", 600, 0, 500, 0
+            pin: 51, io, "A22", 600, 100, 500, 100
+            pin: 52, io, "A23", 600, 200, 500, 200
+            pin: 54, io, "D15", 600, 1900, 500, 1900
+            pin: 55, io, "D14", 600, 1800, 500, 1800
+            pin: 56, io, "D13", 600, 1700, 500, 1700
+            pin: 57, io, "D12", 600, 1600, 500, 1600
+            pin: 58, io, "D11", 600, 1500, 500, 1500
+            pin: 59, io, "D10", 600, 1400, 500, 1400
+            pin: 60, io, "D9", 600, 1300, 500, 1300
+            pin: 61, io, "D8", 600, 1200, 500, 1200
+            pin: 62, io, "D7", 600, 1100, 500, 1100
+            pin: 63, io, "D6", 600, 1000, 500, 1000
+            pin: 64, io, "D5", 600, 900, 500, 900
+            label: params.refdes, -460, -2160, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-64_W22.86mm"
+            description: "16/32-bit microprocessor, 16-bit external data bus, 23-bit external address bus (effectively 24-bit), DIP-64 (900 mil, case 754-01)"
+            datasheet: "https://www.nxp.com/docs/en/reference-manual/MC68000UM.pdf"
+            value: "MC68000P"
+            refdesPrefix: "U"
+
+# 8/32-bit microprocessor, 8-bit external data bus, 22-bit external address bus, PLCC-52 (case 778-01/778-02)
+def MC68008FN():
+    return create component:
+        pins: 51
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1600, 1000, 3200
+            pin: 1, io, "A2", 600, -1300, 500, -1300
+            pin: 2, io, "A3", 600, -1200, 500, -1200
+            pin: 3, io, "A4", 600, -1100, 500, -1100
+            pin: 4, io, "A5", 600, -1000, 500, -1000
+            pin: 5, io, "A6", 600, -900, 500, -900
+            pin: 6, io, "A7", 600, -800, 500, -800
+            pin: 7, io, "A8", 600, -700, 500, -700
+            pin: 8, io, "A9", 600, -600, 500, -600
+            pin: 9, io, "A10", 600, -500, 500, -500
+            pin: 10, io, "A11", 600, -400, 500, -400
+            pin: 11, io, "A12", 600, -300, 500, -300
+            pin: 12, io, "A13", 600, -200, 500, -200
+            pin: 13, io, "A21", 600, 600, 500, 600
+            pin: 14, io, "A14", 600, -100, 500, -100
+            pin: 15, power, "V_{CC}", 0, -1700, 0, -1600
+            pin: 16, io, "A15", 600, 0, 500, 0
+            pin: 17, power, "GND", 0, 1700, 0, 1600
+            pin: 18, io, "A16", 600, 100, 500, 100
+            pin: 19, io, "A17", 600, 200, 500, 200
+            pin: 20, io, "A18", 600, 300, 500, 300
+            pin: 21, io, "A19", 600, 400, 500, 400
+            pin: 22, io, "A20", 600, 500, 500, 500
+            pin: 23, io, "D7", 600, 1500, 500, 1500
+            pin: 24, io, "D6", 600, 1400, 500, 1400
+            pin: 25, io, "D5", 600, 1300, 500, 1300
+            pin: 26, io, "D4", 600, 1200, 500, 1200
+            pin: 27, io, "D3", 600, 1100, 500, 1100
+            pin: 28, io, "D2", 600, 1000, 500, 1000
+            pin: 29, io, "D1", 600, 900, 500, 900
+            pin: 30, io, "D0", 600, 800, 500, 800
+            pin: 31, io, "~{AS}", -600, -1200, -500, -1200
+            pin: 32, io, "~{DS}", -600, -1000, -500, -1000
+            pin: 33, io, "R/~{W}", -600, -1100, -500, -1100
+            pin: 34, input, "~{DTACK}", -600, -900, -500, -900
+            pin: 35, output, "~{BG}", -600, -500, -500, -500
+            pin: 36, input, "~{BGACK}", -600, -400, -500, -400
+            pin: 37, input, "~{BR}", -600, -600, -500, -600
+            pin: 38, input, "CLK", -600, -1500, -500, -1500
+            pin: 40, io, "~{HALT}", -600, 1400, -500, 1400
+            pin: 41, io, "~{RESET}", -600, 1500, -500, 1500
+            pin: 42, output, "E", -600, -100, -500, -100
+            pin: 43, input, "~{VPA}", -600, 0, -500, 0
+            pin: 44, input, "~{BERR}", -600, 1300, -500, 1300
+            pin: 45, input, "~{IPL1}", -600, 900, -500, 900
+            pin: 46, input, "~{IPL2}", -600, 1000, -500, 1000
+            pin: 47, input, "~{IPL0}", -600, 800, -500, 800
+            pin: 48, io, "FC2", -600, 500, -500, 500
+            pin: 49, io, "FC1", -600, 400, -500, 400
+            pin: 50, io, "FC0", -600, 300, -500, 300
+            pin: 51, io, "A0", 600, -1500, 500, -1500
+            pin: 52, io, "A1", 600, -1400, 500, -1400
+            label: params.refdes, -460, -1660, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LCC:MO047AD_PLCC-52_19.1x19.1mm_P1.27mm"
+            description: "8/32-bit microprocessor, 8-bit external data bus, 22-bit external address bus, PLCC-52 (case 778-01/778-02)"
+            datasheet: "https://archive.org/details/bitsavers_motorola68Apr85_5825575/mode/1up"
+            value: "MC68008FN"
+            refdesPrefix: "U"
+
+# 8/32-bit microprocessor, 8-bit external data bus, 20-bit external address bus, DIP-48 (600 mil, case 767-02)
+def MC68008P():
+    return create component:
+        pins: 47
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1600, 1000, 3200
+            pin: 1, io, "A3", 600, -1200, 500, -1200
+            pin: 2, io, "A4", 600, -1100, 500, -1100
+            pin: 3, io, "A5", 600, -1000, 500, -1000
+            pin: 4, io, "A6", 600, -900, 500, -900
+            pin: 5, io, "A7", 600, -800, 500, -800
+            pin: 6, io, "A8", 600, -700, 500, -700
+            pin: 7, io, "A9", 600, -600, 500, -600
+            pin: 8, io, "A10", 600, -500, 500, -500
+            pin: 9, io, "A11", 600, -400, 500, -400
+            pin: 10, io, "A12", 600, -300, 500, -300
+            pin: 11, io, "A13", 600, -200, 500, -200
+            pin: 12, io, "A14", 600, -100, 500, -100
+            pin: 13, power, "V_{CC}", 0, -1700, 0, -1600
+            pin: 14, io, "A15", 600, 0, 500, 0
+            pin: 15, power, "GND", 0, 1700, 0, 1600
+            pin: 16, io, "A16", 600, 100, 500, 100
+            pin: 17, io, "A17", 600, 200, 500, 200
+            pin: 18, io, "A18", 600, 300, 500, 300
+            pin: 19, io, "A19", 600, 400, 500, 400
+            pin: 20, io, "D7", 600, 1500, 500, 1500
+            pin: 21, io, "D6", 600, 1400, 500, 1400
+            pin: 22, io, "D5", 600, 1300, 500, 1300
+            pin: 23, io, "D4", 600, 1200, 500, 1200
+            pin: 24, io, "D3", 600, 1100, 500, 1100
+            pin: 25, io, "D2", 600, 1000, 500, 1000
+            pin: 26, io, "D1", 600, 900, 500, 900
+            pin: 27, io, "D0", 600, 800, 500, 800
+            pin: 28, io, "~{AS}", -600, -1200, -500, -1200
+            pin: 29, io, "~{DS}", -600, -1000, -500, -1000
+            pin: 30, io, "R/~{W}", -600, -1100, -500, -1100
+            pin: 31, input, "~{DTACK}", -600, -900, -500, -900
+            pin: 32, output, "~{BG}", -600, -500, -500, -500
+            pin: 33, input, "~{BR}", -600, -600, -500, -600
+            pin: 34, input, "CLK", -600, -1500, -500, -1500
+            pin: 36, io, "~{HALT}", -600, 1400, -500, 1400
+            pin: 37, io, "~{RESET}", -600, 1500, -500, 1500
+            pin: 38, output, "E", -600, -100, -500, -100
+            pin: 39, input, "~{VPA}", -600, 0, -500, 0
+            pin: 40, input, "~{BERR}", -600, 1300, -500, 1300
+            pin: 41, input, "~{IPL1}", -600, 900, -500, 900
+            pin: 42, input, "~{IPL2}/~{IPL0}", -600, 800, -500, 800
+            pin: 43, io, "FC2", -600, 500, -500, 500
+            pin: 44, io, "FC1", -600, 400, -500, 400
+            pin: 45, io, "FC0", -600, 300, -500, 300
+            pin: 46, io, "A0", 600, -1500, 500, -1500
+            pin: 47, io, "A1", 600, -1400, 500, -1400
+            pin: 48, io, "A2", 600, -1300, 500, -1300
+            label: params.refdes, -460, -1660, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-48_W15.24mm"
+            description: "8/32-bit microprocessor, 8-bit external data bus, 20-bit external address bus, DIP-48 (600 mil, case 767-02)"
+            datasheet: "https://www.nxp.com/docs/en/reference-manual/MC68000UM.pdf"
+            value: "MC68008P"
+            refdesPrefix: "U"
+
+# MCU 32 bit, PQFP-132
+def MC68332():
+    return create component:
+        pins: 132
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1000, -3300, 2000, 6600
+            pin: 1, power, "VDD", -600, -3500, -600, -3300
+            pin: 2, power, "VSS", -700, 3500, -700, 3300
+            pin: 3, input, "TP11", -1300, -1800, -1000, -1800
+            pin: 4, input, "TP10", -1300, -1900, -1000, -1900
+            pin: 5, input, "TP9", -1300, -2000, -1000, -2000
+            pin: 6, input, "TP8", -1300, -2100, -1000, -2100
+            pin: 7, power, "VDD", -500, -3500, -500, -3300
+            pin: 8, power, "VSS", -600, 3500, -600, 3300
+            pin: 9, input, "TP7", -1300, -2200, -1000, -2200
+            pin: 10, input, "TP6", -1300, -2300, -1000, -2300
+            pin: 11, input, "TP5", -1300, -2400, -1000, -2400
+            pin: 12, input, "TP4", -1300, -2500, -1000, -2500
+            pin: 13, input, "TP3", -1300, -2600, -1000, -2600
+            pin: 14, input, "TP2", -1300, -2700, -1000, -2700
+            pin: 15, input, "TP1", -1300, -2800, -1000, -2800
+            pin: 16, input, "TP0", -1300, -2900, -1000, -2900
+            pin: 17, power, "VSS", -500, 3500, -500, 3300
+            pin: 18, power, "VDD", -400, -3500, -400, -3300
+            pin: 19, input, "VSTBY", -1300, -1100, -1000, -1100
+            pin: 20, output, "A1", 1300, 200, 1000, 200
+            pin: 21, output, "A2", 1300, 100, 1000, 100
+            pin: 22, output, "A3", 1300, 0, 1000, 0
+            pin: 23, output, "A4", 1300, -100, 1000, -100
+            pin: 24, output, "A5", 1300, -200, 1000, -200
+            pin: 25, output, "A6", 1300, -300, 1000, -300
+            pin: 26, output, "A7", 1300, -400, 1000, -400
+            pin: 27, output, "A8", 1300, -500, 1000, -500
+            pin: 28, power, "VDD", -300, -3500, -300, -3300
+            pin: 29, power, "VSS", -400, 3500, -400, 3300
+            pin: 30, output, "A9", 1300, -600, 1000, -600
+            pin: 31, output, "A10", 1300, -700, 1000, -700
+            pin: 32, output, "A11", 1300, -800, 1000, -800
+            pin: 33, output, "A12", 1300, -900, 1000, -900
+            pin: 34, power, "VSS", -300, 3500, -300, 3300
+            pin: 35, output, "A13", 1300, -1000, 1000, -1000
+            pin: 36, output, "A14", 1300, -1100, 1000, -1100
+            pin: 37, output, "A15", 1300, -1200, 1000, -1200
+            pin: 38, output, "A16", 1300, -1300, 1000, -1300
+            pin: 39, power, "VDD", -200, -3500, -200, -3300
+            pin: 40, power, "VSS", -200, 3500, -200, 3300
+            pin: 41, output, "A17", 1300, -1400, 1000, -1400
+            pin: 42, output, "A18", 1300, -1500, 1000, -1500
+            pin: 43, input, "MISO", -1300, 2500, -1000, 2500
+            pin: 44, input, "MOSI", -1300, 2400, -1000, 2400
+            pin: 45, input, "SCK", -1300, 2300, -1000, 2300
+            pin: 46, input, "PSCO/SS", -1300, 2200, -1000, 2200
+            pin: 47, input, "PCS1", -1300, 2100, -1000, 2100
+            pin: 48, input, "PCS2", -1300, 2000, -1000, 2000
+            pin: 49, input, "PCS3", -1300, 1900, -1000, 1900
+            pin: 50, power, "VDD", -100, -3500, -100, -3300
+            pin: 51, power, "VSS", -100, 3500, -100, 3300
+            pin: 52, input, "TXD", -1300, 1800, -1000, 1800
+            pin: 53, input, "RXD", -1300, 1700, -1000, 1700
+            pin: 54, output, "IPIPE/DSO", -1300, 1500, -1000, 1500
+            pin: 55, input, "IFETCH/DSI", -1300, 1400, -1000, 1400
+            pin: 56, input, "BKPT/DSCLK", -1300, 1300, -1000, 1300
+            pin: 57, input, "TSTME/TSC", -1300, 1200, -1000, 1200
+            pin: 58, output, "FREEZE/QUOT", -1300, 1100, -1000, 1100
+            pin: 59, power, "VSS", 0, 3500, 0, 3300
+            pin: 60, output, "XTAL", -1300, 900, -1000, 900
+            pin: 61, input, "VDDSYN", -1300, 600, -1000, 600
+            pin: 62, input, "EXTAL", -1300, 800, -1000, 800
+            pin: 63, power, "VDD", 0, -3500, 0, -3300
+            pin: 64, input, "XFC", -1300, 500, -1000, 500
+            pin: 65, power, "VDD", 100, -3500, 100, -3300
+            pin: 66, output, "CLKOUT", -1300, 400, -1000, 400
+            pin: 67, power, "VSS", 100, 3500, 100, 3300
+            pin: 68, input, "RESET", -1300, 300, -1000, 300
+            pin: 69, input, "HALT", -1300, 200, -1000, 200
+            pin: 70, input, "BERR", -1300, 100, -1000, 100
+            pin: 71, input, "IRQ7", -1300, -100, -1000, -100
+            pin: 72, input, "IRQ6", -1300, -200, -1000, -200
+            pin: 73, input, "IRQ5", -1300, -300, -1000, -300
+            pin: 74, input, "IRQ4", -1300, -400, -1000, -400
+            pin: 75, input, "IRQ3", -1300, -500, -1000, -500
+            pin: 76, input, "IRQ2", -1300, -600, -1000, -600
+            pin: 77, input, "IRQ1", -1300, -700, -1000, -700
+            pin: 78, input, "MODCK", -1300, -800, -1000, -800
+            pin: 79, input, "R/W", -1300, -900, -1000, -900
+            pin: 80, input, "SIZ1", 1300, 2900, 1000, 2900
+            pin: 81, input, "SIZ0", 1300, 2800, 1000, 2800
+            pin: 82, input, "AS", 1300, 2700, 1000, 2700
+            pin: 83, power, "VSS", 200, 3500, 200, 3300
+            pin: 84, power, "VDD", 200, -3500, 200, -3300
+            pin: 85, input, "DS", 1300, 2600, 1000, 2600
+            pin: 86, input, "RMC", 1300, 2500, 1000, 2500
+            pin: 87, input, "AVEC", 1300, 2400, 1000, 2400
+            pin: 88, input, "DSACK1", 1300, 2300, 1000, 2300
+            pin: 89, input, "DSACK0", 1300, 2200, 1000, 2200
+            pin: 90, output, "A0", 1300, 300, 1000, 300
+            pin: 91, input, "D15", 1300, 2000, 1000, 2000
+            pin: 92, input, "D14", 1300, 1900, 1000, 1900
+            pin: 93, input, "D13", 1300, 1800, 1000, 1800
+            pin: 94, input, "D12", 1300, 1700, 1000, 1700
+            pin: 95, power, "VSS", 300, 3500, 300, 3300
+            pin: 96, power, "VDD", 300, -3500, 300, -3300
+            pin: 97, input, "D11", 1300, 1600, 1000, 1600
+            pin: 98, input, "D10", 1300, 1500, 1000, 1500
+            pin: 99, input, "D9", 1300, 1400, 1000, 1400
+            pin: 100, input, "D8", 1300, 1300, 1000, 1300
+            pin: 101, power, "VSS", 400, 3500, 400, 3300
+            pin: 102, input, "D7", 1300, 1200, 1000, 1200
+            pin: 103, input, "D6", 1300, 1100, 1000, 1100
+            pin: 104, input, "D5", 1300, 1000, 1000, 1000
+            pin: 105, input, "D4", 1300, 900, 1000, 900
+            pin: 106, power, "VSS", 500, 3500, 500, 3300
+            pin: 107, power, "VDD", 400, -3500, 400, -3300
+            pin: 108, input, "D3", 1300, 800, 1000, 800
+            pin: 109, input, "D2", 1300, 700, 1000, 700
+            pin: 110, input, "D1", 1300, 600, 1000, 600
+            pin: 111, input, "D0", 1300, 500, 1000, 500
+            pin: 112, output, "CSBOOT", 1300, -1700, 1000, -1700
+            pin: 113, input, "BR/CS0", 1300, -1900, 1000, -1900
+            pin: 114, output, "BG/CS1", 1300, -2000, 1000, -2000
+            pin: 115, input, "BGACK/CS2", 1300, -2100, 1000, -2100
+            pin: 116, power, "VDD", 500, -3500, 500, -3300
+            pin: 117, power, "VSS", 600, 3500, 600, 3300
+            pin: 118, output, "FC0/CS3", 1300, -2200, 1000, -2200
+            pin: 119, output, "FC1/CS4", 1300, -2300, 1000, -2300
+            pin: 120, output, "FC2/CS5", 1300, -2400, 1000, -2400
+            pin: 121, output, "A19/CS6", 1300, -2500, 1000, -2500
+            pin: 122, output, "A20/CS7", 1300, -2600, 1000, -2600
+            pin: 123, output, "A21/CS8", 1300, -2700, 1000, -2700
+            pin: 124, output, "A22/CS9", 1300, -2800, 1000, -2800
+            pin: 125, output, "A23/CS10", 1300, -2900, 1000, -2900
+            pin: 126, power, "VDD", 600, -3500, 600, -3300
+            pin: 127, power, "VSS", 700, 3500, 700, 3300
+            pin: 128, input, "T2CLK", -1300, -1300, -1000, -1300
+            pin: 129, input, "TP15", -1300, -1400, -1000, -1400
+            pin: 130, input, "TP14", -1300, -1500, -1000, -1500
+            pin: 131, input, "TP13", -1300, -1600, -1000, -1600
+            pin: 132, input, "TP12", -1300, -1700, -1000, -1700
+            label: params.refdes, -950, -3350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:PQFP-132_24x24mm_P0.635mm"
+            description: "MCU 32 bit, PQFP-132"
+            datasheet: "http://pdf.datasheetcatalog.com/datasheet/motorola/SPAKMC332AVFC20.pdf"
+            value: "MC68332"
+            refdesPrefix: "U"
+
+# 16/32-bit microprocessor, 16-bit external data bus, 23-bit external address bus (effectively 24-bit), virtual memory support, loop mode, DIP-64 (900 mil, case 754-01)
+def MC68010P():
+    comp = MC68000P()
+    comp.footprint = "Package_DIP:DIP-64_W22.86mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/reference-manual/MC68000UM.pdf"
+    return comp

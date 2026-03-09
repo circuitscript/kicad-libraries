@@ -1,0 +1,726 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# 8-channel 12bits configurable ADC/DAC/GPIO Internal Reference, I2C interface Integrated temperature sensor,Single Supply, TSSOP-16
+def AD5593R():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -550, 700, 1000
+            pin: 1, input, "~{RESET}", -500, 100, -350, 100
+            pin: 2, input, "A0", -500, 300, -350, 300
+            pin: 3, power, "V_{DD}", -100, -700, -100, -550
+            pin: 4, io, "IO0", 500, -400, 350, -400
+            pin: 5, io, "IO1", 500, -300, 350, -300
+            pin: 6, io, "IO2", 500, -200, 350, -200
+            pin: 7, io, "IO3", 500, -100, 350, -100
+            pin: 8, "V_{REF}", -500, -100, -350, -100
+            pin: 9, power, "V_{LOGIC}", 100, -700, 100, -550
+            pin: 10, io, "IO4", 500, 0, 350, 0
+            pin: 11, io, "IO5", 500, 100, 350, 100
+            pin: 12, io, "IO6", 500, 200, 350, 200
+            pin: 13, io, "IO7", 500, 300, 350, 300
+            pin: 14, power, "GND", 0, 600, 0, 450
+            pin: 15, io, "SDA", -500, -400, -350, -400
+            pin: 16, input, "SCL", -500, -300, -350, -300
+            label: params.refdes, -350, -600, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "8-channel 12bits configurable ADC/DAC/GPIO Internal Reference, I2C interface Integrated temperature sensor,Single Supply, TSSOP-16"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5593R.pdf"
+            value: "AD5593R"
+            refdesPrefix: "U"
+
+# High precision Balanced Modulator/Demodulator, 2 MHz, SOIC-20W
+def AD630ARZ():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            label: "R_{in}A", -440, -625, anchor="middle", vanchor="middle"
+            label: "R_{in}B", -440, -230, anchor="middle", vanchor="middle"
+            label: "CHA+", -430, -525, anchor="middle", vanchor="middle"
+            label: "CHA-", -430, -430, anchor="middle", vanchor="middle"
+            label: "CHB+", -425, -125, anchor="middle", vanchor="middle"
+            label: "CHB-", -420, -30, anchor="middle", vanchor="middle"
+            label: "SEL_B", -415, 175, anchor="middle", vanchor="middle"
+            label: "SEL_A", -415, 275, anchor="middle", vanchor="middle"
+            label: "2k5", -325, -600, anchor="middle", vanchor="middle"
+            label: "2k5", -325, -200, anchor="middle", vanchor="middle"
+            label: "+", -175, -500, anchor="middle", vanchor="middle"
+            label: "-", -175, -400, anchor="middle", vanchor="middle"
+            label: "+", -175, -100, anchor="middle", vanchor="middle"
+            label: "-", -175, 0, anchor="middle", vanchor="middle"
+            label: "-", -175, 200, anchor="middle", vanchor="middle"
+            label: "+", -175, 295, anchor="middle", vanchor="middle"
+            label: "A", -145, -450, anchor="middle", vanchor="middle"
+            label: "B", -145, -50, anchor="middle", vanchor="middle"
+            label: "-", 175, -255, anchor="middle", vanchor="middle"
+            label: "+", 175, -155, anchor="middle", vanchor="middle"
+            label: "10k", 300, -100, anchor="middle", vanchor="middle"
+            label: "10k", 375, 0, anchor="middle", vanchor="middle"
+            label: "5k", 375, 100, anchor="middle", vanchor="middle"
+            label: "COMP", 420, -530, anchor="middle", vanchor="middle"
+            label: "V_{OUT}", 430, -230, anchor="middle", vanchor="middle"
+            label: "B/~{A}", 440, 270, anchor="middle", vanchor="middle"
+            label: "R_{B}", 460, -30, anchor="middle", vanchor="middle"
+            label: "R_{A}", 460, 70, anchor="middle", vanchor="middle"
+            label: "R_{F}", 460, 170, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -500, -700, 1000, 1400
+            line: -500, -600, -375, -600
+            line: -500, -400, -200, -400
+            line: -500, -200, -375, -200
+            line: -500, 0, -200, 0
+            line: -500, 200, -200, 200
+            line: -500, 300, -200, 300
+            path: "M", -375, -625, "L", -375, -575, "L", -275, -575, "L", -275, -625, "L", -375, -625
+            path: "M", -375, -225, "L", -375, -175, "L", -275, -175, "L", -275, -225, "L", -375, -225
+            path: "M", -275, -600, "L", -250, -600, "L", -250, -500, "L", -500, -500
+            path: "M", -275, -200, "L", -250, -200, "L", -250, -100, "L", -500, -100
+            line: -250, -500, -200, -500
+            path: "M", -250, -100, "L", -225, -100, "L", -200, -100
+            path: "M", -200, -550, "L", -200, -350, "L", -75, -450, "L", -200, -550
+            path: "M", -200, -150, "L", -200, 50, "L", -75, -50, "L", -200, -150
+            path: "M", -200, 150, "L", -200, 350, "L", -75, 250, "L", -200, 150
+            path: "M", -75, -450, "L", -50, -450, "L", -50, -350
+            path: "M", -75, -50, "L", -50, -50, "L", -50, -200
+            line: -75, 250, 0, 250
+            line: -50, -350, -50, -300
+            line: 0, -250, -50, -260
+            line: 0, -225, 0, -200
+            line: 0, -175, 0, -150
+            line: 0, -125, 0, -100
+            line: 0, -75, 0, -50
+            line: 0, -25, 0, 0
+            line: 0, 25, 0, 50
+            line: 0, 75, 0, 100
+            line: 0, 125, 0, 150
+            line: 0, 175, 0, 200
+            line: 0, 225, 0, 250
+            line: 0, 250, 100, 250
+            path: "M", 50, -500, "L", 200, -500, "L", 200, -525
+            line: 50, -250, 20, -250
+            line: 50, -250, 50, -500
+            line: 50, -250, 150, -250
+            line: 75, -100, 125, -100
+            path: "M", 100, -250, "L", 100, -350, "L", 200, -350
+            line: 100, 200, 100, 300
+            line: 100, 240, 150, 200
+            line: 100, 260, 150, 300
+            path: "M", 145, 275, "L", 150, 300, "L", 125, 295
+            line: 150, -300, 150, -100
+            path: "M", 150, -300, "L", 275, -200, "L", 150, -100
+            path: "M", 150, -150, "L", 100, -150, "L", 100, -100
+            line: 150, 200, 200, 200
+            path: "M", 150, 300, "L", 150, 350, "L", 125, 350
+            line: 150, 350, 175, 350
+            line: 200, -475, 200, -500
+            line: 200, -375, 200, -325
+            path: "M", 200, 200, "L", 225, 200, "L", 225, 300, "L", 500, 300
+            line: 225, -525, 225, -475
+            line: 225, -500, 500, -500
+            line: 225, -375, 225, -325
+            path: "M", 225, -350, "L", 325, -350, "L", 325, -200
+            path: "M", 275, -150, "L", 325, -150, "L", 325, -50, "L", 275, -50, "L", 275, -150
+            line: 300, -200, 500, -200
+            path: "M", 300, -150, "L", 300, -200, "L", 275, -200
+            line: 300, -50, 300, 100
+            path: "M", 300, 100, "L", 300, 200, "L", 500, 200
+            path: "M", 325, -25, "L", 325, 25, "L", 425, 25, "L", 425, -25, "L", 325, -25
+            line: 325, 0, 300, 0
+            path: "M", 325, 75, "L", 325, 125, "L", 425, 125, "L", 425, 75, "L", 325, 75
+            line: 325, 100, 300, 100
+            line: 425, 0, 500, 0
+            line: 425, 100, 500, 100
+            circle: -250, -500, 5
+            circle: -250, -100, 5
+            circle: -50, -290, 10
+            circle: -50, -210, 10
+            circle: 10, -250, 10
+            circle: 50, -250, 5
+            circle: 100, -250, 5
+            circle: 300, -200, 5
+            circle: 300, 0, 5
+            circle: 300, 100, 5
+            circle: 325, -200, 5
+            pin: 1, input, "R_{in}A", -600, -600, -500, -600
+            pin: 2, input, "CHA+", -600, -500, -500, -500
+            pin: 3, "DIFF_OFF_ADJ1", -600, 500, -500, 500
+            pin: 4, "DIFF_OFF_ADJ2", -600, 600, -500, 600
+            pin: 5, "CM_OFF_ADJ1", 600, 500, 500, 500
+            pin: 6, "CM_OFF_ADJ2", 600, 600, 500, 600
+            pin: 7, output, "B/~{A}", 600, 300, 500, 300
+            pin: 8, power, "-V_{S}", 0, 800, 0, 700
+            pin: 9, input, "SEL_B", -600, 200, -500, 200
+            pin: 10, input, "SEL_A", -600, 300, -500, 300
+            pin: 11, power, "+V_{S}", 0, -800, 0, -700
+            pin: 12, "COMP", 600, -500, 500, -500
+            pin: 13, output, "V_{OUT}", 600, -200, 500, -200
+            pin: 14, output, "R_{B}", 600, 0, 500, 0
+            pin: 15, output, "R_{F}", 600, 200, 500, 200
+            pin: 16, output, "R_{A}", 600, 100, 500, 100
+            pin: 17, input, "R_{in}B", -600, -200, -500, -200
+            pin: 18, input, "CHB+", -600, -100, -500, -100
+            pin: 19, input, "CHB-", -600, 0, -500, 0
+            pin: 20, input, "CHA-", -600, -400, -500, -400
+            label: params.refdes, -350, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+            description: "High precision Balanced Modulator/Demodulator, 2 MHz, SOIC-20W"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ad630.pdf"
+            value: "AD630ARZ"
+            refdesPrefix: "U"
+
+# High Precision, Wideband RMS-to-DC Converter, DIP-14
+def AD637xQ():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, input, "BUFF_IN", 500, 300, 400, 300
+            pin: 3, power, "COM", -200, 600, -200, 500
+            pin: 4, input, "OUTPUT_OFFSET", -500, 200, -400, 200
+            pin: 5, input, "CS", -500, -200, -400, -200
+            pin: 6, input, "DEN_INPUT", 500, 0, 400, 0
+            pin: 7, "dB_OUTPUT", 500, 100, 400, 100
+            pin: 8, "C_{AV}", 500, -400, 400, -400
+            pin: 9, output, "RMS_OUT", 500, -100, 400, -100
+            pin: 10, power, "-V_{S}", -100, 600, -100, 500
+            pin: 11, power, "+V_{S}", -100, -600, -100, -500
+            pin: 13, input, "V_{IN}", -500, 0, -400, 0
+            pin: 14, output, "BUFF_OUT", 500, 400, 400, 400
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-14_W7.62mm"
+            description: "High Precision, Wideband RMS-to-DC Converter, DIP-14"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD637.pdf"
+            value: "AD637xQ"
+            refdesPrefix: "U"
+
+# High Precision, Wideband RMS-to-DC Converter, SOIC-16
+def AD637xRZ():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, input, "BUFF_IN", 500, 300, 400, 300
+            pin: 3, power, "COM", -200, 600, -200, 500
+            pin: 4, input, "OUTPUT_OFFSET", -500, 200, -400, 200
+            pin: 5, input, "CS", -500, -200, -400, -200
+            pin: 6, input, "DEN_INPUT", 500, 0, 400, 0
+            pin: 7, "dB_OUTPUT", 500, 100, 400, 100
+            pin: 10, "C_{AV}", 500, -400, 400, -400
+            pin: 11, output, "RMS_OUT", 500, -100, 400, -100
+            pin: 12, power, "-V_{S}", -100, 600, -100, 500
+            pin: 13, power, "+V_{S}", -100, -600, -100, -500
+            pin: 15, input, "V_{IN}", -500, 0, -400, 0
+            pin: 16, output, "BUFF_OUT", 500, 400, 400, 400
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+            description: "High Precision, Wideband RMS-to-DC Converter, SOIC-16"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD637.pdf"
+            value: "AD637xRZ"
+            refdesPrefix: "U"
+
+# Low Cost Monolithic Voltage-to-Frequency Converter, DIP-8
+def AD654JN():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, output, "F_{OUT}", 400, 200, 300, 200
+            pin: 2, power, "COM", 0, 400, 0, 300
+            pin: 3, input, "R_{T}", -400, 100, -300, 100
+            pin: 4, input, "+V_{IN}", -400, -100, -300, -100
+            pin: 5, power, "-V_{S}", -100, 400, -100, 300
+            pin: 6, "C_{T}1", 400, -200, 300, -200
+            pin: 7, "C_{T}2", 400, 100, 300, 100
+            pin: 8, power, "+V_{S}", -100, -400, -100, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Low Cost Monolithic Voltage-to-Frequency Converter, DIP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD654.pdf"
+            value: "AD654JN"
+            refdesPrefix: "U"
+
+# Low Cost Monolithic Voltage-to-Frequency Converter, SOIC-8
+def AD654JR():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, output, "F_{OUT}", 400, 200, 300, 200
+            pin: 2, power, "COM", 0, 400, 0, 300
+            pin: 3, input, "R_{T}", -400, 100, -300, 100
+            pin: 4, input, "+V_{IN}", -400, -100, -300, -100
+            pin: 5, power, "-V_{S}", -100, 400, -100, 300
+            pin: 6, "C_{T}1", 400, -200, 300, -200
+            pin: 7, "C_{T}2", 400, 100, 300, 100
+            pin: 8, power, "+V_{S}", -100, -400, -100, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Low Cost Monolithic Voltage-to-Frequency Converter, SOIC-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD654.pdf"
+            value: "AD654JR"
+            refdesPrefix: "U"
+
+# Sample And Hold Unity Gain Follower, TO-99-8
+def LF398H():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            line: 0, 100, 100, 200
+            line: 100, -200, 0, -100
+            pin: 1, "V^{+}", -100, -300, -100, -150
+            pin: 2, "Adj", 100, -300, 100, -200
+            pin: 3, input, "I", -300, -100, -200, -100
+            pin: 4, "V^{-}", -100, 300, -100, 150
+            pin: 5, output, 300, 0, 200, 0
+            pin: 6, "C_{h}", 100, 300, 100, 200
+            pin: 7, "T", -300, 100, -200, 100
+            pin: 8, input, "Hold", -300, 0, -200, 0
+            label: params.refdes, 200, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-99-8"
+            description: "Sample And Hold Unity Gain Follower, TO-99-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lf398-n.pdf"
+            value: "LF398H"
+            refdesPrefix: "U"
+
+# Sample And Hold Unity Gain Follower, DIP-8
+def LF398_DIP8():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            line: 0, 100, 100, 200
+            line: 100, -200, 0, -100
+            pin: 1, "V^{+}", -100, -300, -100, -150
+            pin: 2, "Adj", 100, -300, 100, -200
+            pin: 3, input, "I", -300, -100, -200, -100
+            pin: 4, "V^{-}", -100, 300, -100, 150
+            pin: 5, output, 300, 0, 200, 0
+            pin: 6, "C_{h}", 100, 300, 100, 200
+            pin: 7, "T", -300, 100, -200, 100
+            pin: 8, input, "Hold", -300, 0, -200, 0
+            label: params.refdes, 200, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Sample And Hold Unity Gain Follower, DIP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lf398-n.pdf"
+            value: "LF398_DIP8"
+            refdesPrefix: "U"
+
+# Sample And Hold Unity Gain Follower, SOIC-14
+def LF398_SOIC14():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            line: 0, 100, 100, 200
+            line: 100, -200, 0, -100
+            pin: 1, input, "I", -300, -100, -200, -100
+            pin: 3, "V^{-}", -100, 300, -100, 150
+            pin: 7, output, 300, 0, 200, 0
+            pin: 8, "C_{h}", 100, 300, 100, 200
+            pin: 10, "T", -300, 100, -200, 100
+            pin: 11, input, "Hold", -300, 0, -200, 0
+            pin: 12, "V^{+}", -100, -300, -100, -150
+            pin: 14, "Adj", 100, -300, 100, -200
+            label: params.refdes, 200, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+            description: "Sample And Hold Unity Gain Follower, SOIC-14"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lf398-n.pdf"
+            value: "LF398_SOIC14"
+            refdesPrefix: "U"
+
+# Precision Voltage-to-Frequency Converter, 1 Hz - 100 kHz, 0.9..1.1 kHz/V Gain, PDIP-8
+def LM331N():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 700
+            pin: 1, output, "IOUT", -500, 100, -400, 100
+            pin: 2, output, "IREF", 500, 100, 400, 100
+            pin: 3, output, "FOUT", 500, -200, 400, -200
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, input, "RC", -500, -100, -400, -100
+            pin: 6, input, "THRESH", -500, 0, -400, 0
+            pin: 7, input, "COMPIN", -500, -200, -400, -200
+            pin: 8, power, "VS", 0, -500, 0, -400
+            label: params.refdes, -360, -480, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Precision Voltage-to-Frequency Converter, 1 Hz - 100 kHz, 0.9..1.1 kHz/V Gain, PDIP-8"
+            datasheet: "https://www.ti.com/lit/gpn/lm331"
+            value: "LM331N"
+            refdesPrefix: "U"
+
+# Precision Micropower True RMS-to-DC Converter, MSOP-8
+def LTC1966():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 100, 400, 100, 300
+            pin: 2, input, "IN1", -400, -100, -300, -100
+            pin: 3, input, "IN2", -400, 0, -300, 0
+            pin: 4, power, "V_{SS}", 0, 400, 0, 300
+            pin: 5, output, "V_{OUT}", 400, -100, 300, -100
+            pin: 6, input, "OUT_RTN", 400, 0, 300, 0
+            pin: 7, power, "V_{DD}", 0, -400, 0, -300
+            pin: 8, "~{ENABLE}", -400, 100, -300, 100
+            label: params.refdes, 250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "Precision Micropower True RMS-to-DC Converter, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1966fb.pdf"
+            value: "LTC1966"
+            refdesPrefix: "U"
+
+# Precision Extended Bandwidth True RMS-to-DC Converter, MSOP-8
+def LTC1967():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, input, "IN1", -400, -100, -300, -100
+            pin: 3, input, "IN2", -400, 0, -300, 0
+            pin: 5, output, "V_{OUT}", 400, -100, 300, -100
+            pin: 6, input, "OUT_RTN", 400, 0, 300, 0
+            pin: 7, power, "V^{+}", 0, -400, 0, -300
+            pin: 8, "~{ENABLE}", -400, 100, -300, 100
+            label: params.refdes, 250, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "Precision Extended Bandwidth True RMS-to-DC Converter, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1967f.pdf"
+            value: "LTC1967"
+            refdesPrefix: "U"
+
+# Programmable Sensor Interface (Signal Conditioner), SOIC-16W
+def MLX90314xDF():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, io, "IO1", 500, -300, 400, -300
+            pin: 2, io, "IO2", 500, -200, 400, -200
+            pin: 3, input, "TSTB", -500, -400, -400, -400
+            pin: 4, "FLT", -500, 400, -400, 400
+            pin: 5, output, "OFC", 500, 400, 400, 400
+            pin: 6, input, "VBN", -500, 100, -400, 100
+            pin: 7, input, "VBP", -500, 0, -400, 0
+            pin: 8, input, "TMP", -500, 200, -400, 200
+            pin: 9, power, "V_{DD}", -100, -600, -100, -500
+            pin: 10, output, "FET", 0, -600, 0, -500
+            pin: 11, power, "V_{DD1}", 100, -600, 100, -500
+            pin: 12, output, "VMO", 500, 0, 400, 0
+            pin: 13, output, "CMO", 500, 100, 400, 100
+            pin: 14, input, "CMN", 500, 200, 400, 200
+            pin: 15, power, "GND", 0, 600, 0, 500
+            pin: 16, io, "COMS", 500, -400, 400, -400
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+            description: "Programmable Sensor Interface (Signal Conditioner), SOIC-16W"
+            datasheet: "https://media.digikey.com/pdf/Data%20Sheets/Melexis%20PDFs/MLX90314_Rev008.pdf"
+            value: "MLX90314xDF"
+            refdesPrefix: "U"
+
+# Programmable Automotive Sensor Interface (Signal Conditioner), SSOP-14
+def MLX90320xFR():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, input, "INM", -500, -200, -400, -200
+            pin: 2, power, "ANAGND", -100, 600, -100, 500
+            pin: 3, input, "INP", -500, -300, -400, -300
+            pin: 4, power, "SUB", 100, 600, 100, 500
+            pin: 5, "TMP", -500, 0, -400, 0
+            pin: 6, power, "DIGGND", 0, 600, 0, 500
+            pin: 7, "TEST1", 500, 300, 400, 300
+            pin: 8, "TESTOUT", 500, 200, 400, 200
+            pin: 9, "TESTIN1", 500, 0, 400, 0
+            pin: 10, "TESTIN2", 500, 100, 400, 100
+            pin: 11, output, "FLT", 500, -200, 400, -200
+            pin: 12, io, "OUT", 500, -400, 400, -400
+            pin: 13, "TEST2", 500, 400, 400, 400
+            pin: 14, power, "VDD", 0, -600, 0, -500
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-14_5.3x6.2mm_P0.65mm"
+            description: "Programmable Automotive Sensor Interface (Signal Conditioner), SSOP-14"
+            datasheet: "https://www.mouser.com/datasheet/2/734/MLX90320-Datasheet-Melexis-953341.pdf"
+            value: "MLX90320xFR"
+            refdesPrefix: "U"
+
+# Wide Bandwidth Precision Analog Multiplier, DIP-14
+def MPY634KP():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            path: "M", -50, -200, "L", -75, -200, "L", -75, -350, "L", -100, -350
+            path: "M", -50, -200, "L", -75, -200, "L", -75, -350, "L", -100, -350
+            path: "M", -50, -100, "L", -75, -100, "L", -75, -50, "L", -100, -50
+            path: "M", -50, -100, "L", -75, -100, "L", -75, -50, "L", -100, -50
+            path: "M", -50, 125, "L", -75, 125, "L", -75, 250, "L", -100, 250
+            path: "M", -50, 125, "L", -75, 125, "L", -75, 250, "L", -100, 250
+            path: "M", 150, -50, "L", 125, -50, "L", 125, -150, "L", 100, -150
+            path: "M", 150, -50, "L", 125, -50, "L", 125, -150, "L", 100, -150
+            path: "M", 150, 50, "L", 125, 50, "L", 125, 125, "L", 100, 125
+            path: "M", 150, 50, "L", 125, 50, "L", 125, 125, "L", 100, 125
+            label: "+", -230, -95, anchor="middle", vanchor="middle"
+            label: "-", -230, -10, anchor="middle", vanchor="middle"
+            label: "+", -230, 205, anchor="middle", vanchor="middle"
+            label: "-", -230, 290, anchor="middle", vanchor="middle"
+            label: "+", -225, -395, anchor="middle", vanchor="middle"
+            label: "-", -225, -310, anchor="middle", vanchor="middle"
+            label: "V-I", -175, -50, anchor="middle", vanchor="middle"
+            label: "V-I", -175, 250, anchor="middle", vanchor="middle"
+            label: "V-I", -170, -350, anchor="middle", vanchor="middle"
+            label: "+", 175, -40, anchor="middle", vanchor="middle"
+            label: "-", 175, 40, anchor="middle", vanchor="middle"
+            label: "A", 220, 0, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -400, -500, 800, 900
+            rect: -50, -300, 150, 300
+            rect: -50, 50, 150, 150
+            line: -275, -100, -250, -100
+            line: -275, 0, -250, 0
+            line: -275, 200, -250, 200
+            line: -275, 300, -250, 300
+            line: -270, -400, -245, -400
+            line: -270, -300, -245, -300
+            path: "M", -250, -125, "L", -250, 25, "L", -100, -50, "L", -250, -125
+            path: "M", -250, 175, "L", -250, 325, "L", -100, 250, "L", -250, 175
+            path: "M", -245, -425, "L", -245, -275, "L", -95, -350, "L", -245, -425
+            path: "M", 150, -75, "L", 150, 75, "L", 280, 0, "L", 150, -75
+            label: "MULTIPLIER", 0, -150, anchor="middle", vanchor="middle"
+            label: "0.75", 0, 125, anchor="middle", vanchor="middle"
+            label: "CORE", 50, -150, anchor="middle", vanchor="middle"
+            label: "ATTEN", 50, 125, anchor="middle", vanchor="middle"
+            pin: 1, input, "X_{1}", -500, -400, -400, -400
+            pin: 2, input, "X_{2}", -500, -300, -400, -300
+            pin: 4, "SF", 500, 200, 400, 200
+            pin: 6, input, "Y_{1}", -500, -100, -400, -100
+            pin: 7, input, "Y_{2}", -500, 0, -400, 0
+            pin: 8, power, "-V_{S}", 0, 500, 0, 400
+            pin: 10, input, "Z_{2}", -500, 300, -400, 300
+            pin: 11, input, "Z_{1}", -500, 200, -400, 200
+            pin: 12, output, "V_{O}", 500, 0, 400, 0
+            pin: 14, power, "+V_{S}", 0, -600, 0, -500
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-14_W7.62mm"
+            description: "Wide Bandwidth Precision Analog Multiplier, DIP-14"
+            datasheet: "http://www.ti.com/lit/ds/symlink/mpy634.pdf"
+            value: "MPY634KP"
+            refdesPrefix: "U"
+
+# Wide Bandwidth Precision Analog Multiplier, SOIC-16W
+def MPY634KU():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            path: "M", -50, -200, "L", -75, -200, "L", -75, -350, "L", -100, -350
+            path: "M", -50, -200, "L", -75, -200, "L", -75, -350, "L", -100, -350
+            path: "M", -50, -100, "L", -75, -100, "L", -75, -50, "L", -100, -50
+            path: "M", -50, -100, "L", -75, -100, "L", -75, -50, "L", -100, -50
+            path: "M", -50, 125, "L", -75, 125, "L", -75, 250, "L", -100, 250
+            path: "M", -50, 125, "L", -75, 125, "L", -75, 250, "L", -100, 250
+            path: "M", 150, -50, "L", 125, -50, "L", 125, -150, "L", 100, -150
+            path: "M", 150, -50, "L", 125, -50, "L", 125, -150, "L", 100, -150
+            path: "M", 150, 50, "L", 125, 50, "L", 125, 125, "L", 100, 125
+            path: "M", 150, 50, "L", 125, 50, "L", 125, 125, "L", 100, 125
+            label: "+", -230, -95, anchor="middle", vanchor="middle"
+            label: "-", -230, -10, anchor="middle", vanchor="middle"
+            label: "+", -230, 205, anchor="middle", vanchor="middle"
+            label: "-", -230, 290, anchor="middle", vanchor="middle"
+            label: "+", -225, -395, anchor="middle", vanchor="middle"
+            label: "-", -225, -310, anchor="middle", vanchor="middle"
+            label: "V-I", -175, -50, anchor="middle", vanchor="middle"
+            label: "V-I", -175, 250, anchor="middle", vanchor="middle"
+            label: "V-I", -170, -350, anchor="middle", vanchor="middle"
+            label: "+", 175, -40, anchor="middle", vanchor="middle"
+            label: "-", 175, 40, anchor="middle", vanchor="middle"
+            label: "A", 220, 0, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -400, -500, 800, 900
+            rect: -50, -300, 150, 300
+            rect: -50, 50, 150, 150
+            line: -275, -100, -250, -100
+            line: -275, 0, -250, 0
+            line: -275, 200, -250, 200
+            line: -275, 300, -250, 300
+            line: -270, -400, -245, -400
+            line: -270, -300, -245, -300
+            path: "M", -250, -125, "L", -250, 25, "L", -100, -50, "L", -250, -125
+            path: "M", -250, 175, "L", -250, 325, "L", -100, 250, "L", -250, 175
+            path: "M", -245, -425, "L", -245, -275, "L", -95, -350, "L", -245, -425
+            path: "M", 150, -75, "L", 150, 75, "L", 280, 0, "L", 150, -75
+            label: "MULTIPLIER", 0, -150, anchor="middle", vanchor="middle"
+            label: "0.75", 0, 125, anchor="middle", vanchor="middle"
+            label: "CORE", 50, -150, anchor="middle", vanchor="middle"
+            label: "ATTEN", 50, 125, anchor="middle", vanchor="middle"
+            pin: 1, input, "X_{1}", -500, -400, -400, -400
+            pin: 2, input, "X_{2}", -500, -300, -400, -300
+            pin: 4, "SF", 500, 200, 400, 200
+            pin: 6, input, "Y_{1}", -500, -100, -400, -100
+            pin: 7, input, "Y_{2}", -500, 0, -400, 0
+            pin: 10, power, "-V_{S}", 0, 500, 0, 400
+            pin: 12, input, "Z_{2}", -500, 300, -400, 300
+            pin: 13, input, "Z_{1}", -500, 200, -400, 200
+            pin: 14, output, "V_{O}", 500, 0, 400, 0
+            pin: 16, power, "+V_{S}", 0, -600, 0, -500
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+            description: "Wide Bandwidth Precision Analog Multiplier, SOIC-16W"
+            datasheet: "http://www.ti.com/lit/ds/symlink/mpy634.pdf"
+            value: "MPY634KU"
+            refdesPrefix: "U"
+
+# Zero-Drift Programmable Gain Amplifier With Mux, x1/x2/x4/x8/x16/x32/x64/x128 gains, VSSOP-10
+def PGA112():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 700, 600
+            pin: 1, power, "AV_{DD}", -100, -400, -100, -300
+            pin: 2, input, "CH1", -500, 200, -400, 200
+            pin: 3, input, "CH0/V_{CAL}", -500, 100, -400, 100
+            pin: 4, input, "V_{REF}", -500, -200, -400, -200
+            pin: 5, output, "V_{OUT}", 400, 200, 300, 200
+            pin: 6, power, "GND", 0, 400, 0, 300
+            pin: 7, input, "SCLK", 400, -200, 300, -200
+            pin: 8, io, "DIO", 400, -100, 300, -100
+            pin: 9, input, "~{CS}", 400, 0, 300, 0
+            pin: 10, power, "DV_{DD}", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+            description: "Zero-Drift Programmable Gain Amplifier With Mux, x1/x2/x4/x8/x16/x32/x64/x128 gains, VSSOP-10"
+            datasheet: "http://www.ti.com/lit/ds/sbos424c/sbos424c.pdf"
+            value: "PGA112"
+            refdesPrefix: "U"
+
+# Zero-Drift Programmable Gain Amplifier, 1/8...128 gain, 1V/V or 1,125V/V scaling factor, TSSOP-16
+def PGA281AxPW():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -230, -135, 275, 175
+            path: "M", -670, 0, "L", -630, 0, "L", -630, 300, "L", -50, 300
+            line: -670, 100, -630, 100
+            line: -670, 200, -630, 200
+            line: -670, 300, -630, 300
+            path: "M", -670, 400, "L", -630, 400, "L", -630, 300
+            line: -640, -300, -440, -300
+            line: -575, 200, -445, 200
+            path: "M", -575, 200, "L", -575, -200, "L", -640, -200
+            path: "M", -440, -200, "L", -530, -200, "L", -530, -100, "L", -230, -100
+            path: "M", -440, 100, "L", -530, 100, "L", -530, 0, "L", -230, 0
+            line: -300, -330, -300, -300
+            line: -300, 290, -300, 190
+            line: -300, 310, -300, 340
+            path: "M", -210, -250, "L", -100, -250, "L", -100, -140
+            path: "M", -100, 40, "L", -100, 140, "L", -220, 140
+            line: -50, 300, -50, 40
+            line: 180, -90, 50, -90
+            line: 180, 10, 50, 10
+            line: 300, -270, 300, -120
+            line: 300, 270, 300, 50
+            path: "M", 320, -100, "L", 400, -200, "L", 510, -200
+            line: 400, -50, 440, -50
+            path: "M", 440, -210, "L", 440, -400, "L", 450, -400
+            line: 440, -50, 440, -190
+            path: "M", 510, 100, "L", 380, 100, "L", 320, 30
+            circle: 310, 20, 14.142
+            lineWidth: 10
+            rect: -800, -500, 1500, 1000
+            path: "M", -440, 20, "L", -440, 260, "L", -215, 140, "L", -440, 20
+            path: "M", -435, -370, "L", -435, -130, "L", -210, -250, "L", -435, -370
+            path: "M", 180, -160, "L", 180, 70, "L", 405, -50, "L", 180, -160
+            label: "+", -400, 100, anchor="middle", vanchor="middle"
+            label: "-", -400, 195, anchor="middle", vanchor="middle"
+            label: "+", -395, -295, anchor="middle", vanchor="middle"
+            label: "-", -395, -200, anchor="middle", vanchor="middle"
+            label: "A_{2}", -330, 140, anchor="middle", vanchor="middle"
+            label: "A_{1}", -325, -250, anchor="middle", vanchor="middle"
+            label: "Gain", -90, -50, anchor="middle", vanchor="middle"
+            label: "+", 220, -95, anchor="middle", vanchor="middle"
+            label: "-", 220, 5, anchor="middle", vanchor="middle"
+            label: "A_{3}", 290, -50, anchor="middle", vanchor="middle"
+            pin: 1, power, "DVDD", 0, -600, 0, -500
+            pin: 2, output, "EF", 800, 300, 700, 300
+            pin: 3, input, "G4", -900, 400, -800, 400
+            pin: 4, input, "G3", -900, 300, -800, 300
+            pin: 5, input, "G2", -900, 200, -800, 200
+            pin: 6, input, "G1", -900, 100, -800, 100
+            pin: 7, input, "G0", -900, 0, -800, 0
+            pin: 8, output, "VON", 800, 100, 700, 100
+            pin: 9, output, "VOP", 800, -200, 700, -200
+            pin: 10, input, "VOCM", 800, -400, 700, -400
+            pin: 11, power, "VSOP", 300, -600, 300, -500
+            pin: 12, power, "VSON", 300, 600, 300, 500
+            pin: 13, power, "VSP", -300, -600, -300, -500
+            pin: 14, input, "INP", -900, -300, -800, -300
+            pin: 15, input, "INN", -900, -200, -800, -200
+            pin: 16, power, "VSN", -300, 600, -300, 500
+            label: params.refdes, -750, 550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "Zero-Drift Programmable Gain Amplifier, 1/8...128 gain, 1V/V or 1,125V/V scaling factor, TSSOP-16"
+            datasheet: "https://www.ti.com/lit/ds/symlink/pga281.pdf"
+            value: "PGA281AxPW"
+            refdesPrefix: "U"
+
+# Sample And Hold Unity Gain Follower, SOIC-8
+def LF398_SOIC8():
+    comp = LF398_DIP8()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/lt0398s8.pdf"
+    return comp
+
+# Precision Voltage-to-Frequency Converter, 1 Hz - 100 kHz, 0.95..1.05 kHz/V Gain, PDIP-8
+def LM231N():
+    comp = LM331N()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.ti.com/lit/gpn/lm331"
+    return comp
+
+# Precision Wide Bandwidth True RMS-to-DC Converter, MSOP-8
+def LTC1968():
+    comp = LTC1967()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1968f.pdf"
+    return comp
+
+# Zero-Drift Programmable Gain Amplifier With Mux, x1/x2/x5/x10/x20/x50/x100/x200 gains, VSSOP-10
+def PGA113():
+    comp = PGA112()
+    comp.footprint = "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/sbos424c/sbos424c.pdf"
+    return comp

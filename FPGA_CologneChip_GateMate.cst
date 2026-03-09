@@ -1,0 +1,252 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Cologne Chip GateMate FPGA, BGA-324
+def CCGM1A1():
+    return create component:
+        unit:
+            pins: 5
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -450, -300, 900, 600
+                label: "SERDES", 0, 0, anchor="middle", vanchor="middle"
+                pin: 1, input, "SER_RX_P", -600, -200, -450, -200
+                pin: 2, input, "SER_RX_N", -600, -100, -450, -100
+                pin: 3, output, "SER_TX_P", 600, -200, 450, -200
+                pin: 4, output, "SER_TX_N", 600, -100, 450, -100
+                pin: 5, "SER_RTERM", 600, 200, 450, 200
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        unit:
+            pins: 19
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -950, -850, 1900, 1700
+                label: "CONFIGURATION", -450, -250, anchor="middle", vanchor="middle"
+                pin: 1, io, "CFG_MD0/IO_WA_A0", -1100, -700, -950, -700
+                pin: 2, io, "CFG_MD1/IO_WA_B0", -1100, -600, -950, -600
+                pin: 3, io, "CFG_MD2/IO_WA_A1", -1100, -500, -950, -500
+                pin: 4, io, "CFG_MD3/IO_WA_B1", -1100, -400, -950, -400
+                pin: 5, io, "JTAG_TCK/IO_WA_A5", -1100, -100, -950, -100
+                pin: 6, io, "JTAG_TMS/IO_WA_B4", -1100, 0, -950, 0
+                pin: 7, io, "JTAG_TDI/IO_WA_A4", -1100, 100, -950, 100
+                pin: 8, io, "JTAG_TDO/IO_WA_B3", -1100, 200, -950, 200
+                pin: 9, io, "POR_EN/IO_WA_A3", -1100, 500, -950, 500
+                pin: 10, power, "VDD_WA", 0, -1000, 0, -850
+                pin: 11, io, "IO_WA_A2/~{CFG_FAILED}", 1100, -700, 950, -700
+                pin: 12, io, "IO_WA_B2/CFG_DONE", 1100, -600, 950, -600
+                pin: 13, io, "IO_WA_B7/SPI_D0", 1100, -300, 950, -300
+                pin: 14, io, "IO_WA_A7/SPI_D1", 1100, -200, 950, -200
+                pin: 15, io, "IO_WA_B6/SPI_D2", 1100, -100, 950, -100
+                pin: 16, io, "IO_WA_A6/SPI_D3", 1100, 0, 950, 0
+                pin: 17, io, "IO_WA_A8/~{SPI_CS}", 1100, 300, 950, 300
+                pin: 18, io, "IO_WA_B8/SPI_CLK", 1100, 400, 950, 400
+                pin: 19, io, "IO_WA_B5/SPI_FWD", 1100, 600, 950, 600
+                label: params.refdes, 0, -1050, anchor="middle", vanchor="middle"
+        unit:
+            pins: 38
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -550, -1050, 1100, 2100
+                label: "IO North", 0, -100, anchor="middle", vanchor="middle"
+                pin: 1, io, "IO_NA_A0", -700, -900, -550, -900
+                pin: 2, io, "IO_NA_B0", -700, -800, -550, -800
+                pin: 3, io, "IO_NA_A1", -700, -700, -550, -700
+                pin: 4, io, "IO_NA_B1", -700, -600, -550, -600
+                pin: 5, io, "IO_NA_A2", -700, -500, -550, -500
+                pin: 6, io, "IO_NA_B2", -700, -400, -550, -400
+                pin: 7, io, "IO_NA_A3", -700, -300, -550, -300
+                pin: 8, io, "IO_NA_B3", -700, -200, -550, -200
+                pin: 9, io, "IO_NA_A4", -700, 0, -550, 0
+                pin: 10, io, "IO_NA_B4", -700, 100, -550, 100
+                pin: 11, io, "IO_NA_A5", -700, 200, -550, 200
+                pin: 12, io, "IO_NA_B5", -700, 300, -550, 300
+                pin: 13, io, "IO_NA_A6", -700, 400, -550, 400
+                pin: 14, io, "IO_NA_B6", -700, 500, -550, 500
+                pin: 15, io, "IO_NA_A7", -700, 600, -550, 600
+                pin: 16, io, "IO_NA_B7", -700, 700, -550, 700
+                pin: 17, io, "IO_NA_A8", -700, 800, -550, 800
+                pin: 18, io, "IO_NA_B8", -700, 900, -550, 900
+                pin: 19, power, "VDD_NA", -100, -1200, -100, -1050
+                pin: 20, power, "VDD_NB", 100, -1200, 100, -1050
+                pin: 21, io, "IO_NB_A0", 700, -900, 550, -900
+                pin: 22, io, "IO_NB_B0", 700, -800, 550, -800
+                pin: 23, io, "IO_NB_A1", 700, -700, 550, -700
+                pin: 24, io, "IO_NB_B1", 700, -600, 550, -600
+                pin: 25, io, "IO_NB_A2", 700, -500, 550, -500
+                pin: 26, io, "IO_NB_B2", 700, -400, 550, -400
+                pin: 27, io, "IO_NB_A3", 700, -300, 550, -300
+                pin: 28, io, "IO_NB_B3", 700, -200, 550, -200
+                pin: 29, io, "IO_NB_A4", 700, 0, 550, 0
+                pin: 30, io, "IO_NB_B4", 700, 100, 550, 100
+                pin: 31, io, "IO_NB_A5", 700, 200, 550, 200
+                pin: 32, io, "IO_NB_B5", 700, 300, 550, 300
+                pin: 33, io, "IO_NB_A6", 700, 400, 550, 400
+                pin: 34, io, "IO_NB_B6", 700, 500, 550, 500
+                pin: 35, io, "IO_NB_A7", 700, 600, 550, 600
+                pin: 36, io, "IO_NB_B7", 700, 700, 550, 700
+                pin: 37, io, "IO_NB_A8", 700, 800, 550, 800
+                pin: 38, io, "IO_NB_B8", 700, 900, 550, 900
+                label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
+        unit:
+            pins: 38
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -550, -1050, 1100, 2100
+                label: "IO East", 0, -100, anchor="middle", vanchor="middle"
+                pin: 1, io, "IO_EA_A0", -700, -900, -550, -900
+                pin: 2, io, "IO_EA_B0", -700, -800, -550, -800
+                pin: 3, io, "IO_EA_A1", -700, -700, -550, -700
+                pin: 4, io, "IO_EA_B1", -700, -600, -550, -600
+                pin: 5, io, "IO_EA_A2", -700, -500, -550, -500
+                pin: 6, io, "IO_EA_B2", -700, -400, -550, -400
+                pin: 7, io, "IO_EA_A3", -700, -300, -550, -300
+                pin: 8, io, "IO_EA_B3", -700, -200, -550, -200
+                pin: 9, io, "IO_EA_A4", -700, 0, -550, 0
+                pin: 10, io, "IO_EA_B4", -700, 100, -550, 100
+                pin: 11, io, "IO_EA_A5", -700, 200, -550, 200
+                pin: 12, io, "IO_EA_B5", -700, 300, -550, 300
+                pin: 13, io, "IO_EA_A6", -700, 400, -550, 400
+                pin: 14, io, "IO_EA_B6", -700, 500, -550, 500
+                pin: 15, io, "IO_EA_A7", -700, 600, -550, 600
+                pin: 16, io, "IO_EA_B7", -700, 700, -550, 700
+                pin: 17, io, "IO_EA_A8", -700, 800, -550, 800
+                pin: 18, io, "IO_EA_B8", -700, 900, -550, 900
+                pin: 19, power, "VDD_EA", -100, -1200, -100, -1050
+                pin: 20, power, "VDD_EB", 100, -1200, 100, -1050
+                pin: 21, io, "IO_EB_A0", 700, -900, 550, -900
+                pin: 22, io, "IO_EB_B0", 700, -800, 550, -800
+                pin: 23, io, "IO_EB_A1", 700, -700, 550, -700
+                pin: 24, io, "IO_EB_B1", 700, -600, 550, -600
+                pin: 25, io, "IO_EB_A2", 700, -500, 550, -500
+                pin: 26, io, "IO_EB_B2", 700, -400, 550, -400
+                pin: 27, io, "IO_EB_A3", 700, -300, 550, -300
+                pin: 28, io, "IO_EB_B3", 700, -200, 550, -200
+                pin: 29, io, "IO_EB_A4", 700, 0, 550, 0
+                pin: 30, io, "IO_EB_B4", 700, 100, 550, 100
+                pin: 31, io, "IO_EB_A5", 700, 200, 550, 200
+                pin: 32, io, "IO_EB_B5", 700, 300, 550, 300
+                pin: 33, io, "IO_EB_A6", 700, 400, 550, 400
+                pin: 34, io, "IO_EB_B6", 700, 500, 550, 500
+                pin: 35, io, "IO_EB_A7", 700, 600, 550, 600
+                pin: 36, io, "IO_EB_B7", 700, 700, 550, 700
+                pin: 37, io, "IO_EB_A8", 700, 800, 550, 800
+                pin: 38, io, "IO_EB_B8", 700, 900, 550, 900
+                label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
+        unit:
+            pins: 38
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -550, -1050, 1100, 2100
+                label: "IO South", 0, -100, anchor="middle", vanchor="middle"
+                pin: 1, io, "IO_SA_A0", -700, -900, -550, -900
+                pin: 2, io, "IO_SA_B0", -700, -800, -550, -800
+                pin: 3, io, "IO_SA_A1", -700, -700, -550, -700
+                pin: 4, io, "IO_SA_B1", -700, -600, -550, -600
+                pin: 5, io, "IO_SA_A2", -700, -500, -550, -500
+                pin: 6, io, "IO_SA_B2", -700, -400, -550, -400
+                pin: 7, io, "IO_SA_A3", -700, -300, -550, -300
+                pin: 8, io, "IO_SA_B3", -700, -200, -550, -200
+                pin: 9, io, "IO_SA_A4", -700, 0, -550, 0
+                pin: 10, io, "IO_SA_B4", -700, 100, -550, 100
+                pin: 11, io, "IO_SA_A5", -700, 200, -550, 200
+                pin: 12, io, "IO_SA_B5", -700, 300, -550, 300
+                pin: 13, io, "IO_SA_A6", -700, 400, -550, 400
+                pin: 14, io, "IO_SA_B6", -700, 500, -550, 500
+                pin: 15, io, "IO_SA_A7", -700, 600, -550, 600
+                pin: 16, io, "IO_SA_B7", -700, 700, -550, 700
+                pin: 17, io, "IO_SA_A8", -700, 800, -550, 800
+                pin: 18, io, "IO_SA_B8", -700, 900, -550, 900
+                pin: 19, power, "VDD_SA", -100, -1200, -100, -1050
+                pin: 20, power, "VDD_SB", 100, -1200, 100, -1050
+                pin: 21, io, "IO_SB_A0", 700, -900, 550, -900
+                pin: 22, io, "IO_SB_B0", 700, -800, 550, -800
+                pin: 23, io, "IO_SB_A1", 700, -700, 550, -700
+                pin: 24, io, "IO_SB_B1", 700, -600, 550, -600
+                pin: 25, io, "IO_SB_A2", 700, -500, 550, -500
+                pin: 26, io, "IO_SB_B2", 700, -400, 550, -400
+                pin: 27, io, "IO_SB_A3", 700, -300, 550, -300
+                pin: 28, io, "IO_SB_B3", 700, -200, 550, -200
+                pin: 29, io, "IO_SB_A4", 700, 0, 550, 0
+                pin: 30, io, "IO_SB_B4", 700, 100, 550, 100
+                pin: 31, io, "CLK3/IO_SB_A5", 700, 200, 550, 200
+                pin: 32, io, "IO_SB_B5", 700, 300, 550, 300
+                pin: 33, io, "CLK2/IO_SB_A6", 700, 400, 550, 400
+                pin: 34, io, "IO_SB_B6", 700, 500, 550, 500
+                pin: 35, io, "CLK1/IO_SB_A7", 700, 600, 550, 600
+                pin: 36, io, "IO_SB_B7", 700, 700, 550, 700
+                pin: 37, io, "CLK0/IO_SB_A8", 700, 800, 550, 800
+                pin: 38, io, "IO_SB_B8", 700, 900, 550, 900
+                label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
+        unit:
+            pins: 38
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -550, -1050, 1100, 2100
+                label: "IO West", 0, -100, anchor="middle", vanchor="middle"
+                pin: 1, io, "IO_WB_A0", -700, -900, -550, -900
+                pin: 2, io, "IO_WB_B0", -700, -800, -550, -800
+                pin: 3, io, "IO_WB_A1", -700, -700, -550, -700
+                pin: 4, io, "IO_WB_B1", -700, -600, -550, -600
+                pin: 5, io, "IO_WB_A2", -700, -500, -550, -500
+                pin: 6, io, "IO_WB_B2", -700, -400, -550, -400
+                pin: 7, io, "IO_WB_A3", -700, -300, -550, -300
+                pin: 8, io, "IO_WB_B3", -700, -200, -550, -200
+                pin: 9, io, "IO_WB_A4", -700, 0, -550, 0
+                pin: 10, io, "IO_WB_B4", -700, 100, -550, 100
+                pin: 11, io, "IO_WB_A5", -700, 200, -550, 200
+                pin: 12, io, "IO_WB_B5", -700, 300, -550, 300
+                pin: 13, io, "IO_WB_A6", -700, 400, -550, 400
+                pin: 14, io, "IO_WB_B6", -700, 500, -550, 500
+                pin: 15, io, "IO_WB_A7", -700, 600, -550, 600
+                pin: 16, io, "IO_WB_B7", -700, 700, -550, 700
+                pin: 17, io, "IO_WB_A8", -700, 800, -550, 800
+                pin: 18, io, "IO_WB_B8", -700, 900, -550, 900
+                pin: 19, power, "VDD_WB", -100, -1200, -100, -1050
+                pin: 20, power, "VDD_WC", 100, -1200, 100, -1050
+                pin: 21, io, "IO_WC_A0", 700, -900, 550, -900
+                pin: 22, io, "IO_WC_B0", 700, -800, 550, -800
+                pin: 23, io, "IO_WC_A1", 700, -700, 550, -700
+                pin: 24, io, "IO_WC_B1", 700, -600, 550, -600
+                pin: 25, io, "IO_WC_A2", 700, -500, 550, -500
+                pin: 26, io, "IO_WC_B2", 700, -400, 550, -400
+                pin: 27, io, "IO_WC_A3", 700, -300, 550, -300
+                pin: 28, io, "IO_WC_B3", 700, -200, 550, -200
+                pin: 29, io, "IO_WC_A4", 700, 0, 550, 0
+                pin: 30, io, "IO_WC_B4", 700, 100, 550, 100
+                pin: 31, io, "IO_WC_A5", 700, 200, 550, 200
+                pin: 32, io, "IO_WC_B5", 700, 300, 550, 300
+                pin: 33, io, "IO_WC_A6", 700, 400, 550, 400
+                pin: 34, io, "IO_WC_B6", 700, 500, 550, 500
+                pin: 35, io, "IO_WC_A7", 700, 600, 550, 600
+                pin: 36, io, "IO_WC_B7", 700, 700, 550, 700
+                pin: 37, io, "IO_WC_A8", 700, 800, 550, 800
+                pin: 38, io, "IO_WC_B8", 700, 900, 550, 900
+                label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
+        unit:
+            pins: 5
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -450, -350, 900, 700
+                pin: 1, input, "SER_CLK", -600, -100, -450, -100
+                pin: 2, input, "SER_CLK_N", -600, 100, -450, 100
+                pin: 3, power, "VDD_CLK", 0, -500, 0, -350
+                pin: 4, input, "~{RESET}", 600, -100, 450, -100
+                pin: 5, "POR_ADJ", 600, 100, 450, 100
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
+        unit:
+            pins: 5
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -400, -450, 800, 900
+                label: "Power", 100, 150, anchor="middle", vanchor="middle"
+                pin: 1, power, "VDD_SER", -300, -600, -300, -450
+                pin: 2, power, "VDD_SER_PLL", -100, -600, -100, -450
+                pin: 3, power, "GND", 0, 600, 0, 450
+                pin: 4, power, "VDD_PLL", 100, -600, 100, -450
+                pin: 5, power, "VDD", 300, -600, 300, -450
+                label: params.refdes, 0, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:BGA-324_15x15mm_Layout18x18_P0.8mm"
+            description: "Cologne Chip GateMate FPGA, BGA-324"
+            datasheet: "https://colognechip.com/docs/ds1001-gatemate1-datasheet-2022-05.pdf"
+            value: "CCGM1A1"
+            refdesPrefix: "U"

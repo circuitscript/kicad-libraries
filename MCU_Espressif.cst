@@ -1,0 +1,399 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# RF Module, ESP32 SoC, RISC-V, WiFi 802.11b/n/g, Bluetooth LE 5, QFN32
+def ESP32NegativeC3():
+    return create component:
+        pins: 31
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -900, 1600, 1800
+            pin: 1, io, "LNA_IN", 900, -800, 800, -800
+            pin: 2, power, "VDD3P3", -400, -1000, -400, -900
+            pin: 4, io, "XTAL_32K_P", -900, 300, -800, 300
+            pin: 5, io, "XTAL_32K_N", -900, 400, -800, 400
+            pin: 6, io, "GPIO2", -900, -800, -800, -800
+            pin: 7, io, "CHIP_EN", 900, -600, 800, -600
+            pin: 8, io, "GPIO3", -900, -700, -800, -700
+            pin: 9, io, "MTMS", 900, -400, 800, -400
+            pin: 10, io, "MTDI", 900, -300, 800, -300
+            pin: 11, power, "VDD3P3_RTC", -200, -1000, -200, -900
+            pin: 12, io, "MTCK", 900, -200, 800, -200
+            pin: 13, io, "MTDO", 900, -100, 800, -100
+            pin: 14, io, "GPIO8", -900, -600, -800, -600
+            pin: 15, io, "GPIO9", -900, -500, -800, -500
+            pin: 16, io, "GPIO10", -900, -400, -800, -400
+            pin: 17, power, "VDD3P3_CPU", 0, -1000, 0, -900
+            pin: 18, power, "VDD_SPI", 200, -1000, 200, -900
+            pin: 19, io, "SPIHD", 900, 100, 800, 100
+            pin: 20, io, "SPIWP", 900, 200, 800, 200
+            pin: 21, io, "SPICS0", 900, 300, 800, 300
+            pin: 22, io, "SPICLK", 900, 400, 800, 400
+            pin: 23, io, "SPID", 900, 500, 800, 500
+            pin: 24, io, "SPIQ", 900, 600, 800, 600
+            pin: 25, io, "GPIO18", -900, -300, -800, -300
+            pin: 26, io, "GPIO19", -900, -200, -800, -200
+            pin: 27, io, "U0RXD", -900, 100, -800, 100
+            pin: 28, io, "U0TXD", -900, 0, -800, 0
+            pin: 29, io, "XTAL_N", -900, 500, -800, 500
+            pin: 30, io, "XTAL_P", -900, 600, -800, 600
+            pin: 31, power, "VDDA", 400, -1000, 400, -900
+            pin: 33, power, "GND", 0, 1000, 0, 900
+            label: params.refdes, -680, -940, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm"
+            description: "RF Module, ESP32 SoC, RISC-V, WiFi 802.11b/n/g, Bluetooth LE 5, QFN32"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf"
+            value: "ESP32-C3"
+            refdesPrefix: "U"
+
+# RF Module, ESP32 SoC, 4MB In-Package flash, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.0-3.6V, external antenna, QFN-48
+def ESP32NegativePICONegativeD4():
+    return create component:
+        pins: 42
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1500, 1400, 3000
+            pin: 1, power, "VDDA", -200, -1600, -200, -1500
+            pin: 2, io, "LNA_IN", 800, -1400, 700, -1400
+            pin: 3, power, "VDDA3P3", -100, -1600, -100, -1500
+            pin: 5, input, "SENSOR_VP", -800, -1200, -700, -1200
+            pin: 6, input, "SENSOR_CAPP", -800, -1100, -700, -1100
+            pin: 7, input, "SENSOR_CAPN", -800, -1000, -700, -1000
+            pin: 8, input, "SENSOR_VN", -800, -900, -700, -900
+            pin: 9, input, "EN", -800, -1400, -700, -1400
+            pin: 10, input, "IO34", 800, 1000, 700, 1000
+            pin: 11, input, "IO35", 800, 1100, 700, 1100
+            pin: 12, io, "IO32", 800, 800, 700, 800
+            pin: 13, io, "IO33", 800, 900, 700, 900
+            pin: 14, io, "IO25", 800, 500, 700, 500
+            pin: 15, io, "IO26", 800, 600, 700, 600
+            pin: 16, io, "IO27", 800, 700, 700, 700
+            pin: 17, io, "IO14", 800, -200, 700, -200
+            pin: 18, io, "IO12", 800, -400, 700, -400
+            pin: 19, power, "VDD3P3_RTC", 0, -1600, 0, -1500
+            pin: 20, io, "IO13", 800, -300, 700, -300
+            pin: 21, io, "IO15", 800, -100, 700, -100
+            pin: 22, io, "IO2", 800, -1000, 700, -1000
+            pin: 23, io, "IO0", 800, -1200, 700, -1200
+            pin: 24, io, "IO4", 800, -800, 700, -800
+            pin: 25, io, "IO16", -800, 0, -700, 0
+            pin: 26, power, "VDD_SDIO", 800, 1300, 700, 1300
+            pin: 27, io, "IO17", -800, 100, -700, 100
+            pin: 28, io, "SD2/IO9", 800, -600, 700, -600
+            pin: 29, io, "SD3/IO10", 800, -500, 700, -500
+            pin: 30, io, "CMD", -800, 500, -700, 500
+            pin: 31, io, "CLK", -800, 400, -700, 400
+            pin: 32, io, "SD0", -800, 200, -700, 200
+            pin: 33, io, "SD1", -800, 300, -700, 300
+            pin: 34, io, "IO5", 800, -700, 700, -700
+            pin: 35, io, "IO18", 800, 0, 700, 0
+            pin: 36, io, "IO23", 800, 400, 700, 400
+            pin: 37, power, "VDD3P3_CPU", 100, -1600, 100, -1500
+            pin: 38, io, "IO19", 800, 100, 700, 100
+            pin: 39, io, "IO22", 800, 300, 700, 300
+            pin: 40, io, "U0RXD/IO3", 800, -900, 700, -900
+            pin: 41, io, "U0TXD/IO1", 800, -1100, 700, -1100
+            pin: 42, io, "IO21", 800, 200, 700, 200
+            pin: 49, power, "GND", 0, 1600, 0, 1500
+            label: params.refdes, -700, -1550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm"
+            description: "RF Module, ESP32 SoC, 4MB In-Package flash, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.0-3.6V, external antenna, QFN-48"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-pico_series_datasheet_en.pdf"
+            value: "ESP32-PICO-D4"
+            refdesPrefix: "U"
+
+# RF Module, ESP32 SoC, 4MB In-Package flash, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.0-3.6V, external antenna, QFN-48
+def ESP32NegativePICONegativeV3():
+    return create component:
+        pins: 39
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1500, 1400, 3000
+            pin: 1, power, "VDDA", -200, -1600, -200, -1500
+            pin: 2, io, "LNA_IN", 800, -1400, 700, -1400
+            pin: 3, power, "VDDA3P3", -100, -1600, -100, -1500
+            pin: 5, input, "SENSOR_VP", -800, -1200, -700, -1200
+            pin: 6, input, "SENSOR_CAPP", -800, -1100, -700, -1100
+            pin: 7, input, "SENSOR_CAPN", -800, -1000, -700, -1000
+            pin: 8, input, "SENSOR_VN", -800, -900, -700, -900
+            pin: 9, input, "EN", -800, -1400, -700, -1400
+            pin: 10, input, "IO34", 800, 1000, 700, 1000
+            pin: 11, input, "IO35", 800, 1100, 700, 1100
+            pin: 12, io, "IO32", 800, 800, 700, 800
+            pin: 13, io, "IO33", 800, 900, 700, 900
+            pin: 14, io, "IO25", 800, 500, 700, 500
+            pin: 15, io, "IO26", 800, 600, 700, 600
+            pin: 16, io, "IO27", 800, 700, 700, 700
+            pin: 17, io, "IO14", 800, -200, 700, -200
+            pin: 18, io, "IO12", 800, -400, 700, -400
+            pin: 19, power, "VDD3P3_RTC", 0, -1600, 0, -1500
+            pin: 20, io, "IO13", 800, -300, 700, -300
+            pin: 21, io, "IO15", 800, -100, 700, -100
+            pin: 22, io, "IO2", 800, -1000, 700, -1000
+            pin: 23, io, "IO0", 800, -1200, 700, -1200
+            pin: 24, io, "IO4", 800, -800, 700, -800
+            pin: 26, power, "VDD_SDIO", 800, 1300, 700, 1300
+            pin: 27, io, "IO20", 800, 1200, 700, 1200
+            pin: 28, io, "SD2/IO9", 800, -600, 700, -600
+            pin: 29, io, "SD3/IO10", 800, -500, 700, -500
+            pin: 30, io, "CMD", -800, 500, -700, 500
+            pin: 31, io, "CLK", -800, 400, -700, 400
+            pin: 32, io, "SD0/IO7", 800, 0, 700, 0
+            pin: 33, io, "IO8", 800, 400, 700, 400
+            pin: 34, io, "IO5", 800, -700, 700, -700
+            pin: 37, power, "VDD3P3_CPU", 100, -1600, 100, -1500
+            pin: 38, io, "IO19", 800, 100, 700, 100
+            pin: 39, io, "IO22", 800, 300, 700, 300
+            pin: 40, io, "U0RXD/IO3", 800, -900, 700, -900
+            pin: 41, io, "U0TXD/IO1", 800, -1100, 700, -1100
+            pin: 42, io, "IO21", 800, 200, 700, 200
+            pin: 49, power, "GND", 0, 1600, 0, 1500
+            label: params.refdes, -700, -1550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm"
+            description: "RF Module, ESP32 SoC, 4MB In-Package flash, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.0-3.6V, external antenna, QFN-48"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-pico_series_datasheet_en.pdf"
+            value: "ESP32-PICO-V3"
+            refdesPrefix: "U"
+
+# RF Module, ESP32 SoC, 8MB In-Package flash, 2MB In-Package PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.0-3.6V, external antenna, QFN-48
+def ESP32NegativePICONegativeV3Negative02():
+    return create component:
+        pins: 39
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1500, 1400, 3000
+            pin: 1, power, "VDDA", -200, -1600, -200, -1500
+            pin: 2, io, "LNA_IN", 800, -1400, 700, -1400
+            pin: 3, power, "VDDA3P3", -100, -1600, -100, -1500
+            pin: 5, input, "SENSOR_VP", -800, -1200, -700, -1200
+            pin: 6, input, "SENSOR_CAPP", -800, -1100, -700, -1100
+            pin: 7, input, "SENSOR_CAPN", -800, -1000, -700, -1000
+            pin: 8, input, "SENSOR_VN", -800, -900, -700, -900
+            pin: 9, input, "EN", -800, -1400, -700, -1400
+            pin: 10, input, "IO34", 800, 1000, 700, 1000
+            pin: 11, input, "IO35", 800, 1100, 700, 1100
+            pin: 12, io, "IO32", 800, 800, 700, 800
+            pin: 13, io, "IO33", 800, 900, 700, 900
+            pin: 14, io, "IO25", 800, 500, 700, 500
+            pin: 15, io, "IO26", 800, 600, 700, 600
+            pin: 16, io, "IO27", 800, 700, 700, 700
+            pin: 17, io, "IO14", 800, -200, 700, -200
+            pin: 18, io, "IO12", 800, -400, 700, -400
+            pin: 19, power, "VDD3P3_RTC", 0, -1600, 0, -1500
+            pin: 20, io, "IO13", 800, -300, 700, -300
+            pin: 21, io, "IO15", 800, -100, 700, -100
+            pin: 22, io, "IO2", 800, -1000, 700, -1000
+            pin: 23, io, "IO0", 800, -1200, 700, -1200
+            pin: 24, io, "IO4", 800, -800, 700, -800
+            pin: 26, power, "VDD_SDIO", 800, 1300, 700, 1300
+            pin: 27, io, "IO20", 800, 1200, 700, 1200
+            pin: 28, io, "IO9/PSRAM-~{CS}", -800, 300, -700, 300
+            pin: 29, io, "IO10/PSRAM-CLK", -800, 200, -700, 200
+            pin: 30, io, "CMD", -800, 500, -700, 500
+            pin: 31, io, "CLK", -800, 400, -700, 400
+            pin: 32, io, "SD0/IO7", 800, 0, 700, 0
+            pin: 33, io, "IO8", 800, 400, 700, 400
+            pin: 34, io, "IO5", 800, -700, 700, -700
+            pin: 37, power, "VDD3P3_CPU", 100, -1600, 100, -1500
+            pin: 38, io, "IO19", 800, 100, 700, 100
+            pin: 39, io, "IO22", 800, 300, 700, 300
+            pin: 40, io, "U0RXD/IO3", 800, -900, 700, -900
+            pin: 41, io, "U0TXD/IO1", 800, -1100, 700, -1100
+            pin: 42, io, "IO21", 800, 200, 700, 200
+            pin: 49, power, "GND", 0, 1600, 0, 1500
+            label: params.refdes, -700, -1550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm"
+            description: "RF Module, ESP32 SoC, 8MB In-Package flash, 2MB In-Package PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.0-3.6V, external antenna, QFN-48"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-pico_series_datasheet_en.pdf"
+            value: "ESP32-PICO-V3-02"
+            refdesPrefix: "U"
+
+# Microcontroller, Wi-Fi 802.11b/g/n, Bluetooth, 32bit
+def ESP32NegativeS2():
+    return create component:
+        pins: 54
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1400, 1600, 2800
+            pin: 1, power, "VDDA", -300, -1500, -300, -1400
+            pin: 2, io, "LNA_IN", 900, 1100, 800, 1100
+            pin: 3, power, "VDD3P3", -200, -1500, -200, -1400
+            pin: 5, io, "GPIO0", -900, -1200, -800, -1200
+            pin: 6, io, "GPIO1", -900, -1100, -800, -1100
+            pin: 7, io, "GPIO2", -900, -1000, -800, -1000
+            pin: 8, io, "GPIO3", -900, -900, -800, -900
+            pin: 9, io, "GPIO4", -900, -800, -800, -800
+            pin: 10, io, "GPIO5", -900, -700, -800, -700
+            pin: 11, io, "GPIO6", -900, -600, -800, -600
+            pin: 12, io, "GPIO7", -900, -500, -800, -500
+            pin: 13, io, "GPIO8", -900, -400, -800, -400
+            pin: 14, io, "GPIO9", -900, -300, -800, -300
+            pin: 15, io, "GPIO10", -900, -200, -800, -200
+            pin: 16, io, "GPIO11", -900, -100, -800, -100
+            pin: 17, io, "GPIO12", -900, 0, -800, 0
+            pin: 18, io, "GPIO13", -900, 100, -800, 100
+            pin: 19, io, "GPIO14", -900, 200, -800, 200
+            pin: 20, power, "VDD3P3_RTC", -100, -1500, -100, -1400
+            pin: 21, "XTAL_32K_P", -900, 1100, -800, 1100
+            pin: 22, "XTAL_32K_N", -900, 1200, -800, 1200
+            pin: 23, io, "DAC_1", -900, 300, -800, 300
+            pin: 24, io, "DAC_2", -900, 400, -800, 400
+            pin: 25, io, "GPIO19/USB_D-", -900, 500, -800, 500
+            pin: 26, io, "GPIO20/USB_D+", -900, 600, -800, 600
+            pin: 27, power, "VDD3P3_RTC_IO", 0, -1500, 0, -1400
+            pin: 28, io, "GPIO21", -900, 700, -800, 700
+            pin: 29, io, "SPICS1", 900, -1100, 800, -1100
+            pin: 30, power, "VDD_SPI", 100, -1500, 100, -1400
+            pin: 31, io, "SPIHD", 900, -1000, 800, -1000
+            pin: 32, io, "SPIWP", 900, -900, 800, -900
+            pin: 33, io, "SPICS0", 900, -800, 800, -800
+            pin: 34, io, "SPICLK", 900, -700, 800, -700
+            pin: 35, io, "SPIQ", 900, -600, 800, -600
+            pin: 36, io, "SPID", 900, -500, 800, -500
+            pin: 37, io, "GPIO33", 900, -400, 800, -400
+            pin: 38, io, "GPIO34", 900, -300, 800, -300
+            pin: 39, io, "GPIO35", 900, -200, 800, -200
+            pin: 40, io, "GPIO36", 900, -100, 800, -100
+            pin: 41, io, "GPIO37", 900, 100, 800, 100
+            pin: 42, io, "GPIO38", 900, 0, 800, 0
+            pin: 43, io, "MTCK", 900, 200, 800, 200
+            pin: 44, io, "MTD0", 900, 300, 800, 300
+            pin: 45, power, "VDD3P3_CPU", 200, -1500, 200, -1400
+            pin: 46, io, "MDTI", 900, 400, 800, 400
+            pin: 47, io, "MTMS", 900, 500, 800, 500
+            pin: 48, io, "U0TXD", 900, 600, 800, 600
+            pin: 49, io, "U0RXD", 900, 700, 800, 700
+            pin: 50, io, "GPIO45", 900, 800, 800, 800
+            pin: 52, output, "XTAL_N", -900, 1000, -800, 1000
+            pin: 53, input, "XTAL_P", -900, 900, -800, 900
+            pin: 55, input, "GPIO46", 900, 900, 800, 900
+            pin: 56, input, "CHIP_PU", 900, 1000, 800, 1000
+            pin: 57, power, "GND", 0, 1500, 0, 1400
+            label: params.refdes, 500, 1500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP4x4mm"
+            description: "Microcontroller, Wi-Fi 802.11b/g/n, Bluetooth, 32bit"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf"
+            value: "ESP32-S2"
+            refdesPrefix: "U"
+
+# Microcontroller, Wi-Fi 802.11b/g/n, Bluetooth, 32bit
+def ESP32NegativeS3():
+    return create component:
+        pins: 55
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1400, 1600, 2800
+            pin: 1, io, "LNA_IN", 900, 1200, 800, 1200
+            pin: 2, power, "VDD3P3", -100, -1500, -100, -1400
+            pin: 4, input, "CHIP_PU", 900, 1100, 800, 1100
+            pin: 5, io, "GPIO0", -900, -1200, -800, -1200
+            pin: 6, io, "GPIO1", -900, -1100, -800, -1100
+            pin: 7, io, "GPIO2", -900, -1000, -800, -1000
+            pin: 8, io, "GPIO3", -900, -900, -800, -900
+            pin: 9, io, "GPIO4", -900, -800, -800, -800
+            pin: 10, io, "GPIO5", -900, -700, -800, -700
+            pin: 11, io, "GPIO6", -900, -600, -800, -600
+            pin: 12, io, "GPIO7", -900, -500, -800, -500
+            pin: 13, io, "GPIO8", -900, -400, -800, -400
+            pin: 14, io, "GPIO9", -900, -300, -800, -300
+            pin: 15, io, "GPIO10", -900, -200, -800, -200
+            pin: 16, io, "GPIO11", -900, -100, -800, -100
+            pin: 17, io, "GPIO12", -900, 0, -800, 0
+            pin: 18, io, "GPIO13", -900, 100, -800, 100
+            pin: 19, io, "GPIO14", -900, 200, -800, 200
+            pin: 20, power, "VDD3P3_RTC", 0, -1500, 0, -1400
+            pin: 21, "XTAL_32K_P", -900, 900, -800, 900
+            pin: 22, "XTAL_32K_N", -900, 1000, -800, 1000
+            pin: 23, io, "GPIO17", -900, 300, -800, 300
+            pin: 24, io, "GPIO18", -900, 400, -800, 400
+            pin: 25, io, "GPIO19/USB_D-", -900, 500, -800, 500
+            pin: 26, io, "GPIO20/USB_D+", -900, 600, -800, 600
+            pin: 27, io, "GPIO21", -900, 700, -800, 700
+            pin: 28, io, "SPICS1", 900, -1200, 800, -1200
+            pin: 29, power, "VDD_SPI", 100, -1500, 100, -1400
+            pin: 30, io, "SPIHD", 900, -1100, 800, -1100
+            pin: 31, io, "SPIWP", 900, -1000, 800, -1000
+            pin: 32, io, "SPICS0", 900, -900, 800, -900
+            pin: 33, io, "SPICLK", 900, -800, 800, -800
+            pin: 34, io, "SPIQ", 900, -700, 800, -700
+            pin: 35, io, "SPID", 900, -600, 800, -600
+            pin: 36, io, "SPICLK_N", 900, -500, 800, -500
+            pin: 37, io, "SPICLK_P", 900, -400, 800, -400
+            pin: 38, io, "GPIO33", 900, -300, 800, -300
+            pin: 39, io, "GPIO34", 900, -200, 800, -200
+            pin: 40, io, "GPIO35", 900, -100, 800, -100
+            pin: 41, io, "GPIO36", 900, 0, 800, 0
+            pin: 42, io, "GPIO37", 900, 100, 800, 100
+            pin: 43, io, "GPIO38", 900, 200, 800, 200
+            pin: 44, io, "MTCK", 900, 300, 800, 300
+            pin: 45, io, "MTDO", 900, 400, 800, 400
+            pin: 46, power, "VDD3P3_CPU", 200, -1500, 200, -1400
+            pin: 47, io, "MTDI", 900, 500, 800, 500
+            pin: 48, io, "MTMS", 900, 600, 800, 600
+            pin: 49, io, "U0TXD", 900, 700, 800, 700
+            pin: 50, io, "U0RXD", 900, 800, 800, 800
+            pin: 51, io, "GPIO45", 900, 900, 800, 900
+            pin: 52, io, "GPIO46", 900, 1000, 800, 1000
+            pin: 53, output, "XTAL_N", -900, 1200, -800, 1200
+            pin: 54, input, "XTAL_P", -900, 1100, -800, 1100
+            pin: 55, power, "VDDA", -200, -1500, -200, -1400
+            pin: 57, power, "GND", 0, 1500, 0, 1400
+            label: params.refdes, 400, 1500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP4x4mm"
+            description: "Microcontroller, Wi-Fi 802.11b/g/n, Bluetooth, 32bit"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf"
+            value: "ESP32-S3"
+            refdesPrefix: "U"
+
+# Highly integrated Wi-Fi SoC, QFN-32
+def ESP8266EX():
+    return create component:
+        pins: 33
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -900, 1600, 1900
+            pin: 1, power, "VDDA", -500, -1000, -500, -900
+            pin: 2, io, "LNA", -900, 0, -800, 0
+            pin: 3, power, "VDD3P3", -300, -1000, -300, -900
+            pin: 4, power, "VDD3P3", -200, -1000, -200, -900
+            pin: 5, power, "VDD_RTC", -100, -1000, -100, -900
+            pin: 6, input, "TOUT", -900, -500, -800, -500
+            pin: 7, input, "CHIP_PU", -900, -400, -800, -400
+            pin: 8, io, "XPD_DCDC", -900, -100, -800, -100
+            pin: 9, io, "MTMS", 900, 500, 800, 500
+            pin: 10, io, "MTDI", 900, 700, 800, 700
+            pin: 11, power, "VDDPST", 0, -1000, 0, -900
+            pin: 12, io, "MTCK", 900, 300, 800, 300
+            pin: 13, io, "MTDO", 900, 600, 800, 600
+            pin: 14, io, "GPIO2", 900, 200, 800, 200
+            pin: 15, io, "GPIO0", 900, 0, 800, 0
+            pin: 16, io, "GPIO4", 900, 800, 800, 800
+            pin: 17, power, "VDDPST", 100, -1000, 100, -900
+            pin: 18, io, "SDIO_DATA_2", 900, -400, 800, -400
+            pin: 19, io, "SDIO_DATA_3", 900, -300, 800, -300
+            pin: 20, io, "SDIO_CMD", 900, -700, 800, -700
+            pin: 21, io, "SDIO_CLK", 900, -600, 800, -600
+            pin: 22, io, "SDIO_DATA_0", 900, -500, 800, -500
+            pin: 23, io, "SDIO_DATA_1", 900, 100, 800, 100
+            pin: 24, io, "GPIO5", 900, 400, 800, 400
+            pin: 25, io, "U0RXD", 900, -200, 800, -200
+            pin: 26, io, "U0TXD", 900, -100, 800, -100
+            pin: 27, io, "XTAL_OUT", -900, 300, -800, 300
+            pin: 28, io, "XTAL_IN", -900, 800, -800, 800
+            pin: 29, power, "VDDD", 200, -1000, 200, -900
+            pin: 30, power, "VDDA", -400, -1000, -400, -900
+            pin: 31, input, "RES12K", -900, -300, -800, -300
+            pin: 32, input, "~{EXT_RSTB}", -900, -200, -800, -200
+            pin: 33, power, "GND", 0, 1100, 0, 1000
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm"
+            description: "Highly integrated Wi-Fi SoC, QFN-32"
+            datasheet: "http://espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf"
+            value: "ESP8266EX"
+            refdesPrefix: "U"

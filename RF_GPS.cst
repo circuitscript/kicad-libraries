@@ -1,0 +1,674 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Quectel GPS Module
+def L70NegativeR():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, power, "GND", 0, 600, 0, 500
+            pin: 2, output, "TXD1", 500, -200, 400, -200
+            pin: 3, input, "RXD1", 500, -100, 400, -100
+            pin: 4, output, "1PPS", 500, 200, 400, 200
+            pin: 5, input, "STANDBY", 500, 100, 400, 100
+            pin: 6, power, "V_BCKP", 0, -600, 0, -500
+            pin: 8, power, "VCC", 100, -600, 100, -500
+            pin: 9, input, "~{RESET}", 500, 300, 400, 300
+            pin: 11, input, "RF_IN", -500, -100, -400, -100
+            pin: 13, output, "ANTON", -500, -300, -400, -300
+            pin: 14, power, "VCC_RF", -100, -600, -100, -500
+            pin: 16, "RESERVED", -500, 100, -400, 100
+            pin: 17, "RESERVED", -500, 200, -400, 200
+            pin: 18, "RESERVED", -500, 300, -400, 300
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:Quectel_L70-R"
+            description: "Quectel GPS Module"
+            datasheet: "https://www.quectel.com/product/gps-only-l70-r"
+            value: "L70-R"
+            refdesPrefix: "U"
+
+# Quectel GPS Module
+def L80NegativeR():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, input, "RXD1", 500, -100, 400, -100
+            pin: 2, output, "TXD1", 500, -200, 400, -200
+            pin: 3, power, "GND", 0, 500, 0, 400
+            pin: 4, power, "VCC", -100, -500, -100, -400
+            pin: 5, power, "V_BCKP", 100, -500, 100, -400
+            pin: 6, output, "1PPS", 500, 100, 400, 100
+            pin: 7, "RESERVED", -500, -100, -400, -100
+            pin: 8, "RESERVED", -500, 0, -400, 0
+            pin: 10, input, "~{RESET}", 500, 200, 400, 200
+            pin: 11, "RESERVED", -500, 100, -400, 100
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:Quectel_L80-R"
+            description: "Quectel GPS Module"
+            datasheet: "https://www.quectel.com/UploadImage/Downlad/Quectel_L80-R_Hardware_Design_V1.2.pdf"
+            value: "L80-R"
+            refdesPrefix: "U"
+
+# GNSS Module LEA M8, VCC 3V to 3.6V
+def LEANegativeM8F():
+    return create component:
+        pins: 23
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1100, 1200, 2200
+            pin: 1, io, "SDA2/~{SPI_CS}", -700, -200, -600, -200
+            pin: 2, input, "SCL2/SPI_CLK", -700, -100, -600, -100
+            pin: 3, output, "TxD1/SPI_MISO", -700, -500, -600, -500
+            pin: 4, input, "RxD1/SPI_MOSI", -700, -400, -600, -400
+            pin: 5, input, "D_SEL", -700, 1000, -600, 1000
+            pin: 6, power, "VCC", -300, -1200, -300, -1100
+            pin: 7, power, "GND", 0, 1200, 0, 1100
+            pin: 8, power, "VCC_OUT", -100, -1200, -100, -1100
+            pin: 9, output, "REF_FREQ_OUT", 700, 300, 600, 300
+            pin: 10, input, "~{RESET}", -700, 900, -600, 900
+            pin: 11, power, "V_BCKP", -200, -1200, -200, -1100
+            pin: 12, input, "~{SAFEBOOT}", -700, 800, -600, 800
+            pin: 16, input, "RF_IN", 700, 0, 600, 0
+            pin: 18, power, "VCC_RF", 300, -1200, 300, -1100
+            pin: 19, power, "V_ANT", 200, -1200, 200, -1100
+            pin: 21, input, "FREQ_PHASE_IN1", -700, 400, -600, 400
+            pin: 22, io, "SDA_DAC", -700, 100, -600, 100
+            pin: 23, output, "SCL_DAC", -700, 200, -600, 200
+            pin: 24, power, "VDD_USB", 0, -1200, 0, -1100
+            pin: 25, io, "USB_DM", -700, -800, -600, -800
+            pin: 26, io, "USB_DP", -700, -700, -600, -700
+            pin: 27, input, "FREQ_PHASE_IN0", -700, 500, -600, 500
+            pin: 28, io, "TIMEPULSE/TP2/~{SAFEBOOT}", -700, 700, -600, 700
+            label: params.refdes, -550, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_LEA"
+            description: "GNSS Module LEA M8, VCC 3V to 3.6V"
+            datasheet: "https://www.u-blox.com/sites/default/files/products/documents/LEA-M8F_DataSheet_%28UBX-14001772%29.pdf"
+            value: "LEA-M8F"
+            refdesPrefix: "U"
+
+# GNSS Module LEA M8, VCC 2.7V to 3.6V
+def LEANegativeM8S():
+    return create component:
+        pins: 19
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, io, "SDA", -600, 100, -500, 100
+            pin: 2, input, "SCL", -600, 200, -500, 200
+            pin: 3, output, "TXD", -600, -200, -500, -200
+            pin: 4, input, "RXD", -600, -100, -500, -100
+            pin: 6, power, "VCC", -300, -1000, -300, -900
+            pin: 7, power, "GND", 0, 1000, 0, 900
+            pin: 8, power, "VCC_OUT", -100, -1000, -100, -900
+            pin: 10, input, "~{RESET}", -600, 800, -500, 800
+            pin: 11, power, "V_BCKP", -200, -1000, -200, -900
+            pin: 12, input, "~{SAFEBOOT}", -600, 700, -500, 700
+            pin: 16, input, "RF_IN", 600, 0, 500, 0
+            pin: 18, power, "VCC_RF", 300, -1000, 300, -900
+            pin: 19, power, "V_ANT", 200, -1000, 200, -900
+            pin: 20, input, "EXTINT1", -600, 400, -500, 400
+            pin: 24, power, "VDD_USB", 0, -1000, 0, -900
+            pin: 25, io, "USB_DM", -600, -500, -500, -500
+            pin: 26, io, "USB_DP", -600, -400, -500, -400
+            pin: 27, input, "EXTINT0", -600, 500, -500, 500
+            pin: 28, output, "TIMEPULSE", 600, 300, 500, 300
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_LEA"
+            description: "GNSS Module LEA M8, VCC 2.7V to 3.6V"
+            datasheet: "https://www.u-blox.com/sites/default/files/LEA-M8S-FW3_DataSheet_%28UBX-16010205%29.pdf"
+            value: "LEA-M8S"
+            refdesPrefix: "U"
+
+# GNSS Module LEA M8, VCC 2.7V to 3.6V
+def LEANegativeM8T():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, io, "SDA/~{SPI_CS}", -700, 0, -600, 0
+            pin: 2, input, "SCL/SPI_CLK", -700, 100, -600, 100
+            pin: 3, output, "TXD/SPI_MISO", -700, -300, -600, -300
+            pin: 4, input, "RXD/SPI_MOSI", -700, -200, -600, -200
+            pin: 5, input, "D_SEL", -700, 800, -600, 800
+            pin: 6, power, "VCC", -300, -1000, -300, -900
+            pin: 7, power, "GND", 0, 1000, 0, 900
+            pin: 8, power, "VCC_OUT", -100, -1000, -100, -900
+            pin: 10, input, "~{RESET}", -700, 700, -600, 700
+            pin: 11, power, "V_BCKP", -200, -1000, -200, -900
+            pin: 12, io, "TP2/~{SAFEBOOT}", -700, 600, -600, 600
+            pin: 16, input, "RF_IN", 700, 0, 600, 0
+            pin: 18, power, "VCC_RF", 300, -1000, 300, -900
+            pin: 19, power, "V_ANT", 200, -1000, 200, -900
+            pin: 20, input, "EXTINT1", -700, 300, -600, 300
+            pin: 24, power, "VDD_USB", 0, -1000, 0, -900
+            pin: 25, io, "USB_DM", -700, -600, -600, -600
+            pin: 26, io, "USB_DP", -700, -500, -600, -500
+            pin: 27, input, "EXTINT0", -700, 400, -600, 400
+            pin: 28, output, "TIMEPULSE", 700, 300, 600, 300
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_LEA"
+            description: "GNSS Module LEA M8, VCC 2.7V to 3.6V"
+            datasheet: "https://content.u-blox.com/sites/default/files/documents/NEO-LEA-M8T-FW3_DataSheet_UBX-15025193.pdf"
+            value: "LEA-M8T"
+            refdesPrefix: "U"
+
+# GNSS Module MAX M8, VCC 1.65V to 3.6V
+def MAXNegative8C():
+    return create component:
+        pins: 15
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -600, 1000, 1200
+            pin: 1, power, "GND", 0, 700, 0, 600
+            pin: 2, output, "TXD", -600, -300, -500, -300
+            pin: 3, input, "RXD", -600, -400, -500, -400
+            pin: 4, output, "TIMEPULSE", 600, 300, 500, 300
+            pin: 5, input, "EXTINT", -600, 200, -500, 200
+            pin: 6, power, "V_BCKP", 0, -700, 0, -600
+            pin: 7, power, "VCC_IO", -100, -700, -100, -600
+            pin: 8, power, "VCC", -200, -700, -200, -600
+            pin: 9, input, "~{RESET}", -600, 400, -500, 400
+            pin: 11, input, "RF_IN", 600, 0, 500, 0
+            pin: 13, output, "LNA_EN", 600, -200, 500, -200
+            pin: 14, power, "VCC_RF", 200, -700, 200, -600
+            pin: 16, io, "SDA", -600, -100, -500, -100
+            pin: 17, input, "SCL", -600, 0, -500, 0
+            pin: 18, input, "~{SAFEBOOT}", -600, 300, -500, 300
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_MAX"
+            description: "GNSS Module MAX M8, VCC 1.65V to 3.6V"
+            datasheet: "https://www.u-blox.com/sites/default/files/MAX-8_DataSheet_%28UBX-16000093%29.pdf"
+            value: "MAX-8C"
+            refdesPrefix: "U"
+
+# GNSS Module MAX M10, VCC 1.65V to 3.6V
+def MAXNegativeM10S():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -600, 1000, 1200
+            pin: 1, power, "GND", 0, 700, 0, 600
+            pin: 2, output, "TXD", -600, -300, -500, -300
+            pin: 3, input, "RXD", -600, -400, -500, -400
+            pin: 4, output, "TIMEPULSE", 600, 300, 500, 300
+            pin: 5, input, "EXTINT", -600, 200, -500, 200
+            pin: 6, power, "V_BCKP", 0, -700, 0, -600
+            pin: 7, power, "VCC_IO", -100, -700, -100, -600
+            pin: 8, power, "VCC", -200, -700, -200, -600
+            pin: 9, input, "~{RESET}", -600, 400, -500, 400
+            pin: 11, input, "RF_IN", 600, 0, 500, 0
+            pin: 13, output, "LNA_EN", 600, -200, 500, -200
+            pin: 14, power, "VCC_RF", 200, -700, 200, -600
+            pin: 15, input, "VIO_SEL", -600, 500, -500, 500
+            pin: 16, io, "SDA", -600, -100, -500, -100
+            pin: 17, input, "SCL", -600, 0, -500, 0
+            pin: 18, input, "~{SAFEBOOT}", -600, 300, -500, 300
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_MAX"
+            description: "GNSS Module MAX M10, VCC 1.65V to 3.6V"
+            datasheet: "https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf"
+            value: "MAX-M10S"
+            refdesPrefix: "U"
+
+# GNSS Module MAX M8, VCC 2.7V to 3.6V
+def MAXNegativeM8W():
+    return create component:
+        pins: 15
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -600, 1000, 1200
+            pin: 1, power, "GND", 0, 700, 0, 600
+            pin: 2, output, "TXD", -600, -300, -500, -300
+            pin: 3, input, "RXD", -600, -400, -500, -400
+            pin: 4, output, "TIMEPULSE", 600, 300, 500, 300
+            pin: 5, input, "EXTINT", -600, 200, -500, 200
+            pin: 6, power, "V_BCKP", 0, -700, 0, -600
+            pin: 7, power, "VCC_IO", -100, -700, -100, -600
+            pin: 8, power, "VCC", -200, -700, -200, -600
+            pin: 9, input, "~{RESET}", -600, 400, -500, 400
+            pin: 11, input, "RF_IN", 600, 0, 500, 0
+            pin: 14, power, "VCC_RF", 200, -700, 200, -600
+            pin: 15, power, "V_ANT", 100, -700, 100, -600
+            pin: 16, io, "SDA", -600, -100, -500, -100
+            pin: 17, input, "SCL", -600, 0, -500, 0
+            pin: 18, input, "~{SAFEBOOT}", -600, 300, -500, 300
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_MAX"
+            description: "GNSS Module MAX M8, VCC 2.7V to 3.6V"
+            datasheet: "https://www.u-blox.com/sites/default/files/MAX-M8-FW3_DataSheet_%28UBX-15031506%29.pdf"
+            value: "MAX-M8W"
+            refdesPrefix: "U"
+
+# GNSS receiver module (GPS, Galileo, GLONASS, BeiDou), I2C / UART interface, LGA-53 (MIA M-LGA53)
+def MIANegativeM10Q():
+    return create component:
+        pins: 23
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1100, 1000, 2100
+            pin: 1, input, "SCL", -600, -900, -500, -900
+            pin: 2, io, "SDA", -600, -800, -500, -800
+            pin: 3, output, "TX", -600, -600, -500, -600
+            pin: 4, input, "RX", -600, -500, -500, -500
+            pin: 5, io, "EXTINT", -600, -300, -500, -300
+            pin: 6, output, "TIMEPULSE", -600, -200, -500, -200
+            pin: 7, io, "PIO6", -600, -100, -500, -100
+            pin: 8, input, "~{SAFEBOOT}", -600, 100, -500, 100
+            pin: 9, input, "~{RESET}", -600, 300, -500, 300
+            pin: 10, input, "VIO_SEL", -600, 500, -500, 500
+            pin: 11, input, "RTC_I", -600, 700, -500, 700
+            pin: 12, output, "RTC_O", -600, 800, -500, 800
+            pin: 13, power, "VCC", -200, -1200, -200, -1100
+            pin: 14, power, "V_IO", -100, -1200, -100, -1100
+            pin: 15, power, "V_BCKP", 0, -1200, 0, -1100
+            pin: 16, power, "GND", 0, 1100, 0, 1000
+            pin: 17, power, "VCC_RF", 200, -1200, 200, -1100
+            pin: 18, input, "RF_IN", 600, -800, 500, -800
+            pin: 19, output, "LNA_EN", 600, -600, 500, -600
+            pin: 20, "Reserved", 600, 400, 500, 400
+            pin: 21, "Reserved", 600, 500, 500, 500
+            pin: 22, "Reserved", 600, 700, 500, 700
+            pin: 23, "Reserved", 600, 800, 500, 800
+            label: params.refdes, -480, -1140, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:ublox_LGA-53_4.5x4.5mm_Layout9x9_P0.5mm"
+            description: "GNSS receiver module (GPS, Galileo, GLONASS, BeiDou), I2C / UART interface, LGA-53 (MIA M-LGA53)"
+            datasheet: "https://content.u-blox.com/sites/default/files/documents/MIA-M10Q_DataSheet_UBX-22015849.pdf"
+            value: "MIA-M10Q"
+            refdesPrefix: "U"
+
+# GNSS Module NEO M8, VCC 2.7V to 3.6V
+def NEONegativeM8M():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -800, 1200, 1600
+            pin: 1, input, "~{SAFEBOOT}", -700, 500, -600, 500
+            pin: 2, input, "D_SEL", -700, 700, -600, 700
+            pin: 3, output, "TIMEPULSE", 700, 300, 600, 300
+            pin: 4, input, "EXTINT", -700, 300, -600, 300
+            pin: 5, io, "USB_DM", -700, -600, -600, -600
+            pin: 6, io, "USB_DP", -700, -500, -600, -500
+            pin: 7, power, "VDD_USB", 0, -900, 0, -800
+            pin: 8, input, "~{RESET}", -700, 600, -600, 600
+            pin: 9, power, "VCC_RF", 200, -900, 200, -800
+            pin: 10, power, "GND", 0, 900, 0, 800
+            pin: 11, input, "RF_IN", 700, 0, 600, 0
+            pin: 18, io, "SDA/~{SPI_CS}", -700, 0, -600, 0
+            pin: 19, input, "SCL/SPI_CLK", -700, 100, -600, 100
+            pin: 20, output, "TXD/SPI_MISO", -700, -300, -600, -300
+            pin: 21, input, "RXD/SPI_MOSI", -700, -200, -600, -200
+            pin: 22, power, "V_BCKP", -100, -900, -100, -800
+            pin: 23, power, "VCC", -200, -900, -200, -800
+            label: params.refdes, -550, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_NEO"
+            description: "GNSS Module NEO M8, VCC 2.7V to 3.6V"
+            datasheet: "https://content.u-blox.com/sites/default/files/NEO-M8-FW3_DataSheet_UBX-15031086.pdf"
+            value: "NEO-M8M"
+            refdesPrefix: "U"
+
+# GNSS Module NEO M8, VCC 2.7V to 3.6V
+def NEONegativeM8N():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -800, 1200, 1600
+            pin: 1, input, "~{SAFEBOOT}", -700, 500, -600, 500
+            pin: 2, input, "D_SEL", -700, 700, -600, 700
+            pin: 3, output, "TIMEPULSE", 700, 300, 600, 300
+            pin: 4, input, "EXTINT", -700, 300, -600, 300
+            pin: 5, io, "USB_DM", -700, -600, -600, -600
+            pin: 6, io, "USB_DP", -700, -500, -600, -500
+            pin: 7, power, "VDD_USB", 0, -900, 0, -800
+            pin: 8, input, "~{RESET}", -700, 600, -600, 600
+            pin: 9, power, "VCC_RF", 200, -900, 200, -800
+            pin: 10, power, "GND", 0, 900, 0, 800
+            pin: 11, input, "RF_IN", 700, 0, 600, 0
+            pin: 14, output, "LNA_EN", 700, -200, 600, -200
+            pin: 18, io, "SDA/~{SPI_CS}", -700, 0, -600, 0
+            pin: 19, input, "SCL/SPI_CLK", -700, 100, -600, 100
+            pin: 20, output, "TXD/SPI_MISO", -700, -300, -600, -300
+            pin: 21, input, "RXD/SPI_MOSI", -700, -200, -600, -200
+            pin: 22, power, "V_BCKP", -100, -900, -100, -800
+            pin: 23, power, "VCC", -200, -900, -200, -800
+            label: params.refdes, -550, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_NEO"
+            description: "GNSS Module NEO M8, VCC 2.7V to 3.6V"
+            datasheet: "https://content.u-blox.com/sites/default/files/NEO-M8-FW3_DataSheet_UBX-15031086.pdf"
+            value: "NEO-M8N"
+            refdesPrefix: "U"
+
+# GNSS RTK Module NEO M8, VCC 2.7V to 3.6V
+def NEONegativeM8P():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -800, 1200, 1600
+            pin: 1, input, "~{SAFEBOOT}", -700, 500, -600, 500
+            pin: 2, input, "D_SEL", -700, 700, -600, 700
+            pin: 3, output, "TIMEPULSE", 700, 300, 600, 300
+            pin: 4, input, "EXTINT", -700, 300, -600, 300
+            pin: 5, io, "USB_DM", -700, -600, -600, -600
+            pin: 6, io, "USB_DP", -700, -500, -600, -500
+            pin: 7, power, "VDD_USB", 0, -900, 0, -800
+            pin: 8, input, "~{RESET}", -700, 600, -600, 600
+            pin: 9, power, "VCC_RF", 200, -900, 200, -800
+            pin: 10, power, "GND", 0, 900, 0, 800
+            pin: 11, input, "RF_IN", 700, 0, 600, 0
+            pin: 14, output, "LNA_EN", 700, -200, 600, -200
+            pin: 15, output, "RTK_STAT", 700, 400, 600, 400
+            pin: 16, output, "GEOFENCE_STAT", 700, 500, 600, 500
+            pin: 18, io, "SDA/~{SPI_CS}", -700, 0, -600, 0
+            pin: 19, input, "SCL/SPI_CLK", -700, 100, -600, 100
+            pin: 20, output, "TXD/SPI_MISO", -700, -300, -600, -300
+            pin: 21, input, "RXD/SPI_MOSI", -700, -200, -600, -200
+            pin: 22, power, "V_BCKP", -100, -900, -100, -800
+            pin: 23, power, "VCC", -200, -900, -200, -800
+            label: params.refdes, -550, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_NEO"
+            description: "GNSS RTK Module NEO M8, VCC 2.7V to 3.6V"
+            datasheet: "https://content.u-blox.com/sites/default/files/NEO-M8P_DataSheet_UBX-15016656.pdf"
+            value: "NEO-M8P"
+            refdesPrefix: "U"
+
+# GNSS Module NEO M8, VCC 2.7V to 3.6V
+def NEONegativeM8T():
+    return create component:
+        pins: 19
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, io, "TP2/~{SAFEBOOT}", -700, 500, -600, 500
+            pin: 2, input, "D_SEL", -700, 700, -600, 700
+            pin: 3, output, "TIMEPULSE", 700, 300, 600, 300
+            pin: 4, input, "EXTINT0", -700, 300, -600, 300
+            pin: 5, io, "USB_DM", -700, -700, -600, -700
+            pin: 6, io, "USB_DP", -700, -600, -600, -600
+            pin: 7, power, "VDD_USB", 0, -1000, 0, -900
+            pin: 8, input, "~{RESET}", -700, 600, -600, 600
+            pin: 9, power, "VCC_RF", 200, -1000, 200, -900
+            pin: 10, power, "GND", 0, 1000, 0, 900
+            pin: 11, input, "RF_IN", 700, 0, 600, 0
+            pin: 14, output, "LNA_EN", 700, -200, 600, -200
+            pin: 15, input, "EXTINT1", -700, 200, -600, 200
+            pin: 18, io, "SDA/~{SPI_CS}", -700, -100, -600, -100
+            pin: 19, input, "SCL/SPI_CLK", -700, 0, -600, 0
+            pin: 20, output, "TXD/SPI_MISO", -700, -400, -600, -400
+            pin: 21, input, "RXD/SPI_MOSI", -700, -300, -600, -300
+            pin: 22, power, "V_BCKP", -100, -1000, -100, -900
+            pin: 23, power, "VCC", -200, -1000, -200, -900
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_NEO"
+            description: "GNSS Module NEO M8, VCC 2.7V to 3.6V"
+            datasheet: "https://content.u-blox.com/sites/default/files/documents/NEO-LEA-M8T-FW3_DataSheet_UBX-15025193.pdf"
+            value: "NEO-M8T"
+            refdesPrefix: "U"
+
+# Module GPS Low Power, 14mA tracking, 22 channels
+def RXMNegativeGPSNegativeRM():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 3, output, "1PPS", 500, 0, 400, 0
+            pin: 4, output, "TX", -500, 300, -400, 300
+            pin: 5, input, "RX", -500, 200, -400, 200
+            pin: 8, input, "~{RESET}", -500, -100, -400, -100
+            pin: 11, power, "VBCKUP", 100, -600, 100, -500
+            pin: 12, power, "VCC", -100, -600, -100, -500
+            pin: 18, power, "GND", 0, 600, 0, 500
+            pin: 19, input, "RFIN", -500, -200, -400, -200
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:Linx_RXM-GPS"
+            description: "Module GPS Low Power, 14mA tracking, 22 channels"
+            datasheet: "https://linxtechnologies.com/wp/wp-content/uploads/rxm-gps-rm.pdf"
+            value: "RXM-GPS-RM"
+            refdesPrefix: "U"
+
+# GPS ublox M8 variant
+def SAMNegativeM8Q():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, power, "GND", 0, 500, 0, 400
+            pin: 2, power, "VCC_IO", 0, -500, 0, -400
+            pin: 3, power, "V_BCKP", 100, -500, 100, -400
+            pin: 7, output, "TIMEPULSE", -500, 0, -400, 0
+            pin: 8, input, "~{SAFEBOOT}", -500, 100, -400, 100
+            pin: 9, io, "SDA", 500, 100, 400, 100
+            pin: 12, input, "SCL", 500, 200, 400, 200
+            pin: 13, output, "TXD", 500, -100, 400, -100
+            pin: 14, input, "RXD", 500, -200, 400, -200
+            pin: 17, power, "VCC", -100, -500, -100, -400
+            pin: 18, input, "~{RESET}", -500, 200, -400, 200
+            pin: 19, input, "EXTINT", -500, -100, -400, -100
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_SAM-M8Q"
+            description: "GPS ublox M8 variant"
+            datasheet: "https://www.u-blox.com/sites/default/files/SAM-M8Q_DataSheet_%28UBX-16012619%29.pdf"
+            value: "SAM-M8Q"
+            refdesPrefix: "U"
+
+# Standalone GPS/A-GPS receiver module, built-in LNA, -165dBm sensitivity, 2.8-4.3V, SMD
+def SIM28ML():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -500, 1200, 1000
+            pin: 1, power, "GND", 0, 600, 0, 500
+            pin: 2, output, "TXD0", -700, -300, -600, -300
+            pin: 3, input, "RXD0", -700, -200, -600, -200
+            pin: 4, output, "TIMEMARK", 700, 100, 600, 100
+            pin: 5, input, "EXTINT", -700, 400, -600, 400
+            pin: 6, power, "V_BACKUP", 0, -600, 0, -500
+            pin: 8, power, "Vcc", -100, -600, -100, -500
+            pin: 9, input, "~{RESET}", -700, 300, -600, 300
+            pin: 11, input, "RF_IN", 700, -100, 600, -100
+            pin: 13, power, "ANTON", 700, -200, 600, -200
+            pin: 14, power, "Vcc_RF", 200, -600, 200, -500
+            pin: 16, io, "TXD1/SDA", -700, -100, -600, -100
+            pin: 17, input, "RXD1/SCL", -700, 0, -600, 0
+            label: params.refdes, -550, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:SIM28ML"
+            description: "Standalone GPS/A-GPS receiver module, built-in LNA, -165dBm sensitivity, 2.8-4.3V, SMD"
+            datasheet: "https://simcom.ee/documents/SIM28ML/SIM28ML_Hardware%20Design_V1.01.pdf"
+            value: "SIM28ML"
+            refdesPrefix: "U"
+
+# GNSS Module ZED F9, VCC 2.7V to 3.6V, LGA-54
+def ZEDNegativeF9P():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1000, 1200, 2000
+            pin: 2, input, "RF_IN", 700, -200, 600, -200
+            pin: 4, input, "ANT_DETECT", 700, -500, 600, -500
+            pin: 5, output, "ANT_OFF", 700, -600, 600, -600
+            pin: 6, input, "~{ANT_SHORT}", 700, -400, 600, -400
+            pin: 7, power, "VCC_RF", 200, -1100, 200, -1000
+            pin: 19, output, "GEOFENCE_STAT", 700, 600, 600, 600
+            pin: 20, output, "RTK_STAT", 700, 500, 600, 500
+            pin: 26, input, "RXD2", -700, -100, -600, -100
+            pin: 27, output, "TXD2", -700, -200, -600, -200
+            pin: 34, power, "VCC", -200, -1100, -200, -1000
+            pin: 36, power, "V_BCKP", -100, -1100, -100, -1000
+            pin: 38, power, "V_USB", 0, -1100, 0, -1000
+            pin: 39, io, "USB_DM", -700, -800, -600, -800
+            pin: 40, io, "USB_DP", -700, -700, -600, -700
+            pin: 42, output, "TXD/SPI_MISO", -700, -500, -600, -500
+            pin: 43, input, "RXD/SPI_MOSI", -700, -400, -600, -400
+            pin: 44, io, "SDA/~{SPI_CS}", -700, 100, -600, 100
+            pin: 45, io, "SCL/SPI_CLK", -700, 200, -600, 200
+            pin: 46, output, "TX_READY", 700, 700, 600, 700
+            pin: 47, input, "D_SEL", -700, 800, -600, 800
+            pin: 48, power, "GND", 0, 1100, 0, 1000
+            pin: 49, input, "~{RESET}", -700, 700, -600, 700
+            pin: 50, input, "~{SAFEBOOT}", -700, 600, -600, 600
+            pin: 51, input, "EXTINT", -700, 400, -600, 400
+            pin: 53, output, "TIMEPULSE", 700, 400, 600, 400
+            label: params.refdes, -550, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_ZED"
+            description: "GNSS Module ZED F9, VCC 2.7V to 3.6V, LGA-54"
+            datasheet: "https://content.u-blox.com/sites/default/files/ZED-F9P-04B_DataSheet_UBX-21044850.pdf"
+            value: "ZED-F9P"
+            refdesPrefix: "U"
+
+# ultra small GNSS  module IC, SiP
+def ZOENegativeM8G():
+    return create component:
+        pins: 26
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1400, 1600, 2800
+            pin: 1, io, "SQI_D0", -900, -1300, -800, -1300
+            pin: 2, input, "SQI_D1", -900, -1200, -800, -1200
+            pin: 3, io, "SQI_D2", -900, -1100, -800, -1100
+            pin: 4, io, "SQI_D3", -900, -1000, -800, -1000
+            pin: 5, io, "~{SQI_CS}", -900, -900, -800, -900
+            pin: 6, io, "SQI_CLK", -900, -800, -800, -800
+            pin: 7, input, "RXD/SPI_MOSI", -900, -600, -800, -600
+            pin: 8, output, "TXD/SPI_MISO", -900, -500, -800, -500
+            pin: 9, io, "SDA/~{SPI_CS}", -900, -300, -800, -300
+            pin: 10, input, "SCL/SPI_CLK", -900, -200, -800, -200
+            pin: 11, input, "~{RESET}", -900, 0, -800, 0
+            pin: 12, input, "RF_IN", -900, 200, -800, 200
+            pin: 13, input, "PIO13/EXTINT", -900, 400, -800, 400
+            pin: 14, io, "PIO14", -900, 500, -800, 500
+            pin: 15, io, "PIO15", -900, 600, -800, 600
+            pin: 16, input, "D_SEL", -900, 800, -800, 800
+            pin: 17, input, "~{SAFEBOOT}", -900, 1000, -800, 1000
+            pin: 18, input, "RTC_I", -900, 1200, -800, 1200
+            pin: 19, output, "RTC_O", -900, 1300, -800, 1300
+            pin: 20, power, "VCC", -300, -1500, -300, -1400
+            pin: 21, power, "V_BCKP", -100, -1500, -100, -1400
+            pin: 22, power, "GND", 0, 1500, 0, 1400
+            pin: 23, power, "VCC", 100, -1500, 100, -1400
+            pin: 24, power, "VCC", 300, -1500, 300, -1400
+            pin: 25, output, "TIMEPULSE", 900, -600, 800, -600
+            pin: 26, output, "LNA_EN", 900, -400, 800, -400
+            label: params.refdes, -750, -1550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_ZOE_M8"
+            description: "ultra small GNSS  module IC, SiP"
+            datasheet: "https://content.u-blox.com/sites/default/files/ZOE-M8_HIM_UBX-16030136.pdf"
+            value: "ZOE-M8G"
+            refdesPrefix: "U"
+
+# ultra small GNSS  module IC, SiP
+def ZOENegativeM8Q():
+    return create component:
+        pins: 26
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1400, 1600, 2800
+            pin: 1, io, "SQI_D0", -900, -1300, -800, -1300
+            pin: 2, input, "SQI_D1", -900, -1200, -800, -1200
+            pin: 3, io, "SQI_D2", -900, -1100, -800, -1100
+            pin: 4, io, "SQI_D3", -900, -1000, -800, -1000
+            pin: 5, io, "~{SQI_CS}", -900, -900, -800, -900
+            pin: 6, io, "SQI_CLK", -900, -800, -800, -800
+            pin: 7, input, "RXD/SPI_MOSI", -900, -600, -800, -600
+            pin: 8, output, "TXD/SPI_MISO", -900, -500, -800, -500
+            pin: 9, io, "SDA/~{SPI_CS}", -900, -300, -800, -300
+            pin: 10, input, "SCL/SPI_CLK", -900, -200, -800, -200
+            pin: 11, input, "~{RESET}", -900, 0, -800, 0
+            pin: 12, input, "RF_IN", -900, 200, -800, 200
+            pin: 13, input, "PIO13/EXTINT", -900, 400, -800, 400
+            pin: 14, io, "PIO14", -900, 500, -800, 500
+            pin: 15, io, "PIO15", -900, 600, -800, 600
+            pin: 16, input, "D_SEL", -900, 800, -800, 800
+            pin: 17, input, "~{SAFEBOOT}", -900, 1000, -800, 1000
+            pin: 18, input, "RTC_I", -900, 1200, -800, 1200
+            pin: 19, output, "RTC_O", -900, 1300, -800, 1300
+            pin: 20, power, "VCC", -300, -1500, -300, -1400
+            pin: 21, power, "V_BCKP", -100, -1500, -100, -1400
+            pin: 22, power, "GND", 0, 1500, 0, 1400
+            pin: 23, power, "V_DCDC_OUT", 100, -1500, 100, -1400
+            pin: 24, power, "V_CORE", 300, -1500, 300, -1400
+            pin: 25, output, "TIMEPULSE", 900, -600, 800, -600
+            pin: 26, output, "LNA_EN", 900, -400, 800, -400
+            label: params.refdes, -750, -1550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_GPS:ublox_ZOE_M8"
+            description: "ultra small GNSS  module IC, SiP"
+            datasheet: "https://content.u-blox.com/sites/default/files/ZOE-M8_HIM_UBX-16030136.pdf"
+            value: "ZOE-M8Q"
+            refdesPrefix: "U"
+
+# GNSS Module M8, VCC 2.7V to 3.6V
+def MAXNegative8Q():
+    comp = MAXNegative8C()
+    comp.footprint = "RF_GPS:ublox_MAX"
+    comp.datasheet = "https://www.u-blox.com/sites/default/files/MAX-8_DataSheet_%28UBX-16000093%29.pdf"
+    return comp
+
+# GNSS Module MAX M8, VCC 1.65V to 3.6V
+def MAXNegativeM8C():
+    comp = MAXNegative8C()
+    comp.footprint = "RF_GPS:ublox_MAX"
+    comp.datasheet = "https://www.u-blox.com/sites/default/files/MAX-M8-FW3_DataSheet_%28UBX-15031506%29.pdf"
+    return comp
+
+# GNSS Module MAX M8, VCC 2.7V to 3.6V
+def MAXNegativeM8Q():
+    comp = MAXNegative8C()
+    comp.footprint = "RF_GPS:ublox_MAX"
+    comp.datasheet = "https://www.u-blox.com/sites/default/files/MAX-M8-FW3_DataSheet_%28UBX-15031506%29.pdf"
+    return comp
+
+# GNSS Module NEO 8, VCC 1.65V to 3.6V
+def NEONegative8Q():
+    comp = NEONegativeM8N()
+    comp.footprint = "RF_GPS:ublox_NEO"
+    comp.datasheet = "https://content.u-blox.com/sites/default/files/documents/NEO-8Q_DataSheet_UBX-15031913.pdf"
+    return comp
+
+# GNSS Module NEO M8, VCC 2.7V to 3.6V
+def NEONegativeM8Q():
+    comp = NEONegativeM8N()
+    comp.footprint = "RF_GPS:ublox_NEO"
+    comp.datasheet = "https://content.u-blox.com/sites/default/files/NEO-M8-FW3_DataSheet_UBX-15031086.pdf"
+    return comp
+
+# GNSS Module NEO M8, VCC 2.7V to 3.6V
+def NEONegativeM9N():
+    comp = NEONegativeM8N()
+    comp.footprint = "RF_GPS:ublox_NEO"
+    comp.datasheet = "https://www.u-blox.com/sites/default/files/NEO-M9N-00B_DataSheet_UBX-19014285.pdf"
+    return comp
+
+# Module GPS Low Power, 14mA tracking, 22 channels
+def RXMNegativeGPSNegativeFM():
+    comp = RXMNegativeGPSNegativeRM()
+    comp.footprint = "RF_GPS:Linx_RXM-GPS"
+    comp.datasheet = "https://linxtechnologies.com/wp/wp-content/uploads/rxm-gps-fm.pdf"
+    return comp

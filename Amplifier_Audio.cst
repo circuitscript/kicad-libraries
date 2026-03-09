@@ -1,0 +1,2847 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Stereo Headphone Amplifier, VCC = 1.8 .. 7.5V, DIP-16
+def CXA1034P():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -800, 1000, 1600
+            pin: 1, output, "EQ_OUT_(A)", -600, -300, -500, -300
+            pin: 2, input, "EQ_IN_(A)", -600, -500, -500, -500
+            pin: 3, input, "IN_(A)", -600, -600, -500, -600
+            pin: 4, power, "GND_(2)", 100, 900, 100, 800
+            pin: 5, "V_{REF}", -600, 400, -500, 400
+            pin: 6, input, "IN_(B)", -600, -100, -500, -100
+            pin: 7, input, "EQ_IN_(B)", -600, 0, -500, 0
+            pin: 8, output, "EQ_OUT_(B)", -600, 200, -500, 200
+            pin: 9, input, "VOL_IN", -600, 600, -500, 600
+            pin: 10, input, "NF_(B)", 600, 100, 500, 100
+            pin: 11, output, "OUT_(B)", 600, -100, 500, -100
+            pin: 12, power, "V_{CC}", 0, -900, 0, -800
+            pin: 13, power, "GND_(1)", -100, 900, -100, 800
+            pin: 14, output, "OUT_(A)", 600, -600, 500, -600
+            pin: 15, input, "NF_(A)", 600, -400, 500, -400
+            pin: 16, "V_{REG}", 600, 600, 500, 600
+            label: params.refdes, -440, -880, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-16_W7.62mm"
+            description: "Stereo Headphone Amplifier, VCC = 1.8 .. 7.5V, DIP-16"
+            datasheet: "https://archive.org/details/sony-semicon-ic-databook-1987-audio/page/97/mode/1up"
+            value: "CXA1034P"
+            refdesPrefix: "U"
+
+# PowIRaudio Integrated Analog Input Class D Audio Amplifier, 160W/4ohm, 80V, PQFN-22
+def IR4301():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -700, 600, 1300
+            pin: 1, power, "VAA", -400, -600, -300, -600
+            pin: 2, power, "GND", -400, 0, -300, 0
+            pin: 3, input, "IN+", -400, -500, -300, -500
+            pin: 4, input, "IN-", -400, -400, -300, -400
+            pin: 5, output, "COMP", -400, -300, -300, -300
+            pin: 6, "CSD", -400, 100, -300, 100
+            pin: 7, power, "VSS", -400, 500, -300, 500
+            pin: 8, power, "VCC", 400, 300, 300, 300
+            pin: 9, power, "COM", 0, 700, 0, 600
+            pin: 10, power, "VN", 200, 700, 200, 600
+            pin: 11, output, "VS", 400, 0, 300, 0
+            pin: 12, power, "VP", 200, -800, 200, -700
+            pin: 13, power, "VB", 400, -300, 300, -300
+            pin: 14, "CSH", 400, -400, 300, -400
+            label: params.refdes, -300, -825, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:Infineon_PQFN-22-15-4EP_6x5mm_P0.65mm"
+            description: "PowIRaudio Integrated Analog Input Class D Audio Amplifier, 160W/4ohm, 80V, PQFN-22"
+            datasheet: "https://www.infineon.com/dgdl/ir4301.pdf?fileId=5546d462533600a4015355d5fc691819"
+            value: "IR4301"
+            refdesPrefix: "U"
+
+# PowIRaudio 2 Channel Integrated Analog Input Class D Audio Amplifier, 130W/4ohm, 80V, PQFN-44
+def IR4302():
+    return create component:
+        unit:
+            pins: 16
+            display: create graphic (params):
+                pin: 1, output, "CLIP", -400, -100, -300, -100
+                pin: 5, power, "GND", -400, 0, -300, 0
+                pin: 6, power, "VSS", -400, 500, -300, 500
+                pin: 7, power, "VAA", -400, -600, -300, -600
+                pin: 8, input, "IN+1", -400, -500, -300, -500
+                pin: 9, input, "IN-1", -400, -400, -300, -400
+                pin: 10, output, "COMP1", -400, -300, -300, -300
+                pin: 11, "CSD", -400, 100, -300, 100
+                pin: 12, output, "FAULT", -400, -200, -300, -200
+                pin: 14, power, "VCC", 400, 300, 300, 300
+                pin: 15, power, "COM", 0, 700, 0, 600
+                pin: 16, "CSH1", 400, -400, 300, -400
+                pin: 17, power, "VB1", 400, -300, 300, -300
+                pin: 18, output, "VS1", 400, 0, 300, 0
+                pin: 19, power, "VP1", 200, -800, 200, -700
+                pin: 21, power, "VN1", 200, 700, 200, 600
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        unit:
+            pins: 8
+            display: create graphic (params):
+                pin: 2, output, "COMP2", -400, -300, -300, -300
+                pin: 3, input, "IN-2", -400, -400, -300, -400
+                pin: 4, input, "IN+2", -400, -500, -300, -500
+                pin: 22, power, "VN2", 200, 700, 200, 600
+                pin: 23, output, "VS2", 400, 0, 300, 0
+                pin: 24, power, "VP2", 200, -800, 200, -700
+                pin: 26, power, "VB2", 400, -300, 300, -300
+                pin: 27, "CSH2", 400, -400, 300, -400
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:Infineon_PQFN-44-31-5EP_7x7mm_P0.5mm"
+            description: "PowIRaudio 2 Channel Integrated Analog Input Class D Audio Amplifier, 130W/4ohm, 80V, PQFN-44"
+            datasheet: "https://www.infineon.com/dgdl/ir4302.pdf?fileId=5546d462533600a4015355d602a9181d"
+            value: "IR4302"
+            refdesPrefix: "U"
+
+# 2 CH Digital Audio Amplifier, PWM Modulator, ±100V, 0.5/0.6A, MLPQ-48
+def IRS2052M():
+    return create component:
+        unit:
+            pins: 18
+            display: create graphic (params):
+                pin: 11, "VS1", 400, -200, 300, -200
+                pin: 14, output, "HO1", 400, -300, 300, -300
+                pin: 15, power, "VB1", 400, -700, 300, -700
+                pin: 16, "CSH1", 400, -800, 300, -800
+                pin: 17, output, "LO1", 400, 600, 300, 600
+                pin: 29, "OTP", -400, 400, -300, 400
+                pin: 30, power, "COM", 0, 900, 0, 800
+                pin: 31, power, "VCC", 400, 200, 300, 200
+                pin: 32, "DT", -400, 700, -300, 700
+                pin: 33, "OCSET", -400, 600, -300, 600
+                pin: 34, power, "VREF", -400, 500, -300, 500
+                pin: 41, power, "GND", -400, -200, -300, -200
+                pin: 42, power, "VSS", -400, 300, -300, 300
+                pin: 43, power, "VAA", -400, -800, -300, -800
+                pin: 44, input, "IN1", -400, -600, -300, -600
+                pin: 45, output, "COMP1", -400, -500, -300, -500
+                pin: 46, output, "CLIP1", -400, -300, -300, -300
+                pin: 47, "CSD", -400, -100, -300, -100
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        unit:
+            pins: 17
+            display: create graphic (params):
+                pin: 2, output, "OTW", -400, -200, -300, -200
+                pin: 3, output, "FAULT", -400, -100, -300, -100
+                pin: 4, output, "CKO", -400, 700, -300, 700
+                pin: 5, output, "X1B", -400, 200, -300, 200
+                pin: 6, input, "X1A", -400, 0, -300, 0
+                pin: 7, output, "X2B", -400, 500, -300, 500
+                pin: 8, input, "X2A", -400, 300, -300, 300
+                pin: 9, input, "XSL", -400, 600, -300, 600
+                pin: 18, power, "VCC2", 400, 200, 300, 200
+                pin: 20, output, "LO2", 400, 600, 300, 600
+                pin: 21, "CSH2", 400, -800, 300, -800
+                pin: 22, power, "VB2", 400, -700, 300, -700
+                pin: 23, output, "HO2", 400, -300, 300, -300
+                pin: 26, "VS2", 400, -200, 300, -200
+                pin: 38, output, "CLIP2", -400, -300, -300, -300
+                pin: 39, output, "COMP2", -400, -500, -300, -500
+                pin: 40, input, "IN2", -400, -600, -300, -600
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:Infineon_MLPQ-48-1EP_7x7mm_P0.5mm_EP5.55x5.55mm"
+            description: "2 CH Digital Audio Amplifier, PWM Modulator, ±100V, 0.5/0.6A, MLPQ-48"
+            datasheet: "https://www.infineon.com/dgdl/irs2052mpbf.pdf?fileId=5546d462533600a401535675d3b32788"
+            value: "IRS2052M"
+            refdesPrefix: "U"
+
+# Protected Digital Audio Amplifier, PWM Modulator, ±100V, 1.0/1.2A, PDIP-16
+def IRS2092():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -900, 600, 1700
+            pin: 1, power, "VAA", -400, -800, -300, -800
+            pin: 2, power, "GND", -400, -200, -300, -200
+            pin: 3, input, "IN-", -400, -600, -300, -600
+            pin: 4, output, "COMP", -400, -500, -300, -500
+            pin: 5, "CSD", -400, -100, -300, -100
+            pin: 6, power, "VSS", -400, 300, -300, 300
+            pin: 7, power, "VREF", -400, 500, -300, 500
+            pin: 8, "OCSET", -400, 600, -300, 600
+            pin: 9, "DT", -400, 700, -300, 700
+            pin: 10, power, "COM", 0, 900, 0, 800
+            pin: 11, output, "LO", 400, 600, 300, 600
+            pin: 12, power, "VCC", 400, 200, 300, 200
+            pin: 13, "VS", 400, -200, 300, -200
+            pin: 14, output, "HO", 400, -300, 300, -300
+            pin: 15, power, "VB", 400, -700, 300, -700
+            pin: 16, "CSH", 400, -800, 300, -800
+            label: params.refdes, 0, -1025, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-16_W7.62mm"
+            description: "Protected Digital Audio Amplifier, PWM Modulator, ±100V, 1.0/1.2A, PDIP-16"
+            datasheet: "http://www.infineon.com/dgdl/irs2092.pdf?fileId=5546d462533600a401535675f1be2790"
+            value: "IRS2092"
+            refdesPrefix: "U"
+
+# Protected Digital Audio Amplifier, PWM Modulator, ±100V, 1.0/1.2A, SOIC-16
+def IRS2092S():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -900, 600, 1700
+            pin: 1, power, "VAA", -400, -800, -300, -800
+            pin: 2, power, "GND", -400, -200, -300, -200
+            pin: 3, input, "IN-", -400, -600, -300, -600
+            pin: 4, output, "COMP", -400, -500, -300, -500
+            pin: 5, "CSD", -400, -100, -300, -100
+            pin: 6, power, "VSS", -400, 300, -300, 300
+            pin: 7, power, "VREF", -400, 500, -300, 500
+            pin: 8, "OCSET", -400, 600, -300, 600
+            pin: 9, "DT", -400, 700, -300, 700
+            pin: 10, power, "COM", 0, 900, 0, 800
+            pin: 11, output, "LO", 400, 600, 300, 600
+            pin: 12, power, "VCC", 400, 200, 300, 200
+            pin: 13, "VS", 400, -200, 300, -200
+            pin: 14, output, "HO", 400, -300, 300, -300
+            pin: 15, power, "VB", 400, -700, 300, -700
+            pin: 16, "CSH", 400, -800, 300, -800
+            label: params.refdes, 0, -1025, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+            description: "Protected Digital Audio Amplifier, PWM Modulator, ±100V, 1.0/1.2A, SOIC-16"
+            datasheet: "http://www.infineon.com/dgdl/irs2092.pdf?fileId=5546d462533600a401535675f1be2790"
+            value: "IRS2092S"
+            refdesPrefix: "U"
+
+# 4 CH Digital Audio Amplifier, PWM Modulator, ±100V, 0.5/0.6A, MLPQ-48
+def IRS2093M():
+    return create component:
+        unit:
+            pins: 17
+            display: create graphic (params):
+                pin: 1, input, "DS", -400, -300, -300, -300
+                pin: 11, "VS1", 400, -200, 300, -200
+                pin: 12, output, "HO1", 400, -300, 300, -300
+                pin: 13, power, "VB1", 400, -700, 300, -700
+                pin: 14, "CSH1", 400, -800, 300, -800
+                pin: 15, output, "LO1", 400, 600, 300, 600
+                pin: 32, power, "COM", 0, 900, 0, 800
+                pin: 33, power, "VCC", 400, 200, 300, 200
+                pin: 34, "DT", -400, 700, -300, 700
+                pin: 35, "OCSET", -400, 600, -300, 600
+                pin: 36, power, "VREF", -400, 500, -300, 500
+                pin: 41, power, "GND", -400, -200, -300, -200
+                pin: 42, power, "VSS", -400, 300, -300, 300
+                pin: 43, power, "VAA", -400, -800, -300, -800
+                pin: 46, input, "IN1", -400, -600, -300, -600
+                pin: 47, output, "COMP1", -400, -500, -300, -500
+                pin: 48, "CSD", -400, -100, -300, -100
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        unit:
+            pins: 8
+            display: create graphic (params):
+                pin: 7, "CSH2", 400, -800, 300, -800
+                pin: 8, power, "VB2", 400, -700, 300, -700
+                pin: 9, output, "HO2", 400, -300, 300, -300
+                pin: 10, "VS2", 400, -200, 300, -200
+                pin: 16, output, "LO2", 400, 600, 300, 600
+                pin: 17, power, "VCC2", 400, 200, 300, 200
+                pin: 44, input, "IN2", -400, -600, -300, -600
+                pin: 45, output, "COMP2", -400, -500, -300, -500
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        unit:
+            pins: 7
+            display: create graphic (params):
+                pin: 22, output, "LO3", 400, 600, 300, 600
+                pin: 23, "CSH3", 400, -800, 300, -800
+                pin: 24, power, "VB3", 400, -700, 300, -700
+                pin: 25, output, "HO3", 400, -300, 300, -300
+                pin: 26, "VS3", 400, -200, 300, -200
+                pin: 37, output, "COMP3", -400, -500, -300, -500
+                pin: 38, input, "IN3", -400, -600, -300, -600
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        unit:
+            pins: 7
+            display: create graphic (params):
+                pin: 21, output, "LO4", 400, 600, 300, 600
+                pin: 27, "VS4", 400, -200, 300, -200
+                pin: 28, output, "HO4", 400, -300, 300, -300
+                pin: 29, power, "VB4", 400, -700, 300, -700
+                pin: 30, "CSH4", 400, -800, 300, -800
+                pin: 39, output, "COMP4", -400, -500, -300, -500
+                pin: 40, input, "IN4", -400, -600, -300, -600
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:Infineon_MLPQ-48-1EP_7x7mm_P0.5mm_EP5.55x5.55mm"
+            description: "4 CH Digital Audio Amplifier, PWM Modulator, ±100V, 0.5/0.6A, MLPQ-48"
+            datasheet: "https://www.infineon.com/dgdl/irs2093mpbf.pdf?fileId=5546d462533600a401535675fb892793"
+            value: "IRS2093M"
+            refdesPrefix: "U"
+
+# Protected Digital Audio Driver, ±100V, 1.0/1.2A, SOIC-16
+def IRS20957S():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -800, 600, 1500
+            pin: 1, power, "VDD", -400, -700, -300, -700
+            pin: 2, "CSD", -400, -200, -300, -200
+            pin: 3, input, "IN", -400, -500, -300, -500
+            pin: 4, power, "VSS", -400, 200, -300, 200
+            pin: 6, power, "VREF", -400, 400, -300, 400
+            pin: 7, "OCSET", -400, 500, -300, 500
+            pin: 8, "DT", -400, 600, -300, 600
+            pin: 9, power, "COM", 0, 800, 0, 700
+            pin: 10, output, "LO", 400, 500, 300, 500
+            pin: 11, power, "VCC", 400, 100, 300, 100
+            pin: 13, "VS", 400, -200, 300, -200
+            pin: 14, output, "HO", 400, -300, 300, -300
+            pin: 15, power, "VB", 400, -600, 300, -600
+            pin: 16, "CSH", 400, -700, 300, -700
+            label: params.refdes, 0, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+            description: "Protected Digital Audio Driver, ±100V, 1.0/1.2A, SOIC-16"
+            datasheet: "http://www.infineon.com/dgdl/irs20957spbf.pdf?fileId=5546d462533600a401535676143e2799"
+            value: "IRS20957S"
+            refdesPrefix: "U"
+
+# Class D Audio Driver, ±100V, 2.0/2.0A, SOIC-16
+def IRS20965S():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -800, 600, 1500
+            pin: 1, power, "VDD", -400, -700, -300, -700
+            pin: 2, "CSD", -400, -200, -300, -200
+            pin: 3, output, "OC", -400, -300, -300, -300
+            pin: 4, input, "HIN", -400, -600, -300, -600
+            pin: 5, input, "LIN", -400, -500, -300, -500
+            pin: 6, power, "VSS", -400, 200, -300, 200
+            pin: 7, power, "VREF", -400, 400, -300, 400
+            pin: 8, "OCSET", -400, 500, -300, 500
+            pin: 9, power, "COM", 0, 800, 0, 700
+            pin: 10, output, "LO", 400, 500, 300, 500
+            pin: 11, power, "VCC", 400, 100, 300, 100
+            pin: 12, input, "STP", -400, 600, -300, 600
+            pin: 13, "VS", 400, -200, 300, -200
+            pin: 14, output, "HO", 400, -300, 300, -300
+            pin: 15, power, "VB", 400, -600, 300, -600
+            pin: 16, "CSH", 400, -700, 300, -700
+            label: params.refdes, 0, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+            description: "Class D Audio Driver, ±100V, 2.0/2.0A, SOIC-16"
+            datasheet: "https://www.infineon.com/dgdl/irs20965spbf.pdf?fileId=5546d462533600a4015356761d8b279b"
+            value: "IRS20965S"
+            refdesPrefix: "U"
+
+# Class D Audio IC, PWM Modulator, ±200V, 0.5/0.6A, MLPQ-32
+def IRS2452AM():
+    return create component:
+        unit:
+            pins: 19
+            display: create graphic (params):
+                pin: 4, power, "VSS", -400, 300, -300, 300
+                pin: 5, power, "VAA", -400, -800, -300, -800
+                pin: 7, power, "GND", -400, -200, -300, -200
+                pin: 8, input, "IN+1", -400, -700, -300, -700
+                pin: 9, input, "IN-1", -400, -600, -300, -600
+                pin: 10, output, "COMP1", -400, -500, -300, -500
+                pin: 11, "CSD", -400, -100, -300, -100
+                pin: 12, input, "BTL", -400, -400, -300, -400
+                pin: 13, "CSH1", 400, -800, 300, -800
+                pin: 14, power, "VB1", 400, -700, 300, -700
+                pin: 15, output, "HO1", 400, -300, 300, -300
+                pin: 16, "VS1", 400, -200, 300, -200
+                pin: 17, "CSL1", 400, 100, 300, 100
+                pin: 18, output, "LO1", 400, 600, 300, 600
+                pin: 20, power, "COM", 0, 900, 0, 800
+                pin: 22, power, "VCC", 400, 200, 300, 200
+                pin: 23, "OTP", -400, 400, -300, 400
+                pin: 24, "DT", -400, 700, -300, 700
+                pin: 31, input, "A/B", -400, -300, -300, -300
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        unit:
+            pins: 10
+            display: create graphic (params):
+                pin: 1, output, "COMP2", -400, -500, -300, -500
+                pin: 2, input, "IN-2", -400, -600, -300, -600
+                pin: 3, input, "IN+2", -400, -700, -300, -700
+                pin: 25, output, "LO2", 400, 600, 300, 600
+                pin: 26, "CSL2", 400, 100, 300, 100
+                pin: 27, "VS2", 400, -200, 300, -200
+                pin: 28, output, "HO2", 400, -300, 300, -300
+                pin: 29, power, "VB2", 400, -700, 300, -700
+                pin: 30, "CSH2", 400, -800, 300, -800
+                pin: 32, input, "CLK", -400, -300, -300, -300
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:Infineon_MLPQ-40-32-1EP_7x7mm_P0.5mm"
+            description: "Class D Audio IC, PWM Modulator, ±200V, 0.5/0.6A, MLPQ-32"
+            datasheet: "https://www.infineon.com/dgdl/Infineon-IRS2452AM-DS-v01_00-EN.pdf?fileId=5546d462584d1d4a01584ee4f1f00713"
+            value: "IRS2452AM"
+            refdesPrefix: "U"
+
+# 1.2W, 2.7-5.5V, Audio Power Amplifier, Active-Low Standby, JEITA SOIC-8 (SOP-8)
+def IS31AP4991NegativeGRLS2():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            line: 150, 130, 190, 130
+            line: 170, -150, 170, -110
+            line: 190, -130, 150, -130
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            path: "M", 150, 25, "L", 150, 100, "L", 200, 100
+            path: "M", 200, -100, "L", 150, -100, "L", 150, -25
+            pin: 1, input, "+", -300, -100, -200, -100
+            pin: 2, output, 300, 100, 200, 100
+            pin: 3, input, "-", -300, 100, -200, 100
+            pin: 4, power, "GND", -100, 300, -100, 150
+            pin: 5, "BYP", 0, 300, 0, 100
+            pin: 6, output, 300, -100, 200, -100
+            pin: 7, input, "~{SDB}", 0, -300, 0, -100
+            pin: 8, power, "V+", -100, -300, -100, -150
+            label: params.refdes, 200, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:JEITA_SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "1.2W, 2.7-5.5V, Audio Power Amplifier, Active-Low Standby, JEITA SOIC-8 (SOP-8)"
+            datasheet: "http://www.issi.com/WW/pdf/31AP4991.pdf"
+            value: "IS31AP4991-GRLS2"
+            refdesPrefix: "U"
+
+# 1.2W, 2.7-5.5V, Audio Power Amplifier, Active-Low Standby, MSOP-8
+def IS31AP4991NegativeSLS2():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            line: 150, -130, 190, -130
+            line: 150, 130, 190, 130
+            line: 170, -110, 170, -150
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            path: "M", 150, 25, "L", 150, 100, "L", 200, 100
+            path: "M", 200, -100, "L", 150, -100, "L", 150, -25
+            pin: 1, input, "~{SDB}", 0, -300, 0, -100
+            pin: 2, "BYP", 0, 300, 0, 100
+            pin: 3, input, "+", -300, -100, -200, -100
+            pin: 4, input, "-", -300, 100, -200, 100
+            pin: 5, output, 300, 100, 200, 100
+            pin: 6, power, "V+", -100, -300, -100, -150
+            pin: 7, power, "GND", -100, 300, -100, 150
+            pin: 8, output, 300, -100, 200, -100
+            label: params.refdes, 200, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "1.2W, 2.7-5.5V, Audio Power Amplifier, Active-Low Standby, MSOP-8"
+            datasheet: "http://www.issi.com/WW/pdf/31AP4991.pdf"
+            value: "IS31AP4991-SLS2"
+            refdesPrefix: "U"
+
+# 20W Audio Power Amplifier, TO-220-5
+def LM1875():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 1, input, "+", -300, -100, -200, -100
+            pin: 2, input, "-", -300, 100, -200, 100
+            pin: 3, power, "V-", -100, 300, -100, 150
+            pin: 4, output, 300, 0, 200, 0
+            pin: 5, power, "V+", -100, -300, -100, -150
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical"
+            description: "20W Audio Power Amplifier, TO-220-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm1875.pdf"
+            value: "LM1875"
+            refdesPrefix: "U"
+
+# Overture Audio Power Amplifier Series Dual 20W Audio Power Amplifier with Mute and Standby Modes, TO-220-15
+def LM1876():
+    return create component:
+        unit:
+            pins: 8
+            display: create graphic (params):
+                pin: 2, power, "V+", -100, -300, -100, -150
+                pin: 3, output, 300, 0, 200, 0
+                pin: 4, power, "V-", -100, 300, -100, 150
+                pin: 5, power, "GND", 0, 300, 0, 100
+                pin: 6, input, "MUTE", 100, -300, 100, -50
+                pin: 7, input, "-", -300, 100, -200, 100
+                pin: 8, input, "+", -300, -100, -200, -100
+                pin: 9, input, "STBY", 0, -300, 0, -100
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 7
+            display: create graphic (params):
+                pin: 1, output, 300, 0, 200, 0
+                pin: 10, power, "GND", 0, 300, 0, 100
+                pin: 11, input, "MUTE", 100, -300, 100, -50
+                pin: 12, input, "-", -300, 100, -200, 100
+                pin: 13, input, "+", -300, -100, -200, -100
+                pin: 14, input, "STBY", 0, -300, 0, -100
+                pin: 15, power, "V+", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-15_P2.54x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+            description: "Overture Audio Power Amplifier Series Dual 20W Audio Power Amplifier with Mute and Standby Modes, TO-220-15"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm1876.pdf"
+            value: "LM1876"
+            refdesPrefix: "U"
+
+# Dual Audio Power Amplifier, PDIP-14/SOIC-14
+def LM1877():
+    return create component:
+        unit:
+            pins: 4
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 1, input, "BIAS", 0, -300, 0, -100
+                pin: 2, output, 300, 0, 200, 0
+                pin: 6, input, "+", -300, -100, -200, -100
+                pin: 7, input, "-", -300, 100, -200, 100
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 8, input, "-", -300, 100, -200, 100
+                pin: 9, input, "+", -300, -100, -200, -100
+                pin: 13, output, 300, 0, 200, 0
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                pin: 3, power, "GND", -100, 300, -100, 150
+                pin: 14, power, "V+", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Dual Audio Power Amplifier, PDIP-14/SOIC-14"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm1877.pdf"
+            value: "LM1877"
+            refdesPrefix: "U"
+
+# Overture Audio Power Amplifier Series High-Performance 40W Audio Power Amplifier w/Mute, TO-220-11
+def LM2876():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 1, power, "V+", -100, -300, -100, -150
+            pin: 3, output, 300, 0, 200, 0
+            pin: 4, power, "V-", -100, 300, -100, 150
+            pin: 7, power, "GND", 0, 300, 0, 100
+            pin: 8, input, "MUTE", 0, -300, 0, -100
+            pin: 9, input, "-", -300, 100, -200, 100
+            pin: 10, input, "+", -300, -100, -200, -100
+            label: params.refdes, 200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-11_P3.4x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+            description: "Overture Audio Power Amplifier Series High-Performance 40W Audio Power Amplifier w/Mute, TO-220-11"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm2876.pdf"
+            value: "LM2876"
+            refdesPrefix: "U"
+
+# 2.5W Audio Power Amplifier, PDIP-14
+def LM380N():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 1, "BYPASS", 0, -300, 0, -100
+            pin: 2, input, "+", -300, -100, -200, -100
+            pin: 3, power, "GND", 0, 300, 0, 100
+            pin: 6, input, "-", -300, 100, -200, 100
+            pin: 7, power, "GND", -100, 300, -100, 150
+            pin: 8, output, 300, 0, 200, 0
+            pin: 14, power, "VS", -100, -300, -100, -150
+            label: params.refdes, 250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-14_W7.62mm"
+            description: "2.5W Audio Power Amplifier, PDIP-14"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm380.pdf"
+            value: "LM380N"
+            refdesPrefix: "U"
+
+# 2.5W Audio Power Amplifier, PDIP-8
+def LM380NNegative8():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 2, input, "+", -300, -100, -200, -100
+            pin: 3, input, "-", -300, 100, -200, 100
+            pin: 4, power, "GND", -100, 300, -100, 150
+            pin: 5, power, "GND", 0, 300, 0, 100
+            pin: 6, output, 300, 0, 200, 0
+            pin: 7, power, "VS", -100, -300, -100, -150
+            pin: 8, "BYPASS", 0, -300, 0, -100
+            label: params.refdes, 250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "2.5W Audio Power Amplifier, PDIP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm380.pdf"
+            value: "LM380N-8"
+            refdesPrefix: "U"
+
+# 5W Audio Power Amplifier, PDIP-14
+def LM384():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 1, "BYPASS", 0, -300, 0, -100
+            pin: 2, input, "+", -300, -100, -200, -100
+            pin: 3, power, "GND", 0, 300, 0, 100
+            pin: 6, input, "-", -300, 100, -200, 100
+            pin: 7, power, "GND", -100, 300, -100, 150
+            pin: 8, output, 300, 0, 200, 0
+            pin: 14, power, "VS", -100, -300, -100, -150
+            label: params.refdes, 200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-14_W7.62mm"
+            description: "5W Audio Power Amplifier, PDIP-14"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm384.pdf"
+            value: "LM384"
+            refdesPrefix: "U"
+
+# Low Voltage Audio Power Amplifier, DIP-8/SOIC-8/SSOP-8
+def LM386():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+            pin: 1, input, "GAIN", 0, 300, 0, 100
+            pin: 2, input, "-", -300, 100, -200, 100
+            pin: 3, input, "+", -300, -100, -200, -100
+            pin: 4, power, "GND", -100, 300, -100, 150
+            pin: 5, output, 300, 0, 200, 0
+            pin: 6, power, "V+", -100, -300, -100, -150
+            pin: 7, input, "BYPASS", 0, -300, 0, -100
+            pin: 8, input, "GAIN", 100, 300, 100, 50
+            label: params.refdes, 50, -300, anchor="middle", vanchor="middle"
+        params:
+            description: "Low Voltage Audio Power Amplifier, DIP-8/SOIC-8/SSOP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm386.pdf"
+            value: "LM386"
+            refdesPrefix: "U"
+
+# Overture Audio Power Amplifier Series High-Performance 68W Audio Power Amplifier w/Mute, TO-220-11
+def LM3886():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 1, power, "V+", -100, -300, -100, -150
+            pin: 3, output, 300, 0, 200, 0
+            pin: 4, power, "V-", -100, 300, -100, 150
+            pin: 7, power, "GND", 0, 300, 0, 100
+            pin: 8, input, "MUTE", 0, -300, 0, -100
+            pin: 9, input, "-", -300, 100, -200, 100
+            pin: 10, input, "+", -300, -100, -200, -100
+            label: params.refdes, 200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-11_P3.4x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+            description: "Overture Audio Power Amplifier Series High-Performance 68W Audio Power Amplifier w/Mute, TO-220-11"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm3886.pdf"
+            value: "LM3886"
+            refdesPrefix: "U"
+
+# Stereo 11W Audio Power Amplifier, TO-263-7
+def LM4752TS():
+    return create component:
+        unit:
+            pins: 3
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 5, input, "BIAS", 0, 300, 0, 100
+                pin: 6, input, "+", -300, 0, -200, 0
+                pin: 7, output, 300, 0, 200, 0
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 1, output, 300, 0, 200, 0
+                pin: 2, input, "+", -300, 0, -200, 0
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                pin: 3, power, "V+", -100, -300, -100, -150
+                pin: 4, power, "GND", -100, 300, -100, 150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:TO-263-7_TabPin4"
+            description: "Stereo 11W Audio Power Amplifier, TO-263-7"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4752.pdf"
+            value: "LM4752TS"
+            refdesPrefix: "U"
+
+# Stereo 11W Audio Power Amplifier with Mute, TO-263-9
+def LM4755TS():
+    return create component:
+        unit:
+            pins: 4
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 2, input, "MUTE", 0, -300, 0, -100
+                pin: 6, input, "BIAS", 0, 300, 0, 100
+                pin: 7, input, "+", -300, 0, -200, 0
+                pin: 8, output, 300, 0, 200, 0
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 1, output, 300, 0, 200, 0
+                pin: 3, input, "+", -300, 0, -200, 0
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                pin: 4, power, "V+", -100, -300, -100, -150
+                pin: 5, power, "GND", -100, 300, -100, 150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:TO-263-9_TabPin5"
+            description: "Stereo 11W Audio Power Amplifier with Mute, TO-263-9"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4755.pdf"
+            value: "LM4755TS"
+            refdesPrefix: "U"
+
+# Overture Audio Power Amplifier Series Dual 40W Audio Power Amplifier with Mute, TO-220-15
+def LM4766():
+    return create component:
+        unit:
+            pins: 7
+            display: create graphic (params):
+                pin: 2, power, "V+", -100, -300, -100, -150
+                pin: 3, output, 300, 0, 200, 0
+                pin: 4, power, "V-", -100, 300, -100, 150
+                pin: 5, power, "GND", 0, 300, 0, 100
+                pin: 6, input, "MUTE", 0, -300, 0, -100
+                pin: 7, input, "-", -300, 100, -200, 100
+                pin: 8, input, "+", -300, -100, -200, -100
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 1, output, 300, 0, 200, 0
+                pin: 10, power, "GND", 0, 300, 0, 100
+                pin: 11, input, "MUTE", 0, -300, 0, -100
+                pin: 12, input, "-", -300, 100, -200, 100
+                pin: 13, input, "+", -300, -100, -200, -100
+                pin: 15, power, "V+", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-15_P2.54x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+            description: "Overture Audio Power Amplifier Series Dual 40W Audio Power Amplifier with Mute, TO-220-15"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4766.pdf"
+            value: "LM4766"
+            refdesPrefix: "U"
+
+# Boomer Dual 105mW Headphone Amplifier with Active-High Shutdown Mode, VSSOP-8
+def LM4810():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, output, "VOUT1", 400, -200, 300, -200
+            pin: 2, input, "VIN1", -400, -200, -300, -200
+            pin: 3, "BYPASS", 400, 200, 300, 200
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, input, "SHDN", -400, 200, -300, 200
+            pin: 6, input, "VIN2", -400, 0, -300, 0
+            pin: 7, output, "VOUT2", 400, 0, 300, 0
+            pin: 8, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-8_3x3mm_P0.65mm"
+            description: "Boomer Dual 105mW Headphone Amplifier with Active-High Shutdown Mode, VSSOP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4810.pdf"
+            value: "LM4810"
+            refdesPrefix: "U"
+
+# Boomer Dual 105mW Headphone Amplifier with Digital Volume Control and Shutdown Mode, VSSOP-10
+def LM4811():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, output, "VOUT1", 400, -200, 300, -200
+            pin: 2, input, "VIN1", -400, -200, -300, -200
+            pin: 3, "BYPASS", 400, 200, 300, 200
+            pin: 4, input, "CLOCK", -400, 300, -300, 300
+            pin: 5, power, "GND", 0, 500, 0, 400
+            pin: 6, input, "UP/DN", -400, 200, -300, 200
+            pin: 7, input, "SHDN", -400, 100, -300, 100
+            pin: 8, input, "VIN2", -400, 0, -300, 0
+            pin: 9, output, "VOUT2", 400, 0, 300, 0
+            pin: 10, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+            description: "Boomer Dual 105mW Headphone Amplifier with Digital Volume Control and Shutdown Mode, VSSOP-10"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4811.pdf"
+            value: "LM4811"
+            refdesPrefix: "U"
+
+# Boomer Audio Power Amplifier Series 7.5W Mono-BTL or 3.1W Stereo Audio Power Amplifier, TO-263-9
+def LM4950TS():
+    return create component:
+        unit:
+            pins: 4
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 1, input, "VINA", -300, 0, -200, 0
+                pin: 2, input, "~{SHDN}", 0, -300, 0, -100
+                pin: 3, output, 300, 0, 200, 0
+                pin: 8, "BYP", 0, 300, 0, 100
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 7, output, 300, 0, 200, 0
+                pin: 9, input, "VINB", -300, 0, -200, 0
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                pin: 4, power, "GND", -100, 300, -100, 150
+                pin: 6, power, "VDD", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:TO-263-9_TabPin5"
+            description: "Boomer Audio Power Amplifier Series 7.5W Mono-BTL or 3.1W Stereo Audio Power Amplifier, TO-263-9"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4950.pdf"
+            value: "LM4950TS"
+            refdesPrefix: "U"
+
+# Boomer 2 Watt Audio Power Amplifier with Selectable Shutdown Logic Level, DSBGA-9
+def LM4990ITL():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            path: "M", 150, 25, "L", 150, 100, "L", 200, 100
+            path: "M", 200, -100, "L", 150, -100, "L", 150, -25
+            line: 150, 130, 190, 130
+            line: 170, -150, 170, -110
+            line: 190, -130, 150, -130
+            pin: 1, input, "+", -300, -100, -200, -100
+            pin: 2, input, "-", -300, 100, -200, 100
+            pin: 3, power, "V+", -100, -300, -100, -150
+            pin: 4, power, "GND", -100, 300, -100, 150
+            pin: 5, input, "~{SHDN}", 0, -300, 0, -100
+            pin: 6, input, "BYP", 0, 300, 0, 100
+            pin: 7, output, 300, -100, 200, -100
+            pin: 8, output, 300, 100, 200, 100
+            label: params.refdes, 200, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:Texas_DSBGA-9_1.4715x1.4715mm_Layout3x3_P0.5mm"
+            description: "Boomer 2 Watt Audio Power Amplifier with Selectable Shutdown Logic Level, DSBGA-9"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4990.pdf"
+            value: "LM4990ITL"
+            refdesPrefix: "U"
+
+# Boomer 2 Watt Audio Power Amplifier with Selectable Shutdown Logic Level, WSON-10
+def LM4990LD():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            path: "M", 150, 25, "L", 150, 100, "L", 200, 100
+            path: "M", 200, -100, "L", 150, -100, "L", 150, -25
+            line: 150, 130, 190, 130
+            line: 170, -150, 170, -110
+            line: 190, -130, 150, -130
+            pin: 1, input, "SHDN", 0, -300, 0, -100
+            pin: 2, input, "BYP", 0, 300, 0, 100
+            pin: 3, input, "SD", 100, -300, 100, -50
+            pin: 4, input, "+", -300, -100, -200, -100
+            pin: 5, input, "-", -300, 100, -200, 100
+            pin: 6, output, 300, 100, 200, 100
+            pin: 8, power, "V+", -100, -300, -100, -150
+            pin: 9, power, "GND", -100, 300, -100, 150
+            pin: 10, output, 300, -100, 200, -100
+            pin: 11, power, 100, 300, 100, 50
+            label: params.refdes, 300, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-10-1EP_4x3mm_P0.5mm_EP2.2x2mm"
+            description: "Boomer 2 Watt Audio Power Amplifier with Selectable Shutdown Logic Level, WSON-10"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4990.pdf"
+            value: "LM4990LD"
+            refdesPrefix: "U"
+
+# Boomer 2 Watt Audio Power Amplifier with Selectable Shutdown Logic Level, MSOP-10
+def LM4990MH():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            path: "M", 150, 25, "L", 150, 100, "L", 200, 100
+            path: "M", 200, -100, "L", 150, -100, "L", 150, -25
+            line: 150, 130, 190, 130
+            line: 170, -150, 170, -110
+            line: 190, -130, 150, -130
+            pin: 1, input, "~{SHDN}", 0, -300, 0, -100
+            pin: 2, input, "BYP", 0, 300, 0, 100
+            pin: 3, input, "SD", 100, -300, 100, -50
+            pin: 4, input, "+", -300, -100, -200, -100
+            pin: 5, input, "-", -300, 100, -200, 100
+            pin: 6, output, 300, 100, 200, 100
+            pin: 8, power, "V+", -100, -300, -100, -150
+            pin: 9, power, "GND", -100, 300, -100, 150
+            pin: 10, output, 300, -100, 200, -100
+            pin: 11, power, 100, 300, 100, 50
+            label: params.refdes, 300, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm"
+            description: "Boomer 2 Watt Audio Power Amplifier with Selectable Shutdown Logic Level, MSOP-10"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4990.pdf"
+            value: "LM4990MH"
+            refdesPrefix: "U"
+
+# Boomer 2 Watt Audio Power Amplifier with Selectable Shutdown Logic Level, VSSOP-8
+def LM4990MM():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            path: "M", 150, 25, "L", 150, 100, "L", 200, 100
+            path: "M", 200, -100, "L", 150, -100, "L", 150, -25
+            line: 150, 130, 190, 130
+            line: 170, -150, 170, -110
+            line: 190, -130, 150, -130
+            pin: 1, input, "~{SHDN}", 0, -300, 0, -100
+            pin: 2, input, "BYP", 0, 300, 0, 100
+            pin: 3, input, "+", -300, -100, -200, -100
+            pin: 4, input, "-", -300, 100, -200, 100
+            pin: 5, output, 300, 100, 200, 100
+            pin: 6, power, "V+", -100, -300, -100, -150
+            pin: 7, power, "GND", -100, 300, -100, 150
+            pin: 8, output, 300, -100, 200, -100
+            label: params.refdes, 200, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-8_3x3mm_P0.65mm"
+            description: "Boomer 2 Watt Audio Power Amplifier with Selectable Shutdown Logic Level, VSSOP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4990.pdf"
+            value: "LM4990MM"
+            refdesPrefix: "U"
+
+# High-Performance, High-Fidelity, High-Current Headphone Buffer, 250mA, TO-263
+def LME49600():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 1, "BW", 0, 300, 0, 100
+            pin: 2, input, "IN", -300, 0, -200, 0
+            pin: 3, power, "V-", -100, 300, -100, 150
+            pin: 4, output, 300, 0, 200, 0
+            pin: 5, power, "V+", -100, -300, -100, -150
+            label: params.refdes, 250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:TO-263-5_TabPin3"
+            description: "High-Performance, High-Fidelity, High-Current Headphone Buffer, 250mA, TO-263"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lme49600.pdf"
+            value: "LME49600"
+            refdesPrefix: "U"
+
+# Filterless and High-Efficiency +4V to +18V Audio Amplifier with Analog Input, QFN-64
+def MA12040():
+    return create component:
+        pins: 49
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1700, 800, 3400
+            pin: 1, power, "PVSS", 100, 1800, 100, 1700
+            pin: 3, "CF0AN", 500, -1400, 400, -1400
+            pin: 4, output, "OUT0A", 500, -1300, 400, -1300
+            pin: 6, "CF0AP", 500, -1600, 400, -1600
+            pin: 7, power, "PVDD", 0, -1800, 0, -1700
+            pin: 9, "CF0BP", 500, -1100, 400, -1100
+            pin: 10, output, "OUT0B", 500, -800, 400, -800
+            pin: 12, "CF0BN", 500, -900, 400, -900
+            pin: 15, output, "~{CLIP}", -500, -200, -400, -200
+            pin: 16, output, "~{ERROR}", -500, -100, -400, -100
+            pin: 17, power, "AVDD", -200, -1800, -200, -1700
+            pin: 18, "CMSE", -500, 1500, -400, 1500
+            pin: 19, power, "AVSS", -100, 1800, -100, 1700
+            pin: 20, "CREF", -500, 1600, -400, 1600
+            pin: 21, input, "IN0A", -500, -1300, -400, -1300
+            pin: 22, input, "IN0B", -500, -1100, -400, -1100
+            pin: 23, input, "IN1A", -500, -900, -400, -900
+            pin: 24, input, "IN1B", -500, -700, -400, -700
+            pin: 26, power, "DVSS", 0, 1800, 0, 1700
+            pin: 27, input, "SCL", -500, 400, -400, 400
+            pin: 28, input, "AD0", -500, 700, -400, 700
+            pin: 29, input, "AD1", -500, 800, -400, 800
+            pin: 30, io, "SDA", -500, 500, -400, 500
+            pin: 31, input, "CLKM/S", -500, -400, -400, -400
+            pin: 32, io, "CLKIO", -500, -500, -400, -500
+            pin: 33, input, "~{ENABLE}", -500, 100, -400, 100
+            pin: 34, input, "~{MUTE}", -500, 200, -400, 200
+            pin: 37, "CF1BN", 500, 100, 400, 100
+            pin: 38, output, "OUT1B", 500, 200, 400, 200
+            pin: 40, "CF1BP", 500, -100, 400, -100
+            pin: 41, power, "PVDD", 100, -1800, 100, -1700
+            pin: 43, "CF1AP", 500, -600, 400, -600
+            pin: 44, output, "OUT1A", 500, -300, 400, -300
+            pin: 46, "CF1AN", 500, -400, 400, -400
+            pin: 49, "NC", -500, -1600, -400, -1600
+            pin: 50, input, "MSEL1", -500, 1100, -400, 1100
+            pin: 51, input, "MSEL0", -500, 1000, -400, 1000
+            pin: 52, "CGD1N", 500, 700, 400, 700
+            pin: 53, "CGD1P", 500, 500, 400, 500
+            pin: 54, "VGDC", -500, 1300, -400, 1300
+            pin: 55, power, "DVDD", -100, -1800, -100, -1700
+            pin: 56, "CDC", -500, 1400, -400, 1400
+            pin: 57, "CFDCP", 500, 800, 400, 800
+            pin: 58, "CFDCN", 500, 1000, 400, 1000
+            pin: 60, "CGD0P", 500, 1100, 400, 1100
+            pin: 61, "CGD0N", 500, 1300, 400, 1300
+            pin: 62, "CFGDP", 500, 1400, 400, 1400
+            pin: 63, "CFGDN", 500, 1600, 400, 1600
+            pin: 64, "NC", -500, -1500, -400, -1500
+            label: params.refdes, -400, -1750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP5.45x5.45mm"
+            description: "Filterless and High-Efficiency +4V to +18V Audio Amplifier with Analog Input, QFN-64"
+            datasheet: "https://www.infineon.com/dgdl/Infineon-MA12040-DS-v01_00-EN.pdf?fileId=5546d46264a8de7e0164b7467a3d617c"
+            value: "MA12040"
+            refdesPrefix: "U"
+
+# Filterless and High-Efficiency +4V to +18V Audio Amplifier with I2S Digital Input, QFN-64
+def MA12040P():
+    return create component:
+        pins: 49
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1700, 800, 3400
+            pin: 1, power, "PVSS", 100, 1800, 100, 1700
+            pin: 3, "CF0AN", 500, -1400, 400, -1400
+            pin: 4, output, "OUT0A", 500, -1300, 400, -1300
+            pin: 6, "CF0AP", 500, -1600, 400, -1600
+            pin: 7, power, "PVDD", 0, -1800, 0, -1700
+            pin: 9, "CF0BP", 500, -1100, 400, -1100
+            pin: 10, output, "OUT0B", 500, -800, 400, -800
+            pin: 12, "CF0BN", 500, -900, 400, -900
+            pin: 15, output, "~{CLIP}", -500, -200, -400, -200
+            pin: 16, output, "~{ERROR}", -500, -100, -400, -100
+            pin: 17, power, "AVDD", -200, -1800, -200, -1700
+            pin: 18, "CMSE", -500, 1500, -400, 1500
+            pin: 19, power, "AVSS", -100, 1800, -100, 1700
+            pin: 20, "CREF", -500, 1600, -400, 1600
+            pin: 21, input, "SCLK", -500, -1300, -400, -1300
+            pin: 22, input, "WS", -500, -1100, -400, -1100
+            pin: 23, input, "SD0", -500, -900, -400, -900
+            pin: 24, input, "SD1", -500, -700, -400, -700
+            pin: 26, power, "DVSS", 0, 1800, 0, 1700
+            pin: 27, input, "SCL", -500, 400, -400, 400
+            pin: 28, input, "AD0", -500, 700, -400, 700
+            pin: 29, input, "AD1", -500, 800, -400, 800
+            pin: 30, io, "SDA", -500, 500, -400, 500
+            pin: 31, input, "CLKM/S", -500, -400, -400, -400
+            pin: 32, input, "CLK", -500, -500, -400, -500
+            pin: 33, input, "~{ENABLE}", -500, 100, -400, 100
+            pin: 34, input, "~{MUTE}", -500, 200, -400, 200
+            pin: 37, "CF1BN", 500, 100, 400, 100
+            pin: 38, output, "OUT1B", 500, 200, 400, 200
+            pin: 40, "CF1BP", 500, -100, 400, -100
+            pin: 41, power, "PVDD", 100, -1800, 100, -1700
+            pin: 43, "CF1AP", 500, -600, 400, -600
+            pin: 44, output, "OUT1A", 500, -300, 400, -300
+            pin: 46, "CF1AN", 500, -400, 400, -400
+            pin: 49, "NC", -500, -1600, -400, -1600
+            pin: 50, input, "MSEL1", -500, 1100, -400, 1100
+            pin: 51, input, "MSEL0", -500, 1000, -400, 1000
+            pin: 52, "CGD1N", 500, 700, 400, 700
+            pin: 53, "CGD1P", 500, 500, 400, 500
+            pin: 54, "VGDC", -500, 1300, -400, 1300
+            pin: 55, power, "DVDD", -100, -1800, -100, -1700
+            pin: 56, "CDC", -500, 1400, -400, 1400
+            pin: 57, "CFDCP", 500, 800, 400, 800
+            pin: 58, "CFDCN", 500, 1000, 400, 1000
+            pin: 60, "CGD0P", 500, 1100, 400, 1100
+            pin: 61, "CGD0N", 500, 1300, 400, 1300
+            pin: 62, "CFGDP", 500, 1400, 400, 1400
+            pin: 63, "CFGDN", 500, 1600, 400, 1600
+            pin: 64, "NC", -500, -1500, -400, -1500
+            label: params.refdes, -400, -1750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP5.45x5.45mm"
+            description: "Filterless and High-Efficiency +4V to +18V Audio Amplifier with I2S Digital Input, QFN-64"
+            datasheet: "https://www.infineon.com/dgdl/Infineon-MA12040P-DS-v01_00-EN.pdf?fileId=5546d46264a8de7e0164b74ff0e561a2"
+            value: "MA12040P"
+            refdesPrefix: "U"
+
+# Stereo class D power amplifier, 1.3W, TQFN-24
+def MAX9701xTG():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -600, 1000, 1200
+            pin: 1, input, "~{SHDN}", -600, 400, -500, 400
+            pin: 2, input, "SYNC", -600, 500, -500, 500
+            pin: 4, power, "OUTL+", 600, -300, 500, -300
+            pin: 5, power, "PVDD", 100, -700, 100, -600
+            pin: 6, power, "PGND", 100, 700, 100, 600
+            pin: 7, power, "OUTL-", 600, -200, 500, -200
+            pin: 9, power, "GND", -100, 700, -100, 600
+            pin: 10, output, "SYNC_OUT", 600, 300, 500, 300
+            pin: 12, power, "OUTR-", 600, 100, 500, 100
+            pin: 14, power, "PVDD", 200, -700, 200, -600
+            pin: 15, power, "OUTR+", 600, 0, 500, 0
+            pin: 17, input, "GAIN1", -600, 100, -500, 100
+            pin: 18, input, "GAIN2", -600, 200, -500, 200
+            pin: 19, input, "INR-", -600, -100, -500, -100
+            pin: 20, input, "INR+", -600, -200, -500, -200
+            pin: 21, power, "VDD", -100, -700, -100, -600
+            pin: 23, input, "INL+", -600, -500, -500, -500
+            pin: 24, input, "INL-", -600, -400, -500, -400
+            label: params.refdes, 600, -900, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:TQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+            description: "Stereo class D power amplifier, 1.3W, TQFN-24"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX9701.pdf"
+            value: "MAX9701xTG"
+            refdesPrefix: "U"
+
+# 2.8W, Low-EMI, Stereo, Filterless Class D Audio Amplifier, TQFN-16
+def MAX9715xTEPositive():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -600, 1000, 1200
+            pin: 1, power, "PGND", 100, 700, 100, 600
+            pin: 2, output, "OUTL+", 600, -300, 500, -300
+            pin: 3, output, "OUTL-", 600, -200, 500, -200
+            pin: 4, power, "PVDD", 100, -700, 100, -600
+            pin: 6, input, "GAIN", -600, 100, -500, 100
+            pin: 7, power, "GND", -100, 700, -100, 600
+            pin: 8, input, "~{SHDN}", -600, 400, -500, 400
+            pin: 10, output, "OUTR-", 600, 100, 500, 100
+            pin: 11, output, "OUTR+", 600, 0, 500, 0
+            pin: 13, "BIAS", -600, 300, -500, 300
+            pin: 14, power, "VDD", -100, -700, -100, -600
+            pin: 15, input, "INR", -600, -200, -500, -200
+            pin: 16, input, "INL", -600, -500, -500, -500
+            pin: 17, "PAD", 0, 700, 0, 600
+            label: params.refdes, -300, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:TQFN-16-1EP_5x5mm_P0.8mm_EP3.1x3.1mm"
+            description: "2.8W, Low-EMI, Stereo, Filterless Class D Audio Amplifier, TQFN-16"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX9715.pdf"
+            value: "MAX9715xTE+"
+            refdesPrefix: "U"
+
+# Filterless Class-D / Class-AB Stereo Audio Amplifier with Volume Control, 20W, 4.5..14V input, -40..85°C, QFN-44
+def MAX9744():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -800, 1000, 1600
+            pin: 1, output, "BOOTL+", 600, -600, 500, -600
+            pin: 2, output, "OUTL+", 600, -500, 500, -500
+            pin: 4, power, "PVDD", 100, -900, 100, -800
+            pin: 6, power, "VDD", -100, -900, -100, -800
+            pin: 7, power, "GND", -100, 900, -100, 800
+            pin: 8, input, "SDA/VOL", -600, 100, -500, 100
+            pin: 9, input, "SCLK", -600, 200, -500, 200
+            pin: 13, input, "ADDR1", -600, 300, -500, 300
+            pin: 14, input, "ADDR2", -600, 400, -500, 400
+            pin: 16, input, "INL", -600, -600, -500, -600
+            pin: 17, input, "FBL", -600, -700, -500, -700
+            pin: 18, input, "FBR", -600, -300, -500, -300
+            pin: 19, input, "INR", -600, -400, -500, -400
+            pin: 20, output, "BIAS", 600, 600, 500, 600
+            pin: 22, input, "~{SHND}", -600, 0, -500, 0
+            pin: 24, input, "MUTE", -600, -100, -500, -100
+            pin: 25, input, "SYNC", -600, 600, -500, 600
+            pin: 26, output, "SYNCOUT", 600, 400, 500, 400
+            pin: 31, output, "OUTR+", 600, 0, 500, 0
+            pin: 33, output, "BOOTR+", 600, -100, 500, -100
+            pin: 34, power, "PGND", 100, 900, 100, 800
+            pin: 36, output, "OUTR-", 600, 100, 500, 100
+            pin: 38, output, "BOOTR-", 600, 200, 500, 200
+            pin: 40, output, "BOOTL-", 600, -300, 500, -300
+            pin: 41, output, "OUTL-", 600, -400, 500, -400
+            label: params.refdes, -500, 900, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:TQFN-44-1EP_7x7mm_P0.5mm_EP4.7x4.7mm_ThermalVias"
+            description: "Filterless Class-D / Class-AB Stereo Audio Amplifier with Volume Control, 20W, 4.5..14V input, -40..85°C, QFN-44"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX9744.pdf"
+            value: "MAX9744"
+            refdesPrefix: "U"
+
+# Microphone Amplifier with AGC and Low-Noise Microphone Bias, TDFN-14
+def MAX9814():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -450, -200, 300, 100
+            rect: -100, -200, 300, 100
+            path: "M", -450, -150, "L", -550, -150, "L", -550, -50
+            line: -450, 100, -550, 100
+            line: -350, -100, -350, 0
+            path: "M", -200, 100, "L", -450, -50, "L", -450, 250, "L", -200, 100
+            line: -100, 100, -200, 100
+            line: 0, -100, 0, 0
+            line: 150, 100, 250, 100
+            path: "M", 150, 100, "L", -100, -50, "L", -100, 250, "L", 150, 100
+            path: "M", 500, 100, "L", 250, -50, "L", 250, 250, "L", 500, 100
+            label: "LNA", -350, 100, anchor="middle", vanchor="middle"
+            label: "LN ref", -300, -150, anchor="middle", vanchor="middle"
+            label: "VGA", 0, 100, anchor="middle", vanchor="middle"
+            label: "AGC", 50, -150, anchor="middle", vanchor="middle"
+            label: "Gain", 350, 100, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -800, -500, 1600, 1000
+            pin: 1, input, "CT", -900, -400, -800, -400
+            pin: 2, input, "~{SHDN}", -200, -600, -200, -500
+            pin: 3, "CG", -900, 400, -800, 400
+            pin: 5, power, "VDD", 0, -600, 0, -500
+            pin: 6, output, "MICOUT", 900, 100, 800, 100
+            pin: 7, power, "GND", 0, 600, 0, 500
+            pin: 8, input, "MICIN", -900, 100, -800, 100
+            pin: 9, input, "A/R", -900, -300, -800, -300
+            pin: 10, input, "GAIN", -900, 200, -800, 200
+            pin: 12, "BIAS", -900, 300, -800, 300
+            pin: 13, output, "MICBIAS", -900, 0, -800, 0
+            pin: 14, input, "TH", -900, -200, -800, -200
+            label: params.refdes, -800, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm"
+            description: "Microphone Amplifier with AGC and Low-Noise Microphone Bias, TDFN-14"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX9814.pdf"
+            value: "MAX9814"
+            refdesPrefix: "U"
+
+# Stereo 3.7 W Class D Amplifier, TDFN-14
+def MAX98306xDT():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, power, "PGND", 0, 500, 0, 400
+            pin: 2, input, "~{SHDN}", -500, 300, -400, 300
+            pin: 3, input, "INL+", -500, -300, -400, -300
+            pin: 4, input, "INL-", -500, -200, -400, -200
+            pin: 5, input, "GAIN", -500, 200, -400, 200
+            pin: 6, input, "INR-", -500, 0, -400, 0
+            pin: 7, input, "INR+", -500, -100, -400, -100
+            pin: 9, power, "OUTR-", 500, 200, 400, 200
+            pin: 10, power, "OUTR+", 500, 100, 400, 100
+            pin: 11, power, "PVDD", 0, -500, 0, -400
+            pin: 13, power, "OUTL+", 500, -200, 400, -200
+            pin: 14, power, "OUTL-", 500, -100, 400, -100
+            label: params.refdes, 400, -575, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:TDFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm"
+            description: "Stereo 3.7 W Class D Amplifier, TDFN-14"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX98306.pdf"
+            value: "MAX98306xDT"
+            refdesPrefix: "U"
+
+# 20V Digital Input Class-DG Amplifier with I/V Sense and Brownout Prevention, WLP-35
+def MAX98396EWBPositive():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            lineWidth: 6
+            rect: 300, 1500, 0, 0
+            rect: 300, 1500, 0, 0
+            rect: 300, 1500, 0, 0
+            rect: 300, 1500, 0, 0
+            pin: 1, input, "~{RESET}", -500, -500, -400, -500
+            pin: 2, output, "IRQ", -500, -400, -400, -400
+            pin: 3, io, "ICC", -500, -300, -400, -300
+            pin: 4, output, "LV_EN", -500, -200, -400, -200
+            pin: 5, input, "DIN", -500, 0, -400, 0
+            pin: 6, input, "LRCLK", -500, 100, -400, 100
+            pin: 7, input, "BCLK", -500, 200, -400, 200
+            pin: 8, input, "ADDR", -500, 400, -400, 400
+            pin: 9, io, "I2C1", -500, 500, -400, 500
+            pin: 10, io, "I2C2", -500, 600, -400, 600
+            pin: 11, power, "DVDDIO", -200, -1000, -200, -900
+            pin: 12, power, "DVDD", -100, -1000, -100, -900
+            pin: 13, power, "DGND", -100, 1000, -100, 900
+            pin: 14, power, "AVDD", 0, -1000, 0, -900
+            pin: 15, power, "AGND", 0, 1000, 0, 900
+            pin: 16, power, "VBAT", 100, -1000, 100, -900
+            pin: 17, power, "PGND", 100, 1000, 100, 900
+            pin: 18, power, "PVDD", 200, -1000, 200, -900
+            pin: 19, output, "OUTP", 500, -400, 400, -400
+            pin: 20, output, "OUTPSNS", 500, -300, 400, -300
+            pin: 21, output, "OUTN", 500, -100, 400, -100
+            pin: 22, output, "OUTNSNS", 500, 0, 400, 0
+            pin: 23, output, "DOUT", 500, 200, 400, 200
+            pin: 24, "VREFC", 500, 300, 400, 300
+            label: params.refdes, 600, -900, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:Maxim_WLCSP-35_2.998x2.168mm_Layout7x5_P0.4mm"
+            description: "20V Digital Input Class-DG Amplifier with I/V Sense and Brownout Prevention, WLP-35"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX98396.pdf"
+            value: "MAX98396EWB+"
+            refdesPrefix: "U"
+
+# Stereo audio DAC with headphone amplifier, TQFN-28
+def MAX9850xTI():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, io, "LRCLK", -600, -400, -500, -400
+            pin: 2, io, "BCLK", -600, -500, -500, -500
+            pin: 3, input, "SDIN", -600, -300, -500, -300
+            pin: 4, power, "DVDD", -100, -1000, -100, -900
+            pin: 5, input, "MCLK", -600, -600, -500, -600
+            pin: 6, power, "DGND", -200, 1000, -200, 900
+            pin: 7, input, "ADD", -600, 400, -500, 400
+            pin: 8, io, "GPIO", -600, 600, -500, 600
+            pin: 9, input, "INR", -600, 0, -500, 0
+            pin: 10, input, "INL", -600, -100, -500, -100
+            pin: 11, output, "OUTR", 600, -100, 500, -100
+            pin: 12, output, "OUTL", 600, -200, 500, -200
+            pin: 13, power, "REF", 600, -600, 500, -600
+            pin: 14, power, "AGND", 0, 1000, 0, 900
+            pin: 15, power, "NREG", 600, -400, 500, -400
+            pin: 16, power, "PREG", 600, -500, 500, -500
+            pin: 17, power, "AVDD", 100, -1000, 100, -900
+            pin: 18, output, "HPR", 600, 600, 500, 600
+            pin: 19, output, "HPL", 600, 400, 500, 400
+            pin: 20, power, "SVSS", 200, 1000, 200, 900
+            pin: 21, input, "HPS", 600, 500, 500, 500
+            pin: 22, power, "PVSS", 100, 1000, 100, 900
+            pin: 23, "C1N", 600, 200, 500, 200
+            pin: 24, power, "PGND", -100, 1000, -100, 900
+            pin: 25, "C1P", 600, 100, 500, 100
+            pin: 26, power, "PVDD", 0, -1000, 0, -900
+            pin: 27, io, "SCL", -600, 300, -500, 300
+            pin: 28, io, "SDA", -600, 200, -500, 200
+            label: params.refdes, 750, -1000, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:TQFN-28-1EP_5x5mm_P0.5mm_EP3.25x3.25mm_ThermalVias"
+            description: "Stereo audio DAC with headphone amplifier, TQFN-28"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX9850.pdf"
+            value: "MAX9850xTI"
+            refdesPrefix: "U"
+
+# High-Fidelity, Bipolar-Input, Audio Operational Amplifier, VSON-10
+def OPA1622():
+    return create component:
+        unit:
+            pins: 4
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200, "L", -200, -200
+                pin: 1, input, "+", -300, -100, -200, -100
+                pin: 8, input, "EN", 0, -300, 0, -100
+                pin: 9, output, 300, 0, 200, 0
+                pin: 10, input, "-", -300, 100, -200, 100
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200, "L", -200, -200
+                pin: 5, input, "+", -300, -100, -200, -100
+                pin: 6, input, "-", -300, 100, -200, 100
+                pin: 7, output, 300, 0, 200, 0
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                pin: 2, power, "V+", -100, -300, -100, -150
+                pin: 3, power, "GND", 0, 300, 0, 100
+                pin: 4, power, "V-", -100, 300, -100, 150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:Texas_S-PVSON-N10"
+            description: "High-Fidelity, Bipolar-Input, Audio Operational Amplifier, VSON-10"
+            datasheet: "http://www.ti.com/lit/ds/symlink/opa1622.pdf"
+            value: "OPA1622"
+            refdesPrefix: "U"
+
+# Filterless Class-D Mono Audio Amplifier, 1.5W, TSOT-26
+def PAM8301():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, output, "OUT-", 400, 100, 300, 100
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "IN", -400, -100, -300, -100
+            pin: 4, input, "~{SD}", -400, 100, -300, 100
+            pin: 5, power, "VDD", 0, -300, 0, -200
+            pin: 6, output, "OUT+", 400, -100, 300, -100
+            label: params.refdes, 250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Filterless Class-D Mono Audio Amplifier, 1.5W, TSOT-26"
+            datasheet: "https://www.diodes.com/assets/Datasheets/products_inactive_data/PAM8301.pdf"
+            value: "PAM8301"
+            refdesPrefix: "U"
+
+# 2.5W Filterless Class-D Mono Audio Amplifier, SOIC-8
+def PAM8302AAD():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "~{SD}", -400, 200, -300, 200
+            pin: 3, input, "IN+", -400, -200, -300, -200
+            pin: 4, input, "IN-", -400, 0, -300, 0
+            pin: 5, output, "OUT+", 400, -200, 300, -200
+            pin: 6, power, "VDD", 0, -400, 0, -300
+            pin: 7, power, "GND", 0, 400, 0, 300
+            pin: 8, output, "OUT-", 400, 0, 300, 0
+            label: params.refdes, 300, -450, anchor="middle", vanchor="middle"
+        params:
+            description: "2.5W Filterless Class-D Mono Audio Amplifier, SOIC-8"
+            datasheet: "https://www.diodes.com/assets/Datasheets/PAM8302A.pdf"
+            value: "PAM8302AAD"
+            refdesPrefix: "U"
+
+# 2.5W Filterless Class-D Mono Audio Amplifier, DFN-8
+def PAM8302AAY():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "~{SD}", -400, 200, -300, 200
+            pin: 3, input, "IN+", -400, -200, -300, -200
+            pin: 4, input, "IN-", -400, 0, -300, 0
+            pin: 5, output, "OUT+", 400, -200, 300, -200
+            pin: 6, power, "VDD", 0, -400, 0, -300
+            pin: 7, power, "GND", 0, 400, 0, 300
+            pin: 8, output, "OUT-", 400, 0, 300, 0
+            label: params.refdes, 300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
+            description: "2.5W Filterless Class-D Mono Audio Amplifier, DFN-8"
+            datasheet: "https://www.diodes.com/assets/Datasheets/PAM8302A.pdf"
+            value: "PAM8302AAY"
+            refdesPrefix: "U"
+
+# 3W Filterless Class-D Stereo Audio Amplifier, SOIC-16
+def PAM8403D():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, output, "LOUT+", 500, -300, 400, -300
+            pin: 2, power, "PGND", 0, 600, 0, 500
+            pin: 3, output, "LOUT-", 500, -200, 400, -200
+            pin: 4, power, "PVDD", 0, -600, 0, -500
+            pin: 5, input, "~{MUTE}", -500, 300, -400, 300
+            pin: 6, power, "VDD", -100, -600, -100, -500
+            pin: 7, input, "INL", -500, -400, -400, -400
+            pin: 8, input, "VREF", -500, -200, -400, -200
+            pin: 10, input, "INR", -500, 0, -400, 0
+            pin: 11, power, "GND", -100, 600, -100, 500
+            pin: 12, input, "~{SHDN}", -500, 200, -400, 200
+            pin: 14, output, "ROUT-", 500, 200, 400, 200
+            pin: 16, output, "ROUT+", 500, 300, 400, 300
+            label: params.refdes, 50, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+            description: "3W Filterless Class-D Stereo Audio Amplifier, SOIC-16"
+            datasheet: "https://www.diodes.com/assets/Datasheets/products_inactive_data/PAM8403.pdf"
+            value: "PAM8403D"
+            refdesPrefix: "U"
+
+# 5W Filterless Class-D / Class-AB Stereo Audio Amplifier, SOIC-16
+def PAM8406D():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -500, 1000, 1000
+            pin: 1, output, "+OUT_L", 600, -300, 500, -300
+            pin: 2, power, "PGNDL", 0, 600, 0, 500
+            pin: 3, output, "-OUT_L", 600, -200, 500, -200
+            pin: 4, power, "PVDDL", 0, -600, 0, -500
+            pin: 5, input, "~{MUTE}", -600, 200, -500, 200
+            pin: 6, power, "VDD", -200, -600, -200, -500
+            pin: 7, input, "INL", -600, -400, -500, -400
+            pin: 8, "VREF", -600, 400, -500, 400
+            pin: 9, input, "MODE", -600, 300, -500, 300
+            pin: 10, input, "INR", -600, -200, -500, -200
+            pin: 11, power, "GND", -200, 600, -200, 500
+            pin: 12, input, "~{SHND}", -600, 100, -500, 100
+            pin: 13, power, "PVDDR", 100, -600, 100, -500
+            pin: 14, output, "-OUT_R", 600, 200, 500, 200
+            pin: 15, power, "PGNDR", 100, 600, 100, 500
+            pin: 16, output, "+OUT_R", 600, 300, 500, 300
+            label: params.refdes, -500, 600, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+            description: "5W Filterless Class-D / Class-AB Stereo Audio Amplifier, SOIC-16"
+            datasheet: "https://www.diodes.com/assets/Datasheets/PAM8406.pdf"
+            value: "PAM8406D"
+            refdesPrefix: "U"
+
+# 60mW 2.5-5.5V differential stereo headphone amplifier with adjustable gain, QFN-16
+def PAM8908():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", 150, -100, "L", -100, -250, "L", -100, 50, "L", 150, -100
+            path: "M", 150, 300, "L", -100, 150, "L", -100, 450, "L", 150, 300
+            rect: -500, -700, 1000, 1400
+            line: -250, -200, -100, -200
+            line: -250, 0, -100, 0
+            line: -250, 200, -100, 200
+            line: -250, 400, -100, 400
+            line: 150, -100, 250, -100
+            line: 150, 300, 250, 300
+            label: "+", -60, -180, anchor="middle", vanchor="middle"
+            label: "-", -60, -30, anchor="middle", vanchor="middle"
+            label: "+", -60, 220, anchor="middle", vanchor="middle"
+            label: "-", -60, 370, anchor="middle", vanchor="middle"
+            pin: 1, input, "INL-", -600, 0, -500, 0
+            pin: 2, input, "INL+", -600, -200, -500, -200
+            pin: 3, input, "INR+", -600, 200, -500, 200
+            pin: 4, input, "INR-", -600, 400, -500, 400
+            pin: 5, output, "OUTR", 600, 300, 500, 300
+            pin: 6, input, "G0", -600, -500, -500, -500
+            pin: 7, input, "G1", -600, -400, -500, -400
+            pin: 8, power, "HPVSS", 600, 600, 500, 600
+            pin: 9, "CAP-", 600, -300, 500, -300
+            pin: 10, power, "PGND", 0, 800, 0, 700
+            pin: 11, "CAP+", 600, -600, 500, -600
+            pin: 12, power, "HPVDD", 600, 500, 500, 500
+            pin: 13, input, "EN", -600, -600, -500, -600
+            pin: 14, power, "PVDD", 0, -800, 0, -700
+            pin: 15, power, "SGND", 100, 800, 100, 700
+            pin: 16, output, "OUTL", 600, -100, 500, -100
+            pin: 17, "EPAD", -100, 800, -100, 700
+            label: params.refdes, -350, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm"
+            description: "60mW 2.5-5.5V differential stereo headphone amplifier with adjustable gain, QFN-16"
+            datasheet: "https://www.diodes.com/datasheet/download/PAM8908.pdf"
+            value: "PAM8908"
+            refdesPrefix: "U"
+
+# Self-Contained Audio Preamplifier, DIP-8
+def SSM2017P():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 1, input, "RG1", 0, -300, 0, -100
+            pin: 2, input, "-", -300, 100, -200, 100
+            pin: 3, input, "+", -300, -100, -200, -100
+            pin: 4, power, "V-", -100, 300, -100, 150
+            pin: 5, input, "REF", 0, 300, 0, 100
+            pin: 6, output, 300, 0, 200, 0
+            pin: 7, power, "V+", -100, -300, -100, -150
+            pin: 8, input, "RG2", 100, -300, 100, -50
+            label: params.refdes, 300, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Self-Contained Audio Preamplifier, DIP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/obsolete-data-sheets/139484016SSM2017.pdf"
+            value: "SSM2017P"
+            refdesPrefix: "U"
+
+# Trimless Voltage Controlled Amplifier, DIP-16
+def SSM2018():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            label: "+", -200, -75, anchor="middle", vanchor="middle"
+            label: "-", -200, -25, anchor="middle", vanchor="middle"
+            label: "+", 75, -225, anchor="middle", vanchor="middle"
+            label: "-", 75, -175, anchor="middle", vanchor="middle"
+            label: "+", 75, 75, anchor="middle", vanchor="middle"
+            label: "-", 75, 125, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            rect: -100, -250, 100, 475
+            path: "M", -225, -375, "L", -125, -300, "L", -225, -225, "L", -225, -375
+            line: -225, -300, -275, -300
+            path: "M", -225, -125, "L", -125, -50, "L", -225, 25, "L", -225, -125
+            line: -225, -75, -250, -75
+            line: -225, -25, -250, -25
+            path: "M", -125, -300, "L", -50, -300, "L", -50, -250
+            line: -125, -50, -100, -50
+            line: 0, -225, 50, -225
+            line: 0, 75, 50, 75
+            path: "M", 25, -175, "L", 25, -100, "L", 250, -100
+            path: "M", 25, 125, "L", 25, 200, "L", 125, 200
+            path: "M", 50, -275, "L", 150, -200, "L", 50, -125, "L", 50, -275
+            line: 50, -175, 0, -175
+            path: "M", 50, 25, "L", 150, 100, "L", 50, 175, "L", 50, 25
+            line: 50, 125, 0, 125
+            line: 150, -200, 300, -200
+            line: 150, 100, 175, 100
+            label: "GAIN CORE", -50, 0, anchor="middle", vanchor="middle"
+            pin: 1, output, "+I1-G", 500, 300, 400, 300
+            pin: 2, power, "V+", 0, -500, 0, -400
+            pin: 3, output, "-IG", 500, -100, 400, -100
+            pin: 4, output, "-I1-G", 500, 200, 400, 200
+            pin: 5, "COMP1", -500, 100, -400, 100
+            pin: 6, input, "+IN", -500, -100, -400, -100
+            pin: 7, input, "-IN", -500, 0, -400, 0
+            pin: 8, "COMP2", -500, 200, -400, 200
+            pin: 9, "COMP3", -500, 300, -400, 300
+            pin: 10, power, "V-", 0, 500, 0, 400
+            pin: 11, input, "VC", -500, -300, -400, -300
+            pin: 12, input, "MODE", 500, -300, 400, -300
+            pin: 13, power, "GND", -100, 500, -100, 400
+            pin: 14, output, "VG", 500, -200, 400, -200
+            pin: 15, input, "BAL", 500, 0, 400, 0
+            pin: 16, output, "V1-G", 500, 100, 400, 100
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-16_W7.62mm"
+            description: "Trimless Voltage Controlled Amplifier, DIP-16"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/SSM2018.pdf"
+            value: "SSM2018"
+            refdesPrefix: "U"
+
+# Dynamic Range Pprocessor/Dual VCA, DIP-22
+def SSM2120():
+    return create component:
+        unit:
+            pins: 5
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 4, output, 300, 0, 200, 0
+                pin: 5, input, "+", -300, -100, -200, -100
+                pin: 6, input, "CFT", 0, -300, 0, -100
+                pin: 7, input, "-", -300, 100, -200, 100
+                pin: 8, input, "IN", -300, 0, -200, 0
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 4
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -200, -300, 400, 500
+                pin: 1, input, "THRESH", -300, -200, -200, -200
+                pin: 2, input, "LOGAV", -300, -100, -200, -100
+                pin: 3, input, "CONOUT", 300, 0, 200, 0
+                pin: 9, input, "RECIN", -300, 100, -200, 100
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        unit:
+            pins: 5
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 16, input, "IN", -300, 0, -200, 0
+                pin: 17, input, "-", -300, 100, -200, 100
+                pin: 18, input, "CFT", 0, -300, 0, -100
+                pin: 19, input, "+", -300, -100, -200, -100
+                pin: 20, output, 300, 0, 200, 0
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 4
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -200, -300, 400, 500
+                pin: 12, input, "THRESH", -300, -200, -200, -200
+                pin: 13, input, "LOGAV", -300, -100, -200, -100
+                pin: 14, input, "CONOUT", 300, 0, 200, 0
+                pin: 15, input, "RECIN", -300, 100, -200, 100
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        unit:
+            pins: 4
+            display: create graphic (params):
+                pin: 10, input, "IREF", 100, -300, 100, -50
+                pin: 11, power, "V-", -100, 300, -100, 150
+                pin: 21, power, "V+", -100, -300, -100, -150
+                pin: 22, power, "GND", 0, 300, 0, 100
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-22_W7.62mm"
+            description: "Dynamic Range Pprocessor/Dual VCA, DIP-22"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/obsolete-data-sheets/105738070SSM2120.pdf"
+            value: "SSM2120"
+            refdesPrefix: "U"
+
+# Dynamic Range Pprocessor/Dual VCA, DIP-16
+def SSM2122():
+    return create component:
+        unit:
+            pins: 5
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 2, output, 300, 0, 200, 0
+                pin: 3, input, "+", -300, -100, -200, -100
+                pin: 4, input, "CFT", 0, -300, 0, -100
+                pin: 5, input, "-", -300, 100, -200, 100
+                pin: 6, input, "IN", -300, 0, -200, 0
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 5
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 10, input, "IN", -300, 0, -200, 0
+                pin: 11, input, "-", -300, 100, -200, 100
+                pin: 12, input, "CFT", 0, -300, 0, -100
+                pin: 13, input, "+", -300, -100, -200, -100
+                pin: 14, output, 300, 0, 200, 0
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 4
+            display: create graphic (params):
+                pin: 1, power, "GND", 0, 300, 0, 100
+                pin: 7, input, "IREF", 100, -300, 100, -50
+                pin: 8, power, "V-", -100, 300, -100, 150
+                pin: 15, power, "V+", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-16_W7.62mm"
+            description: "Dynamic Range Pprocessor/Dual VCA, DIP-16"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/obsolete-data-sheets/105738070SSM2120.pdf"
+            value: "SSM2122"
+            refdesPrefix: "U"
+
+# Microphone Preamplifier with Variable Compression and Noise Gating, DIP-8/SOIC-8
+def SSM2165():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, input, "VCAIN", -400, 200, -300, 200
+            pin: 3, output, "BUFOUT", -400, -100, -300, -100
+            pin: 4, input, "IN+", -400, -200, -300, -200
+            pin: 5, "AVG", 400, 100, 300, 100
+            pin: 6, "COMP", 400, 200, 300, 200
+            pin: 7, output, "VOUT", 400, -100, 300, -100
+            pin: 8, power, "V+", 0, -400, 0, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Microphone Preamplifier with Variable Compression and Noise Gating, DIP-8/SOIC-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/obsolete-data-sheets/SSM2165.PDF"
+            value: "SSM2165"
+            refdesPrefix: "U"
+
+# Low Voltage Microphone Preamplifier with Variable Compression and Noise Gating, MSOP-10
+def SSM2167():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, power, "GND", 0, 500, 0, 400
+            pin: 2, input, "VCAIN", -400, 100, -300, 100
+            pin: 3, input, "~{SD}", -400, 300, -300, 300
+            pin: 4, output, "BUFOUT", -400, -200, -300, -200
+            pin: 5, input, "IN+", -400, -300, -300, -300
+            pin: 6, "AVG", 400, 0, 300, 0
+            pin: 7, "GATE", 400, 100, 300, 100
+            pin: 8, "COMP", 400, 200, 300, 200
+            pin: 9, output, "VOUT", 400, -200, 300, -200
+            pin: 10, power, "V+", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
+            description: "Low Voltage Microphone Preamplifier with Variable Compression and Noise Gating, MSOP-10"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/SSM2167.pdf"
+            value: "SSM2167"
+            refdesPrefix: "U"
+
+# 1.5W BTL or 250mW SE 4MHz-bandwidth high performance amplifier, LFCSP-8
+def SSM2211CP():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -300, -400, "L", -300, 400, "L", 500, 0, "L", -300, -400
+            pin: 1, input, "SHUTDOWN", -400, -100, -300, -100
+            pin: 2, "BYPASS", -400, 100, -300, 100
+            pin: 3, input, "IN+", -400, 200, -300, 200
+            pin: 4, input, "IN-", -400, -200, -300, -200
+            pin: 5, output, "VoutA", 400, -100, 300, -100
+            pin: 6, power, "V+", -100, -400, -100, -300
+            pin: 7, power, "V-", -100, 400, -100, 300
+            pin: 8, output, "VoutB", 400, 100, 300, 100
+            label: params.refdes, -300, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:LFCSP-8-1EP_3x3mm_P0.5mm_EP1.45x1.74mm"
+            description: "1.5W BTL or 250mW SE 4MHz-bandwidth high performance amplifier, LFCSP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/SSM2211.pdf"
+            value: "SSM2211CP"
+            refdesPrefix: "U"
+
+# 1.5W BTL or 250mW SE 4MHz-bandwidth high performance amplifier, SOIC-8
+def SSM2211S():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -300, -400, "L", -300, 400, "L", 500, 0, "L", -300, -400
+            pin: 1, input, "SHUTDOWN", -400, -100, -300, -100
+            pin: 2, "BYPASS", -400, 100, -300, 100
+            pin: 3, input, "IN+", -400, 200, -300, 200
+            pin: 4, input, "IN-", -400, -200, -300, -200
+            pin: 5, output, "VoutA", 400, -100, 300, -100
+            pin: 6, power, "V+", -100, -400, -100, -300
+            pin: 7, power, "V-", -100, 400, -100, 300
+            pin: 8, output, "VoutB", 400, 100, 300, 100
+            label: params.refdes, -300, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "1.5W BTL or 250mW SE 4MHz-bandwidth high performance amplifier, SOIC-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/SSM2211.pdf"
+            value: "SSM2211S"
+            refdesPrefix: "U"
+
+# 2-Channel 5 Wmin Audio Frequency Power Amplifier, 4010, SIP-15
+def STK433_Sanyo():
+    return create component:
+        unit:
+            pins: 9
+            display: create graphic (params):
+                pin: 1, input, "+", -300, -100, -200, -100
+                pin: 2, input, "-", -300, 100, -200, 100
+                pin: 3, power, "V-", -100, 300, -100, 150
+                pin: 4, power, "V-", 0, 300, 0, 100
+                pin: 5, output, 300, 0, 200, 0
+                pin: 6, 100, -200, 100, -50
+                pin: 7, power, "V+", 0, -300, 0, -100
+                pin: 8, power, 100, 200, 100, 50
+                pin: 9, power, "V+", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 10, 100, -200, 100, -50
+                pin: 11, output, 300, 0, 200, 0
+                pin: 12, power, "V-", 0, 300, 0, 100
+                pin: 13, power, "V-", -100, 300, -100, 150
+                pin: 14, input, "-", -300, 100, -200, 100
+                pin: 15, input, "+", -300, -100, -200, -100
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SIP:Sanyo_STK4xx-15_59.2x8.0mm_P2.54mm"
+            description: "2-Channel 5 Wmin Audio Frequency Power Amplifier, 4010, SIP-15"
+            datasheet: "http://datasheet.octopart.com/STK430-Sanyo-datasheet-107060.pdf"
+            value: "STK433_Sanyo"
+            refdesPrefix: "U"
+
+# 2-Channel 12 Wmin Audio Frequency Power Amplifier, 4010, SIP-15
+def STK437_Sanyo():
+    return create component:
+        unit:
+            pins: 9
+            display: create graphic (params):
+                pin: 1, input, "+", -300, -100, -200, -100
+                pin: 2, input, "-", -300, 100, -200, 100
+                pin: 3, power, "V-", -100, 300, -100, 150
+                pin: 4, power, "V-", 0, 300, 0, 100
+                pin: 5, output, 300, 0, 200, 0
+                pin: 6, 100, -200, 100, -50
+                pin: 7, power, "V+", 0, -300, 0, -100
+                pin: 8, power, 100, 200, 100, 50
+                pin: 9, power, "V+", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 10, 100, -200, 100, -50
+                pin: 11, output, 300, 0, 200, 0
+                pin: 12, power, "V-", 0, 300, 0, 100
+                pin: 13, power, "V-", -100, 300, -100, 150
+                pin: 14, input, "-", -300, 100, -200, 100
+                pin: 15, input, "+", -300, -100, -200, -100
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SIP:Sanyo_STK4xx-15_78.0x8.0mm_P2.54mm"
+            description: "2-Channel 12 Wmin Audio Frequency Power Amplifier, 4010, SIP-15"
+            datasheet: "http://datasheet.octopart.com/STK430-Sanyo-datasheet-107060.pdf"
+            value: "STK437_Sanyo"
+            refdesPrefix: "U"
+
+# Class D Audio Driver With Precision Dead-Time Generator, 8V UVLO, ±750V, ±0.5A, SOIC-16
+def Si8241BB():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "PWM", -400, -200, -300, -200
+            pin: 3, power, "VDDI", 0, -500, 0, -400
+            pin: 4, power, "GNDI", 0, 500, 0, 400
+            pin: 5, input, "DISABLE", -400, 0, -300, 0
+            pin: 6, "DT", -400, 200, -300, 200
+            pin: 9, power, "GNDB", 400, 300, 300, 300
+            pin: 10, output, "VOB", 400, 200, 300, 200
+            pin: 11, power, "VDDB", 400, 100, 300, 100
+            pin: 14, power, "GNDA", 400, -100, 300, -100
+            pin: 15, output, "VOA", 400, -200, 300, -200
+            pin: 16, power, "VDDA", 400, -300, 300, -300
+            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+            description: "Class D Audio Driver With Precision Dead-Time Generator, 8V UVLO, ±750V, ±0.5A, SOIC-16"
+            datasheet: "https://www.silabs.com/documents/public/data-sheets/Si824x.pdf"
+            value: "Si8241BB"
+            refdesPrefix: "U"
+
+# 23W Stereo, Inductor-Less, Digital Input, Closed-Loop Class-D Audio Amplifier, HTSSOP-28
+def TAS5805MPWP():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, power, "DGND", -100, 1000, -100, 900
+            pin: 2, power, "DVDD", -100, -1000, -100, -900
+            pin: 3, io, "ADR/~{FAULT}", -600, -500, -500, -500
+            pin: 4, power, "VR_DIG", 600, 500, 500, 500
+            pin: 6, input, "LRCLK", -600, 0, -500, 0
+            pin: 7, input, "SCLK", -600, 100, -500, 100
+            pin: 8, input, "SDIN", -600, 200, -500, 200
+            pin: 9, output, "SDOUT", -600, 300, -500, 300
+            pin: 10, io, "SDA", -600, -200, -500, -200
+            pin: 11, input, "SCL", -600, -300, -500, -300
+            pin: 12, input, "~{PDN}", -600, -600, -500, -600
+            pin: 13, power, "AVDD", 600, 600, 500, 600
+            pin: 14, power, "AGND", 0, 1000, 0, 900
+            pin: 15, power, "PVDD", 0, -1000, 0, -900
+            pin: 17, output, "OUT_B+", 600, 0, 500, 0
+            pin: 18, "BST_B+", 600, -100, 500, -100
+            pin: 19, power, "PGND", 100, 1000, 100, 900
+            pin: 20, output, "OUT_B-", 600, 200, 500, 200
+            pin: 21, "BST_B-", 600, 300, 500, 300
+            pin: 22, "BST_A-", 600, -300, 500, -300
+            pin: 23, output, "OUT_A-", 600, -400, 500, -400
+            pin: 25, "BST_A+", 600, -700, 500, -700
+            pin: 26, output, "OUT_A+", 600, -600, 500, -600
+            pin: 29, "EP", 200, 1000, 200, 900
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.7mm_Mask3.1x4.05mm_ThermalVias"
+            description: "23W Stereo, Inductor-Less, Digital Input, Closed-Loop Class-D Audio Amplifier, HTSSOP-28"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tas5805m.pdf"
+            value: "TAS5805MPWP"
+            refdesPrefix: "U"
+
+# 38W Stereo, Inductor-Less, Digital Input, Closed-Loop Class-D Audio Amplifier with 192-kHz Extended Audio Processing, VQFN-32
+def TAS5825MRHB():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, "BST_A+", 600, -700, 500, -700
+            pin: 2, output, "OUT_A+", 600, -600, 500, -600
+            pin: 3, power, "PVDD", 0, -1000, 0, -900
+            pin: 5, power, "DGND", -100, 1000, -100, 900
+            pin: 6, power, "DVDD", -100, -1000, -100, -900
+            pin: 7, power, "VR_DIG", 600, 500, 500, 500
+            pin: 8, "ADR", -600, -500, -500, -500
+            pin: 9, io, "GPIO0", -600, 400, -500, 400
+            pin: 10, io, "GPIO1", -600, 500, -500, 500
+            pin: 11, io, "GPIO2", -600, 600, -500, 600
+            pin: 12, input, "LRCLK", -600, 0, -500, 0
+            pin: 13, input, "SCLK", -600, 100, -500, 100
+            pin: 14, input, "SDIN", -600, 200, -500, 200
+            pin: 15, io, "SDA", -600, -200, -500, -200
+            pin: 16, input, "SCL", -600, -300, -500, -300
+            pin: 17, input, "~{PDN}", -600, -600, -500, -600
+            pin: 18, power, "GVDD", 600, 700, 500, 700
+            pin: 19, power, "AVDD", 600, 600, 500, 600
+            pin: 20, power, "AGND", 0, 1000, 0, 900
+            pin: 23, output, "OUT_B+", 600, 0, 500, 0
+            pin: 24, "BST_B+", 600, -100, 500, -100
+            pin: 25, power, "PGND", 100, 1000, 100, 900
+            pin: 27, output, "OUT_B-", 600, 200, 500, 200
+            pin: 28, "BST_B-", 600, 300, 500, 300
+            pin: 29, "BST_A-", 600, -300, 500, -300
+            pin: 30, output, "OUT_A-", 600, -400, 500, -400
+            pin: 33, "EP", 200, 1000, 200, 900
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:Texas_RHB0032E_VQFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm_ThermalVias"
+            description: "38W Stereo, Inductor-Less, Digital Input, Closed-Loop Class-D Audio Amplifier with 192-kHz Extended Audio Processing, VQFN-32"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tas5825m.pdf"
+            value: "TAS5825MRHB"
+            refdesPrefix: "U"
+
+# Class-AB Stereo Headphone Driver, SOIC-8/TSSOP-8
+def TDA1308():
+    return create component:
+        unit:
+            pins: 3
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 1, output, 300, 0, 200, 0
+                pin: 2, input, "-", -300, 100, -200, 100
+                pin: 3, input, "+", -300, -100, -200, -100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 5, input, "+", -300, -100, -200, -100
+                pin: 6, input, "-", -300, 100, -200, 100
+                pin: 7, output, 300, 0, 200, 0
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                pin: 4, power, "VSS", -100, 300, -100, 150
+                pin: 8, power, "V+", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Class-AB Stereo Headphone Driver, SOIC-8/TSSOP-8"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/TDA1308.pdf"
+            value: "TDA1308"
+            refdesPrefix: "U"
+
+# 10W Car Radio Audio Amplifier, TO-220-5
+def TDA2003():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 1, input, "+", -300, -100, -200, -100
+            pin: 2, input, "-", -300, 100, -200, 100
+            pin: 3, power, "GND", -100, 300, -100, 150
+            pin: 4, output, 300, 0, 200, 0
+            pin: 5, power, "V+", -100, -300, -100, -150
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical"
+            description: "10W Car Radio Audio Amplifier, TO-220-5"
+            datasheet: "http://www.st.com/resource/en/datasheet/cd00000123.pdf"
+            value: "TDA2003"
+            refdesPrefix: "U"
+
+# 20W Bridge/Stereo Amplifier for Car Radio, TO-220-11
+def TDA2005():
+    return create component:
+        unit:
+            pins: 5
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 1, input, "+", -300, -100, -200, -100
+                pin: 2, input, "-", -300, 100, -200, 100
+                pin: 3, "SVRR", 0, -300, 0, -100
+                pin: 10, output, 300, 0, 200, 0
+                pin: 11, "BOOT", 100, -200, 100, -50
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 4
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+                pin: 4, input, "-", -300, 100, -200, 100
+                pin: 5, input, "+", -300, -100, -200, -100
+                pin: 7, "BOOT", 100, -200, 100, -50
+                pin: 8, output, 300, 0, 200, 0
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                pin: 6, power, "GND", -100, 300, -100, 150
+                pin: 9, power, "V+", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-11_P3.4x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+            description: "20W Bridge/Stereo Amplifier for Car Radio, TO-220-11"
+            datasheet: "http://www.st.com/resource/en/datasheet/cd00000124.pdf"
+            value: "TDA2005"
+            refdesPrefix: "U"
+
+# 14W Hi-Fi Audio Amplifier, TO-220-5
+def TDA2030():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 1, input, "+", -300, -100, -200, -100
+            pin: 2, input, "-", -300, 100, -200, 100
+            pin: 3, power, "-Vs", -100, 300, -100, 150
+            pin: 4, output, 300, 0, 200, 0
+            pin: 5, power, "+Vs", -100, -300, -100, -150
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical"
+            description: "14W Hi-Fi Audio Amplifier, TO-220-5"
+            datasheet: "http://www.st.com/resource/en/datasheet/cd00000128.pdf"
+            value: "TDA2030"
+            refdesPrefix: "U"
+
+# 1W BTL mono audio amplifier with DC volume control, DIP-8/SOIC-8
+def TDA7052A():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            line: 50, 125, 100, 125
+            line: 100, -100, 100, -50
+            line: 100, 50, 100, 100
+            lineWidth: 10
+            path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+            line: 70, -150, 70, -110
+            line: 90, -130, 50, -130
+            pin: 1, power, "VP", -100, -300, -100, -150
+            pin: 2, input, "+", -300, -100, -200, -100
+            pin: 3, power, "GND", -100, 300, -100, 150
+            pin: 4, input, "V", -300, 100, -200, 100
+            pin: 5, output, 300, -100, 100, -100
+            pin: 6, power, "GND", 0, 300, 0, 100
+            pin: 8, output, 300, 100, 100, 100
+            label: params.refdes, 200, -300, anchor="middle", vanchor="middle"
+        params:
+            description: "1W BTL mono audio amplifier with DC volume control, DIP-8/SOIC-8"
+            datasheet: "http://www.nxp.com/docs/en/data-sheet/TDA7052A_AT.pdf"
+            value: "TDA7052A"
+            refdesPrefix: "U"
+
+# 25W + 25W stereo amplifier with mute and standby, TO-220-8
+def TDA7264():
+    return create component:
+        unit:
+            pins: 4
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 1, output, 300, 0, 200, 0
+                pin: 4, input, "MUTE", 0, -300, 0, -100
+                pin: 7, power, "GND", 0, 300, 0, 100
+                pin: 8, input, "IN", -300, 0, -200, 0
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 3, output, 300, 0, 200, 0
+                pin: 6, input, "IN", -300, 0, -200, 0
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                pin: 2, power, "V+", -100, -300, -100, -150
+                pin: 5, power, "V-", -100, 300, -100, 150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-8_Vertical"
+            description: "25W + 25W stereo amplifier with mute and standby, TO-220-8"
+            datasheet: "http://www.st.com/resource/en/datasheet/tda7264.pdf"
+            value: "TDA7264"
+            refdesPrefix: "U"
+
+# 25W +25W Stereo Amplifier with Mute & St-by, TO-220-11
+def TDA7265():
+    return create component:
+        unit:
+            pins: 5
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 2, output, 300, 0, 200, 0
+                pin: 5, input, "MUTE", 0, -300, 0, -100
+                pin: 9, power, "GND", 0, 300, 0, 100
+                pin: 10, input, "-", -300, 100, -200, 100
+                pin: 11, input, "+", -300, -100, -200, -100
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 4, output, 300, 0, 200, 0
+                pin: 7, input, "+", -300, -100, -200, -100
+                pin: 8, input, "-", -300, 100, -200, 100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 2
+            display: create graphic (params):
+                pin: 1, power, "V-", -100, 300, -100, 150
+                pin: 3, power, "V+", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-11_P3.4x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+            description: "25W +25W Stereo Amplifier with Mute & St-by, TO-220-11"
+            datasheet: "http://www.st.com/resource/en/datasheet/tda7265.pdf"
+            value: "TDA7265"
+            refdesPrefix: "U"
+
+# 7+7W Dual Bridge Amplifier, TO-220-15
+def TDA7266():
+    return create component:
+        unit:
+            pins: 5
+            display: create graphic (params):
+                line: 120, -125, 150, -125
+                line: 125, 125, 150, 125
+                line: 135, -110, 135, -140
+                line: 150, -100, 150, -25
+                line: 150, 25, 150, 100
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 1, output, 300, -100, 150, -100
+                pin: 2, output, 300, 100, 150, 100
+                pin: 4, input, "+", -300, 0, -200, 0
+                pin: 6, input, "MUTE", 0, -300, 0, -100
+                pin: 7, input, "STBY", 100, -300, 100, -50
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                line: 120, -125, 150, -125
+                line: 125, 125, 150, 125
+                line: 135, -110, 135, -140
+                line: 150, -100, 150, -25
+                line: 150, 25, 150, 100
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 12, input, "+", -300, 0, -200, 0
+                pin: 14, output, 300, 100, 150, 100
+                pin: 15, output, 300, -100, 150, -100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                pin: 3, power, "V+", -100, -300, -100, -150
+                pin: 8, power, "PG", 0, 300, 0, 100
+                pin: 9, power, "SG", -100, 300, -100, 150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-15_P2.54x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+            description: "7+7W Dual Bridge Amplifier, TO-220-15"
+            datasheet: "http://www.st.com/resource/en/datasheet/tda7266.pdf"
+            value: "TDA7266"
+            refdesPrefix: "U"
+
+# 5W+5W Dual Bridge Amplifier, PowerSO-20
+def TDA7266D():
+    return create component:
+        unit:
+            pins: 5
+            display: create graphic (params):
+                line: 150, -100, 150, -25
+                line: 150, 25, 150, 100
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 2, output, 300, -100, 150, -100
+                pin: 5, output, 300, 100, 150, 100
+                pin: 7, input, "+", -300, 0, -200, 0
+                pin: 8, input, "MUTE", 0, -300, 0, -100
+                pin: 9, input, "STBY", 100, -300, 100, -50
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                line: 150, -100, 150, -25
+                line: 150, 25, 150, 100
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 14, input, "+", -300, 0, -200, 0
+                pin: 16, output, 300, 100, 150, 100
+                pin: 19, output, 300, -100, 150, -100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                pin: 1, power, "PG", 0, 300, 0, 100
+                pin: 6, power, "V+", -100, -300, -100, -150
+                pin: 13, power, "SG", -100, 300, -100, 150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:HSOP-20-1EP_11.0x15.9mm_P1.27mm_SlugDown"
+            description: "5W+5W Dual Bridge Amplifier, PowerSO-20"
+            datasheet: "http://www.st.com/resource/en/datasheet/tda7266d.pdf"
+            value: "TDA7266D"
+            refdesPrefix: "U"
+
+# 7W Mono Bridge Amplifier, TO-220-15
+def TDA7266M():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            line: 150, -100, 150, -25
+            line: 150, 25, 150, 100
+            lineWidth: 10
+            path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+            pin: 1, output, 300, -100, 150, -100
+            pin: 2, output, 300, 100, 150, 100
+            pin: 3, power, "V+", -100, -300, -100, -150
+            pin: 4, input, "+", -300, 0, -200, 0
+            pin: 6, input, "MUTE", 0, -300, 0, -100
+            pin: 7, input, "STBY", 100, -300, 100, -50
+            pin: 8, power, "PG", 0, 300, 0, 100
+            pin: 9, power, "SG", -100, 300, -100, 150
+            label: params.refdes, 200, -200, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-15_P2.54x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+            description: "7W Mono Bridge Amplifier, TO-220-15"
+            datasheet: "http://www.st.com/resource/en/datasheet/tda7266m.pdf"
+            value: "TDA7266M"
+            refdesPrefix: "U"
+
+# 3W+3W Dual Bridge Amplifier, PowerSSO-24
+def TDA7266P():
+    return create component:
+        unit:
+            pins: 5
+            display: create graphic (params):
+                line: 150, -100, 150, -25
+                line: 150, 25, 150, 100
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 5, output, 300, -100, 150, -100
+                pin: 6, output, 300, 100, 150, 100
+                pin: 8, input, "+", -300, 0, -200, 0
+                pin: 10, input, "MUTE", 0, -300, 0, -100
+                pin: 11, input, "STBY", 100, -300, 100, -50
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                line: 150, -100, 150, -25
+                line: 150, 25, 150, 100
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 17, input, "+", -300, 0, -200, 0
+                pin: 19, output, 300, 100, 150, 100
+                pin: 20, output, 300, -100, 150, -100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                pin: 1, power, "PG", 0, 300, 0, 100
+                pin: 7, power, "V+", -100, -300, -100, -150
+                pin: 14, power, "SG", -100, 300, -100, 150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:ST_PowerSSO-24_SlugDown"
+            description: "3W+3W Dual Bridge Amplifier, PowerSSO-24"
+            datasheet: "http://www.st.com/resource/en/datasheet/tda7266p.pdf"
+            value: "TDA7266P"
+            refdesPrefix: "U"
+
+# 120-volt, 100-watt, DMOS Audio Amplifier with Mute and Standby, TO-220-15
+def TDA7293():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -300, -300, "L", 300, 0, "L", -300, 300, "L", -300, -300
+            pin: 1, power, "SGND", 100, 200, 100, 100
+            pin: 2, input, "-", -400, 100, -300, 100
+            pin: 3, input, "+", -400, -100, -300, -100
+            pin: 4, power, "SIG_GND", 0, 300, 0, 150
+            pin: 6, "BOOT", 200, -200, 200, -50
+            pin: 7, power, "+Vs", -200, -400, -200, -250
+            pin: 8, power, "-Vs", -200, 400, -200, 250
+            pin: 9, input, "STBY", 100, -200, 100, -100
+            pin: 10, input, "MUTE", 0, -300, 0, -150
+            pin: 13, power, "+Vs", -100, -400, -100, -200
+            pin: 14, output, 400, 0, 300, 0
+            pin: 15, power, "-Vs", -100, 400, -100, 200
+            label: params.refdes, 400, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-15_P2.54x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+            description: "120-volt, 100-watt, DMOS Audio Amplifier with Mute and Standby, TO-220-15"
+            datasheet: "http://www.st.com/resource/en/datasheet/tda7293.pdf"
+            value: "TDA7293"
+            refdesPrefix: "U"
+
+# 5W+5W Amplifier with DC Volume Control, TO-220-15
+def TDA7496():
+    return create component:
+        unit:
+            pins: 6
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 3, input, "V", -300, -100, -200, -100
+                pin: 4, output, "O", -300, 100, -200, 100
+                pin: 5, input, "+", -300, 0, -200, 0
+                pin: 9, input, "STBY", 100, -300, 100, -50
+                pin: 10, input, "MUTE", 0, -300, 0, -100
+                pin: 12, output, 300, 0, 200, 0
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 4
+            display: create graphic (params):
+                lineWidth: 10
+                path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+                pin: 1, input, "+", -300, 0, -200, 0
+                pin: 2, output, "O", -300, 100, -200, 100
+                pin: 7, "SVR", 100, 300, 100, 50
+                pin: 14, output, 300, 0, 200, 0
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                pin: 8, power, "SG", -100, 300, -100, 150
+                pin: 11, power, "PG", 0, 300, 0, 100
+                pin: 13, power, "V+", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-220-15_P2.54x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+            description: "5W+5W Amplifier with DC Volume Control, TO-220-15"
+            datasheet: "http://www.st.com/resource/en/datasheet/tda7297.pdf"
+            value: "TDA7496"
+            refdesPrefix: "U"
+
+# Mono BTL class-D audio amplifier for portable applications with digital input, HVQFN-24
+def TFA9879HN():
+    return create component:
+        pins: 21
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -400, -900, "L", 400, -900, "L", 400, 900, "L", -400, 900, "L", -400, -900
+            pin: 1, io, "SDA", -500, 100, -400, 100
+            pin: 2, input, "SCL", -500, 0, -400, 0
+            pin: 3, input, "TEST1", -500, 600, -400, 600
+            pin: 4, input, "ADSEL2", -500, 400, -400, 400
+            pin: 5, input, "TEST3", -500, 800, -400, 800
+            pin: 8, power, "VDDP", 100, -1000, 100, -900
+            pin: 9, output, "OUTB", 500, -100, 400, -100
+            pin: 10, output, "OUTA", 500, -300, 400, -300
+            pin: 12, power, "GNDP", 100, 1000, 100, 900
+            pin: 13, output, "STABA", 500, 100, 400, 100
+            pin: 15, input, "TEST2", -500, 700, -400, 700
+            pin: 16, input, "ADSEL1", -500, 300, -400, 300
+            pin: 17, input, "SDI2", -500, -200, -400, -200
+            pin: 18, input, "SCK2", -500, -300, -400, -300
+            pin: 19, input, "LRCK2", -500, -400, -400, -400
+            pin: 20, input, "SDI1", -500, -600, -400, -600
+            pin: 21, input, "SCK1", -500, -700, -400, -700
+            pin: 22, input, "LRCK1", -500, -800, -400, -800
+            pin: 23, power, "VDD", 0, -1000, 0, -900
+            pin: 24, power, "GNDD", 0, 1000, 0, 900
+            pin: 25, "EP", -100, 1000, -100, 900
+            label: params.refdes, -300, -1100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm_ThermalVias"
+            description: "Mono BTL class-D audio amplifier for portable applications with digital input, HVQFN-24"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/TFA9879.pdf"
+            value: "TFA9879HN"
+            refdesPrefix: "U"
+
+# Low-Noise, High Performance Audio Preamplifier IC
+def THAT151xx08():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -300, "L", -200, 300, "L", 400, 0, "L", -200, -300
+            pin: 1, "Rg1", -400, -100, -200, -100
+            pin: 2, input, "-In", -400, 200, -200, 200
+            pin: 3, input, "+In", -400, -200, -200, -200
+            pin: 4, power, "V-", 0, 400, 0, 200
+            pin: 5, output, "Ref", 400, 100, 200, 100
+            pin: 6, output, "Out", 400, -100, 200, -100
+            pin: 7, power, "V+", 0, -400, 0, -200
+            pin: 8, "Rg2", -400, 100, -200, 100
+            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
+        params:
+            description: "Low-Noise, High Performance Audio Preamplifier IC"
+            datasheet: "https://www.thatcorp.com/datashts/THAT_1510-1512_Datasheet.pdf"
+            value: "THAT151xx08"
+            refdesPrefix: "U"
+
+# Blackmer Pre-Trimmed IC Voltage Controlled Amplifiers, SIP-8
+def THAT2180():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 1, input, "-", -300, 0, -200, 0
+            pin: 2, input, "E+", 100, -300, 100, -50
+            pin: 3, input, "E-", 100, 300, 100, 50
+            pin: 4, input, "SYM", 0, -300, 0, -100
+            pin: 5, power, "V-", -100, 300, -100, 150
+            pin: 6, power, "GND", 0, 300, 0, 100
+            pin: 7, power, "V+", -100, -300, -100, -150
+            pin: 8, output, 300, 0, 200, 0
+            label: params.refdes, 300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SIP:SIP-8_19x3mm_P2.54mm"
+            description: "Blackmer Pre-Trimmed IC Voltage Controlled Amplifiers, SIP-8"
+            datasheet: "http://www.thatcorp.com/datashts/THAT_2180-Series_Datasheet.pdf"
+            value: "THAT2180"
+            refdesPrefix: "U"
+
+# Blackmer Trimmable IC Voltage Controlled Amplifiers, SIP-8/SOIC-8
+def THAT2181():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
+            pin: 1, input, "-", -300, 0, -200, 0
+            pin: 2, input, "E+", 100, -300, 100, -50
+            pin: 3, input, "E-", 100, 300, 100, 50
+            pin: 4, input, "SYM", 0, -300, 0, -100
+            pin: 5, power, "V-", -100, 300, -100, 150
+            pin: 6, power, "GND", 0, 300, 0, 100
+            pin: 7, power, "V+", -100, -300, -100, -150
+            pin: 8, output, 300, 0, 200, 0
+            label: params.refdes, 300, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "Blackmer Trimmable IC Voltage Controlled Amplifiers, SIP-8/SOIC-8"
+            datasheet: "http://www.thatcorp.com/datashts/THAT_2181-Series_Datasheet.pdf"
+            value: "THAT2181"
+            refdesPrefix: "U"
+
+# 175-W Stereo, 350-W Mono PurePath Ultra-HD Analog-Input Class-D Amplifier, HTSSOP-44
+def TPA3251():
+    return create component:
+        unit:
+            pins: 18
+            display: create graphic (params):
+                pin: 1, power, "GVDD_AB", 0, -800, 0, -700
+                pin: 2, power, "VDD", -100, -800, -100, -700
+                pin: 5, input, "INPUT_A", -500, -500, -400, -500
+                pin: 6, input, "INPUT_B", -500, -400, -400, -400
+                pin: 7, "OC_ADJ", -500, 0, -400, 0
+                pin: 8, "FREQ_ADJ", -500, 100, -400, 100
+                pin: 9, io, "OSC_IOM", -500, -200, -400, -200
+                pin: 10, io, "OSC_IOP", -500, -100, -400, -100
+                pin: 11, "DVDD", -500, 300, -400, 300
+                pin: 12, power, "GND", 0, 800, 0, 700
+                pin: 14, "AVDD", -500, 400, -400, 400
+                pin: 15, "C_START", -500, 500, -400, 500
+                pin: 20, "VBG", -500, 600, -400, 600
+                pin: 35, output, "OUT_B", 500, 300, 400, 300
+                pin: 36, power, "PVDD_AB", 100, -800, 100, -700
+                pin: 39, output, "OUT_A", 500, -300, 400, -300
+                pin: 43, "BST_B", 500, 600, 400, 600
+                pin: 44, "BST_A", 500, -600, 400, -600
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        unit:
+            pins: 13
+            display: create graphic (params):
+                pin: 3, input, "M1", -500, 100, -400, 100
+                pin: 4, input, "M2", -500, 200, -400, 200
+                pin: 16, input, "INPUT_C", -500, -500, -400, -500
+                pin: 17, input, "INPUT_D", -500, -400, -400, -400
+                pin: 18, input, "~{RESET}", -500, 400, -400, 400
+                pin: 19, output, "~{FAULT}", -500, 500, -400, 500
+                pin: 21, output, "~{CLIP_OTW}", -500, 600, -400, 600
+                pin: 22, power, "GVDD_CD", 0, -800, 0, -700
+                pin: 23, "BST_D", 500, 600, 400, 600
+                pin: 24, "BST_C", 500, -600, 400, -600
+                pin: 27, output, "OUT_D", 500, 300, 400, 300
+                pin: 29, power, "PVDD_CD", 100, -800, 100, -700
+                pin: 32, output, "OUT_C", 500, -300, 400, -300
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:HTSSOP-44_6.1x14mm_P0.635mm_TopEP4.14x7.01mm"
+            description: "175-W Stereo, 350-W Mono PurePath Ultra-HD Analog-Input Class-D Amplifier, HTSSOP-44"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tpa3251.pdf"
+            value: "TPA3251"
+            refdesPrefix: "U"
+
+# 150-mW Stereo Audio Power Amplifier, HVSSOP
+def TPA6110A2DGN():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, "BYPASS", 400, 200, 300, 200
+            pin: 2, power, "GND", 0, 500, 0, 400
+            pin: 3, input, "SHDN", -400, 200, -300, 200
+            pin: 4, input, "IN2-", -400, 0, -300, 0
+            pin: 5, output, "VO2", 400, 0, 300, 0
+            pin: 6, power, "VDD", 0, -500, 0, -400
+            pin: 7, output, "VO1", 400, -200, 300, -200
+            pin: 8, input, "IN1-", -400, -200, -300, -200
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm"
+            description: "150-mW Stereo Audio Power Amplifier, HVSSOP"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tpa6110a2.pdf"
+            value: "TPA6110A2DGN"
+            refdesPrefix: "U"
+
+# 25mW, Stereo, DirectPath Audio Amplifier, WQFN-16
+def TPA6132A2RTE():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, input, "INL-", -500, 0, -400, 0
+            pin: 2, input, "INL+", -500, -100, -400, -100
+            pin: 3, input, "INR+", -500, -400, -400, -400
+            pin: 4, input, "INR-", -500, -300, -400, -300
+            pin: 5, output, "OUTR", 500, -300, 400, -300
+            pin: 6, input, "G0", -500, 200, -400, 200
+            pin: 7, input, "G1", -500, 300, -400, 300
+            pin: 8, power, "HPVSS", 0, 600, 0, 500
+            pin: 9, "CPN", 500, 300, 400, 300
+            pin: 10, power, "PGND", -100, 600, -100, 500
+            pin: 11, "CPP", 500, 200, 400, 200
+            pin: 12, power, "HPVDD", 0, -600, 0, -500
+            pin: 13, input, "EN", -500, 400, -400, 400
+            pin: 14, power, "VDD", -100, -600, -100, -500
+            pin: 15, power, "SGND", -200, 600, -200, 500
+            pin: 16, output, "OUTL", 500, -100, 400, -100
+            pin: 17, "EP", 100, 600, 100, 500
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias"
+            description: "25mW, Stereo, DirectPath Audio Amplifier, WQFN-16"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tpa6132a2.pdf"
+            value: "TPA6132A2RTE"
+            refdesPrefix: "U"
+
+# 1.25W, Mono, Differential Audio Amplifier, MSOP-8
+def TPA6203A1DGN():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{SHUTDOWN}", -400, 0, -300, 0
+            pin: 2, input, "BYPASS", -400, 100, -300, 100
+            pin: 3, input, "IN+", -400, -200, -300, -200
+            pin: 4, input, "IN-", -400, -300, -300, -300
+            pin: 5, output, "V_{O+}", 400, -100, 300, -100
+            pin: 6, power, "V_{DD}", 0, -500, 0, -400
+            pin: 7, power, "GND", 0, 500, 0, 400
+            pin: 8, output, "V_{O-}", 400, 100, 300, 100
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8-1EP_3x3mm_P0.65mm_EP1.95x2.15mm_ThermalVias"
+            description: "1.25W, Mono, Differential Audio Amplifier, MSOP-8"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tpa6203a1.pdf"
+            value: "TPA6203A1DGN"
+            refdesPrefix: "U"
+
+# PowIRaudio Integrated Analog Input Class D Audio Amplifier, 90W/4ohm, 60V, PQFN-22
+def IR4311():
+    comp = IR4301()
+    comp.footprint = "Package_DFN_QFN:Infineon_PQFN-22-15-4EP_6x5mm_P0.65mm"
+    comp.datasheet = "https://www.infineon.com/dgdl/ir4301.pdf?fileId=5546d462533600a4015355d5fc691819"
+    return comp
+
+# PowIRaudio 2 Channel Integrated Analog Input Class D Audio Amplifier, 100W/4ohm, 60V, PQFN-44
+def IR4312():
+    comp = IR4302()
+    comp.footprint = "Package_DFN_QFN:Infineon_PQFN-44-31-5EP_7x7mm_P0.5mm"
+    comp.datasheet = "https://www.infineon.com/dgdl/ir4302.pdf?fileId=5546d462533600a4015355d602a9181d"
+    return comp
+
+# PowIRaudio Integrated Analog Input Class D Audio Amplifier, 35W/4ohm, 40V, PQFN-22
+def IR4321():
+    comp = IR4301()
+    comp.footprint = "Package_DFN_QFN:Infineon_PQFN-22-15-4EP_6x5mm_P0.65mm"
+    comp.datasheet = "https://www.infineon.com/dgdl/ir4301.pdf?fileId=5546d462533600a4015355d5fc691819"
+    return comp
+
+# PowIRaudio 2 Channel Integrated Analog Input Class D Audio Amplifier, 35W/4ohm, 40V, PQFN-44
+def IR4322():
+    comp = IR4302()
+    comp.footprint = "Package_DFN_QFN:Infineon_PQFN-44-31-5EP_7x7mm_P0.5mm"
+    comp.datasheet = "https://www.infineon.com/dgdl/ir4302.pdf?fileId=5546d462533600a4015355d602a9181d"
+    return comp
+
+# Boomer Audio Power Amplifier Series 7.5W Mono-BTL or 3.1W Stereo Audio Power Amplifier, TO-220-9 (Texas NEC0009A)
+def LM4950TA():
+    comp = LM4950TS()
+    comp.footprint = "Package_TO_SOT_THT:TO-220-9_P1.93x5.08mm_StaggerOdd_Lead3.378mm_Vertical"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4950.pdf"
+    return comp
+
+# Filterless and High-Efficiency +4V to +26V Audio Amplifier with Analog Input, QFN-64
+def MA12070():
+    comp = MA12040()
+    comp.footprint = "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP5.45x5.45mm"
+    comp.datasheet = "https://www.infineon.com/dgdl/Infineon-MA12070-DS-v01_00-EN.pdf?fileId=5546d46264a8de7e0164b750002861a5"
+    return comp
+
+# Filterless and High-Efficiency +4V to +26V Audio Amplifier with I2S Digital Input, QFN-64
+def MA12070P():
+    comp = MA12040P()
+    comp.footprint = "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP5.45x5.45mm"
+    comp.datasheet = "https://www.infineon.com/dgdl/Infineon-MA12070P-DS-v01_00-EN.pdf?fileId=5546d46264a8de7e0164b761f2f261e4"
+    return comp
+
+# 2.5W Filterless Class-D Mono Audio Amplifier, MSOP-8
+def PAM8302AAS():
+    comp = PAM8302AAD()
+    comp.datasheet = "https://www.diodes.com/assets/Datasheets/PAM8302A.pdf"
+    return comp
+
+# 2-Channel 7 Wmin Audio Frequency Power Amplifier, 4010, SIP-15
+def STK435_Sanyo():
+    comp = STK433_Sanyo()
+    comp.footprint = "Package_SIP:Sanyo_STK4xx-15_59.2x8.0mm_P2.54mm"
+    comp.datasheet = "http://datasheet.octopart.com/STK430-Sanyo-datasheet-107060.pdf"
+    return comp
+
+# 2-Channel 10 Wmin Audio Frequency Power Amplifier, 4010, SIP-15
+def STK436_Sanyo():
+    comp = STK433_Sanyo()
+    comp.footprint = "Package_SIP:Sanyo_STK4xx-15_59.2x8.0mm_P2.54mm"
+    comp.datasheet = "http://datasheet.octopart.com/STK430-Sanyo-datasheet-107060.pdf"
+    return comp
+
+# 2-Channel 16 Wmin Audio Frequency Power Amplifier, 4010, SIP-15
+def STK439_Sanyo():
+    comp = STK437_Sanyo()
+    comp.footprint = "Package_SIP:Sanyo_STK4xx-15_78.0x8.0mm_P2.54mm"
+    comp.datasheet = "http://datasheet.octopart.com/STK430-Sanyo-datasheet-107060.pdf"
+    return comp
+
+# 2-Channel 24 Wmin Audio Frequency Power Amplifier, 4010, SIP-15
+def STK441_Sanyo():
+    comp = STK437_Sanyo()
+    comp.footprint = "Package_SIP:Sanyo_STK4xx-15_78.0x8.0mm_P2.54mm"
+    comp.datasheet = "http://datasheet.octopart.com/STK430-Sanyo-datasheet-107060.pdf"
+    return comp
+
+# 2-Channel 28 Wmin Audio Frequency Power Amplifier, 4010, SIP-15
+def STK443_Sanyo():
+    comp = STK437_Sanyo()
+    comp.footprint = "Package_SIP:Sanyo_STK4xx-15_78.0x8.0mm_P2.54mm"
+    comp.datasheet = "http://datasheet.octopart.com/STK430-Sanyo-datasheet-107060.pdf"
+    return comp
+
+# Class D Audio Driver With Precision Dead-Time Generator, 10V UVLO, ±750V, ±0.5A, SOIC-16
+def Si8241CB():
+    comp = Si8241BB()
+    comp.footprint = "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+    comp.datasheet = "https://www.onsemi.com/pub/Collateral/NCD5702-D.PDF"
+    return comp
+
+# Class D Audio Driver With Precision Dead-Time Generator, 8V UVLO, ±750V, ±4A, SOIC-16
+def Si8244BB():
+    comp = Si8241BB()
+    comp.footprint = "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+    comp.datasheet = "https://www.onsemi.com/pub/Collateral/NCD5702-D.PDF"
+    return comp
+
+# Class D Audio Driver With Precision Dead-Time Generator, 10V UVLO, ±750V, ±4A, SOIC-16
+def Si8244CB():
+    comp = Si8241BB()
+    comp.footprint = "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+    comp.datasheet = "https://www.onsemi.com/pub/Collateral/NCD5702-D.PDF"
+    return comp
+
+# 32W Hi-Fi Audio Amplifier, TO-220-5
+def TDA2050():
+    comp = TDA2030()
+    comp.footprint = "Package_TO_SOT_THT:TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical"
+    comp.datasheet = "http://www.st.com/resource/en/datasheet/cd00000131.pdf"
+    return comp
+
+# 30W + 30W Stereo Amplifier with Mute and Standby, TO-220-11
+def TDA7265B():
+    comp = TDA7265()
+    comp.footprint = "Package_TO_SOT_THT:TO-220-11_P3.4x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+    comp.datasheet = "http://www.st.com/resource/en/datasheet/tda7265b.pdf"
+    return comp
+
+# 14W+14W Stereo Amplifier with Mute & St-by, TO-220-11
+def TDA7269A():
+    comp = TDA7265()
+    comp.footprint = "Package_TO_SOT_THT:TO-220-11_P3.4x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+    comp.datasheet = "http://www.st.com/resource/en/datasheet/tda7269a.pdf"
+    return comp
+
+# 40W + 40W stereo amplifier with mute and standby, TO-220-11
+def TDA7292():
+    comp = TDA7265()
+    comp.footprint = "Package_TO_SOT_THT:TO-220-11_P3.4x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+    comp.datasheet = "http://www.st.com/resource/en/datasheet/tda7292.pdf"
+    return comp
+
+# 100V - 100W DMOS Audio Amplifier with Mute/St-by, TO-220-15
+def TDA7294():
+    comp = TDA7293()
+    comp.footprint = "Package_TO_SOT_THT:TO-220-15_P2.54x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+    comp.datasheet = "http://www.st.com/resource/en/datasheet/tda7294.pdf"
+    return comp
+
+# 80V - 80W DMOS Audio Amplifier with Mute/St-by, TO-220-15
+def TDA7295():
+    comp = TDA7293()
+    comp.footprint = "Package_TO_SOT_THT:TO-220-15_P2.54x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+    comp.datasheet = "http://www.st.com/resource/en/datasheet/tda7295.pdf"
+    return comp
+
+# 70V - 60W DMOS Audio Amplifier with Mute/St-by, TO-220-15
+def TDA7296():
+    comp = TDA7293()
+    comp.footprint = "Package_TO_SOT_THT:TO-220-15_P2.54x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+    comp.datasheet = "http://www.st.com/resource/en/datasheet/tda7296.pdf"
+    return comp
+
+# 15+15W Dual Bridge Amplifier, TO-220-15
+def TDA7297():
+    comp = TDA7266()
+    comp.footprint = "Package_TO_SOT_THT:TO-220-15_P2.54x5.08mm_StaggerOdd_Lead4.58mm_Vertical"
+    comp.datasheet = "http://www.st.com/resource/en/datasheet/tda7297.pdf"
+    return comp
+
+# 1.25W, Mono, Differential Audio Amplifier, VSON-8
+def TPA6203A1DRB():
+    comp = TPA6203A1DGN()
+    comp.footprint = "Package_DFN_QFN:Texas_DRB0008A"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tpa6203a1.pdf"
+    return comp

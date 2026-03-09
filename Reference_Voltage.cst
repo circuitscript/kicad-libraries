@@ -1,0 +1,3280 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# High Precision, 5V Reference, DIP-8, SO-8
+def AD586():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 500
+            pin: 2, power, "V+", 0, -300, 0, -200
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, input, "TRIM", -400, 0, -300, 0
+            pin: 6, power, "VOUT", 400, 0, 300, 0
+            pin: 8, input, "NR", -400, 100, -300, 100
+            label: params.refdes, 250, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "High Precision, 5V Reference, DIP-8, SO-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD586.pdf"
+            value: "AD586"
+            refdesPrefix: "U"
+
+# Oven-Compensated, Buried Zener, 7.05 V Voltage Reference, LCC-8
+def ADR1399KEZ():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            label: "+", -150, -75, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -250, -100, 400, 200
+            path: "M", -200, 100, "L", -200, 60, "L", -180, 60, "L", -180, 40, "L", -220, 40, "L", -220, 20, "L", -180, 20, "L", -180, 0, "L", -220, 0, "L", -220, -20, "L", -180, -20, "L", -180, -40, "L", -220, -40, "L", -220, -60, "L", -200, -60, "L", -200, -100
+            path: "M", 100, -100, "L", 100, -50, "L", 0, -50
+            path: "M", 100, 100, "L", 100, 50, "L", 0, 50
+            circle: 0, -50, 10
+            circle: 0, 50, 10
+            path: "M", -30, -30, "L", 30, -30, "L", 30, -20
+            path: "M", -30, 30, "L", 30, 30, "L", 0, -30, "L", -30, 30
+            line: 0, -100, 0, 100
+            label: "-", -150, 75, anchor="middle", vanchor="middle"
+            label: "F", 25, -75, anchor="middle", vanchor="middle"
+            label: "F", 25, 75, anchor="middle", vanchor="middle"
+            label: "S", 125, -75, anchor="middle", vanchor="middle"
+            label: "S", 125, 75, anchor="middle", vanchor="middle"
+            pin: 1, "-REFS", 100, 200, 100, 100
+            pin: 2, "-REFF", 0, 200, 0, 100
+            pin: 3, power, "HEATER+", -200, -200, -200, -100
+            pin: 5, power, "HEATER-", -200, 200, -200, 100
+            pin: 6, "+REFF", 0, -200, 0, -100
+            pin: 7, "+REFS", 100, -200, 100, -100
+            label: params.refdes, 150, -50, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LCC:Analog_LCC-8_5x5mm_P1.27mm"
+            description: "Oven-Compensated, Buried Zener, 7.05 V Voltage Reference, LCC-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/adr1399.pdf"
+            value: "ADR1399KEZ"
+            refdesPrefix: "U"
+
+# Oven-Compensated, Buried Zener, 7.05 V Voltage Reference, TO-46-4
+def ADR1399KHZ():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            label: "+", -50, -75, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -150, -100, 300, 200
+            path: "M", -100, 100, "L", -100, 60, "L", -80, 60, "L", -80, 40, "L", -120, 40, "L", -120, 20, "L", -80, 20, "L", -80, 0, "L", -120, 0, "L", -120, -20, "L", -80, -20, "L", -80, -40, "L", -120, -40, "L", -120, -60, "L", -100, -60, "L", -100, -100
+            path: "M", 70, -30, "L", 130, -30, "L", 130, -20
+            path: "M", 70, 30, "L", 130, 30, "L", 100, -30, "L", 70, 30
+            line: 100, -100, 100, 100
+            label: "-", -50, 75, anchor="middle", vanchor="middle"
+            pin: 1, 100, -200, 100, -100
+            pin: 2, 100, 200, 100, 100
+            pin: 3, power, -100, -200, -100, -100
+            pin: 4, power, -100, 200, -100, 100
+            label: params.refdes, 150, -50, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:Analog_TO-46-4_ThermalShield"
+            description: "Oven-Compensated, Buried Zener, 7.05 V Voltage Reference, TO-46-4"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/adr1399.pdf"
+            value: "ADR1399KHZ"
+            refdesPrefix: "U"
+
+# 2.048V Voltage Reference, Ultraprecision, Low Noise, MSOP-8
+def ADR420ARMZ():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 2, power, "VIN", -100, -300, -100, -200
+            pin: 4, power, "GND", -100, 300, -100, 200
+            pin: 5, "TRIM", 300, 100, 200, 100
+            pin: 6, output, "OUT", 300, -100, 200, -100
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "2.048V Voltage Reference, Ultraprecision, Low Noise, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/adr420_421_423_425.pdf"
+            value: "ADR420ARMZ"
+            refdesPrefix: "U"
+
+# 2.048V Voltage Reference, Ultraprecision, Low Noise, MSOP-8
+def ADR440ARMZ():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 2, power, "V_{IN}", -100, -300, -100, -200
+            pin: 4, power, "GND", -100, 300, -100, 200
+            pin: 5, "TRIM", 300, 100, 200, 100
+            pin: 6, output, "V_{OUT}", 300, -100, 200, -100
+            label: params.refdes, 50, -330, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "2.048V Voltage Reference, Ultraprecision, Low Noise, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/adr440_441_443_444_445.pdf"
+            value: "ADR440ARMZ"
+            refdesPrefix: "U"
+
+# Shunt Regulator, SOT-23
+def CJ432():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 20, 40, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 1, "REF", 0, -100, 0, 0
+            pin: 2, "K", 100, 0, 50, 0
+            pin: 3, "A", -100, 0, -50, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "Shunt Regulator, SOT-23"
+            datasheet: "http://www.cj-elec.com/txUpfile/20134181474991806.pdf"
+            value: "CJ432"
+            refdesPrefix: "U"
+
+# 0.6V 25μA Micropower Voltage Reference, SOT-23
+def ISL21070DIH306ZNegativeTK():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 1, power, "Vin", -100, -300, -100, -200
+            pin: 2, power, "Vout", 300, 0, 200, 0
+            pin: 3, power, "GND", -100, 300, -100, 200
+            label: params.refdes, -25, -325, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "0.6V 25μA Micropower Voltage Reference, SOT-23"
+            datasheet: "http://www.intersil.com/content/dam/Intersil/documents/fn75/fn7599.pdf"
+            value: "ISL21070DIH306Z-TK"
+            refdesPrefix: "U"
+
+# 1.235V Micropower Voltage Reference Diodes, SO-8
+def LM285DNegative1_2():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 4, "A", -150, 0, -50, 0
+            pin: 8, "K", 150, 0, 50, 0
+            label: params.refdes, 0, -125, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "1.235V Micropower Voltage Reference Diodes, SO-8"
+            datasheet: "http://www.onsemi.com/pub_link/Collateral/LM285-D.PDF"
+            value: "LM285D-1.2"
+            refdesPrefix: "U"
+
+# Adjustable Micropower Voltage Reference Diodes, SO-8
+def LM285MNegativeADJ():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            line: 0, -100, 0, -15
+            lineWidth: 8
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 4, "A", -150, 0, -50, 0
+            pin: 5, input, "FB", 0, -200, 0, -100
+            pin: 8, "K", 150, 0, 50, 0
+            label: params.refdes, 75, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Adjustable Micropower Voltage Reference Diodes, SO-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm185-adj.pdf"
+            value: "LM285M-ADJ"
+            refdesPrefix: "U"
+
+# 1.235V Micropower Voltage Reference Diodes, SO-8
+def LM285SNegative1_2():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 4, "A", -150, 0, -50, 0
+            pin: 8, "K", 150, 0, 50, 0
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "1.235V Micropower Voltage Reference Diodes, SO-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/185fc.pdf"
+            value: "LM285S-1.2"
+            refdesPrefix: "U"
+
+# 2.5V Micropower Voltage Reference Diodes, TO-92
+def LM285ZNegative2_5():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 2, "K", 150, 0, 50, 0
+            pin: 3, "A", -150, 0, -50, 0
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "2.5V Micropower Voltage Reference Diodes, TO-92"
+            datasheet: "http://www.onsemi.com/pub_link/Collateral/LM285-D.PDF"
+            value: "LM285Z-2.5"
+            refdesPrefix: "U"
+
+# Adjustable Micropower Voltage Reference Diodes, TO-92
+def LM285ZNegativeADJ():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            line: 0, -100, 0, -15
+            lineWidth: 8
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 1, input, "FB", 0, -200, 0, -100
+            pin: 2, "K", 150, 0, 50, 0
+            pin: 3, "A", -150, 0, -50, 0
+            label: params.refdes, 75, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "Adjustable Micropower Voltage Reference Diodes, TO-92"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm185-adj.pdf"
+            value: "LM285Z-ADJ"
+            refdesPrefix: "U"
+
+# 6.9V Precision Voltage Reference, TO-92
+def LM329xZ():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 2, "K", 150, 0, 50, 0
+            pin: 3, "A", -150, 0, -50, 0
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "6.9V Precision Voltage Reference, TO-92"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/129329fd.pdf"
+            value: "LM329xZ"
+            refdesPrefix: "U"
+
+# Precision Reference, 6.95V, Buried Zener Diode with Thermal Shielding Can, TO-46-4
+def LM399():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            label: "+", -50, -155, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -150, -100, 300, 200
+            path: "M", -100, 100, "L", -100, 40, "L", -80, 40, "L", -80, 15, "L", -120, 15, "L", -120, -10, "L", -80, -10, "L", -80, -35, "L", -120, -35, "L", -120, -60, "L", -80, -60, "L", -80, -85, "L", -100, -85, "L", -100, -100
+            circle: -100, 60, 10
+            circle: 100, 60, 10
+            path: "M", -30, 30, "L", -30, 90, "L", 30, 60, "L", -30, 30
+            path: "M", 30, 30, "L", 30, 60, "L", 30, 90
+            path: "M", 70, -60, "L", 130, -60, "L", 130, -50
+            path: "M", 70, 0, "L", 130, 0, "L", 100, -60, "L", 70, 0
+            line: 100, -100, 100, 100
+            line: 100, 60, -100, 60
+            label: "-", -50, 145, anchor="middle", vanchor="middle"
+            pin: 1, 100, -200, 100, -100
+            pin: 2, 100, 200, 100, 100
+            pin: 3, power, -100, -200, -100, -100
+            pin: 4, power, -100, 200, -100, 100
+            label: params.refdes, 150, -50, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:Analog_TO-46-4_ThermalShield"
+            description: "Precision Reference, 6.95V, Buried Zener Diode with Thermal Shielding Can, TO-46-4"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/199399fc.pdf"
+            value: "LM399"
+            refdesPrefix: "U"
+
+# 4.096V Ultra-High Precision Shunt Voltage Reference, SOT-23-5
+def LM4030Negative4_096():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 4, "K", 150, 0, 50, 0
+            pin: 5, "A", -150, 0, -50, 0
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "4.096V Ultra-High Precision Shunt Voltage Reference, SOT-23-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4030.pdf"
+            value: "LM4030-4.096"
+            refdesPrefix: "U"
+
+# 2.048V Precision Micropower Shunt Voltage Reference, SOT-23
+def LM4040DBZNegative2_0():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 1, "K", 150, 0, 50, 0
+            pin: 2, "A", -150, 0, -50, 0
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "2.048V Precision Micropower Shunt Voltage Reference, SOT-23"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+            value: "LM4040DBZ-2.0"
+            refdesPrefix: "U"
+
+# 2.048V Precision Micropower Shunt Voltage Reference, SC-70
+def LM4040DCKNegative2_0():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 1, "A", -150, 0, -50, 0
+            pin: 3, "K", 150, 0, 50, 0
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+            description: "2.048V Precision Micropower Shunt Voltage Reference, SC-70"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+            value: "LM4040DCK-2.0"
+            refdesPrefix: "U"
+
+# Adjustable Precision Micropower Shunt Voltage Reference, TO-92
+def LM4041LPNegativeADJ():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            line: 0, -100, 0, -20
+            lineWidth: 8
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 1, input, "FB", 0, -200, 0, -100
+            pin: 2, "K", 150, 0, 50, 0
+            pin: 3, "A", -150, 0, -50, 0
+            label: params.refdes, 100, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "Adjustable Precision Micropower Shunt Voltage Reference, TO-92"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4041-n.pdf"
+            value: "LM4041LP-ADJ"
+            refdesPrefix: "U"
+
+# 2.5V ±0.2% Precision Micropower Low Dropout Voltage Reference, SOT-23-5
+def LM4125AIM5Negative2_5():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -75, -200, 275, 400
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 4, power, "Vin", 0, -300, 0, -200
+            pin: 5, power, "Vout", 300, 0, 200, 0
+            label: params.refdes, 50, -325, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "2.5V ±0.2% Precision Micropower Low Dropout Voltage Reference, SOT-23-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4125.pdf"
+            value: "LM4125AIM5-2.5"
+            refdesPrefix: "U"
+
+# 2.5V ±0.2% Precision Micropower Low Dropout Voltage Reference, SOT-23-5
+def LM4128():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "EN", -300, 0, -200, 0
+            pin: 4, power, "VIN", -300, -100, -200, -100
+            pin: 5, power, "VREF", 300, -100, 200, -100
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "2.5V ±0.2% Precision Micropower Low Dropout Voltage Reference, SOT-23-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4128.pdf"
+            value: "LM4128"
+            refdesPrefix: "U"
+
+# Precision Low Dropout Voltage Reference, 1.8V, ±0.05% to ±0.5%, SOT-23-5
+def LM4132xMFNegative1_8():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "EN", -300, 0, -200, 0
+            pin: 4, power, "VIN", -300, -100, -200, -100
+            pin: 5, power, "VREF", 300, -100, 200, -100
+            label: params.refdes, -170, -240, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "Precision Low Dropout Voltage Reference, 1.8V, ±0.05% to ±0.5%, SOT-23-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm4132.pdf"
+            value: "LM4132xMF-1.8"
+            refdesPrefix: "U"
+
+# Adjustable Micropower Voltage Reference Diodes, TO-92
+def LT1009xS8():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            line: 0, -100, 0, -15
+            lineWidth: 8
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 4, "A", -150, 0, -50, 0
+            pin: 5, input, "FB", 0, -200, 0, -100
+            pin: 6, "K", 150, 0, 50, 0
+            label: params.refdes, 75, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Adjustable Micropower Voltage Reference Diodes, TO-92"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/lt1009.pdf"
+            value: "LT1009xS8"
+            refdesPrefix: "U"
+
+# Precision Reference, Ultra Low Drift, DIP-8
+def LT1019xN8():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 500, 400
+            pin: 2, power, "IN", 0, -300, 0, -200
+            pin: 3, "TEMP", -300, 0, -200, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, "TRIM", 400, 100, 300, 100
+            pin: 6, power, "OUT", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Precision Reference, Ultra Low Drift, DIP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1019fd.pdf"
+            value: "LT1019xN8"
+            refdesPrefix: "U"
+
+# Voltage Reference, ±0.04%, 2.5V, 100mA, 3V-20V Vin, SOIC-8
+def LT1461AxS8Negative2_5():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 2, power, "VIN", 0, -300, 0, -200
+            pin: 3, input, "~{SHDN}", -400, 0, -300, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 6, power, "VOUT", 400, 0, 300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Voltage Reference, ±0.04%, 2.5V, 100mA, 3V-20V Vin, SOIC-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+            value: "LT1461AxS8-2.5"
+            refdesPrefix: "U"
+
+# 1.25V Micropower Precision Shunt Voltage Reference, MSOP-8
+def LT1634BCMS8Negative1_25():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            line: 0, -100, 0, -15
+            lineWidth: 8
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 4, "A", -150, 0, -50, 0
+            pin: 5, input, "Test", 0, -200, 0, -100
+            pin: 6, "K", 150, 0, 50, 0
+            label: params.refdes, 50, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "1.25V Micropower Precision Shunt Voltage Reference, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1634ff.pdf"
+            value: "LT1634BCMS8-1.25"
+            refdesPrefix: "U"
+
+# 1.25V Micropower Precision Shunt Voltage Reference, TO-92
+def LT1634CCZNegative1_25():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            line: 0, -100, 0, -15
+            lineWidth: 8
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 1, input, "Test", 0, -200, 0, -100
+            pin: 2, "K", 150, 0, 50, 0
+            pin: 3, "A", -150, 0, -50, 0
+            label: params.refdes, 50, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "1.25V Micropower Precision Shunt Voltage Reference, TO-92"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1634ff.pdf"
+            value: "LT1634CCZ-1.25"
+            refdesPrefix: "U"
+
+# 1.25V Micropower Precision Shunt Voltage Reference, SO-8
+def LT1634xxS8Negative1_25():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            lineWidth: 8
+            path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
+            line: 0, -100, 0, -15
+            lineWidth: 8
+            path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
+            pin: 4, "A", -150, 0, -50, 0
+            pin: 5, input, "Test", 0, -200, 0, -100
+            pin: 6, "K", 150, 0, 50, 0
+            label: params.refdes, 50, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
+            description: "1.25V Micropower Precision Shunt Voltage Reference, SO-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1634ff.pdf"
+            value: "LT1634xxS8-1.25"
+            refdesPrefix: "U"
+
+# 1.25V Voltage Reference, Low Dropout, Micropower, TSOT-23-6
+def LT1790Negative1_25():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -100, -200, 200, 400
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 4, power, "Vin", 0, -300, 0, -200
+            pin: 6, output, "Vout", 200, 0, 100, 0
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:TSOT-23-6"
+            description: "1.25V Voltage Reference, Low Dropout, Micropower, TSOT-23-6"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1790fc.pdf"
+            value: "LT1790-1.25"
+            refdesPrefix: "U"
+
+# Precision voltage reference, 40V input, 10mA output, 1.5ppm/C drift, 2.5V output, MSOP-8
+def LT6657AHMS8Negative2_5():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 2, power, "Vin", 0, -300, 0, -200
+            pin: 3, input, "~{SHDN}", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 6, power, "OUT", 400, 0, 300, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "Precision voltage reference, 40V input, 10mA output, 1.5ppm/C drift, 2.5V output, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/6657fd.pdf"
+            value: "LT6657AHMS8-2.5"
+            refdesPrefix: "U"
+
+# 2.5V, High-Supply-Voltage, Precision Voltage Reference, SOIC-8
+def MAX6035xSA25():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 2, power, "IN", -100, -300, -100, -200
+            pin: 4, power, "GND", -100, 300, -100, 200
+            pin: 6, power, "OUT", 300, 0, 200, 0
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "2.5V, High-Supply-Voltage, Precision Voltage Reference, SOIC-8"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX6035.pdf"
+            value: "MAX6035xSA25"
+            refdesPrefix: "U"
+
+# Low-Noise, High-Precision Series Voltage Reference, 1.25V, ±0.04% initial accuracy, SOT-23-6
+def MAX6070AAUT12PositiveT():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, "FILTER", -400, 100, -300, 100
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "EN", -400, -100, -300, -100
+            pin: 4, power, "VIN", 0, -300, 0, -200
+            pin: 5, input, "OUTS", 400, 100, 300, 100
+            pin: 6, output, "OUTF", 400, -100, 300, -100
+            label: params.refdes, 50, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Low-Noise, High-Precision Series Voltage Reference, 1.25V, ±0.04% initial accuracy, SOT-23-6"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/max6070-max6071.pdf"
+            value: "MAX6070AAUT12+T"
+            refdesPrefix: "U"
+
+# Low-Noise, High-Precision Series Voltage Reference, 1.25V, ±0.04% initial accuracy, SOT-23-6
+def MAX6071AAUT12PositiveT():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, power, "GNDF", -100, 300, -100, 200
+            pin: 2, power, "GNDS", 0, 300, 0, 200
+            pin: 3, input, "EN", -400, -100, -300, -100
+            pin: 4, power, "VIN", 0, -300, 0, -200
+            pin: 5, input, "OUTS", 400, 100, 300, 100
+            pin: 6, output, "OUTF", 400, -100, 300, -100
+            label: params.refdes, 50, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Low-Noise, High-Precision Series Voltage Reference, 1.25V, ±0.04% initial accuracy, SOT-23-6"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/max6070-max6071.pdf"
+            value: "MAX6071AAUT12+T"
+            refdesPrefix: "U"
+
+# Low-dropout high current voltage reference, 1.800V, ±0.4% accuracy, SOT-23
+def MAX6100():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 1, power, "IN", -100, -300, -100, -200
+            pin: 2, power, "OUT", 300, 0, 200, 0
+            pin: 3, power, "GND", -100, 300, -100, 200
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "Low-dropout high current voltage reference, 1.800V, ±0.4% accuracy, SOT-23"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX6100-MAX6107.pdf"
+            value: "MAX6100"
+            refdesPrefix: "U"
+
+# 0.5ppm/°C Low-Noise +5V Voltage Reference, SO-8/DIP-8
+def MAX6350():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 500
+            pin: 2, power, "IN", 0, -300, 0, -200
+            pin: 3, "NR", -400, 200, -300, 200
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, "TRIM", 400, 200, 300, 200
+            pin: 6, power, "OUT", 400, -100, 300, -100
+            label: params.refdes, 50, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "0.5ppm/°C Low-Noise +5V Voltage Reference, SO-8/DIP-8"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX6325-MAX6350.pdf"
+            value: "MAX6350"
+            refdesPrefix: "U"
+
+# 10µA Low-Dropout Precision Voltage Reference, SO-8/DIP-8
+def MAX874():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 800, 400
+            pin: 2, power, "VIN", 0, -300, 0, -200
+            pin: 3, output, "Temper", 500, 100, 400, 100
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, input, "TRIM", -500, 100, -400, 100
+            pin: 6, power, "Vout", 500, -100, 400, -100
+            pin: 8, "COMP", 500, 0, 400, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "10µA Low-Dropout Precision Voltage Reference, SO-8/DIP-8"
+            datasheet: "https://pdfserv.maximintegrated.com/en/ds/MAX872-MAX874.pdf"
+            value: "MAX874"
+            refdesPrefix: "U"
+
+# 1.024V, 0.1%, 20mA, Precision Voltage Reference, SOT-23-6
+def MCP1501Negative10xCH():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, power, "OUT", 400, 0, 300, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 4, input, "~{SHDN}", -400, 0, -300, 0
+            pin: 6, power, "VDD", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "1.024V, 0.1%, 20mA, Precision Voltage Reference, SOT-23-6"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+            value: "MCP1501-10xCH"
+            refdesPrefix: "U"
+
+# 1.024V, 0.1%, 20mA, Precision Voltage Reference, WDFN-8
+def MCP1501Negative10xRW():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, power, "VDD", 0, -300, 0, -200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "~{SHDN}", -400, 0, -300, 0
+            pin: 7, power, "OUT", 400, 100, 300, 100
+            pin: 8, input, "FB", 400, -100, 300, -100
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
+            description: "1.024V, 0.1%, 20mA, Precision Voltage Reference, WDFN-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+            value: "MCP1501-10xRW"
+            refdesPrefix: "U"
+
+# 1.024V, 0.1%, 20mA, Precision Voltage Reference, SOIC-8
+def MCP1501Negative10xSN():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, power, "VDD", 0, -300, 0, -200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "~{SHDN}", -400, 0, -300, 0
+            pin: 7, power, "OUT", 400, 100, 300, 100
+            pin: 8, input, "FB", 400, -100, 300, -100
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "1.024V, 0.1%, 20mA, Precision Voltage Reference, SOIC-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+            value: "MCP1501-10xSN"
+            refdesPrefix: "U"
+
+# 2.5V Voltage Reference, TO-92
+def MCP1525NegativeTO():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -100, -200, 400, 400
+            pin: 1, power, "Vss", 0, 300, 0, 200
+            pin: 2, power, "Vout", 400, 0, 300, 0
+            pin: 3, power, "Vin", 0, -300, 0, -200
+            label: params.refdes, 50, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "2.5V Voltage Reference, TO-92"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/21653b.pdf"
+            value: "MCP1525-TO"
+            refdesPrefix: "U"
+
+# 2.5V Voltage Reference, SOT-23
+def MCP1525NegativeTT():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -100, -200, 400, 400
+            pin: 1, power, "Vin", 0, -300, 0, -200
+            pin: 2, power, "Vout", 400, 0, 300, 0
+            pin: 3, power, "Vss", 0, 300, 0, 200
+            label: params.refdes, 50, -325, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "2.5V Voltage Reference, SOT-23"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/21653b.pdf"
+            value: "MCP1525-TT"
+            refdesPrefix: "U"
+
+# 5V ±15mV Precision Voltage Reference, PDIP-8
+def REF02AP():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 500, 400
+            pin: 2, power, "VIN", 0, -300, 0, -200
+            pin: 3, "TEMP", -300, 0, -200, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 5, "TRIM", 400, 100, 300, 100
+            pin: 6, power, "VOUT", 400, -100, 300, -100
+            label: params.refdes, 25, -325, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "5V ±15mV Precision Voltage Reference, PDIP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/ref02.pdf"
+            value: "REF02AP"
+            refdesPrefix: "U"
+
+# 10V ±10mV Precision Voltage Reference, PDIP-8
+def REF102AP():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 500, 400
+            pin: 2, power, "Vin", -100, -300, -100, -200
+            pin: 3, "TEMP", -400, 0, -300, 0
+            pin: 4, power, "GND", -100, 300, -100, 200
+            pin: 5, "TRIM", 300, 100, 200, 100
+            pin: 6, power, "Vout", 300, -100, 200, -100
+            pin: 8, "NR", 300, 0, 200, 0
+            label: params.refdes, -25, -325, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "10V ±10mV Precision Voltage Reference, PDIP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/ref102.pdf"
+            value: "REF102AP"
+            refdesPrefix: "U"
+
+# 10V ±10mV Precision Voltage Reference, SO-8
+def REF102AU():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 500, 400
+            pin: 2, power, "Vin", -100, -300, -100, -200
+            pin: 3, "TEMP", -400, 0, -300, 0
+            pin: 4, power, "GND", -100, 300, -100, 200
+            pin: 5, "TRIM", 300, 100, 200, 100
+            pin: 6, power, "Vout", 300, -100, 200, -100
+            pin: 8, "NR", 300, 0, 200, 0
+            label: params.refdes, 0, -325, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "10V ±10mV Precision Voltage Reference, SO-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/ref02.pdf"
+            value: "REF102AU"
+            refdesPrefix: "U"
+
+# Precision voltage references 2.048V, DIP-8/SO-8/TSSOP-8
+def REF191():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 500, 400
+            pin: 2, power, "Vin", 0, -300, 0, -200
+            pin: 3, input, "~{Sleep}", -400, 0, -300, 0
+            pin: 4, power, "GND", 0, 300, 0, 200
+            pin: 6, power, "Vout", 300, 0, 200, 0
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Precision voltage references 2.048V, DIP-8/SO-8/TSSOP-8"
+            datasheet: "https://www.analog.com/static/imported-files/data_sheets/REF19xSeries.pdf"
+            value: "REF191"
+            refdesPrefix: "U"
+
+# 2.5V Low-Drift, Low-Power, Dual-Output, VREF and VREF / 2 Voltage Reference, SOT-23-5
+def REF2025():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -25, 25, "L", 25, 25, "L", 0, -25, "L", -25, 25
+            line: 0, -75, 0, 75
+            path: "M", 25, -40, "L", 25, -25, "L", -25, -25, "L", -25, -10
+            pin: 1, output, "Vbias", 300, 100, 200, 100
+            pin: 2, power, "GND", -100, 300, -100, 200
+            pin: 3, input, "EN", -300, 0, -200, 0
+            pin: 4, power, "IN", -100, -300, -100, -200
+            pin: 5, output, "Vref", 300, 0, 200, 0
+            label: params.refdes, 200, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "2.5V Low-Drift, Low-Power, Dual-Output, VREF and VREF / 2 Voltage Reference, SOT-23-5"
+            datasheet: "https://www.ti.com/lit/ds/symlink/ref2033.pdf"
+            value: "REF2025"
+            refdesPrefix: "U?"
+
+# 1.25V 50-ppm/°C Max, 50-μA, CMOS Voltage Reference, SOT-23-3
+def REF3012():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            path: "M", -35, 25, "L", 15, 25, "L", -10, -25, "L", -35, 25
+            line: -10, -75, -10, 75
+            path: "M", 15, -40, "L", 15, -25, "L", -35, -25, "L", -35, -10
+            pin: 1, power, "IN", -100, -300, -100, -200
+            pin: 2, power, "OUT", 300, 0, 200, 0
+            pin: 3, power, "GND", -100, 300, -100, 200
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "1.25V 50-ppm/°C Max, 50-μA, CMOS Voltage Reference, SOT-23-3"
+            datasheet: "http://www.ti.com/lit/ds/symlink/ref3033.pdf"
+            value: "REF3012"
+            refdesPrefix: "U"
+
+# 1.25V 100μA Micropower Precision Voltage Reference, SOT-23-6
+def REF3212AMDBVREP():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 500
+            pin: 1, power, "GNDF", 0, 400, 0, 300
+            pin: 2, input, "GNDS", -100, 400, -100, 300
+            pin: 3, input, "ENABLE", -400, 0, -300, 0
+            pin: 4, power, "VIN", 0, -300, 0, -200
+            pin: 5, input, "OUT_S", 400, 100, 300, 100
+            pin: 6, output, "OUT_F", 400, 0, 300, 0
+            label: params.refdes, 50, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "1.25V 100μA Micropower Precision Voltage Reference, SOT-23-6"
+            datasheet: "http://www.ti.com/lit/ds/symlink/ref3240-ep.pdf"
+            value: "REF3212AMDBVREP"
+            refdesPrefix: "U"
+
+# 1.024V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35102QDBVR():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -200, 400, 400
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 3, input, "EN", -300, 0, -200, 0
+            pin: 4, power, "VIN", 0, -300, 0, -200
+            pin: 5, output, "NR", 300, 100, 200, 100
+            pin: 6, power, "VREF", 300, 0, 200, 0
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "1.024V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6"
+            datasheet: "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+            value: "REF35102QDBVR"
+            refdesPrefix: "U"
+
+# 2.048V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5020AD():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 2, power, "Vin", -100, -300, -100, -200
+            pin: 3, "Temp", -400, 0, -300, 0
+            pin: 4, power, "GND", -100, 300, -100, 200
+            pin: 5, "Trim/NR", 400, 100, 300, 100
+            pin: 6, power, "Vout", 400, -100, 300, -100
+            label: params.refdes, -50, -325, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "2.048V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8"
+            datasheet: "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+            value: "REF5020AD"
+            refdesPrefix: "U"
+
+# 2.048V 0.1% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5020ADGK():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 2, power, "Vin", -100, -300, -100, -200
+            pin: 3, "Temp", -400, 0, -300, 0
+            pin: 4, power, "GND", -100, 300, -100, 200
+            pin: 5, "Trim/NR", 400, 100, 300, 100
+            pin: 6, power, "Vout", 400, -100, 300, -100
+            label: params.refdes, 25, -325, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "2.048V 0.1% 10mA Low Noise Precision Voltage Reference, MSOP-8"
+            datasheet: "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+            value: "REF5020ADGK"
+            refdesPrefix: "U"
+
+# 2.5V 0.05% 4mA Extremely Low Noise High Precision Voltage Reference, VSSOP-8
+def REF6025xDGK():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, power, "VIN", 0, -400, 0, -300
+            pin: 2, input, "EN", -500, -200, -400, -200
+            pin: 3, "SS", -500, 200, -400, 200
+            pin: 4, "FILT", -500, 0, -400, 0
+            pin: 5, input, "OUT_S", 500, -100, 400, -100
+            pin: 6, output, "OUT_F", 500, 100, 400, 100
+            pin: 7, power, "GND_F", 100, 400, 100, 300
+            pin: 8, power, "GND_S", -100, 400, -100, 300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+            description: "2.5V 0.05% 4mA Extremely Low Noise High Precision Voltage Reference, VSSOP-8"
+            datasheet: "https://www.ti.com/lit/ds/symlink/ref6025.pdf"
+            value: "REF6025xDGK"
+            refdesPrefix: "U"
+
+# Shunt Regulator, SO-8
+def TL431D():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            line: 0, -50, 0, 0
+            pin: 1, "K", 100, 0, 0, 0
+            pin: 2, "A", -100, 0, 0, 0
+            pin: 8, "REF", 0, -100, 0, 0
+            label: params.refdes, 0, 100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Shunt Regulator, SO-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL431D"
+            refdesPrefix: "U"
+
+# Shunt Regulator, SOT-23-5
+def TL431DBV():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -100, 0, "L", 0, 0, "L", 100, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            line: 0, -50, 0, 0
+            pin: 3, "K", 100, 0, 50, 0
+            pin: 4, "REF", 0, -100, 0, 0
+            pin: 5, "A", -100, 0, -50, 0
+            label: params.refdes, 0, 100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "Shunt Regulator, SOT-23-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL431DBV"
+            refdesPrefix: "U"
+
+# Shunt Regulator, SOT-23
+def TL431DBZ():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 1, "K", 100, 0, 0, 0
+            pin: 2, "REF", 0, -100, 0, 0
+            pin: 3, "A", -100, 0, 0, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "Shunt Regulator, SOT-23"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL431DBZ"
+            refdesPrefix: "U"
+
+# Shunt Regulator, SC-70
+def TL431DCK():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 1, "K", 100, 0, 50, 0
+            pin: 3, "REF", 0, -100, 0, 0
+            pin: 6, "A", -100, 0, -50, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+            description: "Shunt Regulator, SC-70"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL431DCK"
+            refdesPrefix: "U"
+
+# Shunt Regulator, TO-252
+def TL431KTP():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 1, "REF", 0, -100, 0, 0
+            pin: 2, "A", -100, 0, 0, 0
+            pin: 3, "K", 100, 0, 0, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:TO-252-2"
+            description: "Shunt Regulator, TO-252"
+            datasheet: "http://www.jameco.com/Jameco/Products/ProdDS/760499.pdf"
+            value: "TL431KTP"
+            refdesPrefix: "U"
+
+# Shunt Regulator, TO-92
+def TL431LP():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 1, "REF", 0, -100, 0, 0
+            pin: 2, "A", -100, 0, 0, 0
+            pin: 3, "K", 100, 0, 0, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_THT:TO-92_Inline"
+            description: "Shunt Regulator, TO-92"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL431LP"
+            refdesPrefix: "U"
+
+# Shunt Regulator, PDIP-8
+def TL431P():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 1, "K", 100, 0, 50, 0
+            pin: 6, "A", -100, 0, -50, 0
+            pin: 8, "REF", 0, -100, 0, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Shunt Regulator, PDIP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL431P"
+            refdesPrefix: "U"
+
+# Shunt Regulator, SOT-89
+def TL431PK():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 1, "REF", 0, -100, 0, 0
+            pin: 2, "A", -100, 0, -50, 0
+            pin: 3, "K", 100, 0, 50, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-89-3"
+            description: "Shunt Regulator, SOT-89"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL431PK"
+            refdesPrefix: "U"
+
+# Shunt Regulator, MSOP-8
+def TL431PS():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 1, "K", 100, 0, 50, 0
+            pin: 6, "A", -100, 0, -50, 0
+            pin: 8, "REF", 0, -100, 0, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "Shunt Regulator, MSOP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL431PS"
+            refdesPrefix: "U"
+
+# Shunt Regulator, TSSOP-8
+def TL431PW():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 1, "K", 100, 0, 0, 0
+            pin: 6, "A", -100, 0, 0, 0
+            pin: 8, "REF", 0, -100, 0, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-8_3x3mm_P0.65mm"
+            description: "Shunt Regulator, TSSOP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL431PW"
+            refdesPrefix: "U"
+
+# Shunt Regulator, SOT-23-5
+def TL432DBV():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 2, "A", -100, 0, -50, 0
+            pin: 4, "K", 100, 0, 50, 0
+            pin: 5, "REF", 0, -100, 0, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "Shunt Regulator, SOT-23-5"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL432DBV"
+            refdesPrefix: "U"
+
+# Shunt Regulator, SOT-23
+def TL432DBZ():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 1, "REF", 0, -100, 0, 0
+            pin: 2, "K", 100, 0, 50, 0
+            pin: 3, "A", -100, 0, -50, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23"
+            description: "Shunt Regulator, SOT-23"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL432DBZ"
+            refdesPrefix: "U"
+
+# Shunt Regulator, SOT-89
+def TL432PK():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            path: "M", -50, 0, "L", 0, 0, "L", 50, 0
+            path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
+            lineWidth: 10
+            path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
+            pin: 1, "K", 100, 0, 0, 0
+            pin: 2, "A", -100, 0, 0, 0
+            pin: 3, "REF", 0, -100, 0, 0
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-89-3"
+            description: "Shunt Regulator, SOT-89"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+            value: "TL432PK"
+            refdesPrefix: "U"
+
+# Precision virtual ground, 2.5V output, SOIC-8
+def TLE2425xD():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, power, "OUT", 400, 0, 300, 0
+            pin: 2, power, "COMMON", 0, 300, 0, 200
+            pin: 3, power, "IN", -400, 0, -300, 0
+            label: params.refdes, -350, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Precision virtual ground, 2.5V output, SOIC-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tle2425.pdf"
+            value: "TLE2425xD"
+            refdesPrefix: "U"
+
+# Precision virtual ground, noise reduction pin, 4V to 40V input, SOIC-8
+def TLE2426xD():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 700
+            pin: 1, power, "OUT", 500, -200, 400, -200
+            pin: 2, power, "COMMON", 0, 500, 0, 400
+            pin: 3, power, "IN", -500, -200, -400, -200
+            pin: 8, "NOISE_REDUCTION", -500, -100, -400, -100
+            label: params.refdes, -410, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Precision virtual ground, noise reduction pin, 4V to 40V input, SOIC-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tle2426.pdf"
+            value: "TLE2426xD"
+            refdesPrefix: "U"
+
+# Precision virtual ground, 4V to 40V input, TO-92
+def TLE2426xLP():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, power, "OUT", 400, 0, 300, 0
+            pin: 2, power, "COMMON", 0, 300, 0, 200
+            pin: 3, power, "IN", -400, 0, -300, 0
+            label: params.refdes, -310, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "Precision virtual ground, 4V to 40V input, TO-92"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tle2426.pdf"
+            value: "TLE2426xLP"
+            refdesPrefix: "U"
+
+# 2.50V Voltage Reference, Ultraprecision, Low Noise, MSOP-8
+def ADR421ARMZ():
+    comp = ADR420ARMZ()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr420_421_423_425.pdf"
+    return comp
+
+# 3.00V Voltage Reference, Ultraprecision, Low Noise, MSOP-8
+def ADR423ARMZ():
+    comp = ADR420ARMZ()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr420_421_423_425.pdf"
+    return comp
+
+# 5.00V Voltage Reference, Ultraprecision, Low Noise, MSOP-8
+def ADR425ARMZ():
+    comp = ADR420ARMZ()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr420_421_423_425.pdf"
+    return comp
+
+# 2.048V Voltage Reference, Ultraprecision, Low Noise, SOIC-8
+def ADR440xRZ():
+    comp = ADR440ARMZ()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr440_441_443_444_445.pdf"
+    return comp
+
+# 2.5V Voltage Reference, Ultraprecision, Low Noise, MSOP-8
+def ADR441ARMZ():
+    comp = ADR440ARMZ()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr440_441_443_444_445.pdf"
+    return comp
+
+# 2.5V Voltage Reference, Ultraprecision, Low Noise, SOIC-8
+def ADR441xRZ():
+    comp = ADR440ARMZ()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr440_441_443_444_445.pdf"
+    return comp
+
+# 3V Voltage Reference, Ultraprecision, Low Noise, MSOP-8
+def ADR443ARMZ():
+    comp = ADR440ARMZ()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr440_441_443_444_445.pdf"
+    return comp
+
+# 3V Voltage Reference, Ultraprecision, Low Noise, SOIC-8
+def ADR443xRZ():
+    comp = ADR440ARMZ()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr440_441_443_444_445.pdf"
+    return comp
+
+# 4.096V Voltage Reference, Ultraprecision, Low Noise, MSOP-8
+def ADR444ARMZ():
+    comp = ADR440ARMZ()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr440_441_443_444_445.pdf"
+    return comp
+
+# 4.096V Voltage Reference, Ultraprecision, Low Noise, SOIC-8
+def ADR444xRZ():
+    comp = ADR440ARMZ()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr440_441_443_444_445.pdf"
+    return comp
+
+# 5V Voltage Reference, Ultraprecision, Low Noise, MSOP-8
+def ADR445ARMZ():
+    comp = ADR440ARMZ()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr440_441_443_444_445.pdf"
+    return comp
+
+# 5V Voltage Reference, Ultraprecision, Low Noise, SOIC-8
+def ADR445xRZ():
+    comp = ADR440ARMZ()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/adr440_441_443_444_445.pdf"
+    return comp
+
+# 2.048V, Ultralow Noise, High Accuracy Voltage Reference, SOIC-8
+def ADR4520():
+    comp = MAX6035xSA25()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADR4520_4525_4530_4533_4540_4550.pdf"
+    return comp
+
+# 2.5V, Ultralow Noise, High Accuracy Voltage Reference, SOIC-8
+def ADR4525():
+    comp = MAX6035xSA25()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADR4520_4525_4530_4533_4540_4550.pdf"
+    return comp
+
+# 3.0V,  Ultralow Noise, High Accuracy Voltage Reference, SOIC-8
+def ADR4530():
+    comp = MAX6035xSA25()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADR4520_4525_4530_4533_4540_4550.pdf"
+    return comp
+
+# 3.3V,  Ultralow Noise, High Accuracy Voltage Reference, SOIC-8
+def ADR4533():
+    comp = MAX6035xSA25()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADR4520_4525_4530_4533_4540_4550.pdf"
+    return comp
+
+# 4.096V,  Ultralow Noise, High Accuracy Voltage Reference, SOIC-8
+def ADR4540():
+    comp = MAX6035xSA25()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADR4520_4525_4530_4533_4540_4550.pdf"
+    return comp
+
+# 5.0V,  Ultralow Noise, High Accuracy Voltage Reference, SOIC-8
+def ADR4550():
+    comp = MAX6035xSA25()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADR4520_4525_4530_4533_4540_4550.pdf"
+    return comp
+
+# 2.0V 25μA Micropower Voltage Reference, SOT-23
+def ISL21070CIH320ZNegativeTK():
+    comp = ISL21070DIH306ZNegativeTK()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.intersil.com/content/dam/Intersil/documents/fn75/fn7599.pdf"
+    return comp
+
+# 2.5V 25μA Micropower Voltage Reference, SOT-23
+def ISL21070CIH325ZNegativeTK():
+    comp = ISL21070DIH306ZNegativeTK()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.intersil.com/content/dam/Intersil/documents/fn75/fn7599.pdf"
+    return comp
+
+# 2.500V Micropower Voltage Reference Diodes, SO-8
+def LM285DNegative2_5():
+    comp = LM285DNegative1_2()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/LM285-D.PDF"
+    return comp
+
+# 2.500V Micropower Voltage Reference Diodes, SO-8
+def LM285SNegative2_5():
+    comp = LM285SNegative1_2()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/185fc.pdf"
+    return comp
+
+# 1.235V Micropower Voltage Reference Diodes, TO-92
+def LM285ZNegative1_2():
+    comp = LM285ZNegative2_5()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/LM285-D.PDF"
+    return comp
+
+# 1.235V Micropower Voltage Reference Diodes, TO-92
+def LM385BZNegative1_2():
+    comp = LM285ZNegative2_5()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/LM285-D.PDF"
+    return comp
+
+# 2.5V Micropower Voltage Reference Diodes, TO-92
+def LM385BZNegative2_5():
+    comp = LM285ZNegative2_5()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/LM285-D.PDF"
+    return comp
+
+# 1.235V Micropower Voltage Reference Diodes, SO-8
+def LM385DNegative1_2():
+    comp = LM285DNegative1_2()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/LM285-D.PDF"
+    return comp
+
+# 2.500V Micropower Voltage Reference Diodes, SO-8
+def LM385DNegative2_5():
+    comp = LM285DNegative1_2()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/LM285-D.PDF"
+    return comp
+
+# Adjustable Micropower Voltage Reference Diodes, SO-8
+def LM385MNegativeADJ():
+    comp = LM285MNegativeADJ()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm185-adj.pdf"
+    return comp
+
+# 1.235V Micropower Voltage Reference Diodes, SO-8
+def LM385SNegative1_2():
+    comp = LM285SNegative1_2()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/185fc.pdf"
+    return comp
+
+# 2.500V Micropower Voltage Reference Diodes, SO-8
+def LM385SNegative2_5():
+    comp = LM285SNegative1_2()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/185fc.pdf"
+    return comp
+
+# 1.235V Micropower Voltage Reference Diodes, TO-92
+def LM385ZNegative1_2():
+    comp = LM285ZNegative2_5()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/LM285-D.PDF"
+    return comp
+
+# 2.5V Micropower Voltage Reference Diodes, TO-92
+def LM385ZNegative2_5():
+    comp = LM285ZNegative2_5()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/LM285-D.PDF"
+    return comp
+
+# Adjustable Micropower Voltage Reference Diodes, TO-92
+def LM385ZNegativeADJ():
+    comp = LM285ZNegativeADJ()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm185-adj.pdf"
+    return comp
+
+# 2.500V Ultra-High Precision Shunt Voltage Reference, SOT-23-5
+def LM4030Negative2_5():
+    comp = LM4030Negative4_096()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4030.pdf"
+    return comp
+
+# 10.00V Precision Micropower Shunt Voltage Reference, SOT-23
+def LM4040DBZNegative10():
+    comp = LM4040DBZNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 2.500V Precision Micropower Shunt Voltage Reference, SOT-23
+def LM4040DBZNegative2_5():
+    comp = LM4040DBZNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 3.000V Precision Micropower Shunt Voltage Reference, SOT-23
+def LM4040DBZNegative3():
+    comp = LM4040DBZNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 4.096V Precision Micropower Shunt Voltage Reference, SOT-23
+def LM4040DBZNegative4_1():
+    comp = LM4040DBZNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 5.000V Precision Micropower Shunt Voltage Reference, SOT-23
+def LM4040DBZNegative5():
+    comp = LM4040DBZNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 8.192V Precision Micropower Shunt Voltage Reference, SOT-23
+def LM4040DBZNegative8_2():
+    comp = LM4040DBZNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 10.0V Precision Micropower Shunt Voltage Reference, SC-70
+def LM4040DCKNegative10():
+    comp = LM4040DCKNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 2.500V Precision Micropower Shunt Voltage Reference, SC-70
+def LM4040DCKNegative2_5():
+    comp = LM4040DCKNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 3.000V Precision Micropower Shunt Voltage Reference, SC-70
+def LM4040DCKNegative3():
+    comp = LM4040DCKNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 4.096V Precision Micropower Shunt Voltage Reference, SC-70
+def LM4040DCKNegative4_1():
+    comp = LM4040DCKNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 5.000V Precision Micropower Shunt Voltage Reference, SC-70
+def LM4040DCKNegative5():
+    comp = LM4040DCKNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 8.192V Precision Micropower Shunt Voltage Reference, SC-70
+def LM4040DCKNegative8_2():
+    comp = LM4040DCKNegative2_0()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 2.048V Precision Micropower Shunt Voltage Reference, TO-92
+def LM4040LPNegative2_0():
+    comp = LM285ZNegative2_5()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 2V ±0.5% Precision Micropower Low Dropout Voltage Reference, SOT-23-5
+def LM4125IM5Negative2_0():
+    comp = LM4125AIM5Negative2_5()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4125.pdf"
+    return comp
+
+# 2.5V ±0.5% Precision Micropower Low Dropout Voltage Reference, SOT-23-5
+def LM4125IM5Negative2_5():
+    comp = LM4125AIM5Negative2_5()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4125.pdf"
+    return comp
+
+# Precision Low Dropout Voltage Reference, 2.048V, ±0.05% to ±0.5%, SOT-23-5
+def LM4132xMFNegative2_0():
+    comp = LM4132xMFNegative1_8()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4132.pdf"
+    return comp
+
+# Precision Low Dropout Voltage Reference, 2.5V, ±0.05% to ±0.5%, SOT-23-5
+def LM4132xMFNegative2_5():
+    comp = LM4132xMFNegative1_8()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4132.pdf"
+    return comp
+
+# Precision Low Dropout Voltage Reference, 3.0V, ±0.05% to ±0.5%, SOT-23-5
+def LM4132xMFNegative3_0():
+    comp = LM4132xMFNegative1_8()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4132.pdf"
+    return comp
+
+# Precision Low Dropout Voltage Reference, 3.3V, ±0.05% to ±0.5%, SOT-23-5
+def LM4132xMFNegative3_3():
+    comp = LM4132xMFNegative1_8()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4132.pdf"
+    return comp
+
+# Precision Low Dropout Voltage Reference, 4.096V, ±0.05% to ±0.5%, SOT-23-5
+def LM4132xMFNegative4_1():
+    comp = LM4132xMFNegative1_8()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4132.pdf"
+    return comp
+
+# Adjustable Micropower Voltage Reference Diodes, TO-92
+def LT1009CMS8():
+    comp = LT1009xS8()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/lt1009.pdf"
+    return comp
+
+# Adjustable Micropower Voltage Reference Diodes, TO-92
+def LT1009xZ():
+    comp = LM285ZNegativeADJ()
+    comp.footprint = "Package_TO_SOT_THT:TO-92L_Inline"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/lt1009.pdf"
+    return comp
+
+# Voltage Reference, ±0.04%, 3V, 100mA, 3.5V-20V Vin, SOIC-8
+def LT1461AxS8Negative3():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.04%, 3.3V, 100mA, 3.8V-20V Vin, SOIC-8
+def LT1461AxS8Negative3_3():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.04%, 4.096V, 100mA, 4.596V-20V Vin, SOIC-8
+def LT1461AxS8Negative4():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.04%, 5V, 100mA, 5.5V-20V Vin, SOIC-8
+def LT1461AxS8Negative5():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.06%, 2.5V, 100mA, 3V-20V Vin, SOIC-8
+def LT1461BxS8Negative2_5():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.06%, 3V, 100mA, 3.5V-20V Vin, SOIC-8
+def LT1461BxS8Negative3():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.06%, 3.3V, 100mA, 3.8V-20V Vin, SOIC-8
+def LT1461BxS8Negative3_3():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.06%, 4.096V, 100mA, 4.596V-20V Vin, SOIC-8
+def LT1461BxS8Negative4():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.06%, 5V, 100mA, 5.5V-20V Vin, SOIC-8
+def LT1461BxS8Negative5():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.08%, 2.5V, 100mA, 3V-20V Vin, SOIC-8
+def LT1461CxS8Negative2_5():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.08%, 3V, 100mA, 3.5V-20V Vin, SOIC-8
+def LT1461CxS8Negative3():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.08%, 3.3V, 100mA, 3.8V-20V Vin, SOIC-8
+def LT1461CxS8Negative3_3():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.08%, 4.096V, 100mA, 4.596V-20V Vin, SOIC-8
+def LT1461CxS8Negative4():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.08%, 5V, 100mA, 5.5V-20V Vin, SOIC-8
+def LT1461CxS8Negative5():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.15%, 2.5V, 100mA, 3V-20V Vin, SOIC-8
+def LT1461DxS8Negative2_5():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.15%, 3V, 100mA, 3.5V-20V Vin, SOIC-8
+def LT1461DxS8Negative3():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.15%, 3.3V, 100mA, 3.8V-20V Vin, SOIC-8
+def LT1461DxS8Negative3_3():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.15%, 4.096V, 100mA, 4.596V-20V Vin, SOIC-8
+def LT1461DxS8Negative4():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# Voltage Reference, ±0.15%, 5V, 100mA, 5.5V-20V Vin, SOIC-8
+def LT1461DxS8Negative5():
+    comp = LT1461AxS8Negative2_5()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/LT1461.pdf"
+    return comp
+
+# 2.5V Micropower Precision Shunt Voltage Reference, MSOP-8
+def LT1634BCMS8Negative2_5():
+    comp = LT1634BCMS8Negative1_25()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1634ff.pdf"
+    return comp
+
+# 2.5V Micropower Precision Shunt Voltage Reference, TO-92
+def LT1634CCZNegative2_5():
+    comp = LT1634CCZNegative1_25()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1634ff.pdf"
+    return comp
+
+# 4.096V Micropower Precision Shunt Voltage Reference, TO-92
+def LT1634CCZNegative4_096():
+    comp = LT1634CCZNegative1_25()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1634ff.pdf"
+    return comp
+
+# 5V Micropower Precision Shunt Voltage Reference, TO-92
+def LT1634CCZNegative5():
+    comp = LT1634CCZNegative1_25()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1634ff.pdf"
+    return comp
+
+# 2.5V Micropower Precision Shunt Voltage Reference, SO-8
+def LT1634xxS8Negative2_5():
+    comp = LT1634xxS8Negative1_25()
+    comp.footprint = "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1634ff.pdf"
+    return comp
+
+# 4.096V Micropower Precision Shunt Voltage Reference, SO-8
+def LT1634xxS8Negative4_096():
+    comp = LT1634xxS8Negative1_25()
+    comp.footprint = "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1634ff.pdf"
+    return comp
+
+# 5V Micropower Precision Shunt Voltage Reference, SO-8
+def LT1634xxS8Negative5():
+    comp = LT1634xxS8Negative1_25()
+    comp.footprint = "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1634ff.pdf"
+    return comp
+
+# 2.048V Voltage Reference, Low Dropout, Micropower, TSOT-23-6
+def LT1790Negative2_048():
+    comp = LT1790Negative1_25()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1790fc.pdf"
+    return comp
+
+# 2.5V Voltage Reference, Low Dropout, Micropower, TSOT-23-6
+def LT1790Negative2_5():
+    comp = LT1790Negative1_25()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1790fc.pdf"
+    return comp
+
+# 3V Voltage Reference, Low Dropout, Micropower, TSOT-23-6
+def LT1790Negative3():
+    comp = LT1790Negative1_25()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1790fc.pdf"
+    return comp
+
+# 3.3V Voltage Reference, Low Dropout, Micropower, TSOT-23-6
+def LT1790Negative3_3():
+    comp = LT1790Negative1_25()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1790fc.pdf"
+    return comp
+
+# 4.096V Voltage Reference, Low Dropout, Micropower, TSOT-23-6
+def LT1790Negative4_096():
+    comp = LT1790Negative1_25()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1790fc.pdf"
+    return comp
+
+# 5V Voltage Reference, Low Dropout, Micropower, TSOT-23-6
+def LT1790Negative5():
+    comp = LT1790Negative1_25()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1790fc.pdf"
+    return comp
+
+# Precision voltage reference, 40V input, 10mA output, 1.5ppm/C drift, 3.0V output, MSOP-8
+def LT6657AHMS8Negative3():
+    comp = LT6657AHMS8Negative2_5()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/6657fd.pdf"
+    return comp
+
+# Precision voltage reference, 40V input, 10mA output, 1.5ppm/C drift, 4.096V output, MSOP-8
+def LT6657AHMS8Negative4_096():
+    comp = LT6657AHMS8Negative2_5()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/6657fd.pdf"
+    return comp
+
+# Precision voltage reference, 40V input, 10mA output, 1.5ppm/C drift, 5.0V output, MSOP-8
+def LT6657AHMS8Negative5():
+    comp = LT6657AHMS8Negative2_5()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/6657fd.pdf"
+    return comp
+
+# Precision voltage reference, 40V input, 10mA output, 3.0ppm/C drift, 2.5V output, MSOP-8
+def LT6657BHMS8Negative2_5():
+    comp = LT6657AHMS8Negative2_5()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/6657fd.pdf"
+    return comp
+
+# Precision voltage reference, 40V input, 10mA output, 3.0ppm/C drift, 3.0V output, MSOP-8
+def LT6657BHMS8Negative3():
+    comp = LT6657AHMS8Negative2_5()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/6657fd.pdf"
+    return comp
+
+# Precision voltage reference, 40V input, 10mA output, 3ppm/C drift, 4.096V output, MSOP-8
+def LT6657BHMS8Negative4_096():
+    comp = LT6657AHMS8Negative2_5()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/6657fd.pdf"
+    return comp
+
+# Precision voltage reference, 40V input, 10mA output, 3.0ppm/C drift, 5.0V output, MSOP-8
+def LT6657BHMS8Negative5():
+    comp = LT6657AHMS8Negative2_5()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/6657fd.pdf"
+    return comp
+
+# 1.250V series voltage reference, ±1% accuracy,  100ppm/°C temperature coefficient, SOT-23
+def MAX6001():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6001-MAX6005.pdf"
+    return comp
+
+# 2.5V series voltage reference, ±1% accuracy,  100ppm/°C temperature coefficient, SOT-23
+def MAX6002():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6001-MAX6005.pdf"
+    return comp
+
+# 3.0V series voltage reference, ±1% accuracy,  100ppm/°C temperature coefficient, SOT-23
+def MAX6003():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6001-MAX6005.pdf"
+    return comp
+
+# 4.096V series voltage reference, ±1% accuracy,  100ppm/°C temperature coefficient, SOT-23
+def MAX6004():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6001-MAX6005.pdf"
+    return comp
+
+# 5.0V series voltage reference, ±1% accuracy,  100ppm/°C temperature coefficient, SOT-23
+def MAX6005():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6001-MAX6005.pdf"
+    return comp
+
+# 2.5V, High-Supply-Voltage, Precision Voltage Reference, SOT-23
+def MAX6035xxUR25():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX6035.pdf"
+    return comp
+
+# 3V, High-Supply-Voltage, Precision Voltage Reference, SOT-23
+def MAX6035xxUR30():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX6035.pdf"
+    return comp
+
+# 5V, High-Supply-Voltage, Precision Voltage Reference, SOT-23
+def MAX6035xxUR50():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX6035.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 1.8V, ±0.04% initial accuracy, SOT-23-6
+def MAX6070AAUT18PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max6070-max6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 1.8V, ±0.04% initial accuracy, SOT-23-6
+def MAX6070AAUT18VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/max6070-max6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.048V, ±0.04% initial accuracy, SOT-23-6
+def MAX6070AAUT21PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.5V, ±0.04% initial accuracy, SOT-23-6
+def MAX6070AAUT25PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3V, ±0.04% initial accuracy, SOT-23-6
+def MAX6070AAUT30PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3.3V, ±0.04% initial accuracy, SOT-23-6
+def MAX6070AAUT33PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3.3V, ±0.04% initial accuracy, SOT-23-6
+def MAX6070AAUT33VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 4.096V, ±0.04% initial accuracy, SOT-23-6
+def MAX6070AAUT41PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 5V, ±0.04% initial accuracy, SOT-23-6
+def MAX6070AAUT50PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 5V, ±0.04% initial accuracy, SOT-23-6
+def MAX6070AAUT50VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 1.25V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT12PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 1.25V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT12VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 1.8V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT18PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.048V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT21PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.048V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT21VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.5V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT25PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.5V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT25VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT30PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3.3V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT33PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3.3V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT33VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 4.096V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT41PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 4.096V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT41VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 5V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT50PositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 5V, ±0.08% initial accuracy, SOT-23-6
+def MAX6070BAUT50VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 1.25V, ±0.2% initial accuracy, SOT-23-6
+def MAX6070DAUT12VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.5V, ±0.2% initial accuracy, SOT-23-6
+def MAX6070DAUT25VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3V, ±0.2% initial accuracy, SOT-23-6
+def MAX6070DAUT30VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 4.096V, ±0.2% initial accuracy, SOT-23-6
+def MAX6070DAUT41VPositiveT():
+    comp = MAX6070AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 1.8V, ±0.04% initial accuracy, SOT-23-6
+def MAX6071AAUT18PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.048V, ±0.04% initial accuracy, SOT-23-6
+def MAX6071AAUT21PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.5V, ±0.04% initial accuracy, SOT-23-6
+def MAX6071AAUT25PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3V, ±0.04% initial accuracy, SOT-23-6
+def MAX6071AAUT30PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3V, ±0.04% initial accuracy, SOT-23-6
+def MAX6071AAUT30VPositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3.3V, ±0.04% initial accuracy, SOT-23-6
+def MAX6071AAUT33PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 4.096V, ±0.04% initial accuracy, SOT-23-6
+def MAX6071AAUT41PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 5V, ±0.04% initial accuracy, SOT-23-6
+def MAX6071AAUT50PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 1.25V, ±0.08% initial accuracy, SOT-23-6
+def MAX6071BAUT12PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 1.8V, ±0.08% initial accuracy, SOT-23-6
+def MAX6071BAUT18PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.048V, ±0.08% initial accuracy, SOT-23-6
+def MAX6071BAUT21PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.5V, ±0.08% initial accuracy, SOT-23-6
+def MAX6071BAUT25PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 2.5V, ±0.08% initial accuracy, SOT-23-6
+def MAX6071BAUT25VPositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3V, ±0.08% initial accuracy, SOT-23-6
+def MAX6071BAUT30PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 3.3V, ±0.08% initial accuracy, SOT-23-6
+def MAX6071BAUT33PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 4.096V, ±0.08% initial accuracy, SOT-23-6
+def MAX6071BAUT41PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-Noise, High-Precision Series Voltage Reference, 5V, ±0.08% initial accuracy, SOT-23-6
+def MAX6071BAUT50PositiveT():
+    comp = MAX6071AAUT12PositiveT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX6070-MAX6071.pdf"
+    return comp
+
+# Low-dropout high current voltage reference, 1.250V, ±0.4% accuracy, SOT-23
+def MAX6101():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6100-MAX6107.pdf"
+    return comp
+
+# Low-dropout high current voltage reference, 2.500V, ±0.4% accuracy, SOT-23
+def MAX6102():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6100-MAX6107.pdf"
+    return comp
+
+# Low-dropout high current voltage reference, 3.000V, ±0.4% accuracy, SOT-23
+def MAX6103():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6100-MAX6107.pdf"
+    return comp
+
+# Low-dropout high current voltage reference, 4.096V, ±0.4% accuracy, SOT-23
+def MAX6104():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6100-MAX6107.pdf"
+    return comp
+
+# Low-dropout high current voltage reference, 5.000V, ±0.4% accuracy, SOT-23
+def MAX6105():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6100-MAX6107.pdf"
+    return comp
+
+# Low-dropout high current voltage reference, 2.048V, ±0.4% accuracy, SOT-23
+def MAX6106():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6100-MAX6107.pdf"
+    return comp
+
+# Low-dropout high current voltage reference, 4.500V, ±0.4% accuracy, SOT-23
+def MAX6107():
+    comp = MAX6100()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6100-MAX6107.pdf"
+    return comp
+
+# 1ppm/°C Low-Noise Precision +2.5V Voltage Reference, SO-8/DIP-8
+def MAX6225():
+    comp = MAX6350()
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6225-MAX6250.pdf"
+    return comp
+
+# 1ppm/°C Low-Noise Precision +4.096V Voltage Reference, SO-8/DIP-8
+def MAX6241():
+    comp = MAX6350()
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6225-MAX6250.pdf"
+    return comp
+
+# 1ppm/°C Low-Noise Precision +5V Voltage Reference, SO-8/DIP-8
+def MAX6250():
+    comp = MAX6350()
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6225-MAX6250.pdf"
+    return comp
+
+# 0.5ppm/°C Low-Noise +2.5V Voltage Reference, SO-8/DIP-8
+def MAX6325():
+    comp = MAX6350()
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6325-MAX6350.pdf"
+    return comp
+
+# 0.5ppm/°C Low-Noise +4.096V Voltage Reference, SO-8/DIP-8
+def MAX6341():
+    comp = MAX6350()
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/MAX6325-MAX6350.pdf"
+    return comp
+
+# 10µA Low-Dropout Precision Voltage Reference, SO-8/DIP-8
+def MAX872():
+    comp = MAX874()
+    comp.datasheet = "https://pdfserv.maximintegrated.com/en/ds/MAX872-MAX874.pdf"
+    return comp
+
+# 1.25V, 0.1%, 20mA, Precision Voltage Reference, SOT-23-6
+def MCP1501Negative12xCH():
+    comp = MCP1501Negative10xCH()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 1.25V, 0.1%, 20mA, Precision Voltage Reference, WDFN-8
+def MCP1501Negative12xRW():
+    comp = MCP1501Negative10xRW()
+    comp.footprint = "Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 1.25V, 0.1%, 20mA, Precision Voltage Reference, SOIC-8
+def MCP1501Negative12xSN():
+    comp = MCP1501Negative10xSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 1.8V, 0.1%, 20mA, Precision Voltage Reference, SOT-23-6
+def MCP1501Negative18xCH():
+    comp = MCP1501Negative10xCH()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 1.8V, 0.1%, 20mA, Precision Voltage Reference, WDFN-8
+def MCP1501Negative18xRW():
+    comp = MCP1501Negative10xRW()
+    comp.footprint = "Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 1.8V, 0.1%, 20mA, Precision Voltage Reference, SOIC-8
+def MCP1501Negative18xSN():
+    comp = MCP1501Negative10xSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 2.048V, 0.1%, 20mA, Precision Voltage Reference, SOT-23-6
+def MCP1501Negative20xCH():
+    comp = MCP1501Negative10xCH()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 2.048V, 0.1%, 20mA, Precision Voltage Reference, WDFN-8
+def MCP1501Negative20xRW():
+    comp = MCP1501Negative10xRW()
+    comp.footprint = "Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 2.048V, 0.1%, 20mA, Precision Voltage Reference, SOIC-8
+def MCP1501Negative20xSN():
+    comp = MCP1501Negative10xSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 2.5V, 0.1%, 20mA, Precision Voltage Reference, SOT-23-6
+def MCP1501Negative25xCH():
+    comp = MCP1501Negative10xCH()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 2.5V, 0.1%, 20mA, Precision Voltage Reference, WDFN-8
+def MCP1501Negative25xRW():
+    comp = MCP1501Negative10xRW()
+    comp.footprint = "Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 2.5V, 0.1%, 20mA, Precision Voltage Reference, SOIC-8
+def MCP1501Negative25xSN():
+    comp = MCP1501Negative10xSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 3V, 0.1%, 20mA, Precision Voltage Reference, SOT-23-6
+def MCP1501Negative30xCH():
+    comp = MCP1501Negative10xCH()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 3V, 0.1%, 20mA, Precision Voltage Reference, WDFN-8
+def MCP1501Negative30xRW():
+    comp = MCP1501Negative10xRW()
+    comp.footprint = "Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 3V, 0.1%, 20mA, Precision Voltage Reference, SOIC-8
+def MCP1501Negative30xSN():
+    comp = MCP1501Negative10xSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 3.3V, 0.1%, 20mA, Precision Voltage Reference, SOT-23-6
+def MCP1501Negative33xCH():
+    comp = MCP1501Negative10xCH()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 3.3V, 0.1%, 20mA, Precision Voltage Reference, WDFN-8
+def MCP1501Negative33xRW():
+    comp = MCP1501Negative10xRW()
+    comp.footprint = "Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 3.3V, 0.1%, 20mA, Precision Voltage Reference, SOIC-8
+def MCP1501Negative33xSN():
+    comp = MCP1501Negative10xSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 4.096V, 0.1%, 20mA, Precision Voltage Reference, SOT-23-6
+def MCP1501Negative40xCH():
+    comp = MCP1501Negative10xCH()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 4.096V, 0.1%, 20mA, Precision Voltage Reference, WDFN-8
+def MCP1501Negative40xRW():
+    comp = MCP1501Negative10xRW()
+    comp.footprint = "Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 4.096V, 0.1%, 20mA, Precision Voltage Reference, SOIC-8
+def MCP1501Negative40xSN():
+    comp = MCP1501Negative10xSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005474E.pdf"
+    return comp
+
+# 4.096V Voltage Reference, TO-92
+def MCP1541NegativeTO():
+    comp = MCP1525NegativeTO()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/21653b.pdf"
+    return comp
+
+# 4.096V Voltage Reference, SOT-23
+def MCP1541NegativeTT():
+    comp = MCP1525NegativeTT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/21653b.pdf"
+    return comp
+
+# 10V ±100mV Precision Voltage Reference, PDIP-8
+def REF01CP():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 10V ±100mV Precision Voltage Reference, SO-8
+def REF01CS():
+    comp = REF02AP()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 10V ±30mV Precision Voltage Reference, CERDIP-8
+def REF01EZ():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 10V ±50mV Precision Voltage Reference, PDIP-8
+def REF01HP():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 10V ±50mV Precision Voltage Reference, CERDIP-8
+def REF01HZ():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 5V ±15mV Precision Voltage Reference, SO-8
+def REF02AU():
+    comp = REF02AP()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref02.pdf"
+    return comp
+
+# 5V ±15mV Precision Voltage Reference, CERDIP-8
+def REF02AZ():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 5V ±10mV Precision Voltage Reference, PDIP-8
+def REF02BP():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref02.pdf"
+    return comp
+
+# 5V ±10mV Precision Voltage Reference, SO-8
+def REF02BU():
+    comp = REF02AP()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref02.pdf"
+    return comp
+
+# 5V ±50mV Precision Voltage Reference, PDIP-8
+def REF02CP():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 5V ±50mV Precision Voltage Reference, SO-8
+def REF02CS():
+    comp = REF02AP()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 5V ±15mV Precision Voltage Reference, CERDIP-8
+def REF02EZ():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 5V ±25mV Precision Voltage Reference, PDIP-8
+def REF02HP():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 5V ±25mV Precision Voltage Reference, SO-8
+def REF02HS():
+    comp = REF02AP()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 5V ±25mV Precision Voltage Reference, CERDIP-8
+def REF02HZ():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 5V ±25mV Precision Voltage Reference, CERDIP-8
+def REF02Z():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 2.5V ±15mV Precision Voltage Reference, PDIP-8
+def REF03GP():
+    comp = REF02AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 2.5V ±15mV Precision Voltage Reference, SO-8
+def REF03GS():
+    comp = REF02AP()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/REF01_02_03.pdf"
+    return comp
+
+# 10V ±5mV Precision Voltage Reference, PDIP-8
+def REF102BP():
+    comp = REF102AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref102.pdf"
+    return comp
+
+# 10V ±5mV Precision Voltage Reference, SO-8
+def REF102BU():
+    comp = REF102AU()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref02.pdf"
+    return comp
+
+# 10V ±2.5mV Precision Voltage Reference, PDIP-8
+def REF102CP():
+    comp = REF102AP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref102.pdf"
+    return comp
+
+# 10V ±2.5mV Precision Voltage Reference, SO-8
+def REF102CU():
+    comp = REF102AU()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref02.pdf"
+    return comp
+
+# Precision voltage references 2.5V, DIP-8/SO-8/TSSOP-8
+def REF192():
+    comp = REF191()
+    comp.datasheet = "https://www.analog.com/static/imported-files/data_sheets/REF19xSeries.pdf"
+    return comp
+
+# Precision voltage references 3V, DIP-8/SO-8/TSSOP-8
+def REF193():
+    comp = REF191()
+    comp.datasheet = "https://www.analog.com/static/imported-files/data_sheets/REF19xSeries.pdf"
+    return comp
+
+# Precision voltage references 4.5V, DIP-8/SO-8/TSSOP-8
+def REF194():
+    comp = REF191()
+    comp.datasheet = "https://www.analog.com/static/imported-files/data_sheets/REF19xSeries.pdf"
+    return comp
+
+# Precision voltage references 5V, DIP-8/SO-8/TSSOP-8
+def REF195():
+    comp = REF191()
+    comp.datasheet = "https://www.analog.com/static/imported-files/data_sheets/REF19xSeries.pdf"
+    return comp
+
+# Precision voltage references 3.3V, DIP-8/SO-8/TSSOP-8
+def REF196():
+    comp = REF191()
+    comp.datasheet = "https://www.analog.com/static/imported-files/data_sheets/REF19xSeries.pdf"
+    return comp
+
+# Precision voltage references 4.096V, DIP-8/SO-8/TSSOP-8
+def REF198():
+    comp = REF191()
+    comp.datasheet = "https://www.analog.com/static/imported-files/data_sheets/REF19xSeries.pdf"
+    return comp
+
+# 3.0V Low-Drift, Low-Power, Dual-Output, VREF and VREF / 2 Voltage Reference, SOT-23-5
+def REF2030():
+    comp = REF2025()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref2033.pdf"
+    return comp
+
+# 3.3V Low-Drift, Low-Power, Dual-Output, VREF and VREF / 2 Voltage Reference, SOT-23-5
+def REF2033():
+    comp = REF2025()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref2033.pdf"
+    return comp
+
+# 4.096V Low-Drift, Low-Power, Dual-Output, VREF and VREF / 2 Voltage Reference, SOT-23-5
+def REF2041():
+    comp = REF2025()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref2033.pdf"
+    return comp
+
+# 2.048V 50-ppm/°C Max, 50-μA, CMOS Voltage Reference, SOT-23-3
+def REF3020():
+    comp = REF3012()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref3033.pdf"
+    return comp
+
+# 2.500V 50-ppm/°C Max, 50-μA, CMOS Voltage Reference, SOT-23-3
+def REF3025():
+    comp = REF3012()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref3033.pdf"
+    return comp
+
+# 3.0V 50-ppm/°C Max, 50-μA, CMOS Voltage Reference, SOT-23-3
+def REF3030():
+    comp = REF3012()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref3033.pdf"
+    return comp
+
+# 3.3V 50-ppm/°C Max, 50-μA, CMOS Voltage Reference, SOT-23-3
+def REF3033():
+    comp = REF3012()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref3033.pdf"
+    return comp
+
+# 4.096V 50-ppm/°C Max, 50-μA, CMOS Voltage Reference, SOT-23-3
+def REF3040():
+    comp = REF3012()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref3033.pdf"
+    return comp
+
+# 2.048V 100μA Micropower Precision Voltage Reference, SOT-23-6
+def REF3220AMDBVREP():
+    comp = REF3212AMDBVREP()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref3240-ep.pdf"
+    return comp
+
+# 2.5V 100μA Micropower Precision Voltage Reference, SOT-23-6
+def REF3225AMDBVREP():
+    comp = REF3212AMDBVREP()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref3240-ep.pdf"
+    return comp
+
+# 3V 100μA Micropower Precision Voltage Reference, SOT-23-6
+def REF3230AMDBVREP():
+    comp = REF3212AMDBVREP()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref3240-ep.pdf"
+    return comp
+
+# 3.3V 100μA Micropower Precision Voltage Reference, SOT-23-6
+def REF3233AMDBVREP():
+    comp = REF3212AMDBVREP()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref3240-ep.pdf"
+    return comp
+
+# 4.096V 100μA Micropower Precision Voltage Reference, SOT-23-6
+def REF3240AMDBVREP():
+    comp = REF3212AMDBVREP()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ref3240-ep.pdf"
+    return comp
+
+# 1.2V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35120QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 1.25V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35125QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 1.6V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35160QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 1.7V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35170QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 1.8V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35180QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 2.048V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35205QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 2.5V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35250QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 3.0V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35300QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 3.3V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35330QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 3.6V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35360QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 4.096V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35409QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 5.0V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6
+def REF35500QDBVR():
+    comp = REF35102QDBVR()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref35.pdf"
+    return comp
+
+# 10V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5010AD():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 10V 0.1% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5010ADGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 10V 0.05% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5010ID():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 10V 0.05% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5010IDGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 2.048V 0.05% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5020ID():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 2.048V 0.05% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5020IDGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 2.5V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5025AD():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 2.5V 0.1% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5025ADGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 2.5V 0.05% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5025ID():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 2.5V 0.05% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5025IDGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 3V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5030AD():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 3V 0.1% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5030ADGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 3V 0.05% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5030ID():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 3V 0.05% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5030IDGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 4.096V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5040AD():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 4.096V 0.1% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5040ADGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 4.096V 0.05% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5040ID():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 4.096V 0.05% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5040IDGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 4.5V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5045AD():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 4.5V 0.1% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5045ADGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 4.5V 0.05% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5045ID():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 4.5V 0.05% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5045IDGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 5V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5050AD():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 5V 0.1% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5050ADGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+    return comp
+
+# 5V 0.05% 10mA Low Noise Precision Voltage Reference, SO-8
+def REF5050ID():
+    comp = REF5020AD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 5V 0.05% 10mA Low Noise Precision Voltage Reference, MSOP-8
+def REF5050IDGK():
+    comp = REF5020ADGK()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+    return comp
+
+# 3.0V 0.05% 4mA Extremely Low Noise High Precision Voltage Reference, VSSOP-8
+def REF6030xDGK():
+    comp = REF6025xDGK()
+    comp.footprint = "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref6025.pdf"
+    return comp
+
+# 3.3V 0.05% 4mA Extremely Low Noise High Precision Voltage Reference, VSSOP-8
+def REF6033xDGK():
+    comp = REF6025xDGK()
+    comp.footprint = "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref6025.pdf"
+    return comp
+
+# 4.1V 0.05% 4mA Extremely Low Noise High Precision Voltage Reference, VSSOP-8
+def REF6041xDGK():
+    comp = REF6025xDGK()
+    comp.footprint = "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref6025.pdf"
+    return comp
+
+# 4.5V 0.05% 4mA Extremely Low Noise High Precision Voltage Reference, VSSOP-8
+def REF6045xDGK():
+    comp = REF6025xDGK()
+    comp.footprint = "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref6025.pdf"
+    return comp
+
+# 5.0V 0.05% 4mA Extremely Low Noise High Precision Voltage Reference, VSSOP-8
+def REF6050xDGK():
+    comp = REF6025xDGK()
+    comp.footprint = "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/ref6025.pdf"
+    return comp
+
+# Precision virtual ground, 2.5V output, TO-92
+def TLE2425xLP():
+    comp = TLE2426xLP()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tle2425.pdf"
+    return comp
+
+# Precision virtual ground, noise reduction pin, 4V to 40V input, DIP-8
+def TLE2426xP():
+    comp = TLE2426xD()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tle2426.pdf"
+    return comp
+
+# 10.00V Precision Micropower Shunt Voltage Reference, TO-92
+def LM4040LPNegative10():
+    comp = LM4040LPNegative2_0()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 2.500V Precision Micropower Shunt Voltage Reference, TO-92
+def LM4040LPNegative2_5():
+    comp = LM4040LPNegative2_0()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 3.000V Precision Micropower Shunt Voltage Reference, TO-92
+def LM4040LPNegative3():
+    comp = LM4040LPNegative2_0()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 4.096V Precision Micropower Shunt Voltage Reference, TO-92
+def LM4040LPNegative4_1():
+    comp = LM4040LPNegative2_0()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 5.000V Precision Micropower Shunt Voltage Reference, TO-92
+def LM4040LPNegative5():
+    comp = LM4040LPNegative2_0()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp
+
+# 8.192V Precision Micropower Shunt Voltage Reference, TO-92
+def LM4040LPNegative8_2():
+    comp = LM4040LPNegative2_0()
+    comp.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm4040-n.pdf"
+    return comp

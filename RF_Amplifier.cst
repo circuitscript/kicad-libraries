@@ -1,0 +1,724 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# 100 MHz to 2.5 GHz, 80 dB Logarithmic Detector / Controller, MSOP-8
+def AD8313xRM():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, power, "VPOS", -100, -500, -100, -400
+            pin: 2, input, "INHI", -500, -100, -400, -100
+            pin: 3, input, "INLO", -500, 0, -400, 0
+            pin: 4, power, "VPOS", 100, -500, 100, -400
+            pin: 5, input, "PWDN", -500, 200, -400, 200
+            pin: 6, power, "COMM", 0, 500, 0, 400
+            pin: 7, input, "VSET", 500, 100, 400, 100
+            pin: 8, output, "VOUT", 500, -100, 400, -100
+            label: params.refdes, 200, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "100 MHz to 2.5 GHz, 80 dB Logarithmic Detector / Controller, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD8313.pdf"
+            value: "AD8313xRM"
+            refdesPrefix: "U"
+
+# 20-6000MHz RF/IF +20dB gain block, LFCSP-8
+def ADL5542():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+            pin: 1, input, -300, 0, -200, 0
+            pin: 2, power, "G", -100, 300, -100, 150
+            pin: 4, "CB", 0, 300, 0, 100
+            pin: 5, power, "V+", -100, -300, -100, -150
+            pin: 8, output, 300, 0, 200, 0
+            label: params.refdes, 100, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:Analog_LFCSP-8-1EP_3x3mm_P0.5mm_EP1.53x1.85mm"
+            description: "20-6000MHz RF/IF +20dB gain block, LFCSP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADL5542.pdf"
+            value: "ADL5542"
+            refdesPrefix: "U"
+
+# MMIC wideband amplifier, DC-2.2GHz, +24.3dB @ 2150MHz, 5V, SOT-363
+def BGA2866():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+            pin: 1, power, "Vcc", -100, -300, -100, -150
+            pin: 2, power, "G", -100, 300, -100, 150
+            pin: 3, output, 300, 0, 200, 0
+            pin: 6, input, -300, 0, -200, 0
+            label: params.refdes, 100, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+            description: "MMIC wideband amplifier, DC-2.2GHz, +24.3dB @ 2150MHz, 5V, SOT-363"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/BGA2866.pdf"
+            value: "BGA2866"
+            refdesPrefix: "U"
+
+# Broadband Efficient RF Power Amplifier
+def CMX901():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -300, 900, 600
+            line: -300, 0, -250, 0
+            path: "M", -250, 0, "L", -250, -50, "L", -170, 0, "L", -250, 50, "L", -250, 0
+            line: -250, 25, -250, -25
+            path: "M", -250, 30, "L", -275, 30, "L", -275, 80
+            line: -200, -20, -200, -90
+            line: -170, 0, -150, 0
+            path: "M", -150, 0, "L", -150, -50, "L", -70, 0, "L", -150, 50, "L", -150, 0
+            path: "M", -150, 30, "L", -175, 30, "L", -175, 80
+            line: -100, -20, -100, -90
+            line: -70, 0, -50, 0
+            path: "M", -50, 0, "L", -50, -50, "L", 30, 0, "L", -50, 50, "L", -50, 0
+            path: "M", -50, 30, "L", -75, 30, "L", -75, 80
+            line: 0, -20, 0, -180
+            line: 34, 0, 100, 0
+            line: 1000, 1350, 1000, 1350
+            line: 1000, 1350, 1000, 1350
+            line: 1000, 1350, 1000, 1350
+            line: 1000, 1350, 1000, 1350
+            pin: 1, power, "VDD1", -200, -400, -200, -300
+            pin: 2, power, "GND", 100, 400, 100, 300
+            pin: 3, input, "RFIN", -600, 0, -500, 0
+            pin: 8, input, "VGS1", -300, 400, -300, 300
+            pin: 14, power, "VA", 0, -400, 0, -300
+            pin: 16, output, "RFOUT", 500, 0, 400, 0
+            pin: 24, input, "VGS3", -100, 400, -100, 300
+            pin: 26, power, "VDD2", -100, -400, -100, -300
+            pin: 28, input, "VGS2", -200, 400, -200, 300
+            label: params.refdes, 100, -400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm_ThermalVias"
+            description: "Broadband Efficient RF Power Amplifier"
+            datasheet: "https://www.cmlmicro.com/wp-content/uploads/2017/10/CMX901_ds.pdf"
+            value: "CMX901"
+            refdesPrefix: "U"
+
+# 10 W (40 dBm), 0.01 GHz to 1.1 GHz, GaN Power Amplifier, LFCSP-32
+def HMC1099PM5E():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+            pin: 1, power, "GND", -100, 300, -100, 150
+            pin: 4, input, -300, 0, -200, 0
+            pin: 20, output, 300, 0, 200, 0
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+            description: "10 W (40 dBm), 0.01 GHz to 1.1 GHz, GaN Power Amplifier, LFCSP-32"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/HMC1099PM5E.pdf"
+            value: "HMC1099PM5E"
+            refdesPrefix: "U"
+
+# GPS/GNSS Ultra-Low Current Low-Noise Amplifier, +19dB @ 1.57GHz, WLP-4
+def MAX2679():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+            pin: 1, input, -300, 0, -200, 0
+            pin: 2, power, "Vcc", -100, -300, -100, -150
+            pin: 3, power, "G", -100, 300, -100, 150
+            pin: 4, output, 300, 0, 200, 0
+            label: params.refdes, 100, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:WLP-4_0.83x0.83mm_P0.4mm"
+            description: "GPS/GNSS Ultra-Low Current Low-Noise Amplifier, +19dB @ 1.57GHz, WLP-4"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX2679-MAX2679B.pdf"
+            value: "MAX2679"
+            refdesPrefix: "U"
+
+# High Efficiency/Linearity Amplifier high linearity broadband amplifier, QFN-12
+def MMZ09332BT1():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -500, 1000, 1000
+            pin: 1, input, "VBA1", -600, -200, -500, -200
+            pin: 2, power, "VBIAS", -100, -600, -100, -500
+            pin: 3, input, "RF_IN", -600, 0, -500, 0
+            pin: 6, output, "PDET", 600, 300, 500, 300
+            pin: 7, input, "VCC2/RFOUT", 600, 100, 500, 100
+            pin: 8, input, "VCC2/RFOUT", 600, 0, 500, 0
+            pin: 9, input, "VCC2/RFOUT", 600, -100, 500, -100
+            pin: 10, input, "POWER_DOWN", -600, 200, -500, 200
+            pin: 11, power, "VCC1", 100, -600, 100, -500
+            pin: 12, input, "VBA2", -600, -300, -500, -300
+            pin: 13, power, "GND", 0, 600, 0, 500
+            label: params.refdes, 450, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-12-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias"
+            description: "High Efficiency/Linearity Amplifier high linearity broadband amplifier, QFN-12"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/MMZ09332B.pdf"
+            value: "MMZ09332BT1"
+            refdesPrefix: "U"
+
+# 100-6000MHz RF/IF +19.5dB gain block, DFN-8
+def QPL9547():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+            pin: 1, power, "Vb", -100, -300, -100, -150
+            pin: 2, input, -300, 0, -200, 0
+            pin: 3, power, "GND", -100, 300, -100, 150
+            pin: 6, "~{EN}", 0, 300, 0, 100
+            pin: 7, output, 300, 0, 200, 0
+            label: params.refdes, 50, -400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.6mm"
+            description: "100-6000MHz RF/IF +19.5dB gain block, DFN-8"
+            datasheet: "https://www.qorvo.com/products/d/da007268"
+            value: "QPL9547"
+            refdesPrefix: "U"
+
+# 5 MHz to 4000 MHz, Low-Noise SiGe HBT MMIC Amplifier, DFN-8
+def SGL0622Z():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+            pin: 1, output, 300, 0, 200, 0
+            pin: 2, power, "GND", -100, 300, -100, 150
+            pin: 4, input, -300, 0, -200, 0
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.6x1.2mm"
+            description: "5 MHz to 4000 MHz, Low-Noise SiGe HBT MMIC Amplifier, DFN-8"
+            datasheet: "https://www.qorvo.com/products/d/da001879"
+            value: "SGL0622Z"
+            refdesPrefix: "U"
+
+# 4.9-5.9GHz, 13dB Low-Noise Amplifier, QFN-6
+def SKY65404():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -100, -200, "L", -100, 100, "L", -100, 200, "L", 300, 0, "L", -100, -200
+            pin: 1, input, "VENABLE", 0, -300, 0, -150
+            pin: 2, power, "GND", 100, 200, 100, 100
+            pin: 3, input, "RFIN", -200, 0, -100, 0
+            pin: 4, output, "RFOUT", 400, 0, 300, 0
+            pin: 6, power, "VCC", 100, -300, 100, -100
+            pin: 7, "EP", 0, 200, 0, 150
+            label: params.refdes, 250, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF:Skyworks_SKY65404-31"
+            description: "4.9-5.9GHz, 13dB Low-Noise Amplifier, QFN-6"
+            datasheet: "http://www.skyworksinc.com/uploads/documents/SKY65404_31_201512K.pdf"
+            value: "SKY65404"
+            refdesPrefix: "U"
+
+# 50MHz to 4000MHz, GaAs pHEMT low noise MMIC amplifier, SOT-89
+def SPF5189Z():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
+            pin: 1, input, -300, 0, -200, 0
+            pin: 2, power, "GND", -100, 300, -100, 150
+            pin: 3, output, 300, 0, 200, 0
+            label: params.refdes, -50, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-89-3"
+            description: "50MHz to 4000MHz, GaAs pHEMT low noise MMIC amplifier, SOT-89"
+            datasheet: "www.qorvo.com/products/d/da001910"
+            value: "SPF5189Z"
+            refdesPrefix: "U"
+
+# 6GHz, 12dB RF Gain Block, WSON-8
+def TRF37A73():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -200, -250, "L", -200, 0, "L", -200, 250, "L", 300, 0, "L", -200, -250
+            pin: 1, power, "VCC", 100, -300, 100, -100
+            pin: 2, input, "RFIN", -300, 0, -200, 0
+            pin: 3, "NC", -300, 100, -200, 100
+            pin: 4, "NC", -300, -100, -200, -100
+            pin: 5, "PWDN", 0, -300, 0, -150
+            pin: 6, "NC", -300, -200, -200, -200
+            pin: 7, output, "RFOUT", 400, 0, 300, 0
+            pin: 8, "NC", -300, 200, -200, 200
+            pin: 9, power, "GND", 0, 300, 0, 150
+            label: params.refdes, 300, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+            description: "6GHz, 12dB RF Gain Block, WSON-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/trf37a73.pdf"
+            value: "TRF37A73"
+            refdesPrefix: "U"
+
+# 20-6000MHz RF/IF +15dB gain block, LFCSP-8
+def ADL5541():
+    comp = ADL5542()
+    comp.footprint = "Package_CSP:Analog_LFCSP-8-1EP_3x3mm_P0.5mm_EP1.53x1.85mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADL5541.pdf"
+    return comp
+
+# 30-6000MHz RF/IF +18.4dB gain block, SOT-89
+def ADL5610():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/ADL5610.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +20.2dB @ 2150MHz, 3.3V, SOT-363
+def BGA2800():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2800.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +23dB @ 2120MHz, 3.3V, SOT-363
+def BGA2801():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2801.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +23.6dB @ 950MHz, 3V, SOT-363
+def BGA2803():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2803.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +24.7dB @ 2150MHz, 3.3V, SOT-363
+def BGA2815():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2815.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +24.4dB @ 2150MHz, 3.3V, SOT-363
+def BGA2817():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2817.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +30dB @ 2150MHz, 3.3V, SOT-363
+def BGA2818():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2818.pdf"
+    return comp
+
+# MIC wideband amplifier, DC-2.2GHz, +24dB @ 950MHz, 5V, SOT-363-6
+def BGA2850():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2850.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +24.8dB @ 950MHz, 5V, SOT-363-6
+def BGA2851():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2851.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +32.2dB @ 950MHz, 5V, SOT-363
+def BGA2865():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2865.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +26.4dB @ 2150MHz, 5V, SOT-363
+def BGA2867():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2867.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +31.7dB @ 950MHz, 5V, SOT-363
+def BGA2869():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2869.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +31.1dB @ 500MHz, 2.5V, SOT-363
+def BGA2870():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2870.pdf"
+    return comp
+
+# MMIC wideband amplifier, DC-2.2GHz, +31dB @ 750MHz, 2.5V, SOT-363
+def BGA2874():
+    comp = BGA2866()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/BGA2874.pdf"
+    return comp
+
+# DC-8000MHz +11.8dB Gain Block, SOT-89
+def GALINegative1():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-1+.pdf"
+    return comp
+
+# DC-7000MHz +11.6dB Gain Block, SOT-89
+def GALINegative19():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-19+.pdf"
+    return comp
+
+# DC-8000MHz +14.8dB Gain Block, SOT-89
+def GALINegative2():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-2+.pdf"
+    return comp
+
+# DC-8000MHz +13.1dB Gain Block, SOT-89
+def GALINegative21():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-21+.pdf"
+    return comp
+
+# DC-6000MHz +16.6dB Gain Block, SOT-89
+def GALINegative24():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-24+.pdf"
+    return comp
+
+# DC-7000MHz +19.7dB Gain Block, SOT-89
+def GALINegative29():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-29+.pdf"
+    return comp
+
+# DC-3000MHz +19.1dB Gain Block, SOT-89
+def GALINegative3():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-3+.pdf"
+    return comp
+
+# DC-4000MHz +17.5dB Gain Block, SOT-89
+def GALINegative33():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-33+.pdf"
+    return comp
+
+# DC-7000MHz +19.7dB Low Noise Amplifier, SOT-89
+def GALINegative39():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-39+.pdf"
+    return comp
+
+# DC-4000MHz +13.5dB Gain Block, SOT-89
+def GALINegative4():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-4+.pdf"
+    return comp
+
+# DC-5000MHz +13.6dB Gain Block, SOT-89
+def GALINegative49():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-49+.pdf"
+    return comp
+
+# DC-4000MHz +13.4dB Gain Block, SOT-89
+def GALINegative4F():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-4F+.pdf"
+    return comp
+
+# DC-4000MHz +17.5dB Gain Block, SOT-89
+def GALINegative5():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-5+.pdf"
+    return comp
+
+# DC-4000MHz +16.1dB Gain Block, SOT-89
+def GALINegative51():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-51+.pdf"
+    return comp
+
+# DC-4000MHz +15.9dB Gain Block, SOT-89
+def GALINegative51F():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-51F+.pdf"
+    return comp
+
+# DC-2000MHz +17.8dB Low Noise Amplifier, SOT-89
+def GALINegative52():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-52+.pdf"
+    return comp
+
+# DC-4000MHz +18.5dB Gain Block, SOT-89
+def GALINegative55():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-55+.pdf"
+    return comp
+
+# DC-5000MHz +18.3dB Gain Block, SOT-89
+def GALINegative59():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-59+.pdf"
+    return comp
+
+# DC-4000MHz +17.4dB Gain Block, SOT-89
+def GALINegative5F():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-5F+.pdf"
+    return comp
+
+# DC-4000MHz +11.3dB Gain Block, SOT-89
+def GALINegative6():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-6+.pdf"
+    return comp
+
+# DC-4000MHz +11.6dB Gain Block, SOT-89
+def GALINegative6F():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-6F+.pdf"
+    return comp
+
+# DC-1000MHz +21.8dB Low Noise Amplifier, SOT-89
+def GALINegative74():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-74+.pdf"
+    return comp
+
+# DC-6000MHz +16.7dB Gain Block, SOT-89
+def GALINegative84():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-84+.pdf"
+    return comp
+
+# DC-3000MHz +18.2dB Low Noise Amplifier, SOT-89
+def GALINegativeS66():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GALI-S66+.pdf"
+    return comp
+
+# 10-12000MHz +16.9dB Gain Block, SOT-89
+def GVANegative123():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GVA-123+.pdf"
+    return comp
+
+# 10-5000MHz +19.8dB Gain Block, SOT-89
+def GVANegative60():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GVA-60+.pdf"
+    return comp
+
+# 10-6000MHz +15.4dB Gain Block, SOT-89
+def GVANegative62():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GVA-62+.pdf"
+    return comp
+
+# 10-6000MHz +20dB Gain Block, SOT-89
+def GVANegative63():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GVA-63+.pdf"
+    return comp
+
+# DC-6000MHz +10dB Gain Block, SOT-89
+def GVANegative81():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GVA-81+.pdf"
+    return comp
+
+# DC-7000MHz +13.8dB Gain Block, SOT-89
+def GVANegative82():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GVA-82+.pdf"
+    return comp
+
+# DC-7000MHz +17.1dB Gain Block, SOT-89
+def GVANegative83():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GVA-83+.pdf"
+    return comp
+
+# DC-7000MHz +16dB Gain Block, SOT-89
+def GVANegative84():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GVA-84+.pdf"
+    return comp
+
+# 10-9000MHz +16.9dB Gain Block, SOT-89
+def GVANegative93():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/GVA-93+.pdf"
+    return comp
+
+# 10 W (40 dBm), 0.01 GHz to 2.8 GHz, GaN Power Amplifier, LFCSP-32
+def HMC8500PM5E():
+    comp = HMC1099PM5E()
+    comp.footprint = "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/HMC8500PM5E.pdf"
+    return comp
+
+# GPS/GNSS Ultra-Low Current Low-Noise Amplifier, +16.5dB @ 1.57GHz, WLP-4
+def MAX2679B():
+    comp = MAX2679()
+    comp.footprint = "Package_BGA:WLP-4_0.83x0.83mm_P0.4mm"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX2679-MAX2679B.pdf"
+    return comp
+
+# 50-6000MHz +15.9dB Low Noise Amplifier, SOT-89
+def PGANegative102():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PGA-102+.pdf"
+    return comp
+
+# 50-6000MHz +15.1dB Low Noise Amplifier, SOT-89
+def PGANegative1021():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PGA-1021+.pdf"
+    return comp
+
+# 50-4000MHz +11dB Low Noise Amplifier, SOT-89
+def PGANegative103():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PGA-103+.pdf"
+    return comp
+
+# 40-2600MHz +15.1dB Low Noise Amplifier, SOT-89
+def PGANegative105():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PGA-105+.pdf"
+    return comp
+
+# 50-1500MHz +16.9dB CATV Amplifier, SOT-89
+def PGANegative106Negative75():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PGA-106-75+.pdf"
+    return comp
+
+# 5-250MHz +17.9dB CATV Amplifier, SOT-89
+def PGANegative106RNegative75():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PGA-106R-75+.pdf"
+    return comp
+
+# 5-1500MHz +15.5dB CATV Amplifier, SOT-89
+def PGANegative122Negative75():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PGA-122-75+.pdf"
+    return comp
+
+# 5-300MHz +15.6dB CATV Amplifier, SOT-89
+def PGANegative32Negative75():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PGA-32-75+.pdf"
+    return comp
+
+# 50-6000MHz +13.5dB Linear Amplifier, SOT-89
+def PHANegative1():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PHA-1+.pdf"
+    return comp
+
+# 50-1500MHz +15.2dB Linear Amplifier, SOT-89
+def PHANegative101():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PHA-101+.pdf"
+    return comp
+
+# 1-1000MHz +22.7dB Low Noise Amplifier, SOT-89
+def PHANegative13HLN():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PHA-13HLN+.pdf"
+    return comp
+
+# 1-1000MHz +22.4dB Low Noise Amplifier, SOT-89
+def PHANegative13LN():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PHA-13LN+.pdf"
+    return comp
+
+# 50-6000MHz +13.8dB Linear Amplifier, SOT-89
+def PHANegative1H():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PHA-1H+.pdf"
+    return comp
+
+# 30-2000MHz +21.3dB Low Noise Amplifier, SOT-89
+def PHANegative23HLN():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PHA-23HLN+.pdf"
+    return comp
+
+# 30-2000MHz +21dB Low Noise Amplifier, SOT-89
+def PHANegative23LN():
+    comp = SPF5189Z()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-89-3"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/PHA-23LN+.pdf"
+    return comp

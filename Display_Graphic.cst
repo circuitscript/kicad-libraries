@@ -1,0 +1,939 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Graphics Display 128x64px,  8b parallel, 1/64 Duty, 3.3V or 5V VDD
+def AG12864E():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -700, 800, 1400
+            pin: 1, power, "VCC", 0, -800, 0, -700
+            pin: 2, power, "GND", 0, 800, 0, 700
+            pin: 3, "VO", 500, -600, 400, -600
+            pin: 4, io, "DB0", -500, -100, -400, -100
+            pin: 5, io, "DB1", -500, 0, -400, 0
+            pin: 6, io, "DB2", -500, 100, -400, 100
+            pin: 7, io, "DB3", -500, 200, -400, 200
+            pin: 8, io, "DB4", -500, 300, -400, 300
+            pin: 9, io, "DB5", -500, 400, -400, 400
+            pin: 10, io, "DB6", -500, 500, -400, 500
+            pin: 11, io, "DB7", -500, 600, -400, 600
+            pin: 12, input, "~{CS1}", 500, 500, 400, 500
+            pin: 13, input, "~{CS2}", 500, 600, 400, 600
+            pin: 14, input, "~{RST}", -500, -400, -400, -400
+            pin: 15, input, "R/~{W}", -500, -300, -400, -300
+            pin: 16, input, "D/~{I}", -500, -500, -400, -500
+            pin: 17, input, "E", -500, -600, -400, -600
+            pin: 18, "VEE", 500, -300, 400, -300
+            pin: 19, "LEDA/EL", 500, 100, 400, 100
+            pin: 20, "LEDK/EL", 500, 200, 400, 200
+            label: params.refdes, -330, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:AG12864E"
+            description: "Graphics Display 128x64px,  8b parallel, 1/64 Duty, 3.3V or 5V VDD"
+            datasheet: "https://www.digchip.com/datasheets/parts/datasheet/1121/AG-12864E-pdf.php"
+            value: "AG12864E"
+            refdesPrefix: "DS"
+
+# EA DOGL128X-6 Graphical Display 128x64 optional backlight SPI 3.0-3.3V
+def EA_DOGL128XNegative6():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -700, 1000, 1400
+            pin: 1, power, "A1+", 200, -800, 200, -700
+            pin: 2, power, "A2+", 300, -800, 300, -700
+            pin: 3, power, "A3+", 400, -800, 400, -700
+            pin: 18, power, "C1-", 200, 800, 200, 700
+            pin: 19, power, "C2-", 300, 800, 300, 700
+            pin: 20, power, "C3-", 400, 800, 400, 700
+            pin: 21, "V0", 600, -200, 500, -200
+            pin: 22, "V1", 600, -100, 500, -100
+            pin: 23, "V2", 600, 0, 500, 0
+            pin: 24, "V3", 600, 100, 500, 100
+            pin: 25, "V4", 600, 200, 500, 200
+            pin: 26, power, "VSS", 0, 800, 0, 700
+            pin: 27, "CAP2N", -600, 500, -500, 500
+            pin: 28, "CAP2P", -600, 600, -500, 600
+            pin: 29, "CAP1P", -600, 100, -500, 100
+            pin: 30, "CAP1N", -600, 200, -500, 200
+            pin: 31, "CAP3P", -600, 300, -500, 300
+            pin: 32, output, "VOUT", 600, 400, 500, 400
+            pin: 34, power, "VDD2", -100, -800, -100, -700
+            pin: 35, power, "VDD", 0, -800, 0, -700
+            pin: 36, input, "SI", -600, -200, -500, -200
+            pin: 37, input, "SCL", -600, -100, -500, -100
+            pin: 38, input, "A0", -600, -300, -500, -300
+            pin: 39, input, "~{RST}", -600, -500, -500, -500
+            pin: 40, input, "~{CS1B}", -600, -400, -500, -400
+            label: params.refdes, -500, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_DOGL128-6"
+            description: "EA DOGL128X-6 Graphical Display 128x64 optional backlight SPI 3.0-3.3V"
+            datasheet: "https://www.lcd-module.com/eng/pdf/grafik/dogl128-6e.pdf"
+            value: "EA_DOGL128X-6"
+            refdesPrefix: "U"
+
+# EA DOGM128X-6 Graphical Display 128x64 optional backlight SPI 3.0-3.3V
+def EA_DOGM128XNegative6():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -700, 1000, 1400
+            pin: 1, power, "A1+", 200, -800, 200, -700
+            pin: 2, power, "A2+", 300, -800, 300, -700
+            pin: 3, power, "A3+", 400, -800, 400, -700
+            pin: 18, power, "C1-", 200, 800, 200, 700
+            pin: 19, power, "C2-", 300, 800, 300, 700
+            pin: 20, power, "C3-", 400, 800, 400, 700
+            pin: 21, "V0", 600, -200, 500, -200
+            pin: 22, "V1", 600, -100, 500, -100
+            pin: 23, "V2", 600, 0, 500, 0
+            pin: 24, "V3", 600, 100, 500, 100
+            pin: 25, "V4", 600, 200, 500, 200
+            pin: 26, power, "VSS", 0, 800, 0, 700
+            pin: 27, "CAP2N", -600, 500, -500, 500
+            pin: 28, "CAP2P", -600, 600, -500, 600
+            pin: 29, "CAP1P", -600, 100, -500, 100
+            pin: 30, "CAP1N", -600, 200, -500, 200
+            pin: 31, "CAP3P", -600, 300, -500, 300
+            pin: 32, output, "VOUT", 600, 400, 500, 400
+            pin: 34, power, "VDD2", -100, -800, -100, -700
+            pin: 35, power, "VDD", 0, -800, 0, -700
+            pin: 36, input, "SI", -600, -200, -500, -200
+            pin: 37, input, "SCL", -600, -100, -500, -100
+            pin: 38, input, "A0", -600, -300, -500, -300
+            pin: 39, input, "~{RST}", -600, -500, -500, -500
+            pin: 40, input, "~{CS1B}", -600, -400, -500, -400
+            label: params.refdes, -450, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_DOGM128-6"
+            description: "EA DOGM128X-6 Graphical Display 128x64 optional backlight SPI 3.0-3.3V"
+            datasheet: "https://www.lcd-module.de/eng/pdf/grafik/dogm128e.pdf"
+            value: "EA_DOGM128X-6"
+            refdesPrefix: "U"
+
+# LCD 4x10 character display blue transmissive background, +3.3V VDD, I2C or SPI
+def EA_DOGS104BNegativeA():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 11, output, "VOUT", 400, -200, 300, -200
+            pin: 12, input, "IM1", 400, -300, 300, -300
+            pin: 13, power, "VDD", 0, -500, 0, -400
+            pin: 14, power, "VSS", 0, 500, 0, 400
+            pin: 15, output, "SOD", -400, -200, -300, -200
+            pin: 16, input, "SID", -400, -300, -300, -300
+            pin: 17, input, "SCLK", -400, -100, -300, -100
+            pin: 18, input, "~{CS}", -400, 300, -300, 300
+            pin: 19, input, "SA0", -400, 200, -300, 200
+            pin: 20, input, "~{RST}", -400, 100, -300, 100
+            label: params.refdes, -230, -460, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_DOGS104X-A"
+            description: "LCD 4x10 character display blue transmissive background, +3.3V VDD, I2C or SPI"
+            datasheet: "http://www.lcd-module.com/fileadmin/eng/pdf/doma/dogs104e.pdf"
+            value: "EA_DOGS104B-A"
+            refdesPrefix: "U"
+
+# EA DOGXL160-7 Graphical Display 160x104 no back light I2C SPI 2.7-3.3V
+def EA_DOGXL160Negative7():
+    return create component:
+        pins: 22
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -600, 1000, 1300
+            pin: 1, power, "A1+", 200, -700, 200, -600
+            pin: 2, power, "A2+", 300, -700, 300, -600
+            pin: 3, power, "A3+", 400, -700, 400, -600
+            pin: 14, power, "C1-", 200, 800, 200, 700
+            pin: 15, power, "C2-", 300, 800, 300, 700
+            pin: 16, power, "C3-", 400, 800, 400, 700
+            pin: 17, "VLCD", 600, 400, 500, 400
+            pin: 18, "VB0+", 600, -300, 500, -300
+            pin: 19, "VB1+", 600, -200, 500, -200
+            pin: 20, "VB1-", 600, 200, 500, 200
+            pin: 21, "VB0-", 600, 300, 500, 300
+            pin: 22, power, "VDD", 0, -700, 0, -600
+            pin: 23, power, "VDD2/3", -100, -700, -100, -600
+            pin: 24, power, "VSS2", -100, 800, -100, 700
+            pin: 25, power, "VSS", 0, 800, 0, 700
+            pin: 26, input, "BM0", -600, 400, -500, 400
+            pin: 27, input, "CD", -600, -100, -500, -100
+            pin: 28, input, "~{CS0}/A2", -600, -200, -500, -200
+            pin: 29, input, "~{RST}", -600, -300, -500, -300
+            pin: 30, input, "D6", -600, 300, -500, 300
+            pin: 31, io, "D3/SDA", -600, 0, -500, 0
+            pin: 32, input, "D0/SCK", -600, 100, -500, 100
+            label: params.refdes, -460, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_DOGXL160-7"
+            description: "EA DOGXL160-7 Graphical Display 160x104 no back light I2C SPI 2.7-3.3V"
+            datasheet: "http://www.lcd-module.com/eng/pdf/grafik/dogxl160-7e.pdf"
+            value: "EA_DOGXL160-7"
+            refdesPrefix: "U"
+
+# LCD-graphical display with LED backlight blue negative, 3.3V - 5V VDD, RS-232. I2C or SPI
+def EA_eDIP128BNegative6LW():
+    return create component:
+        pins: 26
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1900
+            pin: 1, power, "GND", 0, 1100, 0, 1000
+            pin: 2, power, "VDD", 0, -1000, 0, -900
+            pin: 5, input, "~{RESET}", -500, -400, -400, -400
+            pin: 6, input, "BAUD0", -500, 0, -400, 0
+            pin: 7, input, "BAUD1", -500, 100, -400, 100
+            pin: 8, input, "BAUD2", -500, 200, -400, 200
+            pin: 9, input, "ADR0", -500, 400, -400, 400
+            pin: 10, input, "RxD", -500, -700, -400, -700
+            pin: 11, output, "TxD", -500, -600, -400, -600
+            pin: 12, output, "EN485", -500, -200, -400, -200
+            pin: 13, input, "WUP", 500, 600, 400, 600
+            pin: 14, input, "ADR1", -500, 500, -400, 500
+            pin: 15, input, "ADR2", -500, 600, -400, 600
+            pin: 16, output, "BUZZ", -500, -300, -400, -300
+            pin: 17, input, "DPROT", 500, 500, 400, 500
+            pin: 18, output, "PWR", 500, 400, 400, 400
+            pin: 21, power, "GND", 100, 1100, 100, 1000
+            pin: 22, power, "VDD", 100, -1000, 100, -900
+            pin: 25, io, "IN8/OUT1", 500, -600, 400, -600
+            pin: 26, io, "IN7/OUT2", 500, -500, 400, -500
+            pin: 27, io, "IN6/OUT3", 500, -400, 400, -400
+            pin: 28, io, "IN5/OUT4", 500, -300, 400, -300
+            pin: 29, io, "IN4/OUT5", 500, -200, 400, -200
+            pin: 30, io, "IN3/OUT6", 500, -100, 400, -100
+            pin: 31, io, "IN2/OUT7", 500, 0, 400, 0
+            pin: 32, io, "IN1/OUT8", 500, 100, 400, 100
+            label: params.refdes, -340, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA-eDIP128B-XXX"
+            description: "LCD-graphical display with LED backlight blue negative, 3.3V - 5V VDD, RS-232. I2C or SPI"
+            datasheet: "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip128-6e.pdf"
+            value: "EA_eDIP128B-6LW"
+            refdesPrefix: "U"
+
+# LCD-graphical display 160x104 with LED backlight, blue negative, 3.3V - 5V VDD, RS-232, I2C or SPI
+def EA_eDIP160BNegative7LW():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1100, 800, 2300
+            pin: 1, power, "GND", 0, 1300, 0, 1200
+            pin: 2, power, "VDD", 0, -1200, 0, -1100
+            pin: 5, input, "~{RESET}", -500, -600, -400, -600
+            pin: 6, input, "BAUD0", -500, -200, -400, -200
+            pin: 7, input, "BAUD1", -500, -100, -400, -100
+            pin: 8, input, "BAUD2", -500, 0, -400, 0
+            pin: 9, input, "ADR0", -500, 200, -400, 200
+            pin: 10, input, "RxD", -500, -900, -400, -900
+            pin: 11, output, "TxD", -500, -800, -400, -800
+            pin: 12, output, "EN485", -500, -400, -400, -400
+            pin: 13, input, "WUP", 500, 300, 400, 300
+            pin: 14, input, "ADR1", -500, 300, -400, 300
+            pin: 15, input, "ADR2", -500, 400, -400, 400
+            pin: 16, output, "BUZZ", -500, -500, -400, -500
+            pin: 17, input, "DPROT", 500, 200, 400, 200
+            pin: 18, output, "PWR", 500, 100, 400, 100
+            pin: 20, output, "TEST_SBUF", -500, 600, -400, 600
+            pin: 21, power, "GND", 100, 1300, 100, 1200
+            pin: 22, power, "VDD", 100, -1200, 100, -1100
+            pin: 25, io, "IN8/OUT1", 500, -800, 400, -800
+            pin: 26, io, "IN7/OUT2", 500, -700, 400, -700
+            pin: 27, io, "IN6/OUT3", 500, -600, 400, -600
+            pin: 28, io, "IN5/OUT4", 500, -500, 400, -500
+            pin: 29, io, "IN4/OUT5", 500, -400, 400, -400
+            pin: 30, io, "IN3/OUT6", 500, -300, 400, -300
+            pin: 31, io, "IN2/OUT7", 500, -200, 400, -200
+            pin: 32, io, "IN1/OUT8", 500, -100, 400, -100
+            label: params.refdes, -330, -1160, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_eDIP160-XXX"
+            description: "LCD-graphical display 160x104 with LED backlight, blue negative, 3.3V - 5V VDD, RS-232, I2C or SPI"
+            datasheet: "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip160-7e.pdf"
+            value: "EA_eDIP160B-7LW"
+            refdesPrefix: "U"
+
+# LCD graphical display with white LED background blue negative, 240x128, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP240BNegative7LW():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1100, 800, 2300
+            pin: 1, power, "GND", 0, 1300, 0, 1200
+            pin: 2, power, "VDD", 0, -1200, 0, -1100
+            pin: 3, input, "VADJ", -500, 800, -400, 800
+            pin: 4, output, "VOUT", -500, 900, -400, 900
+            pin: 5, input, "~{RESET}", -500, -600, -400, -600
+            pin: 6, input, "BAUD0", -500, -200, -400, -200
+            pin: 7, input, "BAUD1", -500, -100, -400, -100
+            pin: 8, input, "BAUD2", -500, 0, -400, 0
+            pin: 9, input, "ADR0", -500, 200, -400, 200
+            pin: 10, input, "RxD", -500, -900, -400, -900
+            pin: 11, output, "TxD", -500, -800, -400, -800
+            pin: 12, output, "EN485", -500, -400, -400, -400
+            pin: 13, input, "DPOM", 500, -600, 400, -600
+            pin: 14, input, "ADR1", -500, 300, -400, 300
+            pin: 15, input, "ADR2", -500, 400, -400, 400
+            pin: 16, output, "BUZZ", -500, -500, -400, -500
+            pin: 17, io, "EEP_SDA", 500, -500, 400, -500
+            pin: 18, output, "EEP_SCL", 500, -400, 400, -400
+            pin: 19, input, "EEP_WP", 500, -300, 400, -300
+            pin: 20, output, "TEST_SBUF", -500, 600, -400, 600
+            label: params.refdes, -330, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_eDIP240-XXX"
+            description: "LCD graphical display with white LED background blue negative, 240x128, +5V VDD, RS-232, I2C or SPI"
+            datasheet: "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip240-7e.pdf"
+            value: "EA_eDIP240B-7LW"
+            refdesPrefix: "U"
+
+# LCD graphical display 320x240 white LED backlight blue negative, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP320BNegative8LW():
+    return create component:
+        pins: 22
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1100, 800, 2700
+            pin: 1, power, "GND", 0, 1700, 0, 1600
+            pin: 2, power, "VDD", 0, -1200, 0, -1100
+            pin: 3, input, "VADJ", -500, 800, -400, 800
+            pin: 4, output, "VOUT", -500, 900, -400, 900
+            pin: 5, input, "~{RESET}", -500, -600, -400, -600
+            pin: 6, input, "BAUD0", -500, -200, -400, -200
+            pin: 7, input, "BAUD1", -500, -100, -400, -100
+            pin: 8, input, "BAUD2", -500, 0, -400, 0
+            pin: 9, input, "ADR0", -500, 200, -400, 200
+            pin: 10, input, "RxD", -500, -900, -400, -900
+            pin: 11, output, "TxD", -500, -800, -400, -800
+            pin: 12, output, "EN485", -500, -400, -400, -400
+            pin: 13, input, "WUP", 500, -600, 400, -600
+            pin: 14, input, "ADR1", -500, 300, -400, 300
+            pin: 15, input, "ADR2", -500, 400, -400, 400
+            pin: 16, output, "BUZZ", -500, -500, -400, -500
+            pin: 17, input, "DPROT", 500, -500, 400, -500
+            pin: 18, output, "DPWR", 500, -400, 400, -400
+            pin: 19, input, "WP", 500, -300, 400, -300
+            pin: 20, output, "TEST_SBUF", -500, 600, -400, 600
+            pin: 21, input, "PDI", -500, 1000, -400, 1000
+            pin: 22, output, "PDO", -500, 1100, -400, 1100
+            label: params.refdes, -340, -1160, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_eDIP320X-XXX"
+            description: "LCD graphical display 320x240 white LED backlight blue negative, +5V VDD, RS-232, I2C or SPI"
+            datasheet: "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip320-8e.pdf"
+            value: "EA_eDIP320B-8LW"
+            refdesPrefix: "U"
+
+# TFT graphical display, 320x240, 16 bit colour, LED backlight, 3.3V - 5V VDD, RS-232, I2C or SPI
+def EA_eDIPTFT32NegativeA():
+    return create component:
+        pins: 38
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1200, 900, 2400
+            pin: 1, power, "GND", -100, 1300, -100, 1200
+            pin: 2, power, "VDD", -100, -1300, -100, -1200
+            pin: 5, input, "~{RESET}", -600, -700, -500, -700
+            pin: 6, input, "BA0", -600, -100, -500, -100
+            pin: 7, input, "BA1", -600, 0, -500, 0
+            pin: 8, input, "SA0", -600, 300, -500, 300
+            pin: 9, input, "SA1", -600, 400, -500, 400
+            pin: 10, input, "SA2", -600, 500, -500, 500
+            pin: 11, input, "BA2", -600, 100, -500, 100
+            pin: 12, input, "I2CMO", -600, -300, -500, -300
+            pin: 13, input, "DPOM", 500, 1000, 400, 1000
+            pin: 14, io, "SDA", -600, -1000, -500, -1000
+            pin: 15, input, "SCL", -600, -900, -500, -900
+            pin: 16, output, "BUZZ", -600, -600, -500, -600
+            pin: 17, input, "DPROT", 500, 900, 400, 900
+            pin: 18, output, "DNC", 500, 800, 400, 800
+            pin: 19, input, "WP", -600, 900, -500, 900
+            pin: 20, io, "TEST_SBUF", -600, 800, -500, 800
+            pin: 21, power, "GND", 0, 1300, 0, 1200
+            pin: 22, power, "VDD", 0, -1300, 0, -1200
+            pin: 23, input, "AIN1", -600, -500, -500, -500
+            pin: 24, input, "AIN2", -600, -400, -500, -400
+            pin: 25, output, "OUT1/MO8", 500, -100, 400, -100
+            pin: 26, output, "OUT2/MO7", 500, 0, 400, 0
+            pin: 27, output, "OUT3/MO6", 500, 100, 400, 100
+            pin: 28, output, "OUT4/MO5", 500, 200, 400, 200
+            pin: 29, output, "OUT5/MO4", 500, 300, 400, 300
+            pin: 30, output, "OUT6/MO3", 500, 400, 400, 400
+            pin: 31, output, "OUT7/MO2", 500, 500, 400, 500
+            pin: 32, output, "OUT8/MO1", 500, 600, 400, 600
+            pin: 33, input, "IN1/MI8", 500, -1000, 400, -1000
+            pin: 34, input, "IN2/MI7", 500, -900, 400, -900
+            pin: 35, input, "IN3/MI6", 500, -800, 400, -800
+            pin: 36, input, "IN4/MI5", 500, -700, 400, -700
+            pin: 37, input, "IN5/MI4", 500, -600, 400, -600
+            pin: 38, input, "IN6/MI3", 500, -500, 400, -500
+            pin: 39, input, "IN7/MI2", 500, -400, 400, -400
+            pin: 40, input, "IN8/MI1", 500, -300, 400, -300
+            label: params.refdes, -450, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_eDIPTFT32-XXX"
+            description: "TFT graphical display, 320x240, 16 bit colour, LED backlight, 3.3V - 5V VDD, RS-232, I2C or SPI"
+            datasheet: "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/ediptft43-ae.pdf"
+            value: "EA_eDIPTFT32-A"
+            refdesPrefix: "U"
+
+# TFT graphical display, 480x272, 16 bit colour, LED backlight, 5V VDD, RS-232, I2C or SPI
+def EA_eDIPTFT43NegativeA():
+    return create component:
+        pins: 38
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1200, 900, 2400
+            pin: 1, power, "GND", -100, 1300, -100, 1200
+            pin: 2, power, "VDD", -100, -1300, -100, -1200
+            pin: 5, input, "~{RESET}", -600, -700, -500, -700
+            pin: 6, input, "BAUD0", -600, -100, -500, -100
+            pin: 7, input, "BAUD1", -600, 0, -500, 0
+            pin: 8, input, "BAUD2", -600, 100, -500, 100
+            pin: 9, input, "ADR0", -600, 300, -500, 300
+            pin: 10, input, "RxD", -600, -1000, -500, -1000
+            pin: 11, output, "TxD", -600, -900, -500, -900
+            pin: 12, output, "EN485", -600, -500, -500, -500
+            pin: 13, input, "DPOM", 500, 1000, 400, 1000
+            pin: 14, input, "ADR1", -600, 400, -500, 400
+            pin: 15, input, "ADR2", -600, 500, -500, 500
+            pin: 16, output, "BUZZ", -600, -600, -500, -600
+            pin: 17, input, "DPROT", 500, 900, 400, 900
+            pin: 18, output, "DNC", 500, 800, 400, 800
+            pin: 19, input, "WP", -600, 900, -500, 900
+            pin: 20, io, "TEST_SBUF", -600, 800, -500, 800
+            pin: 21, power, "GND", 0, 1300, 0, 1200
+            pin: 22, power, "VDD", 0, -1300, 0, -1200
+            pin: 23, input, "AIN1", -600, -400, -500, -400
+            pin: 24, input, "AIN2", -600, -300, -500, -300
+            pin: 25, output, "OUT1/MO8", 500, -100, 400, -100
+            pin: 26, output, "OUT2/MO7", 500, 0, 400, 0
+            pin: 27, output, "OUT3/MO6", 500, 100, 400, 100
+            pin: 28, output, "OUT4/MO5", 500, 200, 400, 200
+            pin: 29, output, "OUT5/MO4", 500, 300, 400, 300
+            pin: 30, output, "OUT6/MO3", 500, 400, 400, 400
+            pin: 31, output, "OUT7/MO2", 500, 500, 400, 500
+            pin: 32, output, "OUT8/MO1", 500, 600, 400, 600
+            pin: 33, input, "IN1/MI8", 500, -1000, 400, -1000
+            pin: 34, input, "IN2/MI7", 500, -900, 400, -900
+            pin: 35, input, "IN3/MI6", 500, -800, 400, -800
+            pin: 36, input, "IN4/MI5", 500, -700, 400, -700
+            pin: 37, input, "IN5/MI4", 500, -600, 400, -600
+            pin: 38, input, "IN6/MI3", 500, -500, 400, -500
+            pin: 39, input, "IN7/MI2", 500, -400, 400, -400
+            pin: 40, input, "IN8/MI1", 500, -300, 400, -300
+            label: params.refdes, -440, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_eDIPTFT43-XXX"
+            description: "TFT graphical display, 480x272, 16 bit colour, LED backlight, 5V VDD, RS-232, I2C or SPI"
+            datasheet: "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/ediptft43-ae.pdf"
+            value: "EA_eDIPTFT43-A"
+            refdesPrefix: "U"
+
+# TFT graphical display, 480x272, 16 bit colour, LED backlight, 5V VDD, RS-232, I2C or SPI
+def EA_eDIPTFT43NegativeATC():
+    return create component:
+        pins: 38
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1200, 900, 2400
+            pin: 1, power, "GND", -100, 1300, -100, 1200
+            pin: 2, power, "VDD", -100, -1300, -100, -1200
+            pin: 5, input, "~{RESET}", -600, -700, -500, -700
+            pin: 6, input, "BAUD0", -600, -100, -500, -100
+            pin: 7, input, "BAUD1", -600, 0, -500, 0
+            pin: 8, input, "BAUD2", -600, 100, -500, 100
+            pin: 9, input, "ADR0", -600, 300, -500, 300
+            pin: 10, input, "RxD", -600, -1000, -500, -1000
+            pin: 11, output, "TxD", -600, -900, -500, -900
+            pin: 12, output, "EN485", -600, -500, -500, -500
+            pin: 13, input, "DPOM", 500, 1000, 400, 1000
+            pin: 14, input, "ADR1", -600, 400, -500, 400
+            pin: 15, input, "ADR2", -600, 500, -500, 500
+            pin: 16, output, "BUZZ", -600, -600, -500, -600
+            pin: 17, input, "DPROT", 500, 900, 400, 900
+            pin: 18, output, "DNC", 500, 800, 400, 800
+            pin: 19, input, "WP", -600, 900, -500, 900
+            pin: 20, io, "TEST_SBUF", -600, 800, -500, 800
+            pin: 21, power, "GND", 0, 1300, 0, 1200
+            pin: 22, power, "VDD", 0, -1300, 0, -1200
+            pin: 23, input, "AIN1", -600, -400, -500, -400
+            pin: 24, input, "AIN2", -600, -300, -500, -300
+            pin: 25, output, "OUT1/MO8", 500, -100, 400, -100
+            pin: 26, output, "OUT2/MO7", 500, 0, 400, 0
+            pin: 27, output, "OUT3/MO6", 500, 100, 400, 100
+            pin: 28, output, "OUT4/MO5", 500, 200, 400, 200
+            pin: 29, output, "OUT5/MO4", 500, 300, 400, 300
+            pin: 30, output, "OUT6/MO3", 500, 400, 400, 400
+            pin: 31, output, "OUT7/MO2", 500, 500, 400, 500
+            pin: 32, output, "OUT8/MO1", 500, 600, 400, 600
+            pin: 33, input, "IN1/MI8", 500, -1000, 400, -1000
+            pin: 34, input, "IN2/MI7", 500, -900, 400, -900
+            pin: 35, input, "IN3/MI6", 500, -800, 400, -800
+            pin: 36, input, "IN4/MI5", 500, -700, 400, -700
+            pin: 37, input, "IN5/MI4", 500, -600, 400, -600
+            pin: 38, input, "IN6/MI3", 500, -500, 400, -500
+            pin: 39, input, "IN7/MI2", 500, -400, 400, -400
+            pin: 40, input, "IN8/MI1", 500, -300, 400, -300
+            label: params.refdes, -440, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_eDIPTFT43-ATC"
+            description: "TFT graphical display, 480x272, 16 bit colour, LED backlight, 5V VDD, RS-232, I2C or SPI"
+            datasheet: "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/ediptft43-ae.pdf"
+            value: "EA_eDIPTFT43-ATC"
+            refdesPrefix: "U"
+
+# TFT-graphical display. 640x480, LED backlight, +5V VDD, RS-232, I2C or SPI
+def EA_eDIPTFT57NegativeA():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1400, 900, 2900
+            pin: 1, power, "GND", 0, 1600, 0, 1500
+            pin: 2, power, "VDD", 0, -1500, 0, -1400
+            pin: 3, output, "SND+", -500, 500, -400, 500
+            pin: 4, input, "SND-", -500, 600, -400, 600
+            pin: 5, input, "~{RESET}", -500, -900, -400, -900
+            pin: 6, input, "BAUD0", -500, -300, -400, -300
+            pin: 7, input, "BAUD1", -500, -200, -400, -200
+            pin: 8, input, "BAUD2", -500, -100, -400, -100
+            pin: 9, input, "ADR0", -500, 100, -400, 100
+            pin: 10, input, "RxD", -500, -1200, -400, -1200
+            pin: 11, output, "TxD", -500, -1100, -400, -1100
+            pin: 12, output, "EN485", -500, -700, -400, -700
+            pin: 13, input, "DPOM", 600, 1000, 500, 1000
+            pin: 14, input, "ADR1", -500, 200, -400, 200
+            pin: 15, input, "ADR2", -500, 300, -400, 300
+            pin: 16, output, "BUZZ", -500, -800, -400, -800
+            pin: 17, input, "DPROT", 600, 900, 500, 900
+            pin: 18, output, "DNC", 600, 800, 500, 800
+            pin: 19, input, "WP", -500, 900, -400, 900
+            pin: 20, io, "TEST_SBUF", -500, 800, -400, 800
+            pin: 29, power, "GND", 100, 1600, 100, 1500
+            pin: 30, power, "VDD", 100, -1500, 100, -1400
+            pin: 31, input, "AIN1", -500, -600, -400, -600
+            pin: 32, input, "AIN2", -500, -500, -400, -500
+            pin: 33, output, "OUT1/MO8", 600, -300, 500, -300
+            pin: 34, output, "OUT2/MO7", 600, -200, 500, -200
+            pin: 35, output, "OUT3/MO6", 600, -100, 500, -100
+            pin: 36, output, "OUT4/MO5", 600, 0, 500, 0
+            pin: 37, output, "OUT5/MO4", 600, 100, 500, 100
+            pin: 38, output, "OUT6/MO3", 600, 200, 500, 200
+            pin: 39, output, "OUT7/MO2", 600, 300, 500, 300
+            pin: 40, output, "OUT8/MO1", 600, 400, 500, 400
+            pin: 41, input, "IN1/MI8", 600, -1200, 500, -1200
+            pin: 42, input, "IN2/MI7", 600, -1100, 500, -1100
+            pin: 43, input, "IN3/MI6", 600, -1000, 500, -1000
+            pin: 44, input, "IN4/MI5", 600, -900, 500, -900
+            pin: 45, input, "IN5/MI4", 600, -800, 500, -800
+            pin: 46, input, "IN6/MI3", 600, -700, 500, -700
+            pin: 47, input, "IN7/MI2", 600, -600, 500, -600
+            pin: 48, input, "IN8/MI1", 600, -500, 500, -500
+            label: params.refdes, -340, -1450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_eDIPTFT57-XXX"
+            description: "TFT-graphical display. 640x480, LED backlight, +5V VDD, RS-232, I2C or SPI"
+            datasheet: "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/ediptft57-ae.pdf"
+            value: "EA_eDIPTFT57-A"
+            refdesPrefix: "U"
+
+# TFT-graphical display with LED background, 800x480, 16-bit colours, +5V VDD, RS-232, I2C or SPI
+def EA_eDIPTFT70NegativeA():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1400, 900, 2900
+            pin: 1, power, "GND", 0, 1600, 0, 1500
+            pin: 2, power, "VDD", 0, -1500, 0, -1400
+            pin: 3, output, "SND+", -500, 500, -400, 500
+            pin: 4, input, "SND-", -500, 600, -400, 600
+            pin: 5, input, "~{RESET}", -500, -900, -400, -900
+            pin: 6, input, "BAUD0", -500, -300, -400, -300
+            pin: 7, input, "BAUD1", -500, -200, -400, -200
+            pin: 8, input, "BAUD2", -500, -100, -400, -100
+            pin: 9, input, "ADR0", -500, 100, -400, 100
+            pin: 10, input, "RxD", -500, -1200, -400, -1200
+            pin: 11, output, "TxD", -500, -1100, -400, -1100
+            pin: 12, output, "EN485", -500, -700, -400, -700
+            pin: 13, input, "DPOM", 600, 1000, 500, 1000
+            pin: 14, input, "ADR1", -500, 200, -400, 200
+            pin: 15, input, "ADR2", -500, 300, -400, 300
+            pin: 16, output, "BUZZ", -500, -800, -400, -800
+            pin: 17, input, "DPROT", 600, 900, 500, 900
+            pin: 18, output, "DNC", 600, 800, 500, 800
+            pin: 19, input, "WP", -500, 900, -400, 900
+            pin: 20, io, "TEST_SBUF", -500, 800, -400, 800
+            pin: 29, power, "GND", 100, 1600, 100, 1500
+            pin: 30, power, "VDD", 100, -1500, 100, -1400
+            pin: 31, input, "AIN1", -500, -600, -400, -600
+            pin: 32, input, "AIN2", -500, -500, -400, -500
+            pin: 33, output, "OUT1/MO8", 600, -300, 500, -300
+            pin: 34, output, "OUT2/MO7", 600, -200, 500, -200
+            pin: 35, output, "OUT3/MO6", 600, -100, 500, -100
+            pin: 36, output, "OUT4/MO5", 600, 0, 500, 0
+            pin: 37, output, "OUT5/MO4", 600, 100, 500, 100
+            pin: 38, output, "OUT6/MO3", 600, 200, 500, 200
+            pin: 39, output, "OUT7/MO2", 600, 300, 500, 300
+            pin: 40, output, "OUT8/MO1", 600, 400, 500, 400
+            pin: 41, input, "IN1/MI8", 600, -1200, 500, -1200
+            pin: 42, input, "IN2/MI7", 600, -1100, 500, -1100
+            pin: 43, input, "IN3/MI6", 600, -1000, 500, -1000
+            pin: 44, input, "IN4/MI5", 600, -900, 500, -900
+            pin: 45, input, "IN5/MI4", 600, -800, 500, -800
+            pin: 46, input, "IN6/MI3", 600, -700, 500, -700
+            pin: 47, input, "IN7/MI2", 600, -600, 500, -600
+            pin: 48, input, "IN8/MI1", 600, -500, 500, -500
+            label: params.refdes, -340, -1450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_eDIPTFT70-XXX"
+            description: "TFT-graphical display with LED background, 800x480, 16-bit colours, +5V VDD, RS-232, I2C or SPI"
+            datasheet: "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/ediptft70-ae.pdf"
+            value: "EA_eDIPTFT70-A"
+            refdesPrefix: "U"
+
+# TFT-graphical display with LED background and capacitive touch panel, 800x480, 16-bit colours, +5V VDD, RS-232, I2C or SPI
+def EA_eDIPTFT70NegativeATC():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1400, 900, 2900
+            pin: 1, power, "GND", 0, 1600, 0, 1500
+            pin: 2, power, "VDD", 0, -1500, 0, -1400
+            pin: 3, output, "SND+", -500, 500, -400, 500
+            pin: 4, input, "SND-", -500, 600, -400, 600
+            pin: 5, input, "~{RESET}", -500, -900, -400, -900
+            pin: 6, input, "BAUD0", -500, -300, -400, -300
+            pin: 7, input, "BAUD1", -500, -200, -400, -200
+            pin: 8, input, "BAUD2", -500, -100, -400, -100
+            pin: 9, input, "ADR0", -500, 100, -400, 100
+            pin: 10, input, "RxD", -500, -1200, -400, -1200
+            pin: 11, output, "TxD", -500, -1100, -400, -1100
+            pin: 12, output, "EN485", -500, -700, -400, -700
+            pin: 13, input, "DPOM", 600, 1000, 500, 1000
+            pin: 14, input, "ADR1", -500, 200, -400, 200
+            pin: 15, input, "ADR2", -500, 300, -400, 300
+            pin: 16, output, "BUZZ", -500, -800, -400, -800
+            pin: 17, input, "DPROT", 600, 900, 500, 900
+            pin: 18, output, "DNC", 600, 800, 500, 800
+            pin: 19, input, "WP", -500, 900, -400, 900
+            pin: 20, io, "TEST_SBUF", -500, 800, -400, 800
+            pin: 29, power, "GND", 100, 1600, 100, 1500
+            pin: 30, power, "VDD", 100, -1500, 100, -1400
+            pin: 31, input, "AIN1", -500, -600, -400, -600
+            pin: 32, input, "AIN2", -500, -500, -400, -500
+            pin: 33, output, "OUT1/MO8", 600, -300, 500, -300
+            pin: 34, output, "OUT2/MO7", 600, -200, 500, -200
+            pin: 35, output, "OUT3/MO6", 600, -100, 500, -100
+            pin: 36, output, "OUT4/MO5", 600, 0, 500, 0
+            pin: 37, output, "OUT5/MO4", 600, 100, 500, 100
+            pin: 38, output, "OUT6/MO3", 600, 200, 500, 200
+            pin: 39, output, "OUT7/MO2", 600, 300, 500, 300
+            pin: 40, output, "OUT8/MO1", 600, 400, 500, 400
+            pin: 41, input, "IN1/MI8", 600, -1200, 500, -1200
+            pin: 42, input, "IN2/MI7", 600, -1100, 500, -1100
+            pin: 43, input, "IN3/MI6", 600, -1000, 500, -1000
+            pin: 44, input, "IN4/MI5", 600, -900, 500, -900
+            pin: 45, input, "IN5/MI4", 600, -800, 500, -800
+            pin: 46, input, "IN6/MI3", 600, -700, 500, -700
+            pin: 47, input, "IN7/MI2", 600, -600, 500, -600
+            pin: 48, input, "IN8/MI1", 600, -500, 500, -500
+            label: params.refdes, -340, -1450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:EA_eDIPTFT70-ATC"
+            description: "TFT-graphical display with LED background and capacitive touch panel, 800x480, 16-bit colours, +5V VDD, RS-232, I2C or SPI"
+            datasheet: "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/ediptft70-ae.pdf"
+            value: "EA_eDIPTFT70-ATC"
+            refdesPrefix: "U"
+
+# Graphics Display 192x64px,  8b parallel, 1/64 Duty, 3.3V or 5V VDD
+def ERM19264():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -700, 800, 1400
+            pin: 1, power, "VSS", 0, 800, 0, 700
+            pin: 2, power, "VDD", 0, -800, 0, -700
+            pin: 3, "VO", 500, -600, 400, -600
+            pin: 4, input, "RS", -500, -500, -400, -500
+            pin: 5, input, "R/~{W}", -500, -300, -400, -300
+            pin: 6, input, "E", -500, -600, -400, -600
+            pin: 7, io, "DB0", -500, -100, -400, -100
+            pin: 8, io, "DB1", -500, 0, -400, 0
+            pin: 9, io, "DB2", -500, 100, -400, 100
+            pin: 10, io, "DB3", -500, 200, -400, 200
+            pin: 11, io, "DB4", -500, 300, -400, 300
+            pin: 12, io, "DB5", -500, 400, -400, 400
+            pin: 13, io, "DB6", -500, 500, -400, 500
+            pin: 14, io, "DB7", -500, 600, -400, 600
+            pin: 15, input, "~{CS1}", 500, 400, 400, 400
+            pin: 16, input, "~{RST}", -500, -400, -400, -400
+            pin: 17, input, "~{CS2}", 500, 500, 400, 500
+            pin: 18, input, "~{CS3}", 500, 600, 400, 600
+            pin: 19, "VOUT", 500, -300, 400, -300
+            pin: 20, "BLA", 500, 100, 400, 100
+            label: params.refdes, -330, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:ERM19264"
+            description: "Graphics Display 192x64px,  8b parallel, 1/64 Duty, 3.3V or 5V VDD"
+            datasheet: "https://www.buydisplay.com/download/manual/ERM19264-1_Series_Datasheet.pdf"
+            value: "ERM19264"
+            refdesPrefix: "DS"
+
+# SSD1306 OLED module, 0.91 inch, 128x32, I2C
+def ER_OLEDM0_91_1xNegativeI2C():
+    return create component:
+        type: "diode"
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, power, "VCC", 0, -400, 0, -300
+            pin: 3, input, "SCL", -400, -100, -300, -100
+            pin: 4, io, "SDA", -400, 100, -300, 100
+            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:ER_OLEDM0.91_1x-I2C"
+            description: "SSD1306 OLED module, 0.91 inch, 128x32, I2C"
+            datasheet: "https://www.buydisplay.com/download/manual/ER-OLEDM0.91-1_Datasheet.pdf"
+            value: "ER_OLEDM0.91_1x-I2C"
+            refdesPrefix: "U"
+
+# 128x32 graphical LCD module with common anode RGB backlight, 1/33 duty, 3.3V
+def NHDNegativeC12832A1ZNegativeFSRGB():
+    return create component:
+        pins: 21
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -600, 600, 1200
+            pin: 1, "V0", 400, 0, 300, 0
+            pin: 2, "V1", 400, 100, 300, 100
+            pin: 3, "V2", 400, 200, 300, 200
+            pin: 4, "V3", 400, 300, 300, 300
+            pin: 5, "V4", 400, 400, 300, 400
+            pin: 6, "C2-", 400, -200, 300, -200
+            pin: 7, "C2+", 400, -300, 300, -300
+            pin: 8, "C1+", 400, -500, 300, -500
+            pin: 9, "C1-", 400, -400, 300, -400
+            pin: 10, "V_{out}", 400, 500, 300, 500
+            pin: 11, power, "V_{ss}", 0, 700, 0, 600
+            pin: 12, power, "V_{dd}", 0, -700, 0, -600
+            pin: 13, input, "SDA(SI)", -400, 0, -300, 0
+            pin: 14, input, "SCL", -400, 100, -300, 100
+            pin: 15, input, "A0", -400, 300, -300, 300
+            pin: 16, input, "~{RST}", -400, 500, -300, 500
+            pin: 17, input, "~{CS1B}", -400, 200, -300, 200
+            pin: 18, "LED+", -400, -500, -300, -500
+            pin: 19, "(R)LED-", -400, -400, -300, -400
+            pin: 20, "(G)LED-", -400, -300, -300, -300
+            pin: 21, "(B)LED-", -400, -200, -300, -200
+            label: params.refdes, -300, -625, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:NHD-C12832A1Z-FSRGB"
+            description: "128x32 graphical LCD module with common anode RGB backlight, 1/33 duty, 3.3V"
+            datasheet: "https://www.newhavendisplay.com/specs/NHD-C12832A1Z-FSRGB-FBW-3V.pdf"
+            value: "NHD-C12832A1Z-FSRGB"
+            refdesPrefix: "U"
+
+# OLED display 128x64
+def OLEDNegative128O064D():
+    return create component:
+        type: "diode"
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1400, 800, 2800
+            pin: 1, power, "GND", -100, 1500, -100, 1400
+            pin: 2, "C2N", -500, -1300, -400, -1300
+            pin: 3, "C2P", -500, -1200, -400, -1200
+            pin: 4, "C1P", -500, -1100, -400, -1100
+            pin: 5, "C1N", -500, -1000, -400, -1000
+            pin: 6, power, "VBAT", -100, -1500, -100, -1400
+            pin: 8, power, "VSS", 0, 1500, 0, 1400
+            pin: 9, power, "VDD", 0, -1500, 0, -1400
+            pin: 10, input, "BS0", -500, -800, -400, -800
+            pin: 11, input, "BS1", -500, -700, -400, -700
+            pin: 12, input, "BS2", -500, -600, -400, -600
+            pin: 13, input, "~{CS}", -500, -400, -400, -400
+            pin: 14, input, "~{RES}", -500, -300, -400, -300
+            pin: 15, input, "D/~{C}", -500, -200, -400, -200
+            pin: 16, input, "R/~{W}", -500, -100, -400, -100
+            pin: 17, input, "E/~{RD}", -500, 0, -400, 0
+            pin: 18, io, "D0", -500, 200, -400, 200
+            pin: 19, io, "D1", -500, 300, -400, 300
+            pin: 20, io, "D2", -500, 400, -400, 400
+            pin: 21, io, "D3", -500, 500, -400, 500
+            pin: 22, io, "D4", -500, 600, -400, 600
+            pin: 23, io, "D5", -500, 700, -400, 700
+            pin: 24, io, "D6", -500, 800, -400, 800
+            pin: 25, io, "D7", -500, 900, -400, 900
+            pin: 26, "IREF", -500, 1100, -400, 1100
+            pin: 27, "VCOMH", -500, 1200, -400, 1200
+            pin: 28, power, "VCC", 100, -1500, 100, -1400
+            pin: 29, power, "VLSS", 100, 1500, 100, 1400
+            label: params.refdes, -400, -1500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Display:OLED-128O064D"
+            description: "OLED display 128x64"
+            datasheet: "https://www.vishay.com/docs/37902/oled128o064dbpp3n00000.pdf"
+            value: "OLED-128O064D"
+            refdesPrefix: "DS"
+
+# LCD-graphical display with LED backlight and touch panel blue negative, 3.3V - 5V VDD, RS-232. I2C or SPI
+def EA_eDIP128BNegative6LWTP():
+    comp = EA_eDIP128BNegative6LW()
+    comp.footprint = "Display:EA-eDIP128B-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip128-6e.pdf"
+    return comp
+
+# LCD-graphical display with LED backlight positive mode FSTN, 3.3V - 5V VDD, RS-232. I2C or SPI
+def EA_eDIP128WNegative6LW():
+    comp = EA_eDIP128BNegative6LW()
+    comp.footprint = "Display:EA-eDIP128B-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip128-6e.pdf"
+    return comp
+
+# LCD-graphical display with LED backlight and touch panel positive mode FSTN, 3.3V - 5V VDD, RS-232. I2C or SPI
+def EA_eDIP128WNegative6LWTP():
+    comp = EA_eDIP128BNegative6LW()
+    comp.footprint = "Display:EA-eDIP128B-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip128-6e.pdf"
+    return comp
+
+# LCD-graphical display 160x104 with LED backlight and touch panel, blue negative, 3.3V - 5V VDD, RS-232, I2C or SPI
+def EA_eDIP160BNegative7LWTP():
+    comp = EA_eDIP160BNegative7LW()
+    comp.footprint = "Display:EA_eDIP160-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip160-7e.pdf"
+    return comp
+
+# LCD-graphical display 160x104 with LED backlight, positive mode FSTN, 3.3V - 5V VDD, RS-232, I2C or SPI
+def EA_eDIP160WNegative7LW():
+    comp = EA_eDIP160BNegative7LW()
+    comp.footprint = "Display:EA_eDIP160-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip160-7e.pdf"
+    return comp
+
+# LCD-graphical display 160x104 with LED backlight and touch panel, positive mode FSTN, 3.3V - 5V VDD, RS-232, I2C or SPI
+def EA_eDIP160WNegative7LWTP():
+    comp = EA_eDIP160BNegative7LW()
+    comp.footprint = "Display:EA_eDIP160-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip160-7e.pdf"
+    return comp
+
+# LCD graphical display with white LED background and touch panel blue negative, 240x128, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP240BNegative7LWTP():
+    comp = EA_eDIP240BNegative7LW()
+    comp.footprint = "Display:EA_eDIP240-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip240-7e.pdf"
+    return comp
+
+# LCD graphical display with amber LED background blue positive mode FSTN 240x128, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP240JNegative7LA():
+    comp = EA_eDIP240BNegative7LW()
+    comp.footprint = "Display:EA_eDIP240-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip240-7e.pdf"
+    return comp
+
+# LCD graphical display with amber LED background and touch panel blue positive mode FSTN, 240x128, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP240JNegative7LATP():
+    comp = EA_eDIP240BNegative7LW()
+    comp.footprint = "Display:EA_eDIP240-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip240-7e.pdf"
+    return comp
+
+# LCD graphical display with white LED background blue positive mode FSTN, 240x128, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP240JNegative7LW():
+    comp = EA_eDIP240BNegative7LW()
+    comp.footprint = "Display:EA_eDIP240-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip240-7e.pdf"
+    return comp
+
+# LCD graphical display with amber LED background blue positive mode FSTN, 240x128, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP240JNegative7LWTP():
+    comp = EA_eDIP240BNegative7LW()
+    comp.footprint = "Display:EA_eDIP240-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip240-7e.pdf"
+    return comp
+
+# LCD graphical display 320x240 white LED backlight with touch panel blue negative, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP320BNegative8LWTP():
+    comp = EA_eDIP320BNegative8LW()
+    comp.footprint = "Display:EA_eDIP320X-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip320-8e.pdf"
+    return comp
+
+# LCD graphical display 320x240 amber LED backlight blue positive FSTN, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP320JNegative8LA():
+    comp = EA_eDIP320BNegative8LW()
+    comp.footprint = "Display:EA_eDIP320X-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip320-8e.pdf"
+    return comp
+
+# LCD graphical display 320x240 amber LED backlight with touch panel blue positive mode FSTN, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP320JNegative8LATP():
+    comp = EA_eDIP320BNegative8LW()
+    comp.footprint = "Display:EA_eDIP320X-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip320-8e.pdf"
+    return comp
+
+# LCD graphical display 320x240 white LED backlight blue positive mode FSTN, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP320JNegative8LW():
+    comp = EA_eDIP320BNegative8LW()
+    comp.footprint = "Display:EA_eDIP320X-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip320-8e.pdf"
+    return comp
+
+# LCD graphical display 320x240 white LED backlight with touch panel blue positive mode FSTN, +5V VDD, RS-232, I2C or SPI
+def EA_eDIP320JNegative8LWTP():
+    comp = EA_eDIP320BNegative8LW()
+    comp.footprint = "Display:EA_eDIP320X-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/edip320-8e.pdf"
+    return comp
+
+# TFT graphical display with touch panel, 320x240, 16 bit colour, LED backlight, 3.3V - 5V VDD, RS-232, I2C or SPI
+def EA_eDIPTFT32NegativeATP():
+    comp = EA_eDIPTFT32NegativeA()
+    comp.footprint = "Display:EA_eDIPTFT32-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/ediptft43-ae.pdf"
+    return comp
+
+# TFT graphical display with resistive touch panel, 480x272, 16 bit colour, LED backlight, 5V VDD, RS-232, I2C or SPI
+def EA_eDIPTFT43NegativeATP():
+    comp = EA_eDIPTFT43NegativeA()
+    comp.footprint = "Display:EA_eDIPTFT43-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/ediptft43-ae.pdf"
+    return comp
+
+# TFT graphical display with capacitive touch panel, 480x272, 16 bit colour, LED backlight, 5V VDD, RS-232, I2C or SPI
+def EA_eDIPTFT43NegativeATS():
+    comp = EA_eDIPTFT43NegativeA()
+    comp.footprint = "Display:EA_eDIPTFT43-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/ediptft43-ae.pdf"
+    return comp
+
+# TFT-graphical display with touch panel. 640x480, LED backlight, +5V VDD, RS-232, I2C or SPI
+def EA_eDIPTFT57NegativeATP():
+    comp = EA_eDIPTFT57NegativeA()
+    comp.footprint = "Display:EA_eDIPTFT57-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/ediptft57-ae.pdf"
+    return comp
+
+# TFT-graphical display with LED background, 800x480, 16-bit colours, +5V VDD, RS-232, I2C or SPI
+def EA_eDIPTFT70NegativeATP():
+    comp = EA_eDIPTFT70NegativeA()
+    comp.footprint = "Display:EA_eDIPTFT70-XXX"
+    comp.datasheet = "http://www.lcd-module.com/fileadmin/eng/pdf/grafik/ediptft70-ae.pdf"
+    return comp

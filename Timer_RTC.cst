@@ -1,0 +1,887 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Real-Time Clock, I2C Interface, 3 GPO, QFN-16
+def AB0805():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1200
+            pin: 2, input, "WDI", -500, 300, -400, 300
+            pin: 4, output, "~{IRQ2}", 500, -100, 400, -100
+            pin: 5, power, "VBAT", -100, -700, -100, -600
+            pin: 6, io, "SDA", -500, -200, -400, -200
+            pin: 7, input, "SCL", -500, -300, -400, -300
+            pin: 9, power, "VSS", 0, 700, 0, 600
+            pin: 10, input, "EXTI", -500, 200, -400, 200
+            pin: 11, output, "FOUT/~{IRQ}", 500, -200, 400, -200
+            pin: 12, output, "~{TIRQ}", 500, -300, 400, -300
+            pin: 13, power, "VCC", 0, -700, 0, -600
+            pin: 14, "AF", -500, 500, -400, 500
+            pin: 15, output, "XO", 500, 500, 400, 500
+            pin: 16, input, "XI", 500, 200, 400, 200
+            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm"
+            description: "Real-Time Clock, I2C Interface, 3 GPO, QFN-16"
+            datasheet: "https://abracon.com/Precisiontiming/AB08X5-RTC.PDF"
+            value: "AB0805"
+            refdesPrefix: "U"
+
+# Real-Time Clock, SPI Interface, 2 GPO, QFN-16
+def AB0815():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1200
+            pin: 2, input, "WDI", -500, 300, -400, 300
+            pin: 4, output, "~{IRQ2}", 500, -100, 400, -100
+            pin: 5, power, "VBAT", -100, -700, -100, -600
+            pin: 6, output, "SDO", -500, 0, -400, 0
+            pin: 7, input, "SCL", -500, -300, -400, -300
+            pin: 9, input, "SDI", -500, -200, -400, -200
+            pin: 10, input, "EXTI", -500, 200, -400, 200
+            pin: 11, output, "FOUT/~{IRQ}", 500, -200, 400, -200
+            pin: 12, input, "~{CE}", -500, -100, -400, -100
+            pin: 13, power, "VCC", 0, -700, 0, -600
+            pin: 14, "AF", -500, 500, -400, 500
+            pin: 15, output, "XO", 500, 500, 400, 500
+            pin: 16, input, "XI", 500, 200, 400, 200
+            pin: 17, power, "VSS", 0, 700, 0, 600
+            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm"
+            description: "Real-Time Clock, SPI Interface, 2 GPO, QFN-16"
+            datasheet: "https://abracon.com/Precisiontiming/AB08X5-RTC.PDF"
+            value: "AB0815"
+            refdesPrefix: "U"
+
+# Real-Time Clock, I2C Interface, 4 GPO, QFN-16
+def AB1805():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1200
+            pin: 1, output, "~{RST}", 500, -500, 400, -500
+            pin: 2, input, "WDI", -500, 300, -400, 300
+            pin: 3, input, "~{EXTR}", -500, -500, -400, -500
+            pin: 4, output, "~{IRQ2}", 500, -100, 400, -100
+            pin: 5, power, "VBAT", -100, -700, -100, -600
+            pin: 6, io, "SDA", -500, -200, -400, -200
+            pin: 7, input, "SCL", -500, -300, -400, -300
+            pin: 8, output, "CLKOUT/~{IRQ3}", 500, 0, 400, 0
+            pin: 9, power, "VSS", 0, 700, 0, 600
+            pin: 10, input, "EXTI", -500, 200, -400, 200
+            pin: 11, output, "FOUT/~{IRQ}", 500, -200, 400, -200
+            pin: 12, output, "~{TIRQ}", 500, -300, 400, -300
+            pin: 13, power, "VCC", 0, -700, 0, -600
+            pin: 14, "AF", -500, 500, -400, 500
+            pin: 15, output, "XO", 500, 500, 400, 500
+            pin: 16, input, "XI", 500, 200, 400, 200
+            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm"
+            description: "Real-Time Clock, I2C Interface, 4 GPO, QFN-16"
+            datasheet: "https://abracon.com/Precisiontiming/AB18X5-RTC.pdf"
+            value: "AB1805"
+            refdesPrefix: "U"
+
+# Real-Time Clock, SPI Interface, 3 GPO, QFN-16
+def AB1815():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1200
+            pin: 1, output, "~{RST}", 500, -500, 400, -500
+            pin: 2, input, "WDI", -500, 300, -400, 300
+            pin: 3, input, "~{EXTR}", -500, -500, -400, -500
+            pin: 4, output, "~{IRQ2}", 500, -100, 400, -100
+            pin: 5, power, "VBAT", -100, -700, -100, -600
+            pin: 6, output, "SDO", -500, 0, -400, 0
+            pin: 7, input, "SCL", -500, -300, -400, -300
+            pin: 8, output, "CLKOUT/~{IRQ3}", 500, 0, 400, 0
+            pin: 9, input, "SDI", -500, -200, -400, -200
+            pin: 10, input, "EXTI", -500, 200, -400, 200
+            pin: 11, output, "FOUT/~{IRQ}", 500, -200, 400, -200
+            pin: 12, input, "~{CE}", -500, -100, -400, -100
+            pin: 13, power, "VCC", 0, -700, 0, -600
+            pin: 14, "AF", -500, 500, -400, 500
+            pin: 15, output, "XO", 500, 500, 400, 500
+            pin: 16, input, "XI", 500, 200, 400, 200
+            pin: 17, power, "VSS", 0, 700, 0, 600
+            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm"
+            description: "Real-Time Clock, SPI Interface, 3 GPO, QFN-16"
+            datasheet: "https://abracon.com/Precisiontiming/AB18X5-RTC.pdf"
+            value: "AB1815"
+            refdesPrefix: "U"
+
+# Serial, I2C Real-time clock, Trickle charger, 3V to 3.6V VCC, -40°C to +85°C, SOIC-8
+def BQ32000():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "OSCI", -500, 100, -400, 100
+            pin: 2, input, "OSCO", -500, 200, -400, 200
+            pin: 3, power, "VBACK", 0, -400, 0, -300
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, io, "SDA", -500, -100, -400, -100
+            pin: 6, input, "SCL", -500, -200, -400, -200
+            pin: 7, output, "~{IRQ}", 500, 0, 400, 0
+            pin: 8, power, "VCC", -100, -400, -100, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Serial, I2C Real-time clock, Trickle charger, 3V to 3.6V VCC, -40°C to +85°C, SOIC-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/bq32000.pdf"
+            value: "BQ32000"
+            refdesPrefix: "U"
+
+# Trickle-Charge Timekeeping Chip, 2.0V to 5.5V VCC, 0°C to +70°C, DIP-8
+def DS1302Positive():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, power, "VCC2", -100, -400, -100, -300
+            pin: 2, input, "X1", -500, 100, -400, 100
+            pin: 3, input, "X2", -500, 200, -400, 200
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, input, "CE", -500, -100, -400, -100
+            pin: 6, io, "I/O", 500, -200, 400, -200
+            pin: 7, input, "SCLK", -500, -200, -400, -200
+            pin: 8, power, "VCC1", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Trickle-Charge Timekeeping Chip, 2.0V to 5.5V VCC, 0°C to +70°C, DIP-8"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/DS1302.pdf"
+            value: "DS1302+"
+            refdesPrefix: "U"
+
+# Trickle-Charge Timekeeping Chip, 2.0V to 5.5V VCC, 0°C to +70°C, SOIC-8 (208 mil)
+def DS1302SPositive():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, power, "VCC2", -100, -400, -100, -300
+            pin: 2, input, "X1", -500, 100, -400, 100
+            pin: 3, input, "X2", -500, 200, -400, 200
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, input, "CE", -500, -100, -400, -100
+            pin: 6, io, "I/O", 500, -200, 400, -200
+            pin: 7, input, "SCLK", -500, -200, -400, -200
+            pin: 8, power, "VCC1", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+            description: "Trickle-Charge Timekeeping Chip, 2.0V to 5.5V VCC, 0°C to +70°C, SOIC-8 (208 mil)"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/DS1302.pdf"
+            value: "DS1302S+"
+            refdesPrefix: "U"
+
+# Trickle-Charge Timekeeping Chip, 2.0V to 5.5V VCC, 0°C to +70°C, SOIC-8 (150 mil)
+def DS1302ZPositive():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, power, "VCC2", -100, -400, -100, -300
+            pin: 2, input, "X1", -500, 100, -400, 100
+            pin: 3, input, "X2", -500, 200, -400, 200
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, input, "CE", -500, -100, -400, -100
+            pin: 6, io, "I/O", 500, -200, 400, -200
+            pin: 7, input, "SCLK", -500, -200, -400, -200
+            pin: 8, power, "VCC1", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Trickle-Charge Timekeeping Chip, 2.0V to 5.5V VCC, 0°C to +70°C, SOIC-8 (150 mil)"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/DS1302.pdf"
+            value: "DS1302Z+"
+            refdesPrefix: "U"
+
+# 64 x 8, Serial, I2C Real-time clock, 4.5V to 5.5V VCC, 0°C to +70°C, DIP-8
+def DS1307Positive():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "X1", -500, 100, -400, 100
+            pin: 2, input, "X2", -500, 200, -400, 200
+            pin: 3, power, "VBAT", 0, -400, 0, -300
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, io, "SDA", -500, -100, -400, -100
+            pin: 6, input, "SCL", -500, -200, -400, -200
+            pin: 7, output, "SQW/OUT", 500, 0, 400, 0
+            pin: 8, power, "VCC", -100, -400, -100, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "64 x 8, Serial, I2C Real-time clock, 4.5V to 5.5V VCC, 0°C to +70°C, DIP-8"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/DS1307.pdf"
+            value: "DS1307+"
+            refdesPrefix: "U"
+
+# 64 x 8, Serial, I2C Real-time clock, 4.5V to 5.5V VCC, 0°C to +70°C, SOIC-8
+def DS1307ZPositive():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "X1", -500, 100, -400, 100
+            pin: 2, input, "X2", -500, 200, -400, 200
+            pin: 3, power, "VBAT", 0, -400, 0, -300
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, io, "SDA", -500, -100, -400, -100
+            pin: 6, input, "SCL", -500, -200, -400, -200
+            pin: 7, output, "SQW/OUT", 500, 0, 400, 0
+            pin: 8, power, "VCC", -100, -400, -100, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "64 x 8, Serial, I2C Real-time clock, 4.5V to 5.5V VCC, 0°C to +70°C, SOIC-8"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/DS1307.pdf"
+            value: "DS1307Z+"
+            refdesPrefix: "U"
+
+# Elapsed Time Counter, -40 to +85 C, 2.5V to 5.5V VCC, DIP-8, SO-8
+def DS1602():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "~{RST}", -400, 100, -300, 100
+            pin: 2, io, "DQ", -400, -100, -300, -100
+            pin: 3, input, "CLK", -400, -200, -300, -200
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, power, "VBAT", 0, -400, 0, -300
+            pin: 6, "XTAL2", 400, 100, 300, 100
+            pin: 7, "XTAL1", 400, 0, 300, 0
+            pin: 8, power, "VCC", 100, -400, 100, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Elapsed Time Counter, -40 to +85 C, 2.5V to 5.5V VCC, DIP-8, SO-8"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/DS1602.pdf"
+            value: "DS1602"
+            refdesPrefix: "U"
+
+# Extremely Accurate I2C-Integrated RTC/TCXO/Crystal SOIC-16
+def DS3231M():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, output, "32KHZ", 500, -200, 400, -200
+            pin: 2, power, "VCC", -100, -400, -100, -300
+            pin: 3, output, "~{INT}/SQW", 500, 100, 400, 100
+            pin: 4, io, "~{RST}", -500, 200, -400, 200
+            pin: 13, power, "GND", 0, 400, 0, 300
+            pin: 14, power, "VBAT", 0, -400, 0, -300
+            pin: 15, io, "SDA", -500, -100, -400, -100
+            pin: 16, input, "SCL", -500, -200, -400, -200
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+            description: "Extremely Accurate I2C-Integrated RTC/TCXO/Crystal SOIC-16"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/DS3231.pdf"
+            value: "DS3231M"
+            refdesPrefix: "U"
+
+# ±5ppm, I2C Real-Time Clock SOIC-8
+def DS3231MZ():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, output, "32KHZ", 500, -200, 400, -200
+            pin: 2, power, "VCC", 0, -400, 0, -300
+            pin: 3, output, "~{INT}/SQW", 500, 100, 400, 100
+            pin: 4, io, "~{RST}", -500, 200, -400, 200
+            pin: 5, power, "GND", 0, 400, 0, 300
+            pin: 6, power, "VBAT", -100, -400, -100, -300
+            pin: 7, io, "SDA", -500, -100, -400, -100
+            pin: 8, input, "SCL", -500, -200, -400, -200
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "±5ppm, I2C Real-Time Clock SOIC-8"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/DS3231M.pdf"
+            value: "DS3231MZ"
+            refdesPrefix: "U"
+
+# ±5ppm, I2C Real-Time Clock with SRAM SOIC-8
+def DS3232M():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, output, "32KHZ", 500, -200, 400, -200
+            pin: 2, power, "VCC", 0, -400, 0, -300
+            pin: 3, output, "~{INT}/SQW", 500, 100, 400, 100
+            pin: 4, io, "~{RST}", -500, 200, -400, 200
+            pin: 5, power, "GND", 0, 400, 0, 300
+            pin: 6, power, "VBAT", -100, -400, -100, -300
+            pin: 7, io, "SDA", -500, -100, -400, -100
+            pin: 8, input, "SCL", -500, -200, -400, -200
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "±5ppm, I2C Real-Time Clock with SRAM SOIC-8"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/DS3232M.pdf"
+            value: "DS3232M"
+            refdesPrefix: "U"
+
+# Low-power I2C RTC with alarm interrupt QFN
+def M41T62Q():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "XI", -400, -200, -300, -200
+            pin: 2, input, "XO", -400, -100, -300, -100
+            pin: 4, output, "SQW", 400, 100, 300, 100
+            pin: 5, power, "VSS", 0, 400, 0, 300
+            pin: 9, io, "SDA", -400, 200, -300, 200
+            pin: 10, input, "SCL", -400, 100, -300, 100
+            pin: 11, output, "~{IRQ}/OUT", 400, 0, 300, 0
+            pin: 14, power, "VCC", 0, -400, 0, -300
+            pin: 17, "EP", 100, 400, 100, 300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm"
+            description: "Low-power I2C RTC with alarm interrupt QFN"
+            datasheet: "http://www.st.com/resource/en/datasheet/m41t62.pdf"
+            value: "M41T62Q"
+            refdesPrefix: "U"
+
+# Real-Time Clock, I2C, Battery Backup, TDFN-8
+def MCP7940NNegativexMNY():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "X1", 400, -100, 300, -100
+            pin: 2, output, "X2", 400, 100, 300, 100
+            pin: 3, power, "VBAT", 100, -400, 100, -300
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            pin: 5, io, "SDA", -400, -100, -300, -100
+            pin: 6, input, "SCL", -400, -200, -300, -200
+            pin: 7, output, "MFP", -400, 100, -300, 100
+            pin: 8, power, "VCC", 0, -400, 0, -300
+            pin: 9, power, "EP", 100, 400, 100, 300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.36x1.46mm"
+            description: "Real-Time Clock, I2C, Battery Backup, TDFN-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20005010F.pdf"
+            value: "MCP7940N-xMNY"
+            refdesPrefix: "U"
+
+# Real-Time Clock, I2C, Battery Backup, MSOP-8
+def MCP7940NNegativexMS():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "X1", 400, -100, 300, -100
+            pin: 2, output, "X2", 400, 100, 300, 100
+            pin: 3, power, "VBAT", 100, -400, 100, -300
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            pin: 5, io, "SDA", -400, -100, -300, -100
+            pin: 6, input, "SCL", -400, -200, -300, -200
+            pin: 7, output, "MFP", -400, 100, -300, 100
+            pin: 8, power, "VCC", 0, -400, 0, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Real-Time Clock, I2C, Battery Backup, MSOP-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20005010F.pdf"
+            value: "MCP7940N-xMS"
+            refdesPrefix: "U"
+
+# Real-Time Clock, SPI, 64Bytes SRAM, 1Kbit EEPROM, MSOP-10
+def MCP79510NegativexMS():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "X1", 400, -200, 300, -200
+            pin: 2, output, "X2", 400, 0, 300, 0
+            pin: 3, power, "VBAT", 100, -400, 100, -300
+            pin: 4, input, "~{CS}", -400, -200, -300, -200
+            pin: 5, power, "VSS", 0, 400, 0, 300
+            pin: 6, input, "SI", -400, 0, -300, 0
+            pin: 7, output, "SO", -400, 100, -300, 100
+            pin: 8, input, "SCK", -400, -100, -300, -100
+            pin: 9, output, "MFP", 400, 200, 300, 200
+            pin: 10, power, "VCC", 0, -400, 0, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
+            description: "Real-Time Clock, SPI, 64Bytes SRAM, 1Kbit EEPROM, MSOP-10"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+            value: "MCP79510-xMS"
+            refdesPrefix: "U"
+
+# I2C Real-Time Clock Calendar w/ Alarm, DFN-10
+def PCF85063ATL():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "OSCI", -500, 100, -400, 100
+            pin: 2, output, "OSCO", -500, 200, -400, 200
+            pin: 3, input, "CLKOE", -500, 0, -400, 0
+            pin: 4, output, "~{INT}", 500, -100, 400, -100
+            pin: 5, power, "VSS", 0, 400, 0, 300
+            pin: 6, io, "SDA", -500, -100, -400, -100
+            pin: 7, input, "SCL", -500, -200, -400, -200
+            pin: 9, output, "CLKOUT", 500, 0, 400, 0
+            pin: 10, power, "VDD", 0, -400, 0, -300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-10-1EP_2.6x2.6mm_P0.5mm_EP1.3x2.2mm"
+            description: "I2C Real-Time Clock Calendar w/ Alarm, DFN-10"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCF85063A.pdf"
+            value: "PCF85063ATL"
+            refdesPrefix: "U"
+
+# Realtime Clock/Calendar I2C Interface, SOIC-8
+def PCF8523T():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "OSCI", -500, 100, -400, 100
+            pin: 2, output, "OSCO", -500, 200, -400, 200
+            pin: 3, power, "VBAT", 100, -400, 100, -300
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            pin: 5, io, "SDA", -500, -100, -400, -100
+            pin: 6, input, "SCL", -500, -200, -400, -200
+            pin: 7, output, "~{INT1}/CLKOUT", 500, 0, 400, 0
+            pin: 8, power, "VDD", -100, -400, -100, -300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Realtime Clock/Calendar I2C Interface, SOIC-8"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCF8523.pdf"
+            value: "PCF8523T"
+            refdesPrefix: "U"
+
+# Realtime Clock/Calendar I2C Interface, HVSON-8
+def PCF8523TK():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "OSCI", -500, 100, -400, 100
+            pin: 2, output, "OSCO", -500, 200, -400, 200
+            pin: 3, power, "VBAT", 100, -400, 100, -300
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            pin: 5, io, "SDA", -500, -100, -400, -100
+            pin: 6, input, "SCL", -500, -200, -400, -200
+            pin: 7, output, "~{INT1}/CLKOUT", 500, 0, 400, 0
+            pin: 8, power, "VDD", -100, -400, -100, -300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:HVSON-8-1EP_4x4mm_P0.8mm_EP2.2x3.1mm"
+            description: "Realtime Clock/Calendar I2C Interface, HVSON-8"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCF8523.pdf"
+            value: "PCF8523TK"
+            refdesPrefix: "U"
+
+# Realtime Clock/Calendar I2C Interface, TSSOP-14
+def PCF8523TS():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "OSCI", -500, 100, -400, 100
+            pin: 2, output, "OSCO", -500, 200, -400, 200
+            pin: 4, power, "VBAT", 100, -400, 100, -300
+            pin: 5, power, "VSS", 0, 400, 0, 300
+            pin: 7, output, "~{INT2}", 500, -100, 400, -100
+            pin: 8, output, "CLKOUT", 500, 100, 400, 100
+            pin: 10, io, "SDA", -500, -100, -400, -100
+            pin: 11, input, "SCL", -500, -200, -400, -200
+            pin: 13, output, "~{INT1}/CLKOUT", 500, 0, 400, 0
+            pin: 14, power, "VDD", -100, -400, -100, -300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+            description: "Realtime Clock/Calendar I2C Interface, TSSOP-14"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCF8523.pdf"
+            value: "PCF8523TS"
+            refdesPrefix: "U"
+
+# Tiny Real-Time Clock/calendar with alarm function, battery switch-over, time stamp input, I2C bus, SO-8
+def PCF85263AT():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "OSCI", -500, 100, -400, 100
+            pin: 2, output, "OSCO", -500, 200, -400, 200
+            pin: 3, power, "VBAT", 0, -400, 0, -300
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            pin: 5, io, "SDA", -500, -100, -400, -100
+            pin: 6, input, "SCL", -500, -200, -400, -200
+            pin: 7, output, "~{INTA}", 500, -100, 400, -100
+            pin: 8, power, "VDD", -100, -400, -100, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Tiny Real-Time Clock/calendar with alarm function, battery switch-over, time stamp input, I2C bus, SO-8"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCF85263A.pdf"
+            value: "PCF85263AT"
+            refdesPrefix: "U"
+
+# Tiny Real-Time Clock/calendar with alarm function, battery switch-over, time stamp input, I2C bus, DFN-10
+def PCF85263ATL():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "OSCI", -500, 100, -400, 100
+            pin: 2, output, "OSCO", -500, 200, -400, 200
+            pin: 3, power, "VBAT", 0, -400, 0, -300
+            pin: 4, io, "TS", 500, 100, 400, 100
+            pin: 5, power, "VSS", 0, 400, 0, 300
+            pin: 6, io, "SDA", -500, -100, -400, -100
+            pin: 7, input, "SCL", -500, -200, -400, -200
+            pin: 8, output, "CLK", 500, 0, 400, 0
+            pin: 9, output, "~{INTA}", 500, -100, 400, -100
+            pin: 10, power, "VDD", -100, -400, -100, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-10-1EP_2.6x2.6mm_P0.5mm_EP1.3x2.2mm"
+            description: "Tiny Real-Time Clock/calendar with alarm function, battery switch-over, time stamp input, I2C bus, DFN-10"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCF85263A.pdf"
+            value: "PCF85263ATL"
+            refdesPrefix: "U"
+
+# Tiny Real-Time Clock/calendar with alarm function, battery switch-over, time stamp input, I2C bus, TSSOP-8
+def PCF85263ATT():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "OSCI", -500, 100, -400, 100
+            pin: 2, output, "OSCO", -500, 200, -400, 200
+            pin: 3, power, "VBAT", 0, -400, 0, -300
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            pin: 5, io, "SDA", -500, -100, -400, -100
+            pin: 6, input, "SCL", -500, -200, -400, -200
+            pin: 7, output, "~{INTA}", 500, -100, 400, -100
+            pin: 8, power, "VDD", -100, -400, -100, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-8_3x3mm_P0.65mm"
+            description: "Tiny Real-Time Clock/calendar with alarm function, battery switch-over, time stamp input, I2C bus, TSSOP-8"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCF85263A.pdf"
+            value: "PCF85263ATT"
+            refdesPrefix: "U"
+
+# Tiny Real-Time Clock/calendar with alarm function, battery switch-over, time stamp input, I2C bus, TSSOP-10
+def PCF85263ATT1():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "OSCI", -500, 100, -400, 100
+            pin: 2, output, "OSCO", -500, 200, -400, 200
+            pin: 3, power, "VBAT", 0, -400, 0, -300
+            pin: 4, io, "TS", 500, 100, 400, 100
+            pin: 5, power, "VSS", 0, 400, 0, 300
+            pin: 6, io, "SDA", -500, -100, -400, -100
+            pin: 7, input, "SCL", -500, -200, -400, -200
+            pin: 8, output, "CLK", 500, 0, 400, 0
+            pin: 9, output, "~{INTA}", 500, -100, 400, -100
+            pin: 10, power, "VDD", -100, -400, -100, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+            description: "Tiny Real-Time Clock/calendar with alarm function, battery switch-over, time stamp input, I2C bus, TSSOP-10"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCF85263A.pdf"
+            value: "PCF85263ATT1"
+            refdesPrefix: "U"
+
+# Realtime Clock/Calendar I2C Interface, SOIC-8
+def PCF8563T():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "OSCI", -400, -200, -300, -200
+            pin: 2, output, "OSCO", -400, 200, -300, 200
+            pin: 3, output, "~{INT}", 400, 200, 300, 200
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            pin: 5, io, "SDA", 400, -100, 300, -100
+            pin: 6, input, "SCL", 400, -200, 300, -200
+            pin: 7, output, "CLKO", 400, 100, 300, 100
+            pin: 8, power, "VDD", 0, -400, 0, -300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Realtime Clock/Calendar I2C Interface, SOIC-8"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCF8563.pdf"
+            value: "PCF8563T"
+            refdesPrefix: "U"
+
+# Realtime Clock/Calendar I2C Interface, TSSOP-8
+def PCF8563TS():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "OSCI", -400, -200, -300, -200
+            pin: 2, output, "OSCO", -400, 200, -300, 200
+            pin: 3, output, "~{INT}", 400, 200, 300, 200
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            pin: 5, io, "SDA", 400, -100, 300, -100
+            pin: 6, input, "SCL", 400, -200, 300, -200
+            pin: 7, output, "CLKO", 400, 100, 300, 100
+            pin: 8, power, "VDD", 0, -400, 0, -300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "Realtime Clock/Calendar I2C Interface, TSSOP-8"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/PCF8563.pdf"
+            value: "PCF8563TS"
+            refdesPrefix: "U"
+
+# Realtime Clock/Calendar I2C Interface, Extreme Low Power, MicroCrystal C3
+def RVNegative1805NegativeC3():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, power, "VDD", -100, -400, -100, -300
+            pin: 2, "Cap_RC", -500, 200, -400, 200
+            pin: 3, output, "CLK/~{INT}", 500, 100, 400, 100
+            pin: 4, input, "SCL", -500, -200, -400, -200
+            pin: 5, io, "SDA", -500, -100, -400, -100
+            pin: 6, power, "VSS", 0, 400, 0, 300
+            pin: 7, power, "VBACKUP", 0, -400, 0, -300
+            pin: 8, output, "PSW", 500, 0, 400, 0
+            pin: 9, input, "WDI", -500, 100, -400, 100
+            pin: 10, output, "~{RST}", 500, -100, 400, -100
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:RTC_SMD_MicroCrystal_C3_2.5x3.7mm"
+            description: "Realtime Clock/Calendar I2C Interface, Extreme Low Power, MicroCrystal C3"
+            datasheet: "https://www.microcrystal.com/fileadmin/Media/Products/RTC/Datasheet/RV-1805-C3.pdf"
+            value: "RV-1805-C3"
+            refdesPrefix: "U"
+
+# Realtime Clock/Calendar I2C Interface, Extreme Low Power, 1.1 V to 5.5 V, MicroCrystal C7
+def RVNegative3028NegativeC7():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, output, "CLKOUT", 500, 100, 400, 100
+            pin: 2, output, "~{INT}", 500, -100, 400, -100
+            pin: 3, input, "SCL", -500, -200, -400, -200
+            pin: 4, io, "SDA", -500, -100, -400, -100
+            pin: 5, power, "VSS", 0, 400, 0, 300
+            pin: 6, power, "VBACKUP", 0, -400, 0, -300
+            pin: 7, power, "VDD", -100, -400, -100, -300
+            pin: 8, input, "EVI", -500, 100, -400, 100
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:MicroCrystal_C7_SON-8_1.5x3.2mm_P0.9mm"
+            description: "Realtime Clock/Calendar I2C Interface, Extreme Low Power, 1.1 V to 5.5 V, MicroCrystal C7"
+            datasheet: "https://www.microcrystal.com/fileadmin/Media/Products/RTC/Datasheet/RV-3028-C7.pdf"
+            value: "RV-3028-C7"
+            refdesPrefix: "U"
+
+# Realtime Clock/Calendar I2C Interface, Low Power, 1.2 V to 5.5 V, MicroCrystal C3
+def RVNegative8523NegativeC3():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, power, "VDD", -100, -400, -100, -300
+            pin: 2, output, "~{INT_1}", 500, -100, 400, -100
+            pin: 3, input, "SCL", -500, -200, -400, -200
+            pin: 4, io, "SDA", -500, -100, -400, -100
+            pin: 5, output, "CLKOUT", 500, 100, 400, 100
+            pin: 6, output, "~{INT_2}", 500, 0, 400, 0
+            pin: 7, power, "VSS", 0, 400, 0, 300
+            pin: 8, power, "VBACKUP", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:RTC_SMD_MicroCrystal_C3_2.5x3.7mm"
+            description: "Realtime Clock/Calendar I2C Interface, Low Power, 1.2 V to 5.5 V, MicroCrystal C3"
+            datasheet: "https://www.microcrystal.com/fileadmin/Media/Products/RTC/Datasheet/RV-8523-C3.pdf"
+            value: "RV-8523-C3"
+            refdesPrefix: "U"
+
+# Realtime Clock/Calendar I2C Interface built-in crystal , SON-10
+def RX8901CE():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, power, "V_{DD}", -100, -500, -100, -400
+            pin: 2, power, "V_{OUT}", 100, -500, 100, -400
+            pin: 3, power, "V_{BAT}", 0, -500, 0, -400
+            pin: 4, io, "FOUT/EVIN3", 500, 0, 400, 0
+            pin: 5, input, "SCL", -500, 200, -400, 200
+            pin: 6, "EVIN1", 500, -200, 400, -200
+            pin: 7, io, "SDA", -500, 300, -400, 300
+            pin: 8, output, "~{INT}", -500, -200, -400, -200
+            pin: 9, power, "GND", 0, 500, 0, 400
+            pin: 10, io, "EVIN2/FOE", 500, -100, 400, -100
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:EPSON_CE-USON-10_USON-10_3.2x2.5mm_P0.7mm"
+            description: "Realtime Clock/Calendar I2C Interface built-in crystal , SON-10"
+            datasheet: "https://support.epson.biz/td/api/doc_check.php?dl=app_RX8901CE&lang=en"
+            value: "RX8901CE"
+            refdesPrefix: "U"
+
+# Serial, I2C Real-time clock, 3V to 3.6V VCC, -40°C to +85°C, SOIC-8
+def BQ32002():
+    comp = BQ32000()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/bq32002.pdf"
+    return comp
+
+# Trickle-Charge Timekeeping Chip, 2.0V to 5.5V VCC, -40°C to +85°C, DIP-8
+def DS1302NPositive():
+    comp = DS1302Positive()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/DS1302.pdf"
+    return comp
+
+# Trickle-Charge Timekeeping Chip, 2.0V to 5.5V VCC, -40°C to +85°C, SOIC-8 (208 mil)
+def DS1302SNPositive():
+    comp = DS1302SPositive()
+    comp.footprint = "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/DS1302.pdf"
+    return comp
+
+# Trickle-Charge Timekeeping Chip, 2.0V to 5.5V VCC, -40°C to +85°C, SOIC-8 (150 mil)
+def DS1302ZNPositive():
+    comp = DS1302ZPositive()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/DS1302.pdf"
+    return comp
+
+# 64 x 8, Serial, I2C Real-time clock, 4.5V to 5.5V VCC, -40°C to +85°C, DIP-8
+def DS1307NPositive():
+    comp = DS1307Positive()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/DS1307.pdf"
+    return comp
+
+# 64 x 8, Serial, I2C Real-time clock, 4.5V to 5.5V VCC, -40°C to +85°C, SOIC-8
+def DS1307ZNPositive():
+    comp = DS1307ZPositive()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/DS1307.pdf"
+    return comp
+
+# Real-Time Clock, I2C, Battery Backup, DIP-8
+def MCP7940NNegativexP():
+    comp = MCP7940NNegativexMS()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005010F.pdf"
+    return comp
+
+# Real-Time Clock, I2C, Battery Backup, SOIC-8
+def MCP7940NNegativexSN():
+    comp = MCP7940NNegativexMS()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005010F.pdf"
+    return comp
+
+# Real-Time Clock, I2C, Battery Backup, TSSOP-8
+def MCP7940NNegativexST():
+    comp = MCP7940NNegativexMS()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005010F.pdf"
+    return comp
+
+# Real-Time Clock, SPI, 64Bytes SRAM, 1Kbit EEPROM, Unique ID EUI-48, MSOP-10
+def MCP79511NegativexMS():
+    comp = MCP79510NegativexMS()
+    comp.footprint = "Package_SO:MSOP-10_3x3mm_P0.5mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+    return comp
+
+# Real-Time Clock, SPI, 64Bytes SRAM, 1Kbit EEPROM, Unique ID EUI-64, MSOP-10
+def MCP79512NegativexMS():
+    comp = MCP79510NegativexMS()
+    comp.footprint = "Package_SO:MSOP-10_3x3mm_P0.5mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+    return comp
+
+# Real-Time Clock, SPI, 64Bytes SRAM, 2Kbit EEPROM, MSOP-10
+def MCP79520NegativexMS():
+    comp = MCP79510NegativexMS()
+    comp.footprint = "Package_SO:MSOP-10_3x3mm_P0.5mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+    return comp
+
+# Real-Time Clock, SPI, 64Bytes SRAM, 2Kbit EEPROM, Unique ID EUI-48, MSOP-10
+def MCP79521NegativexMS():
+    comp = MCP79510NegativexMS()
+    comp.footprint = "Package_SO:MSOP-10_3x3mm_P0.5mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+    return comp
+
+# Real-Time Clock, SPI, 64Bytes SRAM, 2Kbit EEPROM, Unique ID EUI-64, MSOP-10
+def MCP79522NegativexMS():
+    comp = MCP79510NegativexMS()
+    comp.footprint = "Package_SO:MSOP-10_3x3mm_P0.5mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/MCP7951X-MCP7952X-Battery-Backed-SPI-RTCC-DS20002300.pdf"
+    return comp
+
+# Tiny Real-Time Clock/calendar with 64 byte RAM, alarm function, battery switch-over, time stamp input, I2C bus, TSSOP-8
+def PCF85363ATT():
+    comp = PCF85263ATT()
+    comp.footprint = "Package_SO:TSSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/PCF85363A.pdf"
+    return comp
+
+# Tiny Real-Time Clock/calendar with 64 byte RAM, alarm function, battery switch-over, time stamp input, I2C bus, TSSOP-10
+def PCF85363ATT1():
+    comp = PCF85263ATT1()
+    comp.footprint = "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/PCF85363A.pdf"
+    return comp

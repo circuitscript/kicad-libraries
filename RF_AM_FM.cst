@@ -1,0 +1,348 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# FM receiver front-end IC for radio-cassette recorder, music center applications, SIP-9
+def LA1185():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -400, 1000, 800
+            pin: 1, input, "RF_IN", -600, -300, -500, -300
+            pin: 2, "RF_BYPASS", -600, -200, -500, -200
+            pin: 3, output, "RF_OUT", 600, -300, 500, -300
+            pin: 4, input, "MIX_IN", -600, 0, -500, 0
+            pin: 5, power, "GND", 0, 500, 0, 400
+            pin: 6, output, "MIX_OUT", 600, -200, 500, -200
+            pin: 7, "OSC_MON", -600, 200, -500, 200
+            pin: 8, output, "OSC", -600, 300, -500, 300
+            pin: 9, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -500, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SIP:SIP-9_22.3x3mm_P2.54mm"
+            description: "FM receiver front-end IC for radio-cassette recorder, music center applications, SIP-9"
+            datasheet: "https://www.alldatasheet.com/datasheet-pdf/pdf/39974/SANYO/LA1185.html"
+            value: "LA1185"
+            refdesPrefix: "U"
+
+# Microchip KEELOQ classic / ultimate encoder - keyfob IC sending button state, serial and authentiation as PWM/manchester encoded AM/FM signal in ISM bands
+def MCS3142():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -750, 700, 1400
+            pin: 1, power, "VDD", 0, -900, 0, -750
+            pin: 2, input, "SOSCI", -500, 300, -350, 300
+            pin: 3, output, "SOSCO", -500, 200, -350, 200
+            pin: 4, input, "SW3", -500, -300, -350, -300
+            pin: 5, input, "PGC", -500, 0, -350, 0
+            pin: 6, io, "PGD", -500, -100, -350, -100
+            pin: 7, power, "VSS", 0, 800, 0, 650
+            pin: 9, input, "CTRL_IN", 500, -100, 350, -100
+            pin: 10, output, "RF_OUT", 500, -400, 350, -400
+            pin: 12, input, "DATA_IN", 500, 200, 350, 200
+            pin: 13, input, "XTAL", -500, 500, -350, 500
+            pin: 14, output, "CTRL_OUT", 500, -200, 350, -200
+            pin: 15, output, "DATA_OUT", 500, 100, 350, 100
+            pin: 16, output, "~{LED}", 500, -600, 350, -600
+            pin: 17, input, "SW2", -500, -400, -350, -400
+            pin: 18, input, "SW1", -500, -500, -350, -500
+            pin: 19, input, "SW0", -500, -600, -350, -600
+            label: params.refdes, -200, -900, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+            description: "Microchip KEELOQ classic / ultimate encoder - keyfob IC sending button state, serial and authentiation as PWM/manchester encoded AM/FM signal in ISM bands"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/40001747A.pdf"
+            value: "MCS3142"
+            refdesPrefix: "U"
+
+# High performance monolithic low-power FM IF system, SO-20
+def SA605D():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -500, -100, "L", -100, -100, "L", -100, 0
+            line: -480, -800, -380, -760
+            line: -470, -600, -380, -640
+            path: "M", -450, 400, "L", 0, 400, "L", 0, 600
+            line: -250, -550, -250, -560
+            line: -250, 100, -100, 100
+            path: "M", -200, -200, "L", 0, -200, "L", 0, 0
+            line: -190, 1000, -290, 1000
+            line: -190, 1400, -420, 1400
+            line: -100, -700, -110, -700
+            path: "M", -100, 600, "L", -100, 500, "L", -200, 500
+            line: -100, 700, -200, 700
+            line: -50, 800, -50, 860
+            line: -50, 1140, -50, 1260
+            path: "M", 0, -450, "L", -250, -450, "L", -250, -550
+            path: "M", 0, 100, "L", 150, 100, "L", 150, 450, "L", 200, 450
+            path: "M", 0, 700, "L", 150, 700, "L", 150, 550, "L", 200, 550
+            path: "M", 50, 0, "L", -150, 0, "L", -50, 200, "L", 50, 0, "L", 50, 0
+            path: "M", 50, 600, "L", -150, 600, "L", -50, 800, "L", 50, 600, "L", 50, 600
+            lineWidth: 10
+            line: 50, 1100, 110, 1100
+            line: 90, 1000, 400, 1000
+            line: 90, 1400, 210, 1400
+            line: 300, -400, 500, -400
+            line: 400, 500, 500, 500
+            line: 450, -700, -100, -700
+            line: 500, -500, 300, -500
+            circle: -50, 1000, 141
+            circle: -50, 1400, 141
+            label: "MIX", -250, -705, anchor="middle", vanchor="middle"
+            label: "MUTE", -55, 1350, anchor="middle", vanchor="middle"
+            label: "Switch", -55, 1430, anchor="middle", vanchor="middle"
+            label: "IF", -50, 25, anchor="middle", vanchor="middle"
+            label: "amp", -50, 60, anchor="middle", vanchor="middle"
+            label: "Lim", -50, 650, anchor="middle", vanchor="middle"
+            label: "QUAD", -50, 950, anchor="middle", vanchor="middle"
+            label: "Detect", -50, 1015, anchor="middle", vanchor="middle"
+            label: "OSC", 125, -475, anchor="middle", vanchor="middle"
+            label: "RSSI", 300, 500, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -900, -900, 1800, 2600
+            rect: 0, -600, 300, 300
+            rect: 200, 400, 200, 200
+            path: "M", -50, 200, "L", -50, 300, "L", 400, 300
+            lineWidth: 10
+            circle: -250, -700, 141
+            pin: 1, input, "RF_IN", -1000, -800, -900, -800
+            pin: 2, input, "RF_BYPASS", -1000, -600, -900, -600
+            pin: 3, output, "OSC_OUT", 1000, -500, 900, -500
+            pin: 4, input, "OSC_IN", 1000, -400, 900, -400
+            pin: 5, input, "MUTE_INPUT", -1000, 1400, -900, 1400
+            pin: 6, power, "VCC", 0, -1000, 0, -900
+            pin: 7, output, "RSSI_OUT", 1000, 500, 900, 500
+            pin: 8, output, "MUTED_AUD_OUTP", 1000, 1400, 900, 1400
+            pin: 9, output, "UNMUTED_AUD_OUTP", 1000, 1100, 900, 1100
+            pin: 10, input, "QUADRATURE_IN", -1000, 1000, -900, 1000
+            pin: 11, output, "LIMITER_OUT", 1000, 1000, 900, 1000
+            pin: 12, input, "LIMITER_DECOUPL", -1000, 700, -900, 700
+            pin: 13, input, "LIMITER_DECOUPL", -1000, 500, -900, 500
+            pin: 14, input, "LIMITER_IN", -1000, 400, -900, 400
+            pin: 15, power, "GND", 0, 1800, 0, 1700
+            pin: 16, output, "IF_AMP_OUT", 1000, 300, 900, 300
+            pin: 17, input, "IF_AMP_DECOUPL", -1000, 100, -900, 100
+            pin: 18, input, "IF_AMP_IN", -1000, -100, -900, -100
+            pin: 19, input, "IF_AMP_DECOUPL", -1000, -200, -900, -200
+            pin: 20, output, "MIXER_OUT", 1000, -700, 900, -700
+            label: params.refdes, -890, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SO-20_12.8x7.5mm_P1.27mm"
+            description: "High performance monolithic low-power FM IF system, SO-20"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/SA605.pdf"
+            value: "SA605D"
+            refdesPrefix: "U"
+
+# Low-voltage, high performance, monolithic FM IF system with high-speed RSSI, SSOP-20
+def SA636DK():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            rect: -500, -450, 300, 300
+            rect: -200, 0, 300, 200
+            line: -600, -200, -500, -200
+            line: -550, -400, -500, -400
+            line: -550, 300, -500, 300
+            line: -550, 900, -500, 900
+            line: -450, 900, -500, 900
+            path: "M", -300, 350, "L", -150, 350, "L", -150, 200
+            line: -250, 950, -100, 950
+            path: "M", -50, 0, "L", -50, -300, "L", 50, -300
+            path: "M", 0, -400, "L", 200, -400, "L", 100, -200, "L", 0, -400
+            path: "M", 100, -200, "L", 100, -100, "L", 450, -100
+            path: "M", 100, 500, "L", 300, 500, "L", 200, 700, "L", 100, 500
+            path: "M", 200, 700, "L", 200, 1000, "L", 400, 1000
+            path: "M", 900, 800, "L", 750, 800, "L", 750, 300, "L", 150, 300, "L", 150, 500
+            label: "E", -450, -400, anchor="middle", vanchor="middle"
+            label: "B", -450, -200, anchor="middle", vanchor="middle"
+            label: "OSC", -300, -300, anchor="middle", vanchor="middle"
+            label: "+", -275, 950, anchor="middle", vanchor="middle"
+            label: "RSSI", -50, 100, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -900, -1200, 1800, 2400
+            path: "M", -650, -1000, "L", -300, -1000, "L", -300, -950, "L", -200, -950
+            path: "M", -300, -800, "L", -300, -850, "L", -200, -850
+            path: "M", -300, 100, "L", -250, 100, "L", -250, 250, "L", -300, 250
+            path: "M", -300, 1100, "L", -150, 1100, "L", -150, 850, "L", -100, 850
+            path: "M", -250, 850, "L", -200, 850, "L", -200, 750, "L", -450, 750, "L", -500, 750, "L", -500, 900
+            line: -150, -950, -50, -850
+            line: -150, -850, -50, -950
+            path: "M", -100, -800, "L", -100, -300, "L", -200, -300
+            line: -50, 850, 50, 950
+            line: -50, 950, 50, 850
+            path: "M", 50, 200, "L", 50, 600, "L", 150, 600
+            line: 100, 900, 200, 900
+            path: "M", 250, -700, "L", 50, -700, "L", 50, -400
+            line: 250, -300, 150, -300
+            line: 250, 600, 350, 600
+            line: 450, -900, 0, -900
+            path: "M", 450, 400, "L", 250, 400, "L", 250, 500
+            path: "M", 500, -500, "L", 150, -500, "L", 150, -400
+            line: 900, 600, 800, 600
+            circle: -100, -900, 112
+            circle: 0, 900, 112
+            path: "M", -300, 200, "L", -300, 400, "L", -500, 300, "L", -300, 200
+            path: "M", -250, 800, "L", -250, 1000, "L", -450, 900, "L", -250, 800
+            pin: 1, input, "RF_IN", -1000, -1000, -900, -1000
+            pin: 2, "RF_IN_DECOUPL", -1000, -800, -900, -800
+            pin: 3, output, "OSC_OUT", -1000, -400, -900, -400
+            pin: 4, input, "OSC_IN", -1000, -200, -900, -200
+            pin: 5, power, "VCC", 0, -1300, 0, -1200
+            pin: 6, input, "RSSI_FEEDBACK", -1000, 100, -900, 100
+            pin: 7, output, "RSSI_OUT", -1000, 300, -900, 300
+            pin: 8, input, "POWER_DOWN_CTRL", -1000, 600, -900, 600
+            pin: 9, output, "DATA_OUT", -1000, 900, -900, 900
+            pin: 10, input, "QUADRATURE_IN", -1000, 1100, -900, 1100
+            pin: 11, output, "LIMITER_OUT", 1000, 1000, 900, 1000
+            pin: 12, "LIMITER_DECOUPL", 1000, 800, 900, 800
+            pin: 13, "LIMITER_DECOUPL", 1000, 600, 900, 600
+            pin: 14, input, "LIMITER_IN", 1000, 400, 900, 400
+            pin: 15, power, "GND", 0, 1300, 0, 1200
+            pin: 16, output, "IF_AMP_OUT", 1000, -100, 900, -100
+            pin: 17, "IF_AMP_DECOUPL", 1000, -300, 900, -300
+            pin: 18, input, "IF_AMP_IN", 1000, -500, 900, -500
+            pin: 19, "IF_AMP_DECOUPL", 1000, -700, 900, -700
+            pin: 20, output, "MIXER_OUT", 1000, -900, 900, -900
+            label: params.refdes, -850, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-20_4.4x6.5mm_P0.65mm"
+            description: "Low-voltage, high performance, monolithic FM IF system with high-speed RSSI, SSOP-20"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/SA636.pdf"
+            value: "SA636DK"
+            refdesPrefix: "U"
+
+# EZRadioPRO Low Current Receiver
+def Si4362():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -450, -650, 900, 1300
+            pin: 1, input, "SDN", -600, -500, -450, -500
+            pin: 2, input, "RXp", -600, -400, -450, -400
+            pin: 3, input, "RXn", -600, -300, -450, -300
+            pin: 6, power, "VDD", -100, -800, -100, -650
+            pin: 8, power, "VDD", 0, -800, 0, -650
+            pin: 9, io, "GPIO0", 600, -500, 450, -500
+            pin: 10, io, "GPIO1", 600, -400, 450, -400
+            pin: 11, output, "~{IRQ}", 600, 500, 450, 500
+            pin: 12, input, "SCLK", 600, 400, 450, 400
+            pin: 13, output, "SDO", 600, 300, 450, 300
+            pin: 14, input, "SDI", 600, 200, 450, 200
+            pin: 15, input, "~{SEL}", 600, 100, 450, 100
+            pin: 16, output, "XOUT", -600, 200, -450, 200
+            pin: 17, input, "XIN", -600, 100, -450, 100
+            pin: 18, power, "GND", 0, 800, 0, 650
+            pin: 19, io, "GPIO2", 600, -300, 450, -300
+            pin: 20, io, "GPIO3", 600, -200, 450, -200
+            pin: 21, power, "GND", -100, 800, -100, 650
+            label: params.refdes, -200, -775, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
+            description: "EZRadioPRO Low Current Receiver"
+            datasheet: "http://www.silabs.com/Support%20Documents/TechnicalDocs/Si4362.pdf"
+            value: "Si4362"
+            refdesPrefix: "U"
+
+# AM/FM/SW/LW Broadcast Radio Receiver with RDS/RBDS
+def Si4735NegativeD60NegativeGU():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -450, -650, 900, 1300
+            pin: 1, output, "DOUT", 600, -300, 450, -300
+            pin: 2, input, "DFS", 600, 0, 450, 0
+            pin: 3, io, "GPO3/[DCLK]", -600, 200, -450, 200
+            pin: 4, output, "GPO2/[~{INT}]", -600, 300, -450, 300
+            pin: 5, output, "GPO1", -600, 400, -450, 400
+            pin: 8, input, "FMI", 600, 300, 450, 300
+            pin: 9, power, "RFGND", 600, 400, 450, 400
+            pin: 12, input, "AMI", 600, 200, 450, 200
+            pin: 13, power, "GND", -100, 800, -100, 650
+            pin: 14, power, "GND", 100, 800, 100, 650
+            pin: 15, input, "~{RST}", -600, -500, -450, -500
+            pin: 16, input, "~{SEN}", -600, -300, -450, -300
+            pin: 17, input, "SCLK", -600, -100, -450, -100
+            pin: 18, io, "SDIO", -600, -200, -450, -200
+            pin: 19, input, "RCLK", -600, 0, -450, 0
+            pin: 20, power, "VD", -100, -800, -100, -650
+            pin: 21, power, "VA", 100, -800, 100, -650
+            pin: 22, "DBYP", 600, -500, 450, -500
+            pin: 23, output, "ROUT/[DOUT]", 600, -200, 450, -200
+            pin: 24, io, "LOUT/[DFS]", 600, -100, 450, -100
+            label: params.refdes, -200, -775, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm"
+            description: "AM/FM/SW/LW Broadcast Radio Receiver with RDS/RBDS"
+            datasheet: "http://www.silabs.com/Support%20Documents/TechnicalDocs/Si4730-31-34-35-D60.pdf"
+            value: "Si4735-D60-GU"
+            refdesPrefix: "U"
+
+# FM ZETA TRANSCEIVER MODULE, OPTIMISED FOR 433MHZ
+def ZETANegative433NegativeSO():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 700
+            pin: 1, io, "ANT", -400, -200, -300, -200
+            pin: 2, power, "GND", 0, 500, 0, 400
+            pin: 3, input, "SDN", -400, 0, -300, 0
+            pin: 4, power, "VCC", 0, -400, 0, -300
+            pin: 5, output, "~{IRQ}", -400, 200, -300, 200
+            pin: 7, io, "GPIO1", 400, 300, 300, 300
+            pin: 8, io, "GPIO2", 400, 200, 300, 200
+            pin: 9, input, "SCLK", 400, 100, 300, 100
+            pin: 10, input, "SDI", 400, 0, 300, 0
+            pin: 11, output, "SDO", 400, -100, 300, -100
+            pin: 12, input, "SEL", 400, -200, 300, -200
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "FM ZETA TRANSCEIVER MODULE, OPTIMISED FOR 433MHZ"
+            datasheet: "https://www.rfsolutions.co.uk/downloads/1456219226DS-ZETA.pdf"
+            value: "ZETA-433-SO"
+            refdesPrefix: "U"
+
+# High performance monolithic low-power FM IF system, SSOP-20
+def SA605DK():
+    comp = SA605D()
+    comp.footprint = "Package_SO:SSOP-20_4.4x6.5mm_P0.65mm"
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/SA605.pdf"
+    return comp
+
+# AM/FM Broadcast Radio Receiver
+def Si4730NegativeD60NegativeGU():
+    comp = Si4735NegativeD60NegativeGU()
+    comp.footprint = "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm"
+    comp.datasheet = "http://www.silabs.com/Support%20Documents/TechnicalDocs/Si4730-31-34-35-D60.pdf"
+    return comp
+
+# AM/FM Broadcast Radio Receiver with RDS/RBDS
+def Si4731NegativeD60NegativeGU():
+    comp = Si4735NegativeD60NegativeGU()
+    comp.footprint = "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm"
+    comp.datasheet = "http://www.silabs.com/Support%20Documents/TechnicalDocs/Si4730-31-34-35-D60.pdf"
+    return comp
+
+# AM/FM/SW/LW Broadcast Radio Receiver
+def Si4734NegativeD60NegativeGU():
+    comp = Si4735NegativeD60NegativeGU()
+    comp.footprint = "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm"
+    comp.datasheet = "http://www.silabs.com/Support%20Documents/TechnicalDocs/Si4730-31-34-35-D60.pdf"
+    return comp
+
+# FM ZETA TRANSCEIVER MODULE, OPTIMISED FOR 868MHZ
+def ZETANegative868NegativeSO():
+    comp = ZETANegative433NegativeSO()
+    comp.datasheet = "https://www.rfsolutions.co.uk/downloads/1456219226DS-ZETA.pdf"
+    return comp
+
+# FM ZETA TRANSCEIVER MODULE, OPTIMISED FOR 915MHZ
+def ZETANegative915NegativeSO():
+    comp = ZETANegative433NegativeSO()
+    comp.datasheet = "https://www.rfsolutions.co.uk/downloads/1456219226DS-ZETA.pdf"
+    return comp

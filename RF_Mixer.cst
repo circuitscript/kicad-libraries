@@ -1,0 +1,196 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Doubly Balanced monolithic Mixer, 500 MHz BW, +24 dBm, IP3, LNA and LO driver, PLCC-20
+def AD831AP():
+    return create component:
+        pins: 19
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, power, "VP", -100, -600, -100, -500
+            pin: 2, output, "IFN", 500, -200, 400, -200
+            pin: 3, input, "AN", 500, -100, 400, -100
+            pin: 4, power, "GND", -200, 600, -200, 500
+            pin: 5, power, "VN", -100, 600, -100, 500
+            pin: 6, input, "RFP", -500, -400, -400, -400
+            pin: 7, input, "RFN", -500, -300, -400, -300
+            pin: 8, power, "VN", 0, 600, 0, 500
+            pin: 9, power, "VP", 0, -600, 0, -500
+            pin: 10, input, "LON", -500, 0, -400, 0
+            pin: 11, input, "LOP", -500, -100, -400, -100
+            pin: 12, power, "VP", 100, -600, 100, -500
+            pin: 14, "BIAS", -500, 200, -400, 200
+            pin: 15, power, "VN", 100, 600, 100, 500
+            pin: 16, output, "OUT", 500, 200, 400, 200
+            pin: 17, "VFB", 500, 300, 400, 300
+            pin: 18, "COM", 500, 400, 400, 400
+            pin: 19, input, "AP", 500, -400, 400, -400
+            pin: 20, output, "IFP", 500, -300, 400, -300
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LCC:PLCC-20"
+            description: "Doubly Balanced monolithic Mixer, 500 MHz BW, +24 dBm, IP3, LNA and LO driver, PLCC-20"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD831.pdf"
+            value: "AD831AP"
+            refdesPrefix: "U"
+
+# Mixer, +7 dBm LO, 0.05 to 250 MHz, CD542
+def ADENegative6():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -250, -250, 500, 500
+            line: -125, 150, 125, -150
+            line: 150, 125, -125, -150
+            circle: 0, 0, 200
+            pin: 1, power, "GND", -200, 400, -200, 250
+            pin: 2, output, "IF", 400, 0, 200, 0
+            pin: 3, input, "RF", -400, 0, -200, 0
+            pin: 6, input, "LO", 0, 400, 0, 200
+            label: params.refdes, -250, -300, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Mini-Circuits:Mini-Circuits_CD542_LandPatternPL-052"
+            description: "Mixer, +7 dBm LO, 0.05 to 250 MHz, CD542"
+            datasheet: "https://www.minicircuits.com/pdfs/ADE-6.pdf"
+            value: "ADE-6"
+            refdesPrefix: "U"
+
+# 10 MHz to 6 GHz Active Mixer, LFCSP-24
+def ADL5801():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            path: "M", -175, -150, "L", 0, -150, "L", 0, -25
+            line: -70, 50, -200, 50
+            line: -50, 0, 50, 100
+            line: -50, 100, 50, 0
+            line: 70, 50, 200, 50
+            circle: 0, 50, 70
+            pin: 1, power, "GND", 0, 600, 0, 500
+            pin: 3, input, "LOIP", -500, -200, -400, -200
+            pin: 4, input, "LOIN", -500, -100, -400, -100
+            pin: 7, power, "VPLO", -100, -600, -100, -500
+            pin: 9, input, "~{ENBL}", -500, 300, -400, 300
+            pin: 10, input, "VSET", 500, -400, 400, -400
+            pin: 11, output, "DETO", 500, -200, 400, -200
+            pin: 13, power, "VPDT", 0, -600, 0, -500
+            pin: 15, input, "RFIN", -500, 100, -400, 100
+            pin: 16, input, "RFIP", -500, 0, -400, 0
+            pin: 18, power, "VPRF", 100, -600, 100, -500
+            pin: 20, output, "IFOP", 500, 0, 400, 0
+            pin: 21, output, "IFON", 500, 100, 400, 100
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:LFCSP-VQ-24-1EP_4x4mm_P0.5mm_EP2.642x2.642mm"
+            description: "10 MHz to 6 GHz Active Mixer, LFCSP-24"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADL5801.pdf"
+            value: "ADL5801"
+            refdesPrefix: "U"
+
+# 100 MHz to 6 GHz Dual Channel Active Mixer, LFCSP-24
+def ADL5802():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1100
+            path: "M", -70, -250, "L", -100, -250, "L", -100, -450, "L", -160, -450
+            line: -70, 150, -160, 150
+            line: 0, -180, 0, 80
+            path: "M", 0, -50, "L", -80, -50, "L", -80, -160, "L", -120, -160, "L", -160, -160
+            circle: 0, -50, 10
+            rect: 70, -250, 80, 0
+            rect: 70, 150, 80, 0
+            line: -50, -300, 50, -200
+            line: -50, -200, 50, -300
+            line: -50, 100, 50, 200
+            line: -50, 200, 50, 100
+            circle: 0, -250, 70
+            circle: 0, 150, 70
+            pin: 1, power, "GND", 0, 600, 0, 500
+            pin: 3, output, "OP1+", 500, -300, 400, -300
+            pin: 4, output, "OP1-", 500, -200, 400, -200
+            pin: 6, power, "VPOS", 0, -700, 0, -600
+            pin: 7, input, "~{ENBL}", -500, 400, -400, 400
+            pin: 9, input, "LOIP", -500, -200, -400, -200
+            pin: 10, input, "LOIN", -500, -100, -400, -100
+            pin: 12, input, "VSET", 500, -500, 400, -500
+            pin: 15, output, "OP2-", 500, 100, 400, 100
+            pin: 16, output, "OP2+", 500, 200, 400, 200
+            pin: 19, input, "RF2-", -500, 100, -400, 100
+            pin: 20, input, "RF2+", -500, 200, -400, 200
+            pin: 22, input, "RF1-", -500, -500, -400, -500
+            pin: 23, input, "RF1+", -500, -400, -400, -400
+            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:LFCSP-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
+            description: "100 MHz to 6 GHz Dual Channel Active Mixer, LFCSP-24"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADL5802.pdf"
+            value: "ADL5802"
+            refdesPrefix: "U"
+
+# 1.5-4.5GHz double-balanced mixer, MS8
+def HMC213A():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 500
+            line: -40, -130, 40, -70
+            line: -40, -70, 40, -130
+            path: "M", 0, -150, "L", 0, -200, "L", -160, -200
+            path: "M", 0, -50, "L", 0, 0, "L", -160, 0
+            line: 50, -100, 150, -100
+            circle: 0, -100, 50
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 2, "LO", -400, -200, -300, -200
+            pin: 5, "IF", -400, 0, -300, 0
+            pin: 7, "RF", 400, -100, 300, -100
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "1.5-4.5GHz double-balanced mixer, MS8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/hmc213a.pdf"
+            value: "HMC213A"
+            refdesPrefix: "U"
+
+# 0.01MHz to 4GHz Low Power Active Mixer, DFN-8
+def LT5560():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "LO-", -400, 300, -300, 300
+            pin: 2, input, "EN", -400, -300, -300, -300
+            pin: 3, input, "IN+", -400, -100, -300, -100
+            pin: 4, input, "IN-", -400, 0, -300, 0
+            pin: 5, output, "OUT-", 400, 100, 300, 100
+            pin: 6, output, "OUT+", 400, 0, 300, 0
+            pin: 7, power, "VCC", 0, -500, 0, -400
+            pin: 8, input, "LO+", -400, 200, -300, 200
+            pin: 9, power, "PGND", 0, 500, 0, 400
+            label: params.refdes, -150, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.5mm_EP1.66x2.38mm"
+            description: "0.01MHz to 4GHz Low Power Active Mixer, DFN-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/5560f.pdf"
+            value: "LT5560"
+            refdesPrefix: "U"
+
+# Mixer, +7 dBm LO, 10 to 1000 MHz, CD542
+def ADEXNegative10():
+    comp = ADENegative6()
+    comp.footprint = "RF_Mini-Circuits:Mini-Circuits_CD542_LandPatternPL-052"
+    comp.datasheet = "https://www.minicircuits.com/pdfs/ADEX-10.pdf"
+    return comp
+
+# 1.5-4.5GHz double-balanced mixer, MS8
+def HMC213B():
+    comp = HMC213A()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/hmc213B.pdf"
+    return comp

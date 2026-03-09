@@ -1,0 +1,85 @@
+# KiCad Device Library - Converted to Circuitscript
+
+def XC18V01SO20():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -550, 800, 1100
+            rect: -400, -500, 0, 0
+            pin: 1, output, "D0", 700, -500, 400, -500
+            pin: 2, output, "D2", 700, -300, 400, -300
+            pin: 3, input, "CLK", -700, 250, -400, 250
+            pin: 4, input, "TDI", -700, -300, -400, -300
+            pin: 5, input, "TMS", -700, -500, -400, -500
+            pin: 6, input, "TCK", -700, -400, -400, -400
+            pin: 7, output, "D4/CF", 700, -100, 400, -100
+            pin: 8, input, "OE/RESET", -700, -50, -400, -50
+            pin: 9, output, "D6", 700, 100, 400, 100
+            pin: 10, input, "CE", -700, 50, -400, 50
+            pin: 11, power, "GND", 700, 500, 400, 500
+            pin: 12, output, "D7", 700, 200, 400, 200
+            pin: 13, output, "CEO", -700, 150, -400, 150
+            pin: 14, output, "D5", 700, 0, 400, 0
+            pin: 15, output, "D3", 700, -200, 400, -200
+            pin: 16, output, "D1", 700, -400, 400, -400
+            pin: 17, output, "TDO", -700, -200, -400, -200
+            pin: 18, power, "VCC", -700, 400, -400, 400
+            pin: 19, power, "VCCO", 700, 400, 400, 400
+            pin: 20, power, "VCC", -700, 500, -400, 500
+            label: params.refdes, -348, -600, anchor="middle", vanchor="middle"
+        params:
+            datasheet: "xilinx/xc18v00proms.pdf"
+            value: "XC18V01SO20"
+            refdesPrefix: "U"
+
+# Platform Flash In-System PROM
+def XCF08P():
+    return create component:
+        pins: 37
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -1250, 700, 2500
+            pin: 1, input, "TCK", -650, -1200, -350, -1200
+            pin: 2, input, "TMS", -650, -1100, -350, -1100
+            pin: 3, input, "TDI", -650, -1000, -350, -1000
+            pin: 4, output, "TDO", -650, -900, -350, -900
+            pin: 5, input, "BUSY", -650, -700, -350, -700
+            pin: 6, input, "OE/RST", -650, -600, -350, -600
+            pin: 7, input, "REV-SEL0", -650, -400, -350, -400
+            pin: 8, input, "REV-SEL1", -650, -300, -350, -300
+            pin: 9, input, "/EN-EXT-SEL", -650, -200, -350, -200
+            pin: 10, input, "CLK", -650, 0, -350, 0
+            pin: 11, input, "CE", -650, 100, -350, 100
+            pin: 12, io, "CF", -650, 200, -350, 200
+            pin: 13, power, "GND", -650, 400, -350, 400
+            pin: 14, power, "GND", -650, 500, -350, 500
+            pin: 15, power, "GND", -650, 600, -350, 600
+            pin: 16, power, "GND", -650, 700, -350, 700
+            pin: 17, power, "GND", -650, 800, -350, 800
+            pin: 18, power, "GND", -650, 900, -350, 900
+            pin: 19, power, "GND", -650, 1000, -350, 1000
+            pin: 20, io, "D0", 650, -1200, 350, -1200
+            pin: 21, io, "D1", 650, -1100, 350, -1100
+            pin: 22, io, "D2", 650, -1000, 350, -1000
+            pin: 23, io, "D3", 650, -900, 350, -900
+            pin: 24, io, "D4", 650, -800, 350, -800
+            pin: 25, io, "D5", 650, -700, 350, -700
+            pin: 26, io, "D6", 650, -600, 350, -600
+            pin: 27, io, "D7", 650, -500, 350, -500
+            pin: 28, output, "CLKOUT", 650, 0, 350, 0
+            pin: 29, output, "CEO", 650, 100, 350, 100
+            pin: 30, power, "VCCINT", 650, 400, 350, 400
+            pin: 31, power, "VCCINT", 650, 500, 350, 500
+            pin: 32, power, "VCCINT", 650, 600, 350, 600
+            pin: 33, power, "VCCO", 650, 750, 350, 750
+            pin: 34, power, "VCCO", 650, 850, 350, 850
+            pin: 35, power, "VCCO", 650, 950, 350, 950
+            pin: 36, power, "VCCO", 650, 1050, 350, 1050
+            pin: 37, power, "VCCJ", 650, 1200, 350, 1200
+            label: params.refdes, 0, -1300, anchor="middle", vanchor="middle"
+        params:
+            description: "Platform Flash In-System PROM"
+            datasheet: "https://www.xilinx.com/support/documentation/data_sheets/ds123.pdf"
+            value: "XCF08P"
+            refdesPrefix: "U"

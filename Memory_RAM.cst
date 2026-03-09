@@ -1,0 +1,2627 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Microchip 2 Mbit SRAM Memory, up to 143MHz, 1.7-3.6V supply, SOIC-8
+def _23AA02MNegativeISN():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "SO/SIO1", -400, 0, -300, 0
+            pin: 3, io, "SIO2", -400, 100, -300, 100
+            pin: 4, power, "V_{SS}", 0, 500, 0, 400
+            pin: 5, io, "SI/SIO0", -400, -100, -300, -100
+            pin: 6, input, "SCK", -400, -200, -300, -200
+            pin: 7, io, "~{HOLD}/SIO3", -400, 200, -300, 200
+            pin: 8, power, "V_{CC}", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Microchip 2 Mbit SRAM Memory, up to 143MHz, 1.7-3.6V supply, SOIC-8"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/23AA02M-23LCV02M-2-Mbit-SPI-SDI-SQI-143-Mhz-Serial-RAM-DS20006861.pdf"
+            value: "23AA02M-ISN"
+            refdesPrefix: "U"
+
+# 16 Mbit / 2M x 8-bits serial pseudo SRAM MEMORY, up to 144MHz, 1.62-1.98V supply, SOIC-8 (SOP-8)
+def APS1604MNegativeSQRxNegativeSN():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CE}", -400, -300, -300, -300
+            pin: 2, io, "SO/SIO1", -400, 0, -300, 0
+            pin: 3, io, "SIO2", -400, 100, -300, 100
+            pin: 4, power, "VSS", 0, 500, 0, 400
+            pin: 5, io, "SI/SIO0", -400, -100, -300, -100
+            pin: 6, input, "SCLK", -400, -200, -300, -200
+            pin: 7, io, "SIO3", -400, 200, -300, 200
+            pin: 8, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "16 Mbit / 2M x 8-bits serial pseudo SRAM MEMORY, up to 144MHz, 1.62-1.98V supply, SOIC-8 (SOP-8)"
+            datasheet: "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS1604M_SQR_v2_5_PKG-1954861.pdf"
+            value: "APS1604M-SQRx-SN"
+            refdesPrefix: "U"
+
+# 16 Mbit / 2M x 8-bits serial pseudo SRAM MEMORY, up to 144MHz, 1.62-1.98V supply, USON-8 (XSON-8)
+def APS1604MNegativeSQRxNegativeZR():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CE}", -400, -300, -300, -300
+            pin: 2, io, "SO/SIO1", -400, 0, -300, 0
+            pin: 3, io, "SIO2", -400, 100, -300, 100
+            pin: 4, power, "VSS", 0, 500, 0, 400
+            pin: 5, io, "SI/SIO0", -400, -100, -300, -100
+            pin: 6, input, "SCLK", -400, -200, -300, -200
+            pin: 7, io, "SIO3", -400, 200, -300, 200
+            pin: 8, power, "VDD", 0, -500, 0, -400
+            pin: 9, "EPAD", 100, 500, 100, 400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm"
+            description: "16 Mbit / 2M x 8-bits serial pseudo SRAM MEMORY, up to 144MHz, 1.62-1.98V supply, USON-8 (XSON-8)"
+            datasheet: "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS1604M_SQR_v2_5_PKG-1954861.pdf"
+            value: "APS1604M-SQRx-ZR"
+            refdesPrefix: "U"
+
+# 4Gb (256Mx16 bit) Double Data Rate 3 Synchronous DRAM
+def AS4C256M16D3():
+    return create component:
+        pins: 56
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1600, 1200, 3200
+            label: "DDR3", -150, -150, anchor="middle", vanchor="middle"
+            pin: 1, input, "A0", -700, -1500, -600, -1500
+            pin: 2, input, "A1", -700, -1400, -600, -1400
+            pin: 3, input, "A2", -700, -1300, -600, -1300
+            pin: 4, input, "A3", -700, -1200, -600, -1200
+            pin: 5, input, "A4", -700, -1100, -600, -1100
+            pin: 6, input, "A5", -700, -1000, -600, -1000
+            pin: 7, input, "A6", -700, -900, -600, -900
+            pin: 8, input, "A7", -700, -800, -600, -800
+            pin: 9, input, "A8", -700, -700, -600, -700
+            pin: 10, input, "A9", -700, -600, -600, -600
+            pin: 11, input, "A10/AP", -700, -500, -600, -500
+            pin: 12, input, "A11", -700, -400, -600, -400
+            pin: 13, input, "A12/~{BC}", -700, -300, -600, -300
+            pin: 14, input, "A13", -700, -200, -600, -200
+            pin: 15, input, "A14", -700, -100, -600, -100
+            pin: 16, input, "~{RESET}", -700, 900, -600, 900
+            pin: 17, input, "~{CS}", -700, 1000, -600, 1000
+            pin: 18, power, "VDD", -100, -1700, -100, -1600
+            pin: 19, power, "VSS", -100, 1700, -100, 1600
+            pin: 20, power, "VDDQ", 0, -1700, 0, -1600
+            pin: 21, power, "VSSQ", 0, 1700, 0, 1600
+            pin: 22, power, "VREFDQ", 100, -1700, 100, -1600
+            pin: 23, io, "DQ0", 700, -1500, 600, -1500
+            pin: 24, io, "DQ1", 700, -1400, 600, -1400
+            pin: 25, io, "DQ2", 700, -1300, 600, -1300
+            pin: 26, io, "DQ3", 700, -1200, 600, -1200
+            pin: 27, io, "DQ4", 700, -1100, 600, -1100
+            pin: 28, io, "DQ5", 700, -1000, 600, -1000
+            pin: 29, io, "DQ6", 700, -900, 600, -900
+            pin: 30, io, "DQ7", 700, -800, 600, -800
+            pin: 31, input, "BA0", -700, 100, -600, 100
+            pin: 32, input, "BA1", -700, 200, -600, 200
+            pin: 33, input, "BA2", -700, 300, -600, 300
+            pin: 34, input, "CK", -700, 500, -600, 500
+            pin: 35, input, "~{CK}", -700, 600, -600, 600
+            pin: 36, input, "CKE", -700, 700, -600, 700
+            pin: 37, input, "~{RAS}", -700, 1100, -600, 1100
+            pin: 38, input, "~{CAS}", -700, 1200, -600, 1200
+            pin: 39, input, "~{WE}", -700, 1300, -600, 1300
+            pin: 40, input, "ODT", -700, 1400, -600, 1400
+            pin: 41, power, "VREFCA", 200, -1700, 200, -1600
+            pin: 42, io, "DQ8", 700, -700, 600, -700
+            pin: 43, io, "DQ9", 700, -600, 600, -600
+            pin: 44, io, "DQ10", 700, -500, 600, -500
+            pin: 45, io, "DQ11", 700, -400, 600, -400
+            pin: 46, io, "DQ12", 700, -300, 600, -300
+            pin: 47, io, "DQ13", 700, -200, 600, -200
+            pin: 48, io, "DQ14", 700, -100, 600, -100
+            pin: 49, io, "DQ15", 700, 0, 600, 0
+            pin: 50, input, "LDM", 700, 200, 600, 200
+            pin: 51, input, "UDM", 700, 300, 600, 300
+            pin: 52, io, "LDQS", 700, 500, 600, 500
+            pin: 53, io, "~{LDQS}", 700, 600, 600, 600
+            pin: 54, io, "UDQS", 700, 700, 600, 700
+            pin: 55, io, "~{UDQS}", 700, 800, 600, 800
+            pin: 56, input, "ZQ", 700, 1000, 600, 1000
+            label: params.refdes, -550, -1650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:BGA-96_9.0x13.0mm_Layout2x3x16_P0.8mm"
+            description: "4Gb (256Mx16 bit) Double Data Rate 3 Synchronous DRAM"
+            datasheet: "https://www.alliancememory.com/wp-content/uploads/pdf/ddr3/4GB-AS4C256M16D3.pdf"
+            value: "AS4C256M16D3"
+            refdesPrefix: "U"
+
+# 64M – (4M x 16 bit) Synchronous DRAM (SDRAM), TSOP-II-54
+def AS4C4M16SA():
+    return create component:
+        pins: 42
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1300, 800, 2600
+            pin: 1, power, "VDD", -100, -1400, -100, -1300
+            pin: 2, io, "DQ0", 500, -1200, 400, -1200
+            pin: 3, power, "VDDQ", 0, -1400, 0, -1300
+            pin: 4, io, "DQ1", 500, -1100, 400, -1100
+            pin: 5, io, "DQ2", 500, -1000, 400, -1000
+            pin: 6, power, "VSSQ", 0, 1400, 0, 1300
+            pin: 7, io, "DQ3", 500, -900, 400, -900
+            pin: 8, io, "DQ4", 500, -800, 400, -800
+            pin: 10, io, "DQ5", 500, -700, 400, -700
+            pin: 11, io, "DQ6", 500, -600, 400, -600
+            pin: 13, io, "DQ7", 500, -500, 400, -500
+            pin: 15, input, "LDQM", -500, 800, -400, 800
+            pin: 16, input, "~{WE}", -500, 1000, -400, 1000
+            pin: 17, input, "~{CAS}", -500, 1100, -400, 1100
+            pin: 18, input, "~{RAS}", -500, 1200, -400, 1200
+            pin: 19, input, "~{CS}", -500, 500, -400, 500
+            pin: 20, input, "BA0", -500, -1200, -400, -1200
+            pin: 21, input, "BA1", -500, -1100, -400, -1100
+            pin: 22, input, "A10/AP", -500, 100, -400, 100
+            pin: 23, input, "A0", -500, -900, -400, -900
+            pin: 24, input, "A1", -500, -800, -400, -800
+            pin: 25, input, "A2", -500, -700, -400, -700
+            pin: 26, input, "A3", -500, -600, -400, -600
+            pin: 28, power, "VSS", -100, 1400, -100, 1300
+            pin: 29, input, "A4", -500, -500, -400, -500
+            pin: 30, input, "A5", -500, -400, -400, -400
+            pin: 31, input, "A6", -500, -300, -400, -300
+            pin: 32, input, "A7", -500, -200, -400, -200
+            pin: 33, input, "A8", -500, -100, -400, -100
+            pin: 34, input, "A9", -500, 0, -400, 0
+            pin: 35, input, "A11", -500, 200, -400, 200
+            pin: 37, input, "CKE", -500, 600, -400, 600
+            pin: 38, input, "CLK", -500, 700, -400, 700
+            pin: 39, input, "UDQM", -500, 900, -400, 900
+            pin: 42, io, "DQ8", 500, -400, 400, -400
+            pin: 44, io, "DQ9", 500, -300, 400, -300
+            pin: 45, io, "DQ10", 500, -200, 400, -200
+            pin: 47, io, "DQ11", 500, -100, 400, -100
+            pin: 48, io, "DQ12", 500, 0, 400, 0
+            pin: 50, io, "DQ13", 500, 100, 400, 100
+            pin: 51, io, "DQ14", 500, 200, 400, 200
+            pin: 53, io, "DQ15", 500, 300, 400, 300
+            label: params.refdes, -300, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+            description: "64M – (4M x 16 bit) Synchronous DRAM (SDRAM), TSOP-II-54"
+            datasheet: "https://www.alliancememory.com/wp-content/uploads/pdf/dram/64M-AS4C4M16SA-CI_v3.0_March%202015.pdf"
+            value: "AS4C4M16SA"
+            refdesPrefix: "U"
+
+# 1-Mbit (128K X 8-bit) Low Power CMOS SRAM, single 2.7V ~ 5.5V power supply, 55ns, TFBGA-36
+def AS6C1008NegativexxB():
+    return create component:
+        pins: 31
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, power, "VCC", 0, -1000, 0, -900
+            pin: 2, power, "GND", 0, 1000, 0, 900
+            pin: 3, input, "A0", -500, -800, -400, -800
+            pin: 4, input, "A1", -500, -700, -400, -700
+            pin: 5, input, "A2", -500, -600, -400, -600
+            pin: 6, input, "A3", -500, -500, -400, -500
+            pin: 7, input, "A4", -500, -400, -400, -400
+            pin: 8, input, "A5", -500, -300, -400, -300
+            pin: 9, input, "A6", -500, -200, -400, -200
+            pin: 10, input, "A7", -500, -100, -400, -100
+            pin: 11, input, "A8", -500, 0, -400, 0
+            pin: 12, input, "A9", -500, 100, -400, 100
+            pin: 13, input, "A10", -500, 200, -400, 200
+            pin: 14, input, "A11", -500, 300, -400, 300
+            pin: 15, input, "A12", -500, 400, -400, 400
+            pin: 16, input, "A13", -500, 500, -400, 500
+            pin: 17, input, "A14", -500, 600, -400, 600
+            pin: 18, input, "A15", -500, 700, -400, 700
+            pin: 19, input, "A16", -500, 800, -400, 800
+            pin: 20, io, "DQ0", 500, -800, 400, -800
+            pin: 21, io, "DQ1", 500, -700, 400, -700
+            pin: 22, io, "DQ2", 500, -600, 400, -600
+            pin: 23, io, "DQ3", 500, -500, 400, -500
+            pin: 24, io, "DQ4", 500, -400, 400, -400
+            pin: 25, io, "DQ5", 500, -300, 400, -300
+            pin: 26, io, "DQ6", 500, -200, 400, -200
+            pin: 27, io, "DQ7", 500, -100, 400, -100
+            pin: 28, input, "~{CS1}/~{CE1}", 500, 100, 400, 100
+            pin: 29, input, "CS2/CE2", 500, 200, 400, 200
+            pin: 30, input, "~{OE}", 500, 300, 400, 300
+            pin: 31, input, "~{WE}", 500, 400, 400, 400
+            label: params.refdes, -400, -925, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:Alliance_TFBGA-36_6x8mm_Layout6x8_P0.75mm"
+            description: "1-Mbit (128K X 8-bit) Low Power CMOS SRAM, single 2.7V ~ 5.5V power supply, 55ns, TFBGA-36"
+            datasheet: "https://www.alliancememory.com/wp-content/uploads/pdf/AS6C1008_Mar_2023V1.2.pdf"
+            value: "AS6C1008-xxB"
+            refdesPrefix: "U"
+
+# 1-Mbit (128K X 8-bit) Low Power CMOS SRAM, single 2.7V ~ 5.5V power supply, 55ns, DIP-32
+def AS6C1008NegativexxP():
+    return create component:
+        pins: 31
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 2, input, "A16", -500, 800, -400, 800
+            pin: 3, input, "A14", -500, 600, -400, 600
+            pin: 4, input, "A12", -500, 400, -400, 400
+            pin: 5, input, "A7", -500, -100, -400, -100
+            pin: 6, input, "A6", -500, -200, -400, -200
+            pin: 7, input, "A5", -500, -300, -400, -300
+            pin: 8, input, "A4", -500, -400, -400, -400
+            pin: 9, input, "A3", -500, -500, -400, -500
+            pin: 10, input, "A2", -500, -600, -400, -600
+            pin: 11, input, "A1", -500, -700, -400, -700
+            pin: 12, input, "A0", -500, -800, -400, -800
+            pin: 13, io, "DQ0", 500, -800, 400, -800
+            pin: 14, io, "DQ1", 500, -700, 400, -700
+            pin: 15, io, "DQ2", 500, -600, 400, -600
+            pin: 16, power, "GND", 0, 1000, 0, 900
+            pin: 17, io, "DQ3", 500, -500, 400, -500
+            pin: 18, io, "DQ4", 500, -400, 400, -400
+            pin: 19, io, "DQ5", 500, -300, 400, -300
+            pin: 20, io, "DQ6", 500, -200, 400, -200
+            pin: 21, io, "DQ7", 500, -100, 400, -100
+            pin: 22, input, "~{CS1}/~{CE1}", 500, 100, 400, 100
+            pin: 23, input, "A10", -500, 200, -400, 200
+            pin: 24, input, "~{OE}", 500, 300, 400, 300
+            pin: 25, input, "A11", -500, 300, -400, 300
+            pin: 26, input, "A9", -500, 100, -400, 100
+            pin: 27, input, "A8", -500, 0, -400, 0
+            pin: 28, input, "A13", -500, 500, -400, 500
+            pin: 29, input, "~{WE}", 500, 400, 400, 400
+            pin: 30, input, "CS2/CE2", 500, 200, 400, 200
+            pin: 31, input, "A15", -500, 700, -400, 700
+            pin: 32, power, "VCC", 0, -1000, 0, -900
+            label: params.refdes, -400, -925, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-32_W15.24mm"
+            description: "1-Mbit (128K X 8-bit) Low Power CMOS SRAM, single 2.7V ~ 5.5V power supply, 55ns, DIP-32"
+            datasheet: "https://www.alliancememory.com/wp-content/uploads/pdf/AS6C1008_Mar_2023V1.2.pdf"
+            value: "AS6C1008-xxP"
+            refdesPrefix: "U"
+
+# 1-Mbit (128K X 8-bit) Low Power CMOS SRAM, single 2.7V ~ 5.5V power supply, 55ns, TSOP-I-32
+def AS6C1008NegativexxT():
+    return create component:
+        pins: 31
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, input, "A11", -500, 300, -400, 300
+            pin: 2, input, "A9", -500, 100, -400, 100
+            pin: 3, input, "A8", -500, 0, -400, 0
+            pin: 4, input, "A13", -500, 500, -400, 500
+            pin: 5, input, "~{WE}", 500, 400, 400, 400
+            pin: 6, input, "CS2/CE2", 500, 200, 400, 200
+            pin: 7, input, "A15", -500, 700, -400, 700
+            pin: 8, power, "VCC", 0, -1000, 0, -900
+            pin: 10, input, "A16", -500, 800, -400, 800
+            pin: 11, input, "A14", -500, 600, -400, 600
+            pin: 12, input, "A12", -500, 400, -400, 400
+            pin: 13, input, "A7", -500, -100, -400, -100
+            pin: 14, input, "A6", -500, -200, -400, -200
+            pin: 15, input, "A5", -500, -300, -400, -300
+            pin: 16, input, "A4", -500, -400, -400, -400
+            pin: 17, input, "A3", -500, -500, -400, -500
+            pin: 18, input, "A2", -500, -600, -400, -600
+            pin: 19, input, "A1", -500, -700, -400, -700
+            pin: 20, input, "A0", -500, -800, -400, -800
+            pin: 21, io, "DQ0", 500, -800, 400, -800
+            pin: 22, io, "DQ1", 500, -700, 400, -700
+            pin: 23, io, "DQ2", 500, -600, 400, -600
+            pin: 24, power, "GND", 0, 1000, 0, 900
+            pin: 25, io, "DQ3", 500, -500, 400, -500
+            pin: 26, io, "DQ4", 500, -400, 400, -400
+            pin: 27, io, "DQ5", 500, -300, 400, -300
+            pin: 28, io, "DQ6", 500, -200, 400, -200
+            pin: 29, io, "DQ7", 500, -100, 400, -100
+            pin: 30, input, "~{CS1}/~{CE1}", 500, 100, 400, 100
+            pin: 31, input, "A10", -500, 200, -400, 200
+            pin: 32, input, "~{OE}", 500, 300, 400, 300
+            label: params.refdes, -400, -925, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-I-32_18.4x8mm_P0.5mm"
+            description: "1-Mbit (128K X 8-bit) Low Power CMOS SRAM, single 2.7V ~ 5.5V power supply, 55ns, TSOP-I-32"
+            datasheet: "https://www.alliancememory.com/wp-content/uploads/pdf/AS6C1008_Mar_2023V1.2.pdf"
+            value: "AS6C1008-xxT"
+            refdesPrefix: "U"
+
+# 1024k x 16 bit low power CMOS SRAM
+def AS6C1616():
+    return create component:
+        pins: 45
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1200, 800, 2400
+            pin: 1, input, "A15", 600, -700, 400, -700
+            pin: 2, input, "A14", 600, -600, 400, -600
+            pin: 3, input, "A13", 600, -500, 400, -500
+            pin: 4, input, "A12", 600, -400, 400, -400
+            pin: 5, input, "A11", 600, -300, 400, -300
+            pin: 6, input, "A10", 600, -200, 400, -200
+            pin: 7, input, "A9", 600, -100, 400, -100
+            pin: 8, input, "A8", 600, 0, 400, 0
+            pin: 9, input, "A19", 600, -1100, 400, -1100
+            pin: 11, input, "WE#", -600, 700, -400, 700
+            pin: 12, input, "CE2", -600, 900, -400, 900
+            pin: 14, input, "UB#", -600, 1000, -400, 1000
+            pin: 15, input, "LB#", -600, 1100, -400, 1100
+            pin: 16, input, "A18", 600, -1000, 400, -1000
+            pin: 17, input, "A17", 600, -900, 400, -900
+            pin: 18, input, "A7", 600, 100, 400, 100
+            pin: 19, input, "A6", 600, 200, 400, 200
+            pin: 20, input, "A5", 600, 300, 400, 300
+            pin: 21, input, "A4", 600, 400, 400, 400
+            pin: 22, input, "A3", 600, 500, 400, 500
+            pin: 23, input, "A2", 600, 600, 400, 600
+            pin: 24, input, "A1", 600, 700, 400, 700
+            pin: 25, input, "A0", 600, 800, 400, 800
+            pin: 26, input, "CE#", -600, 800, -400, 800
+            pin: 27, power, "VSS", -100, 1400, -100, 1200
+            pin: 28, input, "OE#", -600, 600, -400, 600
+            pin: 29, io, "DQ0", -600, 400, -400, 400
+            pin: 30, io, "DQ8", -600, -400, -400, -400
+            pin: 31, io, "DQ1", -600, 300, -400, 300
+            pin: 32, io, "DQ9", -600, -500, -400, -500
+            pin: 33, io, "DQ2", -600, 200, -400, 200
+            pin: 34, io, "DQ10", -600, -600, -400, -600
+            pin: 35, io, "DQ3", -600, 100, -400, 100
+            pin: 36, io, "DQ11", -600, -700, -400, -700
+            pin: 37, power, "VCC", 0, -1400, 0, -1200
+            pin: 38, io, "DQ4", -600, 0, -400, 0
+            pin: 39, io, "DQ12", -600, -800, -400, -800
+            pin: 40, io, "DQ5", -600, -100, -400, -100
+            pin: 41, io, "DQ13", -600, -900, -400, -900
+            pin: 42, io, "DQ6", -600, -200, -400, -200
+            pin: 43, io, "DQ14", -600, -1000, -400, -1000
+            pin: 44, io, "DQ7", -600, -300, -400, -300
+            pin: 45, input, "DQ15", -600, -1100, -400, -1100
+            pin: 46, power, "VSS", 0, 1400, 0, 1200
+            pin: 48, input, "A16", 600, -800, 400, -800
+            label: params.refdes, -350, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-I-48_18.4x12mm_P0.5mm"
+            description: "1024k x 16 bit low power CMOS SRAM"
+            datasheet: "https://www.alliancememory.com/wp-content/uploads/pdf/AS6C1616-TSOPI.pdf"
+            value: "AS6C1616"
+            refdesPrefix: "U"
+
+# 512K x 8 Low Power CMOS RAM, DIP-32
+def AS6C4008Negative55PCN():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1000, 800, 2000
+            pin: 1, input, "A18", -500, 900, -400, 900
+            pin: 2, input, "A16", -500, 700, -400, 700
+            pin: 3, input, "A14", -500, 500, -400, 500
+            pin: 4, input, "A12", -500, 300, -400, 300
+            pin: 5, input, "A7", -500, -200, -400, -200
+            pin: 6, input, "A6", -500, -300, -400, -300
+            pin: 7, input, "A5", -500, -400, -400, -400
+            pin: 8, input, "A4", -500, -500, -400, -500
+            pin: 9, input, "A3", -500, -600, -400, -600
+            pin: 10, input, "A2", -500, -700, -400, -700
+            pin: 11, input, "A1", -500, -800, -400, -800
+            pin: 12, input, "A0", -500, -900, -400, -900
+            pin: 13, io, "DQ0", 500, -900, 400, -900
+            pin: 14, io, "DQ1", 500, -800, 400, -800
+            pin: 15, io, "DQ2", 500, -700, 400, -700
+            pin: 16, power, "VSS", 0, 1100, 0, 1000
+            pin: 17, io, "DQ3", 500, -600, 400, -600
+            pin: 18, io, "DQ4", 500, -500, 400, -500
+            pin: 19, io, "DQ5", 500, -400, 400, -400
+            pin: 20, io, "DQ6", 500, -300, 400, -300
+            pin: 21, io, "DQ7", 500, -200, 400, -200
+            pin: 22, input, "CE#", 500, 100, 400, 100
+            pin: 23, input, "A10", -500, 100, -400, 100
+            pin: 24, input, "OE#", 500, 200, 400, 200
+            pin: 25, input, "A11", -500, 200, -400, 200
+            pin: 26, input, "A9", -500, 0, -400, 0
+            pin: 27, input, "A8", -500, -100, -400, -100
+            pin: 28, input, "A13", -500, 400, -400, 400
+            pin: 29, input, "WE#", 500, 300, 400, 300
+            pin: 30, input, "A17", -500, 800, -400, 800
+            pin: 31, input, "A15", -500, 600, -400, 600
+            pin: 32, power, "VCC", 0, -1100, 0, -1000
+            label: params.refdes, -400, -1025, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-32_W15.24mm"
+            description: "512K x 8 Low Power CMOS RAM, DIP-32"
+            datasheet: "https://www.alliancememory.com/wp-content/uploads/pdf/AS6C4008.pdf"
+            value: "AS6C4008-55PCN"
+            refdesPrefix: "U"
+
+def CY7C199():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -450, -1050, 900, 2100
+            pin: 1, input, "A5", -600, -400, -450, -400
+            pin: 2, input, "A6", -600, -300, -450, -300
+            pin: 3, input, "A7", -600, -200, -450, -200
+            pin: 4, input, "A8", -600, -100, -450, -100
+            pin: 5, input, "A9", -600, 0, -450, 0
+            pin: 6, input, "A10", -600, 100, -450, 100
+            pin: 7, input, "A11", -600, 200, -450, 200
+            pin: 8, input, "A12", -600, 300, -450, 300
+            pin: 9, input, "A13", -600, 400, -450, 400
+            pin: 10, input, "A14", -600, 500, -450, 500
+            pin: 11, io, "D0", 600, -900, 450, -900
+            pin: 12, io, "D1", 600, -800, 450, -800
+            pin: 13, io, "D2", 600, -700, 450, -700
+            pin: 14, power, "GND", 0, 1200, 0, 1050
+            pin: 15, io, "D3", 600, -600, 450, -600
+            pin: 16, io, "D4", 600, -500, 450, -500
+            pin: 17, io, "D5", 600, -400, 450, -400
+            pin: 18, io, "D6", 600, -300, 450, -300
+            pin: 19, io, "D7", 600, -200, 450, -200
+            pin: 20, input, "~{CE}", -600, 700, -450, 700
+            pin: 21, input, "A0", -600, -900, -450, -900
+            pin: 22, input, "~{OE}", -600, 800, -450, 800
+            pin: 23, input, "A1", -600, -800, -450, -800
+            pin: 24, input, "A2", -600, -700, -450, -700
+            pin: 25, input, "A3", -600, -600, -450, -600
+            pin: 26, input, "A4", -600, -500, -450, -500
+            pin: 27, input, "~{WE}", -600, 900, -450, 900
+            pin: 28, power, "VCC", 0, -1200, 0, -1050
+            label: params.refdes, -450, -1100, anchor="middle", vanchor="middle"
+        params:
+            value: "CY7C199"
+            refdesPrefix: "U"
+
+# 32 Mbit serial pseudo SRAM device organized as 4Mx8 bits, 1.8 VCC, SOIC8 (SOP8)
+def ESPNegativePSRAM32():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CE}", 400, -300, 300, -300
+            pin: 2, output, "SO/SIO", 400, 200, 300, 200
+            pin: 3, io, "SIO2", 400, 0, 300, 0
+            pin: 4, power, "VSS", -100, 500, -100, 400
+            pin: 5, input, "SI/SIO", 400, 100, 300, 100
+            pin: 6, output, "SCLK", 400, -200, 300, -200
+            pin: 7, io, "SIO3", 400, -100, 300, -100
+            pin: 8, power, "VCC", -100, -500, -100, -400
+            label: params.refdes, 150, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "32 Mbit serial pseudo SRAM device organized as 4Mx8 bits, 1.8 VCC, SOIC8 (SOP8)"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp-psram32_datasheet_en.pdf"
+            value: "ESP-PSRAM32"
+            refdesPrefix: "U"
+
+# 8Gb CMOS Double Data Rate IV Synchronous RAM
+def H5AN8G8NAFRNegativeUHC():
+    return create component:
+        pins: 54
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1800, 1200, 3600
+            label: "DDR4", -150, -350, anchor="middle", vanchor="middle"
+            pin: 1, input, "A0", -700, -1700, -600, -1700
+            pin: 2, input, "A1", -700, -1600, -600, -1600
+            pin: 3, input, "A2", -700, -1500, -600, -1500
+            pin: 4, input, "A3", -700, -1400, -600, -1400
+            pin: 5, input, "A4", -700, -1300, -600, -1300
+            pin: 6, input, "A5", -700, -1200, -600, -1200
+            pin: 7, input, "A6", -700, -1100, -600, -1100
+            pin: 8, input, "A7", -700, -1000, -600, -1000
+            pin: 9, input, "A8", -700, -900, -600, -900
+            pin: 10, input, "A9", -700, -800, -600, -800
+            pin: 11, input, "A10/AP", -700, -700, -600, -700
+            pin: 12, input, "A11", -700, -600, -600, -600
+            pin: 13, input, "A12/~{BC}", -700, -500, -600, -500
+            pin: 14, input, "A13", -700, -400, -600, -400
+            pin: 15, input, "A14/~{WE}", -700, -300, -600, -300
+            pin: 16, input, "A15/~{CAS}", -700, -200, -600, -200
+            pin: 17, input, "A16/~{RAS}", -700, -100, -600, -100
+            pin: 18, "A17/NC", -700, 0, -600, 0
+            pin: 19, input, "BG1", -700, 200, -600, 200
+            pin: 20, input, "BG0", -700, 300, -600, 300
+            pin: 21, input, "PAR", -700, 400, -600, 400
+            pin: 22, input, "BA1", -700, 500, -600, 500
+            pin: 23, input, "BA0", -700, 600, -600, 600
+            pin: 24, "NC/C2/ODT1", -700, 700, -600, 700
+            pin: 25, input, "ODT", -700, 800, -600, 800
+            pin: 26, "NC/C1/~{CS1}", -700, 900, -600, 900
+            pin: 27, input, "~{CS}", -700, 1000, -600, 1000
+            pin: 28, "NC/C0/CKE1", -700, 1100, -600, 1100
+            pin: 29, input, "CKE", -700, 1200, -600, 1200
+            pin: 30, input, "CK_t", -700, 1300, -600, 1300
+            pin: 31, input, "CK_c", -700, 1400, -600, 1400
+            pin: 32, input, "~{RESET}", -700, 1500, -600, 1500
+            pin: 33, input, "TEN", -700, 1600, -600, 1600
+            pin: 34, input, "~{ACT}", -700, 1700, -600, 1700
+            pin: 35, power, "VDD", -100, -1900, -100, -1800
+            pin: 36, power, "VDDQ", 0, -1900, 0, -1800
+            pin: 37, power, "VSS", 0, 1900, 0, 1800
+            pin: 38, power, "VPP", 100, -1900, 100, -1800
+            pin: 39, power, "VSSQ", 100, 1900, 100, 1800
+            pin: 40, io, "DQ0", 700, -1700, 600, -1700
+            pin: 41, io, "DQ1", 700, -1600, 600, -1600
+            pin: 42, io, "DQ2", 700, -1500, 600, -1500
+            pin: 43, io, "DQ3", 700, -1400, 600, -1400
+            pin: 44, io, "DQ4", 700, -1300, 600, -1300
+            pin: 45, io, "DQ5", 700, -1200, 600, -1200
+            pin: 46, io, "DQ6", 700, -1100, 600, -1100
+            pin: 47, io, "DQ7", 700, -1000, 600, -1000
+            pin: 48, io, "DQS_t", 700, -400, 600, -400
+            pin: 49, io, "DQS_c", 700, -300, 600, -300
+            pin: 50, io, "TDQS_t/~{DM/DBI}", 700, -200, 600, -200
+            pin: 51, output, "TDQS_c", 700, -100, 600, -100
+            pin: 52, "VREFCA", 700, 200, 600, 200
+            pin: 53, "ZQ", 700, 300, 600, 300
+            pin: 54, output, "~{ALERT}", 700, 500, 600, 500
+            label: params.refdes, -600, -1900, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:FBGA-78_7.5x11mm_Layout2x3x13_P0.8mm"
+            description: "8Gb CMOS Double Data Rate IV Synchronous RAM"
+            datasheet: "https://www.skhynix.com/product/filedata/fileDownload.do?seq=7687"
+            value: "H5AN8G8NAFR-UHC"
+            refdesPrefix: "U"
+
+# 262144 x 1 bit Dynamic RAM, 120/150/200ns access time, single 5V ±10% power supply, TTL compatible inputs, DIP-16 (DP-16A package)
+def HM50256P():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1200
+            pin: 1, input, "A_{8}", -500, 500, -400, 500
+            pin: 2, input, "Din", -500, -500, -400, -500
+            pin: 3, input, "~{WE}", 500, -100, 400, -100
+            pin: 4, input, "~{RAS}", 500, -300, 400, -300
+            pin: 5, input, "A_{0}", -500, -300, -400, -300
+            pin: 6, input, "A_{2}", -500, -100, -400, -100
+            pin: 7, input, "A_{1}", -500, -200, -400, -200
+            pin: 8, power, "V_{CC}", 0, -700, 0, -600
+            pin: 9, input, "A_{7}", -500, 400, -400, 400
+            pin: 10, input, "A_{5}", -500, 200, -400, 200
+            pin: 11, input, "A_{4}", -500, 100, -400, 100
+            pin: 12, input, "A_{3}", -500, 0, -400, 0
+            pin: 13, input, "A_{6}", -500, 300, -400, 300
+            pin: 14, io, "Dout", 500, -500, 400, -500
+            pin: 15, input, "~{CAS}", 500, -200, 400, -200
+            pin: 16, power, "V_{SS}", 0, 700, 0, 600
+            label: params.refdes, -400, -640, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-16_W7.62mm"
+            description: "262144 x 1 bit Dynamic RAM, 120/150/200ns access time, single 5V ±10% power supply, TTL compatible inputs, DIP-16 (DP-16A package)"
+            datasheet: "https://minuszerodegrees.net/memory/41256/datasheet_HM50256.pdf"
+            value: "HM50256P"
+            refdesPrefix: "U"
+
+# 128K-word x 8-bit High-Speed CMOS Static RAM, 70/85/100/120ns, 5V supply, DIP-32/SOP-32
+def HM628128_DIP32_SOP32():
+    return create component:
+        pins: 31
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 2, input, "A16", -500, 800, -400, 800
+            pin: 3, input, "A14", -500, 600, -400, 600
+            pin: 4, input, "A12", -500, 400, -400, 400
+            pin: 5, input, "A7", -500, -100, -400, -100
+            pin: 6, input, "A6", -500, -200, -400, -200
+            pin: 7, input, "A5", -500, -300, -400, -300
+            pin: 8, input, "A4", -500, -400, -400, -400
+            pin: 9, input, "A3", -500, -500, -400, -500
+            pin: 10, input, "A2", -500, -600, -400, -600
+            pin: 11, input, "A1", -500, -700, -400, -700
+            pin: 12, input, "A0", -500, -800, -400, -800
+            pin: 13, io, "I/O0", 500, -800, 400, -800
+            pin: 14, io, "I/O1", 500, -700, 400, -700
+            pin: 15, io, "I/O2", 500, -600, 400, -600
+            pin: 16, power, "GND", 0, 1000, 0, 900
+            pin: 17, io, "I/O3", 500, -500, 400, -500
+            pin: 18, io, "I/O4", 500, -400, 400, -400
+            pin: 19, io, "I/O5", 500, -300, 400, -300
+            pin: 20, io, "I/O6", 500, -200, 400, -200
+            pin: 21, io, "I/O7", 500, -100, 400, -100
+            pin: 22, input, "~{CS1}/~{CE1}", 500, 100, 400, 100
+            pin: 23, input, "A10", -500, 200, -400, 200
+            pin: 24, input, "~{OE}", 500, 300, 400, 300
+            pin: 25, input, "A11", -500, 300, -400, 300
+            pin: 26, input, "A9", -500, 100, -400, 100
+            pin: 27, input, "A8", -500, 0, -400, 0
+            pin: 28, input, "A13", -500, 500, -400, 500
+            pin: 29, input, "~{WE}", 500, 400, 400, 400
+            pin: 30, input, "CS2/CE2", 500, 200, 400, 200
+            pin: 31, input, "A15", -500, 700, -400, 700
+            pin: 32, power, "VCC", 0, -1000, 0, -900
+            label: params.refdes, -400, -925, anchor="middle", vanchor="middle"
+        params:
+            description: "128K-word x 8-bit High-Speed CMOS Static RAM, 70/85/100/120ns, 5V supply, DIP-32/SOP-32"
+            datasheet: "https://www.silicon-ark.co.uk/datasheets/hm628128-datasheet-hitachi.pdf"
+            value: "HM628128_DIP32_SOP32"
+            refdesPrefix: "U"
+
+# 128K-word x 8-bit High-Speed CMOS Static RAM, 70/85/100/120ns, 5V supply, TSOP-I-32
+def HM628128_TSOP32():
+    return create component:
+        pins: 31
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -900, 800, 1800
+            pin: 1, input, "A11", -500, 300, -400, 300
+            pin: 2, input, "A9", -500, 100, -400, 100
+            pin: 3, input, "A8", -500, 0, -400, 0
+            pin: 4, input, "A13", -500, 500, -400, 500
+            pin: 5, input, "~{WE}", 500, 400, 400, 400
+            pin: 6, input, "CS2/CE2", 500, 200, 400, 200
+            pin: 7, input, "A15", -500, 700, -400, 700
+            pin: 8, power, "VCC", 0, -1000, 0, -900
+            pin: 10, input, "A16", -500, 800, -400, 800
+            pin: 11, input, "A14", -500, 600, -400, 600
+            pin: 12, input, "A12", -500, 400, -400, 400
+            pin: 13, input, "A7", -500, -100, -400, -100
+            pin: 14, input, "A6", -500, -200, -400, -200
+            pin: 15, input, "A5", -500, -300, -400, -300
+            pin: 16, input, "A4", -500, -400, -400, -400
+            pin: 17, input, "A3", -500, -500, -400, -500
+            pin: 18, input, "A2", -500, -600, -400, -600
+            pin: 19, input, "A1", -500, -700, -400, -700
+            pin: 20, input, "A0", -500, -800, -400, -800
+            pin: 21, io, "I/O0", 500, -800, 400, -800
+            pin: 22, io, "I/O1", 500, -700, 400, -700
+            pin: 23, io, "I/O2", 500, -600, 400, -600
+            pin: 24, power, "GND", 0, 1000, 0, 900
+            pin: 25, io, "I/O3", 500, -500, 400, -500
+            pin: 26, io, "I/O4", 500, -400, 400, -400
+            pin: 27, io, "I/O5", 500, -300, 400, -300
+            pin: 28, io, "I/O6", 500, -200, 400, -200
+            pin: 29, io, "I/O7", 500, -100, 400, -100
+            pin: 30, input, "~{CS1}/~{CE1}", 500, 100, 400, 100
+            pin: 31, input, "A10", -500, 200, -400, 200
+            pin: 32, input, "~{OE}", 500, 300, 400, 300
+            label: params.refdes, -400, -925, anchor="middle", vanchor="middle"
+        params:
+            description: "128K-word x 8-bit High-Speed CMOS Static RAM, 70/85/100/120ns, 5V supply, TSOP-I-32"
+            datasheet: "https://www.silicon-ark.co.uk/datasheets/hm628128-datasheet-hitachi.pdf"
+            value: "HM628128_TSOP32"
+            refdesPrefix: "U"
+
+# Not in Production, 8Kx8 bit Static RAM, 70/85/100/120/150ns, DIP-28
+def HY6264AxP():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1600
+            pin: 2, input, "A12", -500, 500, -400, 500
+            pin: 3, input, "A7", -500, 0, -400, 0
+            pin: 4, input, "A6", -500, -100, -400, -100
+            pin: 5, input, "A5", -500, -200, -400, -200
+            pin: 6, input, "A4", -500, -300, -400, -300
+            pin: 7, input, "A3", -500, -400, -400, -400
+            pin: 8, input, "A2", -500, -500, -400, -500
+            pin: 9, input, "A1", -500, -600, -400, -600
+            pin: 10, input, "A0", -500, -700, -400, -700
+            pin: 11, io, "I/O0", 500, -700, 400, -700
+            pin: 12, io, "I/O1", 500, -600, 400, -600
+            pin: 13, io, "I/O2", 500, -500, 400, -500
+            pin: 14, power, "GND", 0, 900, 0, 800
+            pin: 15, io, "I/O3", 500, -400, 400, -400
+            pin: 16, io, "I/O4", 500, -300, 400, -300
+            pin: 17, io, "I/O5", 500, -200, 400, -200
+            pin: 18, io, "I/O6", 500, -100, 400, -100
+            pin: 19, io, "I/O7", 500, 0, 400, 0
+            pin: 20, input, "~{CS1}", 500, 200, 400, 200
+            pin: 21, input, "A10", -500, 300, -400, 300
+            pin: 22, input, "~{OE}", 500, 500, 400, 500
+            pin: 23, input, "A11", -500, 400, -400, 400
+            pin: 24, input, "A9", -500, 200, -400, 200
+            pin: 25, input, "A8", -500, 100, -400, 100
+            pin: 26, input, "CS2", 500, 300, 400, 300
+            pin: 27, input, "~{WE}", 500, 600, 400, 600
+            pin: 28, power, "VCC", 0, -900, 0, -800
+            label: params.refdes, -400, -825, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W15.24mm"
+            description: "Not in Production, 8Kx8 bit Static RAM, 70/85/100/120/150ns, DIP-28"
+            datasheet: "https://www.farnell.com/datasheets/2159.pdf"
+            value: "HY6264AxP"
+            refdesPrefix: "U"
+
+# 16K x 8 Dual-Port SRAM, TQFP-64
+def IDT7006PF():
+    return create component:
+        pins: 61
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1600, 800, 3200
+            pin: 1, io, "I/O2L", -500, 1000, -400, 1000
+            pin: 2, io, "I/O3L", -500, 1100, -400, 1100
+            pin: 3, io, "I/O4L", -500, 1200, -400, 1200
+            pin: 4, io, "I/O5L", -500, 1300, -400, 1300
+            pin: 5, power, "GND", 0, 1700, 0, 1600
+            pin: 6, io, "I/O6L", -500, 1400, -400, 1400
+            pin: 7, io, "I/O7L", -500, 1500, -400, 1500
+            pin: 8, power, "VCC", -100, -1700, -100, -1600
+            pin: 10, io, "I/O0R", 500, 800, 400, 800
+            pin: 11, io, "I/O1R", 500, 900, 400, 900
+            pin: 12, io, "I/O2R", 500, 1000, 400, 1000
+            pin: 13, power, "VCC", 0, -1700, 0, -1600
+            pin: 14, io, "I/O3R", 500, 1100, 400, 1100
+            pin: 15, io, "I/O4R", 500, 1200, 400, 1200
+            pin: 16, io, "I/O5R", 500, 1300, 400, 1300
+            pin: 17, io, "I/O6R", 500, 1400, 400, 1400
+            pin: 18, io, "I/O7R", 500, 1500, 400, 1500
+            pin: 19, input, "~{OE}R", 500, -1400, 400, -1400
+            pin: 20, input, "R/~{W}R", 500, -1300, 400, -1300
+            pin: 21, input, "~{SEM}R", 500, -1100, 400, -1100
+            pin: 22, input, "~{CE}R", 500, -1500, 400, -1500
+            pin: 23, input, "A13R", 500, 600, 400, 600
+            pin: 25, input, "A12R", 500, 500, 400, 500
+            pin: 26, input, "A11R", 500, 400, 400, 400
+            pin: 27, input, "A10R", 500, 300, 400, 300
+            pin: 28, input, "A9R", 500, 200, 400, 200
+            pin: 29, input, "A8R", 500, 100, 400, 100
+            pin: 30, input, "A7R", 500, 0, 400, 0
+            pin: 31, input, "A6R", 500, -100, 400, -100
+            pin: 32, input, "A5R", 500, -200, 400, -200
+            pin: 33, input, "A4R", 500, -300, 400, -300
+            pin: 34, input, "A3R", 500, -400, 400, -400
+            pin: 35, input, "A2R", 500, -500, 400, -500
+            pin: 36, input, "A1R", 500, -600, 400, -600
+            pin: 37, input, "A0R", 500, -700, 400, -700
+            pin: 38, output, "~{INT}R", 500, -1000, 400, -1000
+            pin: 39, output, "~{BUSY}R", 500, -1200, 400, -1200
+            pin: 40, input, "M/~{S}", -500, -900, -400, -900
+            pin: 42, output, "~{BUSY}L", -500, -1200, -400, -1200
+            pin: 43, output, "~{INT}L", -500, -1000, -400, -1000
+            pin: 44, input, "A0L", -500, -700, -400, -700
+            pin: 45, input, "A1L", -500, -600, -400, -600
+            pin: 46, input, "A2L", -500, -500, -400, -500
+            pin: 47, input, "A3L", -500, -400, -400, -400
+            pin: 48, input, "A4L", -500, -300, -400, -300
+            pin: 49, input, "A5L", -500, -200, -400, -200
+            pin: 50, input, "A6L", -500, -100, -400, -100
+            pin: 51, input, "A7L", -500, 0, -400, 0
+            pin: 52, input, "A8L", -500, 100, -400, 100
+            pin: 53, input, "A9L", -500, 200, -400, 200
+            pin: 54, input, "A10L", -500, 300, -400, 300
+            pin: 55, input, "A11L", -500, 400, -400, 400
+            pin: 56, input, "A12L", -500, 500, -400, 500
+            pin: 57, power, "VCC", 100, -1700, 100, -1600
+            pin: 58, input, "A13L", -500, 600, -400, 600
+            pin: 59, input, "~{CE}L", -500, -1500, -400, -1500
+            pin: 60, input, "~{SEM}L", -500, -1100, -400, -1100
+            pin: 61, input, "R/~{W}L", -500, -1300, -400, -1300
+            pin: 62, input, "~{OE}L", -500, -1400, -400, -1400
+            pin: 63, io, "I/O0L", -500, 800, -400, 800
+            pin: 64, io, "I/O1L", -500, 900, -400, 900
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_QFP:TQFP-64_14x14mm_P0.8mm"
+            description: "16K x 8 Dual-Port SRAM, TQFP-64"
+            datasheet: "https://www.idt.com/document/dst/7006-data-sheet"
+            value: "IDT7006PF"
+            refdesPrefix: "U"
+
+def IDT7027_TQ100():
+    return create component:
+        pins: 83
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -2200, 1200, 4400
+            pin: 1, input, "A9L", -900, -1200, -600, -1200
+            pin: 2, input, "A10L", -900, -1100, -600, -1100
+            pin: 3, input, "A11L", -900, -1000, -600, -1000
+            pin: 4, input, "A12L", -900, -900, -600, -900
+            pin: 5, input, "A13L", -900, -800, -600, -800
+            pin: 6, input, "A14L", -900, -700, -600, -700
+            pin: 10, input, "LBL", -900, 1800, -600, 1800
+            pin: 11, input, "UBL", -900, 1700, -600, 1700
+            pin: 12, input, "CE0L", -900, 1600, -600, 1600
+            pin: 13, input, "CE1L", -900, 1500, -600, 1500
+            pin: 14, input, "SEML", -900, 1400, -600, 1400
+            pin: 15, power, "VCC", 0, -2300, 0, -2200
+            pin: 16, input, "R/WL", -900, 1300, -600, 1300
+            pin: 17, input, "OEL", -900, 1200, -600, 1200
+            pin: 18, power, "GND", 0, 2300, 0, 2200
+            pin: 20, io, "I/O15L", -900, 1000, -600, 1000
+            pin: 21, io, "I/O14L", -900, 900, -600, 900
+            pin: 22, io, "I/O13L", -900, 800, -600, 800
+            pin: 23, io, "I/O12L", -900, 700, -600, 700
+            pin: 24, io, "I/O11L", -900, 600, -600, 600
+            pin: 25, io, "I/O10L", -900, 500, -600, 500
+            pin: 26, io, "I/O9L", -900, 400, -600, 400
+            pin: 27, io, "I/O8L", -900, 300, -600, 300
+            pin: 29, io, "I/O7L", -900, 200, -600, 200
+            pin: 30, io, "I/O6L", -900, 100, -600, 100
+            pin: 31, io, "I/O5L", -900, 0, -600, 0
+            pin: 32, io, "I/O4L", -900, -100, -600, -100
+            pin: 33, io, "I/O3L", -900, -200, -600, -200
+            pin: 34, io, "I/O2L", -900, -300, -600, -300
+            pin: 36, io, "I/O1L", -900, -400, -600, -400
+            pin: 37, io, "I/O0L", -900, -500, -600, -500
+            pin: 39, io, "I/O0R", 900, -500, 600, -500
+            pin: 40, io, "I/O1R", 900, -400, 600, -400
+            pin: 41, io, "I/O2R", 900, -300, 600, -300
+            pin: 42, io, "I/O3R", 900, -200, 600, -200
+            pin: 43, io, "I/O4R", 900, -100, 600, -100
+            pin: 44, io, "I/O5R", 900, 0, 600, 0
+            pin: 45, io, "I/O6R", 900, 100, 600, 100
+            pin: 47, io, "I/O7R", 900, 200, 600, 200
+            pin: 48, io, "I/O8R", 900, 300, 600, 300
+            pin: 49, io, "I/O9R", 900, 400, 600, 400
+            pin: 51, io, "I/O10R", 900, 500, 600, 500
+            pin: 52, io, "I/O11R", 900, 600, 600, 600
+            pin: 53, io, "I/O12R", 900, 700, 600, 700
+            pin: 54, io, "I/O13R", 900, 800, 600, 800
+            pin: 55, io, "I/O14R", 900, 900, 600, 900
+            pin: 56, io, "I/O15R", 900, 1000, 600, 1000
+            pin: 59, input, "OER", 900, 1200, 600, 1200
+            pin: 60, input, "R/WR", 900, 1300, 600, 1300
+            pin: 62, input, "SEMR", 900, 1400, 600, 1400
+            pin: 63, input, "CE1R", 900, 1500, 600, 1500
+            pin: 64, input, "CE0R", 900, 1600, 600, 1600
+            pin: 65, input, "UBR", 900, 1700, 600, 1700
+            pin: 66, input, "LBR", 900, 1800, 600, 1800
+            pin: 70, input, "A14R", 900, -700, 600, -700
+            pin: 71, input, "A13R", 900, -800, 600, -800
+            pin: 72, input, "A12R", 900, -900, 600, -900
+            pin: 73, input, "A11R", 900, -1000, 600, -1000
+            pin: 74, input, "A10R", 900, -1100, 600, -1100
+            pin: 75, input, "A9R", 900, -1200, 600, -1200
+            pin: 76, input, "A8R", 900, -1300, 600, -1300
+            pin: 77, input, "A7R", 900, -1400, 600, -1400
+            pin: 78, input, "A6R", 900, -1500, 600, -1500
+            pin: 79, input, "A5R", 900, -1600, 600, -1600
+            pin: 80, input, "A4R", 900, -1700, 600, -1700
+            pin: 81, input, "A3R", 900, -1800, 600, -1800
+            pin: 82, input, "A2R", 900, -1900, 600, -1900
+            pin: 83, input, "A1R", 900, -2000, 600, -2000
+            pin: 84, input, "A0R", 900, -2100, 600, -2100
+            pin: 85, output, "INTR", 900, 1900, 600, 1900
+            pin: 86, io, "BUSYR", 900, 2000, 600, 2000
+            pin: 87, input, "M/S", 900, 2100, 600, 2100
+            pin: 89, io, "BUSYL", -900, 2000, -600, 2000
+            pin: 90, output, "INTL", -900, 1900, -600, 1900
+            pin: 92, input, "A0L", -900, -2100, -600, -2100
+            pin: 93, input, "A1L", -900, -2000, -600, -2000
+            pin: 94, input, "A2L", -900, -1900, -600, -1900
+            pin: 95, input, "A3L", -900, -1800, -600, -1800
+            pin: 96, input, "A4L", -900, -1700, -600, -1700
+            pin: 97, input, "A5L", -900, -1600, -600, -1600
+            pin: 98, input, "A6L", -900, -1500, -600, -1500
+            pin: 99, input, "A7L", -900, -1400, -600, -1400
+            pin: 100, input, "A8L", -900, -1300, -600, -1300
+            label: params.refdes, -550, -2250, anchor="middle", vanchor="middle"
+        params:
+            value: "IDT7027_TQ100"
+            refdesPrefix: "U"
+
+def IDT7132():
+    return create component:
+        pins: 48
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1400, 1200, 2800
+            pin: 1, input, "/CEL", -900, -1200, -600, -1200
+            pin: 2, input, "R/WL", -900, -1100, -600, -1100
+            pin: 3, output, "/BSYL", -900, -1000, -600, -1000
+            pin: 4, input, "A10L", -900, 300, -600, 300
+            pin: 5, input, "/OEL", -900, -900, -600, -900
+            pin: 6, input, "A0L", -900, -700, -600, -700
+            pin: 7, input, "A1L", -900, -600, -600, -600
+            pin: 8, input, "A2L", -900, -500, -600, -500
+            pin: 9, input, "A3L", -900, -400, -600, -400
+            pin: 10, input, "A4L", -900, -300, -600, -300
+            pin: 11, input, "A5L", -900, -200, -600, -200
+            pin: 12, input, "A6L", -900, -100, -600, -100
+            pin: 13, input, "A7L", -900, 0, -600, 0
+            pin: 14, input, "A8L", -900, 100, -600, 100
+            pin: 15, input, "A9L", -900, 200, -600, 200
+            pin: 16, input, "I/O0L", -900, 500, -600, 500
+            pin: 17, input, "I/O1L", -900, 600, -600, 600
+            pin: 18, input, "I/O2L", -900, 700, -600, 700
+            pin: 19, input, "I/O3L", -900, 800, -600, 800
+            pin: 20, input, "I/O4L", -900, 900, -600, 900
+            pin: 21, input, "I/O5L", -900, 1000, -600, 1000
+            pin: 22, input, "I/O6L", -900, 1100, -600, 1100
+            pin: 23, input, "I/O7L", -900, 1200, -600, 1200
+            pin: 24, power, "GND", 0, 1500, 0, 1400
+            pin: 25, input, "I/O0R", 900, 1200, 600, 1200
+            pin: 26, input, "I/O1R", 900, 1100, 600, 1100
+            pin: 27, input, "I/O2R", 900, 1000, 600, 1000
+            pin: 28, input, "I/O3R", 900, 900, 600, 900
+            pin: 29, input, "I/O4R", 900, 800, 600, 800
+            pin: 30, input, "I/O5R", 900, 700, 600, 700
+            pin: 31, input, "I/O6R", 900, 600, 600, 600
+            pin: 32, input, "I/O7R", 900, 500, 600, 500
+            pin: 33, input, "A9R", 900, 200, 600, 200
+            pin: 34, input, "A8R", 900, 100, 600, 100
+            pin: 35, input, "A7R", 900, 0, 600, 0
+            pin: 36, input, "A6R", 900, -100, 600, -100
+            pin: 37, input, "A5R", 900, -200, 600, -200
+            pin: 38, input, "A4R", 900, -300, 600, -300
+            pin: 39, input, "A3R", 900, -400, 600, -400
+            pin: 40, input, "A2R", 900, -500, 600, -500
+            pin: 41, input, "A1R", 900, -600, 600, -600
+            pin: 42, input, "A0R", 900, -700, 600, -700
+            pin: 43, input, "/OER", 900, -900, 600, -900
+            pin: 44, input, "A10R", 900, 300, 600, 300
+            pin: 45, output, "/BSYR", 900, -1000, 600, -1000
+            pin: 46, input, "R/WR", 900, -1100, 600, -1100
+            pin: 47, input, "/CER", 900, -1200, 600, -1200
+            pin: 48, power, "VCC", 0, -1500, 0, -1400
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+        params:
+            value: "IDT7132"
+            refdesPrefix: "U"
+
+# 165 pins BGA 3.3V high-speed 9 Megabit synchronous SRAMs 512K x 18 (or  256K x 36)
+def IDT71V65903S():
+    return create component:
+        pins: 124
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -450, -3450, 900, 6900
+            pin: 1, input, "A0", -700, -3400, -450, -3400
+            pin: 2, input, "A1", -700, -3300, -450, -3300
+            pin: 3, input, "A2", -700, -3200, -450, -3200
+            pin: 4, input, "A3", -700, -3100, -450, -3100
+            pin: 5, input, "A4", -700, -3000, -450, -3000
+            pin: 6, input, "A5", -700, -2900, -450, -2900
+            pin: 7, input, "A6", -700, -2800, -450, -2800
+            pin: 8, input, "A7", -700, -2700, -450, -2700
+            pin: 9, input, "A8", -700, -2600, -450, -2600
+            pin: 10, input, "A9", -700, -2500, -450, -2500
+            pin: 11, input, "A10", -700, -2400, -450, -2400
+            pin: 12, input, "A11", -700, -2300, -450, -2300
+            pin: 13, input, "A12", -700, -2200, -450, -2200
+            pin: 14, input, "A13", -700, -2100, -450, -2100
+            pin: 15, input, "A14", -700, -2000, -450, -2000
+            pin: 16, input, "A15", -700, -1900, -450, -1900
+            pin: 17, input, "A16", -700, -1800, -450, -1800
+            pin: 18, input, "A17", -700, -1700, -450, -1700
+            pin: 19, input, "A18", -700, -1600, -450, -1600
+            pin: 20, input, "/LBO", -700, -1450, -450, -1450
+            pin: 21, input, "/CE1", -700, -1300, -450, -1300
+            pin: 22, input, "CE2", -700, -1200, -450, -1200
+            pin: 23, input, "/CE2", -700, -1100, -450, -1100
+            pin: 24, input, "R/W", -700, -950, -450, -950
+            pin: 25, input, "/CEN", -700, -850, -450, -850
+            pin: 26, input, "ADV/LD", -700, -750, -450, -750
+            pin: 27, input, "/BW2", -700, -600, -450, -600
+            pin: 28, input, "/BW1", -700, -500, -450, -500
+            pin: 29, input, "CLK", -700, -350, -450, -350
+            pin: 30, input, "/OE", -700, -200, -450, -200
+            pin: 31, input, "ZZ", -700, -100, -450, -100
+            pin: 32, "VSS", -700, 100, -450, 100
+            pin: 33, "VSS", -700, 200, -450, 200
+            pin: 34, "VSS", -700, 300, -450, 300
+            pin: 35, "VSS", -700, 400, -450, 400
+            pin: 36, "VSS", -700, 500, -450, 500
+            pin: 37, "VSS", -700, 600, -450, 600
+            pin: 38, "VSS", -700, 700, -450, 700
+            pin: 39, "VSS", -700, 800, -450, 800
+            pin: 40, "VSS", -700, 900, -450, 900
+            pin: 41, "VSS", -700, 1000, -450, 1000
+            pin: 42, "VSS", -700, 1100, -450, 1100
+            pin: 43, "VSS", -700, 1200, -450, 1200
+            pin: 44, "VSS", -700, 1300, -450, 1300
+            pin: 45, "VSS", -700, 1400, -450, 1400
+            pin: 46, "VSS", -700, 1500, -450, 1500
+            pin: 47, "VSS", -700, 1600, -450, 1600
+            pin: 48, "VSS", -700, 1700, -450, 1700
+            pin: 49, "VSS", -700, 1800, -450, 1800
+            pin: 50, "VSS", -700, 1900, -450, 1900
+            pin: 51, "VSS", -700, 2000, -450, 2000
+            pin: 52, "VSS", -700, 2100, -450, 2100
+            pin: 53, "VSS", -700, 2200, -450, 2200
+            pin: 54, "VSS", -700, 2300, -450, 2300
+            pin: 55, "VSS", -700, 2400, -450, 2400
+            pin: 56, "VSS", -700, 2500, -450, 2500
+            pin: 57, "VSS", -700, 2600, -450, 2600
+            pin: 58, "VSS", -700, 2700, -450, 2700
+            pin: 59, "VSS", -700, 2800, -450, 2800
+            pin: 60, "VSS", -700, 2900, -450, 2900
+            pin: 61, "VSS", -700, 3000, -450, 3000
+            pin: 62, "VSS", -700, 3100, -450, 3100
+            pin: 63, "VSS", -700, 3200, -450, 3200
+            pin: 64, "VSS", -700, 3300, -450, 3300
+            pin: 65, "VSS", -700, 3400, -450, 3400
+            pin: 66, io, "IO0", 700, -3400, 450, -3400
+            pin: 67, io, "IO1", 700, -3300, 450, -3300
+            pin: 68, io, "IO2", 700, -3200, 450, -3200
+            pin: 69, io, "IO3", 700, -3100, 450, -3100
+            pin: 70, io, "IO4", 700, -3000, 450, -3000
+            pin: 71, io, "IO5", 700, -2900, 450, -2900
+            pin: 72, io, "IO6", 700, -2800, 450, -2800
+            pin: 73, io, "IO7", 700, -2700, 450, -2700
+            pin: 74, io, "IO8", 700, -2600, 450, -2600
+            pin: 75, io, "IO9", 700, -2500, 450, -2500
+            pin: 76, io, "IO10", 700, -2400, 450, -2400
+            pin: 77, io, "IO11", 700, -2300, 450, -2300
+            pin: 78, io, "IO12", 700, -2200, 450, -2200
+            pin: 79, io, "IO13", 700, -2100, 450, -2100
+            pin: 80, io, "IO14", 700, -2000, 450, -2000
+            pin: 81, io, "IO15", 700, -1900, 450, -1900
+            pin: 82, io, "IOP1", 700, -1700, 450, -1700
+            pin: 83, io, "IOP2", 700, -1600, 450, -1600
+            pin: 84, "VDDx", 700, -1100, 450, -1100
+            pin: 85, "VSSx", 700, -900, 450, -900
+            pin: 86, "VSSx", 700, -800, 450, -800
+            pin: 87, power, "VDDQ", 700, -500, 450, -500
+            pin: 88, "VDDQ", 700, -400, 450, -400
+            pin: 89, "VDDQ", 700, -300, 450, -300
+            pin: 90, "VDDQ", 700, -200, 450, -200
+            pin: 91, "VDDQ", 700, -100, 450, -100
+            pin: 92, "VDDQ", 700, 0, 450, 0
+            pin: 93, "VDDQ", 700, 100, 450, 100
+            pin: 94, "VDDQ", 700, 200, 450, 200
+            pin: 95, "VDDQ", 700, 300, 450, 300
+            pin: 96, "VDDQ", 700, 400, 450, 400
+            pin: 97, "VDDQ", 700, 500, 450, 500
+            pin: 98, "VDDQ", 700, 600, 450, 600
+            pin: 99, "VDDQ", 700, 700, 450, 700
+            pin: 100, "VDDQ", 700, 800, 450, 800
+            pin: 101, "VDDQ", 700, 900, 450, 900
+            pin: 102, "VDDQ", 700, 1000, 450, 1000
+            pin: 103, "VDDQ", 700, 1100, 450, 1100
+            pin: 104, "VDDQ", 700, 1200, 450, 1200
+            pin: 105, "VDDQ", 700, 1300, 450, 1300
+            pin: 106, power, "VDDQ", 700, 1400, 450, 1400
+            pin: 107, "VDD", 700, 1700, 450, 1700
+            pin: 108, "VDD", 700, 1800, 450, 1800
+            pin: 109, "VDD", 700, 1900, 450, 1900
+            pin: 110, "VDD", 700, 2000, 450, 2000
+            pin: 111, "VDD", 700, 2100, 450, 2100
+            pin: 112, "VDD", 700, 2200, 450, 2200
+            pin: 113, "VDD", 700, 2300, 450, 2300
+            pin: 114, "VDD", 700, 2400, 450, 2400
+            pin: 115, "VDD", 700, 2500, 450, 2500
+            pin: 116, "VDD", 700, 2600, 450, 2600
+            pin: 117, "VDD", 700, 2700, 450, 2700
+            pin: 118, "VDD", 700, 2800, 450, 2800
+            pin: 119, "VDD", 700, 2900, 450, 2900
+            pin: 120, "VDD", 700, 3000, 450, 3000
+            pin: 121, "VDD", 700, 3100, 450, 3100
+            pin: 122, "VDD", 700, 3200, 450, 3200
+            pin: 123, "VDD", 700, 3300, 450, 3300
+            pin: 124, "VDD", 700, 3400, 450, 3400
+            label: params.refdes, 0, -3500, anchor="middle", vanchor="middle"
+        params:
+            description: "165 pins BGA 3.3V high-speed 9 Megabit synchronous SRAMs 512K x 18 (or  256K x 36)"
+            value: "IDT71V65903S"
+            refdesPrefix: "U"
+
+def IDT7201():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -750, 800, 1500
+            pin: 1, input, "WR", -700, -650, -400, -650
+            pin: 2, input, "D8", -700, 250, -400, 250
+            pin: 3, input, "D3", -700, -250, -400, -250
+            pin: 4, input, "D2", -700, -350, -400, -350
+            pin: 5, input, "D1", -700, -450, -400, -450
+            pin: 6, input, "D0", -700, -550, -400, -550
+            pin: 7, input, "XI", -700, 350, -400, 350
+            pin: 8, output, "FF", 700, 650, 400, 650
+            pin: 9, io, "Q0", 700, -550, 400, -550
+            pin: 10, io, "Q1", 700, -450, 400, -450
+            pin: 11, io, "Q2", 700, -350, 400, -350
+            pin: 12, io, "Q3", 700, -250, 400, -250
+            pin: 13, io, "Q8", 700, 250, 400, 250
+            pin: 14, power, "VSS", 0, 1000, 0, 750
+            pin: 15, input, "RD", 700, -650, 400, -650
+            pin: 16, io, "Q4", 700, -150, 400, -150
+            pin: 17, io, "Q5", 700, -50, 400, -50
+            pin: 18, io, "Q6", 700, 50, 400, 50
+            pin: 19, io, "Q7", 700, 150, 400, 150
+            pin: 20, input, "XO", 700, 550, 400, 550
+            pin: 21, output, "EF", 700, 350, 400, 350
+            pin: 22, input, "CLR", -700, 450, -400, 450
+            pin: 23, input, "FL", 700, 450, 400, 450
+            pin: 24, input, "D7", -700, 150, -400, 150
+            pin: 25, input, "D6", -700, 50, -400, 50
+            pin: 26, input, "D5", -700, -50, -400, -50
+            pin: 27, input, "D4", -700, -150, -400, -150
+            pin: 28, power, "VCC", 0, -1000, 0, -750
+            label: params.refdes, -350, -800, anchor="middle", vanchor="middle"
+        params:
+            value: "IDT7201"
+            refdesPrefix: "U"
+
+# 4096x9 CMOS Asynchronous FIFO, DIP-28
+def IDT7204():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -950, 700, 1900
+            pin: 1, input, "~{W}", -500, 200, -350, 200
+            pin: 2, input, "D8", -500, 0, -350, 0
+            pin: 3, input, "D3", -500, -500, -350, -500
+            pin: 4, input, "D2", -500, -600, -350, -600
+            pin: 5, input, "D1", -500, -700, -350, -700
+            pin: 6, input, "D0", -500, -800, -350, -800
+            pin: 7, input, "~{XI}", -500, 500, -350, 500
+            pin: 8, output, "~{FF}", -500, 300, -350, 300
+            pin: 9, output, "Q0", 500, -800, 350, -800
+            pin: 10, output, "Q1", 500, -700, 350, -700
+            pin: 11, output, "Q2", 500, -600, 350, -600
+            pin: 12, output, "Q3", 500, -500, 350, -500
+            pin: 13, output, "Q8", 500, 0, 350, 0
+            pin: 14, power, "GND", 0, 1100, 0, 950
+            pin: 15, input, "~{R}", 500, 200, 350, 200
+            pin: 16, output, "Q4", 500, -400, 350, -400
+            pin: 17, output, "Q5", 500, -300, 350, -300
+            pin: 18, output, "Q6", 500, -200, 350, -200
+            pin: 19, output, "Q7", 500, -100, 350, -100
+            pin: 20, output, "~{HF}/~{XO}", 500, 500, 350, 500
+            pin: 21, output, "~{EF}", 500, 300, 350, 300
+            pin: 22, input, "~{RS}", -500, 800, -350, 800
+            pin: 23, input, "~{FL}/~{RT}", -500, 600, -350, 600
+            pin: 24, input, "D7", -500, -100, -350, -100
+            pin: 25, input, "D6", -500, -200, -350, -200
+            pin: 26, input, "D5", -500, -300, -350, -300
+            pin: 27, input, "D4", -500, -400, -350, -400
+            pin: 28, power, "VCC", 0, -1100, 0, -950
+            label: params.refdes, -350, -1000, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W7.62mm"
+            description: "4096x9 CMOS Asynchronous FIFO, DIP-28"
+            datasheet: "http://www.idt.com/document/7203-7208-datasheet"
+            value: "IDT7204"
+            refdesPrefix: "U"
+
+# 64Mb Synchronous DRAM, 1 Mb x 16 b x 4 Banks, Cu leadframe plated with matte Sn, TSOP-II-54
+def IS42S16400JNegativexC():
+    return create component:
+        pins: 42
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1300, 800, 2600
+            pin: 1, power, "VDD", -100, -1400, -100, -1300
+            pin: 2, io, "DQ0", 500, -1200, 400, -1200
+            pin: 3, power, "VDDQ", 0, -1400, 0, -1300
+            pin: 4, io, "DQ1", 500, -1100, 400, -1100
+            pin: 5, io, "DQ2", 500, -1000, 400, -1000
+            pin: 6, power, "GNDQ", 0, 1400, 0, 1300
+            pin: 7, io, "DQ3", 500, -900, 400, -900
+            pin: 8, io, "DQ4", 500, -800, 400, -800
+            pin: 10, io, "DQ5", 500, -700, 400, -700
+            pin: 11, io, "DQ6", 500, -600, 400, -600
+            pin: 13, io, "DQ7", 500, -500, 400, -500
+            pin: 15, input, "LDQM", -500, 800, -400, 800
+            pin: 16, input, "~{WE}", -500, 1000, -400, 1000
+            pin: 17, input, "~{CAS}", -500, 1100, -400, 1100
+            pin: 18, input, "~{RAS}", -500, 1200, -400, 1200
+            pin: 19, input, "~{CS}", -500, 500, -400, 500
+            pin: 20, input, "BA0", -500, -1200, -400, -1200
+            pin: 21, input, "BA1", -500, -1100, -400, -1100
+            pin: 22, input, "A10", -500, 100, -400, 100
+            pin: 23, input, "A0", -500, -900, -400, -900
+            pin: 24, input, "A1", -500, -800, -400, -800
+            pin: 25, input, "A2", -500, -700, -400, -700
+            pin: 26, input, "A3", -500, -600, -400, -600
+            pin: 28, power, "GND", -100, 1400, -100, 1300
+            pin: 29, input, "A4", -500, -500, -400, -500
+            pin: 30, input, "A5", -500, -400, -400, -400
+            pin: 31, input, "A6", -500, -300, -400, -300
+            pin: 32, input, "A7", -500, -200, -400, -200
+            pin: 33, input, "A8", -500, -100, -400, -100
+            pin: 34, input, "A9", -500, 0, -400, 0
+            pin: 35, input, "A11", -500, 200, -400, 200
+            pin: 37, input, "CKE", -500, 600, -400, 600
+            pin: 38, input, "CLK", -500, 700, -400, 700
+            pin: 39, input, "UDQM", -500, 900, -400, 900
+            pin: 42, io, "DQ8", 500, -400, 400, -400
+            pin: 44, io, "DQ9", 500, -300, 400, -300
+            pin: 45, io, "DQ10", 500, -200, 400, -200
+            pin: 47, io, "DQ11", 500, -100, 400, -100
+            pin: 48, io, "DQ12", 500, 0, 400, 0
+            pin: 50, io, "DQ13", 500, 100, 400, 100
+            pin: 51, io, "DQ14", 500, 200, 400, 200
+            pin: 53, io, "DQ15", 500, 300, 400, 300
+            label: params.refdes, -350, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+            description: "64Mb Synchronous DRAM, 1 Mb x 16 b x 4 Banks, Cu leadframe plated with matte Sn, TSOP-II-54"
+            datasheet: "http://www.issi.com/WW/pdf/42-45S16400J.pdf"
+            value: "IS42S16400J-xC"
+            refdesPrefix: "U"
+
+# 256Mx32 bit Low Power Double Data Rate 4 (LPDDR4) SDRAM, 1600 MHz, Industrial, BGA-200
+def IS43LQ32256ANegative062BLI():
+    return create component:
+        unit:
+            pins: 37
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -600, -1300, 1200, 2600
+                pin: 1, input, "CK_T_A", -800, -1200, -600, -1200
+                pin: 2, input, "CK_C_A", -800, -1100, -600, -1100
+                pin: 3, input, "CS0_A", -800, -1000, -600, -1000
+                pin: 4, input, "CA0_A", -800, -700, -600, -700
+                pin: 5, input, "CA1_A", -800, -600, -600, -600
+                pin: 6, input, "CA2_A", -800, -500, -600, -500
+                pin: 7, input, "CA3_A", -800, -400, -600, -400
+                pin: 8, input, "CA4_A", -800, -300, -600, -300
+                pin: 9, input, "CA5_A", -800, -200, -600, -200
+                pin: 10, input, "CKE0_A", -800, -100, -600, -100
+                pin: 11, io, "DQS0_T_A", -800, 200, -600, 200
+                pin: 12, io, "DQS0_C_A", -800, 300, -600, 300
+                pin: 13, io, "DQ0_A", -800, 400, -600, 400
+                pin: 14, io, "DQ1_A", -800, 500, -600, 500
+                pin: 15, io, "DQ2_A", -800, 600, -600, 600
+                pin: 16, io, "DQ3_A", -800, 700, -600, 700
+                pin: 17, io, "DQ4_A", -800, 800, -600, 800
+                pin: 18, io, "DQ5_A", -800, 900, -600, 900
+                pin: 19, io, "DQ6_A", -800, 1000, -600, 1000
+                pin: 20, io, "DQ7_A", -800, 1100, -600, 1100
+                pin: 21, io, "DMI0_A", -800, 1200, -600, 1200
+                pin: 22, power, "VDD1", -100, -1500, -100, -1300
+                pin: 23, power, "VDD2", 0, -1500, 0, -1300
+                pin: 24, power, "VSS", 0, 1500, 0, 1300
+                pin: 25, power, "VDDQ", 100, -1500, 100, -1300
+                pin: 26, input, "ODT_CA_A", 800, -1200, 600, -1200
+                pin: 27, io, "DQS1_T_A", 800, 200, 600, 200
+                pin: 28, io, "DQS1_C_A", 800, 300, 600, 300
+                pin: 29, io, "DQ8_A", 800, 400, 600, 400
+                pin: 30, io, "DQ9_A", 800, 500, 600, 500
+                pin: 31, io, "DQ10_A", 800, 600, 600, 600
+                pin: 32, io, "DQ11_A", 800, 700, 600, 700
+                pin: 33, io, "DQ12_A", 800, 800, 600, 800
+                pin: 34, io, "DQ13_A", 800, 900, 600, 900
+                pin: 35, io, "DQ14_A", 800, 1000, 600, 1000
+                pin: 36, io, "DQ15_A", 800, 1100, 600, 1100
+                pin: 37, io, "DMI1_A", 800, 1200, 600, 1200
+                label: params.refdes, 0, -1550, anchor="middle", vanchor="middle"
+        unit:
+            pins: 39
+            display: create graphic (params):
+                lineWidth: 10
+                rect: -600, -1300, 1200, 2600
+                pin: 1, input, "CK_T_B", -800, -1200, -600, -1200
+                pin: 2, input, "CK_C_B", -800, -1100, -600, -1100
+                pin: 3, input, "CS0_B", -800, -1000, -600, -1000
+                pin: 4, input, "CA0_B", -800, -700, -600, -700
+                pin: 5, input, "CA1_B", -800, -600, -600, -600
+                pin: 6, input, "CA2_B", -800, -500, -600, -500
+                pin: 7, input, "CA3_B", -800, -400, -600, -400
+                pin: 8, input, "CA4_B", -800, -300, -600, -300
+                pin: 9, input, "CA5_B", -800, -200, -600, -200
+                pin: 10, input, "CKE0_B", -800, -100, -600, -100
+                pin: 11, io, "DQS0_T_B", -800, 200, -600, 200
+                pin: 12, io, "DQS0_C_B", -800, 300, -600, 300
+                pin: 13, io, "DQ0_B", -800, 400, -600, 400
+                pin: 14, io, "DQ1_B", -800, 500, -600, 500
+                pin: 15, io, "DQ2_B", -800, 600, -600, 600
+                pin: 16, io, "DQ3_B", -800, 700, -600, 700
+                pin: 17, io, "DQ4_B", -800, 800, -600, 800
+                pin: 18, io, "DQ5_B", -800, 900, -600, 900
+                pin: 19, io, "DQ6_B", -800, 1000, -600, 1000
+                pin: 20, io, "DQ7_B", -800, 1100, -600, 1100
+                pin: 21, io, "DMI0_B", -800, 1200, -600, 1200
+                pin: 22, power, "VDD1", -100, -1500, -100, -1300
+                pin: 23, power, "VDD2", 0, -1500, 0, -1300
+                pin: 24, power, "VSS", 0, 1500, 0, 1300
+                pin: 25, power, "VDDQ", 100, -1500, 100, -1300
+                pin: 26, input, "ODT_CA_B", 800, -1200, 600, -1200
+                pin: 27, input, "RESET_N", 800, -1100, 600, -1100
+                pin: 28, input, "ZQ0", 800, -1000, 600, -1000
+                pin: 29, io, "DQS1_T_B", 800, 200, 600, 200
+                pin: 30, io, "DQS1_C_B", 800, 300, 600, 300
+                pin: 31, io, "DQ8_B", 800, 400, 600, 400
+                pin: 32, io, "DQ9_B", 800, 500, 600, 500
+                pin: 33, io, "DQ10_B", 800, 600, 600, 600
+                pin: 34, io, "DQ11_B", 800, 700, 600, 700
+                pin: 35, io, "DQ12_B", 800, 800, 600, 800
+                pin: 36, io, "DQ13_B", 800, 900, 600, 900
+                pin: 37, io, "DQ14_B", 800, 1000, 600, 1000
+                pin: 38, io, "DQ15_B", 800, 1100, 600, 1100
+                pin: 39, io, "DMI1_B", 800, 1200, 600, 1200
+                label: params.refdes, 0, -1550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:BGA-200_10x14.5mm_Layout12x22_P0.8x0.65mm"
+            description: "256Mx32 bit Low Power Double Data Rate 4 (LPDDR4) SDRAM, 1600 MHz, Industrial, BGA-200"
+            datasheet: "http://www.issi.com/WW/pdf/43-46LQ32256A-AL.pdf"
+            value: "IS43LQ32256A-062BLI"
+            refdesPrefix: "U"
+
+# 512K x 8 HIGH-SPEED CMOS STATIC RAM, 10ns, SOJ-36
+def IS61C5128ALNegative10KLI():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1200, 1000, 2400
+            pin: 1, input, "A0", -600, -1100, -500, -1100
+            pin: 2, input, "A1", -600, -1000, -500, -1000
+            pin: 3, input, "A2", -600, -900, -500, -900
+            pin: 4, input, "A3", -600, -800, -500, -800
+            pin: 5, input, "A4", -600, -700, -500, -700
+            pin: 6, input, "~{CE}", -600, 900, -500, 900
+            pin: 7, io, "I/O0", 600, -1100, 500, -1100
+            pin: 8, io, "I/O1", 600, -1000, 500, -1000
+            pin: 9, power, "VDD", 0, -1300, 0, -1200
+            pin: 10, power, "GND", 0, 1300, 0, 1200
+            pin: 11, io, "I/O2", 600, -900, 500, -900
+            pin: 12, io, "I/O3", 600, -800, 500, -800
+            pin: 13, input, "~{WE}", -600, 1100, -500, 1100
+            pin: 14, input, "A5", -600, -600, -500, -600
+            pin: 15, input, "A6", -600, -500, -500, -500
+            pin: 16, input, "A7", -600, -400, -500, -400
+            pin: 17, input, "A8", -600, -300, -500, -300
+            pin: 18, input, "A9", -600, -200, -500, -200
+            pin: 20, input, "A10", -600, -100, -500, -100
+            pin: 21, input, "A11", -600, 0, -500, 0
+            pin: 22, input, "A12", -600, 100, -500, 100
+            pin: 23, input, "A13", -600, 200, -500, 200
+            pin: 24, input, "A14", -600, 300, -500, 300
+            pin: 25, io, "I/O4", 600, -700, 500, -700
+            pin: 26, io, "I/O5", 600, -600, 500, -600
+            pin: 29, io, "I/O6", 600, -500, 500, -500
+            pin: 30, io, "I/O7", 600, -400, 500, -400
+            pin: 31, input, "~{OE}", -600, 1000, -500, 1000
+            pin: 32, input, "A15", -600, 400, -500, 400
+            pin: 33, input, "A16", -600, 500, -500, 500
+            pin: 34, input, "A17", -600, 600, -500, 600
+            pin: 35, input, "A18", -600, 700, -500, 700
+            label: params.refdes, -400, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOJ-36_10.16x23.495mm_P1.27mm"
+            description: "512K x 8 HIGH-SPEED CMOS STATIC RAM, 10ns, SOJ-36"
+            datasheet: "http://www.issi.com/WW/pdf/61-64C5128AL.pdf"
+            value: "IS61C5128AL-10KLI"
+            refdesPrefix: "U"
+
+# 512K x 8 HIGH-SPEED CMOS STATIC RAM, 10ns, TSOP II-44
+def IS61C5128ALNegative10TLI():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1200, 1000, 2400
+            pin: 3, input, "A0", -600, -1100, -500, -1100
+            pin: 4, input, "A1", -600, -1000, -500, -1000
+            pin: 5, input, "A2", -600, -900, -500, -900
+            pin: 6, input, "A3", -600, -800, -500, -800
+            pin: 7, input, "A4", -600, -700, -500, -700
+            pin: 8, input, "~{CE}", -600, 900, -500, 900
+            pin: 9, io, "I/O0", 600, -1100, 500, -1100
+            pin: 10, io, "I/O1", 600, -1000, 500, -1000
+            pin: 11, power, "VDD", 0, -1300, 0, -1200
+            pin: 12, power, "GND", 0, 1300, 0, 1200
+            pin: 13, io, "I/O2", 600, -900, 500, -900
+            pin: 14, io, "I/O3", 600, -800, 500, -800
+            pin: 15, input, "~{WE}", -600, 1100, -500, 1100
+            pin: 16, input, "A5", -600, -600, -500, -600
+            pin: 17, input, "A6", -600, -500, -500, -500
+            pin: 18, input, "A7", -600, -400, -500, -400
+            pin: 19, input, "A8", -600, -300, -500, -300
+            pin: 20, input, "A9", -600, -200, -500, -200
+            pin: 26, input, "A10", -600, -100, -500, -100
+            pin: 27, input, "A11", -600, 0, -500, 0
+            pin: 28, input, "A12", -600, 100, -500, 100
+            pin: 29, input, "A13", -600, 200, -500, 200
+            pin: 30, input, "A14", -600, 300, -500, 300
+            pin: 31, io, "I/O4", 600, -700, 500, -700
+            pin: 32, io, "I/O5", 600, -600, 500, -600
+            pin: 35, io, "I/O6", 600, -500, 500, -500
+            pin: 36, io, "I/O7", 600, -400, 500, -400
+            pin: 37, input, "~{OE}", -600, 1000, -500, 1000
+            pin: 38, input, "A15", -600, 400, -500, 400
+            pin: 39, input, "A16", -600, 500, -500, 500
+            pin: 40, input, "A17", -600, 600, -500, 600
+            pin: 41, input, "A18", -600, 700, -500, 700
+            label: params.refdes, -400, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-II-44_10.16x18.41mm_P0.8mm"
+            description: "512K x 8 HIGH-SPEED CMOS STATIC RAM, 10ns, TSOP II-44"
+            datasheet: "http://www.issi.com/WW/pdf/61-64C5128AL.pdf"
+            value: "IS61C5128AL-10TLI"
+            refdesPrefix: "U"
+
+# 512K x 8 HIGH-SPEED CMOS STATIC RAM, 25ns, sTSOP I-32
+def IS61C5128ASNegative25HLI():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1200, 1000, 2400
+            pin: 1, input, "A11", -600, 0, -500, 0
+            pin: 2, input, "A9", -600, -200, -500, -200
+            pin: 3, input, "A8", -600, -300, -500, -300
+            pin: 4, input, "A13", -600, 200, -500, 200
+            pin: 5, input, "~{WE}", -600, 1100, -500, 1100
+            pin: 6, input, "A18", -600, 700, -500, 700
+            pin: 7, input, "A15", -600, 400, -500, 400
+            pin: 8, power, "VDD", 0, -1300, 0, -1200
+            pin: 9, input, "A17", -600, 600, -500, 600
+            pin: 10, input, "A16", -600, 500, -500, 500
+            pin: 11, input, "A14", -600, 300, -500, 300
+            pin: 12, input, "A12", -600, 100, -500, 100
+            pin: 13, input, "A7", -600, -400, -500, -400
+            pin: 14, input, "A6", -600, -500, -500, -500
+            pin: 15, input, "A5", -600, -600, -500, -600
+            pin: 16, input, "A4", -600, -700, -500, -700
+            pin: 17, input, "A3", -600, -800, -500, -800
+            pin: 18, input, "A2", -600, -900, -500, -900
+            pin: 19, input, "A1", -600, -1000, -500, -1000
+            pin: 20, input, "A0", -600, -1100, -500, -1100
+            pin: 21, io, "I/O0", 600, -1100, 500, -1100
+            pin: 22, io, "I/O1", 600, -1000, 500, -1000
+            pin: 23, io, "I/O2", 600, -900, 500, -900
+            pin: 24, power, "GND", 0, 1300, 0, 1200
+            pin: 25, io, "I/O3", 600, -800, 500, -800
+            pin: 26, io, "I/O4", 600, -700, 500, -700
+            pin: 27, io, "I/O5", 600, -600, 500, -600
+            pin: 28, io, "I/O6", 600, -500, 500, -500
+            pin: 29, io, "I/O7", 600, -400, 500, -400
+            pin: 30, input, "~{CE}", -600, 900, -500, 900
+            pin: 31, input, "A10", -600, -100, -500, -100
+            pin: 32, input, "~{OE}", -600, 1000, -500, 1000
+            label: params.refdes, -400, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-I-32_11.8x8mm_P0.5mm"
+            description: "512K x 8 HIGH-SPEED CMOS STATIC RAM, 25ns, sTSOP I-32"
+            datasheet: "http://www.issi.com/WW/pdf/61-64C5128AL.pdf"
+            value: "IS61C5128AS-25HLI"
+            refdesPrefix: "U"
+
+# 512K x 8 HIGH-SPEED CMOS STATIC RAM, 25ns, SOP-32
+def IS61C5128ASNegative25QLI():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1200, 1000, 2400
+            pin: 1, input, "A17", -600, 600, -500, 600
+            pin: 2, input, "A16", -600, 500, -500, 500
+            pin: 3, input, "A14", -600, 300, -500, 300
+            pin: 4, input, "A12", -600, 100, -500, 100
+            pin: 5, input, "A7", -600, -400, -500, -400
+            pin: 6, input, "A6", -600, -500, -500, -500
+            pin: 7, input, "A5", -600, -600, -500, -600
+            pin: 8, input, "A4", -600, -700, -500, -700
+            pin: 9, input, "A3", -600, -800, -500, -800
+            pin: 10, input, "A2", -600, -900, -500, -900
+            pin: 11, input, "A1", -600, -1000, -500, -1000
+            pin: 12, input, "A0", -600, -1100, -500, -1100
+            pin: 13, io, "I/O0", 600, -1100, 500, -1100
+            pin: 14, io, "I/O1", 600, -1000, 500, -1000
+            pin: 15, io, "I/O2", 600, -900, 500, -900
+            pin: 16, power, "GND", 0, 1300, 0, 1200
+            pin: 17, io, "I/O3", 600, -800, 500, -800
+            pin: 18, io, "I/O4", 600, -700, 500, -700
+            pin: 19, io, "I/O5", 600, -600, 500, -600
+            pin: 20, io, "I/O6", 600, -500, 500, -500
+            pin: 21, io, "I/O7", 600, -400, 500, -400
+            pin: 22, input, "~{CE}", -600, 900, -500, 900
+            pin: 23, input, "A10", -600, -100, -500, -100
+            pin: 24, input, "~{OE}", -600, 1000, -500, 1000
+            pin: 25, input, "A11", -600, 0, -500, 0
+            pin: 26, input, "A9", -600, -200, -500, -200
+            pin: 27, input, "A8", -600, -300, -500, -300
+            pin: 28, input, "A13", -600, 200, -500, 200
+            pin: 29, input, "~{WE}", -600, 1100, -500, 1100
+            pin: 30, input, "A18", -600, 700, -500, 700
+            pin: 31, input, "A15", -600, 400, -500, 400
+            pin: 32, power, "VDD", 0, -1300, 0, -1200
+            label: params.refdes, -400, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOP-32_11.305x20.495mm_P1.27mm"
+            description: "512K x 8 HIGH-SPEED CMOS STATIC RAM, 25ns, SOP-32"
+            datasheet: "http://www.issi.com/WW/pdf/61-64C5128AL.pdf"
+            value: "IS61C5128AS-25QLI"
+            refdesPrefix: "U"
+
+# 32Kx8 bit Low Power CMOS Static RAM, 25/45ns
+def IS62C256AL():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1600
+            pin: 1, input, "A14", -500, 700, -400, 700
+            pin: 2, input, "A12", -500, 500, -400, 500
+            pin: 3, input, "A7", -500, 0, -400, 0
+            pin: 4, input, "A6", -500, -100, -400, -100
+            pin: 5, input, "A5", -500, -200, -400, -200
+            pin: 6, input, "A4", -500, -300, -400, -300
+            pin: 7, input, "A3", -500, -400, -400, -400
+            pin: 8, input, "A2", -500, -500, -400, -500
+            pin: 9, input, "A1", -500, -600, -400, -600
+            pin: 10, input, "A0", -500, -700, -400, -700
+            pin: 11, io, "I/O0", 500, -700, 400, -700
+            pin: 12, io, "I/O1", 500, -600, 400, -600
+            pin: 13, io, "I/O2", 500, -500, 400, -500
+            pin: 14, power, "GND", 0, 900, 0, 800
+            pin: 15, io, "I/O3", 500, -400, 400, -400
+            pin: 16, io, "I/O4", 500, -300, 400, -300
+            pin: 17, io, "I/O5", 500, -200, 400, -200
+            pin: 18, io, "I/O6", 500, -100, 400, -100
+            pin: 19, io, "I/O7", 500, 0, 400, 0
+            pin: 20, input, "~{CE}", 500, 200, 400, 200
+            pin: 21, input, "A10", -500, 300, -400, 300
+            pin: 22, input, "~{OE}", 500, 400, 400, 400
+            pin: 23, input, "A11", -500, 400, -400, 400
+            pin: 24, input, "A9", -500, 200, -400, 200
+            pin: 25, input, "A8", -500, 100, -400, 100
+            pin: 26, input, "A13", -500, 600, -400, 600
+            pin: 27, input, "~{WE}", 500, 500, 400, 500
+            pin: 28, power, "VDD", 0, -900, 0, -800
+            label: params.refdes, -360, -860, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOP-28_8.4x18.16mm_P1.27mm"
+            description: "32Kx8 bit Low Power CMOS Static RAM, 25/45ns"
+            datasheet: "https://www.issi.com/WW/pdf/62-65C256AL.pdf"
+            value: "IS62C256AL"
+            refdesPrefix: "U"
+
+# 32Kx8 bit Low Power CMOS Static RAM, 55/70ns, DIP-28
+def KM62256CLP():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1600
+            pin: 1, input, "A14", -500, 700, -400, 700
+            pin: 2, input, "A12", -500, 500, -400, 500
+            pin: 3, input, "A7", -500, 0, -400, 0
+            pin: 4, input, "A6", -500, -100, -400, -100
+            pin: 5, input, "A5", -500, -200, -400, -200
+            pin: 6, input, "A4", -500, -300, -400, -300
+            pin: 7, input, "A3", -500, -400, -400, -400
+            pin: 8, input, "A2", -500, -500, -400, -500
+            pin: 9, input, "A1", -500, -600, -400, -600
+            pin: 10, input, "A0", -500, -700, -400, -700
+            pin: 11, io, "Q0", 500, -700, 400, -700
+            pin: 12, io, "Q1", 500, -600, 400, -600
+            pin: 13, io, "Q2", 500, -500, 400, -500
+            pin: 14, power, "GND", 0, 900, 0, 800
+            pin: 15, io, "Q3", 500, -400, 400, -400
+            pin: 16, io, "Q4", 500, -300, 400, -300
+            pin: 17, io, "Q5", 500, -200, 400, -200
+            pin: 18, io, "Q6", 500, -100, 400, -100
+            pin: 19, io, "Q7", 500, 0, 400, 0
+            pin: 20, input, "~{CS}", 500, 200, 400, 200
+            pin: 21, input, "A10", -500, 300, -400, 300
+            pin: 22, input, "~{OE}", 500, 400, 400, 400
+            pin: 23, input, "A11", -500, 400, -400, 400
+            pin: 24, input, "A9", -500, 200, -400, 200
+            pin: 25, input, "A8", -500, 100, -400, 100
+            pin: 26, input, "A13", -500, 600, -400, 600
+            pin: 27, input, "~{WE}", 500, 500, 400, 500
+            pin: 28, power, "VCC", 0, -900, 0, -800
+            label: params.refdes, -400, -825, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W15.24mm"
+            description: "32Kx8 bit Low Power CMOS Static RAM, 55/70ns, DIP-28"
+            datasheet: "https://www.futurlec.com/Datasheet/Memory/62256.pdf"
+            value: "KM62256CLP"
+            refdesPrefix: "U"
+
+# 5.0 V, 16 Kbit (2 Kb x 8) TIMEKEEPER® SRAM, DIP-24
+def M48Tx2():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1600
+            pin: 1, input, "A7", -500, 0, -400, 0
+            pin: 2, input, "A6", -500, -100, -400, -100
+            pin: 3, input, "A5", -500, -200, -400, -200
+            pin: 4, input, "A4", -500, -300, -400, -300
+            pin: 5, input, "A3", -500, -400, -400, -400
+            pin: 6, input, "A2", -500, -500, -400, -500
+            pin: 7, input, "A1", -500, -600, -400, -600
+            pin: 8, input, "A0", -500, -700, -400, -700
+            pin: 9, io, "DQ0", 500, -700, 400, -700
+            pin: 10, io, "DQ1", 500, -600, 400, -600
+            pin: 11, io, "DQ2", 500, -500, 400, -500
+            pin: 12, power, "VSS", 0, 900, 0, 800
+            pin: 13, io, "DQ3", 500, -400, 400, -400
+            pin: 14, io, "DQ4", 500, -300, 400, -300
+            pin: 15, io, "DQ5", 500, -200, 400, -200
+            pin: 16, io, "DQ6", 500, -100, 400, -100
+            pin: 17, io, "DQ7", 500, 0, 400, 0
+            pin: 18, input, "~{E}", -500, 600, -400, 600
+            pin: 19, input, "A10", -500, 300, -400, 300
+            pin: 20, input, "~{G}", -500, 700, -400, 700
+            pin: 21, input, "~{W}", -500, 500, -400, 500
+            pin: 22, input, "A9", -500, 200, -400, 200
+            pin: 23, input, "A8", -500, 100, -400, 100
+            pin: 24, power, "VCC", 0, -900, 0, -800
+            label: params.refdes, 0, -10, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-24_18.0mmx34.29mm_W15.24mm"
+            description: "5.0 V, 16 Kbit (2 Kb x 8) TIMEKEEPER® SRAM, DIP-24"
+            datasheet: "https://www.mouser.at/datasheet/2/389/m48t02-1849963.pdf"
+            value: "M48Tx2"
+            refdesPrefix: "U"
+
+# 16384 x 1 bit Dynamic RAM, 150/200/250ns access time, VBB -5V, VCC 5V, VDD 12V, ±10% tolerance on all power supplies, TTL compatible inputs, DIP-16 (Epoxy/Plastic package)
+def MK4116N():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, power, "VBB", -100, 600, -100, 500
+            pin: 2, input, "DIN", -500, -400, -400, -400
+            pin: 3, input, "~{WRITE}", 500, -200, 400, -200
+            pin: 4, input, "~{RAS}", 500, 0, 400, 0
+            pin: 5, input, "A0", -500, -200, -400, -200
+            pin: 6, input, "A2", -500, 0, -400, 0
+            pin: 7, input, "A1", -500, -100, -400, -100
+            pin: 8, power, "VDD", 100, -600, 100, -500
+            pin: 9, power, "VCC", -100, -600, -100, -500
+            pin: 10, input, "A5", -500, 300, -400, 300
+            pin: 11, input, "A4", -500, 200, -400, 200
+            pin: 12, input, "A3", -500, 100, -400, 100
+            pin: 13, input, "A6", -500, 400, -400, 400
+            pin: 14, io, "DOUT", 500, -400, 400, -400
+            pin: 15, input, "~{CAS}", 500, -100, 400, -100
+            pin: 16, power, "VSS", 100, 600, 100, 500
+            label: params.refdes, -400, -525, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-16_W7.62mm"
+            description: "16384 x 1 bit Dynamic RAM, 150/200/250ns access time, VBB -5V, VCC 5V, VDD 12V, ±10% tolerance on all power supplies, TTL compatible inputs, DIP-16 (Epoxy/Plastic package)"
+            datasheet: "https://deramp.com/downloads/mfe_archive/050-Component%20Specifications/Mostek/1980_Mostek_Memory_Data_Book_and_Designers_Guide.pdf#page=98"
+            value: "MK4116N"
+            refdesPrefix: "U"
+
+# 65536 x 1 bit Dynamic RAM, 120/150ns access time, single 5V ±10% power supply, TTL compatible inputs, DIP-16 (Epoxy/Plastic package)
+def MK4164N():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1100
+            pin: 1, input, "~{RFSH}", 500, 0, 400, 0
+            pin: 2, input, "DIN", -500, -500, -400, -500
+            pin: 3, input, "~{WRITE}", 500, -300, 400, -300
+            pin: 4, input, "~{RAS}", 500, -100, 400, -100
+            pin: 5, input, "A0", -500, -300, -400, -300
+            pin: 6, input, "A2", -500, -100, -400, -100
+            pin: 7, input, "A1", -500, -200, -400, -200
+            pin: 8, power, "VCC", 0, -700, 0, -600
+            pin: 9, input, "A7", -500, 400, -400, 400
+            pin: 10, input, "A5", -500, 200, -400, 200
+            pin: 11, input, "A4", -500, 100, -400, 100
+            pin: 12, input, "A3", -500, 0, -400, 0
+            pin: 13, input, "A6", -500, 300, -400, 300
+            pin: 14, io, "DOUT", 500, -500, 400, -500
+            pin: 15, input, "~{CAS}", 500, -200, 400, -200
+            pin: 16, power, "VSS", 0, 600, 0, 500
+            label: params.refdes, -400, -640, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-16_W7.62mm"
+            description: "65536 x 1 bit Dynamic RAM, 120/150ns access time, single 5V ±10% power supply, TTL compatible inputs, DIP-16 (Epoxy/Plastic package)"
+            datasheet: "https://deramp.com/downloads/mfe_archive/050-Component%20Specifications/Mostek/1980_Mostek_Memory_Data_Book_and_Designers_Guide.pdf#page=134"
+            value: "MK4164N"
+            refdesPrefix: "U"
+
+# 512M x 16-bit (8 Gbit) CMOS Double Data Rate IV Synchronous RAM, Rev. B, FBGA-96
+def MT40A512M16JY():
+    return create component:
+        pins: 59
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -1800, 1200, 3600
+            label: "DDR4", -150, -350, anchor="middle", vanchor="middle"
+            pin: 1, input, "A0", -700, -1700, -600, -1700
+            pin: 2, input, "A1", -700, -1600, -600, -1600
+            pin: 3, input, "A2", -700, -1500, -600, -1500
+            pin: 4, input, "A3", -700, -1400, -600, -1400
+            pin: 5, input, "A4", -700, -1300, -600, -1300
+            pin: 6, input, "A5", -700, -1200, -600, -1200
+            pin: 7, input, "A6", -700, -1100, -600, -1100
+            pin: 8, input, "A7", -700, -1000, -600, -1000
+            pin: 9, input, "A8", -700, -900, -600, -900
+            pin: 10, input, "A9", -700, -800, -600, -800
+            pin: 11, input, "A10/AP", -700, -700, -600, -700
+            pin: 12, input, "A11", -700, -600, -600, -600
+            pin: 13, input, "A12/~{BC}", -700, -500, -600, -500
+            pin: 14, input, "A13", -700, -400, -600, -400
+            pin: 15, input, "A14/~{WE}", -700, -300, -600, -300
+            pin: 16, input, "A15/~{CAS}", -700, -200, -600, -200
+            pin: 17, input, "A16/~{RAS}", -700, -100, -600, -100
+            pin: 18, input, "BA0", -700, 200, -600, 200
+            pin: 19, input, "BA1", -700, 300, -600, 300
+            pin: 20, input, "BG0", -700, 400, -600, 400
+            pin: 21, input, "~{ACT}", -700, 600, -600, 600
+            pin: 22, input, "~{CS}", -700, 700, -600, 700
+            pin: 23, input, "PAR", -700, 800, -600, 800
+            pin: 24, input, "ODT", -700, 900, -600, 900
+            pin: 25, input, "TEN", -700, 1000, -600, 1000
+            pin: 26, input, "CKE", -700, 1200, -600, 1200
+            pin: 27, input, "CK_t", -700, 1400, -600, 1400
+            pin: 28, input, "CK_c", -700, 1500, -600, 1500
+            pin: 29, input, "~{RESET}", -700, 1700, -600, 1700
+            pin: 30, power, "V_{DD}", -100, -1900, -100, -1800
+            pin: 31, power, "V_{DDQ}", 0, -1900, 0, -1800
+            pin: 32, power, "V_{SS}", 0, 1900, 0, 1800
+            pin: 33, power, "V_{PP}", 100, -1900, 100, -1800
+            pin: 34, power, "V_{SSQ}", 100, 1900, 100, 1800
+            pin: 35, io, "DQ0", 700, -1700, 600, -1700
+            pin: 36, io, "DQ1", 700, -1600, 600, -1600
+            pin: 37, io, "DQ2", 700, -1500, 600, -1500
+            pin: 38, io, "DQ3", 700, -1400, 600, -1400
+            pin: 39, io, "DQ4", 700, -1300, 600, -1300
+            pin: 40, io, "DQ5", 700, -1200, 600, -1200
+            pin: 41, io, "DQ6", 700, -1100, 600, -1100
+            pin: 42, io, "DQ7", 700, -1000, 600, -1000
+            pin: 43, io, "DQ8", 700, -900, 600, -900
+            pin: 44, io, "DQ9", 700, -800, 600, -800
+            pin: 45, io, "DQ10", 700, -700, 600, -700
+            pin: 46, io, "DQ11", 700, -600, 600, -600
+            pin: 47, io, "DQ12", 700, -500, 600, -500
+            pin: 48, io, "DQ13", 700, -400, 600, -400
+            pin: 49, io, "DQ14", 700, -300, 600, -300
+            pin: 50, io, "DQ15", 700, -200, 600, -200
+            pin: 51, io, "LDQS_t", 700, 100, 600, 100
+            pin: 52, io, "LDQS_c", 700, 200, 600, 200
+            pin: 53, io, "UDQS_t", 700, 400, 600, 400
+            pin: 54, io, "UDQS_c", 700, 500, 600, 500
+            pin: 55, io, "NF/~{LDM}/~{LDBI}", 700, 700, 600, 700
+            pin: 56, io, "NF/~{UDM}/~{UDBI}", 700, 800, 600, 800
+            pin: 57, output, "~{ALERT}", 700, 1200, 600, 1200
+            pin: 58, "V_{REFCA}", 700, 1500, 600, 1500
+            pin: 59, "ZQ", 700, 1700, 600, 1700
+            label: params.refdes, -600, -1900, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:Micron_FBGA-96_8x14mm_Layout9x16_P0.8mm"
+            description: "512M x 16-bit (8 Gbit) CMOS Double Data Rate IV Synchronous RAM, Rev. B, FBGA-96"
+            datasheet: "https://eu.mouser.com/datasheet/2/671/8gb_ddr4_sdram-3178955.pdf"
+            value: "MT40A512M16JY"
+            refdesPrefix: "U"
+
+# 32M x 16-bit x 8 Banks (4-Gbit / 512 MB) DDR3L SDRAM, 1.35V nominal supply voltage, Rev. N, FBGA-96 (7.5x13.5mm)
+def MT41K256M16LY():
+    return create component:
+        pins: 56
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1700, 1000, 3500
+            label: "DDR3L", 0, 0, anchor="middle", vanchor="middle"
+            pin: 1, input, "A0", -600, -1600, -500, -1600
+            pin: 2, input, "A1", -600, -1500, -500, -1500
+            pin: 3, input, "A2", -600, -1400, -500, -1400
+            pin: 4, input, "A3", -600, -1300, -500, -1300
+            pin: 5, input, "A4", -600, -1200, -500, -1200
+            pin: 6, input, "A5", -600, -1100, -500, -1100
+            pin: 7, input, "A6", -600, -1000, -500, -1000
+            pin: 8, input, "A7", -600, -900, -500, -900
+            pin: 9, input, "A8", -600, -800, -500, -800
+            pin: 10, input, "A9", -600, -700, -500, -700
+            pin: 11, input, "A10/AP", -600, -600, -500, -600
+            pin: 12, input, "A11", -600, -500, -500, -500
+            pin: 13, input, "A13", -600, -300, -500, -300
+            pin: 14, input, "A14", -600, -200, -500, -200
+            pin: 15, input, "BA0", -600, 100, -500, 100
+            pin: 16, input, "BA1", -600, 200, -500, 200
+            pin: 17, input, "BA2", -600, 300, -500, 300
+            pin: 18, input, "ODT", -600, 1000, -500, 1000
+            pin: 19, input, "CKE", -600, 1200, -500, 1200
+            pin: 20, input, "CK", -600, 1400, -500, 1400
+            pin: 21, io, "DQ0", 600, -1600, 500, -1600
+            pin: 22, io, "DQ1", 600, -1500, 500, -1500
+            pin: 23, io, "DQ2", 600, -1400, 500, -1400
+            pin: 24, io, "DQ3", 600, -1300, 500, -1300
+            pin: 25, io, "DQ4", 600, -1200, 500, -1200
+            pin: 26, io, "DQ5", 600, -1100, 500, -1100
+            pin: 27, io, "DQ6", 600, -1000, 500, -1000
+            pin: 28, io, "DQ7", 600, -900, 500, -900
+            pin: 29, io, "DQ8", 600, -800, 500, -800
+            pin: 30, io, "DQ9", 600, -700, 500, -700
+            pin: 31, io, "DQ10", 600, -600, 500, -600
+            pin: 32, io, "DQ11", 600, -500, 500, -500
+            pin: 33, io, "DQ12", 600, -400, 500, -400
+            pin: 34, io, "DQ13", 600, -300, 500, -300
+            pin: 35, io, "DQ14", 600, -200, 500, -200
+            pin: 36, io, "DQ15", 600, -100, 500, -100
+            pin: 37, io, "LDQS", 600, 200, 500, 200
+            pin: 38, io, "UDQS", 600, 500, 500, 500
+            pin: 39, input, "LDM", 600, 800, 500, 800
+            pin: 40, input, "UDM", 600, 900, 500, 900
+            pin: 41, "V_{REFDQ}", 600, 1400, 500, 1400
+            pin: 42, "V_{REFCA}", 600, 1500, 500, 1500
+            pin: 43, "ZQ", 600, 1700, 500, 1700
+            pin: 44, input, "A12/~{BC}", -600, -400, -500, -400
+            pin: 45, input, "~{CS}", -600, 500, -500, 500
+            pin: 46, input, "~{RAS}", -600, 600, -500, 600
+            pin: 47, input, "~{CAS}", -600, 700, -500, 700
+            pin: 48, input, "~{WE}", -600, 800, -500, 800
+            pin: 49, input, "~{CK}", -600, 1500, -500, 1500
+            pin: 50, input, "~{RESET}", -600, 1700, -500, 1700
+            pin: 51, power, "V_{DD}", -100, -1800, -100, -1700
+            pin: 52, power, "V_{SS}", -100, 1900, -100, 1800
+            pin: 53, power, "V_{DDQ}", 100, -1800, 100, -1700
+            pin: 54, power, "V_{SSQ}", 100, 1900, 100, 1800
+            pin: 55, io, "~{LDQS}", 600, 300, 500, 300
+            pin: 56, io, "~{UDQS}", 600, 600, 500, 600
+            label: params.refdes, -450, -1760, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:Micron_FBGA-96_7.5x13.5mm_Layout9x16_P0.8mm"
+            description: "32M x 16-bit x 8 Banks (4-Gbit / 512 MB) DDR3L SDRAM, 1.35V nominal supply voltage, Rev. N, FBGA-96 (7.5x13.5mm)"
+            datasheet: "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6128/MT41K1G4_MT41K512M8_MT41K256M16_RevR_Sep2018.pdf"
+            value: "MT41K256M16LY"
+            refdesPrefix: "U"
+
+# 256M – (16M x 16 bit) Synchronous DRAM (SDRAM), TSOP-II-54
+def MT48LC16M16A2TG():
+    return create component:
+        pins: 43
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1300, 800, 2600
+            pin: 1, power, "VDD", -100, -1400, -100, -1300
+            pin: 2, io, "DQ0", 500, -1200, 400, -1200
+            pin: 3, power, "VDDQ", 0, -1400, 0, -1300
+            pin: 4, io, "DQ1", 500, -1100, 400, -1100
+            pin: 5, io, "DQ2", 500, -1000, 400, -1000
+            pin: 6, power, "VSSQ", 0, 1400, 0, 1300
+            pin: 7, io, "DQ3", 500, -900, 400, -900
+            pin: 8, io, "DQ4", 500, -800, 400, -800
+            pin: 10, io, "DQ5", 500, -700, 400, -700
+            pin: 11, io, "DQ6", 500, -600, 400, -600
+            pin: 13, io, "DQ7", 500, -500, 400, -500
+            pin: 15, input, "DQML", -500, 800, -400, 800
+            pin: 16, input, "~{WE}", -500, 1000, -400, 1000
+            pin: 17, input, "~{CAS}", -500, 1100, -400, 1100
+            pin: 18, input, "~{RAS}", -500, 1200, -400, 1200
+            pin: 19, input, "~{CS}", -500, 500, -400, 500
+            pin: 20, input, "BA0", -500, -1200, -400, -1200
+            pin: 21, input, "BA1", -500, -1100, -400, -1100
+            pin: 22, input, "A10", -500, 100, -400, 100
+            pin: 23, input, "A0", -500, -900, -400, -900
+            pin: 24, input, "A1", -500, -800, -400, -800
+            pin: 25, input, "A2", -500, -700, -400, -700
+            pin: 26, input, "A3", -500, -600, -400, -600
+            pin: 28, power, "VSS", -100, 1400, -100, 1300
+            pin: 29, input, "A4", -500, -500, -400, -500
+            pin: 30, input, "A5", -500, -400, -400, -400
+            pin: 31, input, "A6", -500, -300, -400, -300
+            pin: 32, input, "A7", -500, -200, -400, -200
+            pin: 33, input, "A8", -500, -100, -400, -100
+            pin: 34, input, "A9", -500, 0, -400, 0
+            pin: 35, input, "A11", -500, 200, -400, 200
+            pin: 36, input, "A12", -500, 300, -400, 300
+            pin: 37, input, "CKE", -500, 600, -400, 600
+            pin: 38, input, "CLK", -500, 700, -400, 700
+            pin: 39, input, "DQMH", -500, 900, -400, 900
+            pin: 42, io, "DQ8", 500, -400, 400, -400
+            pin: 44, io, "DQ9", 500, -300, 400, -300
+            pin: 45, io, "DQ10", 500, -200, 400, -200
+            pin: 47, io, "DQ11", 500, -100, 400, -100
+            pin: 48, io, "DQ12", 500, 0, 400, 0
+            pin: 50, io, "DQ13", 500, 100, 400, 100
+            pin: 51, io, "DQ14", 500, 200, 400, 200
+            pin: 53, io, "DQ15", 500, 300, 400, 300
+            label: params.refdes, -350, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+            description: "256M – (16M x 16 bit) Synchronous DRAM (SDRAM), TSOP-II-54"
+            datasheet: "https://www.micron.com/-/media/client/global/documents/products/data-sheet/dram/256mb_sdr.pdf"
+            value: "MT48LC16M16A2TG"
+            refdesPrefix: "U"
+
+# 256M – (32M x 8 bit) Synchronous DRAM (SDRAM), TSOP-II-54
+def MT48LC32M8A2TG():
+    return create component:
+        pins: 34
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1300, 800, 2600
+            pin: 1, power, "VDD", -100, -1400, -100, -1300
+            pin: 2, io, "DQ0", 500, -1200, 400, -1200
+            pin: 3, power, "VDDQ", 0, -1400, 0, -1300
+            pin: 5, io, "DQ1", 500, -1100, 400, -1100
+            pin: 6, power, "VSSQ", 0, 1400, 0, 1300
+            pin: 8, io, "DQ2", 500, -1000, 400, -1000
+            pin: 11, io, "DQ3", 500, -900, 400, -900
+            pin: 16, input, "~{WE}", -500, 1000, -400, 1000
+            pin: 17, input, "~{CAS}", -500, 1100, -400, 1100
+            pin: 18, input, "~{RAS}", -500, 1200, -400, 1200
+            pin: 19, input, "~{CS}", -500, 500, -400, 500
+            pin: 20, input, "BA0", -500, -1200, -400, -1200
+            pin: 21, input, "BA1", -500, -1100, -400, -1100
+            pin: 22, input, "A10", -500, 100, -400, 100
+            pin: 23, input, "A0", -500, -900, -400, -900
+            pin: 24, input, "A1", -500, -800, -400, -800
+            pin: 25, input, "A2", -500, -700, -400, -700
+            pin: 26, input, "A3", -500, -600, -400, -600
+            pin: 28, power, "VSS", -100, 1400, -100, 1300
+            pin: 29, input, "A4", -500, -500, -400, -500
+            pin: 30, input, "A5", -500, -400, -400, -400
+            pin: 31, input, "A6", -500, -300, -400, -300
+            pin: 32, input, "A7", -500, -200, -400, -200
+            pin: 33, input, "A8", -500, -100, -400, -100
+            pin: 34, input, "A9", -500, 0, -400, 0
+            pin: 35, input, "A11", -500, 200, -400, 200
+            pin: 36, input, "A12", -500, 300, -400, 300
+            pin: 37, input, "CKE", -500, 600, -400, 600
+            pin: 38, input, "CLK", -500, 700, -400, 700
+            pin: 39, input, "DQM", -500, 900, -400, 900
+            pin: 44, io, "DQ4", 500, -800, 400, -800
+            pin: 47, io, "DQ5", 500, -700, 400, -700
+            pin: 50, io, "DQ6", 500, -600, 400, -600
+            pin: 53, io, "DQ7", 500, -500, 400, -500
+            label: params.refdes, -350, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+            description: "256M – (32M x 8 bit) Synchronous DRAM (SDRAM), TSOP-II-54"
+            datasheet: "https://www.micron.com/-/media/client/global/documents/products/data-sheet/dram/256mb_sdr.pdf"
+            value: "MT48LC32M8A2TG"
+            refdesPrefix: "U"
+
+# 256M – (64M x 4 bit) Synchronous DRAM (SDRAM), TSOP-II-54
+def MT48LC64M4A2TG():
+    return create component:
+        pins: 30
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1300, 800, 2600
+            pin: 1, power, "VDD", -100, -1400, -100, -1300
+            pin: 3, power, "VDDQ", 0, -1400, 0, -1300
+            pin: 5, io, "DQ0", 500, -1200, 400, -1200
+            pin: 6, power, "VSSQ", 0, 1400, 0, 1300
+            pin: 11, io, "DQ1", 500, -1100, 400, -1100
+            pin: 16, input, "~{WE}", -500, 1000, -400, 1000
+            pin: 17, input, "~{CAS}", -500, 1100, -400, 1100
+            pin: 18, input, "~{RAS}", -500, 1200, -400, 1200
+            pin: 19, input, "~{CS}", -500, 500, -400, 500
+            pin: 20, input, "BA0", -500, -1200, -400, -1200
+            pin: 21, input, "BA1", -500, -1100, -400, -1100
+            pin: 22, input, "A10", -500, 100, -400, 100
+            pin: 23, input, "A0", -500, -900, -400, -900
+            pin: 24, input, "A1", -500, -800, -400, -800
+            pin: 25, input, "A2", -500, -700, -400, -700
+            pin: 26, input, "A3", -500, -600, -400, -600
+            pin: 28, power, "VSS", -100, 1400, -100, 1300
+            pin: 29, input, "A4", -500, -500, -400, -500
+            pin: 30, input, "A5", -500, -400, -400, -400
+            pin: 31, input, "A6", -500, -300, -400, -300
+            pin: 32, input, "A7", -500, -200, -400, -200
+            pin: 33, input, "A8", -500, -100, -400, -100
+            pin: 34, input, "A9", -500, 0, -400, 0
+            pin: 35, input, "A11", -500, 200, -400, 200
+            pin: 36, input, "A12", -500, 300, -400, 300
+            pin: 37, input, "CKE", -500, 600, -400, 600
+            pin: 38, input, "CLK", -500, 700, -400, 700
+            pin: 39, input, "DQM", -500, 900, -400, 900
+            pin: 44, io, "DQ2", 500, -1000, 400, -1000
+            pin: 50, io, "DQ3", 500, -900, 400, -900
+            label: params.refdes, -350, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+            description: "256M – (64M x 4 bit) Synchronous DRAM (SDRAM), TSOP-II-54"
+            datasheet: "https://www.micron.com/-/media/client/global/documents/products/data-sheet/dram/256mb_sdr.pdf"
+            value: "MT48LC64M4A2TG"
+            refdesPrefix: "U"
+
+# 262144 x 1 bit Dynamic RAM, 100/120/150ns access time, single 5V ±10% power supply, TTL compatible inputs, DIP-16
+def TMM41256AP():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -600, 800, 1200
+            pin: 1, input, "A8", -500, 500, -400, 500
+            pin: 2, input, "D_{IN}", -500, -500, -400, -500
+            pin: 3, input, "~{WRITE}", 500, -100, 400, -100
+            pin: 4, input, "~{RAS}", 500, -300, 400, -300
+            pin: 5, input, "A0", -500, -300, -400, -300
+            pin: 6, input, "A2", -500, -100, -400, -100
+            pin: 7, input, "A1", -500, -200, -400, -200
+            pin: 8, power, "V_{CC}", 0, -700, 0, -600
+            pin: 9, input, "A7", -500, 400, -400, 400
+            pin: 10, input, "A5", -500, 200, -400, 200
+            pin: 11, input, "A4", -500, 100, -400, 100
+            pin: 12, input, "A3", -500, 0, -400, 0
+            pin: 13, input, "A6", -500, 300, -400, 300
+            pin: 14, io, "D_{OUT}", 500, -500, 400, -500
+            pin: 15, input, "~{CAS}", 500, -200, 400, -200
+            pin: 16, power, "V_{SS}", 0, 700, 0, 600
+            label: params.refdes, -400, -640, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-16_W7.62mm"
+            description: "262144 x 1 bit Dynamic RAM, 100/120/150ns access time, single 5V ±10% power supply, TTL compatible inputs, DIP-16"
+            datasheet: "https://minuszerodegrees.net/memory/41256/datasheet_TMM41256A.pdf"
+            value: "TMM41256AP"
+            refdesPrefix: "U"
+
+# 128Mb Synchronous DRAM, 2 Mb x 16 b x 4 Banks, 200 MHz, TSOP-II-54
+def W9812G6KHNegative5():
+    return create component:
+        pins: 42
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1200, 900, 2400
+            pin: 1, power, "VDD", 100, -1300, 100, -1200
+            pin: 2, io, "DQ0", 600, -1100, 500, -1100
+            pin: 3, power, "VDDQ", 0, -1300, 0, -1200
+            pin: 4, io, "DQ1", 600, -1000, 500, -1000
+            pin: 5, io, "DQ2", 600, -900, 500, -900
+            pin: 6, power, "VSSQ", 0, 1300, 0, 1200
+            pin: 7, io, "DQ3", 600, -800, 500, -800
+            pin: 8, io, "DQ4", 600, -700, 500, -700
+            pin: 10, io, "DQ5", 600, -600, 500, -600
+            pin: 11, io, "DQ6", 600, -500, 500, -500
+            pin: 13, io, "DQ7", 600, -400, 500, -400
+            pin: 15, input, "LDQM", -500, 700, -400, 700
+            pin: 16, input, "~{WE}", -500, 900, -400, 900
+            pin: 17, input, "~{CAS}", -500, 1000, -400, 1000
+            pin: 18, input, "~{RAS}", -500, 1100, -400, 1100
+            pin: 19, input, "~{CS}", -500, 400, -400, 400
+            pin: 20, input, "BS0", -500, -1100, -400, -1100
+            pin: 21, input, "BS1", -500, -1000, -400, -1000
+            pin: 22, input, "A10/AP", -500, 100, -400, 100
+            pin: 23, input, "A0", -500, -900, -400, -900
+            pin: 24, input, "A1", -500, -800, -400, -800
+            pin: 25, input, "A2", -500, -700, -400, -700
+            pin: 26, input, "A3", -500, -600, -400, -600
+            pin: 28, power, "VSS", 100, 1300, 100, 1200
+            pin: 29, input, "A4", -500, -500, -400, -500
+            pin: 30, input, "A5", -500, -400, -400, -400
+            pin: 31, input, "A6", -500, -300, -400, -300
+            pin: 32, input, "A7", -500, -200, -400, -200
+            pin: 33, input, "A8", -500, -100, -400, -100
+            pin: 34, input, "A9", -500, 0, -400, 0
+            pin: 35, input, "A11", -500, 200, -400, 200
+            pin: 37, input, "CKE", -500, 500, -400, 500
+            pin: 38, input, "CLK", -500, 600, -400, 600
+            pin: 39, input, "UDQM", -500, 800, -400, 800
+            pin: 42, io, "DQ8", 600, -300, 500, -300
+            pin: 44, io, "DQ9", 600, -200, 500, -200
+            pin: 45, io, "DQ10", 600, -100, 500, -100
+            pin: 47, io, "DQ11", 600, 0, 500, 0
+            pin: 48, io, "DQ12", 600, 100, 500, 100
+            pin: 50, io, "DQ13", 600, 200, 500, 200
+            pin: 51, io, "DQ14", 600, 300, 500, 300
+            pin: 53, io, "DQ15", 600, 400, 500, 400
+            label: params.refdes, -400, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+            description: "128Mb Synchronous DRAM, 2 Mb x 16 b x 4 Banks, 200 MHz, TSOP-II-54"
+            datasheet: "https://www.winbond.com/resource-files/da00-w9812g6khc1.pdf"
+            value: "W9812G6KH-5"
+            refdesPrefix: "U"
+
+# 8192 x 8-bit Static NMOS XRAM, 120/150/200ns access time, 5V ±10% supply, DIP-28 (600 mil)
+def uPD4168C():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1600
+            pin: 1, input, "~{RFSH}", 500, 700, 400, 700
+            pin: 2, input, "A_{12}", -500, 500, -400, 500
+            pin: 3, input, "A_{7}", -500, 0, -400, 0
+            pin: 4, input, "A_{6}", -500, -100, -400, -100
+            pin: 5, input, "A_{5}", -500, -200, -400, -200
+            pin: 6, input, "A_{4}", -500, -300, -400, -300
+            pin: 7, input, "A_{3}", -500, -400, -400, -400
+            pin: 8, input, "A_{2}", -500, -500, -400, -500
+            pin: 9, input, "A_{1}", -500, -600, -400, -600
+            pin: 10, input, "A_{0}", -500, -700, -400, -700
+            pin: 11, io, "I/O_{0}", 500, -700, 400, -700
+            pin: 12, io, "I/O_{1}", 500, -600, 400, -600
+            pin: 13, io, "I/O_{2}", 500, -500, 400, -500
+            pin: 14, power, "GND", 0, 900, 0, 800
+            pin: 15, io, "I/O_{3}", 500, -400, 400, -400
+            pin: 16, io, "I/O_{4}", 500, -300, 400, -300
+            pin: 17, io, "I/O_{5}", 500, -200, 400, -200
+            pin: 18, io, "I/O_{6}", 500, -100, 400, -100
+            pin: 19, io, "I/O_{7}", 500, 0, 400, 0
+            pin: 20, input, "~{CE}", 500, 200, 400, 200
+            pin: 21, input, "A_{10}", -500, 300, -400, 300
+            pin: 22, input, "~{OE}", 500, 500, 400, 500
+            pin: 23, input, "A_{11}", -500, 400, -400, 400
+            pin: 24, input, "A_{9}", -500, 200, -400, 200
+            pin: 25, input, "A_{8}", -500, 100, -400, 100
+            pin: 26, input, "CS", 500, 300, 400, 300
+            pin: 27, input, "~{WE}", 500, 600, 400, 600
+            pin: 28, power, "V_{CC}", 0, -900, 0, -800
+            label: params.refdes, -400, -825, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W15.24mm"
+            description: "8192 x 8-bit Static NMOS XRAM, 120/150/200ns access time, 5V ±10% supply, DIP-28 (600 mil)"
+            datasheet: "https://archive.org/details/bitsavers_necdataBooBook_14399588/page/n233/mode/2up"
+            value: "uPD4168C"
+            refdesPrefix: "U"
+
+# 32K x 8-bit Static CMOS XRAM, 100/120/150ns access time, 5V ±10% supply, DIP-28 (600 mil)
+def uPD42832C():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1600
+            pin: 1, input, "A_{14}", -500, 700, -400, 700
+            pin: 2, input, "A_{12}", -500, 500, -400, 500
+            pin: 3, input, "A_{7}", -500, 0, -400, 0
+            pin: 4, input, "A_{6}", -500, -100, -400, -100
+            pin: 5, input, "A_{5}", -500, -200, -400, -200
+            pin: 6, input, "A_{4}", -500, -300, -400, -300
+            pin: 7, input, "A_{3}", -500, -400, -400, -400
+            pin: 8, input, "A_{2}", -500, -500, -400, -500
+            pin: 9, input, "A_{1}", -500, -600, -400, -600
+            pin: 10, input, "A_{0}", -500, -700, -400, -700
+            pin: 11, io, "I/O_{0}", 500, -700, 400, -700
+            pin: 12, io, "I/O_{1}", 500, -600, 400, -600
+            pin: 13, io, "I/O_{2}", 500, -500, 400, -500
+            pin: 14, power, "GND", 0, 900, 0, 800
+            pin: 15, io, "I/O_{3}", 500, -400, 400, -400
+            pin: 16, io, "I/O_{4}", 500, -300, 400, -300
+            pin: 17, io, "I/O_{5}", 500, -200, 400, -200
+            pin: 18, io, "I/O_{6}", 500, -100, 400, -100
+            pin: 19, io, "I/O_{7}", 500, 0, 400, 0
+            pin: 20, input, "~{CE}", 500, 200, 400, 200
+            pin: 21, input, "A_{10}", -500, 300, -400, 300
+            pin: 22, input, "~{OE}/~{RFSH}", 500, 400, 400, 400
+            pin: 23, input, "A_{11}", -500, 400, -400, 400
+            pin: 24, input, "A_{9}", -500, 200, -400, 200
+            pin: 25, input, "A_{8}", -500, 100, -400, 100
+            pin: 26, input, "A_{13}", -500, 600, -400, 600
+            pin: 27, input, "~{WE}", 500, 500, 400, 500
+            pin: 28, power, "V_{DD}", 0, -900, 0, -800
+            label: params.refdes, -350, -860, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W15.24mm"
+            description: "32K x 8-bit Static CMOS XRAM, 100/120/150ns access time, 5V ±10% supply, DIP-28 (600 mil)"
+            datasheet: "https://archive.org/details/bitsavers_necdataBooBook_14399588/page/n241/mode/2up"
+            value: "uPD42832C"
+            refdesPrefix: "U"
+
+# 8192 x 8-bit Static CMOS RAM, 100/120/150ns access time, 5V ±10% supply, DIP-28 (300 mil)
+def uPD4364CX():
+    return create component:
+        pins: 27
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -800, 800, 1600
+            pin: 2, input, "A_{12}", -500, 500, -400, 500
+            pin: 3, input, "A_{7}", -500, 0, -400, 0
+            pin: 4, input, "A_{6}", -500, -100, -400, -100
+            pin: 5, input, "A_{5}", -500, -200, -400, -200
+            pin: 6, input, "A_{4}", -500, -300, -400, -300
+            pin: 7, input, "A_{3}", -500, -400, -400, -400
+            pin: 8, input, "A_{2}", -500, -500, -400, -500
+            pin: 9, input, "A_{1}", -500, -600, -400, -600
+            pin: 10, input, "A_{0}", -500, -700, -400, -700
+            pin: 11, io, "I/O_{1}", 500, -700, 400, -700
+            pin: 12, io, "I/O_{2}", 500, -600, 400, -600
+            pin: 13, io, "I/O_{3}", 500, -500, 400, -500
+            pin: 14, power, "GND", 0, 900, 0, 800
+            pin: 15, io, "I/O_{4}", 500, -400, 400, -400
+            pin: 16, io, "I/O_{5}", 500, -300, 400, -300
+            pin: 17, io, "I/O_{6}", 500, -200, 400, -200
+            pin: 18, io, "I/O_{7}", 500, -100, 400, -100
+            pin: 19, io, "I/O_{8}", 500, 0, 400, 0
+            pin: 20, input, "~{CE_{1}}", 500, 200, 400, 200
+            pin: 21, input, "A_{10}", -500, 300, -400, 300
+            pin: 22, input, "~{OE}", 500, 500, 400, 500
+            pin: 23, input, "A_{11}", -500, 400, -400, 400
+            pin: 24, input, "A_{9}", -500, 200, -400, 200
+            pin: 25, input, "A_{8}", -500, 100, -400, 100
+            pin: 26, input, "CE_{2}", 500, 300, 400, 300
+            pin: 27, input, "~{WE}", 500, 600, 400, 600
+            pin: 28, power, "V_{CC}", 0, -900, 0, -800
+            label: params.refdes, -400, -825, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-28_W7.62mm"
+            description: "8192 x 8-bit Static CMOS RAM, 100/120/150ns access time, 5V ±10% supply, DIP-28 (300 mil)"
+            datasheet: "https://www.silicon-ark.co.uk/datasheets/upd4364-datasheet-nec.pdf"
+            value: "uPD4364CX"
+            refdesPrefix: "U"
+
+# Microchip 2 Mbit SRAM Memory, up to 143MHz, 1.7-3.6V supply, DIP-8
+def _23AA02MNegativeIP():
+    comp = _23AA02MNegativeISN()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/23AA02M-23LCV02M-2-Mbit-SPI-SDI-SQI-143-Mhz-Serial-RAM-DS20006861.pdf"
+    return comp
+
+# Microchip 2 Mbit SRAM Memory, up to 143MHz, 1.7-3.6V supply, TSSOP-8
+def _23AA02MNegativeIST():
+    comp = _23AA02MNegativeISN()
+    comp.footprint = "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/23AA02M-23LCV02M-2-Mbit-SPI-SDI-SQI-143-Mhz-Serial-RAM-DS20006861.pdf"
+    return comp
+
+# 16 Mbit / 2M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)
+def APS1604MNegative3SQRxNegativeSN():
+    comp = APS1604MNegativeSQRxNegativeSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS1604M_3SQR_v2_7_PKG-1954896.pdf"
+    return comp
+
+# 16 Mbit / 2M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, USON-8 (XSON-8)
+def APS1604MNegative3SQRxNegativeZR():
+    comp = APS1604MNegativeSQRxNegativeZR()
+    comp.footprint = "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm"
+    comp.datasheet = "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS1604M_3SQR_v2_7_PKG-1954896.pdf"
+    return comp
+
+# 64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 144MHz, 1.62-1.98V supply, SOIC-8 (SOP-8)
+def APS6404LNegativeSQRxNegativeSN():
+    comp = APS1604MNegativeSQRxNegativeSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.apmemory.com/en/downloadFiles/0324112120mm608993"
+    return comp
+
+# 64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 144MHz, 1.62-1.98V supply, USON-8 (XSON-8)
+def APS6404LNegativeSQRxNegativeZR():
+    comp = APS1604MNegativeSQRxNegativeZR()
+    comp.footprint = "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm"
+    comp.datasheet = "https://www.apmemory.com/en/downloadFiles/0324112120mm608993"
+    return comp
+
+# 1-Mbit (128K X 8-bit) Low Power CMOS SRAM, single 2.7V ~ 5.5V power supply, 55ns, SOP-32
+def AS6C1008NegativexxS():
+    comp = AS6C1008NegativexxP()
+    comp.footprint = "Package_SO:SOP-32_11.305x20.495mm_P1.27mm"
+    comp.datasheet = "https://www.alliancememory.com/wp-content/uploads/pdf/AS6C1008_Mar_2023V1.2.pdf"
+    return comp
+
+# 1-Mbit (128K X 8-bit) Low Power CMOS SRAM, single 2.7V ~ 5.5V power supply, 55ns, TSOP-I-32
+def AS6C1008NegativexxST():
+    comp = AS6C1008NegativexxT()
+    comp.footprint = "Package_SO:TSOP-I-32_11.8x8mm_P0.5mm"
+    comp.datasheet = "https://www.alliancememory.com/wp-content/uploads/pdf/AS6C1008_Mar_2023V1.2.pdf"
+    return comp
+
+# 5V 1-Mbit (128K x 8-bit) FAST Asynchronous SRAM, 10/12/15/20ns, SOJ-32 (400 mil)
+def AS7C1024BNegativexxJ():
+    comp = HM628128_DIP32_SOP32()
+    comp.footprint = "Package_SO:SOJ-32_10.16x20.955mm_P1.27mm"
+    comp.datasheet = "https://www.alliancememory.com/wp-content/uploads/pdf/sram/fa/AS7C1024B_March2022_v3.0.pdf"
+    return comp
+
+# 5V 1-Mbit (128K x 8-bit) FAST Asynchronous SRAM, 10/12/15/20ns, TSOP-I-32
+def AS7C1024BNegativexxT():
+    comp = HM628128_TSOP32()
+    comp.footprint = "Package_SO:TSOP-I-32_18.4x8mm_P0.5mm"
+    comp.datasheet = "https://www.alliancememory.com/wp-content/uploads/pdf/sram/fa/AS7C1024B_March2022_v3.0.pdf"
+    return comp
+
+# 3.3V 1-Mbit (128K X 8-bit) CMOS SRAM, 10/12/15/20ns, SOJ-32 (400 mil)
+def AS7C31024BNegativexxJ():
+    comp = HM628128_DIP32_SOP32()
+    comp.footprint = "Package_SO:SOJ-32_10.16x20.955mm_P1.27mm"
+    comp.datasheet = "https://www.alliancememory.com/wp-content/uploads/pdf/sram/fa/AS7C31024B.V1.2.pdf"
+    return comp
+
+# 3.3V 1-Mbit (128K X 8-bit) CMOS SRAM, 10/12/15/20ns, TSOP-I-32
+def AS7C31024BNegativexxT():
+    comp = HM628128_TSOP32()
+    comp.footprint = "Package_SO:TSOP-I-32_18.4x8mm_P0.5mm"
+    comp.datasheet = "https://www.alliancememory.com/wp-content/uploads/pdf/sram/fa/AS7C31024B.V1.2.pdf"
+    return comp
+
+# 1-Mbit (128K x 8-bit) Static RAM, VCC = 2.2..3.6V, 45ns, SOIC-32 (SOP-32)
+def CY62128EV30xxNegativexxS():
+    comp = HM628128_DIP32_SOP32()
+    comp.footprint = "Package_SO:SOP-32_11.305x20.495mm_P1.27mm"
+    comp.datasheet = "https://www.infineon.com/dgdl/Infineon-CY62128EV30_MoBL_1_Mbit_(128K_X_8)_Static_RAM-DataSheet-v17_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ebe867f322f"
+    return comp
+
+# 1-Mbit (128K x 8-bit) Static RAM, VCC = 2.2..3.6V, 45ns, TSOP-I-32
+def CY62128EV30xxNegativexxZ():
+    comp = HM628128_TSOP32()
+    comp.footprint = "Package_SO:TSOP-I-32_18.4x8mm_P0.5mm"
+    comp.datasheet = "https://www.infineon.com/dgdl/Infineon-CY62128EV30_MoBL_1_Mbit_(128K_X_8)_Static_RAM-DataSheet-v17_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ebe867f322f"
+    return comp
+
+# 1-Mbit (128K x 8-bit) Static RAM, VCC = 4.5..5.5V, 45/55ns, SOIC-32 (SOP-32)
+def CY62128ExxNegativexxS():
+    comp = HM628128_DIP32_SOP32()
+    comp.footprint = "Package_SO:SOP-32_11.305x20.495mm_P1.27mm"
+    comp.datasheet = "https://www.infineon.com/dgdl/Infineon-CY62128E_MoBL_1-Mbit_(128_K_8)_Static_RAM-DataSheet-v17_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ebe7dc7321d"
+    return comp
+
+# 1-Mbit (128K x 8-bit) Static RAM, VCC = 4.5..5.5V, 45/55ns, TSOP-I-32
+def CY62128ExxNegativexxZ():
+    comp = HM628128_TSOP32()
+    comp.footprint = "Package_SO:TSOP-I-32_18.4x8mm_P0.5mm"
+    comp.datasheet = "https://www.infineon.com/dgdl/Infineon-CY62128E_MoBL_1-Mbit_(128_K_8)_Static_RAM-DataSheet-v17_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ebe7dc7321d"
+    return comp
+
+# 256K (32K x 8) Static RAM, 70ns, DIP-28
+def CY62256Negative70PC():
+    comp = KM62256CLP()
+    comp.footprint = "Package_DIP:DIP-28_W15.24mm"
+    comp.datasheet = "https://ecee.colorado.edu/~mcclurel/Cypress_SRAM_CY62256.pdf"
+    return comp
+
+# 512M x 16-bit (8 Gbit) CMOS Double Data Rate IV Synchronous RAM, FBGA-96
+def H5AN8G6NAFRNegativexxC():
+    comp = MT40A512M16JY()
+    comp.footprint = "Package_BGA:FBGA-96_7.5x13mm_Layout9x16_P0.8mm"
+    comp.datasheet = "https://www.lcsc.com/datasheet/lcsc_datasheet_2003241832_SK-HYNIX-H5AN8G6NAFR-UHC_C499916.pdf"
+    return comp
+
+# 32,768-word × 8-bit High Speed CMOS Static RAM, 70ns, DIP-28
+def HM62256BLP():
+    comp = KM62256CLP()
+    comp.footprint = "Package_DIP:DIP-28_W15.24mm"
+    comp.datasheet = "https://web.mit.edu/6.115/www/document/62256.pdf"
+    return comp
+
+# 128K-word x 8-bit High-Speed CMOS Static RAM, 55/70ns, 5V supply, DIP-32/SOP-32
+def HM628128D_DIP32_SOP32():
+    comp = HM628128_DIP32_SOP32()
+    comp.datasheet = "http://www.futurlec.com/Datasheet/Memory/628128.pdf"
+    return comp
+
+# 128K-word x 8-bit High-Speed CMOS Static RAM, 55/70ns, 5V supply, TSOP-I-32
+def HM628128D_TSOP32():
+    comp = HM628128_TSOP32()
+    comp.datasheet = "http://www.futurlec.com/Datasheet/Memory/628128.pdf"
+    return comp
+
+# Not in Production, 8Kx8 bit Static RAM, 70/85/100/120/150ns, DIP-28
+def HY6264AxJ():
+    comp = HY6264AxP()
+    comp.footprint = "Package_SO:SOP-28_8.4x18.16mm_P1.27mm"
+    comp.datasheet = "https://www.farnell.com/datasheets/2159.pdf"
+    return comp
+
+def IDT7202():
+    comp = IDT7201()
+    return comp
+
+# 2048x9 CMOS Asynchronous FIFO, DIP-28
+def IDT7203():
+    comp = IDT7204()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://www.idt.com/document/7203-7208-datasheet"
+    return comp
+
+# 8192x9 CMOS Asynchronous FIFO, DIP-28
+def IDT7205():
+    comp = IDT7204()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://www.idt.com/document/7203-7208-datasheet"
+    return comp
+
+# 16384x9 CMOS Asynchronous FIFO, DIP-28
+def IDT7206():
+    comp = IDT7204()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://www.idt.com/document/7203-7208-datasheet"
+    return comp
+
+# 32768x9 CMOS Asynchronous FIFO, DIP-28
+def IDT7207():
+    comp = IDT7204()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://www.idt.com/document/7203-7208-datasheet"
+    return comp
+
+# 65536x9 CMOS Asynchronous FIFO, DIP-28
+def IDT7208():
+    comp = IDT7204()
+    comp.footprint = "Package_DIP:DIP-28_W7.62mm"
+    comp.datasheet = "http://www.idt.com/document/7203-7208-datasheet"
+    return comp
+
+# 64Mb Synchronous DRAM, 1 Mb x 16 b x 4 Banks, Alloy42 leadframe plated with matte Sn, TSOP-II-54
+def IS42S16400JNegativexT():
+    comp = IS42S16400JNegativexC()
+    comp.footprint = "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+    comp.datasheet = "http://www.issi.com/WW/pdf/42-45S16400J.pdf"
+    return comp
+
+# 256Mx32 bit Low Power Double Data Rate 4X (LPDDR4X) SDRAM, 1600 MHz, Industrial, BGA-200
+def IS43LQ32256ALNegative062BLI():
+    comp = IS43LQ32256ANegative062BLI()
+    comp.footprint = "Package_BGA:BGA-200_10x14.5mm_Layout12x22_P0.8x0.65mm"
+    comp.datasheet = "http://www.issi.com/WW/pdf/43-46LQ32256AL-AL.pdf"
+    return comp
+
+# 512K x 8 HIGH-SPEED CMOS STATIC RAM, 25ns, TSOP II-32
+def IS61C5128ASNegative25TLI():
+    comp = IS61C5128ASNegative25QLI()
+    comp.footprint = "Package_SO:TSOP-II-32_21.0x10.2mm_P1.27mm"
+    comp.datasheet = "http://www.issi.com/WW/pdf/61-64C5128AL.pdf"
+    return comp
+
+# 512K x 8 HIGH-SPEED CMOS STATIC RAM, 12ns, TSOP II-44
+def IS64C5128ALNegative12CTLA3():
+    comp = IS61C5128ALNegative10TLI()
+    comp.footprint = "Package_SO:TSOP-II-44_10.16x18.41mm_P0.8mm"
+    comp.datasheet = "http://www.issi.com/WW/pdf/61-64C5128AL.pdf"
+    return comp
+
+# 512K x 8 HIGH-SPEED CMOS STATIC RAM, 12ns, SOJ-36
+def IS64C5128ALNegative12KLA3():
+    comp = IS61C5128ALNegative10KLI()
+    comp.footprint = "Package_SO:SOJ-36_10.16x23.495mm_P1.27mm"
+    comp.datasheet = "http://www.issi.com/WW/pdf/61-64C5128AL.pdf"
+    return comp
+
+# 32Kx8 bit Low Power CMOS Static RAM, 25/45ns, Automotive
+def IS65C256AL():
+    comp = IS62C256AL()
+    comp.footprint = "Package_SO:SOP-28_8.4x18.16mm_P1.27mm"
+    comp.datasheet = "https://www.issi.com/WW/pdf/62-65C256AL.pdf"
+    return comp
+
+# 128K x 8-bit High-Speed CMOS Static RAM, IS61C1024AL (commercial and industrial) / IS64C1024AL (automotive), VDD = 5V ±10%, 12/15ns, SOJ-32 (300 mil)
+def IS6xC1024ALNegativexxJ():
+    comp = HM628128_DIP32_SOP32()
+    comp.footprint = "Package_SO:SOJ-32_7.62x20.955mm_P1.27mm"
+    comp.datasheet = "https://www.digikey.com/htmldatasheets/production/74798/0/0/1/IS6xC1024AL.pdf"
+    return comp
+
+# 128K x 8-bit High-Speed CMOS Static RAM, IS61C1024AL (commercial and industrial) / IS64C1024AL (automotive), VDD = 5V ±10%, 12/15ns, TSOP-I-32
+def IS6xC1024ALNegativexxT():
+    comp = HM628128_TSOP32()
+    comp.footprint = "Package_SO:TSOP-I-32_18.4x8mm_P0.5mm"
+    comp.datasheet = "https://www.issi.com/WW/pdf/61-64C1024AL.pdf"
+    return comp
+
+# 5 V, 16 kbit (2 Kb x 8) ZEROPOWER® SRAM, DIP-24
+def M48Zx2():
+    comp = M48Tx2()
+    comp.footprint = "Package_DIP:DIP-24_18.0mmx34.29mm_W15.24mm"
+    comp.datasheet = "https://www.mouser.at/datasheet/2/389/m48z02-1849661.pdf"
+    return comp
+
+# 512M x 16-bit (8 Gbit) CMOS Double Data Rate IV Synchronous RAM, Rev. D / E / H, FBGA-96
+def MT40A512M16LY():
+    comp = MT40A512M16JY()
+    comp.footprint = "Package_BGA:Micron_FBGA-96_7.5x13.5mm_Layout9x16_P0.8mm"
+    comp.datasheet = "https://eu.mouser.com/datasheet/2/671/8gb_ddr4_sdram-3178955.pdf"
+    return comp
+
+# 512M x 16-bit (8 Gbit) CMOS Double Data Rate IV Synchronous RAM, Rev. J / R, FBGA-96
+def MT40A512M16TB():
+    comp = MT40A512M16JY()
+    comp.footprint = "Package_BGA:FBGA-96_7.5x13mm_Layout9x16_P0.8mm"
+    comp.datasheet = "https://eu.mouser.com/datasheet/2/671/8gb_ddr4_sdram-3178955.pdf"
+    return comp
+
+# 32M x 16-bit x 8 Banks (4-Gbit / 512 MB) DDR3L SDRAM, 1.35V nominal supply voltage, Rev. E, FBGA-96 (9x14mm)
+def MT41K256M16HA():
+    comp = MT41K256M16LY()
+    comp.footprint = "Package_BGA:Micron_FBGA-96_9x14mm_Layout9x16_P0.8mm"
+    comp.datasheet = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6128/MT41K1G4_MT41K512M8_MT41K256M16_RevR_Sep2018.pdf"
+    return comp
+
+# 32M x 16-bit x 8 Banks (4-Gbit / 512 MB) DDR3L SDRAM, 1.35V nominal supply voltage, Rev. P, FBGA-96 (8x14mm)
+def MT41K256M16TW():
+    comp = MT41K256M16LY()
+    comp.footprint = "Package_BGA:Micron_FBGA-96_8x14mm_Layout9x16_P0.8mm"
+    comp.datasheet = "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6128/MT41K1G4_MT41K512M8_MT41K256M16_RevR_Sep2018.pdf"
+    return comp
+
+# 256M – (16M x 16 bit) Synchronous DRAM (SDRAM), TSOP-II-54
+def MT48LC16M16A2P():
+    comp = MT48LC16M16A2TG()
+    comp.footprint = "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+    comp.datasheet = "https://www.micron.com/-/media/client/global/documents/products/data-sheet/dram/256mb_sdr.pdf"
+    return comp
+
+# 256M – (32M x 8 bit) Synchronous DRAM (SDRAM), TSOP-II-54
+def MT48LC32M8A2P():
+    comp = MT48LC32M8A2TG()
+    comp.footprint = "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+    comp.datasheet = "https://www.micron.com/-/media/client/global/documents/products/data-sheet/dram/256mb_sdr.pdf"
+    return comp
+
+# 256M – (64M x 4 bit) Synchronous DRAM (SDRAM), TSOP-II-54
+def MT48LC64M4A2P():
+    comp = MT48LC64M4A2TG()
+    comp.footprint = "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+    comp.datasheet = "https://www.micron.com/-/media/client/global/documents/products/data-sheet/dram/256mb_sdr.pdf"
+    return comp
+
+# 1-Mbit Advanced Low Power SRAM (128K x 8-bit), operating voltage 5V, 55/70ns, TSOP-32
+def R1LP0108ESF():
+    comp = AS6C1008NegativexxT()
+    comp.footprint = "Package_SO:TSOP-I-32_18.4x8mm_P0.5mm"
+    comp.datasheet = "https://www.renesas.com/en/document/dst/r1lp0108e-series-datasheet"
+    return comp
+
+# 1-Mbit Advanced Low Power SRAM (128K x 8-bit), operating voltage 5V, 55/70ns, SOP-32
+def R1LP0108ESN():
+    comp = AS6C1008NegativexxP()
+    comp.footprint = "Package_SO:Renesas_SOP-32_11.4x20.75mm_P1.27mm"
+    comp.datasheet = "https://www.renesas.com/en/document/dst/r1lp0108e-series-datasheet"
+    return comp
+
+# 32K x 8-bit CMOS Pseudo-Static RAM, 85/100/120ns access time, 5V ±10% supply, DIP-28 (600 mil)
+def TC51832P():
+    comp = uPD42832C()
+    comp.footprint = "Package_DIP:DIP-28_W15.24mm"
+    comp.datasheet = "https://retrocdn.net/images/2/28/TC51832_datasheet.pdf"
+    return comp
+
+# 128Mb Synchronous DRAM, 2 Mb x 16 b x 4 Banks, 166 MHz, TSOP-II-54
+def W9812G6KHNegative6():
+    comp = W9812G6KHNegative5()
+    comp.footprint = "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+    comp.datasheet = "https://www.winbond.com/resource-files/da00-w9812g6khc1.pdf"
+    return comp
+
+# 128Mb Synchronous DRAM, 2 Mb x 16 b x 4 Banks, 166 MHz, TSOP-II-54
+def W9812G6KHNegative6I():
+    comp = W9812G6KHNegative5()
+    comp.footprint = "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+    comp.datasheet = "https://www.winbond.com/resource-files/da00-w9812g6khc1.pdf"
+    return comp
+
+# 128Mb Synchronous DRAM, 2 Mb x 16 b x 4 Banks, 133 MHz, TSOP-II-54
+def W9812G6KHNegative75():
+    comp = W9812G6KHNegative5()
+    comp.footprint = "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+    comp.datasheet = "https://www.winbond.com/resource-files/da00-w9812g6khc1.pdf"
+    return comp
+
+# 64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)
+def APS6404LNegative3SQRxNegativeSN():
+    comp = APS6404LNegativeSQRxNegativeSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf"
+    return comp
+
+# 64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, USON-8 (XSON-8)
+def APS6404LNegative3SQRxNegativeZR():
+    comp = APS6404LNegativeSQRxNegativeZR()
+    comp.footprint = "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm"
+    comp.datasheet = "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf"
+    return comp
+
+# 5V 1-Mbit (128K x 8-bit) FAST Asynchronous SRAM, 10/12/15/20ns, SOJ-32 (300 mil)
+def AS7C1024BNegativexxTJ():
+    comp = AS7C1024BNegativexxJ()
+    comp.footprint = "Package_SO:SOJ-32_7.62x20.955mm_P1.27mm"
+    comp.datasheet = "https://www.alliancememory.com/wp-content/uploads/pdf/sram/fa/AS7C1024B_March2022_v3.0.pdf"
+    return comp
+
+# 3.3V 1-Mbit (128K X 8-bit) CMOS SRAM, 10/12/15/20ns, TSOP-I-32
+def AS7C31024BNegativexxST():
+    comp = AS7C31024BNegativexxT()
+    comp.footprint = "Package_SO:TSOP-I-32_11.8x8mm_P0.5mm"
+    comp.datasheet = "https://www.alliancememory.com/wp-content/uploads/pdf/sram/fa/AS7C31024B.V1.2.pdf"
+    return comp
+
+# 3.3V 1-Mbit (128K X 8-bit) CMOS SRAM, 10/12/15/20ns, SOJ-32 (300 mil)
+def AS7C31024BNegativexxTJ():
+    comp = AS7C31024BNegativexxJ()
+    comp.footprint = "Package_SO:SOJ-32_7.62x20.955mm_P1.27mm"
+    comp.datasheet = "https://www.alliancememory.com/wp-content/uploads/pdf/sram/fa/AS7C31024B.V1.2.pdf"
+    return comp
+
+# 128K x 8-bit High-Speed CMOS Static RAM, IS61C1024AL (commercial and industrial) / IS64C1024AL (automotive), VDD = 5V ±10%, 12/15ns, TSOP-I-32
+def IS6xC1024ALNegativexxH():
+    comp = IS6xC1024ALNegativexxT()
+    comp.footprint = "Package_SO:TSOP-I-32_11.8x8mm_P0.5mm"
+    comp.datasheet = "https://www.issi.com/WW/pdf/61-64C1024AL.pdf"
+    return comp
+
+# 128K x 8-bit High-Speed CMOS Static RAM, IS61C1024AL (commercial and industrial) / IS64C1024AL (automotive), VDD = 5V ±10%, 12/15ns, SOJ-32 (400 mil)
+def IS6xC1024ALNegativexxK():
+    comp = IS6xC1024ALNegativexxJ()
+    comp.footprint = "Package_SO:SOJ-32_10.16x20.955mm_P1.27mm"
+    comp.datasheet = "https://www.digikey.com/htmldatasheets/production/74798/0/0/1/IS6xC1024AL.pdf"
+    return comp

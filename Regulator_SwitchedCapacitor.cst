@@ -1,0 +1,663 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Low Noise Regulated Charge Pump DC-DC Converter, 100 mA, MSOP-8
+def CAT3200():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, "CPOS", -400, 0, -300, 0
+            pin: 2, power, "VIN", -400, -300, -300, -300
+            pin: 3, "CNEG", -400, 300, -300, 300
+            pin: 4, power, "PGND", 0, 500, 0, 400
+            pin: 5, power, "SGND", 100, 500, 100, 400
+            pin: 6, input, "~{SHDN}", -400, -200, -300, -200
+            pin: 7, input, "FB", 400, 300, 300, 300
+            pin: 8, power, "VOUT", 400, -300, 300, -300
+            label: params.refdes, 200, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "Low Noise Regulated Charge Pump DC-DC Converter, 100 mA, MSOP-8"
+            datasheet: "https://www.onsemi.com/pdf/datasheet/cat3200-d.pdf"
+            value: "CAT3200"
+            refdesPrefix: "U"
+
+# Low Noise Regulated Charge Pump DC-DC Converter, 5 V, 100 mA, SOT-23-6
+def CAT3200Negative5():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, power, "VOUT", 400, -300, 300, -300
+            pin: 2, power, "GND", 0, 500, 0, 400
+            pin: 3, input, "~{SHDN}", -400, -200, -300, -200
+            pin: 4, "CNEG", -400, 300, -300, 300
+            pin: 5, power, "VIN", -400, -300, -300, -300
+            pin: 6, "CPOS", -400, 0, -300, 0
+            label: params.refdes, 250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Low Noise Regulated Charge Pump DC-DC Converter, 5 V, 100 mA, SOT-23-6"
+            datasheet: "https://www.onsemi.com/pdf/datasheet/cat3200-d.pdf"
+            value: "CAT3200-5"
+            refdesPrefix: "U"
+
+# Switched Capacitor Voltage Converter, Doubles or Splits Input Supply Voltage (2.5 V to 5.5 V or 1.8 V to 11 V), 40 mA, SOT-23-6
+def LM2665M6():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 400
+            pin: 1, "V+", -400, -100, -300, -100
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, "CAP-", 400, 100, 300, 100
+            pin: 4, input, "SD", -400, 100, -300, 100
+            pin: 5, "OUT", 400, -100, 300, -100
+            pin: 6, "CAP+", 400, 0, 300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Switched Capacitor Voltage Converter, Doubles or Splits Input Supply Voltage (2.5 V to 5.5 V or 1.8 V to 11 V), 40 mA, SOT-23-6"
+            datasheet: "https://www.ti.com/lit/ds/symlink/lm2665.pdf"
+            value: "LM2665M6"
+            refdesPrefix: "U"
+
+# 5V charge pump, 200mA, WSON-8
+def LM2775DSG():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "PFM", -400, -100, -300, -100
+            pin: 2, "C1-", 400, 200, 300, 200
+            pin: 3, "C1+", 400, 0, 300, 0
+            pin: 4, input, "OUTDIS", -400, 0, -300, 0
+            pin: 5, input, "EN", -400, 100, -300, 100
+            pin: 6, power, "VOUT", 400, -200, 300, -200
+            pin: 7, power, "VIN", 0, -400, 0, -300
+            pin: 8, power, "GND", 0, 400, 0, 300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias"
+            description: "5V charge pump, 200mA, WSON-8"
+            datasheet: "https://www.ti.com/lit/gpn/lm2775"
+            value: "LM2775DSG"
+            refdesPrefix: "U"
+
+# Switched capacitor inverter, inverts positive voltage +2.7 to +5.5V to negative, 200mA, SOT-23-6
+def LM2776():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 500
+            pin: 1, power, "VOUT", 400, -100, 300, -100
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, power, "VIN", 0, -300, 0, -200
+            pin: 4, input, "EN", -400, -100, -300, -100
+            pin: 5, "C1+", -400, 0, -300, 0
+            pin: 6, "C1-", -400, 200, -300, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Switched capacitor inverter, inverts positive voltage +2.7 to +5.5V to negative, 200mA, SOT-23-6"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm2776.pdf"
+            value: "LM2776"
+            refdesPrefix: "U"
+
+# low-noise regulated switched-capacitor voltage inverter with 2.7V-5.5V input to -1.5 to -5V Output Voltage, WSON-8
+def LM27761():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, power, "VIN", -400, -300, -300, -300
+            pin: 2, power, "GND", 0, 500, 0, 400
+            pin: 3, power, "CPOUT", 400, 100, 300, 100
+            pin: 4, power, "VOUT", 400, -300, 300, -300
+            pin: 5, input, "VFB", 400, -100, 300, -100
+            pin: 6, input, "EN", -400, -200, -300, -200
+            pin: 7, "C-", -400, 300, -300, 300
+            pin: 8, "C+", -400, 0, -300, 0
+            pin: 9, power, "PAD", 100, 500, 100, 400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+            description: "low-noise regulated switched-capacitor voltage inverter with 2.7V-5.5V input to -1.5 to -5V Output Voltage, WSON-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm27761.pdf"
+            value: "LM27761"
+            refdesPrefix: "U"
+
+# Low-noise inverting charge pump with both positive and negative LDO's, with 2.7V-5.5V input to +1.5 to +5V and -1.5 to -5V Output Voltage, WSON-12
+def LM27762():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 700, 1000
+            pin: 1, output, "PGOOD", -400, 0, -300, 0
+            pin: 2, input, "FB+", 500, 0, 400, 0
+            pin: 3, power, "VIN", -400, -200, -300, -200
+            pin: 4, power, "GND", 0, 800, 0, 700
+            pin: 5, "CP", 500, 600, 400, 600
+            pin: 6, power, "OUT-", 500, 400, 400, 400
+            pin: 7, input, "FB-", 500, 200, 400, 200
+            pin: 8, input, "EN-", -400, 100, -300, 100
+            pin: 9, "C-", -400, 600, -300, 600
+            pin: 10, "C+", -400, 400, -300, 400
+            pin: 11, power, "OUT+", 500, -200, 400, -200
+            pin: 12, input, "EN+", -400, 200, -300, 200
+            pin: 13, power, "PAD", 100, 800, 100, 700
+            label: params.refdes, -260, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+            description: "Low-noise inverting charge pump with both positive and negative LDO's, with 2.7V-5.5V input to +1.5 to +5V and -1.5 to -5V Output Voltage, WSON-12"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm27762.pdf"
+            value: "LM27762"
+            refdesPrefix: "U"
+
+# Negative bias generator, low-noise, 3-5.25V input, -0.232V fixed output, VSSOP-8
+def LM7705():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, "CF+", -400, 0, -300, 0
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, input, "SD", -400, -200, -300, -200
+            pin: 4, power, "VDD", 0, -400, 0, -300
+            pin: 6, power, "VOUT", 400, -200, 300, -200
+            pin: 7, "CRES", 400, 0, 300, 0
+            pin: 8, "CF-", -400, 100, -300, 100
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+            description: "Negative bias generator, low-noise, 3-5.25V input, -0.232V fixed output, VSSOP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm7705.pdf"
+            value: "LM7705"
+            refdesPrefix: "U"
+
+# Voltage converter from +1.5V to +10V to +1.5V to +10V, SO-8/DIP-8
+def LMC7660():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 2, input, "CAP+", 400, -100, 300, -100
+            pin: 3, power, "GND", 0, 500, 0, 400
+            pin: 4, input, "CAP-", 400, 300, 300, 300
+            pin: 5, power, "VOUT", 400, -300, 300, -300
+            pin: 6, input, "LV", -400, 200, -300, 200
+            pin: 7, input, "OSC", -400, 0, -300, 0
+            pin: 8, power, "V+", -400, -300, -300, -300
+            label: params.refdes, -260, -450, anchor="middle", vanchor="middle"
+        params:
+            description: "Voltage converter from +1.5V to +10V to +1.5V to +10V, SO-8/DIP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lmc7660.pdf"
+            value: "LMC7660"
+            refdesPrefix: "U"
+
+# Switched-Capacitor Voltage Converter with Regulator, output current 100mA, operating range 3.5V to 15V, low loss 1.1V at 100mA, DIP-8/SO-8
+def LT1054():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "FB/SHDN", -400, -200, -300, -200
+            pin: 2, input, "CAP+", 400, -100, 300, -100
+            pin: 3, power, "GND", 0, 500, 0, 400
+            pin: 4, input, "CAP-", 400, 300, 300, 300
+            pin: 5, power, "-VOUT", 400, -300, 300, -300
+            pin: 6, output, "VREF", -400, 200, -300, 200
+            pin: 7, input, "OSC", -400, 0, -300, 0
+            pin: 8, power, "V+", -400, -300, -300, -300
+            label: params.refdes, -260, -440, anchor="middle", vanchor="middle"
+        params:
+            description: "Switched-Capacitor Voltage Converter with Regulator, output current 100mA, operating range 3.5V to 15V, low loss 1.1V at 100mA, DIP-8/SO-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1054lfh.pdf"
+            value: "LT1054"
+            refdesPrefix: "U"
+
+# Switched-Capacitor Voltage Converter with Regulator, output current 100mA, operating range 3.5V to 15V, low loss 1.1V at 100mA, SO-16
+def LT1054xSW():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "FB/SHDN", -400, -200, -300, -200
+            pin: 2, input, "CAP+", 400, -100, 300, -100
+            pin: 3, power, "GND", 0, 500, 0, 400
+            pin: 4, input, "CAP-", 400, 300, 300, 300
+            pin: 5, power, "-VOUT", 400, -300, 300, -300
+            pin: 6, output, "VREF", -400, 200, -300, 200
+            pin: 7, input, "OSC", -400, 0, -300, 0
+            pin: 8, power, "V+", -400, -300, -300, -300
+            label: params.refdes, -260, -440, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+            description: "Switched-Capacitor Voltage Converter with Regulator, output current 100mA, operating range 3.5V to 15V, low loss 1.1V at 100mA, SO-16"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1054lfh.pdf"
+            value: "LT1054xSW"
+            refdesPrefix: "U"
+
+# Switched Capacitor Voltage Converter, 1.5V to 9V supply operation, 200uA Max No Load Supply Current at 5V, DIP-8/TO-99
+def LTC1044():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "BOOST", -400, -200, -300, -200
+            pin: 2, input, "CAP+", 400, -100, 300, -100
+            pin: 3, power, "GND", 0, 500, 0, 400
+            pin: 4, input, "CAP-", 400, 300, 300, 300
+            pin: 5, power, "VOUT", 400, -300, 300, -300
+            pin: 6, input, "LV", -400, 200, -300, 200
+            pin: 7, input, "OSC", -400, 0, -300, 0
+            pin: 8, power, "V+", -400, -300, -300, -300
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            description: "Switched Capacitor Voltage Converter, 1.5V to 9V supply operation, 200uA Max No Load Supply Current at 5V, DIP-8/TO-99"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/lt1044.pdf"
+            value: "LTC1044"
+            refdesPrefix: "U"
+
+# Single Alkaline / NiCd Cell to 3.3V Regulated Charge Pump DC/DC Converter, 0.9..1.8V input, 10mA output, SOIC-8
+def LTC1502xS8Negative3_3():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, "C2", 500, 300, 400, 300
+            pin: 2, "C1^{+}", -500, -100, -400, -100
+            pin: 3, output, "C1^{-}/~{SHDN}", -500, 100, -400, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, power, "V_{IN}", -500, -300, -400, -300
+            pin: 6, "C3^{-}", 500, 100, 400, 100
+            pin: 7, "C3^{+}", 500, -100, 400, -100
+            pin: 8, power, "V_{OUT}", 500, -300, 400, -300
+            label: params.refdes, -360, -460, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Single Alkaline / NiCd Cell to 3.3V Regulated Charge Pump DC/DC Converter, 0.9..1.8V input, 10mA output, SOIC-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/15023f.pdf"
+            value: "LTC1502xS8-3.3"
+            refdesPrefix: "U"
+
+# Switched-Capacitor Voltage Step-Down Converter, 2V output, max output current 100mA, operating range 2.4V to 6V, MSOP-8
+def LTC1503CMS8Negative2():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, power, "VOUT", 400, -300, 300, -300
+            pin: 2, input, "C1-", -400, 300, -300, 300
+            pin: 3, input, "C1+", -400, 0, -300, 0
+            pin: 4, power, "VIN", -400, -300, -300, -300
+            pin: 5, input, "~{SHDN}/SS", -400, -200, -300, -200
+            pin: 6, input, "C2+", 400, 0, 300, 0
+            pin: 7, power, "GND", 0, 500, 0, 400
+            pin: 8, input, "C2-", 400, 300, 300, 300
+            label: params.refdes, -260, -440, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "Switched-Capacitor Voltage Step-Down Converter, 2V output, max output current 100mA, operating range 2.4V to 6V, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1503f.pdf"
+            value: "LTC1503CMS8-2"
+            refdesPrefix: "U"
+
+# 100mA charge-pump, MSOP-8
+def LTC1751():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, output, "PGOOD/FB", 400, -200, 300, -200
+            pin: 2, power, "VOUT", 400, -300, 300, -300
+            pin: 3, power, "VIN", -400, -300, -300, -300
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, input, "C-", 400, 300, 300, 300
+            pin: 6, input, "C+", 400, 0, 300, 0
+            pin: 7, input, "~{SHDN}", -400, 0, -300, 0
+            pin: 8, input, "SS", -400, 200, -300, 200
+            label: params.refdes, -250, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "100mA charge-pump, MSOP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1751f.pdf"
+            value: "LTC1751"
+            refdesPrefix: "U"
+
+# 40mA charge-pump, SOT-23-6
+def LTC1754():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "VOUT", 400, -200, 300, -200
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, input, "~{SHDN}", -400, 0, -300, 0
+            pin: 4, "CP-", 400, 200, 300, 200
+            pin: 5, power, "VIN", -400, -200, -300, -200
+            pin: 6, "CP+", 400, 0, 300, 0
+            label: params.refdes, -300, -400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "40mA charge-pump, SOT-23-6"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/175435f.pdf"
+            value: "LTC1754"
+            refdesPrefix: "U"
+
+# Micropower, Regulated Charge Pump, 1.8..5.5V input supply, adjustable Vout (FB pin), output current up to 60mA, DFN-6 (WSON-6)
+def LTC3221EDC():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, "C^{+}", -300, 0, -200, 0
+            pin: 2, "C^{-}", -300, 200, -200, 200
+            pin: 3, input, "FB", 300, 100, 200, 100
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, power, "V_{IN}", -300, -200, -200, -200
+            pin: 6, power, "V_{OUT}", 300, -200, 200, -200
+            label: params.refdes, -200, -370, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-6-1EP_2x2mm_P0.5mm_EP0.61x1.42mm"
+            description: "Micropower, Regulated Charge Pump, 1.8..5.5V input supply, adjustable Vout (FB pin), output current up to 60mA, DFN-6 (WSON-6)"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/3221f.pdf"
+            value: "LTC3221EDC"
+            refdesPrefix: "U"
+
+# Low Noise Dual Supply Inverting Charge Pump with both positive and negative LDO regulators, V_{IN} range 4.5V to 32V, 50 mA LDO output current, DFN-14-1EP
+def LTC3260xDE():
+    return create component:
+        pins: 15
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -1000, 600, 2000
+            pin: 1, input, "EN^{+}", -400, -600, -300, -600
+            pin: 2, input, "RT", -400, 100, -300, 100
+            pin: 3, "BYP^{-}", 400, 400, 300, 400
+            pin: 4, input, "ADJ^{-}", 400, 500, 300, 500
+            pin: 5, power, "LDO^{-}", 400, 900, 300, 900
+            pin: 6, "V_{OUT}", -400, 300, -300, 300
+            pin: 7, "C^{-}", -400, 900, -300, 900
+            pin: 8, "C^{+}", -400, 500, -300, 500
+            pin: 9, power, "V_{IN}", -400, -900, -300, -900
+            pin: 10, power, "LDO^{+}", 400, -900, 300, -900
+            pin: 11, input, "EN^{-}", -400, -500, -300, -500
+            pin: 12, input, "MODE", -400, 0, -300, 0
+            pin: 13, input, "ADJ^{+}", 400, -500, 300, -500
+            pin: 14, "BYP^{+}", 400, -400, 300, -400
+            pin: 15, power, "GND", 400, 0, 300, 0
+            label: params.refdes, 0, -1170, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-14-1EP_3x4mm_P0.5mm_EP1.7x3.3mm"
+            description: "Low Noise Dual Supply Inverting Charge Pump with both positive and negative LDO regulators, V_{IN} range 4.5V to 32V, 50 mA LDO output current, DFN-14-1EP"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc3260.pdf"
+            value: "LTC3260xDE"
+            refdesPrefix: "U"
+
+# Low Noise Dual Supply Inverting Charge Pump with both positive and negative LDO regulators, V_{IN} range 4.5V to 32V, 50 mA LDO output current, MSOP-16
+def LTC3260xMSE():
+    return create component:
+        pins: 15
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -1000, 600, 2000
+            pin: 1, input, "EN^{+}", -400, -600, -300, -600
+            pin: 2, input, "RT", -400, 100, -300, 100
+            pin: 3, "BYP^{-}", 400, 400, 300, 400
+            pin: 4, input, "ADJ^{-}", 400, 500, 300, 500
+            pin: 5, power, "LDO^{-}", 400, 900, 300, 900
+            pin: 6, "V_{OUT}", -400, 300, -300, 300
+            pin: 7, "C^{-}", -400, 900, -300, 900
+            pin: 10, "C^{+}", -400, 500, -300, 500
+            pin: 11, power, "V_{IN}", -400, -900, -300, -900
+            pin: 12, power, "LDO^{+}", 400, -900, 300, -900
+            pin: 13, input, "EN^{-}", -400, -500, -300, -500
+            pin: 14, input, "MODE", -400, 0, -300, 0
+            pin: 15, input, "ADJ^{+}", 400, -500, 300, -500
+            pin: 16, "BYP^{+}", 400, -400, 300, -400
+            pin: 17, power, "GND", 400, 0, 300, 0
+            label: params.refdes, 0, -1170, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-16-1EP_3x4.039mm_P0.5mm_EP1.651x2.845mm"
+            description: "Low Noise Dual Supply Inverting Charge Pump with both positive and negative LDO regulators, V_{IN} range 4.5V to 32V, 50 mA LDO output current, MSOP-16"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc3260.pdf"
+            value: "LTC3260xMSE"
+            refdesPrefix: "U"
+
+# Monolithic CMOS switched-capacitor from 1.5V to 5.5V up to 100mA, SO-8/DIP-8
+def LTC660():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "BOOST", -400, -200, -300, -200
+            pin: 2, input, "CAP+", 400, -100, 300, -100
+            pin: 3, power, "GND", 0, 500, 0, 400
+            pin: 4, input, "CAP-", 400, 300, 300, 300
+            pin: 5, power, "VOUT", 400, -300, 300, -300
+            pin: 6, input, "LV", -400, 200, -300, 200
+            pin: 7, input, "OSC", -400, 0, -300, 0
+            pin: 8, power, "V+", -400, -300, -300, -300
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            description: "Monolithic CMOS switched-capacitor from 1.5V to 5.5V up to 100mA, SO-8/DIP-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/660fa.pdf"
+            value: "LTC660"
+            refdesPrefix: "U"
+
+# Switched-Capacitor Voltage Converter, 1.5V to 10.0V operating supply voltage, 10mA with a 0.5V output drop, SO-8/DIP-8/µMAX-8/TO-99
+def MAX1044():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 2, input, "CAP+", 400, -100, 300, -100
+            pin: 3, power, "GND", 0, 500, 0, 400
+            pin: 4, input, "CAP-", 400, 300, 300, 300
+            pin: 5, power, "VOUT", 400, -300, 300, -300
+            pin: 6, input, "LV", -400, 200, -300, 200
+            pin: 7, input, "OSC", -400, 0, -300, 0
+            pin: 8, power, "V+", -400, -300, -300, -300
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            description: "Switched-Capacitor Voltage Converter, 1.5V to 10.0V operating supply voltage, 10mA with a 0.5V output drop, SO-8/DIP-8/µMAX-8/TO-99"
+            datasheet: "http://datasheets.maximintegrated.com/en/ds/ICL7660-MAX1044.pdf"
+            value: "MAX1044"
+            refdesPrefix: "U"
+
+# Switched capacitor boost, Fixed 5V output, 110mA, SOT-23-6
+def RT9361AxE():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -200, 600, 500
+            pin: 1, power, "VOUT", 400, -100, 300, -100
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, input, "EN", -400, -100, -300, -100
+            pin: 4, "CN", -400, 0, -300, 0
+            pin: 5, power, "VIN", 0, -300, 0, -200
+            pin: 6, "CP", -400, 200, -300, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Switched capacitor boost, Fixed 5V output, 110mA, SOT-23-6"
+            datasheet: "https://www.richtek.com/assets/product_file/RT9361A=RT9361B/DS9361AB-14.pdf"
+            value: "RT9361AxE"
+            refdesPrefix: "U"
+
+# 5V, 140mA charge-pump, WSON-6
+def TPS60151DRV():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, power, "VIN", -400, -200, -300, -200
+            pin: 3, power, "VOUT", 400, -200, 300, -200
+            pin: 4, "CP+", 400, 0, 300, 0
+            pin: 5, "CP-", 400, 200, 300, 200
+            pin: 6, input, "ENA", -400, 0, -300, 0
+            pin: 7, "EP", -100, 400, -100, 300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm_ThermalVias"
+            description: "5V, 140mA charge-pump, WSON-6"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tps60151.pdf"
+            value: "TPS60151DRV"
+            refdesPrefix: "U"
+
+# Unregulated 60-mA Charge Pump Voltage Inverter with Variable Switching Frequency 50 kHz - 250 kHz, SOT-23-5
+def TPS60400DBV():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "OUT", 400, -200, 300, -200
+            pin: 2, power, "IN", -400, -200, -300, -200
+            pin: 3, "C_{FLY-}", 400, 200, 300, 200
+            pin: 4, power, "GND", 0, 400, 0, 300
+            pin: 5, "C_{FLY+}", 400, 0, 300, 0
+            label: params.refdes, 250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "Unregulated 60-mA Charge Pump Voltage Inverter with Variable Switching Frequency 50 kHz - 250 kHz, SOT-23-5"
+            datasheet: "https://www.ti.com/lit/ds/symlink/tps60400.pdf"
+            value: "TPS60400DBV"
+            refdesPrefix: "U"
+
+# 250mA High-Efficiency Step-Down Charge Pump Regulator, Adjustable Output Voltage, MSOP-10
+def TPS60500DGS():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -600, 600, 1200
+            pin: 1, input, "~{EN}", -400, -400, -300, -400
+            pin: 2, output, "PG", 400, 300, 300, 300
+            pin: 3, "C2-", -400, 500, -300, 500
+            pin: 4, "C2+", -400, 200, -300, 200
+            pin: 5, power, "VIN", -400, -500, -300, -500
+            pin: 6, "C1+", -400, -300, -300, -300
+            pin: 7, power, "VOUT", 400, -500, 300, -500
+            pin: 8, "C1-", -400, 0, -300, 0
+            pin: 9, power, "GND", 0, 700, 0, 600
+            pin: 10, input, "FB", 400, -100, 300, -100
+            label: params.refdes, -300, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
+            description: "250mA High-Efficiency Step-Down Charge Pump Regulator, Adjustable Output Voltage, MSOP-10"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tps60503.pdf"
+            value: "TPS60500DGS"
+            refdesPrefix: "U"
+
+# Switched-Capacitor Voltage Converter, 1.5V to 10.0V operating supply voltage, 10mA with a 0.5V output drop, SO-8/DIP-8/µMAX-8/TO-99
+def ICL7660():
+    comp = MAX1044()
+    comp.datasheet = "http://datasheets.maximintegrated.com/en/ds/ICL7660-MAX1044.pdf"
+    return comp
+
+# Switched-Capacitor Voltage Converter with Regulator, output current 125mA, operating range 3.5V to 15V, low loss 1.1V at 100mA, DIP-8/SO-8
+def LT1054L():
+    comp = LT1054()
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1054lfh.pdf"
+    return comp
+
+# Single Alkaline / NiCd Cell to 3.3V Regulated Charge Pump DC/DC Converter, 0.9..1.8V input, 10mA output, MSOP-8
+def LTC1502xMS8Negative3_3():
+    comp = LTC1502xS8Negative3_3()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/15023f.pdf"
+    return comp
+
+# Switched-Capacitor Voltage Step-Down Converter, 1.8V output, max output current 100mA, operating range 2.4V to 6V, MSOP-8
+def LTC1503CMS8Negative1_8():
+    comp = LTC1503CMS8Negative2()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1503f.pdf"
+    return comp
+
+# Switched-Capacitor Voltage Step-Down Converter, 1.8V output, max output current 100mA, operating range 2.4V to 6V, SOIC-8
+def LTC1503xS8Negative1_8():
+    comp = LTC1503CMS8Negative2()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1503f.pdf"
+    return comp
+
+# Switched-Capacitor Voltage Step-Down Converter, 2V output, max output current 100mA, operating range 2.4V to 6V, SOIC-8
+def LTC1503xS8Negative2():
+    comp = LTC1503CMS8Negative2()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/1503f.pdf"
+    return comp
+
+# Switched capacitor boost, Fixed 4.5V output, 150mA, SOT-23-6
+def RT9361BxE():
+    comp = RT9361AxE()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "https://www.richtek.com/assets/product_file/RT9361A=RT9361B/DS9361AB-14.pdf"
+    return comp
+
+# Unregulated 60-mA Charge Pump Voltage Inverter with Fixed Switching Frequency 20 kHz, SOT-23-5
+def TPS60401DBV():
+    comp = TPS60400DBV()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tps60401.pdf"
+    return comp
+
+# Unregulated 60-mA Charge Pump Voltage Inverter with Fixed Switching Frequency 50 kHz, SOT-23-5
+def TPS60402DBV():
+    comp = TPS60400DBV()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tps60401.pdf"
+    return comp
+
+# Unregulated 60-mA Charge Pump Voltage Inverter with Fixed Switching Frequency 250 kHz, SOT-23-5
+def TPS60403DBV():
+    comp = TPS60400DBV()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/tps60401.pdf"
+    return comp
+
+# 250mA High-Efficiency Step-Down Charge Pump Regulator, 3.3V Output Voltage, MSOP-10
+def TPS60501DGS():
+    comp = TPS60500DGS()
+    comp.footprint = "Package_SO:MSOP-10_3x3mm_P0.5mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tps60503.pdf"
+    return comp
+
+# 250mA High-Efficiency Step-Down Charge Pump Regulator, 1.8V Output Voltage, MSOP-10
+def TPS60502DGS():
+    comp = TPS60500DGS()
+    comp.footprint = "Package_SO:MSOP-10_3x3mm_P0.5mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tps60503.pdf"
+    return comp
+
+# 250mA High-Efficiency Step-Down Charge Pump Regulator, 1.5V Output Voltage, MSOP-10
+def TPS60503DGS():
+    comp = TPS60500DGS()
+    comp.footprint = "Package_SO:MSOP-10_3x3mm_P0.5mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tps60503.pdf"
+    return comp

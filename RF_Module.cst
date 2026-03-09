@@ -1,0 +1,2249 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# L-band satellite communication Astronode S module
+def AST50147Negativexx():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, power, "VDD", 0, -500, 0, -400
+            pin: 3, power, "GND", -100, 500, -100, 400
+            pin: 4, output, "EVENT_NOTIF", 500, -100, 400, -100
+            pin: 6, output, "ANTN_USE", 500, 0, 400, 0
+            pin: 8, input, "WAKEUP", -500, 100, -400, 100
+            pin: 10, output, "TXD", -500, -200, -400, -200
+            pin: 12, input, "RXD", -500, -100, -400, -100
+            pin: 14, input, "RESET", -500, 200, -400, 200
+            pin: 15, power, "GND_RF", 0, 500, 0, 400
+            pin: 17, "ANTN_RF", 500, -300, 400, -300
+            label: params.refdes, -375, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Astrocast_AST50147-00"
+            description: "L-band satellite communication Astronode S module"
+            datasheet: "https://docs.astrocast.com/dl/0532-DOC-M2M-ASTRO-Astronode_S-Datasheet.pdf"
+            value: "AST50147-xx"
+            refdesPrefix: "U"
+
+# RF Module, ATSAMR21, Zigbee 802.15.4, external antenna, SMD
+def ATSAMR21G18NegativeMR210UA_NoRFPads():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1100, 800, 2100
+            pin: 1, power, "GND", 0, 1100, 0, 1000
+            pin: 3, power, "VCC", 0, -1200, 0, -1100
+            pin: 5, input, "~{RST}", -500, -1000, -400, -1000
+            pin: 6, io, "PA17", 500, 0, 400, 0
+            pin: 7, io, "PA18", 500, 100, 400, 100
+            pin: 8, io, "PA16", 500, -100, 400, -100
+            pin: 9, io, "PA19", 500, 200, 400, 200
+            pin: 10, io, "PA28", 500, 700, 400, 700
+            pin: 13, io, "PA07", 500, -700, 400, -700
+            pin: 14, io, "PA08", 500, -600, 400, -600
+            pin: 17, io, "PA13", 500, -400, 400, -400
+            pin: 18, io, "PA12", 500, -500, 400, -500
+            pin: 19, io, "PA24", 500, 500, 400, 500
+            pin: 20, io, "PA25", 500, 600, 400, 600
+            pin: 22, io, "PA15", 500, -200, 400, -200
+            pin: 23, io, "PA14", 500, -300, 400, -300
+            pin: 24, io, "PA4", 500, -1000, 400, -1000
+            pin: 25, io, "PA5", 500, -900, 400, -900
+            pin: 26, io, "PA6", 500, -800, 400, -800
+            pin: 30, io, "PA30", 500, 800, 400, 800
+            pin: 31, io, "PA31", 500, 900, 400, 900
+            pin: 33, io, "ATECC508_GPIO", -500, -800, -400, -800
+            pin: 36, io, "PA23", 500, 400, 400, 400
+            pin: 37, io, "PA22", 500, 300, 400, 300
+            label: params.refdes, -450, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Atmel_ATSAMR21G18-MR210UA_NoRFPads"
+            description: "RF Module, ATSAMR21, Zigbee 802.15.4, external antenna, SMD"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/atmel-42475-atsamr21g18-mr210ua_datasheet.pdf"
+            value: "ATSAMR21G18-MR210UA_NoRFPads"
+            refdesPrefix: "U"
+
+# Ultra low power, Sigfox or custom, system in package transceiver, 868Mhz
+def AXNegativeSIPNegativeSFEU():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, power, "GND", 0, 1000, 0, 900
+            pin: 3, "ANT", 700, -800, 600, -800
+            pin: 10, io, "GPIO11/PC6", 700, 500, 600, 500
+            pin: 11, io, "GPIO10/PC5", 700, 400, 600, 400
+            pin: 12, io, "GPIO8/PC4", 700, 200, 600, 200
+            pin: 13, io, "GPIO7/PC3", 700, 100, 600, 100
+            pin: 14, io, "GPIO6/PC2", 700, 0, 600, 0
+            pin: 15, io, "GPIO5/PC1", 700, -100, 600, -100
+            pin: 16, io, "GPIO4/PC0", 700, -200, 600, -200
+            pin: 17, output, "CPULED", -700, 300, -600, 300
+            pin: 18, output, "RADIOLED", -700, 400, -600, 400
+            pin: 19, io, "GPIO9/PB3", 700, 300, 600, 300
+            pin: 20, output, "UART_TX", -700, -600, -600, -600
+            pin: 21, input, "UART_RX", -700, -500, -600, -500
+            pin: 22, output, "RX_LED", -700, 0, -600, 0
+            pin: 23, output, "TX_LED", -700, 100, -600, 100
+            pin: 25, input, "~{RESET}", -700, -300, -600, -300
+            pin: 27, power, "VDD_IO", 0, -1000, 0, -900
+            pin: 28, io, "GPIO0/PA0", 700, -600, 600, -600
+            pin: 29, io, "GPIO1/PA1", 700, -500, 600, -500
+            pin: 30, io, "GPIO2/PA2", 700, -400, 600, -400
+            pin: 33, io, "GPIO3/PA5", 700, -300, 600, -300
+            pin: 34, io, "GPIO12/PA6", 700, 600, 600, 600
+            pin: 35, io, "GPIO13/PA7", 700, 700, 600, 700
+            pin: 36, io, "GPIO14/PC7", 700, 800, 600, 800
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:OnSemi_SIP-38-6EP-9x7mm_P0.65mm_EP1.2x1.2mm"
+            description: "Ultra low power, Sigfox or custom, system in package transceiver, 868Mhz"
+            datasheet: "https://www.onsemi.com/pub/Collateral/AX-SIP-SFEU-D.PDF"
+            value: "AX-SIP-SFEU"
+            refdesPrefix: "U"
+
+# Ultra low power, Sigfox or custom, programmable system in package, 868Mhz
+def AXNegativeSIPNegativeSFEUNegativeAPI():
+    return create component:
+        pins: 26
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, power, "GND", 0, 1000, 0, 900
+            pin: 3, "ANT", 700, -800, 600, -800
+            pin: 10, io, "GPIO11/PC6", 700, 500, 600, 500
+            pin: 11, io, "GPIO10/PC5", 700, 400, 600, 400
+            pin: 12, io, "GPIO8/PC4", 700, 200, 600, 200
+            pin: 13, io, "GPIO7/PC3", 700, 100, 600, 100
+            pin: 14, io, "GPIO6/PC2", 700, 0, 600, 0
+            pin: 15, io, "GPIO5/PC1", 700, -100, 600, -100
+            pin: 16, io, "GPIO4/PC0", 700, -200, 600, -200
+            pin: 17, output, "CPULED/PB0", -700, 300, -600, 300
+            pin: 18, output, "RADIOLED/PB1", -700, 400, -600, 400
+            pin: 19, io, "GPIO9/PB3", 700, 300, 600, 300
+            pin: 20, output, "UART_TX/PB4", -700, -600, -600, -600
+            pin: 21, input, "UART_RX/PB5", -700, -500, -600, -500
+            pin: 22, io, "DBG_DATA/PB6", -700, 0, -600, 0
+            pin: 23, input, "DBG_CLK/PB7", -700, 100, -600, 100
+            pin: 24, input, "DBG_EN", -700, -100, -600, -100
+            pin: 25, input, "~{RESET}", -700, -300, -600, -300
+            pin: 27, power, "VDD_IO", 0, -1000, 0, -900
+            pin: 28, io, "GPIO0/PA0", 700, -600, 600, -600
+            pin: 29, io, "GPIO1/PA1", 700, -500, 600, -500
+            pin: 30, io, "GPIO2/PA2", 700, -400, 600, -400
+            pin: 33, io, "GPIO3/PA5", 700, -300, 600, -300
+            pin: 34, io, "GPIO12/PA6", 700, 600, 600, 600
+            pin: 35, io, "GPIO13/PA7", 700, 700, 600, 700
+            pin: 36, io, "GPIO14/PC7", 700, 800, 600, 800
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:OnSemi_SIP-38-6EP-9x7mm_P0.65mm_EP1.2x1.2mm"
+            description: "Ultra low power, Sigfox or custom, programmable system in package, 868Mhz"
+            datasheet: "https://www.onsemi.com/pub/Collateral/AX-SIP-SFEU-D.PDF"
+            value: "AX-SIP-SFEU-API"
+            refdesPrefix: "U"
+
+# Ai-Thinker Ra-01 410-525 MHz LoRa Module, SPI interface, external antenna
+def AiNegativeThinkerNegativeRaNegative01():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            pin: 1, "ANT", 400, -400, 300, -400
+            pin: 2, power, "GND", 0, 600, 0, 500
+            pin: 3, power, "VDD", 0, -600, 0, -500
+            pin: 4, input, "~{RESET}", -400, 300, -300, 300
+            pin: 5, io, "DIO0", 400, -200, 300, -200
+            pin: 6, io, "DIO1", 400, -100, 300, -100
+            pin: 7, io, "DIO2", 400, 0, 300, 0
+            pin: 8, io, "DIO3", 400, 100, 300, 100
+            pin: 10, io, "DIO4", 400, 200, 300, 200
+            pin: 11, io, "DIO5", 400, 300, 300, 300
+            pin: 12, input, "SCK", -400, 0, -300, 0
+            pin: 13, output, "MISO", -400, -100, -300, -100
+            pin: 14, input, "MOSI", -400, -200, -300, -200
+            pin: 15, input, "~{NSS}", -400, 100, -300, 100
+            label: params.refdes, 100, -700, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Ai-Thinker-Ra-01-LoRa"
+            description: "Ai-Thinker Ra-01 410-525 MHz LoRa Module, SPI interface, external antenna"
+            datasheet: "http://wiki.ai-thinker.com/_media/lora/docs/c047ps01a1_ra-01_product_specification_v1.1.pdf"
+            value: "Ai-Thinker-Ra-01"
+            refdesPrefix: "U"
+
+# Ai-Thinker Ra-02 410-525 MHz LoRa Module, SPI interface, U.FL antenna connector
+def AiNegativeThinkerNegativeRaNegative02():
+    return create component:
+        pins: 13
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            pin: 2, power, "GND", 0, 600, 0, 500
+            pin: 3, power, "VDD", 0, -700, 0, -500
+            pin: 4, input, "~{RESET}", -400, 300, -300, 300
+            pin: 5, io, "DIO0", 400, -200, 300, -200
+            pin: 6, io, "DIO1", 400, -100, 300, -100
+            pin: 7, io, "DIO2", 400, 0, 300, 0
+            pin: 8, io, "DIO3", 400, 100, 300, 100
+            pin: 10, io, "DIO4", 400, 200, 300, 200
+            pin: 11, io, "DIO5", 400, 300, 300, 300
+            pin: 12, input, "SCK", -400, 0, -300, 0
+            pin: 13, output, "MISO", -400, -100, -300, -100
+            pin: 14, input, "MOSI", -400, -200, -300, -200
+            pin: 15, input, "~{NSS}", -400, 100, -300, 100
+            label: params.refdes, 100, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Ai-Thinker-Ra-01-LoRa"
+            description: "Ai-Thinker Ra-02 410-525 MHz LoRa Module, SPI interface, U.FL antenna connector"
+            datasheet: "http://wiki.ai-thinker.com/_media/lora/docs/c048ps01a1_ra-02_product_specification_v1.1.pdf"
+            value: "Ai-Thinker-Ra-02"
+            refdesPrefix: "U"
+
+# LoRa/SigFox Module, STM32L082 MCU, Murata CMWX1ZZABZ
+def CMWX1ZZABZNegative078():
+    return create component:
+        pins: 44
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1400, 1600, 2800
+            pin: 1, io, "PA12/USB_DP", -900, 0, -800, 0
+            pin: 2, io, "PA11/USB_DM", -900, -100, -800, -100
+            pin: 3, power, "GND", 0, 1500, 0, 1400
+            pin: 4, power, "VDD_USB", -200, -1500, -200, -1400
+            pin: 5, power, "VDD_MCU", -100, -1500, -100, -1400
+            pin: 6, power, "VDD_RF", 0, -1500, 0, -1400
+            pin: 8, io, "DBG_SX1276_DIO2", 900, 800, 800, 800
+            pin: 9, io, "DBG_SX1276_DI03", 900, 900, 800, 900
+            pin: 10, io, "SX1276_DIO4", 900, 1000, 800, 1000
+            pin: 11, io, "DBG_SX1276_DIO5", 900, 1100, 800, 1100
+            pin: 12, io, "DBG_SX1276_DIO1", 900, 700, 800, 700
+            pin: 13, io, "DBG_SX1276_DIO0", 900, 600, 800, 600
+            pin: 14, io, "PB15/SPI2_MOSI", 900, 0, 800, 0
+            pin: 15, io, "PB14/SPI2_MISO", 900, -100, 800, -100
+            pin: 16, io, "PB13/SPI2_SCK", 900, -200, 800, -200
+            pin: 17, io, "PB12/SPI2_NSS", 900, -300, 800, -300
+            pin: 18, io, "PA10/USART1_RX", -900, -200, -800, -200
+            pin: 19, io, "PA9/USART1_TX", -900, -300, -800, -300
+            pin: 20, io, "PA8/MCO", -900, -400, -800, -400
+            pin: 21, io, "PA5/ADC5/DAC2", -900, -500, -800, -500
+            pin: 22, io, "PA4/ADC4/DAC1", -900, -600, -800, -600
+            pin: 23, io, "PA3/ADC3", -900, -700, -800, -700
+            pin: 24, io, "PA2/ADC2", -900, -800, -800, -800
+            pin: 26, "ANT", 900, 1300, 800, 1300
+            pin: 28, "DBG_CRF1", 900, 200, 800, 200
+            pin: 29, "DBG_CRF3", 900, 400, 800, 400
+            pin: 30, "DGB_CRF2", 900, 300, 800, 300
+            pin: 31, "~{STSAFE_RST}", -900, 1100, -800, 1100
+            pin: 32, power, "VREF+", 100, -1500, 100, -1400
+            pin: 33, io, "PA0/WKUP1", -900, -900, -800, -900
+            pin: 34, input, "~{MCU_RST}", -900, 400, -800, 400
+            pin: 35, io, "PB8/I2C1_SCL", 900, -500, 800, -500
+            pin: 36, io, "PB9/I2C1_SDA", 900, -400, 800, -400
+            pin: 37, io, "PB2/LPTIM1_OUT", 900, -900, 800, -900
+            pin: 38, io, "PB7/LPTIM1_IN2", 900, -600, 800, -600
+            pin: 39, io, "PB6/LPTIM1_ETR", 900, -700, 800, -700
+            pin: 40, io, "PB5/LPTIM1_IN1", 900, -800, 800, -800
+            pin: 41, io, "PA13/SWDIO", -900, 100, -800, 100
+            pin: 42, io, "PA14/SWCLK", -900, 200, -800, 200
+            pin: 43, input, "BOOT0", -900, 1300, -800, 1300
+            pin: 45, io, "PH1/OSC_OUT", -900, 900, -800, 900
+            pin: 46, io, "PH0/OSC_IN", -900, 800, -800, 800
+            pin: 47, output, "TCXO_OUT", -900, 600, -800, 600
+            pin: 48, power, "VDD_TCXO", 200, -1500, 200, -1400
+            label: params.refdes, -700, -1450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:CMWX1ZZABZ"
+            description: "LoRa/SigFox Module, STM32L082 MCU, Murata CMWX1ZZABZ"
+            datasheet: "https://wireless.murata.com/RFM/data/type_abz.pdf"
+            value: "CMWX1ZZABZ-078"
+            refdesPrefix: "U"
+
+# D52M Module, nRF52832 SoC, ARM Cortex-M4F, 64kB RAM, 512kB Flash, 1.7-3.6V, M8-35
+def D52MxxM8():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, io, "SWDIO", -600, -700, -500, -700
+            pin: 2, input, "SWDCLK", -600, -600, -500, -600
+            pin: 3, io, "P021/RESET", -600, -500, -500, -500
+            pin: 4, io, "P011", -600, -300, -500, -300
+            pin: 5, io, "P012", -600, -200, -500, -200
+            pin: 6, io, "P013", -600, -100, -500, -100
+            pin: 7, io, "P014", -600, 0, -500, 0
+            pin: 8, io, "P015", -600, 100, -500, 100
+            pin: 9, io, "P016", -600, 200, -500, 200
+            pin: 10, io, "P018", -600, 300, -500, 300
+            pin: 11, io, "P020", -600, 400, -500, 400
+            pin: 12, io, "P022", -600, 500, -500, 500
+            pin: 13, io, "P024", -600, 600, -500, 600
+            pin: 14, io, "P025", -600, 700, -500, 700
+            pin: 15, power, "VCC", 0, -1000, 0, -900
+            pin: 16, power, "VSS", 0, 1000, 0, 900
+            pin: 17, io, "P006", 600, -700, 500, -700
+            pin: 18, io, "P008", 600, -600, 500, -600
+            pin: 19, io, "NFC1/P009", 600, -300, 500, -300
+            pin: 20, io, "NFC2/P010", 600, -200, 500, -200
+            pin: 21, io, "AIN0/P002", 600, 0, 500, 0
+            pin: 22, io, "AIN1/P003", 600, 100, 500, 100
+            pin: 23, io, "AIN2/P004", 600, 200, 500, 200
+            pin: 24, io, "AIN3/P005", 600, 300, 500, 300
+            pin: 25, io, "AIN4/P028", 600, 400, 500, 400
+            pin: 26, io, "AIN5/P029", 600, 500, 500, 500
+            pin: 27, io, "AIN6/P030", 600, 600, 500, 600
+            pin: 28, io, "AIN7/P031", 600, 700, 500, 700
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Garmin_M8-35_9.8x14.0mm_Layout6x6_P1.5mm"
+            description: "D52M Module, nRF52832 SoC, ARM Cortex-M4F, 64kB RAM, 512kB Flash, 1.7-3.6V, M8-35"
+            datasheet: "https://www.thisisant.com/assets/resources/D00001687_D52_Module_Datasheet.v.2.3_(Garmin).pdf"
+            value: "D52MxxM8"
+            refdesPrefix: "U"
+
+# Ultra wide band RF module With ranging location capabilities
+def DWM1000():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1000, 1600, 2000
+            pin: 1, output, "EXTON", -900, -200, -800, -200
+            pin: 2, io, "WAKEUP", -900, -100, -800, -100
+            pin: 3, io, "~{RST}", -900, 0, -800, 0
+            pin: 4, io, "GPIO7", -900, 100, -800, 100
+            pin: 5, power, "VDDAON", 100, -1100, 100, -1000
+            pin: 6, power, "VDD3V3", 0, -1100, 0, -1000
+            pin: 7, power, "VDD3V3", -100, -1100, -100, -1000
+            pin: 8, power, "VSS", 0, 1100, 0, 1000
+            pin: 9, io, "GPIO6/EXTRXE/SPIHA", 900, 600, 800, 600
+            pin: 10, io, "GPIO5/EXTTXE/SPIPOL", 900, 500, 800, 500
+            pin: 11, io, "GPIO4/EXTPA", 900, 400, 800, 400
+            pin: 12, io, "GPIO3/TXLED", 900, 300, 800, 300
+            pin: 13, io, "GPIO2/RXLED", 900, 200, 800, 200
+            pin: 14, io, "GPIO1/SFDLED", 900, 100, 800, 100
+            pin: 15, io, "GPIO0/RXOKLED", 900, 0, 800, 0
+            pin: 17, input, "~{SPICS}", 900, -400, 800, -400
+            pin: 18, input, "SPIMOSI", 900, -500, 800, -500
+            pin: 19, output, "SPIMISO", 900, -600, 800, -600
+            pin: 20, input, "SPICLK", 900, -700, 800, -700
+            pin: 22, io, "IRQ/GPIO8", 900, -800, 800, -800
+            label: params.refdes, -700, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:DWM1000"
+            description: "Ultra wide band RF module With ranging location capabilities"
+            datasheet: "https://www.decawave.com/sites/default/files/resources/dwm1000-datasheet-v1.3.pdf"
+            value: "DWM1000"
+            refdesPrefix: "DWM"
+
+# Ultra wide band RF module With ranging location capabilities, I2C, UART, SPI, +2.8V to +3.6V VCC
+def DWM1001():
+    return create component:
+        pins: 31
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -900, 1200, 1800
+            pin: 1, power, "GND", 0, 1100, 0, 900
+            pin: 2, input, "SWD_CLK", -800, -200, -600, -200
+            pin: 3, io, "SWD_DIO", -800, -100, -600, -100
+            pin: 4, io, "GPIO_10", 800, -100, 600, -100
+            pin: 5, io, "GPIO_9", 800, -200, 600, -200
+            pin: 6, io, "GPIO_12", 800, 0, 600, 0
+            pin: 7, io, "GPIO_14", 800, 200, 600, 200
+            pin: 8, io, "GPIO_22", 800, 400, 600, 400
+            pin: 9, io, "GPIO_31", 800, 800, 600, 800
+            pin: 10, io, "GPIO_30", 800, 700, 600, 700
+            pin: 12, power, "VCC", 0, -1100, 0, -900
+            pin: 13, io, "GPIO_27", 800, 600, 600, 600
+            pin: 14, io, "I2C_SDA", -800, -500, -600, -500
+            pin: 15, output, "I2C_SCL", -800, -400, -600, -400
+            pin: 16, io, "GPIO_23", 800, 500, 600, 500
+            pin: 17, io, "GPIO_13", 800, 100, 600, 100
+            pin: 18, input, "UART_RX", -800, 100, -600, 100
+            pin: 19, output, "READY", 800, -800, 600, -800
+            pin: 20, output, "UART_TX", -800, 200, -600, 200
+            pin: 21, io, "GPIO_1", 800, -600, 600, -600
+            pin: 22, io, "GPIO_0", 800, -700, 600, -700
+            pin: 23, io, "GPIO_15", 800, 300, 600, 300
+            pin: 25, io, "GPIO_8", 800, -300, 600, -300
+            pin: 26, output, "SPIS_MISO", -800, 400, -600, 400
+            pin: 27, io, "SPIS_MOSI", -800, 500, -600, 500
+            pin: 28, input, "SPIS_CLK", -800, 600, -600, 600
+            pin: 29, input, "~{SPIS_CS}", -800, 700, -600, 700
+            pin: 30, io, "GPIO_3", 800, -400, 600, -400
+            pin: 31, io, "GPIO_2", 800, -500, 600, -500
+            pin: 32, input, "BT_WAKE_UP", -800, -800, -600, -800
+            pin: 33, input, "~{RESET}", -800, -700, -600, -700
+            label: params.refdes, -500, -1100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:DecaWave_DWM1001"
+            description: "Ultra wide band RF module With ranging location capabilities, I2C, UART, SPI, +2.8V to +3.6V VCC"
+            datasheet: "https://www.decawave.com/sites/default/files/dwm1001_datasheet.pdf"
+            value: "DWM1001"
+            refdesPrefix: "U"
+
+# Zigbee RF Module
+def E18NegativeMS1NegativePCB():
+    return create component:
+        pins: 22
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -700, 800, 1300
+            pin: 1, power, "GND", 0, 700, 0, 600
+            pin: 2, power, "VDD", 0, -800, 0, -700
+            pin: 3, io, "P2.2", 500, 500, 400, 500
+            pin: 4, io, "P2.1", 500, 400, 400, 400
+            pin: 5, io, "P2.0", 500, 300, 400, 300
+            pin: 6, io, "P1.7", 500, 100, 400, 100
+            pin: 7, io, "P1.6", 500, 0, 400, 0
+            pin: 10, io, "P1.5", 500, -100, 400, -100
+            pin: 11, io, "P1.4", 500, -200, 400, -200
+            pin: 12, io, "P1.3", 500, -300, 400, -300
+            pin: 13, io, "P1.2", 500, -400, 400, -400
+            pin: 14, io, "P1.1", 500, -500, 400, -500
+            pin: 15, io, "P1.0", 500, -600, 400, -600
+            pin: 16, io, "P0.7", -500, 300, -400, 300
+            pin: 17, io, "P0.6", -500, 200, -400, 200
+            pin: 18, io, "P0.5", -500, 100, -400, 100
+            pin: 19, io, "P0.4", -500, 0, -400, 0
+            pin: 20, io, "P0.3", -500, -100, -400, -100
+            pin: 21, io, "P0.2", -500, -200, -400, -200
+            pin: 22, io, "P0.1", -500, -300, -400, -300
+            pin: 23, io, "P0.0", -500, -400, -400, -400
+            pin: 24, input, "~{RESET}", -500, -600, -400, -600
+            label: params.refdes, -100, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:E18-MS1-PCB"
+            description: "Zigbee RF Module"
+            datasheet: "http://www.cdebyte.com/en/downpdf.aspx?id=122"
+            value: "E18-MS1-PCB"
+            refdesPrefix: "U"
+
+# nRF52832 BLE5 Module
+def E73Negative2G4M04SNegative52832():
+    return create component:
+        pins: 39
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -1500, 1600, 3000
+            pin: 0, power, "GND", 0, 1600, 0, 1500
+            pin: 3, "DEC2", -400, -1600, -400, -1500
+            pin: 4, "DEC3", -300, -1600, -300, -1500
+            pin: 5, io, "P0.25", 900, 800, 800, 800
+            pin: 6, io, "P0.26", 900, 900, 800, 900
+            pin: 7, io, "P0.27", 900, 1000, 800, 1000
+            pin: 8, io, "AIN4/P0.28", 900, 1100, 800, 1100
+            pin: 9, io, "AIN5/P0.29", 900, 1200, 800, 1200
+            pin: 10, io, "AIN6/P0.30", 900, 1300, 800, 1300
+            pin: 11, io, "AIN7/P0.31", 900, 1400, 800, 1400
+            pin: 12, "DEC4", -200, -1600, -200, -1500
+            pin: 13, power, "DCC", 200, -1600, 200, -1500
+            pin: 14, "DEC1", -500, -1600, -500, -1500
+            pin: 16, power, "VCC", 0, -1600, 0, -1500
+            pin: 17, io, "AIN0/P0.02", 900, -1400, 800, -1400
+            pin: 18, io, "AIN1/P0.03", 900, -1300, 800, -1300
+            pin: 19, io, "AIN2/P0.04", 900, -1200, 800, -1200
+            pin: 20, io, "AIN3/P0.05", 900, -1100, 800, -1100
+            pin: 21, io, "P0.06", 900, -1000, 800, -1000
+            pin: 22, io, "P0.07", 900, -900, 800, -900
+            pin: 23, io, "P0.08", 900, -800, 800, -800
+            pin: 24, io, "NFC1/P0.09", 900, -700, 800, -700
+            pin: 25, io, "NFC2/P0.10", 900, -600, 800, -600
+            pin: 26, io, "P0.11", 900, -500, 800, -500
+            pin: 27, io, "P0.12", 900, -400, 800, -400
+            pin: 28, io, "P0.13", 900, -300, 800, -300
+            pin: 29, io, "P0.14", 900, -200, 800, -200
+            pin: 30, io, "P0.15", 900, -100, 800, -100
+            pin: 31, io, "P0.16", 900, 0, 800, 0
+            pin: 32, io, "P0.17", 900, 100, 800, 100
+            pin: 33, io, "SWO/P0.18", 900, 200, 800, 200
+            pin: 34, io, "P0.19", 900, 300, 800, 300
+            pin: 35, io, "P0.20", 900, 400, 800, 400
+            pin: 36, io, "P0.21/~{RESET}", -900, 500, -800, 500
+            pin: 37, input, "SWDCLK", -900, 600, -800, 600
+            pin: 38, io, "SWDIO", -900, 700, -800, 700
+            pin: 39, io, "P0.22", 900, 500, 800, 500
+            pin: 40, io, "P0.23", 900, 600, 800, 600
+            pin: 41, io, "P0.24", 900, 700, 800, 700
+            label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:E73-2G4M04S"
+            description: "nRF52832 BLE5 Module"
+            datasheet: "http://www.cdebyte.com/en/downpdf.aspx?id=243"
+            value: "E73-2G4M04S-52832"
+            refdesPrefix: "U"
+
+# 802.11 b/g/n Wi-Fi Module
+def ESPNegative07():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -700, 1000, 1300
+            pin: 1, input, "~{RST}", -600, -600, -500, -600
+            pin: 2, input, "ADC", -600, -200, -500, -200
+            pin: 3, input, "EN", -600, -400, -500, -400
+            pin: 4, io, "GPIO16", 600, 400, 500, 400
+            pin: 5, io, "GPIO14", 600, 200, 500, 200
+            pin: 6, io, "GPIO12", 600, 0, 500, 0
+            pin: 7, io, "GPIO13", 600, 100, 500, 100
+            pin: 8, power, "VCC", 0, -800, 0, -700
+            pin: 9, power, "GND", 0, 700, 0, 600
+            pin: 10, io, "GPIO15", 600, 300, 500, 300
+            pin: 11, io, "GPIO2", 600, -400, 500, -400
+            pin: 12, io, "GPIO0", 600, -600, 500, -600
+            pin: 13, io, "GPIO4", 600, -200, 500, -200
+            pin: 14, io, "GPIO5", 600, -100, 500, -100
+            pin: 15, io, "GPIO3/RXD", 600, -300, 500, -300
+            pin: 16, io, "GPIO1/TXD", 600, -500, 500, -500
+            label: params.refdes, -500, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP-07"
+            description: "802.11 b/g/n Wi-Fi Module"
+            datasheet: "http://wiki.ai-thinker.com/_media/esp8266/esp8266_series_modules_user_manual_v1.1.pdf"
+            value: "ESP-07"
+            refdesPrefix: "U"
+
+# 802.11 b/g/n Wi-Fi Module
+def ESPNegative12E():
+    return create component:
+        pins: 22
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -700, 1000, 1300
+            pin: 1, input, "~{RST}", -600, -600, -500, -600
+            pin: 2, input, "ADC", -600, -200, -500, -200
+            pin: 3, input, "EN", -600, -400, -500, -400
+            pin: 4, io, "GPIO16", 600, 400, 500, 400
+            pin: 5, io, "GPIO14", 600, 200, 500, 200
+            pin: 6, io, "GPIO12", 600, 0, 500, 0
+            pin: 7, io, "GPIO13", 600, 100, 500, 100
+            pin: 8, power, "VCC", 0, -800, 0, -700
+            pin: 9, input, "CS0", -600, 0, -500, 0
+            pin: 10, io, "MISO", -600, 100, -500, 100
+            pin: 11, io, "GPIO9", -600, 200, -500, 200
+            pin: 12, io, "GPIO10", -600, 300, -500, 300
+            pin: 13, io, "MOSI", -600, 400, -500, 400
+            pin: 14, io, "SCLK", -600, 500, -500, 500
+            pin: 15, power, "GND", 0, 700, 0, 600
+            pin: 16, io, "GPIO15", 600, 300, 500, 300
+            pin: 17, io, "GPIO2", 600, -400, 500, -400
+            pin: 18, io, "GPIO0", 600, -600, 500, -600
+            pin: 19, io, "GPIO4", 600, -200, 500, -200
+            pin: 20, io, "GPIO5", 600, -100, 500, -100
+            pin: 21, io, "GPIO3/RXD", 600, -300, 500, -300
+            pin: 22, io, "GPIO1/TXD", 600, -500, 500, -500
+            label: params.refdes, -500, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP-12E"
+            description: "802.11 b/g/n Wi-Fi Module"
+            datasheet: "http://wiki.ai-thinker.com/_media/esp8266/esp8266_series_modules_user_manual_v1.1.pdf"
+            value: "ESP-12E"
+            refdesPrefix: "U"
+
+# Wi-Fi Module, ESP8266EX SoC, 32-bit, 802.11b/g/n, WPA/WPA2, 2.7-3.6V, SMD
+def ESPNegativeWROOMNegative02():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, power, "VDD", 0, -600, 0, -500
+            pin: 2, input, "EN", -500, -400, -400, -400
+            pin: 3, io, "IO14", 500, 200, 400, 200
+            pin: 4, io, "IO12", 500, 0, 400, 0
+            pin: 5, io, "IO13", 500, 100, 400, 100
+            pin: 6, io, "IO15", 500, 300, 400, 300
+            pin: 7, io, "IO2", 500, -300, 400, -300
+            pin: 8, io, "IO0", 500, -400, 400, -400
+            pin: 9, power, "GND", 0, 600, 0, 500
+            pin: 10, io, "IO4", 500, -200, 400, -200
+            pin: 11, io, "RXD", -500, 100, -400, 100
+            pin: 12, io, "TXD", -500, 200, -400, 200
+            pin: 14, io, "IO5", 500, -100, 400, -100
+            pin: 15, input, "RST", -500, -300, -400, -300
+            pin: 16, input, "TOUT", -500, -100, -400, -100
+            pin: 17, io, "IO16", 500, 400, 400, 400
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP-WROOM-02"
+            description: "Wi-Fi Module, ESP8266EX SoC, 32-bit, 802.11b/g/n, WPA/WPA2, 2.7-3.6V, SMD"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/0c-esp-wroom-02_datasheet_en.pdf"
+            value: "ESP-WROOM-02"
+            refdesPrefix: "U"
+
+# Development board featuring ESP32-C3-MINI-1 module
+def ESP32NegativeC3NegativeDevKitMNegative1():
+    return create component:
+        pins: 19
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -600, 1000, 1200
+            pin: 1, power, "GND", 0, 700, 0, 600
+            pin: 2, power, "3V3", 600, -500, 500, -500
+            pin: 4, io, "IO2", -600, -100, -500, -100
+            pin: 5, io, "IO3", -600, 0, -500, 0
+            pin: 7, input, "RST", -600, 500, -500, 500
+            pin: 9, io, "IO0", -600, -300, -500, -300
+            pin: 10, io, "IO1", -600, -200, -500, -200
+            pin: 11, io, "IO10", 600, 300, 500, 300
+            pin: 13, "5V", 0, -700, 0, -600
+            pin: 17, io, "IO19", 600, 500, 500, 500
+            pin: 18, io, "IO18", 600, 400, 500, 400
+            pin: 20, io, "IO4", 600, -300, 500, -300
+            pin: 21, io, "IO5", 600, -200, 500, -200
+            pin: 22, io, "IO6", 600, -100, 500, -100
+            pin: 23, io, "IO7", 600, 0, 500, 0
+            pin: 25, io, "IO8", 600, 100, 500, 100
+            pin: 26, io, "IO9", 600, 200, 500, 200
+            pin: 28, input, "RX", -600, 200, -500, 200
+            pin: 29, output, "TX", -600, 300, -500, 300
+            label: params.refdes, 300, -650, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-C3-DevKitM-1"
+            description: "Development board featuring ESP32-C3-MINI-1 module"
+            datasheet: "https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/hw-reference/esp32c3/user-guide-devkitm-1.html"
+            value: "ESP32-C3-DevKitM-1"
+            refdesPrefix: "U"
+
+# 802.11 b/g/n Wi­Fi and Bluetooth 5 module, ESP32­C3 SoC, RISC­V microprocessor, On-board antenna
+def ESP32NegativeC3NegativeWROOMNegative02():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -800, 1000, 1600
+            pin: 1, power, "3V3", 0, -900, 0, -800
+            pin: 2, input, "EN", -600, -700, -500, -700
+            pin: 3, io, "IO4", -600, -100, -500, -100
+            pin: 4, io, "IO5", -600, 0, -500, 0
+            pin: 5, io, "IO6", -600, 100, -500, 100
+            pin: 6, io, "IO7", -600, 200, -500, 200
+            pin: 7, io, "IO8", -600, 300, -500, 300
+            pin: 8, io, "IO9", -600, 400, -500, 400
+            pin: 9, power, "GND", 0, 900, 0, 800
+            pin: 10, io, "IO10", -600, 500, -500, 500
+            pin: 11, io, "IO20/RXD", 600, -700, 500, -700
+            pin: 12, io, "IO21/TXD", 600, -600, 500, -600
+            pin: 13, io, "IO18", -600, 600, -500, 600
+            pin: 14, io, "IO19", -600, 700, -500, 700
+            pin: 15, io, "IO3", -600, -200, -500, -200
+            pin: 16, io, "IO2", -600, -300, -500, -300
+            pin: 17, io, "IO1", -600, -400, -500, -400
+            pin: 18, io, "IO0", -600, -500, -500, -500
+            label: params.refdes, -480, -840, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-C3-WROOM-02"
+            description: "802.11 b/g/n Wi­Fi and Bluetooth 5 module, ESP32­C3 SoC, RISC­V microprocessor, On-board antenna"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-c3-wroom-02_datasheet_en.pdf"
+            value: "ESP32-C3-WROOM-02"
+            refdesPrefix: "U"
+
+# 802.11 b/g/n Wi­Fi and Bluetooth 5 module, ESP32­C3 SoC, RISC­V microprocessor, On-board antenna
+def ESP32NegativeC3NegativeWROOMNegative02U():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -800, 1000, 1600
+            pin: 1, power, "3V3", 0, -900, 0, -800
+            pin: 2, input, "EN", -600, -700, -500, -700
+            pin: 3, io, "IO4", -600, -100, -500, -100
+            pin: 4, io, "IO5", -600, 0, -500, 0
+            pin: 5, io, "IO6", -600, 100, -500, 100
+            pin: 6, io, "IO7", -600, 200, -500, 200
+            pin: 7, io, "IO8", -600, 300, -500, 300
+            pin: 8, io, "IO9", -600, 400, -500, 400
+            pin: 9, power, "GND", 0, 900, 0, 800
+            pin: 10, io, "IO10", -600, 500, -500, 500
+            pin: 11, io, "IO20/RXD", 600, -700, 500, -700
+            pin: 12, io, "IO21/TXD", 600, -600, 500, -600
+            pin: 13, io, "IO18", -600, 600, -500, 600
+            pin: 14, io, "IO19", -600, 700, -500, 700
+            pin: 15, io, "IO3", -600, -200, -500, -200
+            pin: 16, io, "IO2", -600, -300, -500, -300
+            pin: 17, io, "IO1", -600, -400, -500, -400
+            pin: 18, io, "IO0", -600, -500, -500, -500
+            label: params.refdes, -480, -840, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-C3-WROOM-02U"
+            description: "802.11 b/g/n Wi­Fi and Bluetooth 5 module, ESP32­C3 SoC, RISC­V microprocessor, On-board antenna"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-c3-wroom-02_datasheet_en.pdf"
+            value: "ESP32-C3-WROOM-02U"
+            refdesPrefix: "U"
+
+# RF Module, ESP32-C6 SoC, Wi-Fi 802.11b/g/n/ax, Bluetooth, BLE, Zigbee, Thread, 32-bit, 3.3V, SMD, onboard antenna
+def ESP32NegativeC6NegativeMININegative1():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -900, 1000, 1800
+            pin: 1, power, "GND", 0, 1000, 0, 900
+            pin: 3, power, "3V3", 0, -1000, 0, -900
+            pin: 5, io, "IO2", -600, -400, -500, -400
+            pin: 6, io, "IO3", -600, -300, -500, -300
+            pin: 8, input, "EN", -600, -800, -500, -800
+            pin: 9, io, "IO4", -600, -200, -500, -200
+            pin: 10, io, "IO5", -600, -100, -500, -100
+            pin: 12, io, "IO0", -600, -600, -500, -600
+            pin: 13, io, "IO1", -600, -500, -500, -500
+            pin: 15, io, "IO6", -600, 0, -500, 0
+            pin: 16, io, "IO7", -600, 100, -500, 100
+            pin: 17, io, "IO12", 600, -500, 500, -500
+            pin: 18, io, "IO13", 600, -400, 500, -400
+            pin: 19, io, "IO14", 600, -300, 500, -300
+            pin: 20, io, "IO15", 600, -200, 500, -200
+            pin: 22, io, "IO8", -600, 200, -500, 200
+            pin: 23, io, "IO9", -600, 300, -500, 300
+            pin: 24, io, "IO18", 600, 0, 500, 0
+            pin: 25, io, "IO19", 600, 100, 500, 100
+            pin: 26, io, "IO20", 600, 200, 500, 200
+            pin: 27, io, "IO21", 600, 300, 500, 300
+            pin: 28, io, "IO22", 600, 400, 500, 400
+            pin: 29, io, "IO23", 600, 500, 500, 500
+            pin: 30, io, "RXD0", 600, -700, 500, -700
+            pin: 31, io, "TXD0", 600, -800, 500, -800
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-C6-MINI-1"
+            description: "RF Module, ESP32-C6 SoC, Wi-Fi 802.11b/g/n/ax, Bluetooth, BLE, Zigbee, Thread, 32-bit, 3.3V, SMD, onboard antenna"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-c6-mini-1_mini-1u_datasheet_en.pdf"
+            value: "ESP32-C6-MINI-1"
+            refdesPrefix: "U"
+
+# RF Module, ESP32-D0WDQ6 SoC, Wi-Fi 802.11b/g/n, 32-bit, 2.7-3.6V, onboard antenna, SMD
+def ESP32NegativeS2NegativeWROVER():
+    return create component:
+        pins: 40
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1100, 1000, 2100
+            pin: 1, power, "GND", 0, 1100, 0, 1000
+            pin: 2, power, "3V3", 0, -1200, 0, -1100
+            pin: 3, io, "IO00", -600, -900, -500, -900
+            pin: 4, io, "IO01", -600, -800, -500, -800
+            pin: 5, io, "IO02", -600, -700, -500, -700
+            pin: 6, io, "IO03", -600, -600, -500, -600
+            pin: 7, io, "IO04", -600, -500, -500, -500
+            pin: 8, io, "IO05", -600, -400, -500, -400
+            pin: 9, io, "IO06", -600, -300, -500, -300
+            pin: 10, io, "IO07", -600, -200, -500, -200
+            pin: 11, io, "IO08", -600, -100, -500, -100
+            pin: 12, io, "IO09", -600, 0, -500, 0
+            pin: 13, io, "IO10", -600, 100, -500, 100
+            pin: 14, io, "IO11", -600, 200, -500, 200
+            pin: 15, io, "IO12", -600, 300, -500, 300
+            pin: 16, io, "IO13", -600, 400, -500, 400
+            pin: 17, io, "IO14", -600, 500, -500, 500
+            pin: 18, io, "IO15", -600, 600, -500, 600
+            pin: 19, io, "IO16", -600, 700, -500, 700
+            pin: 20, io, "IO17", -600, 800, -500, 800
+            pin: 21, io, "IO18", -600, 900, -500, 900
+            pin: 22, io, "USB_D-", 600, 700, 500, 700
+            pin: 23, io, "USB_D+", 600, 600, 500, 600
+            pin: 24, io, "IO21", 600, 500, 500, 500
+            pin: 25, io, "IO26", 600, 400, 500, 400
+            pin: 27, io, "IO33", 600, 300, 500, 300
+            pin: 28, io, "IO34", 600, 200, 500, 200
+            pin: 29, io, "IO35", 600, 100, 500, 100
+            pin: 30, io, "IO36", 600, 0, 500, 0
+            pin: 31, io, "IO37", 600, -100, 500, -100
+            pin: 32, io, "IO38", 600, -200, 500, -200
+            pin: 33, io, "IO39", 600, -300, 500, -300
+            pin: 34, io, "IO40", 600, -400, 500, -400
+            pin: 35, io, "IO41", 600, -500, 500, -500
+            pin: 36, io, "IO42", 600, -600, 500, -600
+            pin: 37, io, "TXD0", 600, -700, 500, -700
+            pin: 38, io, "RXD0", 600, -800, 500, -800
+            pin: 39, io, "IO45", 600, -900, 500, -900
+            pin: 40, input, "IO46", 600, -1000, 500, -1000
+            pin: 41, input, "EN", -600, -1000, -500, -1000
+            label: params.refdes, -500, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-S2-WROVER"
+            description: "RF Module, ESP32-D0WDQ6 SoC, Wi-Fi 802.11b/g/n, 32-bit, 2.7-3.6V, onboard antenna, SMD"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-s2-wroom_esp32-s2-wroom-i_datasheet_en.pdf"
+            value: "ESP32-S2-WROVER"
+            refdesPrefix: "U"
+
+# RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, SMD, onboard antenna
+def ESP32NegativeS3NegativeMININegative1():
+    return create component:
+        pins: 42
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1100, 1000, 2200
+            pin: 1, power, "GND", 0, 1200, 0, 1100
+            pin: 3, power, "3V3", 0, -1200, 0, -1100
+            pin: 4, io, "IO0", -600, -800, -500, -800
+            pin: 5, io, "IO1", -600, -700, -500, -700
+            pin: 6, io, "IO2", -600, -600, -500, -600
+            pin: 7, io, "IO3", -600, -500, -500, -500
+            pin: 8, io, "IO4", -600, -400, -500, -400
+            pin: 9, io, "IO5", -600, -300, -500, -300
+            pin: 10, io, "IO6", -600, -200, -500, -200
+            pin: 11, io, "IO7", -600, -100, -500, -100
+            pin: 12, io, "IO8", -600, 0, -500, 0
+            pin: 13, io, "IO9", -600, 100, -500, 100
+            pin: 14, io, "IO10", -600, 200, -500, 200
+            pin: 15, io, "IO11", -600, 300, -500, 300
+            pin: 16, io, "IO12", -600, 400, -500, 400
+            pin: 17, io, "IO13", -600, 500, -500, 500
+            pin: 18, io, "IO14", -600, 600, -500, 600
+            pin: 19, io, "IO15", -600, 700, -500, 700
+            pin: 20, io, "IO16", -600, 800, -500, 800
+            pin: 21, io, "IO17", -600, 900, -500, 900
+            pin: 22, io, "IO18", -600, 1000, -500, 1000
+            pin: 23, io, "USB_D-", 600, -700, 500, -700
+            pin: 24, io, "USB_D+", 600, -600, 500, -600
+            pin: 25, io, "IO21", 600, -500, 500, -500
+            pin: 26, io, "IO26", 600, -400, 500, -400
+            pin: 27, io, "IO47", 600, 900, 500, 900
+            pin: 28, io, "IO33", 600, -300, 500, -300
+            pin: 29, io, "IO34", 600, -200, 500, -200
+            pin: 30, io, "IO48", 600, 1000, 500, 1000
+            pin: 31, io, "IO35", 600, -100, 500, -100
+            pin: 32, io, "IO36", 600, 0, 500, 0
+            pin: 33, io, "IO37", 600, 100, 500, 100
+            pin: 34, io, "IO38", 600, 200, 500, 200
+            pin: 35, io, "IO39", 600, 300, 500, 300
+            pin: 36, io, "IO40", 600, 400, 500, 400
+            pin: 37, io, "IO41", 600, 500, 500, 500
+            pin: 38, io, "IO42", 600, 600, 500, 600
+            pin: 39, io, "TXD0", 600, -1000, 500, -1000
+            pin: 40, io, "RXD0", 600, -900, 500, -900
+            pin: 41, io, "IO45", 600, 700, 500, 700
+            pin: 44, io, "IO46", 600, 800, 500, 800
+            pin: 45, input, "EN", -600, -1000, -500, -1000
+            label: params.refdes, -450, -1150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-S2-MINI-1"
+            description: "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, SMD, onboard antenna"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-s3-mini-1_mini-1u_datasheet_en.pdf"
+            value: "ESP32-S3-MINI-1"
+            refdesPrefix: "U"
+
+# RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD
+def ESP32NegativeS3NegativeWROOMNegative1():
+    return create component:
+        pins: 39
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1000, 1000, 2000
+            label: "PSRAM", 200, -100, anchor="middle", vanchor="middle"
+            path: "M", 300, 50, "L", 250, 50, "L", 250, -250, "L", 300, -250
+            pin: 1, power, "GND", 0, 1100, 0, 1000
+            pin: 2, power, "3V3", 0, -1100, 0, -1000
+            pin: 3, input, "EN", -600, -900, -500, -900
+            pin: 4, io, "IO4", -600, -300, -500, -300
+            pin: 5, io, "IO5", -600, -200, -500, -200
+            pin: 6, io, "IO6", -600, -100, -500, -100
+            pin: 7, io, "IO7", -600, 0, -500, 0
+            pin: 8, io, "IO15", -600, 800, -500, 800
+            pin: 9, io, "IO16", -600, 900, -500, 900
+            pin: 10, io, "IO17", 600, -700, 500, -700
+            pin: 11, io, "IO18", 600, -600, 500, -600
+            pin: 12, io, "IO8", -600, 100, -500, 100
+            pin: 13, io, "USB_D-", 600, -500, 500, -500
+            pin: 14, io, "USB_D+", 600, -400, 500, -400
+            pin: 15, io, "IO3", -600, -400, -500, -400
+            pin: 16, io, "IO46", 600, 700, 500, 700
+            pin: 17, io, "IO9", -600, 200, -500, 200
+            pin: 18, io, "IO10", -600, 300, -500, 300
+            pin: 19, io, "IO11", -600, 400, -500, 400
+            pin: 20, io, "IO12", -600, 500, -500, 500
+            pin: 21, io, "IO13", -600, 600, -500, 600
+            pin: 22, io, "IO14", -600, 700, -500, 700
+            pin: 23, io, "IO21", 600, -300, 500, -300
+            pin: 24, io, "IO47", 600, 800, 500, 800
+            pin: 25, io, "IO48", 600, 900, 500, 900
+            pin: 26, io, "IO45", 600, 600, 500, 600
+            pin: 27, io, "IO0", -600, -700, -500, -700
+            pin: 28, io, "IO35", 600, -200, 500, -200
+            pin: 29, io, "IO36", 600, -100, 500, -100
+            pin: 30, io, "IO37", 600, 0, 500, 0
+            pin: 31, io, "IO38", 600, 100, 500, 100
+            pin: 32, io, "IO39", 600, 200, 500, 200
+            pin: 33, io, "IO40", 600, 300, 500, 300
+            pin: 34, io, "IO41", 600, 400, 500, 400
+            pin: 35, io, "IO42", 600, 500, 500, 500
+            pin: 36, io, "RXD0", 600, -800, 500, -800
+            pin: 37, io, "TXD0", 600, -900, 500, -900
+            pin: 38, io, "IO2", -600, -500, -500, -500
+            pin: 39, io, "IO1", -600, -600, -500, -600
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-S3-WROOM-1"
+            description: "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+            value: "ESP32-S3-WROOM-1"
+            refdesPrefix: "U"
+
+# RF Module, 2.4 GHz, Wi­-Fi, Bluetooth, BLE, ESP32­-S3R8V
+def ESP32NegativeS3NegativeWROOMNegative2():
+    return create component:
+        pins: 36
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1800, 800, 3600
+            pin: 1, power, "GND", 0, 1900, 0, 1800
+            pin: 2, power, "3V3", 0, -1900, 0, -1800
+            pin: 3, input, "EN", -500, -1600, -400, -1600
+            pin: 4, io, "IO4", 500, -1200, 400, -1200
+            pin: 5, io, "IO5", 500, -1100, 400, -1100
+            pin: 6, io, "IO6", 500, -1000, 400, -1000
+            pin: 7, io, "IO7", 500, -900, 400, -900
+            pin: 8, io, "IO15", 500, -100, 400, -100
+            pin: 9, io, "IO16", 500, 0, 400, 0
+            pin: 10, io, "IO17", 500, 100, 400, 100
+            pin: 11, io, "IO18", 500, 200, 400, 200
+            pin: 12, io, "IO8", 500, -800, 400, -800
+            pin: 13, io, "USB_D-/IO19", 500, 300, 400, 300
+            pin: 14, io, "USB_D+/IO20", 500, 400, 400, 400
+            pin: 15, io, "IO3", 500, -1300, 400, -1300
+            pin: 16, io, "IO46", 500, 1400, 400, 1400
+            pin: 17, io, "IO9", 500, -700, 400, -700
+            pin: 18, io, "IO10", 500, -600, 400, -600
+            pin: 19, io, "IO11", 500, -500, 400, -500
+            pin: 20, io, "IO12", 500, -400, 400, -400
+            pin: 21, io, "IO13", 500, -300, 400, -300
+            pin: 22, io, "IO14", 500, -200, 400, -200
+            pin: 23, io, "IO21", 500, 500, 400, 500
+            pin: 24, io, "IO47", 500, 1500, 400, 1500
+            pin: 25, io, "IO48", 500, 1600, 400, 1600
+            pin: 26, io, "IO45", 500, 1300, 400, 1300
+            pin: 27, io, "IO0", 500, -1600, 400, -1600
+            pin: 31, io, "IO38", 500, 600, 400, 600
+            pin: 32, io, "MTCK/IO39", 500, 700, 400, 700
+            pin: 33, io, "MTDO/IO40", 500, 800, 400, 800
+            pin: 34, io, "MTDI/IO41", 500, 900, 400, 900
+            pin: 35, io, "MTMS/IO42", 500, 1000, 400, 1000
+            pin: 36, io, "RXD0/IO44", 500, 1200, 400, 1200
+            pin: 37, io, "TXD0/IO43", 500, 1100, 400, 1100
+            pin: 38, io, "IO2", 500, -1400, 400, -1400
+            pin: 39, io, "IO1", 500, -1500, 400, -1500
+            label: params.refdes, -400, -1800, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-S3-WROOM-2"
+            description: "RF Module, 2.4 GHz, Wi­-Fi, Bluetooth, BLE, ESP32­-S3R8V"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-2_datasheet_en.pdf"
+            value: "ESP32-S3-WROOM-2"
+            refdesPrefix: "U"
+
+# RF Module, ESP32-D0WDQ6 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD
+def ESP32NegativeWROOMNegative32():
+    return create component:
+        pins: 35
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1300, 1000, 2600
+            pin: 1, power, "GND", 0, 1400, 0, 1300
+            pin: 2, power, "VDD", 0, -1400, 0, -1300
+            pin: 3, input, "EN", -600, -1200, -500, -1200
+            pin: 4, input, "SENSOR_VP", -600, -1000, -500, -1000
+            pin: 5, input, "SENSOR_VN", -600, -900, -500, -900
+            pin: 6, input, "IO34", 600, 1000, 500, 1000
+            pin: 7, input, "IO35", 600, 1100, 500, 1100
+            pin: 8, io, "IO32", 600, 800, 500, 800
+            pin: 9, io, "IO33", 600, 900, 500, 900
+            pin: 10, io, "IO25", 600, 500, 500, 500
+            pin: 11, io, "IO26", 600, 600, 500, 600
+            pin: 12, io, "IO27", 600, 700, 500, 700
+            pin: 13, io, "IO14", 600, -400, 500, -400
+            pin: 14, io, "IO12", 600, -600, 500, -600
+            pin: 16, io, "IO13", 600, -500, 500, -500
+            pin: 17, io, "SHD/SD2", -600, 200, -500, 200
+            pin: 18, io, "SWP/SD3", -600, 300, -500, 300
+            pin: 19, io, "SCS/CMD", -600, 500, -500, 500
+            pin: 20, io, "SCK/CLK", -600, 400, -500, 400
+            pin: 21, io, "SDO/SD0", -600, 0, -500, 0
+            pin: 22, io, "SDI/SD1", -600, 100, -500, 100
+            pin: 23, io, "IO15", 600, -300, 500, -300
+            pin: 24, io, "IO2", 600, -1000, 500, -1000
+            pin: 25, io, "IO0", 600, -1200, 500, -1200
+            pin: 26, io, "IO4", 600, -800, 500, -800
+            pin: 27, io, "IO16", 600, -200, 500, -200
+            pin: 28, io, "IO17", 600, -100, 500, -100
+            pin: 29, io, "IO5", 600, -700, 500, -700
+            pin: 30, io, "IO18", 600, 0, 500, 0
+            pin: 31, io, "IO19", 600, 100, 500, 100
+            pin: 33, io, "IO21", 600, 200, 500, 200
+            pin: 34, io, "RXD0/IO3", 600, -900, 500, -900
+            pin: 35, io, "TXD0/IO1", 600, -1100, 500, -1100
+            pin: 36, io, "IO22", 600, 300, 500, 300
+            pin: 37, io, "IO23", 600, 400, 500, 400
+            label: params.refdes, -500, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-WROOM-32"
+            description: "RF Module, ESP32-D0WDQ6 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf"
+            value: "ESP32-WROOM-32"
+            refdesPrefix: "U"
+
+# RF Module, ESP32-D0WD-V3 SoC, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD
+def ESP32NegativeWROOMNegative32E():
+    return create component:
+        pins: 29
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1300, 1000, 2600
+            pin: 1, power, "GND", 0, 1400, 0, 1300
+            pin: 2, power, "VDD", 0, -1400, 0, -1300
+            pin: 3, input, "EN", -600, -1200, -500, -1200
+            pin: 4, input, "SENSOR_VP", -600, -1000, -500, -1000
+            pin: 5, input, "SENSOR_VN", -600, -900, -500, -900
+            pin: 6, input, "IO34", 600, 1000, 500, 1000
+            pin: 7, input, "IO35", 600, 1100, 500, 1100
+            pin: 8, io, "IO32", 600, 800, 500, 800
+            pin: 9, io, "IO33", 600, 900, 500, 900
+            pin: 10, io, "IO25", 600, 500, 500, 500
+            pin: 11, io, "IO26", 600, 600, 500, 600
+            pin: 12, io, "IO27", 600, 700, 500, 700
+            pin: 13, io, "IO14", 600, -400, 500, -400
+            pin: 14, io, "IO12", 600, -600, 500, -600
+            pin: 16, io, "IO13", 600, -500, 500, -500
+            pin: 23, io, "IO15", 600, -300, 500, -300
+            pin: 24, io, "IO2", 600, -1000, 500, -1000
+            pin: 25, io, "IO0", 600, -1200, 500, -1200
+            pin: 26, io, "IO4", 600, -800, 500, -800
+            pin: 27, io, "IO16", 600, -200, 500, -200
+            pin: 28, io, "IO17", 600, -100, 500, -100
+            pin: 29, io, "IO5", 600, -700, 500, -700
+            pin: 30, io, "IO18", 600, 0, 500, 0
+            pin: 31, io, "IO19", 600, 100, 500, 100
+            pin: 33, io, "IO21", 600, 200, 500, 200
+            pin: 34, io, "RXD0/IO3", 600, -900, 500, -900
+            pin: 35, io, "TXD0/IO1", 600, -1100, 500, -1100
+            pin: 36, io, "IO22", 600, 300, 500, 300
+            pin: 37, io, "IO23", 600, 400, 500, 400
+            label: params.refdes, -500, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-WROOM-32D"
+            description: "RF Module, ESP32-D0WD-V3 SoC, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf"
+            value: "ESP32-WROOM-32E"
+            refdesPrefix: "U"
+
+# RF Module, ESP32-D0WDR2-V3 SoC, with 2MB PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD
+def ESP32NegativeWROOMNegative32ENegativeR2():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1300, 1000, 2600
+            pin: 1, power, "GND", 0, 1400, 0, 1300
+            pin: 2, power, "VDD", 0, -1400, 0, -1300
+            pin: 3, input, "EN", -600, -1200, -500, -1200
+            pin: 4, input, "SENSOR_VP", -600, -1000, -500, -1000
+            pin: 5, input, "SENSOR_VN", -600, -900, -500, -900
+            pin: 6, input, "IO34", 600, 1000, 500, 1000
+            pin: 7, input, "IO35", 600, 1100, 500, 1100
+            pin: 8, io, "IO32", 600, 800, 500, 800
+            pin: 9, io, "IO33", 600, 900, 500, 900
+            pin: 10, io, "IO25", 600, 500, 500, 500
+            pin: 11, io, "IO26", 600, 600, 500, 600
+            pin: 12, io, "IO27", 600, 700, 500, 700
+            pin: 13, io, "IO14", 600, -400, 500, -400
+            pin: 14, io, "IO12", 600, -600, 500, -600
+            pin: 16, io, "IO13", 600, -500, 500, -500
+            pin: 23, io, "IO15", 600, -300, 500, -300
+            pin: 24, io, "IO2", 600, -1000, 500, -1000
+            pin: 25, io, "IO0", 600, -1200, 500, -1200
+            pin: 26, io, "IO4", 600, -800, 500, -800
+            pin: 28, io, "IO17", 600, -100, 500, -100
+            pin: 29, io, "IO5", 600, -700, 500, -700
+            pin: 30, io, "IO18", 600, 0, 500, 0
+            pin: 31, io, "IO19", 600, 100, 500, 100
+            pin: 33, io, "IO21", 600, 200, 500, 200
+            pin: 34, io, "RXD0/IO3", 600, -900, 500, -900
+            pin: 35, io, "TXD0/IO1", 600, -1100, 500, -1100
+            pin: 36, io, "IO22", 600, 300, 500, 300
+            pin: 37, io, "IO23", 600, 400, 500, 400
+            label: params.refdes, -500, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-WROOM-32D"
+            description: "RF Module, ESP32-D0WDR2-V3 SoC, with 2MB PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf"
+            value: "ESP32-WROOM-32E-R2"
+            refdesPrefix: "U"
+
+# RF Module, ESP32-D0WD SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, external antenna, SMD
+def ESP32NegativeWROOMNegative32U():
+    return create component:
+        pins: 35
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1300, 1000, 2600
+            pin: 1, power, "GND", 0, 1400, 0, 1300
+            pin: 2, power, "VDD", 0, -1400, 0, -1300
+            pin: 3, input, "EN", -600, -1200, -500, -1200
+            pin: 4, input, "SENSOR_VP", -600, -1000, -500, -1000
+            pin: 5, input, "SENSOR_VN", -600, -900, -500, -900
+            pin: 6, input, "IO34", 600, 1000, 500, 1000
+            pin: 7, input, "IO35", 600, 1100, 500, 1100
+            pin: 8, io, "IO32", 600, 800, 500, 800
+            pin: 9, io, "IO33", 600, 900, 500, 900
+            pin: 10, io, "IO25", 600, 500, 500, 500
+            pin: 11, io, "IO26", 600, 600, 500, 600
+            pin: 12, io, "IO27", 600, 700, 500, 700
+            pin: 13, io, "IO14", 600, -400, 500, -400
+            pin: 14, io, "IO12", 600, -600, 500, -600
+            pin: 16, io, "IO13", 600, -500, 500, -500
+            pin: 17, io, "SHD/SD2", -600, 200, -500, 200
+            pin: 18, io, "SWP/SD3", -600, 300, -500, 300
+            pin: 19, io, "SCS/CMD", -600, 500, -500, 500
+            pin: 20, io, "SCK/CLK", -600, 400, -500, 400
+            pin: 21, io, "SDO/SD0", -600, 0, -500, 0
+            pin: 22, io, "SDI/SD1", -600, 100, -500, 100
+            pin: 23, io, "IO15", 600, -300, 500, -300
+            pin: 24, io, "IO2", 600, -1000, 500, -1000
+            pin: 25, io, "IO0", 600, -1200, 500, -1200
+            pin: 26, io, "IO4", 600, -800, 500, -800
+            pin: 27, io, "IO16", 600, -200, 500, -200
+            pin: 28, io, "IO17", 600, -100, 500, -100
+            pin: 29, io, "IO5", 600, -700, 500, -700
+            pin: 30, io, "IO18", 600, 0, 500, 0
+            pin: 31, io, "IO19", 600, 100, 500, 100
+            pin: 33, io, "IO21", 600, 200, 500, 200
+            pin: 34, io, "RXD0/IO3", 600, -900, 500, -900
+            pin: 35, io, "TXD0/IO1", 600, -1100, 500, -1100
+            pin: 36, io, "IO22", 600, 300, 500, 300
+            pin: 37, io, "IO23", 600, 400, 500, 400
+            label: params.refdes, -500, -1350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ESP32-WROOM-32U"
+            description: "RF Module, ESP32-D0WD SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, external antenna, SMD"
+            datasheet: "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf"
+            value: "ESP32-WROOM-32U"
+            refdesPrefix: "U"
+
+# LoRa/LoRaWAN node module with ESP32-C3 and SX1262
+def HTNegativeCT62():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            rect: -600, -600, 1200, 1200
+            pin: 1, io, "2.4G_Ant", 700, -500, 600, -500
+            pin: 2, power, "GND", 0, 700, 0, 600
+            pin: 3, io, "GPIO7", -700, 300, -600, 300
+            pin: 4, io, "GPIO6", -700, 200, -600, 200
+            pin: 5, io, "GPIO5", -700, 100, -600, 100
+            pin: 6, io, "GPIO4", -700, 0, -600, 0
+            pin: 7, io, "GPIO3", -700, -100, -600, -100
+            pin: 8, io, "GPIO2", -700, -200, -600, -200
+            pin: 9, io, "GPIO1", -700, -300, -600, -300
+            pin: 10, io, "GPIO0", -700, -400, -600, -400
+            pin: 11, input, "EN", -700, 500, -600, 500
+            pin: 12, power, "VDD", 0, -700, 0, -600
+            pin: 14, io, "GPIO10", 700, 0, 600, 0
+            pin: 15, io, "GPIO9", 700, -100, 600, -100
+            pin: 16, io, "GPIO8", 700, -200, 600, -200
+            pin: 17, io, "GPIO18_DN", 700, 200, 600, 200
+            pin: 18, io, "GPIO19_DP", 700, 300, 600, 300
+            pin: 19, io, "GPIO20_RXD", 700, 400, 600, 400
+            pin: 20, io, "GPIO21_TXD", 700, 500, 600, 500
+            pin: 22, io, "LoRa_Ant", 700, -400, 600, -400
+            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Heltec_HT-CT62"
+            description: "LoRa/LoRaWAN node module with ESP32-C3 and SX1262"
+            datasheet: "https://resource.heltec.cn/download/HT-CT62/HT-CT62(Rev1.1).pdf"
+            value: "HT-CT62"
+            refdesPrefix: "U"
+
+# RFID UHF module, 1 antenna port, 27dBm, edge pin connections
+def Jadak_Thingmagic_M6eNegativeNano():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, power, "GND", 0, 600, 0, 500
+            pin: 10, power, "Vout", 500, -100, 400, -100
+            pin: 11, input, "EN", -500, 300, -400, 300
+            pin: 12, io, "GPIO1", 500, 100, 400, 100
+            pin: 13, io, "GPIO2", 500, 200, 400, 200
+            pin: 14, io, "GPIO3", 500, 300, 400, 300
+            pin: 15, io, "GPIO4", 500, 400, 400, 400
+            pin: 16, power, "Vin", 0, -600, 0, -500
+            pin: 20, output, "UART_TX", -500, 0, -400, 0
+            pin: 21, input, "UART_RX", -500, -100, -400, -100
+            pin: 39, io, "RF", 500, -300, 400, -300
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Jadak_Thingmagic_M6e-Nano"
+            description: "RFID UHF module, 1 antenna port, 27dBm, edge pin connections"
+            datasheet: "https://www.jadaktech.com/product/thingmagic-m6e-nano-uhf-rain-rfid"
+            value: "Jadak_Thingmagic_M6e-Nano"
+            refdesPrefix: "U"
+
+# Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52832 module, ceramic antenna
+def MDBT42QNegative512K():
+    return create component:
+        pins: 38
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1500, 1400, 3000
+            pin: 1, power, "GND", 0, 1600, 0, 1500
+            pin: 2, io, "P0.25", 800, 800, 700, 800
+            pin: 3, io, "P0.26", 800, 900, 700, 900
+            pin: 4, io, "P0.27", 800, 1000, 700, 1000
+            pin: 5, io, "AIN4/P0.28", 800, 1100, 700, 1100
+            pin: 6, io, "AIN5/P0.29", 800, 1200, 700, 1200
+            pin: 7, io, "AIN6/P0.30", 800, 1300, 700, 1300
+            pin: 8, io, "AIN7/P0.31", 800, 1400, 700, 1400
+            pin: 9, power, "DEC4", -100, -1600, -100, -1500
+            pin: 10, power, "DCC", 0, -1600, 0, -1500
+            pin: 11, power, "VDD", 100, -1600, 100, -1500
+            pin: 13, io, "P0.00/XL1", -800, -900, -700, -900
+            pin: 14, io, "P0.01/XL2", -800, -700, -700, -700
+            pin: 15, io, "AIN0/P0.02", 800, -1400, 700, -1400
+            pin: 16, io, "AIN1/P0.03", 800, -1300, 700, -1300
+            pin: 17, io, "AIN2/P0.04", 800, -1200, 700, -1200
+            pin: 18, io, "AIN3/P0.05", 800, -1100, 700, -1100
+            pin: 19, io, "P0.06", 800, -1000, 700, -1000
+            pin: 20, io, "P0.07", 800, -900, 700, -900
+            pin: 21, io, "P0.08", 800, -800, 700, -800
+            pin: 22, io, "NFC1/P0.09", 800, -700, 700, -700
+            pin: 23, io, "NFC2/P0.10", 800, -600, 700, -600
+            pin: 25, io, "P0.11", 800, -500, 700, -500
+            pin: 26, io, "P0.12", 800, -400, 700, -400
+            pin: 27, io, "P0.13", 800, -300, 700, -300
+            pin: 28, io, "TRACEDATA3/P0.14", 800, -200, 700, -200
+            pin: 29, io, "TRACEDATA2/P0.15", 800, -100, 700, -100
+            pin: 30, io, "TRACEDATA1/P0.16", 800, 0, 700, 0
+            pin: 31, io, "P0.17", 800, 100, 700, 100
+            pin: 32, io, "TRACEDATA0/P0.18", 800, 200, 700, 200
+            pin: 33, io, "P0.19", 800, 300, 700, 300
+            pin: 34, io, "TRACECLK/P0.20", 800, 400, 700, 400
+            pin: 35, io, "P0.21/~{RESET}", -800, 600, -700, 600
+            pin: 36, input, "SWDCLK", -800, 700, -700, 700
+            pin: 37, io, "SWDIO", -800, 800, -700, 800
+            pin: 38, io, "P0.22", 800, 500, 700, 500
+            pin: 40, io, "P0.24", 800, 700, 700, 700
+            pin: 41, io, "P0.23", 800, 600, 700, 600
+            label: params.refdes, -700, -1600, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Raytac_MDBT42Q"
+            description: "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52832 module, ceramic antenna"
+            datasheet: "https://www.raytac.com/download/index.php?index_id=27"
+            value: "MDBT42Q-512K"
+            refdesPrefix: "U"
+
+# Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52840 module
+def MDBT50QNegative1MV2():
+    return create component:
+        pins: 57
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1700, 1400, 3400
+            pin: 1, power, "GND", 0, 1800, 0, 1700
+            pin: 3, io, "P1.10", -800, 1100, -700, 1100
+            pin: 4, io, "P1.11", -800, 1200, -700, 1200
+            pin: 5, io, "P1.12", -800, 1300, -700, 1300
+            pin: 6, io, "P1.13", -800, 1400, -700, 1400
+            pin: 7, io, "P1.14", -800, 1500, -700, 1500
+            pin: 8, io, "P1.15", -800, 1600, -700, 1600
+            pin: 9, io, "P0.03", -800, -1200, -700, -1200
+            pin: 10, io, "P0.29", -800, -800, -700, -800
+            pin: 11, io, "P0.02", -800, -1300, -700, -1300
+            pin: 12, io, "P0.31", -800, -600, -700, -600
+            pin: 13, io, "P0.28", -800, -900, -700, -900
+            pin: 14, io, "P0.30", -800, -700, -700, -700
+            pin: 16, io, "P0.27", 800, 800, 700, 800
+            pin: 17, io, "P0.00", 800, -1400, 700, -1400
+            pin: 18, io, "P0.01", 800, -1300, 700, -1300
+            pin: 19, io, "P0.26", 800, 700, 700, 700
+            pin: 20, io, "P0.04", -800, -1100, -700, -1100
+            pin: 21, io, "P0.05", -800, -1000, -700, -1000
+            pin: 22, io, "P0.06", 800, -1100, 700, -1100
+            pin: 23, io, "P0.07", 800, 1400, 700, 1400
+            pin: 24, io, "P0.08", 800, -1000, 700, -1000
+            pin: 25, io, "P1.08", -800, 1000, -700, 1000
+            pin: 26, io, "P1.09", 800, 1300, 700, 1300
+            pin: 27, io, "P0.11", 800, 1200, 700, 1200
+            pin: 28, power, "VDD", -100, -1800, -100, -1700
+            pin: 29, io, "P0.12", 800, 1100, 700, 1100
+            pin: 30, power, "VDDH", 0, -1800, 0, -1700
+            pin: 31, power, "DCCH", 200, -1800, 200, -1700
+            pin: 32, power, "VBUS", 100, -1800, 100, -1700
+            pin: 34, io, "D-", -800, 0, -700, 0
+            pin: 35, io, "D+", -800, 100, -700, 100
+            pin: 36, io, "P0.14", 800, -700, 700, -700
+            pin: 37, io, "P0.13", 800, -800, 700, -800
+            pin: 38, io, "P0.16", 800, -500, 700, -500
+            pin: 39, io, "P0.15", 800, -600, 700, -600
+            pin: 40, io, "P0.18", 800, -200, 700, -200
+            pin: 41, io, "P0.17", 800, -400, 700, -400
+            pin: 42, io, "P0.19", 800, 0, 700, 0
+            pin: 43, io, "P0.21", 800, 200, 700, 200
+            pin: 44, io, "P0.20", 800, 100, 700, 100
+            pin: 45, io, "P0.23", 800, 400, 700, 400
+            pin: 46, io, "P0.22", 800, 300, 700, 300
+            pin: 47, io, "P1.00", 800, 1000, 700, 1000
+            pin: 48, io, "P0.24", 800, 500, 700, 500
+            pin: 49, io, "P0.25", 800, 600, 700, 600
+            pin: 50, io, "P1.02", -800, 400, -700, 400
+            pin: 51, io, "SWDIO", -800, -1600, -700, -1600
+            pin: 52, io, "P0.09", -800, -400, -700, -400
+            pin: 53, input, "SWDCLK", -800, -1500, -700, -1500
+            pin: 54, io, "P0.10", -800, -300, -700, -300
+            pin: 56, io, "P1.04", -800, 600, -700, 600
+            pin: 57, io, "P1.06", -800, 800, -700, 800
+            pin: 58, io, "P1.07", -800, 900, -700, 900
+            pin: 59, io, "P1.05", -800, 700, -700, 700
+            pin: 60, io, "P1.03", -800, 500, -700, 500
+            pin: 61, io, "P1.01", -800, 300, -700, 300
+            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Raytac_MDBT50Q"
+            description: "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52840 module"
+            datasheet: "https://www.raytac.com/download/index.php?index_id=43"
+            value: "MDBT50Q-1MV2"
+            refdesPrefix: "U"
+
+# Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52833 module
+def MDBT50QNegative512K():
+    return create component:
+        pins: 50
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1700, 1400, 3400
+            pin: 1, power, "GND", 0, 1800, 0, 1700
+            pin: 3, io, "P0.25", -800, 600, -700, 600
+            pin: 5, io, "P0.23", -800, 500, -700, 500
+            pin: 6, io, "P1.05", -800, 1300, -700, 1300
+            pin: 7, io, "P1.03", -800, 1100, -700, 1100
+            pin: 8, io, "P0.19", -800, 400, -700, 400
+            pin: 9, io, "P0.03", -800, -1200, -700, -1200
+            pin: 10, io, "P0.29", -800, -800, -700, -800
+            pin: 11, io, "P0.02", -800, -1300, -700, -1300
+            pin: 12, io, "P0.31", -800, -600, -700, -600
+            pin: 13, io, "P0.28", -800, -900, -700, -900
+            pin: 14, io, "P0.30", -800, -700, -700, -700
+            pin: 16, io, "P0.27", 800, 800, 700, 800
+            pin: 17, io, "P0.00", 800, -1400, 700, -1400
+            pin: 18, io, "P0.01", 800, -1300, 700, -1300
+            pin: 19, io, "P0.26", 800, 700, 700, 700
+            pin: 20, io, "P0.04", -800, -1100, -700, -1100
+            pin: 21, io, "P0.05", -800, -1000, -700, -1000
+            pin: 22, io, "P0.06", 800, -1100, 700, -1100
+            pin: 23, io, "P0.07", 800, 1400, 700, 1400
+            pin: 24, io, "P0.08", 800, -1000, 700, -1000
+            pin: 25, io, "P1.08", -800, 1600, -700, 1600
+            pin: 26, io, "P1.09", 800, 1300, 700, 1300
+            pin: 27, io, "P0.11", 800, 1200, 700, 1200
+            pin: 28, power, "VDD", -100, -1800, -100, -1700
+            pin: 29, io, "P0.12", 800, 1100, 700, 1100
+            pin: 30, power, "VDDH", 0, -1800, 0, -1700
+            pin: 32, power, "VBUS", 100, -1800, 100, -1700
+            pin: 34, io, "D-", -800, 0, -700, 0
+            pin: 35, io, "D+", -800, 100, -700, 100
+            pin: 36, io, "P0.14", 800, -700, 700, -700
+            pin: 37, io, "P0.13", 800, -800, 700, -800
+            pin: 38, io, "P0.16", 800, -500, 700, -500
+            pin: 39, io, "P0.15", 800, -600, 700, -600
+            pin: 40, io, "P0.18", 800, -200, 700, -200
+            pin: 41, io, "P0.17", 800, -400, 700, -400
+            pin: 43, io, "P0.21", 800, 200, 700, 200
+            pin: 44, io, "P0.20", 800, 100, 700, 100
+            pin: 46, io, "P0.22", 800, 300, 700, 300
+            pin: 47, io, "P1.00", 800, 1000, 700, 1000
+            pin: 48, io, "P0.24", 800, 500, 700, 500
+            pin: 50, io, "P1.02", -800, 1000, -700, 1000
+            pin: 51, io, "SWDIO", -800, -1600, -700, -1600
+            pin: 52, io, "P0.09", -800, -400, -700, -400
+            pin: 53, input, "SWDCLK", -800, -1500, -700, -1500
+            pin: 54, io, "P0.10", -800, -300, -700, -300
+            pin: 56, io, "P1.04", -800, 1200, -700, 1200
+            pin: 57, io, "P1.06", -800, 1400, -700, 1400
+            pin: 58, io, "P1.07", -800, 1500, -700, 1500
+            pin: 61, io, "P1.01", -800, 900, -700, 900
+            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Raytac_MDBT50Q"
+            description: "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52833 module"
+            datasheet: "https://www.raytac.com/download/index.php?index_id=46"
+            value: "MDBT50Q-512K"
+            refdesPrefix: "U"
+
+# NEMEUS Modem dual-mode LoRa/SIGFOX
+def MM002():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1100, -800, 2200, 1500
+            pin: 1, power, "GND", -200, 800, -200, 700
+            pin: 2, input, "~{RST}", -1200, -600, -1100, -600
+            pin: 3, io, "PB9-IO/I2C-SDA", 1200, -100, 1100, -100
+            pin: 4, io, "PB8-IO/I2C-SCL", 1200, -200, 1100, -200
+            pin: 5, input, "BOOT", -1200, -700, -1100, -700
+            pin: 6, io, "PB7-IO/UART1-RX", -1200, 500, -1100, 500
+            pin: 7, io, "PB6-IO/UART1-TX", -1200, 400, -1100, 400
+            pin: 8, input, "PB4-IO/NJTRST", -1200, 0, -1100, 0
+            pin: 9, io, "PB3-IO/JTDO", -1200, -200, -1100, -200
+            pin: 10, io, "PA15-IO/JTDI", -1200, -100, -1100, -100
+            pin: 11, io, "PA14-IO/JTCK/SWCLK", -1200, -400, -1100, -400
+            pin: 12, io, "PA13-IO/JTMS/SWDAT", -1200, -300, -1100, -300
+            pin: 13, io, "PA12-IO/UART1-RTS/USB-DP", -1200, 300, -1100, 300
+            pin: 14, io, "PA11-IO/UART1-CTS/USB-DM", -1200, 200, -1100, 200
+            pin: 15, power, "GND", -100, 800, -100, 700
+            pin: 16, power, "GND", 0, 800, 0, 700
+            pin: 17, io, "ANT", 1200, 600, 1100, 600
+            pin: 18, power, "GND", 100, 800, 100, 700
+            pin: 19, io, "PA7-IO/SPI-MOSI", 1200, 400, 1100, 400
+            pin: 20, io, "PA5-IO/SPI-SCK", 1200, 200, 1100, 200
+            pin: 21, io, "PA6-IO/SPI-MISO", 1200, 300, 1100, 300
+            pin: 22, io, "PA4-IO/SPI-NSS", 1200, 100, 1100, 100
+            pin: 23, io, "PA3-IO/ADC/UART2-RX", 1200, -400, 1100, -400
+            pin: 24, io, "PA2-IO/ADC/UART2-TX", 1200, -500, 1100, -500
+            pin: 25, io, "PA0-IO/ADC/UART2-CTS/WKUP", 1200, -700, 1100, -700
+            pin: 26, io, "PA1-IO/ADC/UART2-RTS", 1200, -600, 1100, -600
+            pin: 27, power, "VCC", -600, -900, -600, -800
+            pin: 28, power, "GND", 200, 800, 200, 700
+            label: params.refdes, -1050, -850, anchor="middle", vanchor="middle"
+        params:
+            description: "NEMEUS Modem dual-mode LoRa/SIGFOX"
+            datasheet: "http://www.nemeus.fr/resources/uploads/2015/04/MM002-xx-EU_datasheet_v0.11.pdf"
+            value: "MM002"
+            refdesPrefix: "U"
+
+# Wi-Fi module, 1MB flash, 128KB RAM
+def Particle_P1():
+    return create component:
+        pins: 67
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1000, -1800, 2000, 3600
+            pin: 1, power, "GND", -900, 1900, -900, 1800
+            pin: 2, power, "VBAT_WL", 200, -1900, 200, -1800
+            pin: 3, power, "VBAT_WL", 300, -1900, 300, -1800
+            pin: 4, power, "GND", -800, 1900, -800, 1800
+            pin: 5, power, "VDDIO_3V3_WL", 0, -1900, 0, -1800
+            pin: 6, power, "GND", -700, 1900, -700, 1800
+            pin: 7, power, "WL_REG_ON", -500, -1900, -500, -1800
+            pin: 13, power, "GND", -600, 1900, -600, 1800
+            pin: 15, power, "GND", -500, 1900, -500, 1800
+            pin: 16, input, "WL_JTAG_TDI", 1100, -100, 1000, -100
+            pin: 17, input, "WL_JTAG_TCK", 1100, 0, 1000, 0
+            pin: 18, input, "WL_JTAG_~{TRST}", 1100, 100, 1000, 100
+            pin: 19, input, "WL_JTAG_TMS", 1100, 200, 1000, 200
+            pin: 20, input, "WL_JTAG_TDO", 1100, 300, 1000, 300
+            pin: 21, io, "MICRO_SPI1_MISO/PA6", -1100, 0, -1000, 0
+            pin: 22, io, "MICRO_SPI1_SCK/PA5", -1100, 100, -1000, 100
+            pin: 23, io, "MICRO_SPI1_MOSI/PA7", -1100, 200, -1000, 200
+            pin: 24, io, "MICRO_SPI1_SS/PA4", -1100, 300, -1000, 300
+            pin: 25, power, "GND", -400, 1900, -400, 1800
+            pin: 26, power, "VDD_3V3", -300, -1900, -300, -1800
+            pin: 27, power, "VDD_3V3", -200, -1900, -200, -1800
+            pin: 28, power, "GND", -300, 1900, -300, 1800
+            pin: 29, io, "MICRO_UART2_RTS/PA1", -1100, 800, -1000, 800
+            pin: 30, io, "MICRO_UART2_CTS/PA0", -1100, 900, -1000, 900
+            pin: 31, io, "MICRO_UART2_RXD/PA3", -1100, 1000, -1000, 1000
+            pin: 32, io, "MICRO_UART2_TXD/PA2", -1100, 1100, -1000, 1100
+            pin: 33, io, "TESTMODE", 1100, 1100, 1000, 1100
+            pin: 34, input, "MICRO_~{RST}", 1100, 1300, 1000, 1300
+            pin: 35, io, "MICRO_I2C1_SCL/PB6", -1100, 500, -1000, 500
+            pin: 36, io, "MICRO_I2C1_SDA/PB7", -1100, 600, -1000, 600
+            pin: 37, power, "GND", -200, 1900, -200, 1800
+            pin: 38, power, "VBAT_MICRO", 500, -1900, 500, -1800
+            pin: 39, power, "GND", -100, 1900, -100, 1800
+            pin: 40, io, "MICRO_GPIO_1/PB0", -1100, -1200, -1000, -1200
+            pin: 41, io, "MICRO_GPIO_2/PB1", -1100, -1100, -1000, -1100
+            pin: 42, io, "MICRO_GPIO_3/PC0", -1100, -1000, -1000, -1000
+            pin: 43, io, "MICRO_GPIO_5/PC3", -1100, -900, -1000, -900
+            pin: 44, io, "MICRO_GPIO_6/PC4", -1100, -800, -1000, -800
+            pin: 45, io, "MICRO_GPIO_7/PB5", -1100, -700, -1000, -700
+            pin: 46, io, "MICRO_GPIO_8/PC7", -1100, -600, -1000, -600
+            pin: 47, io, "MICRO_GPIO_9/PC13", -1100, -500, -1000, -500
+            pin: 48, io, "MICRO_GPIO_12/PC1", -1100, -400, -1000, -400
+            pin: 49, io, "MICRO_GPIO_13/PC2", -1100, -300, -1000, -300
+            pin: 50, io, "MICRO_GPIO_14/PC5", -1100, -200, -1000, -200
+            pin: 51, io, "MICRO_JTAG_~{TRST}/PB4", 1100, -700, 1000, -700
+            pin: 52, io, "MICRO_JTAG_TDO/PB3", 1100, -600, 1000, -600
+            pin: 53, io, "MICRO_JTAG_TDI/PA15", 1100, -500, 1000, -500
+            pin: 54, io, "MICRO_JTAG_TMS/PA13", 1100, -400, 1000, -400
+            pin: 55, io, "MICRO_JTAG_TCK/PA14", 1100, -300, 1000, -300
+            pin: 56, input, "BTCX_STATUS", 1100, 500, 1000, 500
+            pin: 57, input, "BTCX_RF_ACTIVE", 1100, 600, 1000, 600
+            pin: 58, output, "BTCX_TXCONF", 1100, 700, 1000, 700
+            pin: 59, power, "GND", 0, 1900, 0, 1800
+            pin: 60, input, "WL_SLEEP_CLK", 1100, 900, 1000, 900
+            pin: 61, io, "MICRO_UART1_RTS/PA12", 1100, -1200, 1000, -1200
+            pin: 62, io, "MICRO_UART1_CTS/PA11", 1100, -1100, 1000, -1100
+            pin: 63, io, "MICRO_UART1_RXD/PA10", 1100, -1000, 1000, -1000
+            pin: 64, io, "MICRO_UART1_TXD/PA9", 1100, -900, 1000, -900
+            pin: 65, power, "GND", 100, 1900, 100, 1800
+            pin: 66, power, "GND", 200, 1900, 200, 1800
+            pin: 67, power, "GND", 300, 1900, 300, 1800
+            pin: 68, power, "GND", 400, 1900, 400, 1800
+            pin: 69, power, "GND", 500, 1900, 500, 1800
+            pin: 70, power, "GND", 600, 1900, 600, 1800
+            pin: 71, power, "GND", 700, 1900, 700, 1800
+            pin: 72, power, "GND", 800, 1900, 800, 1800
+            pin: 73, power, "GND", 900, 1900, 900, 1800
+            label: params.refdes, -950, -1850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:Particle_P1"
+            description: "Wi-Fi module, 1MB flash, 128KB RAM"
+            datasheet: "https://docs.particle.io/datasheets/p1-datasheet/"
+            value: "Particle_P1"
+            refdesPrefix: "U"
+
+# LoRa Module, STM32WLE5, RU864/IN865/EU868, RAKwireless
+def RAK3172NegativexxNegative8NegativeSMNegativexI():
+    return create component:
+        pins: 28
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1000, 1400, 2000
+            pin: 1, io, "UART2_RX/PA3", 800, -300, 700, -300
+            pin: 2, io, "UART2_TX/PA2", 800, -400, 700, -400
+            pin: 3, io, "PA15/PIN_A4", 800, 900, 700, 900
+            pin: 4, io, "PB6/UART1_TX", -800, -200, -700, -200
+            pin: 5, io, "PB7/UART1_RX", -800, -100, -700, -100
+            pin: 6, io, "PA1", 800, -500, 700, -500
+            pin: 7, io, "PA13/SWDIO", 800, 700, 700, 700
+            pin: 8, io, "PA14/SWCLK", 800, 800, 700, 800
+            pin: 9, io, "PA12/SCL", 800, 600, 700, 600
+            pin: 10, io, "PA11/SDA", 800, 500, 700, 500
+            pin: 11, power, "GND", 0, 1100, 0, 1000
+            pin: 12, "RF", 800, -900, 700, -900
+            pin: 13, io, "PA7/SPI1_MOSI", 800, 100, 700, 100
+            pin: 14, io, "PA6/SPI1_MISO", 800, 0, 700, 0
+            pin: 15, io, "PA5/SPI1_CLK", 800, -100, 700, -100
+            pin: 16, io, "PA4/~{SPI1_SS}", 800, -200, 700, -200
+            pin: 19, io, "PA8", 800, 200, 700, 200
+            pin: 20, io, "PA9", 800, 300, 700, 300
+            pin: 21, input, "BOOT0", -800, -800, -700, -800
+            pin: 22, "~{RST}", -800, -900, -700, -900
+            pin: 24, power, "VDD", 0, -1100, 0, -1000
+            pin: 25, io, "PA10/PIN_A3", 800, 400, 700, 400
+            pin: 26, io, "PB2/PIN_A2", -800, -600, -700, -600
+            pin: 27, io, "PB12", -800, 0, -700, 0
+            pin: 29, io, "PA0", 800, -600, 700, -600
+            pin: 30, io, "PB5", -800, -300, -700, -300
+            pin: 31, io, "PB4/PIN_A1", -800, -400, -700, -400
+            pin: 32, io, "PB3/PIN_A0", -800, -500, -700, -500
+            label: params.refdes, -700, -1030, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:RAK3172"
+            description: "LoRa Module, STM32WLE5, RU864/IN865/EU868, RAKwireless"
+            datasheet: "https://docs.rakwireless.com/Product-Categories/WisDuo/RAK3172-Module/Datasheet/"
+            value: "RAK3172-xx-8-SM-xI"
+            refdesPrefix: "U"
+
+# LoRa Module, STM32L071,  RAKwireless
+def RAK4200():
+    return create component:
+        pins: 17
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -800, 1400, 1600
+            pin: 1, io, "PA3/UART2_RX", -800, -400, -700, -400
+            pin: 2, io, "PA2/UART2_TX", -800, -500, -700, -500
+            pin: 3, io, "PA1/UART2_DE", -800, -600, -700, -600
+            pin: 4, io, "PA9/UART1_TX", -800, 0, -700, 0
+            pin: 5, io, "PA10/UART1_RX", -800, 100, -700, 100
+            pin: 6, io, "PA12/UART1_DE", -800, 200, -700, 200
+            pin: 7, io, "PA13/SWDIO", -800, 300, -700, 300
+            pin: 8, io, "PA14/SWCLK", -800, 400, -700, 400
+            pin: 9, io, "I2C_SCL/PB6", 800, -600, 700, -600
+            pin: 10, io, "I2C_SDA/PB7", 800, -500, 700, -500
+            pin: 11, power, "GND", 0, 900, 0, 800
+            pin: 12, "RF", 800, 600, 700, 600
+            pin: 15, io, "PA5/SPI_CLK", -800, -300, -700, -300
+            pin: 16, io, "PA6/SPI_MISO", -800, -200, -700, -200
+            pin: 17, io, "PA7/SPI_MOSI", -800, -100, -700, -100
+            pin: 18, io, "~{MCU_NRESET}", -800, 600, -700, 600
+            pin: 20, power, "VDD", 0, -900, 0, -800
+            label: params.refdes, 0, -1100, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:RAK4200"
+            description: "LoRa Module, STM32L071,  RAKwireless"
+            datasheet: "https://downloads.rakwireless.com/LoRa/RAK4200/Hardware-Specification/RAK4200_Module_Specifications_V1.4.pdf"
+            value: "RAK4200"
+            refdesPrefix: "U"
+
+# LoRa Module, STM32L151, EU868, RAKwireless
+def RAK811NegativeHFNegativeEU868():
+    return create component:
+        pins: 26
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -800, 1000, 1600
+            pin: 1, power, "GND", 0, 900, 0, 800
+            pin: 2, io, "PB12", 600, 100, 500, 100
+            pin: 3, io, "PB14", 600, 200, 500, 200
+            pin: 4, io, "PB15", 600, 300, 500, 300
+            pin: 5, io, "PA8", -600, -400, -500, -400
+            pin: 6, io, "PA9/USART1_TX", -600, -300, -500, -300
+            pin: 7, io, "PA10/USART1_RX", -600, -200, -500, -200
+            pin: 8, io, "PA12", -600, -100, -500, -100
+            pin: 9, io, "PB4", 600, -500, 500, -500
+            pin: 10, io, "PA13", -600, 0, -500, 0
+            pin: 11, power, "VCC", 0, -900, 0, -800
+            pin: 13, io, "PA14", -600, 100, -500, 100
+            pin: 14, io, "PA15", -600, 200, -500, 200
+            pin: 15, io, "PB3", 600, -600, 500, -600
+            pin: 16, io, "PB5", 600, -400, 500, -400
+            pin: 17, input, "BOOT0", -600, 700, -500, 700
+            pin: 18, io, "PB8", 600, -300, 500, -300
+            pin: 19, io, "PB9", 600, -200, 500, -200
+            pin: 20, io, "PA2", -600, -500, -500, -500
+            pin: 22, io, "PA1", -600, -600, -500, -600
+            pin: 23, io, "PA0", -600, -700, -500, -700
+            pin: 24, input, "~{RST}", -600, 500, -500, 500
+            pin: 25, io, "PB10", 600, -100, 500, -100
+            pin: 26, io, "PB11", 600, 0, 500, 0
+            pin: 27, io, "PB2", 600, -700, 500, -700
+            pin: 33, "RF_OUT", 600, 500, 500, 500
+            label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:RAK811"
+            description: "LoRa Module, STM32L151, EU868, RAKwireless"
+            datasheet: "https://downloads.rakwireless.com/LoRa/RAK811/Hardware_Specification/RAK811_LoRa_Module_Datasheet_V1.4.pdf"
+            value: "RAK811-HF-EU868"
+            refdesPrefix: "U"
+
+# LoRa Module, STM32L151, EU433, RAKwireless
+def RAK811NegativeLFNegativeEU433():
+    return create component:
+        pins: 26
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -800, 1000, 1600
+            pin: 1, power, "GND", 0, 900, 0, 800
+            pin: 2, io, "PB12", 600, -100, 500, -100
+            pin: 3, io, "PB14", 600, 100, 500, 100
+            pin: 4, io, "PB15", 600, 200, 500, 200
+            pin: 5, io, "PB13", 600, 0, 500, 0
+            pin: 6, io, "PA9/USART1_TX", -600, -300, -500, -300
+            pin: 7, io, "PA10/USART1_RX", -600, -200, -500, -200
+            pin: 8, io, "PA12", -600, 0, -500, 0
+            pin: 9, io, "PA11", -600, -100, -500, -100
+            pin: 10, io, "PA13", -600, 100, -500, 100
+            pin: 11, power, "VCC", 0, -900, 0, -800
+            pin: 13, io, "PA14", -600, 200, -500, 200
+            pin: 14, io, "PA15", -600, 300, -500, 300
+            pin: 15, io, "PA3", -600, -400, -500, -400
+            pin: 16, io, "PB5", 600, -600, 500, -600
+            pin: 17, input, "BOOT0", -600, 700, -500, 700
+            pin: 18, io, "PB6", 600, -500, 500, -500
+            pin: 19, io, "PB7", 600, -400, 500, -400
+            pin: 20, io, "PA2", -600, -500, -500, -500
+            pin: 22, io, "PA1", -600, -600, -500, -600
+            pin: 23, io, "PA0", -600, -700, -500, -700
+            pin: 24, input, "~{RST}", -600, 500, -500, 500
+            pin: 25, io, "PB10", 600, -300, 500, -300
+            pin: 26, io, "PB11", 600, -200, 500, -200
+            pin: 27, io, "PB2", 600, -700, 500, -700
+            pin: 33, "RF_OUT", 600, 500, 500, 500
+            label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:RAK811"
+            description: "LoRa Module, STM32L151, EU433, RAKwireless"
+            datasheet: "https://downloads.rakwireless.com/LoRa/RAK811/Hardware_Specification/RAK811_LoRa_Module_Datasheet_V1.4.pdf"
+            value: "RAK811-LF-EU433"
+            refdesPrefix: "U"
+
+# ISM Radio Transceiver Module, SPI interface
+def RFM69HW():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, input, "RESET", -500, 200, -400, 200
+            pin: 2, io, "DIO0", 500, -200, 400, -200
+            pin: 3, io, "DIO1", 500, -100, 400, -100
+            pin: 4, io, "DIO2", 500, 0, 400, 0
+            pin: 5, io, "DIO3", 500, 100, 400, 100
+            pin: 6, io, "DIO4", 500, 200, 400, 200
+            pin: 7, io, "DIO5", 500, 300, 400, 300
+            pin: 8, power, "3.3V", 0, -500, 0, -400
+            pin: 9, power, "GND", 100, 500, 100, 400
+            pin: 10, output, "ANA", 500, -300, 400, -300
+            pin: 12, input, "SCK", -500, -300, -400, -300
+            pin: 13, output, "MISO", -500, -200, -400, -200
+            pin: 14, input, "MOSI", -500, -100, -400, -100
+            pin: 15, input, "NSS", -500, 0, -400, 0
+            label: params.refdes, -150, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:HOPERF_RFM69HW"
+            description: "ISM Radio Transceiver Module, SPI interface"
+            datasheet: "https://www.hoperf.com/data/upload/portal/20181127/5bfcbb56f1fd7.pdf"
+            value: "RFM69HW"
+            refdesPrefix: "U"
+
+# Low power long range transceiver module, SPI and parallel interface, 868 MHz, spreading factor 6 to12, bandwidth 7.8 to 500kHz, -111 to -148 dBm, SMD-16, DIP-16
+def RFM95WNegative868S2():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 900
+            pin: 1, power, "GND", -100, 600, -100, 500
+            pin: 2, output, "MISO", -500, -100, -400, -100
+            pin: 3, input, "MOSI", -500, -200, -400, -200
+            pin: 4, input, "SCK", -500, -300, -400, -300
+            pin: 5, input, "NSS", -500, 0, -400, 0
+            pin: 6, io, "RESET", -500, 200, -400, 200
+            pin: 7, io, "DIO5", 500, -100, 400, -100
+            pin: 8, power, "GND", 0, 600, 0, 500
+            pin: 9, io, "ANT", 500, -300, 400, -300
+            pin: 10, power, "GND", 100, 600, 100, 500
+            pin: 11, io, "DIO3", 500, 100, 400, 100
+            pin: 12, io, "DIO4", 500, 0, 400, 0
+            pin: 13, power, "3.3V", 0, -500, 0, -400
+            pin: 14, io, "DIO0", 500, 400, 400, 400
+            pin: 15, io, "DIO1", 500, 300, 400, 300
+            pin: 16, io, "DIO2", 500, 200, 400, 200
+            label: params.refdes, -410, -460, anchor="middle", vanchor="middle"
+        params:
+            description: "Low power long range transceiver module, SPI and parallel interface, 868 MHz, spreading factor 6 to12, bandwidth 7.8 to 500kHz, -111 to -148 dBm, SMD-16, DIP-16"
+            datasheet: "https://www.hoperf.com/data/upload/portal/20181127/5bfcbea20e9ef.pdf"
+            value: "RFM95W-868S2"
+            refdesPrefix: "U"
+
+# ST Microelectronics STM32WB55VG ARM Cortex Bluetooth Low Energy 5.0, Zigbee and 802.15.4 module, 1 MB Flash, 256kb RAM, Fully integrated BOM
+def STM32WB5MMG():
+    return create component:
+        pins: 80
+        display: create graphic (params):
+            rect: -400, -2300, 800, 4600
+            pin: 1, io, "PA2", 500, -1600, 400, -1600
+            pin: 2, io, "PA1", 500, -1700, 400, -1700
+            pin: 3, io, "PA0", 500, -1800, 400, -1800
+            pin: 4, input, "VREF", -200, -2400, -200, -2300
+            pin: 5, power, "VSS", 0, 2400, 0, 2300
+            pin: 6, power, "VDDA", -100, -2400, -100, -2300
+            pin: 7, io, "PC3", -500, 1200, -400, 1200
+            pin: 8, io, "PC2", -500, 1100, -400, 1100
+            pin: 9, io, "PC1", -500, 1000, -400, 1000
+            pin: 10, input, "NRST", 500, 2000, 400, 2000
+            pin: 11, io, "PB9", 500, 800, 400, 800
+            pin: 12, io, "PC0", -500, 900, -400, 900
+            pin: 13, io, "PH3-BOOT0", -500, -1800, -400, -1800
+            pin: 14, io, "PB8", 500, 700, 400, 700
+            pin: 15, power, "VBAT", 0, -2400, 0, -2300
+            pin: 16, power, "VSSSMPS", 100, 2400, 100, 2300
+            pin: 17, power, "VDDSMPS", 100, -2400, 100, -2300
+            pin: 18, io, "PB7", 500, 600, 400, 600
+            pin: 19, io, "PB5", 500, 400, 400, 400
+            pin: 20, io, "PB4", 500, 300, 400, 300
+            pin: 21, io, "PB3", 500, 200, 400, 200
+            pin: 22, io, "PC10", -500, 1900, -400, 1900
+            pin: 23, io, "PC11", -500, 2000, -400, 2000
+            pin: 24, io, "PC12", -500, 2100, -400, 2100
+            pin: 25, io, "PA13", 500, -500, 400, -500
+            pin: 26, io, "PA14", 500, -400, 400, -400
+            pin: 27, io, "PA15", 500, -300, 400, -300
+            pin: 28, io, "PA10", 500, -800, 400, -800
+            pin: 29, io, "PA12", 500, -600, 400, -600
+            pin: 30, io, "PA11", 500, -700, 400, -700
+            pin: 32, power, "VDDUSB", 200, -2400, 200, -2300
+            pin: 33, io, "PD0", -500, -800, -400, -800
+            pin: 34, io, "PD1", -500, -700, -400, -700
+            pin: 35, io, "PB13", 500, 1200, 400, 1200
+            pin: 36, io, "PC6", -500, 1500, -400, 1500
+            pin: 37, io, "PB14", 500, 1300, 400, 1300
+            pin: 38, io, "PB15", 500, 1400, 400, 1400
+            pin: 39, io, "PB6", 500, 500, 400, 500
+            pin: 40, io, "PC13", -500, 2200, -400, 2200
+            pin: 41, io, "PB12", 500, 1100, 400, 1100
+            pin: 42, io, "PE4", -500, -1400, -400, -1400
+            pin: 43, io, "PB1", 500, 0, 400, 0
+            pin: 44, io, "PB0", 500, -100, 400, -100
+            pin: 45, io, "PC5", -500, 1400, -400, 1400
+            pin: 46, io, "PB11", 500, 1000, 400, 1000
+            pin: 47, io, "PB10", 500, 900, 400, 900
+            pin: 48, io, "PB2", 500, 100, 400, 100
+            pin: 49, io, "PC4", -500, 1300, -400, 1300
+            pin: 50, io, "PA8", 500, -1000, 400, -1000
+            pin: 51, io, "PA9", 500, -900, 400, -900
+            pin: 52, io, "PA7", 500, -1100, 400, -1100
+            pin: 53, io, "PA6", 500, -1200, 400, -1200
+            pin: 54, io, "PA5", 500, -1300, 400, -1300
+            pin: 55, io, "PA4", 500, -1400, 400, -1400
+            pin: 56, io, "PA3", 500, -1500, 400, -1500
+            pin: 58, "ANT_IN", 500, 1600, 400, 1600
+            pin: 59, "RF_OUT", 500, 1700, 400, 1700
+            pin: 61, io, "PH0", -500, -1600, -400, -1600
+            pin: 62, io, "PH1", -500, -1700, -400, -1700
+            pin: 63, io, "PD14", -500, 600, -400, 600
+            pin: 64, io, "PE1", -500, -1100, -400, -1100
+            pin: 65, io, "PD13", -500, 500, -400, 500
+            pin: 66, io, "PD12", -500, 400, -400, 400
+            pin: 67, io, "PD7", -500, -100, -400, -100
+            pin: 68, io, "PD2", -500, -600, -400, -600
+            pin: 69, io, "PC9", -500, 1800, -400, 1800
+            pin: 70, io, "PD3", -500, -500, -400, -500
+            pin: 71, io, "PC7", -500, 1600, -400, 1600
+            pin: 72, io, "PE3", -500, -1300, -400, -1300
+            pin: 73, io, "PD4", -500, -400, -400, -400
+            pin: 74, io, "PD9", -500, 100, -400, 100
+            pin: 75, io, "PD8", -500, 0, -400, 0
+            pin: 76, io, "PD15", -500, 700, -400, 700
+            pin: 77, io, "PD10", -500, 200, -400, 200
+            pin: 78, io, "PE2", -500, -1200, -400, -1200
+            pin: 79, io, "PE0", -500, -1000, -400, -1000
+            pin: 80, io, "PD5", -500, -300, -400, -300
+            pin: 81, io, "PD6", -500, -200, -400, -200
+            pin: 82, io, "PD11", -500, 300, -400, 300
+            pin: 83, io, "PC8", -500, 1700, -400, 1700
+            label: params.refdes, 300, -2350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:ST-SiP-LGA-86-11x7.3mm"
+            description: "ST Microelectronics STM32WB55VG ARM Cortex Bluetooth Low Energy 5.0, Zigbee and 802.15.4 module, 1 MB Flash, 256kb RAM, Fully integrated BOM"
+            datasheet: "https://www.st.com/resource/en/datasheet/stm32wb5mmg.pdf"
+            value: "STM32WB5MMG"
+            refdesPrefix: "U"
+
+# High-Performance, Low-Current SIGFOX™ Gateway And GPS Receiver With Integrated Antennas
+def TD1205():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -400, 1000, 700
+            pin: 1, power, "BAT-", -200, 400, -200, 300
+            pin: 2, power, "BAT+", -200, -500, -200, -400
+            pin: 3, power, "VDD", -100, -500, -100, -400
+            pin: 4, power, "GND", -100, 400, -100, 300
+            pin: 5, input, "~{RST}", 600, -100, 500, -100
+            pin: 6, io, "UART-TX", 600, 100, 500, 100
+            pin: 7, io, "UART-RX", 600, 200, 500, 200
+            pin: 8, io, "DB2-SWDIO", 600, -300, 500, -300
+            pin: 9, io, "DB3-SWCLK", 600, -200, 500, -200
+            label: params.refdes, -450, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:TD1205"
+            description: "High-Performance, Low-Current SIGFOX™ Gateway And GPS Receiver With Integrated Antennas"
+            datasheet: "https://github.com/Telecom-Design/Documentation_TD_RF_Module/blob/master/TD1205%20Datasheet.pdf"
+            value: "TD1205"
+            refdesPrefix: "U"
+
+# High-Performance, Low-Current SIGFOX™ Gateway
+def TD1208():
+    return create component:
+        pins: 25
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -700, 1000, 1500
+            pin: 1, power, "GND", -300, 900, -300, 800
+            pin: 2, power, "GND", -200, 900, -200, 800
+            pin: 3, "Reserved", -600, -500, -500, -500
+            pin: 4, io, "USR4", 600, -100, 500, -100
+            pin: 5, io, "DB3-SWCLK", -600, -200, -500, -200
+            pin: 6, io, "DB2-SWDIO", -600, -300, -500, -300
+            pin: 7, io, "SDA", -600, 400, -500, 400
+            pin: 8, io, "SCL", -600, 500, -500, 500
+            pin: 9, power, "VDD", 0, -800, 0, -700
+            pin: 10, io, "USR2", 600, -300, 500, -300
+            pin: 11, power, "GND", -100, 900, -100, 800
+            pin: 12, power, "GND", 0, 900, 0, 800
+            pin: 13, io, "USR3", 600, -200, 500, -200
+            pin: 14, input, "~{RST}", -600, -100, -500, -100
+            pin: 15, io, "DAC0", 600, 100, 500, 100
+            pin: 16, io, "USR0", 600, -500, 500, -500
+            pin: 17, io, "USR1", 600, -400, 500, -400
+            pin: 18, io, "UART-TX", -600, 100, -500, 100
+            pin: 19, io, "UART-RX", -600, 200, -500, 200
+            pin: 20, io, "ADC0", 600, 0, 500, 0
+            pin: 21, io, "TIM2", 600, 200, 500, 200
+            pin: 22, power, "GND", 100, 900, 100, 800
+            pin: 23, power, "RF_GND", 200, 900, 200, 800
+            pin: 24, io, "RF", 600, 400, 500, 400
+            pin: 25, power, "RF_GND", 300, 900, 300, 800
+            label: params.refdes, -450, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:TD1208"
+            description: "High-Performance, Low-Current SIGFOX™ Gateway"
+            datasheet: "https://github.com/Telecom-Design/Documentation_TD_RF_Module/blob/master/TD1208%20Datasheet.pdf"
+            value: "TD1208"
+            refdesPrefix: "U"
+
+# IQRF common transceiver with PCB antenna, FSK modulation
+def TRNegative52DA():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -1000, -400, 2000, 800
+            pin: 1, io, "RA0/AN0/C12IN0", -1100, -100, -1000, -100
+            pin: 2, io, "RC2/VOUT", -1100, 0, -1000, 0
+            pin: 3, power, "VIN", 0, -500, 0, -400
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "RC5/RC7/RX/SDO", 1100, -200, 1000, -200
+            pin: 6, io, "RC4/SDI/SDA", 1100, -100, 1000, -100
+            pin: 7, io, "RC3/SCK/SCL", 1100, 0, 1000, 0
+            pin: 8, io, "RA5/RB4/RC6/AN4/AN11/TX/~{SS}/C2OUT/CCP3", 1100, 100, 1000, 100
+            label: params.refdes, -1000, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:IQRF_TRx2DA_KON-SIM-01"
+            description: "IQRF common transceiver with PCB antenna, FSK modulation"
+            datasheet: "https://iqrf.org/weben/downloads.php?id=213"
+            value: "TR-52DA"
+            refdesPrefix: "U"
+
+# 32-bit microcontroller module with WiFi
+def WEMOS_C3_mini():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -700, 600, 1400
+            pin: 1, input, "EN", -400, -500, -300, -500
+            pin: 2, io, "D3", 400, -100, 300, -100
+            pin: 3, io, "D2", 400, -200, 300, -200
+            pin: 4, io, "D1", 400, -300, 300, -300
+            pin: 5, io, "D0", 400, -400, 300, -400
+            pin: 6, io, "D4", 400, 0, 300, 0
+            pin: 7, io, "D5", 400, 100, 300, 100
+            pin: 8, power, "3V3", 400, -500, 300, -500
+            pin: 9, power, "VBus", 0, -800, 0, -700
+            pin: 10, power, "GND", 0, 800, 0, 700
+            pin: 11, io, "D6", 400, 200, 300, 200
+            pin: 12, io, "D7", 400, 300, 300, 300
+            pin: 13, io, "D8", 400, 400, 300, 400
+            pin: 14, io, "D10", 400, 500, 300, 500
+            pin: 15, input, "RX", -400, -100, -300, -100
+            pin: 16, output, "TX", -400, 0, -300, 0
+            label: params.refdes, 150, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:WEMOS_C3_mini"
+            description: "32-bit microcontroller module with WiFi"
+            datasheet: "https://www.wemos.cc/en/latest/c3/c3_mini.html"
+            value: "WEMOS_C3_mini"
+            refdesPrefix: "U"
+
+# 32-bit microcontroller module with WiFi
+def WEMOS_D1_mini():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -700, 600, 1400
+            pin: 1, input, "~{RST}", -400, -400, -300, -400
+            pin: 2, input, "A0", 400, -500, 300, -500
+            pin: 3, io, "D0", 400, -400, 300, -400
+            pin: 4, io, "SCK/D5", 400, 100, 300, 100
+            pin: 5, io, "MISO/D6", 400, 200, 300, 200
+            pin: 6, io, "MOSI/D7", 400, 300, 300, 300
+            pin: 7, io, "CS/D8", 400, 400, 300, 400
+            pin: 8, power, "3V3", 100, -800, 100, -700
+            pin: 9, power, "5V", -100, -800, -100, -700
+            pin: 10, power, "GND", 0, 800, 0, 700
+            pin: 11, io, "D4", 400, 0, 300, 0
+            pin: 12, io, "D3", 400, -100, 300, -100
+            pin: 13, io, "SDA/D2", 400, -200, 300, -200
+            pin: 14, io, "SCL/D1", 400, -300, 300, -300
+            pin: 15, input, "RX", -400, -100, -300, -100
+            pin: 16, output, "TX", -400, 0, -300, 0
+            label: params.refdes, 150, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "RF_Module:WEMOS_D1_mini_light"
+            description: "32-bit microcontroller module with WiFi"
+            datasheet: "https://wiki.wemos.cc/products:d1:d1_mini#documentation"
+            value: "WEMOS_D1_mini"
+            refdesPrefix: "U"
+
+# IMST Long Range Radio Module
+def iM880A():
+    return create component:
+        pins: 30
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -800, 1700, 1600
+            pin: 1, power, "GND", -300, 900, -300, 800
+            pin: 2, io, "P1-IO/JTCK/SWCLK", -900, -400, -800, -400
+            pin: 3, io, "P2-IO/JTMS/SWDIO", -900, -300, -800, -300
+            pin: 4, io, "P3-IO/JTDO", -900, -200, -800, -200
+            pin: 5, io, "P4-IO/JTDI", -900, -100, -800, -100
+            pin: 6, power, "GND", -200, 900, -200, 800
+            pin: 7, input, "~{RST}", -900, 0, -800, 0
+            pin: 8, io, "P5-IO/UART-CTS", -900, 200, -800, 200
+            pin: 9, io, "P6-IO/UART-RTS", -900, 300, -800, 300
+            pin: 11, power, "GND", -100, 900, -100, 800
+            pin: 12, io, "P7-IO/SPI-MISO", 1000, -500, 900, -500
+            pin: 13, io, "P8-IO/SPI-MOSI", 1000, -400, 900, -400
+            pin: 14, io, "P9-IO/SPI-CLK", 1000, -300, 900, -300
+            pin: 15, io, "P10-IO/SPI-NSS", 1000, -200, 900, -200
+            pin: 16, power, "GND", 0, 900, 0, 800
+            pin: 17, power, "VDD", 0, -900, 0, -800
+            pin: 18, io, "RxD-IO/UART-RX", -900, 400, -800, 400
+            pin: 19, io, "TxD-IO/UART-TX", -900, 500, -800, 500
+            pin: 20, io, "P11-IO", 1000, -100, 900, -100
+            pin: 21, io, "P12-IO/I2C-SCL", 1000, 0, 900, 0
+            pin: 22, power, "GND", 100, 900, 100, 800
+            pin: 23, io, "P13-IO/I2C-SDA", 1000, 100, 900, 100
+            pin: 24, io, "P14-IO/ADC", 1000, 200, 900, 200
+            pin: 25, io, "P15-IO/WKUP", 1000, 300, 900, 300
+            pin: 26, input, "BOOT", -900, -600, -800, -600
+            pin: 27, power, "GND", 200, 900, 200, 800
+            pin: 29, io, "P17-IO/ADC", 1000, 400, 900, 400
+            pin: 30, power, "GND", 300, 900, 300, 800
+            pin: 31, io, "RF", 1000, 600, 900, 600
+            pin: 32, power, "GND", 400, 900, 400, 800
+            label: params.refdes, -750, -850, anchor="middle", vanchor="middle"
+        params:
+            description: "IMST Long Range Radio Module"
+            datasheet: "http://www.wireless-solutions.de/images/stories/downloads/Radio%20Modules/iM880A/General_Information/iM880A_Datasheet_V1_1.pdf"
+            value: "iM880A"
+            refdesPrefix: "U"
+
+# LoRa/SigFox Module, STM32L072 MCU, Murata CMWX1ZZABZ
+def CMWX1ZZABZNegative091():
+    comp = CMWX1ZZABZNegative078()
+    comp.footprint = "RF_Module:CMWX1ZZABZ"
+    comp.datasheet = "https://wireless.murata.com/RFM/data/type_abz.pdf"
+    return comp
+
+# IQRF data controlled transceiver with PCB antenna, FSK modulation
+def DCTRNegative52DA():
+    comp = TRNegative52DA()
+    comp.footprint = "RF_Module:IQRF_TRx2DA_KON-SIM-01"
+    comp.datasheet = "https://iqrf.org/weben/downloads.php?id=213"
+    return comp
+
+# IQRF data controlled transceiver with PCB antenna and thermometer, FSK modulation
+def DCTRNegative52DAT():
+    comp = TRNegative52DA()
+    comp.footprint = "RF_Module:IQRF_TRx2DA_KON-SIM-01"
+    comp.datasheet = "https://iqrf.org/weben/downloads.php?id=213"
+    return comp
+
+# Ultra wide band RF module With ranging location capabilities
+def DWM3000():
+    comp = DWM1000()
+    comp.footprint = "RF_Module:DWM1000"
+    comp.datasheet = "https://www.qorvo.com/products/d/da008334"
+    return comp
+
+# nRF52810 BLE5 Module
+def E73Negative2G4M04SNegative52810():
+    comp = E73Negative2G4M04SNegative52832()
+    comp.footprint = "RF_Module:E73-2G4M04S"
+    comp.datasheet = "http://www.cdebyte.com/en/downpdf.aspx?id=243"
+    return comp
+
+# 802.11 b/g/n Wi-Fi Module
+def ESPNegative12F():
+    comp = ESPNegative12E()
+    comp.footprint = "RF_Module:ESP-12E"
+    comp.datasheet = "http://wiki.ai-thinker.com/_media/esp8266/esp8266_series_modules_user_manual_v1.1.pdf"
+    return comp
+
+# RF Module, ESP32-D0WDQ6 SoC, Wi-Fi 802.11b/g/n, 32-bit, 2.7-3.6V, onboard antenna, SMD
+def ESP32NegativeS2NegativeWROVERNegativeI():
+    comp = ESP32NegativeS2NegativeWROVER()
+    comp.footprint = "RF_Module:ESP32-S2-WROVER"
+    comp.datasheet = "https://www.espressif.com/sites/default/files/documentation/esp32-s2-wroom_esp32-s2-wroom-i_datasheet_en.pdf"
+    return comp
+
+# RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, SMD, external antenna
+def ESP32NegativeS3NegativeMININegative1U():
+    comp = ESP32NegativeS3NegativeMININegative1()
+    comp.footprint = "RF_Module:ESP32-S2-MINI-1U"
+    comp.datasheet = "https://www.espressif.com/sites/default/files/documentation/esp32-s3-mini-1_mini-1u_datasheet_en.pdf"
+    return comp
+
+# RF Module, ESP32-D0WD SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD
+def ESP32NegativeWROOMNegative32D():
+    comp = ESP32NegativeWROOMNegative32()
+    comp.footprint = "RF_Module:ESP32-WROOM-32D"
+    comp.datasheet = "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf"
+    return comp
+
+# RF Module, ESP32-D0WD-V3 SoC, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, external antenna, SMD
+def ESP32NegativeWROOMNegative32UE():
+    comp = ESP32NegativeWROOMNegative32E()
+    comp.footprint = "RF_Module:ESP32-WROOM-32UE"
+    comp.datasheet = "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf"
+    return comp
+
+# RF Module, ESP32-D0WDR2-V3 SoC, with 2MB PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD
+def ESP32NegativeWROOMNegative32UENegativeR2():
+    comp = ESP32NegativeWROOMNegative32ENegativeR2()
+    comp.footprint = "RF_Module:ESP32-WROOM-32UE"
+    comp.datasheet = "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf"
+    return comp
+
+# Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52840 module
+def MDBT50QNegativeP1MV2():
+    comp = MDBT50QNegative1MV2()
+    comp.footprint = "RF_Module:Raytac_MDBT50Q"
+    comp.datasheet = "https://www.raytac.com/download/index.php?index_id=43"
+    return comp
+
+# Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52833 module
+def MDBT50QNegativeP512K():
+    comp = MDBT50QNegative512K()
+    comp.footprint = "RF_Module:Raytac_MDBT50Q"
+    comp.datasheet = "https://www.raytac.com/download/index.php?index_id=46"
+    return comp
+
+# Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52840 module
+def MDBT50QNegativeU1MV2():
+    comp = MDBT50QNegative1MV2()
+    comp.footprint = "RF_Module:Raytac_MDBT50Q"
+    comp.datasheet = "https://www.raytac.com/download/index.php?index_id=43"
+    return comp
+
+# Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52833 module
+def MDBT50QNegativeU512K():
+    comp = MDBT50QNegative512K()
+    comp.footprint = "RF_Module:Raytac_MDBT50Q"
+    comp.datasheet = "https://www.raytac.com/download/index.php?index_id=46"
+    return comp
+
+# LoRa Module, STM32WLE5, EU433, RAKwireless
+def RAK3172NegativexxNegative43NegativeSMNegativexI():
+    comp = RAK3172NegativexxNegative8NegativeSMNegativexI()
+    comp.footprint = "RF_Module:RAK3172"
+    comp.datasheet = "https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet"
+    return comp
+
+# LoRa Module, STM32WLE5, CN470, RAKwireless
+def RAK3172NegativexxNegative47NegativeSMNegativexI():
+    comp = RAK3172NegativexxNegative8NegativeSMNegativexI()
+    comp.footprint = "RF_Module:RAK3172"
+    comp.datasheet = "https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet"
+    return comp
+
+# LoRa Module, STM32WLE5, US915/AU915/KR920/AS923, RAKwireless
+def RAK3172NegativexxNegative9NegativeSMNegativexI():
+    comp = RAK3172NegativexxNegative8NegativeSMNegativexI()
+    comp.footprint = "RF_Module:RAK3172"
+    comp.datasheet = "https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet"
+    return comp
+
+# LoRa Module, STM32L151, AS923, RAKwireless
+def RAK811NegativeHFNegativeAS923():
+    comp = RAK811NegativeHFNegativeEU868()
+    comp.footprint = "RF_Module:RAK811"
+    comp.datasheet = "https://downloads.rakwireless.com/LoRa/RAK811/Hardware_Specification/RAK811_LoRa_Module_Datasheet_V1.4.pdf"
+    return comp
+
+# LoRa Module, STM32L151, AU915, RAKwireless
+def RAK811NegativeHFNegativeAU915():
+    comp = RAK811NegativeHFNegativeEU868()
+    comp.footprint = "RF_Module:RAK811"
+    comp.datasheet = "https://downloads.rakwireless.com/LoRa/RAK811/Hardware_Specification/RAK811_LoRa_Module_Datasheet_V1.4.pdf"
+    return comp
+
+# LoRa Module, STM32L151, IN865, RAKwireless
+def RAK811NegativeHFNegativeIN865():
+    comp = RAK811NegativeHFNegativeEU868()
+    comp.footprint = "RF_Module:RAK811"
+    comp.datasheet = "https://downloads.rakwireless.com/LoRa/RAK811/Hardware_Specification/RAK811_LoRa_Module_Datasheet_V1.4.pdf"
+    return comp
+
+# LoRa Module, STM32L151, KR920, RAKwireless
+def RAK811NegativeHFNegativeKR920():
+    comp = RAK811NegativeHFNegativeEU868()
+    comp.footprint = "RF_Module:RAK811"
+    comp.datasheet = "https://downloads.rakwireless.com/LoRa/RAK811/Hardware_Specification/RAK811_LoRa_Module_Datasheet_V1.4.pdf"
+    return comp
+
+# LoRa Module, STM32L151, US915, RAKwireless
+def RAK811NegativeHFNegativeUS915():
+    comp = RAK811NegativeHFNegativeEU868()
+    comp.footprint = "RF_Module:RAK811"
+    comp.datasheet = "https://downloads.rakwireless.com/LoRa/RAK811/Hardware_Specification/RAK811_LoRa_Module_Datasheet_V1.4.pdf"
+    return comp
+
+# LoRa Module, STM32L151, CN470, RAKwireless
+def RAK811NegativeLFNegativeCN470():
+    comp = RAK811NegativeLFNegativeEU433()
+    comp.footprint = "RF_Module:RAK811"
+    comp.datasheet = "https://downloads.rakwireless.com/LoRa/RAK811/Hardware_Specification/RAK811_LoRa_Module_Datasheet_V1.4.pdf"
+    return comp
+
+# Low power ISM Radio Transceiver Module, SPI interface, AES encryption, 434 or 915 MHz, up to 100mW, up to 300 kb/s, SMD-16, DIP-16
+def RFM69HCW():
+    comp = RFM95WNegative868S2()
+    comp.datasheet = "https://www.hoperf.com/data/upload/portal/20181127/5bfcb8284d838.pdf"
+    return comp
+
+# ISM Radio Transceiver Module, SPI interface
+def RFM69W():
+    comp = RFM69HW()
+    comp.footprint = "RF_Module:HOPERF_RFM69HW"
+    comp.datasheet = "https://www.hoperf.com/data/upload/portal/20181127/5bfcbe34756e1.pdf"
+    return comp
+
+# Low power long range transceiver module, SPI and parallel interface, 915 MHz, spreading factor 6 to12, bandwidth 7.8 to 500kHz, -111 to -148 dBm, SMD-16, DIP-16
+def RFM95WNegative915S2():
+    comp = RFM95WNegative868S2()
+    comp.datasheet = "https://www.hoperf.com/data/upload/portal/20181127/5bfcbea20e9ef.pdf"
+    return comp
+
+# Low power long range transceiver module, SPI and parallel interface, 315 MHz, spreading factor 6 to12, bandwidth 7.8 to 500kHz, -111 to -148 dBm, SMD-16, DIP-16
+def RFM96WNegative315S2():
+    comp = RFM95WNegative868S2()
+    comp.datasheet = "https://www.hoperf.com/data/upload/portal/20181127/5bfcc0ac60235.pdf"
+    return comp
+
+# Low power long range transceiver module, SPI and parallel interface, 433 MHz, spreading factor 6 to12, bandwidth 7.8 to 500kHz, -111 to -148 dBm, SMD-16, DIP-16
+def RFM96WNegative433S2():
+    comp = RFM95WNegative868S2()
+    comp.datasheet = "https://www.hoperf.com/data/upload/portal/20181127/5bfcc0ac60235.pdf"
+    return comp
+
+# Low power long range transceiver module, SPI and parallel interface, 868 MHz, spreading factor 6 to12, bandwidth 7.8 to 500kHz, -111 to -139 dBm, SMD-16, DIP-16
+def RFM97WNegative868S2():
+    comp = RFM95WNegative868S2()
+    comp.datasheet = "https://www.hoperf.com/data/upload/portal/20181127/5bfcbea20e9ef.pdf"
+    return comp
+
+# Low power long range transceiver module, SPI and parallel interface, 915 MHz, spreading factor 6 to12, bandwidth 7.8 to 500kHz, -111 to -139 dBm, SMD-16, DIP-16
+def RFM97WNegative915S2():
+    comp = RFM95WNegative868S2()
+    comp.datasheet = "https://www.hoperf.com/data/upload/portal/20181127/5bfcbea20e9ef.pdf"
+    return comp
+
+# Low power long range transceiver module, SPI and parallel interface, 315 MHz, spreading factor 6 to12, bandwidth 7.8 to 500kHz, -111 to -148 dBm, SMD-16, DIP-16
+def RFM98WNegative315S2():
+    comp = RFM95WNegative868S2()
+    comp.datasheet = "https://www.hoperf.com/data/upload/portal/20181127/5bfcdb5e17543.pdf"
+    return comp
+
+# Low power long range transceiver module, SPI and parallel interface, 433 MHz, spreading factor 6 to12, bandwidth 7.8 to 500kHz, -111 to -148 dBm, SMD-16, DIP-16
+def RFM98WNegative433S2():
+    comp = RFM95WNegative868S2()
+    comp.datasheet = "https://www.hoperf.com/data/upload/portal/20181127/5bfcdb5e17543.pdf"
+    return comp
+
+# IQRF common transceiver with PCB antenna and thermometer, FSK modulation
+def TRNegative52DAT():
+    comp = TRNegative52DA()
+    comp.footprint = "RF_Module:IQRF_TRx2DA_KON-SIM-01"
+    comp.datasheet = "https://iqrf.org/weben/downloads.php?id=213"
+    return comp
+
+# IQRF transceiver with PCB antenna, GMSK modulation
+def TRNegative72DA():
+    comp = TRNegative52DA()
+    comp.footprint = "RF_Module:IQRF_TRx2DA_KON-SIM-01"
+    comp.datasheet = "https://iqrf.org/weben/downloads.php?id=337"
+    return comp
+
+# IQRF transceiver with PCB antenna and thermometer, GMSK modulation
+def TRNegative72DAT():
+    comp = TRNegative52DA()
+    comp.footprint = "RF_Module:IQRF_TRx2DA_KON-SIM-01"
+    comp.datasheet = "https://iqrf.org/weben/downloads.php?id=337"
+    return comp
+
+# IMST Long Range Radio Module - LoRa Alliance Certified
+def iM880B():
+    comp = iM880A()
+    comp.datasheet = "http://www.wireless-solutions.de/images/stories/downloads/Radio%20Modules/iM880B/General_Information/iM880B_Datasheet_V1_0.pdf"
+    return comp

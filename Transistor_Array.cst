@@ -1,0 +1,504 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# 8-Channel Source Driver, TTL DTL, PMOS or CMOS compatible, 500mA 50V output, SOIC-20W
+def A2982():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 900
+            rect: -20, 130, 40, 10
+            path: "M", -130, 0, "L", -100, 0, "L", -100, -40, "L", -30, 0, "L", -100, 40, "L", -100, 0
+            lineWidth: 10
+            line: -70, -110, -70, -110
+            line: -70, -80, -70, -80
+            line: -70, -50, -70, -50
+            line: -70, 50, -70, 50
+            line: -70, 80, -70, 80
+            line: -70, 110, -70, 110
+            line: -30, 0, 70, 0
+            line: -20, 50, 20, 50
+            lineWidth: 20
+            line: 0, 0, 0, 0
+            line: 0, 0, 0, 130
+            path: "M", 0, 50, "L", -20, 90, "L", 20, 90, "L", 0, 50
+            pin: 1, input, "IN1", -400, -300, -300, -300
+            pin: 2, input, "IN2", -400, -200, -300, -200
+            pin: 3, input, "IN3", -400, -100, -300, -100
+            pin: 4, input, "IN4", -400, 0, -300, 0
+            pin: 5, input, "IN5", -400, 100, -300, 100
+            pin: 6, input, "IN6", -400, 200, -300, 200
+            pin: 7, input, "IN7", -400, 300, -300, 300
+            pin: 8, input, "IN8", -400, 400, -300, 400
+            pin: 9, power, "+VS", 0, -500, 0, -400
+            pin: 12, power, "GND", 0, 600, 0, 500
+            pin: 13, output, "OUT8", 400, 400, 300, 400
+            pin: 14, output, "OUT7", 400, 300, 300, 300
+            pin: 15, output, "OUT6", 400, 200, 300, 200
+            pin: 16, output, "OUT5", 400, 100, 300, 100
+            pin: 17, output, "OUT4", 400, 0, 300, 0
+            pin: 18, output, "OUT3", 400, -100, 300, -100
+            pin: 19, output, "OUT2", 400, -200, 300, -200
+            pin: 20, output, "OUT1", 400, -300, 300, -300
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+            description: "8-Channel Source Driver, TTL DTL, PMOS or CMOS compatible, 500mA 50V output, SOIC-20W"
+            datasheet: "https://www.allegromicro.com/~/media/Files/Datasheets/A2981-2-Datasheet.ashx"
+            value: "A2982"
+            refdesPrefix: "U"
+
+# High Voltage, High Current Darlington Transistor Arrays, SOIC-16
+def MC1413D():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            line: -180, -200, -140, -200
+            path: "M", -140, -240, "L", -140, -160, "L", -80, -200, "L", -140, -240
+            line: -60, -200, 160, -200
+            path: "M", -20, -200, "L", -20, -400, "L", 115, -400
+            line: 0, -265, -40, -265
+            path: "M", 0, -235, "L", -40, -235, "L", -20, -265, "L", 0, -235
+            circle: -70, -200, 10
+            circle: -50, -100, 10
+            circle: -50, 0, 10
+            circle: -50, 90, 10
+            circle: -20, -200, 10
+            pin: 1, input, "I1", -400, -200, -300, -200
+            pin: 2, input, "I2", -400, -100, -300, -100
+            pin: 3, input, "I3", -400, 0, -300, 0
+            pin: 4, input, "I4", -400, 100, -300, 100
+            pin: 5, input, "I5", -400, 200, -300, 200
+            pin: 6, input, "I6", -400, 300, -300, 300
+            pin: 7, input, "I7", -400, 400, -300, 400
+            pin: 8, power, "GND", 0, 600, 0, 500
+            pin: 9, "COM", 400, -400, 300, -400
+            pin: 10, output, "O7", 400, 400, 300, 400
+            pin: 11, output, "O6", 400, 300, 300, 300
+            pin: 12, output, "O5", 400, 200, 300, 200
+            pin: 13, output, "O4", 400, 100, 300, 100
+            pin: 14, output, "O3", 400, 0, 300, 0
+            pin: 15, output, "O2", 400, -100, 300, -100
+            pin: 16, output, "O1", 400, -200, 300, -200
+            label: params.refdes, 0, -625, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+            description: "High Voltage, High Current Darlington Transistor Arrays, SOIC-16"
+            datasheet: "http://www.onsemi.com/pub_link/Collateral/MC1413-D.PDF"
+            value: "MC1413D"
+            refdesPrefix: "U"
+
+# Higher Voltage, High Current Darlington Transistor Arrays, 5V CMOS/TTL-compatible input, SOIC16/SOIC16W/DIP16
+def SN75468():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            line: -180, -200, -140, -200
+            path: "M", -140, -240, "L", -140, -160, "L", -80, -200, "L", -140, -240
+            line: -60, -200, 160, -200
+            path: "M", -20, -200, "L", -20, -400, "L", 115, -400
+            line: 0, -265, -40, -265
+            path: "M", 0, -235, "L", -40, -235, "L", -20, -265, "L", 0, -235
+            circle: -70, -200, 10
+            circle: -50, -100, 10
+            circle: -50, 0, 10
+            circle: -50, 90, 10
+            circle: -20, -200, 10
+            pin: 1, input, "I1", -400, -200, -300, -200
+            pin: 2, input, "I2", -400, -100, -300, -100
+            pin: 3, input, "I3", -400, 0, -300, 0
+            pin: 4, input, "I4", -400, 100, -300, 100
+            pin: 5, input, "I5", -400, 200, -300, 200
+            pin: 6, input, "I6", -400, 300, -300, 300
+            pin: 7, input, "I7", -400, 400, -300, 400
+            pin: 8, power, "GND", 0, 600, 0, 500
+            pin: 9, "COM", 400, -400, 300, -400
+            pin: 10, output, "O7", 400, 400, 300, 400
+            pin: 11, output, "O6", 400, 300, 300, 300
+            pin: 12, output, "O5", 400, 200, 300, 200
+            pin: 13, output, "O4", 400, 100, 300, 100
+            pin: 14, output, "O3", 400, 0, 300, 0
+            pin: 15, output, "O2", 400, -100, 300, -100
+            pin: 16, output, "O1", 400, -200, 300, -200
+            label: params.refdes, 0, -625, anchor="middle", vanchor="middle"
+        params:
+            description: "Higher Voltage, High Current Darlington Transistor Arrays, 5V CMOS/TTL-compatible input, SOIC16/SOIC16W/DIP16"
+            datasheet: "http://www.ti.com/lit/ds/slrs023e/slrs023e.pdf"
+            value: "SN75468"
+            refdesPrefix: "U"
+
+# 8-Channel Source Type Transistor Array, TTL and CMOS compatible, 500mA, 50V, DIP-18/SOP-18/SSOP-18/SOIC-18W
+def TBD62783A():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 900
+            rect: -20, 130, 40, 10
+            path: "M", -130, 0, "L", -100, 0, "L", -100, -40, "L", -30, 0, "L", -100, 40, "L", -100, 0
+            lineWidth: 10
+            line: -70, -110, -70, -110
+            line: -70, -80, -70, -80
+            line: -70, -50, -70, -50
+            line: -70, 50, -70, 50
+            line: -70, 80, -70, 80
+            line: -70, 110, -70, 110
+            line: -30, 0, 70, 0
+            line: -20, 50, 20, 50
+            lineWidth: 20
+            line: 0, 0, 0, 0
+            line: 0, 0, 0, 130
+            path: "M", 0, 50, "L", -20, 90, "L", 20, 90, "L", 0, 50
+            pin: 1, input, "I1", -400, -300, -300, -300
+            pin: 2, input, "I2", -400, -200, -300, -200
+            pin: 3, input, "I3", -400, -100, -300, -100
+            pin: 4, input, "I4", -400, 0, -300, 0
+            pin: 5, input, "I5", -400, 100, -300, 100
+            pin: 6, input, "I6", -400, 200, -300, 200
+            pin: 7, input, "I7", -400, 300, -300, 300
+            pin: 8, input, "I8", -400, 400, -300, 400
+            pin: 9, power, "VCC", 0, -500, 0, -400
+            pin: 10, power, "GND", 0, 600, 0, 500
+            pin: 11, output, "O8", 400, 400, 300, 400
+            pin: 12, output, "O7", 400, 300, 300, 300
+            pin: 13, output, "O6", 400, 200, 300, 200
+            pin: 14, output, "O5", 400, 100, 300, 100
+            pin: 15, output, "O4", 400, 0, 300, 0
+            pin: 16, output, "O3", 400, -100, 300, -100
+            pin: 17, output, "O2", 400, -200, 300, -200
+            pin: 18, output, "O1", 400, -300, 300, -300
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            description: "8-Channel Source Type Transistor Array, TTL and CMOS compatible, 500mA, 50V, DIP-18/SOP-18/SSOP-18/SOIC-18W"
+            datasheet: "http://toshiba.semicon-storage.com/info/docget.jsp?did=30523&prodName=TBD62783APG"
+            value: "TBD62783A"
+            refdesPrefix: "U"
+
+# 8-Channel Source Type Transistor Array, TTL and CMOS compatible, 500mA, 50V, DIP-18-18W
+def TBD62785APG():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 900
+            rect: -20, 130, 40, 10
+            line: -160, 0, -120, 0
+            path: "M", -100, 0, "L", -100, 0, "L", -100, -40, "L", -30, 0, "L", -100, 40, "L", -100, 0
+            lineWidth: 10
+            line: -70, -110, -70, -110
+            line: -70, -80, -70, -80
+            line: -70, -50, -70, -50
+            line: -70, 50, -70, 50
+            line: -70, 80, -70, 80
+            line: -70, 110, -70, 110
+            line: -30, 0, 160, 0
+            line: -20, 50, 20, 50
+            lineWidth: 20
+            line: 0, 0, 0, 0
+            line: 0, 0, 0, 130
+            path: "M", 0, 50, "L", -20, 90, "L", 20, 90, "L", 0, 50
+            circle: -110, 0, 10
+            pin: 1, input, "I1", -400, -300, -300, -300
+            pin: 2, input, "I2", -400, -200, -300, -200
+            pin: 3, input, "I3", -400, -100, -300, -100
+            pin: 4, input, "I4", -400, 0, -300, 0
+            pin: 5, input, "I5", -400, 100, -300, 100
+            pin: 6, input, "I6", -400, 200, -300, 200
+            pin: 7, input, "I7", -400, 300, -300, 300
+            pin: 8, input, "I8", -400, 400, -300, 400
+            pin: 9, power, "VCC", 0, -500, 0, -400
+            pin: 10, power, "GND", 0, 600, 0, 500
+            pin: 11, output, "O8", 400, 400, 300, 400
+            pin: 12, output, "O7", 400, 300, 300, 300
+            pin: 13, output, "O6", 400, 200, 300, 200
+            pin: 14, output, "O5", 400, 100, 300, 100
+            pin: 15, output, "O4", 400, 0, 300, 0
+            pin: 16, output, "O3", 400, -100, 300, -100
+            pin: 17, output, "O2", 400, -200, 300, -200
+            pin: 18, output, "O1", 400, -300, 300, -300
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-18_W7.62mm"
+            description: "8-Channel Source Type Transistor Array, TTL and CMOS compatible, 500mA, 50V, DIP-18-18W"
+            datasheet: "https://toshiba.semicon-storage.com/info/TBD62785APG_datasheet_en_20170530.pdf?did=58399&prodName=TBD62785APG"
+            value: "TBD62785APG"
+            refdesPrefix: "U"
+
+# 7-Channel Low Side Driver, CMOS Improvement of Darlington Array, 30V, TSSOP-16
+def TPL7407LAPW():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            line: -140, -200, -100, -200
+            path: "M", -100, -240, "L", -100, -160, "L", -40, -200, "L", -100, -240
+            line: -20, -200, 80, -200
+            line: 0, -310, 0, -200
+            line: 20, -275, -20, -275
+            path: "M", 20, -245, "L", -20, -245, "L", 0, -275, "L", 20, -245
+            circle: -50, -100, 10
+            circle: -50, 0, 10
+            circle: -50, 90, 10
+            circle: -50, 180, 10
+            circle: -30, -200, 10
+            pin: 1, input, "IN1", -400, -200, -300, -200
+            pin: 2, input, "IN2", -400, -100, -300, -100
+            pin: 3, input, "IN3", -400, 0, -300, 0
+            pin: 4, input, "IN4", -400, 100, -300, 100
+            pin: 5, input, "IN5", -400, 200, -300, 200
+            pin: 6, input, "IN6", -400, 300, -300, 300
+            pin: 7, input, "IN7", -400, 400, -300, 400
+            pin: 8, power, "GND", 0, 600, 0, 500
+            pin: 9, power, "COM", 0, -600, 0, -500
+            pin: 10, output, "OUT7", 400, 400, 300, 400
+            pin: 11, output, "OUT6", 400, 300, 300, 300
+            pin: 12, output, "OUT5", 400, 200, 300, 200
+            pin: 13, output, "OUT4", 400, 100, 300, 100
+            pin: 14, output, "OUT3", 400, 0, 300, 0
+            pin: 15, output, "OUT2", 400, -100, 300, -100
+            pin: 16, output, "OUT1", 400, -200, 300, -200
+            label: params.refdes, -320, -540, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "7-Channel Low Side Driver, CMOS Improvement of Darlington Array, 30V, TSSOP-16"
+            datasheet: "https://www.ti.com/lit/gpn/tpl7407la"
+            value: "TPL7407LAPW"
+            refdesPrefix: "U"
+
+# High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16
+def ULN2003():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            line: -180, -200, -140, -200
+            path: "M", -140, -240, "L", -140, -160, "L", -80, -200, "L", -140, -240
+            line: -60, -200, 160, -200
+            path: "M", -20, -200, "L", -20, -400, "L", 115, -400
+            line: 0, -265, -40, -265
+            path: "M", 0, -235, "L", -40, -235, "L", -20, -265, "L", 0, -235
+            circle: -70, -200, 10
+            circle: -50, -100, 10
+            circle: -50, 0, 10
+            circle: -50, 90, 10
+            circle: -20, -200, 10
+            pin: 1, input, "I1", -400, -200, -300, -200
+            pin: 2, input, "I2", -400, -100, -300, -100
+            pin: 3, input, "I3", -400, 0, -300, 0
+            pin: 4, input, "I4", -400, 100, -300, 100
+            pin: 5, input, "I5", -400, 200, -300, 200
+            pin: 6, input, "I6", -400, 300, -300, 300
+            pin: 7, input, "I7", -400, 400, -300, 400
+            pin: 8, power, "GND", 0, 600, 0, 500
+            pin: 9, "COM", 400, -400, 300, -400
+            pin: 10, output, "O7", 400, 400, 300, 400
+            pin: 11, output, "O6", 400, 300, 300, 300
+            pin: 12, output, "O5", 400, 200, 300, 200
+            pin: 13, output, "O4", 400, 100, 300, 100
+            pin: 14, output, "O3", 400, 0, 300, 0
+            pin: 15, output, "O2", 400, -100, 300, -100
+            pin: 16, output, "O1", 400, -200, 300, -200
+            label: params.refdes, 0, -625, anchor="middle", vanchor="middle"
+        params:
+            description: "High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/uln2003a.pdf"
+            value: "ULN2003"
+            refdesPrefix: "U"
+
+# Darlington Transistor Arrays, SOIC18/DIP18
+def ULN2803A():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 1000
+            line: -180, -200, -140, -200
+            path: "M", -140, -240, "L", -140, -160, "L", -80, -200, "L", -140, -240
+            line: -60, -200, 160, -200
+            path: "M", -20, -200, "L", -20, -300, "L", 90, -300
+            line: 0, -265, -40, -265
+            path: "M", 0, -235, "L", -40, -235, "L", -20, -265, "L", 0, -235
+            circle: -70, -200, 10
+            circle: -50, -100, 10
+            circle: -50, 0, 10
+            circle: -50, 90, 10
+            circle: -20, -200, 10
+            pin: 1, input, "I1", -400, -200, -300, -200
+            pin: 2, input, "I2", -400, -100, -300, -100
+            pin: 3, input, "I3", -400, 0, -300, 0
+            pin: 4, input, "I4", -400, 100, -300, 100
+            pin: 5, input, "I5", -400, 200, -300, 200
+            pin: 6, input, "I6", -400, 300, -300, 300
+            pin: 7, input, "I7", -400, 400, -300, 400
+            pin: 8, input, "I8", -400, 500, -300, 500
+            pin: 9, power, "GND", 0, 700, 0, 600
+            pin: 10, "COM", 400, -300, 300, -300
+            pin: 11, output, "O8", 400, 500, 300, 500
+            pin: 12, output, "O7", 400, 400, 300, 400
+            pin: 13, output, "O6", 400, 300, 300, 300
+            pin: 14, output, "O5", 400, 200, 300, 200
+            pin: 15, output, "O4", 400, 100, 300, 100
+            pin: 16, output, "O3", 400, 0, 300, 0
+            pin: 17, output, "O2", 400, -100, 300, -100
+            pin: 18, output, "O1", 400, -200, 300, -200
+            label: params.refdes, 0, -525, anchor="middle", vanchor="middle"
+        params:
+            description: "Darlington Transistor Arrays, SOIC18/DIP18"
+            datasheet: "http://www.ti.com/lit/ds/symlink/uln2803a.pdf"
+            value: "ULN2803A"
+            refdesPrefix: "U"
+
+# High Voltage, High Current Darlington Transistor Arrays, SOIC16W/TSSOP16
+def ULQ2003A():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            line: -180, -200, -140, -200
+            path: "M", -140, -240, "L", -140, -160, "L", -80, -200, "L", -140, -240
+            line: -60, -200, 160, -200
+            path: "M", -20, -200, "L", -20, -400, "L", 115, -400
+            line: 0, -265, -40, -265
+            path: "M", 0, -235, "L", -40, -235, "L", -20, -265, "L", 0, -235
+            circle: -70, -200, 10
+            circle: -50, -100, 10
+            circle: -50, 0, 10
+            circle: -50, 90, 10
+            circle: -20, -200, 10
+            pin: 1, input, "I1", -400, -200, -300, -200
+            pin: 2, input, "I2", -400, -100, -300, -100
+            pin: 3, input, "I3", -400, 0, -300, 0
+            pin: 4, input, "I4", -400, 100, -300, 100
+            pin: 5, input, "I5", -400, 200, -300, 200
+            pin: 6, input, "I6", -400, 300, -300, 300
+            pin: 7, input, "I7", -400, 400, -300, 400
+            pin: 8, power, "GND", 0, 600, 0, 500
+            pin: 9, "COM", 400, -400, 300, -400
+            pin: 10, output, "O7", 400, 400, 300, 400
+            pin: 11, output, "O6", 400, 300, 300, 300
+            pin: 12, output, "O5", 400, 200, 300, 200
+            pin: 13, output, "O4", 400, 100, 300, 100
+            pin: 14, output, "O3", 400, 0, 300, 0
+            pin: 15, output, "O2", 400, -100, 300, -100
+            pin: 16, output, "O1", 400, -200, 300, -200
+            label: params.refdes, 0, -625, anchor="middle", vanchor="middle"
+        params:
+            description: "High Voltage, High Current Darlington Transistor Arrays, SOIC16W/TSSOP16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/uln2003a.pdf"
+            value: "ULQ2003A"
+            refdesPrefix: "U"
+
+# High Voltage, High Current Darlington Transistor Arrays,  TTL/CMOS-compatible, SOIC-16
+def MC1413BD():
+    comp = MC1413D()
+    comp.footprint = "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/MC1413-D.PDF"
+    return comp
+
+# High Voltage, High Current Darlington Transistor Arrays,  TTL/CMOS-compatible, PDIP-16
+def MC1413BP():
+    comp = MC1413D()
+    comp.footprint = "Package_DIP:DIP-16_W7.62mm"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/MC1413-D.PDF"
+    return comp
+
+# High Voltage, High Current Darlington Transistor Arrays, PDIP-16
+def MC1413P():
+    comp = MC1413D()
+    comp.footprint = "Package_DIP:DIP-16_W7.62mm"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/MC1413-D.PDF"
+    return comp
+
+# High Voltage, High Current Darlington Transistor Arrays,  TTL/CMOS-compatible, SOIC-16
+def NCV1413B():
+    comp = MC1413D()
+    comp.footprint = "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+    comp.datasheet = "http://www.onsemi.com/pub_link/Collateral/MC1413-D.PDF"
+    return comp
+
+# Higher Voltage, High Current Darlington Transistor Arrays, 6-15V CMOS/PMOS-compatible input, SOIC16/SOIC16W/DIP16
+def SN75469():
+    comp = SN75468()
+    comp.datasheet = "http://www.ti.com/lit/ds/slrs023e/slrs023e.pdf"
+    return comp
+
+# 8-Channel Source Type Transistor Array, TTL and CMOS compatible, 500mA, 50V, SOP-18-18W
+def TBD62785AFWG():
+    comp = TBD62785APG()
+    comp.footprint = "Package_SO:SOP-18_7.495x11.515mm_P1.27mm"
+    comp.datasheet = "https://toshiba.semicon-storage.com/info/TBD62785AFWG_datasheet_en_20170530.pdf?did=58399&prodName=TBD62785AFWG"
+    return comp
+
+# 7-Channel Low Side Driver, CMOS Improvement of Darlington Array, 30V, SOIC-16
+def TPL7407LAD():
+    comp = TPL7407LAPW()
+    comp.footprint = "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/gpn/tpl7407la"
+    return comp
+
+# High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16
+def ULN2002():
+    comp = ULN2003()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/uln2003a.pdf"
+    return comp
+
+# High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16
+def ULN2002A():
+    comp = ULN2003()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/uln2003a.pdf"
+    return comp
+
+# High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16
+def ULN2003A():
+    comp = ULN2003()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/uln2003a.pdf"
+    return comp
+
+# High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16
+def ULN2004():
+    comp = ULN2003()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/uln2003a.pdf"
+    return comp
+
+# High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16
+def ULN2004A():
+    comp = ULN2003()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/uln2003a.pdf"
+    return comp
+
+# Darlington Transistor Arrays, SOIC18/DIP18
+def ULN2801A():
+    comp = ULN2803A()
+    comp.datasheet = "http://www.promelec.ru/pdf/1536.pdf"
+    return comp
+
+# Darlington Transistor Arrays, SOIC18/DIP18
+def ULN2802A():
+    comp = ULN2803A()
+    comp.datasheet = "http://www.promelec.ru/pdf/1536.pdf"
+    return comp
+
+# Darlington Transistor Arrays, SOIC18/DIP18
+def ULN2804A():
+    comp = ULN2803A()
+    comp.datasheet = "http://www.promelec.ru/pdf/1536.pdf"
+    return comp
+
+# Darlington Transistor Arrays, SOIC18/DIP18
+def ULN2805A():
+    comp = ULN2803A()
+    comp.datasheet = "http://www.promelec.ru/pdf/1536.pdf"
+    return comp
+
+# High Voltage, High Current Darlington Transistor Arrays, SOIC16W/TSSOP16
+def ULQ2004A():
+    comp = ULQ2003A()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/uln2003a.pdf"
+    return comp

@@ -1,0 +1,1551 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Digital potentiometer, 256 position, single output, SPI interface, SOT-23-8
+def AD5160():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            path: "M", 175, -100, "L", 125, -100, "L", 100, -75, "L", 125, -50, "L", 100, -25, "L", 125, 0, "L", 100, 25, "L", 125, 50, "L", 100, 75, "L", 125, 100, "L", 175, 100
+            path: "M", 175, 0, "L", 150, 0, "L", 125, 0, "L", 150, -25, "L", 150, 25, "L", 125, 0
+            pin: 1, "W", 400, 0, 300, 0
+            pin: 2, power, "V_{DD}", 0, -400, 0, -300
+            pin: 3, power, "GND", 0, 400, 0, 300
+            pin: 4, input, "CLK", -400, -100, -300, -100
+            pin: 5, input, "SDI", -400, 0, -300, 0
+            pin: 6, input, "~{CS}", -400, 100, -300, 100
+            pin: 7, "B", 400, 100, 300, 100
+            pin: 8, "A", 400, -100, 300, -100
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-8"
+            description: "Digital potentiometer, 256 position, single output, SPI interface, SOT-23-8"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5160.pdf"
+            value: "AD5160"
+            refdesPrefix: "U"
+
+# Digital potentiometer, 256 position, 4 output, I2C interface, TSSOP-20
+def AD5254():
+    return create component:
+        pins: 20
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -800, 600, 1600
+            rect: 56, -653, 40, 110
+            rect: 56, -253, 40, 110
+            rect: 56, 147, 40, 110
+            rect: 56, 547, 40, 110
+            path: "M", 75, -700, "L", 75, -690, "L", 75, -690
+            path: "M", 75, -700, "L", 165, -700, "L", 165, -700
+            line: 75, -691, 75, -654
+            line: 75, -510, 75, -543
+            path: "M", 75, -500, "L", 75, -510, "L", 75, -510
+            path: "M", 75, -500, "L", 165, -500, "L", 165, -500
+            path: "M", 75, -300, "L", 75, -290, "L", 75, -290
+            path: "M", 75, -300, "L", 165, -300, "L", 165, -300
+            line: 75, -291, 75, -254
+            line: 75, -110, 75, -143
+            path: "M", 75, -100, "L", 75, -110, "L", 75, -110
+            path: "M", 75, -100, "L", 165, -100, "L", 165, -100
+            path: "M", 75, 100, "L", 75, 110, "L", 75, 110
+            path: "M", 75, 100, "L", 165, 100, "L", 165, 100
+            line: 75, 109, 75, 146
+            line: 75, 290, 75, 257
+            path: "M", 75, 300, "L", 75, 290, "L", 75, 290
+            path: "M", 75, 300, "L", 165, 300, "L", 165, 300
+            path: "M", 75, 500, "L", 75, 510, "L", 75, 510
+            path: "M", 75, 500, "L", 165, 500, "L", 165, 500
+            line: 75, 509, 75, 546
+            line: 75, 690, 75, 657
+            path: "M", 75, 700, "L", 75, 690, "L", 75, 690
+            path: "M", 75, 700, "L", 165, 700, "L", 165, 700
+            path: "M", 137, -620, "L", 137, -580, "L", 97, -600, "L", 137, -620, "L", 137, -620
+            line: 137, -601, 165, -601
+            path: "M", 137, -220, "L", 137, -180, "L", 97, -200, "L", 137, -220, "L", 137, -220
+            line: 137, -201, 165, -201
+            path: "M", 137, 180, "L", 137, 220, "L", 97, 200, "L", 137, 180, "L", 137, 180
+            line: 137, 199, 165, 199
+            path: "M", 137, 580, "L", 137, 620, "L", 97, 600, "L", 137, 580, "L", 137, 580
+            line: 137, 599, 165, 599
+            pin: 1, "W0", 400, -600, 300, -600
+            pin: 2, "B0", 400, -500, 300, -500
+            pin: 3, "A0", 400, -700, 300, -700
+            pin: 4, input, "AD0", -400, 0, -300, 0
+            pin: 5, input, "~{WP}", -400, -100, -300, -100
+            pin: 6, "W1", 400, -200, 300, -200
+            pin: 7, "B1", 400, -100, 300, -100
+            pin: 8, "A1", 400, -300, 300, -300
+            pin: 9, io, "SDA", -400, -300, -300, -300
+            pin: 10, power, "VSS", 0, 900, 0, 800
+            pin: 11, "A2", 400, 100, 300, 100
+            pin: 12, "B2", 400, 300, 300, 300
+            pin: 13, "W2", 400, 200, 300, 200
+            pin: 14, input, "SCL", -400, -400, -300, -400
+            pin: 15, power, "DGND", -100, 900, -100, 800
+            pin: 16, input, "AD1", -400, 100, -300, 100
+            pin: 17, "A3", 400, 500, 300, 500
+            pin: 18, "B3", 400, 700, 300, 700
+            pin: 19, "W3", 400, 600, 300, 600
+            pin: 20, power, "VDD", 0, -900, 0, -800
+            label: params.refdes, -300, -850, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+            description: "Digital potentiometer, 256 position, 4 output, I2C interface, TSSOP-20"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5253_5254.pdf"
+            value: "AD5254"
+            refdesPrefix: "U"
+
+# Digital potentiometer, 1024 position, 1% Resistor Tolerance, I2C interface, LFCSP-10
+def AD5272BCP():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            path: "M", 275, -200, "L", 225, -200, "L", 200, -175, "L", 225, -150, "L", 200, -125, "L", 225, -100, "L", 200, -75, "L", 225, -50, "L", 200, -25, "L", 225, 0, "L", 275, 0
+            path: "M", 275, -100, "L", 250, -100, "L", 225, -100, "L", 250, -125, "L", 250, -75, "L", 225, -100
+            pin: 1, power, "VDD", 0, -500, 0, -400
+            pin: 2, "A", 500, -200, 400, -200
+            pin: 3, "W", 500, -100, 400, -100
+            pin: 4, power, "VSS", 0, 500, 0, 400
+            pin: 5, "EXT_CAP", 500, 200, 400, 200
+            pin: 6, power, "GND", -100, 500, -100, 400
+            pin: 7, input, "~{RESET}", -500, 200, -400, 200
+            pin: 8, io, "SDA", -500, -100, -400, -100
+            pin: 9, input, "SCL", -500, -200, -400, -200
+            pin: 10, "ADDR", -500, 100, -400, 100
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:LFCSP-WD-10-1EP_3x3mm_P0.5mm_EP1.64x2.38mm"
+            description: "Digital potentiometer, 1024 position, 1% Resistor Tolerance, I2C interface, LFCSP-10"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5272_5274.pdf"
+            value: "AD5272BCP"
+            refdesPrefix: "U"
+
+# Digital potentiometer, 1024 position, 1% Resistor Tolerance, I2C interface, MSOP-10
+def AD5272BRM():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            path: "M", 275, -200, "L", 225, -200, "L", 200, -175, "L", 225, -150, "L", 200, -125, "L", 225, -100, "L", 200, -75, "L", 225, -50, "L", 200, -25, "L", 225, 0, "L", 275, 0
+            path: "M", 275, -100, "L", 250, -100, "L", 225, -100, "L", 250, -125, "L", 250, -75, "L", 225, -100
+            pin: 1, power, "VDD", 0, -500, 0, -400
+            pin: 2, "A", 500, -200, 400, -200
+            pin: 3, "W", 500, -100, 400, -100
+            pin: 4, power, "VSS", 0, 500, 0, 400
+            pin: 5, "EXT_CAP", 500, 200, 400, 200
+            pin: 6, power, "GND", -100, 500, -100, 400
+            pin: 7, input, "~{RESET}", -500, 200, -400, 200
+            pin: 8, io, "SDA", -500, -100, -400, -100
+            pin: 9, input, "SCL", -500, -200, -400, -200
+            pin: 10, "ADDR", -500, 100, -400, 100
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
+            description: "Digital potentiometer, 1024 position, 1% Resistor Tolerance, I2C interface, MSOP-10"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5272_5274.pdf"
+            value: "AD5272BRM"
+            refdesPrefix: "U"
+
+# Digital potentiometer, 256 position, single output, I2C interface
+def AD5280():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            path: "M", 275, -300, "L", 225, -300, "L", 200, -275, "L", 225, -250, "L", 200, -225, "L", 225, -200, "L", 200, -175, "L", 225, -150, "L", 200, -125, "L", 225, -100, "L", 275, -100
+            path: "M", 275, -200, "L", 250, -200, "L", 225, -200, "L", 250, -225, "L", 250, -175, "L", 225, -200
+            pin: 1, "A", 500, -300, 400, -300
+            pin: 2, "W", 500, -200, 400, -200
+            pin: 3, "B", 500, -100, 400, -100
+            pin: 4, power, "VDD", 0, -500, 0, -400
+            pin: 5, input, "~{SHDN}", -500, 0, -400, 0
+            pin: 6, input, "SCL", -500, -300, -400, -300
+            pin: 7, io, "SDA", -500, -200, -400, -200
+            pin: 8, input, "AD0", -500, 200, -400, 200
+            pin: 9, input, "AD1", -500, 300, -400, 300
+            pin: 10, power, "GND", 0, 500, 0, 400
+            pin: 11, power, "VSS", 100, 500, 100, 400
+            pin: 12, output, "O2", 500, 300, 400, 300
+            pin: 13, power, "VLOG", 100, -500, 100, -400
+            pin: 14, output, "O1", 500, 200, 400, 200
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+            description: "Digital potentiometer, 256 position, single output, I2C interface"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5280_5282.pdf"
+            value: "AD5280"
+            refdesPrefix: "U"
+
+# Digital potentiometer, 256 position, dual output, I2C interface
+def AD5282():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            path: "M", 260, -400, "L", 210, -400, "L", 185, -375, "L", 210, -350, "L", 185, -325, "L", 210, -300, "L", 185, -275, "L", 210, -250, "L", 185, -225, "L", 210, -200, "L", 260, -200
+            path: "M", 260, -300, "L", 210, -300, "L", 235, -325, "L", 235, -300, "L", 235, -275, "L", 210, -300
+            path: "M", 260, 0, "L", 210, 0, "L", 185, 25, "L", 210, 50, "L", 185, 75, "L", 210, 100, "L", 185, 125, "L", 210, 150, "L", 185, 175, "L", 210, 200, "L", 260, 200
+            path: "M", 260, 100, "L", 210, 100, "L", 235, 75, "L", 235, 125, "L", 210, 100
+            pin: 1, output, "O1", 500, 400, 400, 400
+            pin: 2, "A1", 500, -400, 400, -400
+            pin: 3, "W1", 500, -300, 400, -300
+            pin: 4, "B1", 500, -200, 400, -200
+            pin: 5, power, "VDD", -100, -600, -100, -500
+            pin: 6, input, "~{SHDN}", -500, -100, -400, -100
+            pin: 7, input, "SCL", -500, -400, -400, -400
+            pin: 8, io, "SDA", -500, -300, -400, -300
+            pin: 9, input, "AD0", -500, 100, -400, 100
+            pin: 10, input, "AD1", -500, 200, -400, 200
+            pin: 11, power, "GND", -100, 600, -100, 500
+            pin: 12, power, "VSS", 0, 600, 0, 500
+            pin: 13, power, "VLOG", 0, -600, 0, -500
+            pin: 14, "B2", 500, 200, 400, 200
+            pin: 15, "W2", 500, 100, 400, 100
+            pin: 16, "A2", 500, 0, 400, 0
+            label: params.refdes, -410, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "Digital potentiometer, 256 position, dual output, I2C interface"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5280_5282.pdf"
+            value: "AD5282"
+            refdesPrefix: "U"
+
+# Digital Potentiometer, 256 steps, SPI interface, +30V/±15V supply, MSOP-10
+def AD5290():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 700
+            path: "M", 150, 0, "L", 175, -25, "L", 175, 25, "L", 150, 0
+            line: 175, 0, 200, 0
+            path: "M", 200, -200, "L", 150, -200, "L", 100, -150, "L", 150, -100, "L", 100, -50, "L", 150, 0, "L", 100, 50, "L", 150, 100, "L", 100, 150, "L", 150, 200, "L", 200, 200, "L", 200, 200, "L", 200, 200
+            pin: 1, "A", 400, -200, 300, -200
+            pin: 2, "B", 400, 200, 300, 200
+            pin: 3, power, "V_{SS}", 100, 500, 100, 400
+            pin: 4, power, "GND", -100, 500, -100, 400
+            pin: 5, input, "~{CS}", -400, 200, -300, 200
+            pin: 6, input, "CLK", -400, 0, -300, 0
+            pin: 7, input, "SDI", -400, -200, -300, -200
+            pin: 8, output, "SDO", -400, -100, -300, -100
+            pin: 9, power, "V_{DD}", 0, -400, 0, -300
+            pin: 10, "W", 400, 0, 300, 0
+            label: params.refdes, -390, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
+            description: "Digital Potentiometer, 256 steps, SPI interface, +30V/±15V supply, MSOP-10"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5290.pdf"
+            value: "AD5290"
+            refdesPrefix: "U"
+
+# Digital potentiometer 1024 pos (SPI), TSSOP-14
+def AD5293():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -600, -400, 1200, 800
+            path: "M", 350, 0, "L", 375, -25, "L", 375, 25, "L", 350, 0
+            line: 375, 0, 400, 0
+            path: "M", 400, -200, "L", 350, -200, "L", 300, -150, "L", 350, -100, "L", 300, -50, "L", 350, 0, "L", 300, 50, "L", 350, 100, "L", 300, 150, "L", 350, 200, "L", 400, 200, "L", 400, 200, "L", 400, 200
+            pin: 1, input, "~{RST}", -700, 200, -600, 200
+            pin: 2, power, "Vss-", 100, 500, 100, 400
+            pin: 3, "RH", 700, -200, 600, -200
+            pin: 4, "RW", 700, 0, 600, 0
+            pin: 5, "RL", 700, 200, 600, 200
+            pin: 6, power, "Vdd+", 100, -500, 100, -400
+            pin: 7, "EXT_CAP", -700, 300, -600, 300
+            pin: 8, power, "Vlog", -100, -500, -100, -400
+            pin: 9, power, "GND", -100, 500, -100, 400
+            pin: 10, input, "SDI", -700, -300, -600, -300
+            pin: 11, input, "CLK", -700, -100, -600, -100
+            pin: 12, input, "~{CS}", -700, 0, -600, 0
+            pin: 13, output, "SDO", -700, -200, -600, -200
+            pin: 14, output, "RDY", -700, 100, -600, 100
+            label: params.refdes, -590, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+            description: "Digital potentiometer 1024 pos (SPI), TSSOP-14"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5293.pdf"
+            value: "AD5293"
+            refdesPrefix: "U"
+
+# Dual Digital Potentiometer, Serial, 256 Steps, DIP-14
+def DS1267_DIP():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            rect: -300, -400, 600, 800
+            rect: -200, -300, 0, 0
+            rect: 31, -253, 40, 110
+            rect: 35, 42, 40, 110
+            path: "M", 50, -300, "L", 50, -290, "L", 50, -290
+            path: "M", 50, -300, "L", 140, -300, "L", 140, -300
+            line: 50, -291, 50, -254
+            line: 50, -110, 50, -143
+            path: "M", 50, -100, "L", 50, -110, "L", 50, -110
+            path: "M", 50, -100, "L", 140, -100, "L", 140, -100
+            path: "M", 54, -5, "L", 54, 5, "L", 54, 5
+            path: "M", 54, -5, "L", 144, -5, "L", 144, -5
+            line: 54, 4, 54, 41
+            line: 54, 185, 54, 152
+            path: "M", 54, 195, "L", 54, 185, "L", 54, 185
+            path: "M", 54, 195, "L", 144, 195, "L", 144, 195
+            path: "M", 112, -220, "L", 112, -180, "L", 72, -200, "L", 112, -220, "L", 112, -220
+            line: 112, -201, 140, -201
+            path: "M", 116, 75, "L", 116, 115, "L", 76, 95, "L", 116, 75, "L", 116, 75
+            line: 116, 94, 144, 94
+            pin: 1, power, "VB", 100, 500, 100, 400
+            pin: 2, "H1", 400, 0, 300, 0
+            pin: 3, "L1", 400, 200, 300, 200
+            pin: 4, "W1", 400, 100, 300, 100
+            pin: 5, input, "~{Reset}", -400, -200, -300, -200
+            pin: 6, input, "CLK", -400, -100, -300, -100
+            pin: 7, power, "GND", 0, 500, 0, 400
+            pin: 8, input, "DQ", -400, -300, -300, -300
+            pin: 9, output, "COUT", -400, 200, -300, 200
+            pin: 10, "L0", 400, -100, 300, -100
+            pin: 11, "H0", 400, -300, 300, -300
+            pin: 12, "W0", 400, -200, 300, -200
+            pin: 13, output, "SOUT", -400, 100, -300, 100
+            pin: 14, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-14_W7.62mm"
+            description: "Dual Digital Potentiometer, Serial, 256 Steps, DIP-14"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/DS1267.pdf"
+            value: "DS1267_DIP"
+            refdesPrefix: "U"
+
+# Dual Digital Potentiometer, Serial, 256 Steps, SOIC-16
+def DS1267_SOIC():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            rect: -300, -400, 600, 800
+            rect: -200, -300, 0, 0
+            rect: 40, -261, 40, 121
+            rect: 43, 39, 40, 121
+            path: "M", 59, -300, "L", 59, -290, "L", 59, -290
+            path: "M", 59, -300, "L", 149, -300, "L", 149, -300
+            line: 59, -261, 59, -291
+            line: 59, -109, 59, -140
+            path: "M", 59, -100, "L", 59, -110, "L", 59, -110
+            path: "M", 59, -100, "L", 149, -100, "L", 149, -100
+            path: "M", 62, 0, "L", 62, 10, "L", 62, 10
+            path: "M", 62, 0, "L", 152, 0, "L", 152, 0
+            line: 62, 39, 62, 9
+            line: 62, 191, 62, 160
+            path: "M", 62, 200, "L", 62, 190, "L", 62, 190
+            path: "M", 62, 200, "L", 152, 200, "L", 152, 200
+            path: "M", 120, -219, "L", 120, -179, "L", 80, -199, "L", 120, -219, "L", 120, -219
+            line: 120, -199, 150, -199
+            path: "M", 123, 81, "L", 123, 121, "L", 83, 101, "L", 123, 81, "L", 123, 81
+            line: 123, 101, 153, 101
+            pin: 1, power, "VB", 100, 500, 100, 400
+            pin: 3, "H1", 400, 0, 300, 0
+            pin: 4, "L1", 400, 200, 300, 200
+            pin: 5, "W1", 400, 100, 300, 100
+            pin: 6, input, "~{Reset}", -400, -200, -300, -200
+            pin: 7, input, "CLK", -400, -100, -300, -100
+            pin: 8, power, "GND", 0, 500, 0, 400
+            pin: 9, input, "DQ", -400, -300, -300, -300
+            pin: 10, output, "COUT", -400, 200, -300, 200
+            pin: 11, "L0", 400, -100, 300, -100
+            pin: 12, "H0", 400, -300, 300, -300
+            pin: 13, "W0", 400, -200, 300, -200
+            pin: 14, output, "SOUT", -400, 100, -300, 100
+            pin: 16, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+            description: "Dual Digital Potentiometer, Serial, 256 Steps, SOIC-16"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/DS1267.pdf"
+            value: "DS1267_SOIC"
+            refdesPrefix: "U"
+
+# Dual Digital Potentiometer, Serial, 256 Steps, TSSOP-20
+def DS1267_TSSOP():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            rect: -300, -400, 600, 800
+            rect: -200, -300, 0, 0
+            rect: 32, -256, 38, 108
+            rect: 32, 42, 38, 108
+            path: "M", 50, -300, "L", 50, -290, "L", 50, -290
+            path: "M", 50, -300, "L", 140, -300, "L", 140, -300
+            line: 50, -290, 50, -257
+            line: 50, -110, 50, -148
+            path: "M", 50, -100, "L", 50, -110, "L", 50, -110
+            path: "M", 50, -100, "L", 140, -100, "L", 140, -100
+            path: "M", 50, -2, "L", 50, 8, "L", 50, 8
+            path: "M", 50, -2, "L", 140, -2, "L", 140, -2
+            line: 50, 8, 50, 41
+            line: 50, 188, 50, 150
+            path: "M", 50, 198, "L", 50, 188, "L", 50, 188
+            path: "M", 50, 198, "L", 140, 198, "L", 140, 198
+            path: "M", 111, -221, "L", 111, -181, "L", 71, -201, "L", 111, -221, "L", 111, -221
+            line: 111, -202, 140, -202
+            path: "M", 111, 77, "L", 111, 117, "L", 71, 97, "L", 111, 77, "L", 111, 77
+            line: 111, 96, 140, 96
+            pin: 1, power, "VB", 100, 500, 100, 400
+            pin: 3, "H1", 400, 0, 300, 0
+            pin: 4, "L1", 400, 200, 300, 200
+            pin: 5, "W1", 400, 100, 300, 100
+            pin: 6, input, "~{Reset}", -400, -200, -300, -200
+            pin: 7, input, "CLK", -400, -100, -300, -100
+            pin: 10, power, "GND", 0, 500, 0, 400
+            pin: 11, input, "DQ", -400, -300, -300, -300
+            pin: 13, output, "COUT", -400, 200, -300, 200
+            pin: 14, "L0", 400, -100, 300, -100
+            pin: 15, "H0", 400, -300, 300, -300
+            pin: 16, "W0", 400, -200, 300, -200
+            pin: 17, output, "SOUT", -400, 100, -300, 100
+            pin: 20, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+            description: "Dual Digital Potentiometer, Serial, 256 Steps, TSSOP-20"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/DS1267.pdf"
+            value: "DS1267_TSSOP"
+            refdesPrefix: "U"
+
+# Dual Log Audio Digital Potentiometer, 64 positions, TSSOP-16
+def DS1882E():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            rect: 56, -253, 40, 110
+            rect: 56, 147, 40, 110
+            path: "M", 75, -300, "L", 75, -290, "L", 75, -290
+            path: "M", 75, -300, "L", 165, -300, "L", 165, -300
+            line: 75, -291, 75, -254
+            line: 75, -110, 75, -143
+            path: "M", 75, -100, "L", 75, -110, "L", 75, -110
+            path: "M", 75, -100, "L", 165, -100, "L", 165, -100
+            path: "M", 75, 100, "L", 75, 110, "L", 75, 110
+            path: "M", 75, 100, "L", 165, 100, "L", 165, 100
+            line: 75, 109, 75, 146
+            line: 75, 290, 75, 257
+            path: "M", 75, 300, "L", 75, 290, "L", 75, 290
+            path: "M", 75, 300, "L", 165, 300, "L", 165, 300
+            path: "M", 137, -220, "L", 137, -180, "L", 97, -200, "L", 137, -220, "L", 137, -220
+            line: 137, -201, 165, -201
+            path: "M", 137, 180, "L", 137, 220, "L", 97, 200, "L", 137, 180, "L", 137, 180
+            line: 137, 199, 165, 199
+            pin: 1, power, "GND", 0, 600, 0, 500
+            pin: 2, input, "A2", -400, 400, -300, 400
+            pin: 3, input, "A1", -400, 300, -300, 300
+            pin: 4, power, "V-", -100, 600, -100, 500
+            pin: 5, input, "A0", -400, 200, -300, 200
+            pin: 6, "W0", 400, -200, 300, -200
+            pin: 7, "L0", 400, -100, 300, -100
+            pin: 8, "H0", 400, -300, 300, -300
+            pin: 9, "L1", 400, 300, 300, 300
+            pin: 10, "H1", 400, 100, 300, 100
+            pin: 11, "W1", 400, 200, 300, 200
+            pin: 12, input, "~{CE}", -400, 0, -300, 0
+            pin: 13, io, "SDA", -400, -200, -300, -200
+            pin: 14, input, "SCL", -400, -300, -300, -300
+            pin: 15, power, "VCC", -100, -600, -100, -500
+            pin: 16, power, "VDD", 0, -600, 0, -500
+            label: params.refdes, 250, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+            description: "Dual Log Audio Digital Potentiometer, 64 positions, TSSOP-16"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/DS1882.pdf"
+            value: "DS1882E"
+            refdesPrefix: "U"
+
+# Digital potentiometer, 128 position, single output, I2C interface, non-volatile with EEPROM
+def DS3502():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            path: "M", 250, -100, "L", 200, -100, "L", 175, -75, "L", 200, -50, "L", 175, -25, "L", 200, 0, "L", 175, 25, "L", 200, 50, "L", 175, 75, "L", 200, 100, "L", 250, 100
+            path: "M", 250, 0, "L", 225, 0, "L", 200, 0, "L", 225, -25, "L", 225, 25, "L", 200, 0
+            pin: 1, io, "SDA", -500, -100, -400, -100
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, power, "VCC", -100, -400, -100, -300
+            pin: 4, input, "A1", -500, 200, -400, 200
+            pin: 5, input, "A0", -500, 100, -400, 100
+            pin: 6, "RH", 500, -100, 400, -100
+            pin: 7, "RW", 500, 0, 400, 0
+            pin: 8, "RL", 500, 100, 400, 100
+            pin: 9, power, "V+", 100, -400, 100, -300
+            pin: 10, input, "SCL", -500, -200, -400, -200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
+            description: "Digital potentiometer, 128 position, single output, I2C interface, non-volatile with EEPROM"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/DS3502.pdf"
+            value: "DS3502"
+            refdesPrefix: "U6"
+
+# Low-Drift Digital Potentiometer
+def MAX5436():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -250, 600, 500
+            path: "M", 130, -60, "L", 130, -150, "L", 200, -150
+            line: 130, 60, 130, 150
+            path: "M", 150, 0, "L", 130, -20, "L", 150, -40, "L", 130, -60
+            path: "M", 150, 0, "L", 130, 20, "L", 150, 40, "L", 130, 60, "L", 130, 60
+            path: "M", 170, 10, "L", 150, 0, "L", 170, -10
+            line: 190, 150, 130, 150
+            line: 200, 0, 170, 0
+            pin: 1, input, "SCLK", -500, -100, -300, -100
+            pin: 2, input, "Din", -500, 0, -300, 0
+            pin: 3, input, "CS", -500, 150, -300, 150
+            pin: 4, power, "Gnd", -100, 350, -100, 250
+            pin: 5, power, "V-", 100, 350, 100, 250
+            pin: 6, power, "V+", 100, -350, 100, -250
+            pin: 7, "H", 500, -150, 300, -150
+            pin: 8, "W", 500, 0, 300, 0
+            pin: 9, "L", 500, 150, 300, 150
+            pin: 10, power, "VCC", -100, -350, -100, -250
+            label: params.refdes, 150, -300, anchor="middle", vanchor="middle"
+        params:
+            description: "Low-Drift Digital Potentiometer"
+            datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX5436-MAX5439.pdf"
+            value: "MAX5436"
+            refdesPrefix: "U"
+
+# Low-Cost 64-Step Volatile Digital Potentiometer
+def MCP4011NegativexxxxMS():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            path: "M", 0, 0, "L", 0, 100, "L", 200, 100
+            path: "M", 200, -200, "L", 100, -200, "L", 100, -250, "L", 0, -250, "L", 0, -200
+            path: "M", 200, -100, "L", 150, -100, "L", 50, -100
+            lineWidth: 10
+            rect: -300, -300, 600, 500
+            rect: -40, -200, 80, 200
+            path: "M", 90, -70, "L", 90, -130, "L", 40, -100, "L", 90, -70
+            pin: 1, power, "VDD", -100, -400, -100, -300
+            pin: 2, power, "VSS", -100, 300, -100, 200
+            pin: 3, "A", 400, -200, 300, -200
+            pin: 4, "W", 400, -100, 300, -100
+            pin: 5, input, "~{CS}", -400, 100, -300, 100
+            pin: 6, "B", 400, 100, 300, 100
+            pin: 8, input, "U/~{D}", -400, 0, -300, 0
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
+            description: "Low-Cost 64-Step Volatile Digital Potentiometer"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21978c.pdf, MSOP-8"
+            value: "MCP4011-xxxxMS"
+            refdesPrefix: "U"
+
+# Low-Cost 64-Step Volatile Digital Potentiometer
+def MCP4011NegativexxxxSN():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            path: "M", 0, 0, "L", 0, 100, "L", 200, 100
+            path: "M", 200, -200, "L", 100, -200, "L", 100, -250, "L", 0, -250, "L", 0, -200
+            path: "M", 200, -100, "L", 150, -100, "L", 50, -100
+            lineWidth: 10
+            rect: -300, -300, 600, 500
+            rect: -40, -200, 80, 200
+            path: "M", 90, -70, "L", 90, -130, "L", 40, -100, "L", 90, -70
+            pin: 1, power, "VDD", -100, -400, -100, -300
+            pin: 2, power, "VSS", -100, 300, -100, 200
+            pin: 3, "A", 400, -200, 300, -200
+            pin: 4, "W", 400, -100, 300, -100
+            pin: 5, input, "~{CS}", -400, 100, -300, 100
+            pin: 6, "B", 400, 100, 300, 100
+            pin: 8, input, "U/~{D}", -400, 0, -300, 0
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Low-Cost 64-Step Volatile Digital Potentiometer"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21978c.pdf, SOIC-8"
+            value: "MCP4011-xxxxSN"
+            refdesPrefix: "U"
+
+# Low-Cost 64-Step Volatile Digital Potentiometer
+def MCP4012NegativexxxxCH():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            rect: -40, -200, 80, 200
+            path: "M", 90, -70, "L", 90, -130, "L", 40, -100, "L", 90, -70
+            path: "M", 200, -200, "L", 100, -200, "L", 100, -250, "L", 0, -250, "L", 0, -200
+            path: "M", 200, -100, "L", 150, -100, "L", 50, -100
+            lineWidth: 10
+            rect: -300, -300, 600, 500
+            pin: 1, power, "VDD", -100, -400, -100, -300
+            pin: 2, power, "VSS", -100, 300, -100, 200
+            pin: 3, input, "U/~{D}", -400, 0, -300, 0
+            pin: 4, input, "~{CS}", -400, 100, -300, 100
+            pin: 5, "W", 400, -100, 300, -100
+            pin: 6, "A", 400, -200, 300, -200
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Low-Cost 64-Step Volatile Digital Potentiometer"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21978c.pdf, SOT-23-6"
+            value: "MCP4012-xxxxCH"
+            refdesPrefix: "U"
+
+# Low-Cost 64-Step Volatile Digital Potentiometer
+def MCP4013NegativexxxxCH():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            line: 0, 0, 0, 40
+            path: "M", 200, -200, "L", 100, -200, "L", 100, -250, "L", 0, -250, "L", 0, -200
+            lineWidth: 10
+            rect: -300, -300, 600, 500
+            rect: -40, -200, 80, 200
+            path: "M", 90, -70, "L", 90, -130, "L", 40, -100, "L", 90, -70
+            line: 200, -100, 90, -100
+            pin: 1, power, "VDD", -100, -400, -100, -300
+            pin: 2, power, "VSS", 0, 300, 0, 200
+            pin: 3, input, "U/~{D}", -400, 0, -300, 0
+            pin: 4, input, "~{CS}", -400, 100, -300, 100
+            pin: 5, "W", 400, -100, 300, -100
+            pin: 6, "A", 400, -200, 300, -200
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Low-Cost 64-Step Volatile Digital Potentiometer"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21978c.pdf, SOT-23-6"
+            value: "MCP4013-xxxxCH"
+            refdesPrefix: "U"
+
+# Low-Cost 64-Step Volatile Digital Potentiometer
+def MCP4014NegativexxxxOT():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 500
+            rect: -40, -200, 80, 200
+            line: 0, 0, 0, 40
+            path: "M", 90, -70, "L", 90, -130, "L", 40, -100, "L", 90, -70
+            line: 200, -100, 90, -100
+            pin: 1, power, "VDD", -100, -400, -100, -300
+            pin: 2, power, "VSS", 0, 300, 0, 200
+            pin: 3, input, "U/~{D}", -400, 0, -300, 0
+            pin: 4, input, "~{CS}", -400, 100, -300, 100
+            pin: 5, "W", 400, -100, 300, -100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-5"
+            description: "Low-Cost 64-Step Volatile Digital Potentiometer"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21978c.pdf, SOT-23-5"
+            value: "MCP4014-xxxxOT"
+            refdesPrefix: "U"
+
+# Low-Cost 128-Step Volatile I2C Digital Potentiometer, SC-70-6
+def MCP4017NegativexxxxLT():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            path: "M", 0, -200, "L", 0, -250, "L", 100, -250
+            path: "M", 200, 0, "L", 100, 0, "L", 100, 50, "L", 0, 50, "L", 0, 0
+            label: "A", 150, -250, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -300, -300, 600, 500
+            rect: -40, -200, 80, 200
+            path: "M", 90, -70, "L", 90, -130, "L", 40, -100, "L", 90, -70
+            line: 200, -100, 90, -100
+            pin: 1, power, "VDD", -100, -400, -100, -300
+            pin: 2, power, "VSS", -100, 300, -100, 200
+            pin: 3, input, "SCL", -400, -100, -300, -100
+            pin: 4, io, "SDA", -400, 0, -300, 0
+            pin: 5, "B", 400, 0, 300, 0
+            pin: 6, "W", 400, -100, 300, -100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+            description: "Low-Cost 128-Step Volatile I2C Digital Potentiometer, SC-70-6"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/22147a.pdf"
+            value: "MCP4017-xxxxLT"
+            refdesPrefix: "U"
+
+# Low-Cost 128-Step Volatile I2C Digital Potentiometer, SC-70-6
+def MCP4018NegativexxxxLT():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            line: 0, 0, 0, 40
+            path: "M", 200, -200, "L", 100, -200, "L", 100, -250, "L", 0, -250, "L", 0, -200
+            lineWidth: 10
+            rect: -300, -300, 600, 500
+            rect: -40, -200, 80, 200
+            path: "M", 90, -70, "L", 90, -130, "L", 40, -100, "L", 90, -70
+            line: 200, -100, 90, -100
+            pin: 1, power, "VDD", -100, -400, -100, -300
+            pin: 2, power, "VSS", 0, 300, 0, 200
+            pin: 3, input, "SCL", -400, 0, -300, 0
+            pin: 4, io, "SDA", -400, 100, -300, 100
+            pin: 5, "W", 400, -100, 300, -100
+            pin: 6, "A", 400, -200, 300, -200
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+            description: "Low-Cost 128-Step Volatile I2C Digital Potentiometer, SC-70-6"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/22147a.pdf"
+            value: "MCP4018-xxxxLT"
+            refdesPrefix: "U"
+
+# Low-Cost 128-Step Volatile I2C Digital Potentiometer, SC-70-5
+def MCP4019NegativexxxxLT():
+    return create component:
+        pins: 5
+        display: create graphic (params):
+            path: "M", 0, -200, "L", 0, -250, "L", 100, -250
+            label: "A", 150, -250, anchor="middle", vanchor="middle"
+            line: 0, 0, 0, 40
+            lineWidth: 10
+            rect: -300, -300, 600, 500
+            rect: -40, -200, 80, 200
+            path: "M", 90, -70, "L", 90, -130, "L", 40, -100, "L", 90, -70
+            line: 200, -100, 90, -100
+            pin: 1, power, "VDD", -100, -400, -100, -300
+            pin: 2, power, "VSS", 0, 300, 0, 200
+            pin: 3, input, "SCL", -400, 0, -300, 0
+            pin: 4, io, "SDA", -400, 100, -300, 100
+            pin: 5, "W", 400, -100, 300, -100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+            description: "Low-Cost 128-Step Volatile I2C Digital Potentiometer, SC-70-5"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/22147a.pdf"
+            value: "MCP4019-xxxxLT"
+            refdesPrefix: "U"
+
+# Single Digital Potentiometer, SPI interface, 256 taps, 10 kohm
+def MCP41010():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -250, -300, 500, 600
+            pin: 1, input, "~{CS}", -400, 100, -250, 100
+            pin: 2, "SCK", -400, -100, -250, -100
+            pin: 3, input, "SI", -400, 0, -250, 0
+            pin: 4, power, "VSS", 0, 400, 0, 300
+            pin: 5, "PA0", 400, -100, 250, -100
+            pin: 6, "PW0", 400, 0, 250, 0
+            pin: 7, "PB0", 400, 100, 250, 100
+            pin: 8, power, "VDD", 0, -400, 0, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            description: "Single Digital Potentiometer, SPI interface, 256 taps, 10 kohm"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11195c.pdf"
+            value: "MCP41010"
+            refdesPrefix: "U"
+
+# Single Digital Potentiometer, SPI interface, 129 taps, 5/10/50/100 kohm, volatile memory
+def MCP4131NegativexxxxNegativeP():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            rect: 100, -50, 40, 100
+            path: "M", 120, 50, "L", 120, 100, "L", 210, 100
+            path: "M", 180, -20, "L", 140, 0, "L", 180, 20, "L", 180, -20
+            line: 180, 0, 210, 0
+            path: "M", 210, -100, "L", 120, -100, "L", 120, -50
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, input, "~{CS}", -500, -100, -400, -100
+            pin: 2, input, "SCK", -500, 0, -400, 0
+            pin: 3, io, "SDI/SDO", -500, 100, -400, 100
+            pin: 4, power, "V_{SS}", 0, 400, 0, 300
+            pin: 5, "P0A", 500, -100, 400, -100
+            pin: 6, "P0W", 500, 0, 400, 0
+            pin: 7, "P0B", 500, 100, 400, 100
+            pin: 8, power, "V_{DD}", 0, -400, 0, -300
+            label: params.refdes, 100, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Single Digital Potentiometer, SPI interface, 129 taps, 5/10/50/100 kohm, volatile memory"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/22060b.pdf"
+            value: "MCP4131-xxxx-P"
+            refdesPrefix: "U"
+
+# Single Digital Rheostat, SPI interface, 129 taps, 5/10/50/100 kohm, volatile memory
+def MCP4132NegativexxxxNegativeP():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            rect: 0, -50, 40, 100
+            path: "M", 80, -20, "L", 40, 0, "L", 80, 20, "L", 80, -20
+            line: 80, 0, 110, 0
+            path: "M", 110, -100, "L", 20, -100, "L", 20, -50
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "~{CS}", -400, -200, -300, -200
+            pin: 2, input, "SCK", -400, -100, -300, -100
+            pin: 3, input, "SDI", -400, 0, -300, 0
+            pin: 4, power, "V_{SS}", 0, 400, 0, 300
+            pin: 5, "P0W", 400, 0, 300, 0
+            pin: 6, "P0B", 400, -100, 300, -100
+            pin: 7, output, "SDO", -400, 100, -300, 100
+            pin: 8, power, "V_{DD}", 0, -400, 0, -300
+            label: params.refdes, 100, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Single Digital Rheostat, SPI interface, 129 taps, 5/10/50/100 kohm, volatile memory"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/22060b.pdf"
+            value: "MCP4132-xxxx-P"
+            refdesPrefix: "U"
+
+# 10-bit single-channel digital potentiometer, I2C / SPI interface, MTP memory, VQFN-16
+def MCP41U83xNegativexxxxNegative7N():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            rect: 100, -50, 40, 100
+            path: "M", 120, 50, "L", 120, 100, "L", 210, 100
+            path: "M", 180, -20, "L", 140, 0, "L", 180, 20, "L", 180, -20
+            line: 180, 0, 210, 0
+            path: "M", 210, -100, "L", 120, -100, "L", 120, -50
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, io, "SDO/A1", -500, 0, -400, 0
+            pin: 2, input, "SCK/SCL", -500, -200, -400, -200
+            pin: 3, io, "SDI/SDA", -500, -100, -400, -100
+            pin: 4, input, "~{CS}/A0", -500, 100, -400, 100
+            pin: 5, input, "SPI2C", -500, 300, -400, 300
+            pin: 6, power, "DGND", 0, 500, 0, 400
+            pin: 7, "P0B", 500, 100, 400, 100
+            pin: 8, "P0W", 500, 0, 400, 0
+            pin: 9, "P0A", 500, -100, 400, -100
+            pin: 10, power, "V_{SS}", 100, 500, 100, 400
+            pin: 16, power, "V_{DD}", 0, -500, 0, -400
+            pin: 17, power, "EP", 200, 500, 200, 400
+            label: params.refdes, -400, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:Texas_RSA_VQFN-16-1EP_4x4mm_P0.65mm_EP2.7x2.7mm"
+            description: "10-bit single-channel digital potentiometer, I2C / SPI interface, MTP memory, VQFN-16"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP41U83-Data-Sheet-DS20007000.pdf"
+            value: "MCP41U83x-xxxx-7N"
+            refdesPrefix: "U"
+
+# 10-bit single-channel digital potentiometer, I2C / SPI interface, MTP memory, TSSOP-14
+def MCP41U83xNegativexxxxNegativeST():
+    return create component:
+        pins: 11
+        display: create graphic (params):
+            rect: 100, -50, 40, 100
+            path: "M", 120, 50, "L", 120, 100, "L", 210, 100
+            path: "M", 180, -20, "L", 140, 0, "L", 180, 20, "L", 180, -20
+            line: 180, 0, 210, 0
+            path: "M", 210, -100, "L", 120, -100, "L", 120, -50
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, power, "V_{DD}", 0, -500, 0, -400
+            pin: 2, io, "SDO/A1", -500, 0, -400, 0
+            pin: 3, input, "SCK/SCL", -500, -200, -400, -200
+            pin: 4, io, "SDI/SDA", -500, -100, -400, -100
+            pin: 5, input, "~{CS}/A0", -500, 100, -400, 100
+            pin: 6, input, "SPI2C", -500, 300, -400, 300
+            pin: 7, power, "DGND", 0, 500, 0, 400
+            pin: 8, "P0B", 500, 100, 400, 100
+            pin: 9, "P0W", 500, 0, 400, 0
+            pin: 10, "P0A", 500, -100, 400, -100
+            pin: 11, power, "V_{SS}", 100, 500, 100, 400
+            label: params.refdes, -400, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+            description: "10-bit single-channel digital potentiometer, I2C / SPI interface, MTP memory, TSSOP-14"
+            datasheet: "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP41U83-Data-Sheet-DS20007000.pdf"
+            value: "MCP41U83x-xxxx-ST"
+            refdesPrefix: "U"
+
+# Dual Digital Potentiometer, SPI interface, 256 taps, 10 kohm
+def MCP42010():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -500, 0, -300, 0
+            pin: 2, input, "SCK", -500, -300, -300, -300
+            pin: 3, input, "SI", -500, -200, -300, -200
+            pin: 4, power, "VSS", 0, 500, 0, 400
+            pin: 5, "PB1", 500, 300, 300, 300
+            pin: 6, "PW1", 500, 200, 300, 200
+            pin: 7, "PA1", 500, 100, 300, 100
+            pin: 8, "PA0", 500, -300, 300, -300
+            pin: 9, "PW0", 500, -200, 300, -200
+            pin: 10, "PB0", 500, -100, 300, -100
+            pin: 11, input, "~{RS}", -500, 200, -300, 200
+            pin: 12, input, "~{SHDN}", -500, 300, -300, 300
+            pin: 13, output, "SO", -500, -100, -300, -100
+            pin: 14, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+        params:
+            description: "Dual Digital Potentiometer, SPI interface, 256 taps, 10 kohm"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11195c.pdf"
+            value: "MCP42010"
+            refdesPrefix: "U"
+
+# Dual 8 Bit Digital Pot, SPI, Volatile Memory, QFN-16
+def MCP4251NegativexxxxNegativeML():
+    return create component:
+        pins: 15
+        display: create graphic (params):
+            path: "M", 0, -500, "L", 300, -500, "L", 300, 0, "L", 300, 500, "L", -300, 500, "L", -300, -500, "L", 0, -500
+            rect: 6, -253, 40, 110
+            rect: 6, 147, 40, 110
+            path: "M", 25, -300, "L", 25, -290, "L", 25, -290
+            path: "M", 25, -300, "L", 115, -300, "L", 115, -300
+            line: 25, -291, 25, -254
+            line: 25, -110, 25, -143
+            path: "M", 25, -100, "L", 25, -110, "L", 25, -110
+            path: "M", 25, -100, "L", 115, -100, "L", 115, -100
+            path: "M", 25, 100, "L", 25, 110, "L", 25, 110
+            path: "M", 25, 100, "L", 115, 100, "L", 115, 100
+            line: 25, 109, 25, 146
+            line: 25, 290, 25, 257
+            path: "M", 25, 300, "L", 25, 290, "L", 25, 290
+            path: "M", 25, 300, "L", 115, 300, "L", 115, 300
+            path: "M", 87, -220, "L", 87, -180, "L", 47, -200, "L", 87, -220, "L", 87, -220
+            line: 87, -201, 115, -201
+            path: "M", 87, 180, "L", 87, 220, "L", 47, 200, "L", 87, 180, "L", 87, 180
+            line: 87, 199, 115, 199
+            pin: 1, input, "SCK", -400, -200, -300, -200
+            pin: 2, input, "SDI", -400, -100, -300, -100
+            pin: 3, power, "VSS", 100, 600, 100, 500
+            pin: 5, "P1B", 400, 300, 300, 300
+            pin: 6, "P1W", 400, 200, 300, 200
+            pin: 7, "P1A", 400, 100, 300, 100
+            pin: 8, "P0A", 400, -300, 300, -300
+            pin: 9, "P0W", 400, -200, 300, -200
+            pin: 10, "P0B", 400, -100, 300, -100
+            pin: 12, input, "~{WP}", -400, 300, -300, 300
+            pin: 13, input, "~{SHDN}", -400, 200, -300, 200
+            pin: 14, output, "SDO", -400, 0, -300, 0
+            pin: 15, power, "VDD", 0, -600, 0, -500
+            pin: 16, input, "~{CS}", -400, -300, -300, -300
+            pin: 17, "EP", -100, 600, -100, 500
+            label: params.refdes, -20, -720, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.5x2.5mm"
+            description: "Dual 8 Bit Digital Pot, SPI, Volatile Memory, QFN-16"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/22060b.pdf"
+            value: "MCP4251-xxxx-ML"
+            refdesPrefix: "U"
+
+# Dual 8 Bit Digital Pot, SPI, Volatile Memory, PDIP-14
+def MCP4251NegativexxxxNegativeP():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            path: "M", 0, -500, "L", 300, -500, "L", 300, 0, "L", 300, 500, "L", -300, 500, "L", -300, -500, "L", 0, -500
+            rect: 6, -253, 40, 110
+            rect: 6, 147, 40, 110
+            path: "M", 25, -300, "L", 25, -290, "L", 25, -290
+            path: "M", 25, -300, "L", 115, -300, "L", 115, -300
+            line: 25, -291, 25, -254
+            line: 25, -110, 25, -143
+            path: "M", 25, -100, "L", 25, -110, "L", 25, -110
+            path: "M", 25, -100, "L", 115, -100, "L", 115, -100
+            path: "M", 25, 100, "L", 25, 110, "L", 25, 110
+            path: "M", 25, 100, "L", 115, 100, "L", 115, 100
+            line: 25, 109, 25, 146
+            line: 25, 290, 25, 257
+            path: "M", 25, 300, "L", 25, 290, "L", 25, 290
+            path: "M", 25, 300, "L", 115, 300, "L", 115, 300
+            path: "M", 87, -220, "L", 87, -180, "L", 47, -200, "L", 87, -220, "L", 87, -220
+            line: 87, -201, 115, -201
+            path: "M", 87, 180, "L", 87, 220, "L", 47, 200, "L", 87, 180, "L", 87, 180
+            line: 87, 199, 115, 199
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, input, "SCK", -400, -200, -300, -200
+            pin: 3, input, "SDI", -400, -100, -300, -100
+            pin: 4, power, "VSS", 0, 600, 0, 500
+            pin: 5, "P1B", 400, 300, 300, 300
+            pin: 6, "P1W", 400, 200, 300, 200
+            pin: 7, "P1A", 400, 100, 300, 100
+            pin: 8, "P0A", 400, -300, 300, -300
+            pin: 9, "P0W", 400, -200, 300, -200
+            pin: 10, "P0B", 400, -100, 300, -100
+            pin: 11, input, "~{WP}", -400, 300, -300, 300
+            pin: 12, input, "~{SHDN}", -400, 200, -300, 200
+            pin: 13, output, "SDO", -400, 0, -300, 0
+            pin: 14, power, "VDD", 0, -600, 0, -500
+            label: params.refdes, -20, -720, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-14_W7.62mm"
+            description: "Dual 8 Bit Digital Pot, SPI, Volatile Memory, PDIP-14"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/22060b.pdf"
+            value: "MCP4251-xxxx-P"
+            refdesPrefix: "U"
+
+# Dual 8 Bit Digital Pot, SPI, Volatile Memory, SOIC-14
+def MCP4251NegativexxxxNegativeSL():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            rect: 6, -253, 40, 110
+            rect: 6, 147, 40, 110
+            path: "M", 0, -500, "L", 300, -500, "L", 300, 0, "L", 300, 500, "L", -300, 500, "L", -300, -500, "L", 0, -500
+            path: "M", 25, -300, "L", 25, -290, "L", 25, -290
+            path: "M", 25, -300, "L", 115, -300, "L", 115, -300
+            line: 25, -291, 25, -254
+            line: 25, -110, 25, -143
+            path: "M", 25, -100, "L", 25, -110, "L", 25, -110
+            path: "M", 25, -100, "L", 115, -100, "L", 115, -100
+            path: "M", 25, 100, "L", 25, 110, "L", 25, 110
+            path: "M", 25, 100, "L", 115, 100, "L", 115, 100
+            line: 25, 109, 25, 146
+            line: 25, 290, 25, 257
+            path: "M", 25, 300, "L", 25, 290, "L", 25, 290
+            path: "M", 25, 300, "L", 115, 300, "L", 115, 300
+            path: "M", 87, -220, "L", 87, -180, "L", 47, -200, "L", 87, -220, "L", 87, -220
+            line: 87, -201, 115, -201
+            path: "M", 87, 180, "L", 87, 220, "L", 47, 200, "L", 87, 180, "L", 87, 180
+            line: 87, 199, 115, 199
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, input, "SCK", -400, -200, -300, -200
+            pin: 3, input, "SDI", -400, -100, -300, -100
+            pin: 4, power, "VSS", 0, 600, 0, 500
+            pin: 5, "P1B", 400, 300, 300, 300
+            pin: 6, "P1W", 400, 200, 300, 200
+            pin: 7, "P1A", 400, 100, 300, 100
+            pin: 8, "P0A", 400, -300, 300, -300
+            pin: 9, "P0W", 400, -200, 300, -200
+            pin: 10, "P0B", 400, -100, 300, -100
+            pin: 11, input, "~{WP}", -400, 300, -300, 300
+            pin: 12, input, "~{SHDN}", -400, 200, -300, 200
+            pin: 13, output, "SDO", -400, 0, -300, 0
+            pin: 14, power, "VDD", 0, -600, 0, -500
+            label: params.refdes, -20, -720, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+            description: "Dual 8 Bit Digital Pot, SPI, Volatile Memory, SOIC-14"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/22060b.pdf"
+            value: "MCP4251-xxxx-SL"
+            refdesPrefix: "U"
+
+# Dual 8 Bit Digital Pot, SPI, Volatile Memory, TSSOP-14
+def MCP4251NegativexxxxNegativeST():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            rect: 6, -253, 40, 110
+            rect: 6, 147, 40, 110
+            path: "M", 0, -500, "L", 300, -500, "L", 300, 0, "L", 300, 500, "L", -300, 500, "L", -300, -500, "L", 0, -500
+            path: "M", 25, -300, "L", 25, -290, "L", 25, -290
+            path: "M", 25, -300, "L", 115, -300, "L", 115, -300
+            line: 25, -291, 25, -254
+            line: 25, -110, 25, -143
+            path: "M", 25, -100, "L", 25, -110, "L", 25, -110
+            path: "M", 25, -100, "L", 115, -100, "L", 115, -100
+            path: "M", 25, 100, "L", 25, 110, "L", 25, 110
+            path: "M", 25, 100, "L", 115, 100, "L", 115, 100
+            line: 25, 109, 25, 146
+            line: 25, 290, 25, 257
+            path: "M", 25, 300, "L", 25, 290, "L", 25, 290
+            path: "M", 25, 300, "L", 115, 300, "L", 115, 300
+            path: "M", 87, -220, "L", 87, -180, "L", 47, -200, "L", 87, -220, "L", 87, -220
+            line: 87, -201, 115, -201
+            path: "M", 87, 180, "L", 87, 220, "L", 47, 200, "L", 87, 180, "L", 87, 180
+            line: 87, 199, 115, 199
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, input, "SCK", -400, -200, -300, -200
+            pin: 3, input, "SDI", -400, -100, -300, -100
+            pin: 4, power, "VSS", 0, 600, 0, 500
+            pin: 5, "P1B", 400, 300, 300, 300
+            pin: 6, "P1W", 400, 200, 300, 200
+            pin: 7, "P1A", 400, 100, 300, 100
+            pin: 8, "P0A", 400, -300, 300, -300
+            pin: 9, "P0W", 400, -200, 300, -200
+            pin: 10, "P0B", 400, -100, 300, -100
+            pin: 11, input, "~{WP}", -400, 300, -300, 300
+            pin: 12, input, "~{SHDN}", -400, 200, -300, 200
+            pin: 13, output, "SDO", -400, 0, -300, 0
+            pin: 14, power, "VDD", 0, -600, 0, -500
+            label: params.refdes, -20, -720, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+            description: "Dual 8 Bit Digital Pot, SPI, Volatile Memory, TSSOP-14"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/22060b.pdf"
+            value: "MCP4251-xxxx-ST"
+            refdesPrefix: "U"
+
+# Quad 7 Bit Digital Potentiometer, I²C, Volatile Memory, TSSOP-20
+def MCP4431NegativexxxxNegativeST():
+    return create component:
+        unit:
+            pins: 3
+            display: create graphic (params):
+                rect: 109, -57, 40, 110
+                lineWidth: 10
+                rect: -200, -175, 400, 350
+                line: 68, 0, 0, 0
+                path: "M", 68, 20, "L", 68, -20, "L", 108, 0, "L", 68, 20, "L", 68, 20
+                line: 130, -100, 0, -100
+                path: "M", 130, -100, "L", 130, -90, "L", 130, -90
+                line: 130, -90, 130, -57
+                line: 130, 91, 130, 54
+                line: 130, 100, 0, 100
+                path: "M", 130, 100, "L", 130, 90, "L", 130, 90
+                pin: 11, "P0A", -300, 100, -200, 100
+                pin: 12, "P0W", -300, 0, -200, 0
+                pin: 13, "P0B", -300, -100, -200, -100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                rect: 109, -57, 40, 110
+                lineWidth: 10
+                rect: -200, -175, 400, 350
+                line: 68, 0, 0, 0
+                path: "M", 68, 20, "L", 68, -20, "L", 108, 0, "L", 68, 20, "L", 68, 20
+                line: 130, -100, 0, -100
+                path: "M", 130, -100, "L", 130, -90, "L", 130, -90
+                line: 130, -90, 130, -57
+                line: 130, 91, 130, 54
+                line: 130, 100, 0, 100
+                path: "M", 130, 100, "L", 130, 90, "L", 130, 90
+                pin: 8, "P1B", -300, -100, -200, -100
+                pin: 9, "P1W", -300, 0, -200, 0
+                pin: 10, "P1A", -300, 100, -200, 100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                rect: 109, -57, 40, 110
+                lineWidth: 10
+                rect: -200, -175, 400, 350
+                line: 68, 0, 0, 0
+                path: "M", 68, 20, "L", 68, -20, "L", 108, 0, "L", 68, 20, "L", 68, 20
+                line: 130, -100, 0, -100
+                path: "M", 130, -100, "L", 130, -90, "L", 130, -90
+                line: 130, -90, 130, -57
+                line: 130, 91, 130, 54
+                line: 130, 100, 0, 100
+                path: "M", 130, 100, "L", 130, 90, "L", 130, 90
+                pin: 18, "P2B", -300, -100, -200, -100
+                pin: 19, "P2W", -300, 0, -200, 0
+                pin: 20, "P2A", -300, 100, -200, 100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                rect: 109, -57, 40, 110
+                lineWidth: 10
+                rect: -200, -175, 400, 350
+                line: 68, 0, 0, 0
+                path: "M", 68, 20, "L", 68, -20, "L", 108, 0, "L", 68, 20, "L", 68, 20
+                line: 130, -100, 0, -100
+                path: "M", 130, -100, "L", 130, -90, "L", 130, -90
+                line: 130, -90, 130, -57
+                line: 130, 91, 130, 54
+                line: 130, 100, 0, 100
+                path: "M", 130, 100, "L", 130, 90, "L", 130, 90
+                pin: 1, "P3A", -300, 100, -200, 100
+                pin: 2, "P3W", -300, 0, -200, 0
+                pin: 3, "P3B", -300, -100, -200, -100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 7
+            display: create graphic (params):
+                rect: -400, -400, 800, 800
+                pin: 4, input, "HVC/A0", -500, 200, -400, 200
+                pin: 5, input, "SCL", -500, -100, -400, -100
+                pin: 6, io, "SDA", -500, 0, -400, 0
+                pin: 7, power, "VSS", 0, 500, 0, 400
+                pin: 15, input, "~{RESET}", -500, -300, -400, -300
+                pin: 16, input, "A1", -500, 300, -400, 300
+                pin: 17, power, "VDD", 0, -500, 0, -400
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+            description: "Quad 7 Bit Digital Potentiometer, I²C, Volatile Memory, TSSOP-20"
+            datasheet: "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
+            value: "MCP4431-xxxx-ST"
+            refdesPrefix: "U"
+
+# 7/8-bit single +36V (±18V) digital pot, I2C serial interface, volatile memory, QFN-20
+def MCP45HV51NegativeMQ():
+    return create component:
+        pins: 21
+        display: create graphic (params):
+            rect: 160, -100, 80, 200
+            path: "M", 200, -100, "L", 200, -200, "L", 370, -200
+            path: "M", 200, 100, "L", 200, 200, "L", 375, 200
+            path: "M", 245, 0, "L", 275, -15, "L", 275, 15, "L", 245, 0
+            line: 375, 0, 245, 0
+            lineWidth: 10
+            rect: -600, -500, 1200, 1000
+            pin: 1, power, "VL", -100, -600, -100, -500
+            pin: 2, input, "SCL", -700, -300, -600, -300
+            pin: 3, input, "A1", -700, 0, -600, 0
+            pin: 4, io, "SDA", -700, -200, -600, -200
+            pin: 5, input, "A0", -700, -100, -600, -100
+            pin: 6, input, "~{WLAT}", -700, 200, -600, 200
+            pin: 7, input, "~{SHDN}", -700, 300, -600, 300
+            pin: 8, "NC", -500, 600, -500, 500
+            pin: 9, "NC", -400, 600, -400, 500
+            pin: 10, "NC", -300, 600, -300, 500
+            pin: 11, power, "DGND", -100, 600, -100, 500
+            pin: 12, power, "V-", 100, 600, 100, 500
+            pin: 13, "P0B", 700, 200, 600, 200
+            pin: 14, "P0W", 700, 0, 600, 0
+            pin: 15, "P0A", 700, -200, 600, -200
+            pin: 16, power, "V+", 100, -600, 100, -500
+            pin: 17, "NC", 200, 600, 200, 500
+            pin: 18, "NC", 300, 600, 300, 500
+            pin: 19, "NC", 400, 600, 400, 500
+            pin: 20, "NC", 500, 600, 500, 500
+            pin: 21, power, "EP", 0, 600, 0, 500
+            label: params.refdes, -550, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
+            description: "7/8-bit single +36V (±18V) digital pot, I2C serial interface, volatile memory, QFN-20"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20005304A.pdf"
+            value: "MCP45HV51-MQ"
+            refdesPrefix: "U"
+
+# 7/8-bit single +36V (±18V) digital pot, I2C serial interface, volatile memory, TSSOP-14
+def MCP45HV51NegativeST():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            path: "M", 200, -100, "L", 200, -200, "L", 375, -200
+            path: "M", 200, 100, "L", 200, 200, "L", 375, 200
+            path: "M", 240, -100, "L", 160, -100, "L", 160, 100, "L", 240, 100, "L", 240, -100
+            path: "M", 245, 0, "L", 275, -15, "L", 275, 15, "L", 245, 0
+            line: 375, 0, 245, 0
+            lineWidth: 10
+            rect: -600, -500, 1200, 1000
+            pin: 1, power, "VL", -100, -600, -100, -500
+            pin: 2, input, "SCL", -700, -300, -600, -300
+            pin: 3, input, "A1", -700, 0, -600, 0
+            pin: 4, io, "SDA", -700, -200, -600, -200
+            pin: 5, input, "A0", -700, -100, -600, -100
+            pin: 6, input, "~{WLAT}", -700, 200, -600, 200
+            pin: 7, "NC", 0, 600, 0, 500
+            pin: 8, input, "~{SHDN}", -700, 300, -600, 300
+            pin: 9, power, "DGND", -100, 600, -100, 500
+            pin: 10, power, "V-", 100, 600, 100, 500
+            pin: 11, "P0B", 700, 200, 600, 200
+            pin: 12, "P0W", 700, 0, 600, 0
+            pin: 13, "P0A", 700, -200, 600, -200
+            pin: 14, power, "V+", 100, -600, 100, -500
+            label: params.refdes, -550, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+            description: "7/8-bit single +36V (±18V) digital pot, I2C serial interface, volatile memory, TSSOP-14"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20005304A.pdf"
+            value: "MCP45HV51-ST"
+            refdesPrefix: "U"
+
+# 128-TAPS Single-Channel Digital Potentiometer, I2C Interface, SC-70-6
+def TPL0401ANegative10NegativeQ1():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            path: "M", 200, 50, "L", 200, -50, "L", 150, 0, "L", 200, 50, "L", 200, 50
+            path: "M", 300, -300, "L", 150, -300, "L", 150, -200, "L", 100, -150, "L", 150, -100, "L", 100, -50, "L", 150, 0, "L", 100, 50, "L", 150, 100, "L", 100, 150, "L", 150, 200, "L", 150, 300, "L", 50, 300
+            line: 300, 0, 200, 0
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, power, "VDD", 0, -500, 0, -400
+            pin: 2, power, "GND", 0, 500, 0, 400
+            pin: 3, input, "SCL", -500, 100, -400, 100
+            pin: 4, io, "SDA", -500, -100, -400, -100
+            pin: 5, "W", 500, 0, 400, 0
+            pin: 6, "H", 500, -300, 400, -300
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:Texas_R-PDSO-G6"
+            description: "128-TAPS Single-Channel Digital Potentiometer, I2C Interface, SC-70-6"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tpl0401a-10-q1.pdf"
+            value: "TPL0401A-10-Q1"
+            refdesPrefix: "U"
+
+# 100k Digital Potentiometer, 1024 steps, TSSOP-14
+def X9118():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -450, 700, 900
+            pin: 1, "V+", 500, 200, 350, 200
+            pin: 3, input, "A0", -500, 0, -350, 0
+            pin: 4, input, "SCL", -500, -300, -350, -300
+            pin: 5, input, "~{WP}", -500, 300, -350, 300
+            pin: 6, io, "SDA", -500, -200, -350, -200
+            pin: 7, power, "VSS", 0, 600, 0, 450
+            pin: 8, "V-", 500, 300, 350, 300
+            pin: 9, input, "A1", -500, 100, -350, 100
+            pin: 11, "RW0", 500, -200, 350, -200
+            pin: 12, "RH0", 500, -300, 350, -300
+            pin: 13, "RL0", 500, -100, 350, -100
+            pin: 14, power, "VCC", 0, -600, 0, -450
+            label: params.refdes, -350, -500, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+            description: "100k Digital Potentiometer, 1024 steps, TSSOP-14"
+            datasheet: "http://www.intersil.com/content/dam/Intersil/documents/x911/x9118.pdf"
+            value: "X9118"
+            refdesPrefix: "U"
+
+# Quad 100k Digital Potentiometer, 256 steps, TSSOP-24/SOIC-24
+def X9250():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -850, 700, 1700
+            pin: 1, output, "SOUT", -500, -700, -350, -700
+            pin: 2, input, "A0", -500, -300, -350, -300
+            pin: 3, "RW3", 500, 600, 350, 600
+            pin: 4, "RH3", 500, 500, 350, 500
+            pin: 5, "RL3", 500, 700, 350, 700
+            pin: 6, "V+", -500, 500, -350, 500
+            pin: 7, power, "VCC", 0, -1000, 0, -850
+            pin: 8, "RL0", 500, -500, 350, -500
+            pin: 9, "RH0", 500, -700, 350, -700
+            pin: 10, "RW0", 500, -600, 350, -600
+            pin: 11, input, "~{CS}", -500, -100, -350, -100
+            pin: 12, input, "~{WP}", -500, 200, -350, 200
+            pin: 13, input, "SIN", -500, -500, -350, -500
+            pin: 14, input, "A1", -500, -200, -350, -200
+            pin: 15, "RL1", 500, -100, 350, -100
+            pin: 16, "RH1", 500, -300, 350, -300
+            pin: 17, "RW1", 500, -200, 350, -200
+            pin: 18, power, "VSS", 0, 1000, 0, 850
+            pin: 19, "V-", -500, 600, -350, 600
+            pin: 20, "RW2", 500, 200, 350, 200
+            pin: 21, "RH2", 500, 100, 350, 100
+            pin: 22, "RL2", 500, 300, 350, 300
+            pin: 23, input, "SCL", -500, -600, -350, -600
+            pin: 24, input, "~{HOLD}", -500, 0, -350, 0
+            label: params.refdes, -350, -900, anchor="middle", vanchor="middle"
+        params:
+            description: "Quad 100k Digital Potentiometer, 256 steps, TSSOP-24/SOIC-24"
+            datasheet: "https://www.intersil.com/content/dam/Intersil/documents/x925/x9250.pdf"
+            value: "X9250"
+            refdesPrefix: "U"
+
+# Quad 50k Digital Potentiometer, 256 steps, TSSOP-24/SOIC-24
+def X9258():
+    return create component:
+        pins: 23
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -850, 700, 1700
+            pin: 2, input, "A0", -500, -400, -350, -400
+            pin: 3, "RW3", 500, 600, 350, 600
+            pin: 4, "RH3", 500, 500, 350, 500
+            pin: 5, "RL3", 500, 700, 350, 700
+            pin: 6, "V+", -500, 500, -350, 500
+            pin: 7, power, "VCC", 0, -1000, 0, -850
+            pin: 8, "RL0", 500, -500, 350, -500
+            pin: 9, "RH0", 500, -700, 350, -700
+            pin: 10, "RW0", 500, -600, 350, -600
+            pin: 11, input, "A2", -500, -200, -350, -200
+            pin: 12, input, "~{WP}", -500, 100, -350, 100
+            pin: 13, io, "SDA", -500, -600, -350, -600
+            pin: 14, input, "A1", -500, -300, -350, -300
+            pin: 15, "RL1", 500, -100, 350, -100
+            pin: 16, "RH1", 500, -300, 350, -300
+            pin: 17, "RW1", 500, -200, 350, -200
+            pin: 18, power, "VSS", 0, 1000, 0, 850
+            pin: 19, "V-", -500, 600, -350, 600
+            pin: 20, "RW2", 500, 200, 350, 200
+            pin: 21, "RH2", 500, 100, 350, 100
+            pin: 22, "RL2", 500, 300, 350, 300
+            pin: 23, input, "SCL", -500, -700, -350, -700
+            pin: 24, input, "A3", -500, -100, -350, -100
+            label: params.refdes, -350, -900, anchor="middle", vanchor="middle"
+        params:
+            description: "Quad 50k Digital Potentiometer, 256 steps, TSSOP-24/SOIC-24"
+            datasheet: "http://www.intersil.com/content/dam/intersil/documents/x925/x9258.pdf"
+            value: "X9258"
+            refdesPrefix: "U"
+
+# Digital potentiometer, 64 position, 4 output, I2C interface, TSSOP-20
+def AD5253():
+    comp = AD5254()
+    comp.footprint = "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5253_5254.pdf"
+    return comp
+
+# Digital potentiometer, 256 position, 1% Resistor Tolerance, I2C interface, LFCSP-10
+def AD5274BCP():
+    comp = AD5272BCP()
+    comp.footprint = "Package_CSP:LFCSP-WD-10-1EP_3x3mm_P0.5mm_EP1.64x2.38mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5272_5274.pdf"
+    return comp
+
+# Digital potentiometer, 256 position, 1% Resistor Tolerance, I2C interface, MSOP-10
+def AD5274BRM():
+    comp = AD5272BRM()
+    comp.footprint = "Package_SO:MSOP-10_3x3mm_P0.5mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5272_5274.pdf"
+    return comp
+
+# Low-Drift Digital Potentiometer
+def MAX5438():
+    comp = MAX5436()
+    comp.datasheet = "https://datasheets.maximintegrated.com/en/ds/MAX5436-MAX5439.pdf"
+    return comp
+
+# Low-Cost 64-Step Digital Potentiometer with WiperLock™ Technology, MSOP-8
+def MCP4021NegativexxxxMS():
+    comp = MCP4011NegativexxxxMS()
+    comp.footprint = "Package_SO:MSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/21945e.pdf"
+    return comp
+
+# Low-Cost 64-Step Digital Potentiometer with WiperLock™ Technology, SOIC-8
+def MCP4021NegativexxxxSN():
+    comp = MCP4011NegativexxxxSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/21945e.pdf"
+    return comp
+
+# Low-Cost 64-Step Digital Potentiometer with WiperLock™ Technology, SOT-23-6
+def MCP4022NegativexxxxCH():
+    comp = MCP4012NegativexxxxCH()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/21945e.pdf"
+    return comp
+
+# Low-Cost 64-Step Digital Potentiometer with WiperLock™ Technology, SOT-23-6
+def MCP4023NegativexxxxCH():
+    comp = MCP4013NegativexxxxCH()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-6"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/21945e.pdf"
+    return comp
+
+# Low-Cost 64-Step Digital Potentiometer with WiperLock™ Technology, SOT-23-5
+def MCP4024NegativexxxxOT():
+    comp = MCP4014NegativexxxxOT()
+    comp.footprint = "Package_TO_SOT_SMD:SOT-23-5"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/21945e.pdf"
+    return comp
+
+# Single Digital Potentiometer, SPI interface, 256 taps, 50 kohm
+def MCP41050():
+    comp = MCP41010()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11195c.pdf"
+    return comp
+
+# Single Digital Potentiometer, SPI interface, 256 taps, 100 kohm
+def MCP41100():
+    comp = MCP41010()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11195c.pdf"
+    return comp
+
+# Single Digital Potentiometer, SPI interface, 129 taps, 5/10/50/100 kohm, non-volatile memory
+def MCP4141NegativexxxxNegativeP():
+    comp = MCP4131NegativexxxxNegativeP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/22059b.pdf"
+    return comp
+
+# Single Digital Rheostat, SPI interface, 129 taps, 5/10/50/100 kohm, non-volatile memory
+def MCP4142NegativexxxxNegativeP():
+    comp = MCP4132NegativexxxxNegativeP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/22059b.pdf"
+    return comp
+
+# Single Digital Potentiometer, SPI interface, 257 taps, 5/10/50/100 kohm, volatile memory
+def MCP4151NegativexxxxNegativeP():
+    comp = MCP4131NegativexxxxNegativeP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/22060b.pdf"
+    return comp
+
+# Single Digital Rheostat, SPI interface, 257 taps, 5/10/50/100 kohm, volatile memory
+def MCP4152NegativexxxxNegativeP():
+    comp = MCP4132NegativexxxxNegativeP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/22060b.pdf"
+    return comp
+
+# Single Digital Potentiometer, SPI interface, 257 taps, 5/10/50/100 kohm, non-volatile memory
+def MCP4161NegativexxxxNegativeP():
+    comp = MCP4131NegativexxxxNegativeP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/22059b.pdf"
+    return comp
+
+# Single Digital Rheostat, SPI interface, 257 taps, 5/10/50/100 kohm, non-volatile memory
+def MCP4162NegativexxxxNegativeP():
+    comp = MCP4132NegativexxxxNegativeP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/22059b.pdf"
+    return comp
+
+# Dual Digital Potentiometer, SPI interface, 256 taps, 50 kohm
+def MCP42050():
+    comp = MCP42010()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11195c.pdf"
+    return comp
+
+# Dual Digital Potentiometer, SPI interface, 256 taps, 100 kohm
+def MCP42100():
+    comp = MCP42010()
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/11195c.pdf"
+    return comp
+
+# Quad 7 Bit Digital Potentiometer, I²C, Nonvolatile Memory, TSSOP-20
+def MCP4441NegativexxxxNegativeST():
+    comp = MCP4431NegativexxxxNegativeST()
+    comp.footprint = "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
+    return comp
+
+# Quad 8 Bit Digital Potentiometer, I²C, Volatile Memory, TSSOP-20
+def MCP4451NegativexxxxNegativeST():
+    comp = MCP4431NegativexxxxNegativeST()
+    comp.footprint = "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
+    return comp
+
+# Quad 8 Bit Digital Potentiometer, I²C, Nonvolatile Memory, TSSOP-20
+def MCP4461NegativexxxxNegativeST():
+    comp = MCP4431NegativexxxxNegativeST()
+    comp.footprint = "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
+    return comp
+
+# 7/8-bit single +36V (±18V) digital pot, I2C serial interface, volatile memory, QFN-20
+def MCP45HV31NegativeMQ():
+    comp = MCP45HV51NegativeMQ()
+    comp.footprint = "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005304A.pdf"
+    return comp
+
+# 7/8-bit single +36V (±18V) digital pot, I2C serial interface, volatile memory, TSSOP-14
+def MCP45HV31NegativeST():
+    comp = MCP45HV51NegativeST()
+    comp.footprint = "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/20005304A.pdf"
+    return comp
+
+# 128-TAPS Single-Channel Digital Potentiometer, I2C Interface, SC-70-6
+def TPL0401BNegative10NegativeQ1():
+    comp = TPL0401ANegative10NegativeQ1()
+    comp.footprint = "Package_TO_SOT_SMD:Texas_R-PDSO-G6"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tpl0401a-10-q1.pdf"
+    return comp

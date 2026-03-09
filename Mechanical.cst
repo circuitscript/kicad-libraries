@@ -1,0 +1,239 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# DIN Rail adapter universal, mounting holes without connection
+def DIN_Rail_Adapter():
+    return create component:
+        pins: 2  # Default 2 pins
+        display: create graphic (params):
+            path: "M", 400, -100, "L", -400, -100, "L", -400, 150, "L", -300, 150, "L", -300, 100, "L", -350, 100, "L", -350, 50, "L", 350, 50, "L", 350, 100, "L", 300, 100, "L", 300, 150, "L", 400, 150, "L", 400, -100, "L", -400, -100
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "DIN Rail adapter universal, mounting holes without connection"
+            value: "DIN_Rail_Adapter"
+            refdesPrefix: "DRA"
+
+# Fiducial Marker
+def Fiducial():
+    return create component:
+        pins: 2  # Default 2 pins
+        display: create graphic (params):
+            lineWidth: 20
+            circle: 0, 0, 50
+            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
+        params:
+            description: "Fiducial Marker"
+            value: "Fiducial"
+            refdesPrefix: "FID"
+
+# Heatsink
+def Heatsink():
+    return create component:
+        pins: 2  # Default 2 pins
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -13, -50, "L", -38, -50, "L", -38, -150, "L", -63, -150, "L", -63, -50, "L", -88, -50, "L", -88, -150, "L", -113, -150, "L", -113, 0, "L", -38, 0
+            path: "M", -13, -50, "L", -13, -150, "L", 12, -150, "L", 12, -50, "L", 37, -50, "L", 37, -150, "L", 62, -150, "L", 62, -50, "L", 87, -50, "L", 87, -150, "L", 112, -150, "L", 112, 0, "L", -38, 0
+            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
+        params:
+            description: "Heatsink"
+            value: "Heatsink"
+            refdesPrefix: "HS"
+
+# Heatsink with electrical connection, 1 pin
+def Heatsink_Pad():
+    return create component:
+        pins: 1
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -13, 0, "L", -38, 0, "L", -38, -100, "L", -63, -100, "L", -63, 0, "L", -88, 0, "L", -88, -100, "L", -113, -100, "L", -113, 50, "L", -38, 50
+            path: "M", -13, 0, "L", -13, -100, "L", 12, -100, "L", 12, 0, "L", 37, 0, "L", 37, -100, "L", 62, -100, "L", 62, 0, "L", 87, 0, "L", 87, -100, "L", 112, -100, "L", 112, 50, "L", -38, 50
+            pin: 1, 0, 100, 0, 50
+            label: params.refdes, 0, -225, anchor="middle", vanchor="middle"
+        params:
+            description: "Heatsink with electrical connection, 1 pin"
+            value: "Heatsink_Pad"
+            refdesPrefix: "HS"
+
+# Heatsink with electrical connection, 2 pin
+def Heatsink_Pad_2Pin():
+    return create component:
+        pins: 2
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -13, 0, "L", -38, 0, "L", -38, -100, "L", -63, -100, "L", -63, 0, "L", -88, 0, "L", -88, -100, "L", -113, -100, "L", -113, 50, "L", -38, 50
+            path: "M", -13, 0, "L", -13, -100, "L", 12, -100, "L", 12, 0, "L", 37, 0, "L", 37, -100, "L", 62, -100, "L", 62, 0, "L", 87, 0, "L", 87, -100, "L", 112, -100, "L", 112, 50, "L", -38, 50
+            pin: 1, -100, 100, -100, 50
+            pin: 2, 100, 100, 100, 50
+            label: params.refdes, 0, -225, anchor="middle", vanchor="middle"
+        params:
+            description: "Heatsink with electrical connection, 2 pin"
+            value: "Heatsink_Pad_2Pin"
+            refdesPrefix: "HS"
+
+# Heatsink with electrical connection, 3 pin
+def Heatsink_Pad_3Pin():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            path: "M", -13, 0, "L", -38, 0, "L", -38, -100, "L", -63, -100, "L", -63, 0, "L", -88, 0, "L", -88, -100, "L", -113, -100, "L", -113, 50, "L", -38, 50
+            path: "M", -13, 0, "L", -13, -100, "L", 12, -100, "L", 12, 0, "L", 37, 0, "L", 37, -100, "L", 62, -100, "L", 62, 0, "L", 87, 0, "L", 87, -100, "L", 112, -100, "L", 112, 50, "L", -38, 50
+            pin: 1, -100, 100, -100, 50
+            pin: 2, 0, 100, 0, 50
+            pin: 3, 100, 100, 100, 50
+            label: params.refdes, 0, -225, anchor="middle", vanchor="middle"
+        params:
+            description: "Heatsink with electrical connection, 3 pin"
+            value: "Heatsink_Pad_3Pin"
+            refdesPrefix: "HS"
+
+# Housing
+def Housing():
+    return create component:
+        pins: 2  # Default 2 pins
+        display: create graphic (params):
+            rect: -200, 25, 150, 50
+            path: "M", -225, 0, "L", -25, 0, "L", 125, -150
+            path: "M", -225, 0, "L", -225, 175, "L", -25, 175, "L", 125, 25, "L", 125, -150, "L", -75, -150, "L", -225, 0
+            line: -178, 62, -176, 54
+            line: -174, 48, -172, 38
+            line: -174, 66, -160, 66
+            line: -170, 52, -158, 52
+            line: -166, 36, -154, 36
+            line: -154, 64, -152, 54
+            line: -150, 48, -148, 38
+            line: -142, 62, -140, 54
+            line: -138, 48, -136, 38
+            line: -138, 66, -124, 66
+            line: -134, 52, -122, 52
+            line: -130, 36, -118, 36
+            line: -118, 64, -116, 54
+            line: -114, 48, -112, 38
+            line: -106, 62, -104, 54
+            line: -102, 48, -100, 38
+            line: -102, 66, -88, 66
+            line: -98, 52, -86, 52
+            line: -94, 36, -82, 36
+            line: -82, 64, -80, 54
+            line: -78, 48, -76, 38
+            line: -25, 0, -25, 175
+            circle: -175, 125, 25
+            circle: -75, 125, 25
+            label: params.refdes, 150, 0, anchor="middle", vanchor="middle"
+        params:
+            description: "Housing"
+            value: "Housing"
+            refdesPrefix: "N"
+
+# Housing with connection pin
+def Housing_Pad():
+    return create component:
+        pins: 1
+        display: create graphic (params):
+            rect: -175, 25, 150, 50
+            path: "M", -200, 0, "L", 0, 0, "L", 150, -150
+            path: "M", -200, 0, "L", -200, 175, "L", 0, 175, "L", 150, 25, "L", 150, -150, "L", -50, -150, "L", -200, 0
+            line: -153, 62, -151, 54
+            line: -149, 48, -147, 38
+            line: -149, 66, -135, 66
+            line: -145, 52, -133, 52
+            line: -141, 36, -129, 36
+            line: -129, 64, -127, 54
+            line: -125, 48, -123, 38
+            line: -117, 62, -115, 54
+            line: -113, 48, -111, 38
+            line: -113, 66, -99, 66
+            line: -109, 52, -97, 52
+            line: -105, 36, -93, 36
+            line: -93, 64, -91, 54
+            line: -89, 48, -87, 38
+            line: -81, 62, -79, 54
+            line: -77, 48, -75, 38
+            line: -77, 66, -63, 66
+            line: -73, 52, -61, 52
+            line: -69, 36, -57, 36
+            line: -57, 64, -55, 54
+            line: -53, 48, -51, 38
+            line: 0, 0, 0, 175
+            circle: -150, 125, 25
+            circle: -50, 125, 25
+            pin: 1, input, "PAD", -200, 200, -200, 100
+            label: params.refdes, 175, 0, anchor="middle", vanchor="middle"
+        params:
+            description: "Housing with connection pin"
+            value: "Housing_Pad"
+            refdesPrefix: "N"
+
+# Mechanical shape, non-electric, board outlines
+def Mechanical_Shape():
+    return create component:
+        pins: 2  # Default 2 pins
+        display: create graphic (params):
+            path: "M", 50, -100, "L", -50, -100, "L", -100, -50, "L", -100, 50, "L", -50, 100, "L", 50, 100, "L", 100, 50, "L", 100, -50, "L", 50, -100
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "Mechanical shape, non-electric, board outlines"
+            value: "Mechanical_Shape"
+            refdesPrefix: "S"
+
+# Mounting Hole without connection
+def MountingHole():
+    return create component:
+        pins: 2  # Default 2 pins
+        display: create graphic (params):
+            lineWidth: 50
+            circle: 0, 0, 50
+            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
+        params:
+            description: "Mounting Hole without connection"
+            value: "MountingHole"
+            refdesPrefix: "H"
+
+# Mounting Hole with connection
+def MountingHole_Pad():
+    return create component:
+        pins: 1
+        display: create graphic (params):
+            lineWidth: 50
+            circle: 0, -50, 50
+            pin: 1, input, "1", 0, 100, 0, 0
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "Mounting Hole with connection"
+            value: "MountingHole_Pad"
+            refdesPrefix: "H"
+
+# Mounting Hole with connection as pad named MP
+def MountingHole_Pad_MP():
+    return create component:
+        pins: 1
+        display: create graphic (params):
+            lineWidth: 50
+            circle: 0, -50, 50
+            pin: 1, input, "MP", 0, 100, 0, 0
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "Mounting Hole with connection as pad named MP"
+            value: "MountingHole_Pad_MP"
+            refdesPrefix: "H"
+
+# Mouse bites, break lines
+def MouseBite():
+    return create component:
+        pins: 2  # Default 2 pins
+        display: create graphic (params):
+            line: 0, -170.079, 50, -170.079
+            line: 0, 170.079, 0, -170.079
+            line: 0, 170.079, 50, 170.079
+            line: 50, -170.079, 50, -125
+            line: 50, -25, 50, -75
+            line: 50, 75, 50, 25
+            line: 50, 125, 50, 175
+            arc: 74.486, -100, 34.994, 134.405, 225.595
+            arc: 74.486, 0, 34.994, 134.405, 225.595
+            arc: 75.003, 100, 35.358, 135.004, 224.996
+            label: params.refdes, 25, -225, anchor="middle", vanchor="middle"
+        params:
+            description: "Mouse bites, break lines"
+            value: "MouseBite"
+            refdesPrefix: "B"

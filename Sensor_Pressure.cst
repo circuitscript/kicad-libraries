@@ -1,0 +1,387 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Gauge pressure sensor, 0 to 15PSI, 5V supply, 0.2% accuracy, integrated signal conditioning, excellent media compatibility
+def _40PC015G():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 700, 400
+            line: -280, -10, -180, -110
+            lineWidth: 20
+            line: -230, 50, -230, 150
+            lineWidth: 10
+            path: "M", -180, -110, "L", -190, -70, "L", -220, -100, "L", -180, -110
+            lineWidth: 20
+            circle: -230, -60, 103
+            pin: 1, power, "Vcc", 0, -300, 0, -200
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, output, "Vout", 400, 0, 300, 0
+            label: params.refdes, -400, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "Gauge pressure sensor, 0 to 15PSI, 5V supply, 0.2% accuracy, integrated signal conditioning, excellent media compatibility"
+            datasheet: "http://www.honeywellscportal.com//index.php?ci_id=138832"
+            value: "40PC015G"
+            refdesPrefix: "U"
+
+# Absolute Barometric Pressure Sensor, LGA-8
+def BMP280():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 500, 500
+            pin: 1, power, "GND", 0, 300, 0, 200
+            pin: 2, input, "CSB", -400, 100, -300, 100
+            pin: 3, io, "SDI", -400, -100, -300, -100
+            pin: 4, input, "SCK", -400, -200, -300, -200
+            pin: 5, io, "SDO", -400, 0, -300, 0
+            pin: 6, power, "VDDIO", 0, -400, 0, -300
+            pin: 7, power, "GND", 100, 300, 100, 200
+            pin: 8, power, "VDD", 100, -400, 100, -300
+            label: params.refdes, -300, -400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:Bosch_LGA-8_2x2.5mm_P0.65mm_ClockwisePinNumbering"
+            description: "Absolute Barometric Pressure Sensor, LGA-8"
+            datasheet: "https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMP280-DS001.pdf"
+            value: "BMP280"
+            refdesPrefix: "U"
+
+# Dual full-scale (mode 1: 260..1260 hPa; mode 2: 260..4060 hPa), absolute digital output barometer with Qvar detection in a water-resistant package, 1.7..3.6V supply voltage, LGA-7
+def ILPS28QSW():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, io, "SDA", -500, -100, -400, -100
+            pin: 2, input, "AH1/QVAR1", 500, -100, 400, -100
+            pin: 3, input, "SCL", -500, 0, -400, 0
+            pin: 4, input, "AH2/QVAR2", 500, 100, 400, 100
+            pin: 5, power, "GND", 0, 500, 0, 400
+            pin: 6, power, "VDD", 0, -500, 0, -400
+            pin: 7, "PAD2LID", -200, 500, -200, 400
+            label: params.refdes, 300, 450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:ST_CCLGA-7L_2.8x2.8mm_P1.15mm_H1.95mm"
+            description: "Dual full-scale (mode 1: 260..1260 hPa; mode 2: 260..4060 hPa), absolute digital output barometer with Qvar detection in a water-resistant package, 1.7..3.6V supply voltage, LGA-7"
+            datasheet: "https://www.st.com/resource/en/datasheet/ilps28qsw.pdf"
+            value: "ILPS28QSW"
+            refdesPrefix: "U"
+
+# MEMS absolute pressure sensor, 260-1260 hPa, 1-200Hz ODR, 24bit, I2C/I3C/SPI interface, 2x2mm ST_HLGA-10L
+def LPS22DF():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 700
+            line: -300, 0, -200, -100
+            lineWidth: 20
+            line: -250, 60, -250, 160
+            lineWidth: 10
+            path: "M", -200, -100, "L", -210, -60, "L", -240, -90, "L", -200, -100
+            lineWidth: 20
+            circle: -250, -50, 103
+            pin: 1, power, "Vdd_IO", -100, -500, -100, -400
+            pin: 2, input, "SCL", 500, -100, 400, -100
+            pin: 4, io, "SDA", 500, -300, 400, -300
+            pin: 5, input, "SA0", 500, -200, 400, -200
+            pin: 6, input, "~{CS}", 500, 0, 400, 0
+            pin: 7, output, "INT_DRDY", 500, 200, 400, 200
+            pin: 8, power, "GND_IO", -100, 400, -100, 300
+            pin: 9, power, "GND", -200, 400, -200, 300
+            pin: 10, power, "VDD", -200, -500, -200, -400
+            label: params.refdes, -450, -50, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:ST_HLGA-10_2x2mm_P0.5mm_LayoutBorder3x2y"
+            description: "MEMS absolute pressure sensor, 260-1260 hPa, 1-200Hz ODR, 24bit, I2C/I3C/SPI interface, 2x2mm ST_HLGA-10L"
+            datasheet: "https://www.st.com/resource/en/datasheet/lps22df.pdf"
+            value: "LPS22DF"
+            refdesPrefix: "U"
+
+# MEMS nano pressure sensor, 260-1260 hPa, absolute digital output baromeeter, 24 bit, SPI, I2C, 0.01 hPa noise rms, ST_HLGA-10L
+def LPS25HB():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 700
+            line: -300, 0, -200, -100
+            lineWidth: 20
+            line: -250, 60, -250, 160
+            lineWidth: 10
+            path: "M", -200, -100, "L", -210, -60, "L", -240, -90, "L", -200, -100
+            lineWidth: 20
+            circle: -250, -50, 103
+            pin: 1, power, "Vdd_IO", -100, -500, -100, -400
+            pin: 2, input, "SCL", 500, -100, 400, -100
+            pin: 4, io, "SDA", 500, -300, 400, -300
+            pin: 5, input, "SA0", 500, -200, 400, -200
+            pin: 6, input, "~{CS}", 500, 0, 400, 0
+            pin: 7, output, "INT_DRDY", 500, 200, 400, 200
+            pin: 8, power, "GND", -100, 400, -100, 300
+            pin: 10, power, "VDD", -200, -500, -200, -400
+            label: params.refdes, -450, -50, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:ST_HLGA-10_2.5x2.5mm_P0.6mm_LayoutBorder3x2y"
+            description: "MEMS nano pressure sensor, 260-1260 hPa, absolute digital output baromeeter, 24 bit, SPI, I2C, 0.01 hPa noise rms, ST_HLGA-10L"
+            datasheet: "https://www.st.com/resource/en/datasheet/lps25hb.pdf"
+            value: "LPS25HB"
+            refdesPrefix: "U"
+
+# SPI Digital Barometer
+def MPL115A1():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, power, "VDD", 0, -600, 0, -400
+            pin: 2, "CAP", 500, 0, 300, 0
+            pin: 3, power, "GND", 0, 600, 0, 400
+            pin: 4, input, "~{SHDN}", -500, 200, -300, 200
+            pin: 5, input, "~{CS}", -500, 100, -300, 100
+            pin: 6, output, "DOUT", -500, 0, -300, 0
+            pin: 7, input, "DIN", -500, -100, -300, -100
+            pin: 8, input, "SCLK", -500, -200, -300, -200
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:NXP_LGA-8_3x5mm_P1.25mm_H1.2mm"
+            description: "SPI Digital Barometer"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/MPL115A1.pdf"
+            value: "MPL115A1"
+            refdesPrefix: "U"
+
+# I2C precision pressure sensor with altimetry, LGA-8
+def MPL3115A2():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, power, "VDD", -100, -500, -100, -400
+            pin: 2, "CAP", 400, 200, 300, 200
+            pin: 3, power, "GND", 0, 500, 0, 400
+            pin: 4, power, "VDDIO", 0, -500, 0, -400
+            pin: 5, output, "INT2", 400, 0, 300, 0
+            pin: 6, output, "INT1", 400, -100, 300, -100
+            pin: 7, io, "SDL", -400, -100, -300, -100
+            pin: 8, input, "SCL", -400, 0, -300, 0
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:NXP_LGA-8_3x5mm_P1.25mm_H1.1mm"
+            description: "I2C precision pressure sensor with altimetry, LGA-8"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/MPL3115A2.pdf"
+            value: "MPL3115A2"
+            refdesPrefix: "U"
+
+# Absolute pressure sensor, 15 to 115kPa, analog output, integrated signal conditioning, temperature compensated, SO package
+def MPXA6115A():
+    return create component:
+        pins: 3
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -200, 700, 400
+            line: -280, -10, -180, -110
+            lineWidth: 20
+            line: -230, 50, -230, 150
+            lineWidth: 10
+            path: "M", -180, -110, "L", -190, -70, "L", -220, -100, "L", -180, -110
+            lineWidth: 20
+            circle: -230, -60, 103
+            pin: 2, power, "Vcc", 0, -300, 0, -200
+            pin: 3, power, "GND", 0, 300, 0, 200
+            pin: 4, output, "Vout", 400, 0, 300, 0
+            label: params.refdes, -400, -250, anchor="middle", vanchor="middle"
+        params:
+            description: "Absolute pressure sensor, 15 to 115kPa, analog output, integrated signal conditioning, temperature compensated, SO package"
+            datasheet: "https://www.nxp.com/docs/en/data-sheet/MPXA6115A.pdf"
+            value: "MPXA6115A"
+            refdesPrefix: "U"
+
+# Integrated Digital Pressure Sensor
+def MS5525DSO():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -400, 1000, 800
+            pin: 3, "SIN-", 600, 200, 500, 200
+            pin: 4, "SOUT-", 600, 0, 500, 0
+            pin: 5, output, "SDO", -600, -100, -500, -100
+            pin: 6, input, "SDI/SDA", -600, 0, -500, 0
+            pin: 7, input, "SCLK/SCL", -600, 100, -500, 100
+            pin: 8, input, "CSB", -600, 200, -500, 200
+            pin: 9, power, "SUPPLY-", 0, 500, 0, 400
+            pin: 10, input, "PS", -600, -200, -500, -200
+            pin: 13, power, "SUPPLY+", 0, -500, 0, -400
+            pin: 14, "SOUT+", 600, -200, 500, -200
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+        params:
+            description: "Integrated Digital Pressure Sensor"
+            datasheet: "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5525DSO&DocType=DS&DocLang=English"
+            value: "MS5525DSO"
+            refdesPrefix: "U"
+
+# Barometric pressure sensor, 20cm resolution, 10 to 1200 mbar, I2C and SPI interface up to 20MHz, LGA-8
+def MS5607Negative02BA():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "VDD", 0, -400, 0, -300
+            pin: 2, input, "PS", -400, -200, -300, -200
+            pin: 3, power, "GND", 0, 400, 0, 300
+            pin: 4, input, "CSB", -400, 200, -300, 200
+            pin: 6, output, "SDO", -400, -100, -300, -100
+            pin: 7, io, "SDI/SDA", -400, 0, -300, 0
+            pin: 8, input, "SCLK", -400, 100, -300, 100
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-8_3x5mm_P1.25mm"
+            description: "Barometric pressure sensor, 20cm resolution, 10 to 1200 mbar, I2C and SPI interface up to 20MHz, LGA-8"
+            datasheet: "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FMS5607-02BA03%7FB2%7Fpdf%7FEnglish%7FENG_DS_MS5607-02BA03_B2.pdf%7FCAT-BLPS0035"
+            value: "MS5607-02BA"
+            refdesPrefix: "U"
+
+# Ultra-small, gel-filled, pressure sensor with stainless steel cap
+def MS5837NegativexxBA():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, power, "VDD", 0, -400, 0, -300
+            pin: 3, "SCL", 300, -100, 200, -100
+            pin: 4, io, "SDA", 300, 0, 200, 0
+            label: params.refdes, 50, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Pressure:TE_MS5837-xxBA"
+            description: "Ultra-small, gel-filled, pressure sensor with stainless steel cap"
+            datasheet: "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FMS5837-30BA%7FB1%7Fpdf%7FEnglish%7FENG_DS_MS5837-30BA_B1.pdf%7FCAT-BLPS0017"
+            value: "MS5837-xxBA"
+            refdesPrefix: "U"
+
+# I2C pressure sensor, 24-bit, 2.5..5.5V supply
+def XGZP6859D():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 2, power, "VDD", 0, -400, 0, -300
+            pin: 4, io, "SDA", 300, 0, 200, 0
+            pin: 5, input, "SCL", 300, -100, 200, -100
+            pin: 6, power, "GND", 0, 400, 0, 300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Pressure:CFSensor_XGZP6859D_7x7mm"
+            description: "I2C pressure sensor, 24-bit, 2.5..5.5V supply"
+            datasheet: "https://cfsensor.com/wp-content/uploads/2025/02/XGZP6859D-Pressure-Sensor-V2.8.pdf"
+            value: "XGZP6859D"
+            refdesPrefix: "U"
+
+# i2c differential digital, 2.5Vdc-5.5Vdc
+def XGZP6897D():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 2, power, "VDD", 0, -400, 0, -300
+            pin: 6, io, "SDA", 300, 0, 200, 0
+            pin: 7, "SCL", 300, -100, 200, -100
+            pin: 8, power, "GND", 0, 400, 0, 300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Pressure:CFSensor_XGZP6897x"
+            description: "i2c differential digital, 2.5Vdc-5.5Vdc"
+            datasheet: "https://cfsensor.com/wp-content/uploads/2022/11/XGZP6897D-Pressure-Sensor-V2.7.pdf"
+            value: "XGZP6897D"
+            refdesPrefix: "U"
+
+# i2c differential digital, 2.5Vdc-5.5Vdc
+def XGZP6899D():
+    return create component:
+        pins: 4
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -200, -300, 400, 600
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, "SCL", 300, -100, 200, -100
+            pin: 4, io, "SDA", 300, 0, 200, 0
+            pin: 6, power, "VDD", 0, -400, 0, -300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Sensor_Pressure:CFSensor_XGZP6899x"
+            description: "i2c differential digital, 2.5Vdc-5.5Vdc"
+            datasheet: "https://cfsensor.com/wp-content/uploads/2022/11/XGZP6899D-Pressure-Sensor-V2.8.pdf"
+            value: "XGZP6899D"
+            refdesPrefix: "U"
+
+# Gauge pressure sensor, 0 to 100PSI, 5V supply, 0.2% accuracy, integrated signal conditioning, excellent media compatibility
+def _40PC100G():
+    comp = _40PC015G()
+    comp.datasheet = "http://www.honeywellscportal.com//index.php?ci_id=138832"
+    return comp
+
+# Gauge pressure sensor, 0 to 150PSI, 5V supply, 0.2% accuracy, integrated signal conditioning, excellent media compatibility
+def _40PC150G():
+    comp = _40PC015G()
+    comp.datasheet = "http://www.honeywellscportal.com//index.php?ci_id=138832"
+    return comp
+
+# Gauge pressure sensor, 0 to 250PSI, 5V supply, 0.2% accuracy, integrated signal conditioning, excellent media compatibility
+def _40PC250G():
+    comp = _40PC015G()
+    comp.datasheet = "http://www.honeywellscportal.com//index.php?ci_id=138832"
+    return comp
+
+# MEMS nano pressure sensor, 260-1260 hPa, absolute digital output baromeeter, 24 bit, SPI, I2C, 0.0075 hPa noise rms, ST_HLGA-10L
+def LPS22HB():
+    comp = LPS25HB()
+    comp.footprint = "Package_LGA:ST_HLGA-10_2x2mm_P0.5mm_LayoutBorder3x2y"
+    comp.datasheet = "https://www.st.com/resource/en/datasheet/lps22hb.pdf"
+    return comp
+
+# MEMS nano pressure sensor, 260-1260 hPa, absolute digital output baromeeter, 24 bit, SPI, I2C, I3C, 0.65 Pa noise rms, ST_HLGA-10L
+def LPS22HH():
+    comp = LPS25HB()
+    comp.footprint = "Package_LGA:ST_HLGA-10_2x2mm_P0.5mm_LayoutBorder3x2y"
+    comp.datasheet = "https://www.st.com/resource/en/datasheet/lps22hh.pdf"
+    return comp
+
+# Absolute pressure sensor, 15 to 115kPa, analog output, integrated signal conditioning, temperature compensated, media resistant gel, SO package
+def MPXAZ6115A():
+    comp = MPXA6115A()
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/MPXA6115A.pdf"
+    return comp
+
+# Absolute pressure sensor, 15 to 115kPa, analog output, integrated signal conditioning, temperature compensated, SSO package
+def MPXH6115A():
+    comp = MPXA6115A()
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/MPXA6115A.pdf"
+    return comp
+
+# Absolute pressure sensor, 15 to 115kPa, analog output, integrated signal conditioning, temperature compensated, media resistant gel, SSO package
+def MPXHZ6115A():
+    comp = MPXA6115A()
+    comp.datasheet = "https://www.nxp.com/docs/en/data-sheet/MPXA6115A.pdf"
+    return comp
+
+# Barometric pressure sensor, 10cm resolution, 10 to 1200 mbar, I2C and SPI interface up to 20MHz, LGA-8
+def MS5611Negative01BA():
+    comp = MS5607Negative02BA()
+    comp.footprint = "Package_LGA:LGA-8_3x5mm_P1.25mm"
+    comp.datasheet = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5611-01BA03&DocType=Data+Sheet&DocLang=English"
+    return comp
+
+# MEMS nano pressure sensor, 260-1260 hPa, absolute digital output baromeeter, 24 bit, SPI, I2C, 0.75 Pa noise rms, ST_HLGA-10L
+def WSENNegativePADS_2511020213301():
+    comp = LPS25HB()
+    comp.footprint = "Package_LGA:ST_HLGA-10_2x2mm_P0.5mm_LayoutBorder3x2y"
+    comp.datasheet = "https://www.we-online.com/components/products/manual/2511020213301_WSEN-PADS%202511020213301%20Manual_rev2.2.pdf"
+    return comp

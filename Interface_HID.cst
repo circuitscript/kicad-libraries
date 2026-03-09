@@ -1,0 +1,155 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# JoyWarrior 10bit, 3 axis, joystick controller, DIP-24/SOIC-24
+def JoyWarrior24A10L():
+    return create component:
+        pins: 23
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -1000, 1400, 1900
+            pin: 1, input, "X0/B0", 900, -800, 700, -800
+            pin: 2, input, "X1/B1", 900, -700, 700, -700
+            pin: 3, input, "X2/B2", 900, -600, 700, -600
+            pin: 4, input, "X3/B3", 900, -500, 700, -500
+            pin: 5, output, "~{CS}", 900, 100, 700, 100
+            pin: 6, input, "Din", 900, 300, 700, 300
+            pin: 7, output, "Aux0", 900, 500, 700, 500
+            pin: 8, output, "Aux2", 900, 700, 700, 700
+            pin: 9, power, "GND", -300, 1100, -300, 900
+            pin: 10, input, "PullToGnd", -100, 1100, -100, 900
+            pin: 11, power, "VREG", -900, 200, -700, 200
+            pin: 12, input, "Direct", -900, -700, -700, -700
+            pin: 14, power, "VCC", -300, -1200, -300, -1000
+            pin: 15, io, "D-", -900, 500, -700, 500
+            pin: 16, io, "D+", -900, 400, -700, 400
+            pin: 17, output, "Aux3", 900, 800, 700, 800
+            pin: 18, output, "Aux1", 900, 600, 700, 600
+            pin: 19, output, "Dout", 900, 400, 700, 400
+            pin: 20, output, "SCLK", 900, 200, 700, 200
+            pin: 21, input, "Y3/B7", 900, -100, 700, -100
+            pin: 22, input, "Y2/B6", 900, -200, 700, -200
+            pin: 23, input, "Y1/B5", 900, -300, 700, -300
+            pin: 24, input, "Y0/B4", 900, -400, 700, -400
+            label: params.refdes, 700, 950, anchor="middle", vanchor="middle"
+        params:
+            description: "JoyWarrior 10bit, 3 axis, joystick controller, DIP-24/SOIC-24"
+            datasheet: "http://codemercs.com/downloads/joywarrior/JW_Datasheet.pdf"
+            value: "JoyWarrior24A10L"
+            refdesPrefix: "U"
+
+# SpinWarrior, 3 16bit absolute position rotary encoders, 6 digital inputs, DIP-24/SOIC-24
+def SpinWarrior24A3():
+    return create component:
+        pins: 23
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1000, 1000, 1900
+            pin: 1, input, "A0", 700, -900, 500, -900
+            pin: 2, input, "B0", 700, -800, 500, -800
+            pin: 3, input, "A1", 700, -600, 500, -600
+            pin: 4, input, "B1", 700, -500, 500, -500
+            pin: 5, input, "In0", 700, 300, 500, 300
+            pin: 6, input, "In2", 700, 500, 500, 500
+            pin: 7, input, "In4", 700, 700, 500, 700
+            pin: 8, input, "N2", 700, -100, 500, -100
+            pin: 9, power, "GND", 100, 1100, 100, 900
+            pin: 10, input, "PullToGND", -100, 1100, -100, 900
+            pin: 11, power, "Vreg", -700, 200, -500, 200
+            pin: 12, input, "Power", -700, -600, -500, -600
+            pin: 14, power, "Vcc", -200, -1200, -200, -1000
+            pin: 15, io, "D-", -700, 700, -500, 700
+            pin: 16, io, "D+", -700, 600, -500, 600
+            pin: 17, output, "~{EN}", 700, 100, 500, 100
+            pin: 18, input, "In5", 700, 800, 500, 800
+            pin: 19, input, "In3", 700, 600, 500, 600
+            pin: 20, input, "In1", 700, 400, 500, 400
+            pin: 21, input, "N1", 700, -400, 500, -400
+            pin: 22, input, "N0", 700, -700, 500, -700
+            pin: 23, input, "B2", 700, -200, 500, -200
+            pin: 24, input, "A2", 700, -300, 500, -300
+            label: params.refdes, 500, 950, anchor="middle", vanchor="middle"
+        params:
+            description: "SpinWarrior, 3 16bit absolute position rotary encoders, 6 digital inputs, DIP-24/SOIC-24"
+            datasheet: "http://www.codemercs.com/downloads/spinwarrior/SW_Datasheet.pdf"
+            value: "SpinWarrior24A3"
+            refdesPrefix: "U"
+
+# SpinWarrior, 4 8bit relative position rotary encoders, 7 switches, DIP-24/SOIC-24
+def SpinWarrior24R4():
+    return create component:
+        pins: 23
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1000, 1000, 1900
+            pin: 1, input, "A0", 700, -900, 500, -900
+            pin: 2, input, "B0", 700, -800, 500, -800
+            pin: 3, input, "A1", 700, -700, 500, -700
+            pin: 4, input, "B1", 700, -600, 500, -600
+            pin: 5, input, "Sw0", 700, 200, 500, 200
+            pin: 6, input, "Sw2", 700, 400, 500, 400
+            pin: 7, input, "Sw4", 700, 600, 500, 600
+            pin: 8, input, "Sw6", 700, 800, 500, 800
+            pin: 9, power, "GND", 100, 1100, 100, 900
+            pin: 10, input, "PullToGND", -100, 1100, -100, 900
+            pin: 11, power, "Vreg", -700, 200, -500, 200
+            pin: 12, input, "Power", -700, -600, -500, -600
+            pin: 14, power, "Vcc", -200, -1200, -200, -1000
+            pin: 15, io, "D-", -700, 700, -500, 700
+            pin: 16, io, "D+", -700, 600, -500, 600
+            pin: 17, output, "~{EN}", 700, 0, 500, 0
+            pin: 18, input, "Sw5", 700, 700, 500, 700
+            pin: 19, input, "Sw3", 700, 500, 500, 500
+            pin: 20, input, "Sw1", 700, 300, 500, 300
+            pin: 21, input, "B3", 700, -200, 500, -200
+            pin: 22, input, "A3", 700, -300, 500, -300
+            pin: 23, input, "B2", 700, -400, 500, -400
+            pin: 24, input, "A2", 700, -500, 500, -500
+            label: params.refdes, 500, 950, anchor="middle", vanchor="middle"
+        params:
+            description: "SpinWarrior, 4 8bit relative position rotary encoders, 7 switches, DIP-24/SOIC-24"
+            datasheet: "http://www.codemercs.com/downloads/spinwarrior/SW_Datasheet.pdf"
+            value: "SpinWarrior24R4"
+            refdesPrefix: "U"
+
+# SpinWarrior, 6 8bit relative position rotary encoders, 3 switches, DIP-24/SOIC-24
+def SpinWarrior24R6():
+    return create component:
+        pins: 23
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1000, 1000, 1900
+            pin: 1, input, "A0", 700, -900, 500, -900
+            pin: 2, input, "B0", 700, -800, 500, -800
+            pin: 3, input, "A1", 700, -700, 500, -700
+            pin: 4, input, "B1", 700, -600, 500, -600
+            pin: 5, input, "Sw0", 700, 600, 500, 600
+            pin: 6, input, "Sw2", 700, 800, 500, 800
+            pin: 7, input, "B4", 700, 0, 500, 0
+            pin: 8, input, "B5", 700, 200, 500, 200
+            pin: 9, power, "GND", 100, 1100, 100, 900
+            pin: 10, input, "PullToGND", -100, 1100, -100, 900
+            pin: 11, power, "Vreg", -700, 200, -500, 200
+            pin: 12, input, "Power", -700, -600, -500, -600
+            pin: 14, power, "Vcc", -200, -1200, -200, -1000
+            pin: 15, io, "D-", -700, 700, -500, 700
+            pin: 16, io, "D+", -700, 600, -500, 600
+            pin: 17, output, "~{EN}", 700, 400, 500, 400
+            pin: 18, input, "A5", 700, 100, 500, 100
+            pin: 19, input, "A4", 700, -100, 500, -100
+            pin: 20, input, "Sw1", 700, 700, 500, 700
+            pin: 21, input, "B3", 700, -200, 500, -200
+            pin: 22, input, "A3", 700, -300, 500, -300
+            pin: 23, input, "B2", 700, -400, 500, -400
+            pin: 24, input, "A2", 700, -500, 500, -500
+            label: params.refdes, 500, 950, anchor="middle", vanchor="middle"
+        params:
+            description: "SpinWarrior, 6 8bit relative position rotary encoders, 3 switches, DIP-24/SOIC-24"
+            datasheet: "http://www.codemercs.com/downloads/spinwarrior/SW_Datasheet.pdf"
+            value: "SpinWarrior24R6"
+            refdesPrefix: "U"
+
+# JoyWarrior 8bit, 4 axis, joystick controller, DIP-24/SOIC-24
+def JoyWarrior24A8L():
+    comp = JoyWarrior24A10L()
+    comp.datasheet = "http://codemercs.com/downloads/joywarrior/JW_Datasheet.pdf"
+    return comp

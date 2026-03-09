@@ -1,0 +1,392 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Dual line receiver, VDD +5V, DIP-14
+def DS7820():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -700, -300, 1400, 700
+            pin: 1, input, "INPUT", -800, -200, -700, -200
+            pin: 2, input, "TERMINATION", -800, -100, -700, -100
+            pin: 3, input, "INPUT", -800, 0, -700, 0
+            pin: 4, input, "STROBE", -800, 100, -700, 100
+            pin: 5, input, "RESPONSE_TIME", -800, 200, -700, 200
+            pin: 6, input, "OUTPUT", -800, 300, -700, 300
+            pin: 7, power, "GND", 0, 500, 0, 400
+            pin: 8, output, "OUTPUT", 800, 300, 700, 300
+            pin: 9, input, "RESPONSE_TIME", 800, 200, 700, 200
+            pin: 10, input, "STROBE", 800, 100, 700, 100
+            pin: 11, input, "INPUT", 800, 0, 700, 0
+            pin: 12, input, "TERMINATION", 800, -100, 700, -100
+            pin: 13, input, "INPUT", 800, -200, 700, -200
+            pin: 14, power, "VCC", 0, -400, 0, -300
+            label: params.refdes, -650, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-14_W7.62mm"
+            description: "Dual line receiver, VDD +5V, DIP-14"
+            datasheet: "http://pdf1.alldatasheet.com/datasheet-pdf/view/942427/NSC/DS7820.html"
+            value: "DS7820"
+            refdesPrefix: "U"
+
+# Dual differential line driver and dual four-input NAND or dual four-input AND function, VDD +5V, DIP-14
+def DS7830():
+    return create component:
+        pins: 14
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -800, -300, 1600, 700
+            pin: 1, input, "A_1", -900, -200, -800, -200
+            pin: 2, input, "A_2", -900, -100, -800, -100
+            pin: 3, input, "A_3", -900, 0, -800, 0
+            pin: 4, input, "A_4", -900, 100, -800, 100
+            pin: 5, input, "A_AND_OUTPUT", -900, 200, -800, 200
+            pin: 6, input, "A_NAND_OUTPUT", -900, 300, -800, 300
+            pin: 7, power, "GND", 0, 500, 0, 400
+            pin: 8, input, "B_NAND_OUTPUT", 900, 300, 800, 300
+            pin: 9, input, "B_AND_OUTPUT", 900, 200, 800, 200
+            pin: 10, input, "B_4", 900, 100, 800, 100
+            pin: 11, input, "B_3", 900, 0, 800, 0
+            pin: 12, input, "B_2", 900, -100, 800, -100
+            pin: 13, input, "B_1", 900, -200, 800, -200
+            pin: 14, power, "VCC", 0, -400, 0, -300
+            label: params.refdes, -730, -370, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-14_W7.62mm"
+            description: "Dual differential line driver and dual four-input NAND or dual four-input AND function, VDD +5V, DIP-14"
+            datasheet: "http://pdf1.alldatasheet.com/datasheet-pdf/view/8473/NSC/DS7830J.html"
+            value: "DS7830"
+            refdesPrefix: "U"
+
+# Differential CMOS Line Driver and Receiver Pair, SOIC-8
+def DS89C21():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            label: "D", -50, 200, anchor="middle", vanchor="middle"
+            label: "R", 50, -200, anchor="middle", vanchor="middle"
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            line: -200, 200, -100, 200
+            line: -100, -200, -150, -200
+            path: "M", -100, 100, "L", -100, 300, "L", 100, 200, "L", -100, 100
+            path: "M", 100, -300, "L", 100, -100, "L", -100, -200, "L", 100, -300
+            path: "M", 100, -250, "L", 150, -250, "L", 150, -300, "L", 200, -300
+            path: "M", 100, -150, "L", 150, -150, "L", 150, -100, "L", 200, -100
+            path: "M", 150, 100, "L", 0, 100, "L", 0, 150
+            path: "M", 150, 300, "L", 0, 300, "L", 0, 250
+            pin: 1, power, "VCC", 0, -600, 0, -500
+            pin: 2, output, "RO", -400, -200, -300, -200
+            pin: 3, input, "DI", -400, 200, -300, 200
+            pin: 4, power, "GND", 0, 600, 0, 500
+            pin: 5, output, "~{DO}", 400, 300, 300, 300
+            pin: 6, output, "DO", 400, 100, 300, 100
+            pin: 7, input, "~{RI}", 400, -100, 300, -100
+            pin: 8, input, "RI", 400, -300, 300, -300
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Differential CMOS Line Driver and Receiver Pair, SOIC-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/ds89c21.pdf"
+            value: "DS89C21"
+            refdesPrefix: "U"
+
+# Translateur TTL->VMOS. Double driver VMOS
+def EL7242C():
+    return create component:
+        unit:
+            pins: 3
+            display: create graphic (params):
+                pin: 1, input, "IN1", -600, -100, -500, -100
+                pin: 2, input, "IN", -600, 100, -500, 100
+                pin: 7, output, "OUT", 700, 0, 600, 0
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        unit:
+            pins: 3
+            display: create graphic (params):
+                pin: 3, input, "IN1", -600, -100, -500, -100
+                pin: 4, input, "IN", -600, 100, -500, 100
+                pin: 6, output, "OUT", 700, 0, 600, 0
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Translateur TTL->VMOS. Double driver VMOS"
+            datasheet: "http://pdf.datasheetcatalog.com/datasheet/elantec/EL7242CN.pdf"
+            value: "EL7242C"
+            refdesPrefix: "U"
+
+# Quadruple differential line receiver, SOIC-16
+def MC3486N():
+    return create component:
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 1, input, "E-", -500, -100, -250, -100
+                pin: 2, input, "E+", -500, 100, -250, 100
+                pin: 3, io, "OUT", 500, 0, 250, 0
+                pin: 4, input, "ENABLE", 0, 300, 0, 200
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 4, input, "ENABLE", 0, 300, 0, 200
+                pin: 5, io, "OUT", 500, 0, 250, 0
+                pin: 6, input, "E+", -500, 100, -250, 100
+                pin: 7, input, "E-", -500, -100, -250, -100
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 9, input, "E-", -500, -100, -250, -100
+                pin: 10, input, "E+", -500, 100, -250, 100
+                pin: 11, io, "OUT", 500, 0, 250, 0
+                pin: 12, input, "ENABLE", 0, 300, 0, 200
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 12, input, "ENABLE", 0, 300, 0, 200
+                pin: 13, io, "OUT", 500, 0, 250, 0
+                pin: 14, input, "E+", -500, 100, -250, 100
+                pin: 15, input, "E-", -500, -100, -250, -100
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-14_W7.62mm"
+            description: "Quadruple differential line receiver, SOIC-16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/mc3486.pdf"
+            value: "MC3486N"
+            refdesPrefix: "U"
+
+# Four independent differential line drivers, SOIC-16
+def MC3487DX():
+    return create component:
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 1, input, "INPUT", -500, 0, -250, 0
+                pin: 2, io, "OUT+", 500, 100, 200, 100
+                pin: 3, io, "OUT-", 500, -100, 200, -100
+                pin: 4, input, "ENABLE", 0, 300, 0, 200
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 4, input, "ENABLE", 0, 300, 0, 200
+                pin: 5, io, "OUT-", 500, -100, 200, -100
+                pin: 6, io, "OUT+", 500, 100, 200, 100
+                pin: 7, input, "INPUT", -500, 0, -250, 0
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 9, input, "INPUT", -500, 0, -250, 0
+                pin: 10, io, "OUT+", 500, 100, 200, 100
+                pin: 11, io, "OUT-", 500, -100, 200, -100
+                pin: 12, input, "ENABLE", 0, 300, 0, 200
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 12, input, "ENABLE", 0, 300, 0, 200
+                pin: 13, io, "OUT-", 500, -100, 200, -100
+                pin: 14, io, "OUT+", 500, 100, 200, 100
+                pin: 15, input, "INPUT", -500, 0, -250, 0
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+            description: "Four independent differential line drivers, SOIC-16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/mc3487.pdf"
+            value: "MC3487DX"
+            refdesPrefix: "U"
+
+# Four independent differential line drivers, DIP-16
+def MC3487N():
+    return create component:
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 1, input, "INPUT", -500, 0, -250, 0
+                pin: 2, io, "OUT+", 500, 100, 200, 100
+                pin: 3, io, "OUT-", 500, -100, 200, -100
+                pin: 4, input, "ENABLE", 0, 300, 0, 200
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 4, input, "ENABLE", 0, 300, 0, 200
+                pin: 5, io, "OUT-", 500, -100, 200, -100
+                pin: 6, io, "OUT+", 500, 100, 200, 100
+                pin: 7, input, "INPUT", -500, 0, -250, 0
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 9, input, "INPUT", -500, 0, -250, 0
+                pin: 10, io, "OUT+", 500, 100, 200, 100
+                pin: 11, io, "OUT-", 500, -100, 200, -100
+                pin: 12, input, "ENABLE", 0, 300, 0, 200
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 8, power, "GND", -100, 300, -100, 150
+                pin: 12, input, "ENABLE", 0, 300, 0, 200
+                pin: 13, io, "OUT-", 500, -100, 200, -100
+                pin: 14, io, "OUT+", 500, 100, 200, 100
+                pin: 15, input, "INPUT", -500, 0, -250, 0
+                pin: 16, power, "VCC", -100, -300, -100, -150
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-16_W7.62mm"
+            description: "Four independent differential line drivers, DIP-16"
+            datasheet: "http://www.ti.com/lit/ds/symlink/mc3487.pdf"
+            value: "MC3487N"
+            refdesPrefix: "U"
+
+# Dual differential line receiver, DIP-8
+def UA9637():
+    return create component:
+        unit:
+            pins: 5
+            display: create graphic (params):
+                pin: 1, power, "VCC", 0, -300, 0, -200
+                pin: 2, output, "OUT", 500, 0, 200, 0
+                pin: 4, power, "GND", 0, 300, 0, 200
+                pin: 7, input, "IN-", -500, 100, -200, 100
+                pin: 8, input, "IN+", -500, -100, -200, -100
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        unit:
+            pins: 5
+            display: create graphic (params):
+                pin: 1, power, "VCC", 0, -300, 0, -200
+                pin: 3, output, "OUT", 500, 0, 200, 0
+                pin: 4, power, "GND", 0, 300, 0, 200
+                pin: 5, input, "IN-", -500, 100, -200, 100
+                pin: 6, input, "IN+", -500, -100, -200, -100
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Dual differential line receiver, DIP-8"
+            datasheet: "http://pdf.datasheetcatalog.com/datasheets2/28/284473_1.pdf"
+            value: "UA9637"
+            refdesPrefix: "U"
+
+# Dual high-speed differential line driver, SOIC-8
+def UA9638CD():
+    return create component:
+        unit:
+            pins: 5
+            display: create graphic (params):
+                pin: 1, power, "VCC", -100, -400, -100, -300
+                pin: 2, input, "IN", -600, 0, -300, 0
+                pin: 4, power, "GND", -100, 400, -100, 300
+                pin: 7, output, "OUTA", 600, 200, 300, 200
+                pin: 8, output, "OUTB", 600, -200, 300, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+        unit:
+            pins: 5
+            display: create graphic (params):
+                pin: 1, power, "VCC", -100, -400, -100, -300
+                pin: 3, input, "IN", -600, 0, -300, 0
+                pin: 4, power, "GND", -100, 400, -100, 300
+                pin: 5, output, "OUTA", 600, 200, 300, 200
+                pin: 6, output, "OUTB", 600, -200, 300, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Dual high-speed differential line driver, SOIC-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/ua9638.pdf"
+            value: "UA9638CD"
+            refdesPrefix: "U"
+
+# Dual high-speed differential line driver, DIP-8
+def UA9638CP():
+    return create component:
+        unit:
+            pins: 5
+            display: create graphic (params):
+                pin: 1, power, "VCC", -100, -400, -100, -300
+                pin: 2, input, "IN", -600, 0, -300, 0
+                pin: 4, power, "GND", -100, 400, -100, 300
+                pin: 7, output, "OUTA", 600, 200, 300, 200
+                pin: 8, output, "OUTB", 600, -200, 300, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+        unit:
+            pins: 5
+            display: create graphic (params):
+                pin: 1, power, "VCC", -100, -400, -100, -300
+                pin: 3, input, "IN", -600, 0, -300, 0
+                pin: 4, power, "GND", -100, 400, -100, 300
+                pin: 5, output, "OUTA", 600, 200, 300, 200
+                pin: 6, output, "OUTB", 600, -200, 300, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Dual high-speed differential line driver, DIP-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/ua9638.pdf"
+            value: "UA9638CP"
+            refdesPrefix: "U"
+
+# Dual differential line driver and dual four-input NAND or dual four-input AND function, VDD +5V, DIP-14
+def DS8830():
+    comp = DS7830()
+    comp.footprint = "Package_DIP:DIP-14_W7.62mm"
+    comp.datasheet = "http://pdf1.alldatasheet.com/datasheet-pdf/view/8473/NSC/DS7830J.html"
+    return comp
+
+# Dual high-speed differential line driver, SOIC-8
+def UA9638CDE4():
+    comp = UA9638CD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ua9638.pdf"
+    return comp
+
+# Dual high-speed differential line driver, SOIC-8
+def UA9638CDG4():
+    comp = UA9638CD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ua9638.pdf"
+    return comp
+
+# Dual high-speed differential line driver, SOIC-8
+def UA9638CDR():
+    comp = UA9638CD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ua9638.pdf"
+    return comp
+
+# Dual high-speed differential line driver, SOIC-8
+def UA9638CDRG4():
+    comp = UA9638CD()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ua9638.pdf"
+    return comp
+
+# Dual high-speed differential line driver, DIP-8
+def UA9638CPE4():
+    comp = UA9638CP()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ua9638.pdf"
+    return comp

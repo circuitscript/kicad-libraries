@@ -1,0 +1,1061 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# Clock Generator and Driver for i8086/88 Microcontrollers, PDIP-18
+def _8284():
+    return create component:
+        pins: 18
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -700, 600, 1400
+            pin: 1, input, "CSYNC", -400, 200, -300, 200
+            pin: 2, output, "PCLK", 400, 0, 300, 0
+            pin: 3, input, "~{AEN1}", -400, -200, -300, -200
+            pin: 4, input, "RDY1", -400, -400, -300, -400
+            pin: 5, output, "READY", 400, -400, 300, -400
+            pin: 6, input, "RDY2", -400, -300, -300, -300
+            pin: 7, input, "~{AEN2}", -400, -100, -300, -100
+            pin: 8, output, "CLK", 400, -600, 300, -600
+            pin: 9, power, "GND", 0, 800, 0, 700
+            pin: 10, output, "RESET", 400, -200, 300, -200
+            pin: 11, input, "~{RES}", -400, -600, -300, -600
+            pin: 12, output, "OSC", 400, 100, 300, 100
+            pin: 13, input, "F/~{C}", -400, 400, -300, 400
+            pin: 14, input, "EFI", -400, 600, -300, 600
+            pin: 15, input, "~{ASYNC}", -400, 100, -300, 100
+            pin: 16, output, "X2", 400, 600, 300, 600
+            pin: 17, input, "X1", 400, 400, 300, 400
+            pin: 18, power, "VCC", 0, -800, 0, -700
+            label: params.refdes, -150, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-18_W7.62mm"
+            description: "Clock Generator and Driver for i8086/88 Microcontrollers, PDIP-18"
+            datasheet: "http://www.cpu-galaxy.at/cpu/ram%20rom%20eprom/other_intel_chips/other_intel-Dateien/D8284A_Datasheet.pdf"
+            value: "8284"
+            refdesPrefix: "U"
+
+# CHMOS Programmable Interval Timer, PDIP-24
+def _82C54():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -900, 600, 1800
+            pin: 1, io, "D7", -400, 0, -300, 0
+            pin: 2, io, "D6", -400, -100, -300, -100
+            pin: 3, io, "D5", -400, -200, -300, -200
+            pin: 4, io, "D4", -400, -300, -300, -300
+            pin: 5, io, "D3", -400, -400, -300, -400
+            pin: 6, io, "D2", -400, -500, -300, -500
+            pin: 7, io, "D1", -400, -600, -300, -600
+            pin: 8, io, "D0", -400, -700, -300, -700
+            pin: 9, input, "CLK0", 400, -600, 300, -600
+            pin: 10, output, "OUT0", 400, -400, 300, -400
+            pin: 11, input, "G0", 400, -500, 300, -500
+            pin: 12, power, "GND", 0, 1000, 0, 900
+            pin: 13, output, "OUT1", 400, 100, 300, 100
+            pin: 14, input, "G1", 400, 0, 300, 0
+            pin: 15, input, "CLK1", 400, -100, 300, -100
+            pin: 16, input, "G2", 400, 500, 300, 500
+            pin: 17, output, "OUT2", 400, 600, 300, 600
+            pin: 18, input, "CLK2", 400, 400, 300, 400
+            pin: 19, input, "A0", -400, 400, -300, 400
+            pin: 20, input, "A1", -400, 500, -300, 500
+            pin: 21, input, "~{CS}", -400, 700, -300, 700
+            pin: 22, input, "~{RD}", -400, 200, -300, 200
+            pin: 23, input, "~{WR}", -400, 300, -300, 300
+            pin: 24, power, "VCC", 0, -1000, 0, -900
+            label: params.refdes, -200, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-24_W15.24mm"
+            description: "CHMOS Programmable Interval Timer, PDIP-24"
+            datasheet: "http://download.intel.com/design/archives/periphrl/docs/23124406.pdf"
+            value: "82C54"
+            refdesPrefix: "U"
+
+# CHMOS Programmable Interval Timer, PLCC-28
+def _82C54_PLCC():
+    return create component:
+        pins: 24
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -900, 600, 1800
+            pin: 2, io, "D7", -400, 0, -300, 0
+            pin: 3, io, "D6", -400, -100, -300, -100
+            pin: 4, io, "D5", -400, -200, -300, -200
+            pin: 5, io, "D4", -400, -300, -300, -300
+            pin: 6, io, "D3", -400, -400, -300, -400
+            pin: 7, io, "D2", -400, -500, -300, -500
+            pin: 8, io, "D1", -400, -600, -300, -600
+            pin: 9, io, "D0", -400, -700, -300, -700
+            pin: 10, input, "CLK0", 400, -600, 300, -600
+            pin: 12, output, "OUT0", 400, -400, 300, -400
+            pin: 13, input, "G0", 400, -500, 300, -500
+            pin: 14, power, "GND", 0, 1000, 0, 900
+            pin: 16, output, "OUT1", 400, 100, 300, 100
+            pin: 17, input, "G1", 400, 0, 300, 0
+            pin: 18, input, "CLK1", 400, -100, 300, -100
+            pin: 19, input, "G2", 400, 500, 300, 500
+            pin: 20, output, "OUT2", 400, 600, 300, 600
+            pin: 21, input, "CLK2", 400, 400, 300, 400
+            pin: 22, input, "A0", -400, 400, -300, 400
+            pin: 23, input, "A1", -400, 500, -300, 500
+            pin: 24, input, "~{CS}", -400, 700, -300, 700
+            pin: 26, input, "~{RD}", -400, 200, -300, 200
+            pin: 27, input, "~{WR}", -400, 300, -300, 300
+            pin: 28, power, "VCC", 0, -1000, 0, -900
+            label: params.refdes, -150, -950, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LCC:PLCC-28"
+            description: "CHMOS Programmable Interval Timer, PLCC-28"
+            datasheet: "http://download.intel.com/design/archives/periphrl/docs/23124406.pdf"
+            value: "82C54_PLCC"
+            refdesPrefix: "U"
+
+# 800 MHz, 3 Outputs, Clock Distribution IC, Divider, Delay Adjust, LFCSP-32
+def AD9513():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1000, 1000, 2000
+            pin: 1, power, "VS", -400, -1100, -400, -1000
+            pin: 2, input, "CLK", -600, 400, -500, 400
+            pin: 3, input, "CLKB", -600, 500, -500, 500
+            pin: 4, power, "VS", -300, -1100, -300, -1000
+            pin: 5, input, "SYNCB", -600, 700, -500, 700
+            pin: 6, power, "VREF", 600, -800, 500, -800
+            pin: 7, input, "S10", -600, 200, -500, 200
+            pin: 8, input, "S9", -600, 100, -500, 100
+            pin: 9, input, "S8", -600, 0, -500, 0
+            pin: 10, input, "S7", -600, -100, -500, -100
+            pin: 11, input, "S6", -600, -200, -500, -200
+            pin: 12, input, "S5", -600, -300, -500, -300
+            pin: 13, input, "S4", -600, -400, -500, -400
+            pin: 14, input, "S3", -600, -500, -500, -500
+            pin: 15, input, "S2", -600, -600, -500, -600
+            pin: 16, input, "S1", -600, -700, -500, -700
+            pin: 17, power, "VS", -200, -1100, -200, -1000
+            pin: 18, output, "OUT2B", 600, 500, 500, 500
+            pin: 19, output, "OUT2", 600, 400, 500, 400
+            pin: 20, power, "VS", -100, -1100, -100, -1000
+            pin: 21, power, "VS", 0, -1100, 0, -1000
+            pin: 22, output, "OUT1B", 600, 200, 500, 200
+            pin: 23, output, "OUT1", 600, 100, 500, 100
+            pin: 24, power, "VS", 100, -1100, 100, -1000
+            pin: 25, input, "S0", -600, -800, -500, -800
+            pin: 26, power, "VS", 200, -1100, 200, -1000
+            pin: 27, output, "OUT0B", 600, -100, 500, -100
+            pin: 28, output, "OUT0", 600, -200, 500, -200
+            pin: 29, power, "VS", 300, -1100, 300, -1000
+            pin: 30, power, "VS", 400, -1100, 400, -1000
+            pin: 31, power, "GND", 0, 1100, 0, 1000
+            pin: 32, "RSET", -600, 900, -500, 900
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+            description: "800 MHz, 3 Outputs, Clock Distribution IC, Divider, Delay Adjust, LFCSP-32"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD9513.pdf"
+            value: "AD9513"
+            refdesPrefix: "U"
+
+# 1.6 GHz, 3 Outputs, Clock Distribution IC, Divider, Delay Adjust, LFCSP-32
+def AD9514():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1000, 1000, 2000
+            pin: 1, power, "VS", -400, -1100, -400, -1000
+            pin: 2, input, "CLK", -600, 400, -500, 400
+            pin: 3, input, "CLKB", -600, 500, -500, 500
+            pin: 4, power, "VS", -300, -1100, -300, -1000
+            pin: 5, input, "SYNCB", -600, 700, -500, 700
+            pin: 6, power, "VREF", 600, -800, 500, -800
+            pin: 7, input, "S10", -600, 200, -500, 200
+            pin: 8, input, "S9", -600, 100, -500, 100
+            pin: 9, input, "S8", -600, 0, -500, 0
+            pin: 10, input, "S7", -600, -100, -500, -100
+            pin: 11, input, "S6", -600, -200, -500, -200
+            pin: 12, input, "S5", -600, -300, -500, -300
+            pin: 13, input, "S4", -600, -400, -500, -400
+            pin: 14, input, "S3", -600, -500, -500, -500
+            pin: 15, input, "S2", -600, -600, -500, -600
+            pin: 16, input, "S1", -600, -700, -500, -700
+            pin: 17, power, "VS", -200, -1100, -200, -1000
+            pin: 18, output, "OUT2B", 600, 500, 500, 500
+            pin: 19, output, "OUT2", 600, 400, 500, 400
+            pin: 20, power, "VS", -100, -1100, -100, -1000
+            pin: 21, power, "VS", 0, -1100, 0, -1000
+            pin: 22, output, "OUT1B", 600, 200, 500, 200
+            pin: 23, output, "OUT1", 600, 100, 500, 100
+            pin: 24, power, "VS", 100, -1100, 100, -1000
+            pin: 25, input, "S0", -600, -800, -500, -800
+            pin: 26, power, "VS", 200, -1100, 200, -1000
+            pin: 27, output, "OUT0B", 600, -100, 500, -100
+            pin: 28, output, "OUT0", 600, -200, 500, -200
+            pin: 29, power, "VS", 300, -1100, 300, -1000
+            pin: 30, power, "VS", 400, -1100, 400, -1000
+            pin: 31, power, "GND", 0, 1100, 0, 1000
+            pin: 32, "RSET", -600, 900, -500, 900
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+            description: "1.6 GHz, 3 Outputs, Clock Distribution IC, Divider, Delay Adjust, LFCSP-32"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD9514.pdf"
+            value: "AD9514"
+            refdesPrefix: "U"
+
+# 1.6 GHz, 2 Outputs, Clock Distribution IC, Divider, Delay Adjust, LFCSP-32
+def AD9515():
+    return create component:
+        pins: 30
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1000, 1000, 2000
+            pin: 1, power, "VS", -400, -1100, -400, -1000
+            pin: 2, input, "CLK", -600, 400, -500, 400
+            pin: 3, input, "CLKB", -600, 500, -500, 500
+            pin: 4, power, "VS", -300, -1100, -300, -1000
+            pin: 5, input, "SYNCB", -600, 700, -500, 700
+            pin: 6, power, "VREF", 600, -800, 500, -800
+            pin: 7, input, "S10", -600, 200, -500, 200
+            pin: 8, input, "S9", -600, 100, -500, 100
+            pin: 9, input, "S8", -600, 0, -500, 0
+            pin: 10, input, "S7", -600, -100, -500, -100
+            pin: 11, input, "S6", -600, -200, -500, -200
+            pin: 12, input, "S5", -600, -300, -500, -300
+            pin: 13, input, "S4", -600, -400, -500, -400
+            pin: 14, input, "S3", -600, -500, -500, -500
+            pin: 15, input, "S2", -600, -600, -500, -600
+            pin: 16, input, "S1", -600, -700, -500, -700
+            pin: 17, power, "VS", -200, -1100, -200, -1000
+            pin: 18, output, "OUT1B", 600, 200, 500, 200
+            pin: 19, output, "OUT1", 600, 100, 500, 100
+            pin: 20, power, "VS", -100, -1100, -100, -1000
+            pin: 21, power, "VS", 0, -1100, 0, -1000
+            pin: 22, output, "OUT0B", 600, -100, 500, -100
+            pin: 23, output, "OUT0", 600, -200, 500, -200
+            pin: 24, power, "VS", 100, -1100, 100, -1000
+            pin: 25, input, "S0", -600, -800, -500, -800
+            pin: 26, power, "VS", 200, -1100, 200, -1000
+            pin: 29, power, "VS", 300, -1100, 300, -1000
+            pin: 30, power, "VS", 400, -1100, 400, -1000
+            pin: 31, power, "GND", 0, 1100, 0, 1000
+            pin: 32, "RSET", -600, 900, -500, 900
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
+            description: "1.6 GHz, 2 Outputs, Clock Distribution IC, Divider, Delay Adjust, LFCSP-32"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD9515.pdf"
+            value: "AD9515"
+            refdesPrefix: "U"
+
+# 20V, Programmable Timer, PDIP-14
+def CD4541BE():
+    return create component:
+        pins: 12
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            pin: 1, input, "R_{TC}", -400, -400, -300, -400
+            pin: 2, input, "C_{TC}", -400, -300, -300, -300
+            pin: 3, input, "R_{S}", -400, -200, -300, -200
+            pin: 5, input, "AR", -400, 400, -300, 400
+            pin: 6, input, "MR", -400, 300, -300, 300
+            pin: 7, power, "V_{SS}", 0, 600, 0, 500
+            pin: 8, output, "OUTPUT/Q", 400, 0, 300, 0
+            pin: 9, input, "Q/~{Q}_SELECT", -400, 200, -300, 200
+            pin: 10, input, "MODE", -400, -100, -300, -100
+            pin: 12, input, "A", -400, 100, -300, 100
+            pin: 13, input, "B", -400, 0, -300, 0
+            pin: 14, power, "V_{DD}", 0, -600, 0, -500
+            label: params.refdes, -300, -600, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-14_W7.62mm"
+            description: "20V, Programmable Timer, PDIP-14"
+            datasheet: "https://www.ti.com/lit/ds/symlink/cd4541b.pdf"
+            value: "CD4541BE"
+            refdesPrefix: "U"
+
+# 8-bit Programamble Delay Line / Timing Element, 5V supply, SOIC-16W package.
+def DS1023S():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            rect: -300, -700, 600, 1500
+            pin: 1, input, "IN", -400, -600, -300, -600
+            pin: 2, input, "LE", -400, -400, -300, -400
+            pin: 3, input, "Q/P0", -400, 0, -300, 0
+            pin: 4, input, "CLK/P1", -400, 100, -300, 100
+            pin: 5, input, "D/P2", -400, 200, -300, 200
+            pin: 6, input, "P3", -400, 300, -300, 300
+            pin: 7, input, "P4", -400, 400, -300, 400
+            pin: 8, power, "GND", 0, 900, 0, 800
+            pin: 9, output, "REF/PWM", 400, -400, 300, -400
+            pin: 10, input, "P5", -400, 500, -300, 500
+            pin: 11, input, "MS", -400, -300, -300, -300
+            pin: 12, input, "P6", -400, 600, -300, 600
+            pin: 13, input, "P7", -400, 700, -300, 700
+            pin: 14, input, "~{P}/S", -400, -200, -300, -200
+            pin: 15, output, "OUT/~{OUT}", 400, -200, 300, -200
+            pin: 16, power, "V_{CC}", 0, -800, 0, -700
+            label: params.refdes, 100, -750, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+            description: "8-bit Programamble Delay Line / Timing Element, 5V supply, SOIC-16W package."
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/DS1023.pdf"
+            value: "DS1023S"
+            refdesPrefix: "U"
+
+# Timebase generator, DIP-8
+def ICM7209():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -200, 1000, 400
+            pin: 1, output, "OSC_OUT", 600, 100, 500, 100
+            pin: 2, input, "OSC_IN", -600, -100, -500, -100
+            pin: 3, input, "DISABLE", -600, 0, -500, 0
+            pin: 4, power, "VDD", 0, -300, 0, -200
+            pin: 5, output, "OUT/1", 600, 0, 500, 0
+            pin: 6, output, "OUT/8", 600, -100, 500, -100
+            pin: 8, power, "VSS", 0, 300, 0, 200
+            label: params.refdes, -450, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Timebase generator, DIP-8"
+            datasheet: "http://pdf.datasheetcatalog.com/datasheets/320/500974_DS.pdf"
+            value: "ICM7209"
+            refdesPrefix: "U"
+
+# Dual Timer, DIP-14/SOIC-14
+def LM556():
+    return create component:
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 1, input, "DISCH", -400, -100, -300, -100
+                pin: 2, input, "THRES", -400, 100, -300, 100
+                pin: 3, input, "CONT", 0, -400, 0, -300
+                pin: 4, input, "~{RST}", -400, -200, -300, -200
+                pin: 5, output, "OUT", 400, 0, 300, 0
+                pin: 6, input, "TRIG", -400, 200, -300, 200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+        unit:
+            pins: 6
+            display: create graphic (params):
+                pin: 8, input, "TRIG", -400, 200, -300, 200
+                pin: 9, output, "OUT", 400, 0, 300, 0
+                pin: 10, input, "~{RST}", -400, -200, -300, -200
+                pin: 11, input, "CONT", 0, -400, 0, -300
+                pin: 12, input, "THRES", -400, 100, -300, 100
+                pin: 13, input, "DISCH", -400, -100, -300, -100
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+        params:
+            description: "Dual Timer, DIP-14/SOIC-14"
+            datasheet: "https://www.mouser.com/datasheet/2/405/lm556-405954.pdf"
+            value: "LM556"
+            refdesPrefix: "U"
+
+# CMOS Timer, DSBGA-8
+def LMC555xTP():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, power, "VCC", 100, -400, 100, -300
+            pin: 3, input, "~{RST}", -400, -200, -300, -200
+            pin: 4, input, "DISCH", -400, -100, -300, -100
+            pin: 5, input, "THRES", -400, 100, -300, 100
+            pin: 6, input, "TRIG", -400, 200, -300, 200
+            pin: 7, input, "CONT", 0, -400, 0, -300
+            pin: 8, output, "OUT", 400, 0, 300, 0
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_BGA:Texas_DSBGA-8_1.43x1.41mm_Layout3x3_P0.5mm"
+            description: "CMOS Timer, DSBGA-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lmc555.pdf"
+            value: "LMC555xTP"
+            refdesPrefix: "U"
+
+# Multiphase oscillator, spread spectrum frequency modulation, MSOP-10
+def LTC6902():
+    return create component:
+        pins: 10
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "V+", 0, -400, 0, -300
+            pin: 2, input, "DIV", -400, 100, -300, 100
+            pin: 3, input, "PH", -400, 200, -300, 200
+            pin: 4, output, "OUT1", 400, -200, 300, -200
+            pin: 5, output, "OUT2", 400, -100, 300, -100
+            pin: 6, output, "OUT3", 400, 0, 300, 0
+            pin: 7, output, "OUT4", 400, 100, 300, 100
+            pin: 8, power, "GND", 0, 400, 0, 300
+            pin: 9, "MOD", -400, -100, -300, -100
+            pin: 10, "SET", -400, -200, -300, -200
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
+            description: "Multiphase oscillator, spread spectrum frequency modulation, MSOP-10"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/6902f.pdf"
+            value: "LTC6902"
+            refdesPrefix: "U"
+
+# Multiphase oscillator, spread spectrum frequency modulation, MSOP-16
+def LTC6909():
+    return create component:
+        pins: 16
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 900
+            pin: 1, power, "V+A", -100, -500, -100, -400
+            pin: 2, power, "GND", 0, 600, 0, 500
+            pin: 3, input, "PH0", -400, 0, -300, 0
+            pin: 4, input, "PH1", -400, 100, -300, 100
+            pin: 5, io, "OUT1", 400, -300, 300, -300
+            pin: 6, io, "OUT2", 400, -200, 300, -200
+            pin: 7, io, "OUT3", 400, -100, 300, -100
+            pin: 8, io, "OUT4", 400, 0, 300, 0
+            pin: 9, io, "OUT5", 400, 100, 300, 100
+            pin: 10, io, "OUT6", 400, 200, 300, 200
+            pin: 11, io, "OUT7", 400, 300, 300, 300
+            pin: 12, io, "OUT8", 400, 400, 300, 400
+            pin: 13, power, "V+D", 0, -500, 0, -400
+            pin: 14, "MOD", -400, 400, -300, 400
+            pin: 15, input, "PH2", -400, 200, -300, 200
+            pin: 16, "SET", -400, -100, -300, -100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:MSOP-16_3x4.039mm_P0.5mm"
+            description: "Multiphase oscillator, spread spectrum frequency modulation, MSOP-16"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/6909fa.pdf"
+            value: "LTC6909"
+            refdesPrefix: "U"
+
+# TimerBlox Monostable Pulse Generator (One Shot), Rising-edge input, non-retriggerable, TSOT-23-6
+def LTC6993xS6Negative1():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -250, -200, 500, 400
+            pin: 1, input, "TRIG", -400, 0, -250, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, "SET", -400, 100, -250, 100
+            pin: 4, input, "DIV", -400, -100, -250, -100
+            pin: 5, power, "V+", 0, -300, 0, -200
+            pin: 6, output, "OUT", 400, 0, 250, 0
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:TSOT-23-6"
+            description: "TimerBlox Monostable Pulse Generator (One Shot), Rising-edge input, non-retriggerable, TSOT-23-6"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/69931234fc.pdf"
+            value: "LTC6993xS6-1"
+            refdesPrefix: "U"
+
+# TimerBlox Delay Block, Programmable, Noise Discriminator, Rising or Falling Edge, DFN-6
+def LTC6994xDCBNegative1():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -250, -200, 500, 400
+            pin: 1, power, "V+", 0, -300, 0, -200
+            pin: 2, input, "DIV", -400, -100, -250, -100
+            pin: 3, "SET", -400, 100, -250, 100
+            pin: 4, input, "IN", -400, 0, -250, 0
+            pin: 5, power, "GND", 0, 300, 0, 200
+            pin: 6, output, "OUT", 400, 0, 250, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-6-1EP_3x2mm_P0.5mm_EP1.65x1.35mm"
+            description: "TimerBlox Delay Block, Programmable, Noise Discriminator, Rising or Falling Edge, DFN-6"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/699412fb.pdf"
+            value: "LTC6994xDCB-1"
+            refdesPrefix: "U"
+
+# TimerBlox Delay Block, Programmable, Noise Discriminator, Rising or Falling Edge, TSOT-23-6
+def LTC6994xS6Negative1():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -250, -200, 500, 400
+            pin: 1, input, "IN", -400, 0, -250, 0
+            pin: 2, power, "GND", 0, 300, 0, 200
+            pin: 3, "SET", -400, 100, -250, 100
+            pin: 4, input, "DIV", -400, -100, -250, -100
+            pin: 5, power, "V+", 0, -300, 0, -200
+            pin: 6, output, "OUT", 400, 0, 250, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:TSOT-23-6"
+            description: "TimerBlox Delay Block, Programmable, Noise Discriminator, Rising or Falling Edge, TSOT-23-6"
+            datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/699412fb.pdf"
+            value: "LTC6994xS6-1"
+            refdesPrefix: "U"
+
+# Clock Generator Driver/Driver for MN3000 Series BBD (bucket brigade device), -8V to -16V, DIP-8
+def MN3101():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, output, "CP1", 400, 100, 300, 100
+            pin: 3, power, "VDD", 0, -400, 0, -300
+            pin: 4, output, "CP2", 400, 200, 300, 200
+            pin: 5, input, "OX3", -400, 200, -300, 200
+            pin: 6, input, "OX2", -400, 0, -300, 0
+            pin: 7, input, "OX1", -400, -200, -300, -200
+            pin: 8, power, "VGG_OUT", 400, 0, 300, 0
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Clock Generator Driver/Driver for MN3000 Series BBD (bucket brigade device), -8V to -16V, DIP-8"
+            datasheet: "http://www.experimentalistsanonymous.com/diy/Datasheets/MN3101.pdf"
+            value: "MN3101"
+            refdesPrefix: "U"
+
+# Clock Generator Driver/Driver for MN3000 Series BBD (bucket brigade device), 4V to 10V, DIP-8
+def MN3102():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "VDD", 0, -400, 0, -300
+            pin: 2, output, "CP1", 400, 100, 300, 100
+            pin: 3, power, "GND", 0, 400, 0, 300
+            pin: 4, output, "CP2", 400, 200, 300, 200
+            pin: 5, input, "OX3", -400, 200, -300, 200
+            pin: 6, input, "OX2", -400, 0, -300, 0
+            pin: 7, input, "OX1", -400, -200, -300, -200
+            pin: 8, power, "VGG_OUT", 400, 0, 300, 0
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DIP:DIP-8_W7.62mm"
+            description: "Clock Generator Driver/Driver for MN3000 Series BBD (bucket brigade device), 4V to 10V, DIP-8"
+            datasheet: "http://www.experimentalistsanonymous.com/diy/Datasheets/MN3102.pdf"
+            value: "MN3102"
+            refdesPrefix: "U"
+
+# Precision Timers, 555 compatible, SOIC-8
+def NE555D():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 2, input, "TRIG", -400, 200, -300, 200
+            pin: 3, output, "OUT", 400, 0, 300, 0
+            pin: 4, input, "~{RST}", -400, -200, -300, -200
+            pin: 5, output, "CONT", 0, -400, 0, -300
+            pin: 6, input, "THRES", -400, 100, -300, 100
+            pin: 7, input, "DISCH", -400, -100, -300, -100
+            pin: 8, power, "VCC", 100, -400, 100, -300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "Precision Timers, 555 compatible, SOIC-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/ne555.pdf"
+            value: "NE555D"
+            refdesPrefix: "U"
+
+# Tone Decoder/Phase-Locked Loop, DIP-8/SOIC-8
+def NE567():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 900, 600
+            pin: 1, output, "OFLT_C", 600, 200, 500, 200
+            pin: 2, output, "LP_FLT_C", 600, 0, 500, 0
+            pin: 3, input, "INPUT", -500, -200, -400, -200
+            pin: 4, power, "VCC", 0, -400, 0, -300
+            pin: 5, input, "TIM_R", -500, 0, -400, 0
+            pin: 6, input, "TIM_RC", -500, 200, -400, 200
+            pin: 7, power, "GND", 0, 400, 0, 300
+            pin: 8, output, "OUTPUT", 600, -200, 500, -200
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
+        params:
+            description: "Tone Decoder/Phase-Locked Loop, DIP-8/SOIC-8"
+            datasheet: "http://www.ti.com/lit/ds/symlink/lm567.pdf"
+            value: "NE567"
+            refdesPrefix: "U"
+
+# Programmable Clock, Dual Programmable Clock Outputs, Up To 200MHz, SOT-23-6
+def PL611Negative01NegativexxxT():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -300, 800, 600
+            pin: 1, output, "CLK1", 500, -100, 400, -100
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, input, "XIN,FIN", -500, -200, -400, -200
+            pin: 4, output, "XOUT", -500, 200, -400, 200
+            pin: 5, io, "CLK2,OE,~{PDB},FSEL", 500, 0, 400, 0
+            pin: 6, power, "VDD", 0, -400, 0, -300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Programmable Clock, Dual Programmable Clock Outputs, Up To 200MHz, SOT-23-6"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/PL611-01.pdf"
+            value: "PL611-01-xxxT"
+            refdesPrefix: "U"
+
+# 1:8 CML Fanout Buffer 75fsRMS, QFN-32
+def SY58031U():
+    return create component:
+        pins: 29
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1200, 1000, 2400
+            pin: 1, power, "VCC", -400, -1300, -400, -1200
+            pin: 2, power, "GND", 0, 1300, 0, 1200
+            pin: 3, input, "IN", -600, -500, -500, -500
+            pin: 4, "VT", -600, 400, -500, 400
+            pin: 5, "VREF-AC", -600, 500, -500, 500
+            pin: 6, input, "~{IN}", -600, -400, -500, -400
+            pin: 8, power, "VCC", -300, -1300, -300, -1200
+            pin: 9, power, "VCC", -200, -1300, -200, -1200
+            pin: 10, output, "~{Q7}", 600, 1100, 500, 1100
+            pin: 11, output, "Q7", 600, 1000, 500, 1000
+            pin: 12, output, "~{Q6}", 600, 800, 500, 800
+            pin: 13, output, "Q6", 600, 700, 500, 700
+            pin: 14, output, "~{Q5}", 600, 500, 500, 500
+            pin: 15, output, "Q5", 600, 400, 500, 400
+            pin: 16, power, "VCC", -100, -1300, -100, -1200
+            pin: 18, power, "VCC", 0, -1300, 0, -1200
+            pin: 19, output, "~{Q4}", 600, 200, 500, 200
+            pin: 20, output, "Q4", 600, 100, 500, 100
+            pin: 21, output, "~{Q3}", 600, -100, 500, -100
+            pin: 22, output, "Q3", 600, -200, 500, -200
+            pin: 23, power, "VCC", 100, -1300, 100, -1200
+            pin: 25, power, "VCC", 200, -1300, 200, -1200
+            pin: 26, output, "~{Q2}", 600, -400, 500, -400
+            pin: 27, output, "Q2", 600, -500, 500, -500
+            pin: 28, output, "~{Q1}", 600, -700, 500, -700
+            pin: 29, output, "Q1", 600, -800, 500, -800
+            pin: 30, output, "~{Q0}", 600, -1000, 500, -1000
+            pin: 31, output, "Q0", 600, -1100, 500, -1100
+            pin: 32, power, "VCC", 300, -1300, 300, -1200
+            label: params.refdes, 500, 1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias"
+            description: "1:8 CML Fanout Buffer 75fsRMS, QFN-32"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/sy58031u.pdf"
+            value: "SY58031U"
+            refdesPrefix: "U"
+
+# 1:8 LVPECL Fanout Buffer 75fsRMS, QFN-32
+def SY58032U():
+    return create component:
+        pins: 29
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -1200, 1000, 2400
+            pin: 1, power, "VCC", -400, -1300, -400, -1200
+            pin: 2, power, "GND", 0, 1300, 0, 1200
+            pin: 3, input, "IN", -600, -500, -500, -500
+            pin: 4, "VT", -600, 400, -500, 400
+            pin: 5, "VREF-AC", -600, 500, -500, 500
+            pin: 6, input, "~{IN}", -600, -400, -500, -400
+            pin: 8, power, "VCC", -300, -1300, -300, -1200
+            pin: 9, power, "VCC", -200, -1300, -200, -1200
+            pin: 10, output, "~{Q7}", 600, 1100, 500, 1100
+            pin: 11, output, "Q7", 600, 1000, 500, 1000
+            pin: 12, output, "~{Q6}", 600, 800, 500, 800
+            pin: 13, output, "Q6", 600, 700, 500, 700
+            pin: 14, output, "~{Q5}", 600, 500, 500, 500
+            pin: 15, output, "Q5", 600, 400, 500, 400
+            pin: 16, power, "VCC", -100, -1300, -100, -1200
+            pin: 18, power, "VCC", 0, -1300, 0, -1200
+            pin: 19, output, "~{Q4}", 600, 200, 500, 200
+            pin: 20, output, "Q4", 600, 100, 500, 100
+            pin: 21, output, "~{Q3}", 600, -100, 500, -100
+            pin: 22, output, "Q3", 600, -200, 500, -200
+            pin: 23, power, "VCC", 100, -1300, 100, -1200
+            pin: 25, power, "VCC", 200, -1300, 200, -1200
+            pin: 26, output, "~{Q2}", 600, -400, 500, -400
+            pin: 27, output, "Q2", 600, -500, 500, -500
+            pin: 28, output, "~{Q1}", 600, -700, 500, -700
+            pin: 29, output, "Q1", 600, -800, 500, -800
+            pin: 30, output, "~{Q0}", 600, -1000, 500, -1000
+            pin: 31, output, "Q0", 600, -1100, 500, -1100
+            pin: 32, power, "VCC", 300, -1300, 300, -1200
+            label: params.refdes, 500, 1250, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias"
+            description: "1:8 LVPECL Fanout Buffer 75fsRMS, QFN-32"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/sy58032u.pdf"
+            value: "SY58032U"
+            refdesPrefix: "U"
+
+# Single LinCMOS Timer, TSSOP-14
+def TLC555xPW():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 3, input, "TRIG", -400, 200, -300, 200
+            pin: 5, output, "OUT", 400, 0, 300, 0
+            pin: 7, input, "~{RST}", -400, -200, -300, -200
+            pin: 8, input, "CONT", 0, -400, 0, -300
+            pin: 10, input, "THRES", -400, 100, -300, 100
+            pin: 12, input, "DISCH", -400, -100, -300, -100
+            pin: 14, power, "VDD", 100, -400, 100, -300
+            label: params.refdes, 100, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+            description: "Single LinCMOS Timer, TSSOP-14"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tlc555.pdf"
+            value: "TLC555xPW"
+            refdesPrefix: "U"
+
+# Timer, Nano Power, Watchdog, 35 nA, 100 ms to 7200 s, VDD 1.8V to 5.5V, Iout max 1mA
+def TPL5010():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -300, 900, 600
+            pin: 1, power, "VDD", 0, -400, 0, -300
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, input, "DELAY/M_RST", -600, 0, -500, 0
+            pin: 4, input, "DONE", 500, 0, 400, 0
+            pin: 5, output, "WAKE", 500, 100, 400, 100
+            pin: 6, output, "~{RST}", 500, -100, 400, -100
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Timer, Nano Power, Watchdog, 35 nA, 100 ms to 7200 s, VDD 1.8V to 5.5V, Iout max 1mA"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tpl5010.pdf"
+            value: "TPL5010"
+            refdesPrefix: "U"
+
+# Timer, Nano Power, Active-Low, 35 nA, 100 ms to 7200 s, VDD 1.8V to 5.5V, Iout max 1mA, SOT-23-6
+def TPL5110():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -300, 900, 700
+            pin: 1, power, "VDD", 0, -400, 0, -300
+            pin: 2, power, "GND", 0, 500, 0, 400
+            pin: 3, input, "DELAY/M_DRV", -600, 100, -500, 100
+            pin: 4, input, "DONE", 500, 100, 400, 100
+            pin: 5, output, "DRV", 500, 0, 400, 0
+            pin: 6, input, "EN/ONE_SHOT", -600, 0, -500, 0
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Timer, Nano Power, Active-Low, 35 nA, 100 ms to 7200 s, VDD 1.8V to 5.5V, Iout max 1mA, SOT-23-6"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tpl5110.pdf"
+            value: "TPL5110"
+            refdesPrefix: "U"
+
+# Timer, Nano Power, Active-High, 35 nA, 100 ms to 7200 s, VDD 1.8V to 5.5V, Iout max 1mA, SOT-23-6
+def TPL5111():
+    return create component:
+        pins: 6
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -500, -400, 900, 700
+            pin: 1, power, "VDD", 0, -500, 0, -400
+            pin: 2, power, "GND", 0, 400, 0, 300
+            pin: 3, input, "DELAY/M_DRV", -600, 0, -500, 0
+            pin: 4, input, "DONE", 500, 0, 400, 0
+            pin: 5, output, "~{DRV}", 500, -100, 400, -100
+            pin: 6, input, "EN/ONE_SHOT", -600, -100, -500, -100
+            label: params.refdes, -450, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_TO_SOT_SMD:SOT-23-6"
+            description: "Timer, Nano Power, Active-High, 35 nA, 100 ms to 7200 s, VDD 1.8V to 5.5V, Iout max 1mA, SOT-23-6"
+            datasheet: "http://www.ti.com/lit/ds/symlink/tpl5111.pdf"
+            value: "TPL5111"
+            refdesPrefix: "U"
+
+# Programmable Interval Timer, PDIP-24
+def _8253():
+    comp = _82C54()
+    comp.footprint = "Package_DIP:DIP-24_W15.24mm"
+    comp.datasheet = "http://www.cpcwiki.eu/imgs/e/e3/8253.pdf"
+    return comp
+
+# Programmable Interval Timer, PDIP-24
+def _8254():
+    comp = _82C54()
+    comp.footprint = "Package_DIP:DIP-24_W15.24mm"
+    comp.datasheet = "http://www.scs.stanford.edu/10wi-cs140/pintos/specs/8254.pdf"
+    return comp
+
+# 20V, Programmable Timer, SOIC-14
+def CD4541BM():
+    comp = CD4541BE()
+    comp.footprint = "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/cd4541b.pdf"
+    return comp
+
+# 20V, Programmable Timer, TSSOP-14
+def CD4541BPW():
+    comp = CD4541BE()
+    comp.footprint = "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+    comp.datasheet = "https://www.ti.com/lit/ds/symlink/cd4541b.pdf"
+    return comp
+
+# CMOS General Purpose Timer, 555 compatible, SOIC-8
+def ICM7555xB():
+    comp = NE555D()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.intersil.com/content/dam/Intersil/documents/icm7/icm7555-56.pdf"
+    return comp
+
+# CMOS General Purpose Timer, 555 compatible, PDIP-8
+def ICM7555xP():
+    comp = NE555D()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.intersil.com/content/dam/Intersil/documents/icm7/icm7555-56.pdf"
+    return comp
+
+# Dual CMOS General Purpose Timer, DIP-14/SOIC-14
+def ICM7556():
+    comp = LM556()
+    comp.datasheet = "http://www.intersil.com/content/dam/Intersil/documents/icm7/icm7555-56.pdf"
+    return comp
+
+# Timer, 555 compatible, SOIC-8
+def LM555xM():
+    comp = NE555D()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm555.pdf"
+    return comp
+
+# Precision Timer, 555 compatible, VSSOP-8
+def LM555xMM():
+    comp = NE555D()
+    comp.footprint = "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm555.pdf"
+    return comp
+
+# Timer, 555 compatible, PDIP-8
+def LM555xN():
+    comp = NE555D()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm555.pdf"
+    return comp
+
+# CMOS Timer, 555 compatible, SOIC-8
+def LMC555xM():
+    comp = NE555D()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lmc555.pdf"
+    return comp
+
+# CMOS Timer, 555 compatible, VSSOP-8
+def LMC555xMM():
+    comp = NE555D()
+    comp.footprint = "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lmc555.pdf"
+    return comp
+
+# CMOS Timer, 555 compatible, PDIP-8
+def LMC555xN():
+    comp = NE555D()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lmc555.pdf"
+    return comp
+
+# TimerBlox Monostable Pulse Generator (One Shot), Rising-edge input, retriggerable, TSOT-23-6
+def LTC6993xS6Negative2():
+    comp = LTC6993xS6Negative1()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/69931234fc.pdf"
+    return comp
+
+# TimerBlox Monostable Pulse Generator (One Shot), Falling-edge input, non-retriggerable, TSOT-23-6
+def LTC6993xS6Negative3():
+    comp = LTC6993xS6Negative1()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/69931234fc.pdf"
+    return comp
+
+# TimerBlox Monostable Pulse Generator (One Shot), Falling-edge input, retriggerable, TSOT-23-6
+def LTC6993xS6Negative4():
+    comp = LTC6993xS6Negative1()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/69931234fc.pdf"
+    return comp
+
+# TimerBlox Debouncer, Programmable, Noise Discriminator, Rising and Falling Edges, DFN-6
+def LTC6994xDCBNegative2():
+    comp = LTC6994xDCBNegative1()
+    comp.footprint = "Package_DFN_QFN:DFN-6-1EP_3x2mm_P0.5mm_EP1.65x1.35mm"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/699412fb.pdf"
+    return comp
+
+# TimerBlox Debouncer, Programmable, Noise Discriminator, Rising and Falling Edges, TSOT-23-6
+def LTC6994xS6Negative2():
+    comp = LTC6994xS6Negative1()
+    comp.footprint = "Package_TO_SOT_SMD:TSOT-23-6"
+    comp.datasheet = "https://www.analog.com/media/en/technical-documentation/data-sheets/699412fb.pdf"
+    return comp
+
+# 18V, Programmable Timer, SOIC-14
+def MC14541BD():
+    comp = CD4541BE()
+    comp.footprint = "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+    comp.datasheet = "https://www.onsemi.com/pdf/datasheet/mc14541b-d.pdf"
+    return comp
+
+# 18V, Programmable Timer, TSSOP-14
+def MC14541BDT():
+    comp = CD4541BE()
+    comp.footprint = "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+    comp.datasheet = "https://www.onsemi.com/pdf/datasheet/mc14541b-d.pdf"
+    return comp
+
+# Timer, 555 compatible, SOIC-8
+def MC1455B():
+    comp = NE555D()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.onsemi.com/pub/Collateral/MC1455-D.PDF"
+    return comp
+
+# Timer, 555 compatible, PDIP-8
+def MC1455P():
+    comp = NE555D()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "https://www.onsemi.com/pub/Collateral/MC1455-D.PDF"
+    return comp
+
+# Precision Timers, 555 compatible, SOIC-8
+def NA555D():
+    comp = NE555D()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ne555.pdf"
+    return comp
+
+# Precision Timers, 555 compatible, PDIP-8
+def NA555P():
+    comp = NE555D()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ne555.pdf"
+    return comp
+
+# Dual Precision Timers, DIP-14/SOIC-14/SSOP-14
+def NA556():
+    comp = LM556()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/se556.pdf"
+    return comp
+
+# Precision Timers, 555 compatible, PDIP-8
+def NE555P():
+    comp = NE555D()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ne555.pdf"
+    return comp
+
+# Dual Precision Timers, DIP-14/SOIC-14
+def NE556():
+    comp = LM556()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ne556.pdf"
+    return comp
+
+# 18V, Programmable Timer, AEC Q100, SOIC-14
+def NLV14541BD():
+    comp = CD4541BE()
+    comp.footprint = "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+    comp.datasheet = "https://www.onsemi.com/pdf/datasheet/mc14541b-d.pdf"
+    return comp
+
+# 18V, Programmable Timer, AEC Q100, TSSOP-14
+def NLV14541BDT():
+    comp = CD4541BE()
+    comp.footprint = "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+    comp.datasheet = "https://www.onsemi.com/pdf/datasheet/mc14541b-d.pdf"
+    return comp
+
+# Precision Timers, 555 compatible, SOIC-8
+def SA555D():
+    comp = NE555D()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ne555.pdf"
+    return comp
+
+# Precision Timers, 555 compatible, PDIP-8
+def SA555P():
+    comp = NE555D()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ne555.pdf"
+    return comp
+
+# Dual Precision Timers, DIP-14/SOIC-14
+def SA556():
+    comp = LM556()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ne556.pdf"
+    return comp
+
+# Precision Timers, 555 compatible, SOIC-8
+def SE555D():
+    comp = NE555D()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ne555.pdf"
+    return comp
+
+# Precision Timers, 555 compatible, PDIP-8
+def SE555P():
+    comp = NE555D()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ne555.pdf"
+    return comp
+
+# Dual Precision Timers, DIP-14/SOIC-14
+def SE556():
+    comp = LM556()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/ne556.pdf"
+    return comp
+
+# Tone Decoder/Phase-Locked Loop, DIP-8/SOIC-8
+def SE567():
+    comp = NE567()
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/lm567.pdf"
+    return comp
+
+# 1:8 400mV LVPECL Fanout Buffer 75fsRMS, QFN-32
+def SY58033U():
+    comp = SY58032U()
+    comp.footprint = "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/DeviceDoc/sy58033u.pdf"
+    return comp
+
+# Single LinCMOS Timer, 555 compatible, SOIC-8
+def TLC555xD():
+    comp = NE555D()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tlc555.pdf"
+    return comp
+
+# Single LinCMOS Timer, 555 compatible, PDIP-8
+def TLC555xP():
+    comp = NE555D()
+    comp.footprint = "Package_DIP:DIP-8_W7.62mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tlc555.pdf"
+    return comp
+
+# Single LinCMOS Timer, 555 compatible, VSSOP-8
+def TLC555xPS():
+    comp = NE555D()
+    comp.footprint = "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+    comp.datasheet = "http://www.ti.com/lit/ds/symlink/tlc555.pdf"
+    return comp

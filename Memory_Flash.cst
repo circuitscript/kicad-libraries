@@ -1,0 +1,1385 @@
+# KiCad Device Library - Converted to Circuitscript
+
+# PA28F400BX-T/B Flash EEProm 4-MBIT (256Kx16bits, 512Kx8bits) 5V, 12V Prog
+def _28F400():
+    return create component:
+        pins: 43
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -1300, 700, 2600
+            pin: 1, power, "VPP", 0, -1500, 0, -1300
+            pin: 3, input, "A17", -600, 500, -350, 500
+            pin: 4, input, "A7", -600, -500, -350, -500
+            pin: 5, input, "A6", -600, -600, -350, -600
+            pin: 6, input, "A5", -600, -700, -350, -700
+            pin: 7, input, "A4", -600, -800, -350, -800
+            pin: 8, input, "A3", -600, -900, -350, -900
+            pin: 9, input, "A2", -600, -1000, -350, -1000
+            pin: 10, input, "A1", -600, -1100, -350, -1100
+            pin: 11, input, "A0", -600, -1200, -350, -1200
+            pin: 12, input, "CE", -600, 800, -350, 800
+            pin: 13, power, "GND", -100, 1500, -100, 1300
+            pin: 14, input, "OE", -600, 900, -350, 900
+            pin: 15, io, "D0", 600, -1200, 350, -1200
+            pin: 16, io, "D8", 600, -400, 350, -400
+            pin: 17, io, "D1", 600, -1100, 350, -1100
+            pin: 18, io, "D9", 600, -300, 350, -300
+            pin: 19, io, "D2", 600, -1000, 350, -1000
+            pin: 20, io, "D10", 600, -200, 350, -200
+            pin: 21, io, "D3", 600, -900, 350, -900
+            pin: 22, io, "D11", 600, -100, 350, -100
+            pin: 23, power, "VCC", -100, -1500, -100, -1300
+            pin: 24, io, "D4", 600, -800, 350, -800
+            pin: 25, io, "D12", 600, 0, 350, 0
+            pin: 26, io, "D5", 600, -700, 350, -700
+            pin: 27, io, "D13", 600, 100, 350, 100
+            pin: 28, io, "D6", 600, -600, 350, -600
+            pin: 29, io, "D14", 600, 200, 350, 200
+            pin: 30, io, "D7", 600, -500, 350, -500
+            pin: 31, io, "A-1/D15", 600, 300, 350, 300
+            pin: 32, power, "GND", 0, 1500, 0, 1300
+            pin: 33, input, "BYTE", -600, 1200, -350, 1200
+            pin: 34, input, "A16", -600, 400, -350, 400
+            pin: 35, input, "A15", -600, 300, -350, 300
+            pin: 36, input, "A14", -600, 200, -350, 200
+            pin: 37, input, "A13", -600, 100, -350, 100
+            pin: 38, input, "A12", -600, 0, -350, 0
+            pin: 39, input, "A11", -600, -100, -350, -100
+            pin: 40, input, "A10", -600, -200, -350, -200
+            pin: 41, input, "A9", -600, -300, -350, -300
+            pin: 42, input, "A8", -600, -400, -350, -400
+            pin: 43, input, "WE", -600, 1000, -350, 1000
+            pin: 44, input, "PR", -600, 1100, -350, 1100
+            label: params.refdes, -200, -1425, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:PSOP-44_16.9x27.17mm_P1.27mm"
+            description: "PA28F400BX-T/B Flash EEProm 4-MBIT (256Kx16bits, 512Kx8bits) 5V, 12V Prog"
+            datasheet: "http://download.intel.com/design/archives/flash/docs/29045101.pdf"
+            value: "28F400"
+            refdesPrefix: "U"
+
+# Flash EEProm 128Ko (TSOP 32 pack.) 5V prog
+def _29F010NegativeTSOPNegativeSP():
+    return create component:
+        pins: 30
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -900, 700, 1800
+            pin: 1, input, "A11", -600, 300, -350, 300
+            pin: 2, input, "A9", -600, 100, -350, 100
+            pin: 3, input, "A8", -600, 0, -350, 0
+            pin: 4, input, "A13", -600, 500, -350, 500
+            pin: 5, input, "A14", -600, 600, -350, 600
+            pin: 7, input, "WE", 600, 300, 350, 300
+            pin: 8, input, "VCC", 50, -1200, 50, -900
+            pin: 10, input, "A16", -600, 800, -350, 800
+            pin: 11, input, "A15", -600, 700, -350, 700
+            pin: 12, input, "A12", -600, 400, -350, 400
+            pin: 13, input, "A7", -600, -100, -350, -100
+            pin: 14, input, "A6", -600, -200, -350, -200
+            pin: 15, input, "A5", -600, -300, -350, -300
+            pin: 16, input, "A4", -600, -400, -350, -400
+            pin: 17, input, "A3", -600, -500, -350, -500
+            pin: 18, input, "A2", -600, -600, -350, -600
+            pin: 19, input, "A1", -600, -700, -350, -700
+            pin: 20, input, "A0", -600, -800, -350, -800
+            pin: 21, io, "D0", 600, -800, 350, -800
+            pin: 22, io, "D1", 600, -700, 350, -700
+            pin: 23, io, "D2", 600, -600, 350, -600
+            pin: 24, input, "GND", 50, 1200, 50, 900
+            pin: 25, io, "D3", 600, -500, 350, -500
+            pin: 26, io, "D4", 600, -400, 350, -400
+            pin: 27, io, "D5", 600, -300, 350, -300
+            pin: 28, io, "D6", 600, -200, 350, -200
+            pin: 29, io, "D7", 600, -100, 350, -100
+            pin: 30, input, "CE", 600, 100, 350, 100
+            pin: 31, input, "A10", -600, 200, -350, 200
+            pin: 32, input, "OE", 600, 200, 350, 200
+            label: params.refdes, 270, -950, anchor="middle", vanchor="middle"
+        params:
+            description: "Flash EEProm 128Ko (TSOP 32 pack.) 5V prog"
+            value: "29F010-TSOP-SP"
+            refdesPrefix: "U"
+
+# Flash EEProm 512PP (TSOP 32) 3,3V
+def _29W040():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -900, 700, 2050
+            pin: 1, input, "A11", -600, 300, -350, 300
+            pin: 2, input, "A9", -600, 100, -350, 100
+            pin: 3, input, "A8", -600, 0, -350, 0
+            pin: 4, input, "A13", -600, 500, -350, 500
+            pin: 5, input, "A14", -600, 600, -350, 600
+            pin: 6, input, "A17", -600, 900, -350, 900
+            pin: 7, input, "WE", 600, 300, 350, 300
+            pin: 8, power, "VCC", 50, -1200, 50, -900
+            pin: 9, input, "A18", -600, 1000, -350, 1000
+            pin: 10, input, "A16", -600, 800, -350, 800
+            pin: 11, input, "A15", -600, 700, -350, 700
+            pin: 12, input, "A12", -600, 400, -350, 400
+            pin: 13, input, "A7", -600, -100, -350, -100
+            pin: 14, input, "A6", -600, -200, -350, -200
+            pin: 15, input, "A5", -600, -300, -350, -300
+            pin: 16, input, "A4", -600, -400, -350, -400
+            pin: 17, input, "A3", -600, -500, -350, -500
+            pin: 18, input, "A2", -600, -600, -350, -600
+            pin: 19, input, "A1", -600, -700, -350, -700
+            pin: 20, input, "A0", -600, -800, -350, -800
+            pin: 21, io, "D0", 600, -800, 350, -800
+            pin: 22, io, "D1", 600, -700, 350, -700
+            pin: 23, io, "D2", 600, -600, 350, -600
+            pin: 24, power, "GND", 50, 1450, 50, 1150
+            pin: 25, io, "D3", 600, -500, 350, -500
+            pin: 26, io, "D4", 600, -400, 350, -400
+            pin: 27, io, "D5", 600, -300, 350, -300
+            pin: 28, io, "D6", 600, -200, 350, -200
+            pin: 29, io, "D7", 600, -100, 350, -100
+            pin: 30, input, "CE", 600, 100, 350, 100
+            pin: 31, input, "A10", -600, 200, -350, 200
+            pin: 32, input, "OE", 600, 200, 350, 200
+            label: params.refdes, 270, -950, anchor="middle", vanchor="middle"
+        params:
+            description: "Flash EEProm 512PP (TSOP 32) 3,3V"
+            value: "29W040"
+            refdesPrefix: "U"
+
+# 4-Mbit (512k x 8-bit / 256k x 16-bit) CMOS 5.0 Volt-only Boot Sector Flash Memory, TSOP-48
+def AM29F400BxNegativexxEx():
+    return create component:
+        pins: 42
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1300, 800, 2600
+            pin: 1, input, "A15", -600, 300, -400, 300
+            pin: 2, input, "A14", -600, 200, -400, 200
+            pin: 3, input, "A13", -600, 100, -400, 100
+            pin: 4, input, "A12", -600, 0, -400, 0
+            pin: 5, input, "A11", -600, -100, -400, -100
+            pin: 6, input, "A10", -600, -200, -400, -200
+            pin: 7, input, "A9", -600, -300, -400, -300
+            pin: 8, input, "A8", -600, -400, -400, -400
+            pin: 11, input, "~{WE}", -600, 900, -400, 900
+            pin: 12, input, "~{RESET}", -600, 1200, -400, 1200
+            pin: 15, output, "RY/~{BY}", 600, 500, 400, 500
+            pin: 17, input, "A17", -600, 500, -400, 500
+            pin: 18, input, "A7", -600, -500, -400, -500
+            pin: 19, input, "A6", -600, -600, -400, -600
+            pin: 20, input, "A5", -600, -700, -400, -700
+            pin: 21, input, "A4", -600, -800, -400, -800
+            pin: 22, input, "A3", -600, -900, -400, -900
+            pin: 23, input, "A2", -600, -1000, -400, -1000
+            pin: 24, input, "A1", -600, -1100, -400, -1100
+            pin: 25, input, "A0", -600, -1200, -400, -1200
+            pin: 26, input, "~{CE}", -600, 700, -400, 700
+            pin: 27, power, "VSS", 0, 1500, 0, 1300
+            pin: 28, input, "~{OE}", -600, 800, -400, 800
+            pin: 29, io, "DQ0", 600, -1200, 400, -1200
+            pin: 30, io, "DQ8", 600, -400, 400, -400
+            pin: 31, io, "DQ1", 600, -1100, 400, -1100
+            pin: 32, io, "DQ9", 600, -300, 400, -300
+            pin: 33, io, "DQ2", 600, -1000, 400, -1000
+            pin: 34, io, "DQ10", 600, -200, 400, -200
+            pin: 35, io, "DQ3", 600, -900, 400, -900
+            pin: 36, io, "DQ11", 600, -100, 400, -100
+            pin: 37, power, "VCC", 0, -1500, 0, -1300
+            pin: 38, io, "DQ4", 600, -800, 400, -800
+            pin: 39, io, "DQ12", 600, 0, 400, 0
+            pin: 40, io, "DQ5", 600, -700, 400, -700
+            pin: 41, io, "DQ13", 600, 100, 400, 100
+            pin: 42, io, "DQ6", 600, -600, 400, -600
+            pin: 43, io, "DQ14", 600, 200, 400, 200
+            pin: 44, io, "DQ7", 600, -500, 400, -500
+            pin: 45, io, "DQ15/A-1", 600, 300, 400, 300
+            pin: 47, input, "~{BYTE}", -600, 1000, -400, 1000
+            pin: 48, input, "A16", -600, 400, -400, 400
+            label: params.refdes, -340, -1390, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-I-48_18.4x12mm_P0.5mm"
+            description: "4-Mbit (512k x 8-bit / 256k x 16-bit) CMOS 5.0 Volt-only Boot Sector Flash Memory, TSOP-48"
+            datasheet: "https://www.mouser.com/datasheet/2/380/AM29F400B_EOL_21505e8-9219.pdf"
+            value: "AM29F400Bx-xxEx"
+            refdesPrefix: "U"
+
+# 4-Mbit (512k x 8-bit / 256k x 16-bit) CMOS 5.0 Volt-only Boot Sector Flash Memory, SOP-44
+def AM29F400BxNegativexxSx():
+    return create component:
+        pins: 42
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1300, 800, 2600
+            pin: 2, output, "RY/~{BY}", 600, 500, 400, 500
+            pin: 3, input, "A17", -600, 500, -400, 500
+            pin: 4, input, "A7", -600, -500, -400, -500
+            pin: 5, input, "A6", -600, -600, -400, -600
+            pin: 6, input, "A5", -600, -700, -400, -700
+            pin: 7, input, "A4", -600, -800, -400, -800
+            pin: 8, input, "A3", -600, -900, -400, -900
+            pin: 9, input, "A2", -600, -1000, -400, -1000
+            pin: 10, input, "A1", -600, -1100, -400, -1100
+            pin: 11, input, "A0", -600, -1200, -400, -1200
+            pin: 12, input, "~{CE}", -600, 700, -400, 700
+            pin: 13, power, "VSS", 0, 1500, 0, 1300
+            pin: 14, input, "~{OE}", -600, 800, -400, 800
+            pin: 15, io, "DQ0", 600, -1200, 400, -1200
+            pin: 16, io, "DQ8", 600, -400, 400, -400
+            pin: 17, io, "DQ1", 600, -1100, 400, -1100
+            pin: 18, io, "DQ9", 600, -300, 400, -300
+            pin: 19, io, "DQ2", 600, -1000, 400, -1000
+            pin: 20, io, "DQ10", 600, -200, 400, -200
+            pin: 21, io, "DQ3", 600, -900, 400, -900
+            pin: 22, io, "DQ11", 600, -100, 400, -100
+            pin: 23, power, "VCC", 0, -1500, 0, -1300
+            pin: 24, io, "DQ4", 600, -800, 400, -800
+            pin: 25, io, "DQ12", 600, 0, 400, 0
+            pin: 26, io, "DQ5", 600, -700, 400, -700
+            pin: 27, io, "DQ13", 600, 100, 400, 100
+            pin: 28, io, "DQ6", 600, -600, 400, -600
+            pin: 29, io, "DQ14", 600, 200, 400, 200
+            pin: 30, io, "DQ7", 600, -500, 400, -500
+            pin: 31, io, "DQ15/A-1", 600, 300, 400, 300
+            pin: 33, input, "~{BYTE}", -600, 1000, -400, 1000
+            pin: 34, input, "A16", -600, 400, -400, 400
+            pin: 35, input, "A15", -600, 300, -400, 300
+            pin: 36, input, "A14", -600, 200, -400, 200
+            pin: 37, input, "A13", -600, 100, -400, 100
+            pin: 38, input, "A12", -600, 0, -400, 0
+            pin: 39, input, "A11", -600, -100, -400, -100
+            pin: 40, input, "A10", -600, -200, -400, -200
+            pin: 41, input, "A9", -600, -300, -400, -300
+            pin: 42, input, "A8", -600, -400, -400, -400
+            pin: 43, input, "~{WE}", -600, 900, -400, 900
+            pin: 44, input, "~{RESET}", -600, 1200, -400, 1200
+            label: params.refdes, -340, -1390, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOP-44_13.3x28.2mm_P1.27mm"
+            description: "4-Mbit (512k x 8-bit / 256k x 16-bit) CMOS 5.0 Volt-only Boot Sector Flash Memory, SOP-44"
+            datasheet: "https://www.mouser.com/datasheet/2/380/AM29F400B_EOL_21505e8-9219.pdf"
+            value: "AM29F400Bx-xxSx"
+            refdesPrefix: "U"
+
+# 128 Megabit (8 M x 16-Bit/4 M x 32-Bit), Simultaneous Operation Flash Memory with VersatileIO™ Control
+def AM29PDL128G():
+    return create component:
+        pins: 74
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -2100, 800, 4200
+            pin: 1, input, "A0", -700, -2000, -400, -2000
+            pin: 2, input, "A1", -700, -1900, -400, -1900
+            pin: 3, input, "A2", -700, -1800, -400, -1800
+            pin: 4, input, "A3", -700, -1700, -400, -1700
+            pin: 5, input, "A4", -700, -1600, -400, -1600
+            pin: 6, input, "A5", -700, -1500, -400, -1500
+            pin: 7, input, "A6", -700, -1400, -400, -1400
+            pin: 8, input, "A7", -700, -1300, -400, -1300
+            pin: 9, input, "A8", -700, -1200, -400, -1200
+            pin: 10, input, "A9", -700, -1100, -400, -1100
+            pin: 11, input, "A10", -700, -1000, -400, -1000
+            pin: 12, input, "A11", -700, -900, -400, -900
+            pin: 13, input, "A12", -700, -800, -400, -800
+            pin: 14, input, "A13", -700, -700, -400, -700
+            pin: 15, input, "A14", -700, -600, -400, -600
+            pin: 16, input, "A15", -700, -500, -400, -500
+            pin: 17, input, "A16", -700, -400, -400, -400
+            pin: 18, input, "A17", -700, -300, -400, -300
+            pin: 19, input, "A18", -700, -200, -400, -200
+            pin: 20, input, "A19", -700, -100, -400, -100
+            pin: 21, input, "A20", -700, 0, -400, 0
+            pin: 22, input, "A21", -700, 100, -400, 100
+            pin: 23, input, "CE#", -700, 300, -400, 300
+            pin: 24, input, "OE#", -700, 400, -400, 400
+            pin: 25, input, "WE#", -700, 500, -400, 500
+            pin: 26, input, "WP#", -700, 600, -400, 600
+            pin: 27, input, "RST#", -700, 700, -400, 700
+            pin: 28, input, "ACC", -700, 800, -400, 800
+            pin: 29, input, "WORD#", -700, 900, -400, 900
+            pin: 30, input, "VIO", -700, 1400, -400, 1400
+            pin: 31, input, "VIO", -700, 1500, -400, 1500
+            pin: 32, input, "VIO", -700, 1600, -400, 1600
+            pin: 33, input, "VIO", -700, 1700, -400, 1700
+            pin: 34, power, "VCC", -700, 1900, -400, 1900
+            pin: 35, power, "VCC", -700, 2000, -400, 2000
+            pin: 36, io, "DQ0", 700, -2000, 400, -2000
+            pin: 37, io, "DQ1", 700, -1900, 400, -1900
+            pin: 38, io, "DQ2", 700, -1800, 400, -1800
+            pin: 39, io, "DQ3", 700, -1700, 400, -1700
+            pin: 40, io, "DQ4", 700, -1600, 400, -1600
+            pin: 41, io, "DQ5", 700, -1500, 400, -1500
+            pin: 42, io, "DQ6", 700, -1400, 400, -1400
+            pin: 43, io, "DQ7", 700, -1300, 400, -1300
+            pin: 44, io, "DQ8", 700, -1200, 400, -1200
+            pin: 45, io, "DQ9", 700, -1100, 400, -1100
+            pin: 46, io, "DQ10", 700, -1000, 400, -1000
+            pin: 47, io, "DQ11", 700, -900, 400, -900
+            pin: 48, io, "DQ12", 700, -800, 400, -800
+            pin: 49, io, "DQ13", 700, -700, 400, -700
+            pin: 50, io, "DQ14", 700, -600, 400, -600
+            pin: 51, io, "DQ15", 700, -500, 400, -500
+            pin: 52, io, "DQ16", 700, -400, 400, -400
+            pin: 53, io, "DQ17", 700, -300, 400, -300
+            pin: 54, io, "DQ18", 700, -200, 400, -200
+            pin: 55, io, "DQ19", 700, -100, 400, -100
+            pin: 56, io, "DQ20", 700, 0, 400, 0
+            pin: 57, io, "DQ21", 700, 100, 400, 100
+            pin: 58, io, "DQ22", 700, 200, 400, 200
+            pin: 59, io, "DQ23", 700, 300, 400, 300
+            pin: 60, io, "DQ24", 700, 400, 400, 400
+            pin: 61, io, "DQ25", 700, 500, 400, 500
+            pin: 62, io, "DQ26", 700, 600, 400, 600
+            pin: 63, io, "DQ27", 700, 700, 400, 700
+            pin: 64, io, "DQ28", 700, 800, 400, 800
+            pin: 65, io, "DQ29", 700, 900, 400, 900
+            pin: 66, io, "DQ30", 700, 1000, 400, 1000
+            pin: 67, io, "DQ31/A-1", 700, 1100, 400, 1100
+            pin: 68, output, "RY/BY#", 700, 1300, 400, 1300
+            pin: 69, power, "VSS", 700, 1500, 400, 1500
+            pin: 70, power, "VSS", 700, 1600, 400, 1600
+            pin: 71, power, "VSS", 700, 1700, 400, 1700
+            pin: 72, "VSS", 700, 1800, 400, 1800
+            pin: 73, power, "VSS", 700, 1900, 400, 1900
+            pin: 74, power, "VSS", 700, 2000, 400, 2000
+            label: params.refdes, 0, 2150, anchor="middle", vanchor="middle"
+        params:
+            description: "128 Megabit (8 M x 16-Bit/4 M x 32-Bit), Simultaneous Operation Flash Memory with VersatileIO™ Control"
+            value: "AM29PDL128G"
+            refdesPrefix: "U"
+
+# 4-Mbit, 1.65V Minimum SPI Serial Flash Memory with Dual-I/O, WLCSP-8
+def AT25DF041xNegativeUxNNegativex():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, input, "SCK", -400, -200, -300, -200
+            pin: 3, io, "SI/IO0", -400, -100, -300, -100
+            pin: 4, io, "SO/IO1", -400, 0, -300, 0
+            pin: 5, io, "~{WP}", -400, 100, -300, 100
+            pin: 6, io, "~{HOLD}", -400, 200, -300, 200
+            pin: 7, power, "VCC", 0, -500, 0, -400
+            pin: 8, power, "GND", 0, 500, 0, 400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:WLCSP-8_1.58x1.63x0.35mm_Layout3x5_P0.35x0.4mm_Ball0.25mm_Pad0.25mm_NSMD"
+            description: "4-Mbit, 1.65V Minimum SPI Serial Flash Memory with Dual-I/O, WLCSP-8"
+            datasheet: "http://www.adestotech.com/wp-content/uploads/DS-AT25DF041B_040.pdf"
+            value: "AT25DF041x-UxN-x"
+            refdesPrefix: "U"
+
+# 8-Mbit, 2.5V Minimum SPI Serial Flash Memory with Dual-I/O and Quad-I/O Support, SOIC-8
+def AT25SF081NegativeSSHDNegativeX():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "SO/IO1", -400, 0, -300, 0
+            pin: 3, io, "~{WP}/IO2", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "SI/IO0", -400, -100, -300, -100
+            pin: 6, input, "SCK", -400, -200, -300, -200
+            pin: 7, io, "~{HOLD}/IO3", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "8-Mbit, 2.5V Minimum SPI Serial Flash Memory with Dual-I/O and Quad-I/O Support, SOIC-8"
+            datasheet: "https://www.adestotech.com/wp-content/uploads/DS-AT25SF081_045.pdf"
+            value: "AT25SF081-SSHD-X"
+            refdesPrefix: "U"
+
+# 8-Mbit, 2.5V Minimum SPI Serial Flash Memory with Dual-I/O and Quad-I/O Support, TSSOP-8
+def AT25SF081NegativeXMHDNegativeX():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "SO/IO1", -400, 0, -300, 0
+            pin: 3, io, "~{WP}/IO2", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "SI/IO0", -400, -100, -300, -100
+            pin: 6, input, "SCK", -400, -200, -300, -200
+            pin: 7, io, "~{HOLD}/IO3", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
+            description: "8-Mbit, 2.5V Minimum SPI Serial Flash Memory with Dual-I/O and Quad-I/O Support, TSSOP-8"
+            datasheet: "https://www.adestotech.com/wp-content/uploads/DS-AT25SF081_045.pdf"
+            value: "AT25SF081-XMHD-X"
+            refdesPrefix: "U"
+
+# 32-Mbit, 1.7V 2.5V Minimum SPI Serial Flash Memory with Dual-I/O and Quad-I/O Support, WLCSP-8
+def AT25SL321NegativeU():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, input, "SCK", -400, -200, -300, -200
+            pin: 3, io, "SI/IO0", -400, -100, -300, -100
+            pin: 4, io, "SO/IO1", -400, 0, -300, 0
+            pin: 5, io, "~{WP}/IO2", -400, 100, -300, 100
+            pin: 6, io, "~{HOLD}/IO3", -400, 200, -300, 200
+            pin: 7, power, "VCC", 0, -500, 0, -400
+            pin: 8, power, "GND", 0, 500, 0, 400
+            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_CSP:WLCSP-8_1.551x2.284mm_Layout2x4_P0.5mm"
+            description: "32-Mbit, 1.7V 2.5V Minimum SPI Serial Flash Memory with Dual-I/O and Quad-I/O Support, WLCSP-8"
+            datasheet: "https://www.adestotech.com/wp-content/uploads/AT25SL321_112.pdf"
+            value: "AT25SL321-U"
+            refdesPrefix: "U"
+
+# 16Mb Serial DataFlash, 2.7V Vcc, PLCC-32
+def AT45DB161NegativeJC():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 4, input, "~{CS}", -400, 100, -300, 100
+            pin: 5, input, "SCK", -400, 200, -300, 200
+            pin: 6, input, "SI", -400, -200, -300, -200
+            pin: 7, output, "SO", 400, -200, 300, -200
+            pin: 27, output, "RDY/~{BUSY}", 400, 0, 300, 0
+            pin: 28, input, "~{RESET}", -400, -100, -300, -100
+            pin: 29, input, "~{WP}", -400, 0, -300, 0
+            pin: 32, power, "VCC", 0, -400, 0, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LCC:PLCC-32_11.4x14.0mm_P1.27mm"
+            description: "16Mb Serial DataFlash, 2.7V Vcc, PLCC-32"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/doc0807.pdf"
+            value: "AT45DB161-JC"
+            refdesPrefix: "U"
+
+# 16Mb Serial DataFlash, 2.7V Vcc, SOIC-28
+def AT45DB161NegativeRC():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, power, "GND", 0, 400, 0, 300
+            pin: 4, input, "~{CS}", -400, 100, -300, 100
+            pin: 5, input, "SCK", -400, 200, -300, 200
+            pin: 6, input, "SI", -400, -200, -300, -200
+            pin: 7, output, "SO", 400, -200, 300, -200
+            pin: 23, output, "RDY/~{BUSY}", 400, 0, 300, 0
+            pin: 24, input, "~{RESET}", -400, -100, -300, -100
+            pin: 25, input, "~{WP}", -400, 0, -300, 0
+            pin: 28, power, "VCC", 0, -400, 0, -300
+            label: params.refdes, -250, -340, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-28W_8.7x18.25mm_P1.27mm"
+            description: "16Mb Serial DataFlash, 2.7V Vcc, SOIC-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/doc0807.pdf"
+            value: "AT45DB161-RC"
+            refdesPrefix: "U"
+
+# 16Mb Serial DataFlash, 2.7V Vcc, TSOP-28
+def AT45DB161NegativeTC():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, output, "RDY/~{BUSY}", 400, 0, 300, 0
+            pin: 2, input, "~{RESET}", -400, -100, -300, -100
+            pin: 3, input, "~{WP}", -400, 0, -300, 0
+            pin: 6, power, "VCC", 0, -400, 0, -300
+            pin: 7, power, "GND", 0, 400, 0, 300
+            pin: 11, input, "~{CS}", -400, 100, -300, 100
+            pin: 12, input, "SCK", -400, 200, -300, 200
+            pin: 13, input, "SI", -400, -200, -300, -200
+            pin: 14, output, "SO", 400, -200, 300, -200
+            label: params.refdes, -250, -340, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:TSOP-28_11.8x8mm_P0.55mm"
+            description: "16Mb Serial DataFlash, 2.7V Vcc, TSOP-28"
+            datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/doc0807.pdf"
+            value: "AT45DB161-TC"
+            refdesPrefix: "U"
+
+# 16Mb Serial DataFlash, 2.5V Vcc, SOIC-8
+def AT45DB161DNegativeSU():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -300, 600, 600
+            pin: 1, input, "SI", -400, -200, -300, -200
+            pin: 2, input, "SCK", -400, 200, -300, 200
+            pin: 3, io, "~{RESET}", -400, -100, -300, -100
+            pin: 4, input, "~{CS}", -400, 100, -300, 100
+            pin: 5, input, "~{WP}", -400, 0, -300, 0
+            pin: 6, power, "VCC", 0, -400, 0, -300
+            pin: 7, power, "GND", 0, 400, 0, 300
+            pin: 8, output, "SO", 400, -200, 300, -200
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+            description: "16Mb Serial DataFlash, 2.5V Vcc, SOIC-8"
+            datasheet: "https://www.mouser.com/datasheet/2/698/doc3500-2956563.pdf"
+            value: "AT45DB161D-SU"
+            refdesPrefix: "U"
+
+# 1Mbit, 3.0V Standard and Dual Serial Flash, JEITA SOIC-8 (SOP-8)
+def GD25D10CT():
+    return create component:
+        pins: 7
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, output, "O1/SO", -400, 0, -300, 0
+            pin: 3, input, "~{WP}", -400, 100, -300, 100
+            pin: 4, power, "VSS", 0, 500, 0, 400
+            pin: 5, io, "SI/IO0", -400, -100, -300, -100
+            pin: 6, input, "SCLK", -400, -200, -300, -200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:JEITA_SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "1Mbit, 3.0V Standard and Dual Serial Flash, JEITA SOIC-8 (SOP-8)"
+            datasheet: "http://www.elm-tech.com/en/products/spi-flash-memory/gd25d10/gd25d10.pdf"
+            value: "GD25D10CT"
+            refdesPrefix: "U"
+
+# 3.0V, Standard/Dual/Quad Serial Flash, WSON-8
+def GD25QxxxEY():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -500, 800, 1000
+            pin: 1, input, "~{CS}", -500, -300, -400, -300
+            pin: 2, io, "SO/IO1", -500, 0, -400, 0
+            pin: 3, io, "~{WP}/IO2", -500, 100, -400, 100
+            pin: 4, power, "VSS", 0, 600, 0, 500
+            pin: 5, io, "SI/IO0", -500, -100, -400, -100
+            pin: 6, input, "SCLK", -500, -200, -400, -200
+            pin: 7, io, "~{HOLD}/~{RESET}/IO3", -500, 200, -400, 200
+            pin: 8, power, "VCC", 0, -600, 0, -500
+            pin: 9, "PAD", 100, 600, 100, 500
+            label: params.refdes, -370, -550, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm"
+            description: "3.0V, Standard/Dual/Quad Serial Flash, WSON-8"
+            datasheet: "https://www.lcsc.com/datasheet/lcsc_datasheet_2201241400_GigaDevice-Semicon-Beijing-GD25Q256EYIGR_C2927043.pdf"
+            value: "GD25QxxxEY"
+            refdesPrefix: "U"
+
+# 256-Mbit, 1.8V SPI Serial Flash Memory with Dual-I/O and Quad-I/O Support, SOIC-16
+def IS25WP256DNegativexM():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -400, 800, 800
+            pin: 1, io, "~{HOLD}/IO3", -500, 200, -400, 200
+            pin: 2, power, "VCC", 0, -500, 0, -400
+            pin: 3, input, "~{RESET}/NC", 500, 100, 400, 100
+            pin: 7, input, "~{CE}", -500, 0, -400, 0
+            pin: 8, io, "SO/IO1", 500, -200, 400, -200
+            pin: 9, io, "~{WP}/IO2", -500, 100, -400, 100
+            pin: 10, power, "GND", 0, 500, 0, 400
+            pin: 15, io, "SI/IO0", -500, -200, -400, -200
+            pin: 16, input, "SCK", -500, -100, -400, -100
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+            description: "256-Mbit, 1.8V SPI Serial Flash Memory with Dual-I/O and Quad-I/O Support, SOIC-16"
+            datasheet: "http://www.issi.com/WW/pdf/IS25LP(WP)256D.pdf"
+            value: "IS25WP256D-xM"
+            refdesPrefix: "U"
+
+# 32Mb, Dual I/O, 4KB Subsector Erase, 3V Serial Flash Memory with 75 MHz SPI Bus Interface, DFN-8
+def M25PX32NegativeVMP():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{S}", -400, -300, -300, -300
+            pin: 2, io, "DQ1", -400, 0, -300, 0
+            pin: 3, input, "~{W}/V_{PP}", -400, 100, -300, 100
+            pin: 4, power, "V_{SS}", 0, 500, 0, 400
+            pin: 5, io, "DQ0", -400, -100, -300, -100
+            pin: 6, input, "C", -400, -200, -300, -200
+            pin: 7, input, "~{HOLD}", -400, 200, -300, 200
+            pin: 8, power, "V_{CC}", 0, -500, 0, -400
+            pin: 9, power, "PAD/V_{SS}", 100, 500, 100, 400
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:DFN-S-8-1EP_6x5mm_P1.27mm"
+            description: "32Mb, Dual I/O, 4KB Subsector Erase, 3V Serial Flash Memory with 75 MHz SPI Bus Interface, DFN-8"
+            datasheet: "https://www.mouser.de/datasheet/2/671/M25PX32-1282938.pdf"
+            value: "M25PX32-VMP"
+            refdesPrefix: "U"
+
+# 32Mb, Dual I/O, 4KB Subsector Erase, 3V Serial Flash Memory with 75 MHz SPI Bus Interface, SOIC-8
+def M25PX32NegativeVMW():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{S}", -400, -300, -300, -300
+            pin: 2, io, "DQ1", -400, 0, -300, 0
+            pin: 3, input, "~{W}/V_{PP}", -400, 100, -300, 100
+            pin: 4, power, "V_{SS}", 0, 500, 0, 400
+            pin: 5, io, "DQ0", -400, -100, -300, -100
+            pin: 6, input, "C", -400, -200, -300, -200
+            pin: 7, input, "~{HOLD}", -400, 200, -300, 200
+            pin: 8, power, "V_{CC}", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+            description: "32Mb, Dual I/O, 4KB Subsector Erase, 3V Serial Flash Memory with 75 MHz SPI Bus Interface, SOIC-8"
+            datasheet: "https://www.mouser.de/datasheet/2/671/M25PX32-1282938.pdf"
+            value: "M25PX32-VMW"
+            refdesPrefix: "U"
+
+# Flash EEProm 512Ko (TSOP 40 pack.) 3,3V
+def M29W004():
+    return create component:
+        pins: 36
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -1050, 700, 2100
+            pin: 1, input, "A16", -600, 650, -350, 650
+            pin: 2, input, "A15", -600, 550, -350, 550
+            pin: 3, input, "A14", -600, 450, -350, 450
+            pin: 4, input, "A13", -600, 350, -350, 350
+            pin: 5, input, "A12", -600, 250, -350, 250
+            pin: 6, input, "A11", -600, 150, -350, 150
+            pin: 7, input, "A9", -600, -50, -350, -50
+            pin: 8, input, "A8", -600, -150, -350, -150
+            pin: 9, input, "WE", 600, 150, 350, 150
+            pin: 10, input, "Rst/B", 600, 550, 350, 550
+            pin: 12, output, "Busy", 600, 450, 350, 450
+            pin: 13, input, "A18", -600, 850, -350, 850
+            pin: 14, input, "A7", -600, -250, -350, -250
+            pin: 15, input, "A6", -600, -350, -350, -350
+            pin: 16, input, "A5", -600, -450, -350, -450
+            pin: 17, input, "A4", -600, -550, -350, -550
+            pin: 18, input, "A3", -600, -650, -350, -650
+            pin: 19, input, "A2", -600, -750, -350, -750
+            pin: 20, input, "A1", -600, -850, -350, -850
+            pin: 21, input, "A0", -600, -950, -350, -950
+            pin: 22, input, "CE", 600, -50, 350, -50
+            pin: 23, power, "GND", 50, 1300, 50, 1050
+            pin: 24, input, "OE", 600, 50, 350, 50
+            pin: 25, io, "D0", 600, -950, 350, -950
+            pin: 26, io, "D1", 600, -850, 350, -850
+            pin: 27, io, "D2", 600, -750, 350, -750
+            pin: 28, io, "D3", 600, -650, 350, -650
+            pin: 30, power, "VCC", -50, -1300, -50, -1050
+            pin: 31, power, "VCC", 50, -1300, 50, -1050
+            pin: 32, io, "D4", 600, -550, 350, -550
+            pin: 33, io, "D5", 600, -450, 350, -450
+            pin: 34, io, "D6", 600, -350, 350, -350
+            pin: 35, io, "D7", 600, -250, 350, -250
+            pin: 36, input, "A10", -600, 50, -350, 50
+            pin: 39, power, "GND", -50, 1300, -50, 1050
+            pin: 40, input, "A17", -600, 750, -350, 750
+            label: params.refdes, 270, -1100, anchor="middle", vanchor="middle"
+        params:
+            description: "Flash EEProm 512Ko (TSOP 40 pack.) 3,3V"
+            value: "M29W004"
+            refdesPrefix: "U"
+
+# Flash EEProm 1MO (TSOP 40 pack.) 3,3V
+def M29W008():
+    return create component:
+        pins: 37
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -350, -1050, 700, 2100
+            pin: 1, input, "A16", -600, 650, -350, 650
+            pin: 2, input, "A15", -600, 550, -350, 550
+            pin: 3, input, "A14", -600, 450, -350, 450
+            pin: 4, input, "A13", -600, 350, -350, 350
+            pin: 5, input, "A12", -600, 250, -350, 250
+            pin: 6, input, "A11", -600, 150, -350, 150
+            pin: 7, input, "A9", -600, -50, -350, -50
+            pin: 8, input, "A8", -600, -150, -350, -150
+            pin: 9, input, "WE", 600, 150, 350, 150
+            pin: 10, input, "Rst/B", 600, 550, 350, 550
+            pin: 12, output, "Busy", 600, 450, 350, 450
+            pin: 13, input, "A18", -600, 850, -350, 850
+            pin: 14, input, "A7", -600, -250, -350, -250
+            pin: 15, input, "A6", -600, -350, -350, -350
+            pin: 16, input, "A5", -600, -450, -350, -450
+            pin: 17, input, "A4", -600, -550, -350, -550
+            pin: 18, input, "A3", -600, -650, -350, -650
+            pin: 19, input, "A2", -600, -750, -350, -750
+            pin: 20, input, "A1", -600, -850, -350, -850
+            pin: 21, input, "A0", -600, -950, -350, -950
+            pin: 22, input, "CE", 600, -50, 350, -50
+            pin: 23, power, "GND", 50, 1300, 50, 1050
+            pin: 24, input, "OE", 600, 50, 350, 50
+            pin: 25, io, "D0", 600, -950, 350, -950
+            pin: 26, io, "D1", 600, -850, 350, -850
+            pin: 27, io, "D2", 600, -750, 350, -750
+            pin: 28, io, "D3", 600, -650, 350, -650
+            pin: 30, power, "VCC", -50, -1300, -50, -1050
+            pin: 31, power, "VCC", 50, -1300, 50, -1050
+            pin: 32, io, "D4", 600, -550, 350, -550
+            pin: 33, io, "D5", 600, -450, 350, -450
+            pin: 34, io, "D6", 600, -350, 350, -350
+            pin: 35, io, "D7", 600, -250, 350, -250
+            pin: 36, input, "A10", -600, 50, -350, 50
+            pin: 37, input, "A19", -600, 950, -350, 950
+            pin: 39, power, "GND", -50, 1300, -50, 1050
+            pin: 40, input, "A17", -600, 750, -350, 750
+            label: params.refdes, 270, -1100, anchor="middle", vanchor="middle"
+        params:
+            description: "Flash EEProm 1MO (TSOP 40 pack.) 3,3V"
+            value: "M29W008"
+            refdesPrefix: "U"
+
+# Micron 128M/256M/512M/1G/2Gbit, 1.8V Multiple I/O Serial NOR Flash Memory, W-PDFN-8
+def MT25QUxxxxxx1xW7():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{S}", -400, -300, -300, -300
+            pin: 2, io, "DQ1", -400, 0, -300, 0
+            pin: 3, input, "~{W}/DQ2", -400, 100, -300, 100
+            pin: 4, power, "VSS", 0, 500, 0, 400
+            pin: 5, io, "DQ0", -400, -100, -300, -100
+            pin: 6, input, "C", -400, -200, -300, -200
+            pin: 7, input, "~{RESET}/DQ3", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            pin: 9, power, "PAD", 100, 500, 100, 400
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_DFN_QFN:W-PDFN-8-1EP_6x5mm_P1.27mm_EP3x3mm"
+            description: "Micron 128M/256M/512M/1G/2Gbit, 1.8V Multiple I/O Serial NOR Flash Memory, W-PDFN-8"
+            datasheet: "https://media-www.micron.com/-/media/client/global/documents/products/data-sheet/nor-flash/serial-nor/mt25q/die-rev-a/mt25q_qljs_u_256_aba_0.pdf"
+            value: "MT25QUxxxxxx1xW7"
+            refdesPrefix: "U"
+
+# 32-Mbit, 3V (2.65V-3.6V) SPI Serial Flash Memory, SOIC-16
+def MX25L3233FM():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, io, "~{HOLD}/SIO3", -400, 200, -300, 200
+            pin: 2, power, "VCC", 0, -500, 0, -400
+            pin: 7, input, "~{CS}", -400, -300, -300, -300
+            pin: 8, io, "SO/SIO1", -400, 0, -300, 0
+            pin: 9, io, "~{WP}/SIO2", -400, 100, -300, 100
+            pin: 10, power, "GND", 0, 500, 0, 400
+            pin: 15, io, "SI/SIO0", -400, -100, -300, -100
+            pin: 16, input, "SCLK", -400, -200, -300, -200
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+            description: "32-Mbit, 3V (2.65V-3.6V) SPI Serial Flash Memory, SOIC-16"
+            datasheet: "https://www.macronix.com/Lists/Datasheet/Attachments/8377/MX25L3233F,%203V,%2032Mb,%20v1.1.pdf"
+            value: "MX25L3233FM"
+            refdesPrefix: "U"
+
+# 32-Mbit, 3V (2.65V-3.6V) SPI Serial Flash Memory, WSON-8
+def MX25L3233FZN():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "SO/SIO1", -400, 0, -300, 0
+            pin: 3, io, "~{WP}/SIO2", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "SI/SIO0", -400, -100, -300, -100
+            pin: 6, input, "SCLK", -400, -200, -300, -200
+            pin: 7, io, "~{HOLD}/SIO3", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            pin: 9, "EP", 100, 500, 100, 400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+            description: "32-Mbit, 3V (2.65V-3.6V) SPI Serial Flash Memory, WSON-8"
+            datasheet: "https://www.macronix.com/Lists/Datasheet/Attachments/8377/MX25L3233F,%203V,%2032Mb,%20v1.1.pdf"
+            value: "MX25L3233FZN"
+            refdesPrefix: "U"
+
+# 32-Mbit, Wide Range Voltage SPI Serial Flash Memory, JEITA SOIC-8 (SOP-8)
+def MX25R3235FM1xx0():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "SO/SIO1", -400, 0, -300, 0
+            pin: 3, io, "~{WP}/SIO2", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "SI/SIO0", -400, -100, -300, -100
+            pin: 6, input, "SCLK", -400, -200, -300, -200
+            pin: 7, io, "~{RESET}/SIO3", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:JEITA_SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "32-Mbit, Wide Range Voltage SPI Serial Flash Memory, JEITA SOIC-8 (SOP-8)"
+            datasheet: "http://www.macronix.com/Lists/Datasheet/Attachments/7534/MX25R3235F,%20Wide%20Range,%2032Mb,%20v1.6.pdf"
+            value: "MX25R3235FM1xx0"
+            refdesPrefix: "U"
+
+# 32-Mbit, Wide Range Voltage SPI Serial Flash Memory, JEITA SOIC-8 (SOP-8)
+def MX25R3235FM1xx1():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "SO/SIO1", -400, 0, -300, 0
+            pin: 3, io, "~{WP}/SIO2", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "SI/SIO0", -400, -100, -300, -100
+            pin: 6, input, "SCLK", -400, -200, -300, -200
+            pin: 7, io, "~{HOLD}/SIO3", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:JEITA_SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "32-Mbit, Wide Range Voltage SPI Serial Flash Memory, JEITA SOIC-8 (SOP-8)"
+            datasheet: "https://www.macronix.com/Lists/Datasheet/Attachments/8755/MX25R3235F,%20Wide%20Range,%2032Mb,%20v1.8.pdf"
+            value: "MX25R3235FM1xx1"
+            refdesPrefix: "U"
+
+# 32-Mbit, Wide Range Voltage SPI Serial Flash Memory, SOIC-8 (SOP-8, 208 mil)
+def MX25R3235FM2xx0():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "SO/SIO1", -400, 0, -300, 0
+            pin: 3, io, "~{WP}/SIO2", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "SI/SIO0", -400, -100, -300, -100
+            pin: 6, input, "SCLK", -400, -200, -300, -200
+            pin: 7, io, "~{RESET}/SIO3", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+            description: "32-Mbit, Wide Range Voltage SPI Serial Flash Memory, SOIC-8 (SOP-8, 208 mil)"
+            datasheet: "https://www.macronix.com/Lists/Datasheet/Attachments/8755/MX25R3235F,%20Wide%20Range,%2032Mb,%20v1.8.pdf"
+            value: "MX25R3235FM2xx0"
+            refdesPrefix: "U"
+
+# 32-Mbit, Wide Range Voltage SPI Serial Flash Memory, SOIC-8 (SOP-8, 208 mil)
+def MX25R3235FM2xx1():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "SO/SIO1", -400, 0, -300, 0
+            pin: 3, io, "~{WP}/SIO2", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "SI/SIO0", -400, -100, -300, -100
+            pin: 6, input, "SCLK", -400, -200, -300, -200
+            pin: 7, io, "~{HOLD}/SIO3", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+            description: "32-Mbit, Wide Range Voltage SPI Serial Flash Memory, SOIC-8 (SOP-8, 208 mil)"
+            datasheet: "https://www.macronix.com/Lists/Datasheet/Attachments/8755/MX25R3235F,%20Wide%20Range,%2032Mb,%20v1.8.pdf"
+            value: "MX25R3235FM2xx1"
+            refdesPrefix: "U"
+
+# 32-Mbit, Wide Range Voltage SPI Serial Flash Memory, WSON-8
+def MX25R3235FZNxx0():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "SO/SIO1", -400, 0, -300, 0
+            pin: 3, io, "~{WP}/SIO2", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "SI/SIO0", -400, -100, -300, -100
+            pin: 6, input, "SCLK", -400, -200, -300, -200
+            pin: 7, io, "~{RESET}/SIO3", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+            description: "32-Mbit, Wide Range Voltage SPI Serial Flash Memory, WSON-8"
+            datasheet: "http://www.macronix.com/Lists/Datasheet/Attachments/7534/MX25R3235F,%20Wide%20Range,%2032Mb,%20v1.6.pdf"
+            value: "MX25R3235FZNxx0"
+            refdesPrefix: "U"
+
+# 32-Mbit, Wide Range Voltage SPI Serial Flash Memory, WSON-8
+def MX25R3235FZNxx1():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "SO/SIO1", -400, 0, -300, 0
+            pin: 3, io, "~{WP}/SIO2", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "SI/SIO0", -400, -100, -300, -100
+            pin: 6, input, "SCLK", -400, -200, -300, -200
+            pin: 7, io, "~{HOLD}/SIO3", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+            description: "32-Mbit, Wide Range Voltage SPI Serial Flash Memory, WSON-8"
+            datasheet: "http://www.macronix.com/Lists/Datasheet/Attachments/7534/MX25R3235F,%20Wide%20Range,%2032Mb,%20v1.6.pdf"
+            value: "MX25R3235FZNxx1"
+            refdesPrefix: "U"
+
+# 8-Mbit, 2.7 to 3.6V, SPI Flash Memory, SOIC-8
+def SST25VF080BNegative50Negative4xNegativeS2Ax():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CE}", -400, -300, -300, -300
+            pin: 2, output, "SO", -400, 0, -300, 0
+            pin: 3, input, "~{WP}", -400, 100, -300, 100
+            pin: 4, power, "VSS", 0, 500, 0, 400
+            pin: 5, input, "SI", -400, -100, -300, -100
+            pin: 6, input, "SCK", -400, -200, -300, -200
+            pin: 7, input, "~{HOLD}", -400, 200, -300, 200
+            pin: 8, power, "VDD", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+            description: "8-Mbit, 2.7 to 3.6V, SPI Flash Memory, SOIC-8"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20005045C.pdf"
+            value: "SST25VF080B-50-4x-S2Ax"
+            refdesPrefix: "U"
+
+# Silicon Storage Technology (SSF) 128k x 8 Flash ROM
+def SST39SF010():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1250, 800, 2400
+            pin: 1, input, "NC", -600, 600, -400, 600
+            pin: 2, input, "A16", -600, 400, -400, 400
+            pin: 3, input, "A15", -600, 300, -400, 300
+            pin: 4, input, "A12", -600, 0, -400, 0
+            pin: 5, input, "A7", -600, -500, -400, -500
+            pin: 6, input, "A6", -600, -600, -400, -600
+            pin: 7, input, "A5", -600, -700, -400, -700
+            pin: 8, input, "A4", -600, -800, -400, -800
+            pin: 9, input, "A3", -600, -900, -400, -900
+            pin: 10, input, "A2", -600, -1000, -400, -1000
+            pin: 11, input, "A1", -600, -1100, -400, -1100
+            pin: 12, input, "A0", -600, -1200, -400, -1200
+            pin: 13, io, "D0", 600, -1200, 400, -1200
+            pin: 14, io, "D1", 600, -1100, 400, -1100
+            pin: 15, io, "D2", 600, -1000, 400, -1000
+            pin: 16, power, "GND", 0, 1350, 0, 1150
+            pin: 17, io, "D3", 600, -900, 400, -900
+            pin: 18, io, "D4", 600, -800, 400, -800
+            pin: 19, io, "D5", 600, -700, 400, -700
+            pin: 20, io, "D6", 600, -600, 400, -600
+            pin: 21, io, "D7", 600, -500, 400, -500
+            pin: 22, input, "CE", -600, 1000, -400, 1000
+            pin: 23, input, "A10", -600, -200, -400, -200
+            pin: 24, input, "OE", -600, 1100, -400, 1100
+            pin: 25, input, "A11", -600, -100, -400, -100
+            pin: 26, input, "A9", -600, -300, -400, -300
+            pin: 27, input, "A8", -600, -400, -400, -400
+            pin: 28, input, "A13", -600, 100, -400, 100
+            pin: 29, input, "A14", -600, 200, -400, 200
+            pin: 30, input, "NC", -600, 500, -400, 500
+            pin: 31, input, "PGM", -600, 800, -400, 800
+            pin: 32, power, "VCC", 0, -1450, 0, -1250
+            label: params.refdes, 100, -1300, anchor="middle", vanchor="middle"
+        params:
+            description: "Silicon Storage Technology (SSF) 128k x 8 Flash ROM"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/25022B.pdf"
+            value: "SST39SF010"
+            refdesPrefix: "U"
+
+# Silicon Storage Technology (SSF) 256k x 8 Flash ROM
+def SST39SF020():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1250, 800, 2400
+            pin: 1, input, "NC", -600, 600, -400, 600
+            pin: 2, input, "A16", -600, 400, -400, 400
+            pin: 3, input, "A15", -600, 300, -400, 300
+            pin: 4, input, "A12", -600, 0, -400, 0
+            pin: 5, input, "A7", -600, -500, -400, -500
+            pin: 6, input, "A6", -600, -600, -400, -600
+            pin: 7, input, "A5", -600, -700, -400, -700
+            pin: 8, input, "A4", -600, -800, -400, -800
+            pin: 9, input, "A3", -600, -900, -400, -900
+            pin: 10, input, "A2", -600, -1000, -400, -1000
+            pin: 11, input, "A1", -600, -1100, -400, -1100
+            pin: 12, input, "A0", -600, -1200, -400, -1200
+            pin: 13, io, "D0", 600, -1200, 400, -1200
+            pin: 14, io, "D1", 600, -1100, 400, -1100
+            pin: 15, io, "D2", 600, -1000, 400, -1000
+            pin: 16, power, "GND", 0, 1350, 0, 1150
+            pin: 17, io, "D3", 600, -900, 400, -900
+            pin: 18, io, "D4", 600, -800, 400, -800
+            pin: 19, io, "D5", 600, -700, 400, -700
+            pin: 20, io, "D6", 600, -600, 400, -600
+            pin: 21, io, "D7", 600, -500, 400, -500
+            pin: 22, input, "CE", -600, 1000, -400, 1000
+            pin: 23, input, "A10", -600, -200, -400, -200
+            pin: 24, input, "OE", -600, 1100, -400, 1100
+            pin: 25, input, "A11", -600, -100, -400, -100
+            pin: 26, input, "A9", -600, -300, -400, -300
+            pin: 27, input, "A8", -600, -400, -400, -400
+            pin: 28, input, "A13", -600, 100, -400, 100
+            pin: 29, input, "A14", -600, 200, -400, 200
+            pin: 30, input, "A17", -600, 500, -400, 500
+            pin: 31, input, "PGM", -600, 800, -400, 800
+            pin: 32, power, "VCC", 0, -1450, 0, -1250
+            label: params.refdes, 100, -1300, anchor="middle", vanchor="middle"
+        params:
+            description: "Silicon Storage Technology (SSF) 256k x 8 Flash ROM"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/25022B.pdf"
+            value: "SST39SF020"
+            refdesPrefix: "U"
+
+# Silicon Storage Technology (SSF) 512k x 8 Flash ROM
+def SST39SF040():
+    return create component:
+        pins: 32
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -400, -1250, 800, 2400
+            pin: 1, input, "A18", -600, 600, -400, 600
+            pin: 2, input, "A16", -600, 400, -400, 400
+            pin: 3, input, "A15", -600, 300, -400, 300
+            pin: 4, input, "A12", -600, 0, -400, 0
+            pin: 5, input, "A7", -600, -500, -400, -500
+            pin: 6, input, "A6", -600, -600, -400, -600
+            pin: 7, input, "A5", -600, -700, -400, -700
+            pin: 8, input, "A4", -600, -800, -400, -800
+            pin: 9, input, "A3", -600, -900, -400, -900
+            pin: 10, input, "A2", -600, -1000, -400, -1000
+            pin: 11, input, "A1", -600, -1100, -400, -1100
+            pin: 12, input, "A0", -600, -1200, -400, -1200
+            pin: 13, io, "D0", 600, -1200, 400, -1200
+            pin: 14, io, "D1", 600, -1100, 400, -1100
+            pin: 15, io, "D2", 600, -1000, 400, -1000
+            pin: 16, power, "GND", 0, 1350, 0, 1150
+            pin: 17, io, "D3", 600, -900, 400, -900
+            pin: 18, io, "D4", 600, -800, 400, -800
+            pin: 19, io, "D5", 600, -700, 400, -700
+            pin: 20, io, "D6", 600, -600, 400, -600
+            pin: 21, io, "D7", 600, -500, 400, -500
+            pin: 22, input, "CE", -600, 1000, -400, 1000
+            pin: 23, input, "A10", -600, -200, -400, -200
+            pin: 24, input, "OE", -600, 1100, -400, 1100
+            pin: 25, input, "A11", -600, -100, -400, -100
+            pin: 26, input, "A9", -600, -300, -400, -300
+            pin: 27, input, "A8", -600, -400, -400, -400
+            pin: 28, input, "A13", -600, 100, -400, 100
+            pin: 29, input, "A14", -600, 200, -400, 200
+            pin: 30, input, "A17", -600, 500, -400, 500
+            pin: 31, input, "PGM", -600, 800, -400, 800
+            pin: 32, power, "VCC", 0, -1450, 0, -1250
+            label: params.refdes, 100, -1300, anchor="middle", vanchor="middle"
+        params:
+            description: "Silicon Storage Technology (SSF) 512k x 8 Flash ROM"
+            datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/25022B.pdf"
+            value: "SST39SF040"
+            refdesPrefix: "U"
+
+# 32Mbit / 4MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8 (208 mil)
+def W25Q32JVSS():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 700, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "DO/IO_{1}", -400, 0, -300, 0
+            pin: 3, io, "~{WP}/IO_{2}", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "DI/IO_{0}", -400, -100, -300, -100
+            pin: 6, input, "CLK", -400, -200, -300, -200
+            pin: 7, io, "~{HOLD}/~{RESET}/IO_{3}", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+            description: "32Mbit / 4MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8 (208 mil)"
+            datasheet: "http://www.winbond.com/resource-files/w25q32jv%20revg%2003272018%20plus.pdf"
+            value: "W25Q32JVSS"
+            refdesPrefix: "U"
+
+# 32Mbit / 4MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, WSON-8
+def W25Q32JVZP():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 700, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "DO/IO_{1}", -400, 0, -300, 0
+            pin: 3, io, "~{WP}/IO_{2}", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "DI/IO_{0}", -400, -100, -300, -100
+            pin: 6, input, "CLK", -400, -200, -300, -200
+            pin: 7, io, "~{HOLD}/~{RESET}/IO_{3}", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            pin: 9, "EP", 100, 500, 100, 400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm"
+            description: "32Mbit / 4MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, WSON-8"
+            datasheet: "http://www.winbond.com/resource-files/w25q32jv%20revg%2003272018%20plus.pdf"
+            value: "W25Q32JVZP"
+            refdesPrefix: "U"
+
+# 2Mbit / 256KiB Serial Flash memory, Standard/Dual I/O SPI, 2.3-3.6V, WSON-8
+def W25X20CLZP():
+    return create component:
+        pins: 9
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "DO/IO_{1}", -400, 0, -300, 0
+            pin: 3, io, "~{WP}", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "DI/IO_{0}", -400, -100, -300, -100
+            pin: 6, input, "CLK", -400, -200, -300, -200
+            pin: 7, io, "~{HOLD}", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            pin: 9, "EP", 100, 500, 100, 400
+            label: params.refdes, -300, -425, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm"
+            description: "2Mbit / 256KiB Serial Flash memory, Standard/Dual I/O SPI, 2.3-3.6V, WSON-8"
+            datasheet: "https://www.winbond.com/resource-files/w25x20cl_revf%2020150806.pdf"
+            value: "W25X20CLZP"
+            refdesPrefix: "U"
+
+# 4Mbit / 512KiB Serial Flash memory, Standard/Dual I/O SPI, 2.3-3.6V, SOIC-8 (150 mil)
+def W25X40CLSN():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -400, 600, 800
+            pin: 1, input, "~{CS}", -400, -300, -300, -300
+            pin: 2, io, "DO/IO_{1}", -400, 0, -300, 0
+            pin: 3, io, "~{WP}", -400, 100, -300, 100
+            pin: 4, power, "GND", 0, 500, 0, 400
+            pin: 5, io, "DI/IO_{0}", -400, -100, -300, -100
+            pin: 6, input, "CLK", -400, -200, -300, -200
+            pin: 7, io, "~{HOLD}", -400, 200, -300, 200
+            pin: 8, power, "VCC", 0, -500, 0, -400
+            label: params.refdes, -300, -420, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+            description: "4Mbit / 512KiB Serial Flash memory, Standard/Dual I/O SPI, 2.3-3.6V, SOIC-8 (150 mil)"
+            datasheet: "https://www.winbond.com/resource-files/W25X40CL_G%2020210505.pdf"
+            value: "W25X40CLSN"
+            refdesPrefix: "U"
+
+# 1Gbit NAND flash compliant with SD2.0 interface, 50Mhz 3.3V, LGA-8
+def XTSD01G():
+    return create component:
+        pins: 8
+        display: create graphic (params):
+            lineWidth: 10
+            rect: -300, -500, 600, 1000
+            pin: 1, io, "SD2", -400, -200, -300, -200
+            pin: 2, io, "SD3/~{CS}", -400, -100, -300, -100
+            pin: 3, input, "CLK", -400, 100, -300, 100
+            pin: 4, power, "VSS", 0, 600, 0, 500
+            pin: 5, input, "CMD/DI", -400, 0, -300, 0
+            pin: 6, io, "SD0/DO", -400, 200, -300, 200
+            pin: 7, io, "SD1", -400, 300, -300, 300
+            pin: 8, power, "VDD", 0, -600, 0, -500
+            label: params.refdes, -300, -600, anchor="middle", vanchor="middle"
+        params:
+            footprint: "Package_LGA:LGA-8_8x6mm_P1.27mm"
+            description: "1Gbit NAND flash compliant with SD2.0 interface, 50Mhz 3.3V, LGA-8"
+            datasheet: "https://datasheet.lcsc.com/lcsc/2005251034_XTX-XTSD08GLGEAG_C558840.pdf"
+            value: "XTSD01G"
+            refdesPrefix: "U"
+
+# 4-Mbit (512k x 8-bit / 256k x 16-bit) CMOS 5.0 Volt-only Boot Sector Flash Memory, SOP-44
+def AM29F400BBNegative90SC():
+    comp = AM29F400BxNegativexxSx()
+    comp.footprint = "Package_SO:SOP-44_13.3x28.2mm_P1.27mm"
+    comp.datasheet = "https://www.mouser.com/datasheet/2/380/AM29F400B_EOL_21505e8-9219.pdf"
+    return comp
+
+# 8-Mbit, 2.3V Minimum SPI Serial Flash Memory with Dual-I/O and Quad-I/O Support, SOIC-8
+def AT25SF081NegativeSSHFNegativeX():
+    comp = AT25SF081NegativeSSHDNegativeX()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.adestotech.com/wp-content/uploads/DS-AT25SF081_045.pdf"
+    return comp
+
+# 8-Mbit, 2.3V Minimum SPI Serial Flash Memory with Dual-I/O and Quad-I/O Support, TSSOP-8
+def AT25SF081NegativeXMHFNegativeX():
+    comp = AT25SF081NegativeXMHDNegativeX()
+    comp.footprint = "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
+    comp.datasheet = "https://www.adestotech.com/wp-content/uploads/DS-AT25SF081_045.pdf"
+    return comp
+
+# 16Mb Serial DataFlash, 2.7V Vcc, SOIC-28
+def AT45DB161BNegativeRC():
+    comp = AT45DB161NegativeRC()
+    comp.footprint = "Package_SO:SOIC-28W_8.7x18.25mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/doc2224.pdf"
+    return comp
+
+# 16Mb Serial DataFlash, 2.5V Vcc, SOIC-28
+def AT45DB161BNegativeRCNegative2_5():
+    comp = AT45DB161NegativeRC()
+    comp.footprint = "Package_SO:SOIC-28W_8.7x18.25mm_P1.27mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/doc2224.pdf"
+    return comp
+
+# 16Mb Serial DataFlash, 2.7V Vcc, TSOP-28
+def AT45DB161BNegativeTC():
+    comp = AT45DB161NegativeTC()
+    comp.footprint = "Package_SO:TSOP-28_11.8x8mm_P0.55mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/doc2224.pdf"
+    return comp
+
+# 16Mb Serial DataFlash, 2.5V Vcc, TSOP-28
+def AT45DB161BNegativeTCNegative2_5():
+    comp = AT45DB161NegativeTC()
+    comp.footprint = "Package_SO:TSOP-28_11.8x8mm_P0.55mm"
+    comp.datasheet = "http://ww1.microchip.com/downloads/en/devicedoc/doc2224.pdf"
+    return comp
+
+# 512kbit, 3.0V Standard and Dual Serial Flash, JEITA SOIC-8 (SOP-8)
+def GD25D05CT():
+    comp = GD25D10CT()
+    comp.footprint = "Package_SO:JEITA_SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "http://www.elm-tech.com/en/products/spi-flash-memory/gd25d10/gd25d10.pdf"
+    return comp
+
+# 32-Mbit, 3V (2.65V-3.6V) SPI Serial Flash Memory, JEITA SOIC-8 (SOP-8)
+def MX25L3233FM1():
+    comp = MX25R3235FM2xx1()
+    comp.footprint = "Package_SO:JEITA_SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.macronix.com/Lists/Datasheet/Attachments/8377/MX25L3233F,%203V,%2032Mb,%20v1.1.pdf"
+    return comp
+
+# 32-Mbit, 3V (2.65V-3.6V) SPI Serial Flash Memory, SOIC-8 (SOP-8, 208 mil)
+def MX25L3233FM2():
+    comp = MX25R3235FM2xx1()
+    comp.footprint = "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+    comp.datasheet = "https://www.macronix.com/Lists/Datasheet/Attachments/8933/MX25L3233F,%203V,%2032Mb,%20v1.7.pdf"
+    return comp
+
+# 64-Mbit, 2.5V Minimum SPI Serial Flash Memory with Dual-I/O and Quad-I/O Support, DFN-8
+def SST26VF064BxxNegativexxxxNegativeMF():
+    comp = AT25SF081NegativeXMHDNegativeX()
+    comp.footprint = "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+    comp.datasheet = "https://ww1.microchip.com/downloads/en/DeviceDoc/SST26VF064B-SST26VF064BA-2.5V-3.0V-64-Mbit-Serial-Quad-IO-Flash-Memory-Data-Sheet-DS20005119J.pdf"
+    return comp
+
+# 128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, WSON-8
+def W25Q128JVE():
+    comp = W25Q32JVZP()
+    comp.footprint = "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm"
+    comp.datasheet = "https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf"
+    return comp
+
+# 128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, WSON-8
+def W25Q128JVP():
+    comp = W25Q32JVZP()
+    comp.footprint = "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm"
+    comp.datasheet = "https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf"
+    return comp
+
+# 128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8
+def W25Q128JVS():
+    comp = W25Q32JVSS()
+    comp.footprint = "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+    comp.datasheet = "https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf"
+    return comp
+
+# 16Mbit / 2MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8 (208 mil)
+def W25Q16JVSS():
+    comp = W25Q32JVSS()
+    comp.footprint = "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+    comp.datasheet = "https://www.winbond.com/hq/support/documentation/levelOne.jsp?__locale=en&DocNo=DA00-W25Q16JV.1"
+    return comp
+
+# 2Mbit / 256KiB Serial Flash memory, Standard/Dual I/O SPI, 2.3-3.6V, SOIC-8
+def W25X20CLSN():
+    comp = W25X40CLSN()
+    comp.footprint = "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.winbond.com/resource-files/w25x20cl_revf%2020150806.pdf"
+    return comp
+
+# 4Mbit / 512KiB Serial Flash memory, Standard/Dual I/O SPI, 2.3-3.6V, SOIC-8 (208 mil)
+def W25X40CLSS():
+    comp = W25X40CLSN()
+    comp.footprint = "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+    comp.datasheet = "https://www.winbond.com/resource-files/W25X40CL_G%2020210505.pdf"
+    return comp
+
+# 4Mbit / 512KiB Serial Flash memory, Standard/Dual I/O SPI, 2.3-3.6V, JEITA SOIC-8 (SOP-8)
+def W25X40CLSV():
+    comp = W25X40CLSN()
+    comp.footprint = "Package_SO:JEITA_SOIC-8_3.9x4.9mm_P1.27mm"
+    comp.datasheet = "https://www.winbond.com/resource-files/W25X40CL_G%2020210505.pdf"
+    return comp
+
+# 2Gbit NAND flash compliant with SD2.0 interface, 50Mhz 3.3V, LGA-8
+def XTSD02G():
+    comp = XTSD01G()
+    comp.footprint = "Package_LGA:LGA-8_8x6mm_P1.27mm"
+    comp.datasheet = "https://datasheet.lcsc.com/lcsc/2005251034_XTX-XTSD08GLGEAG_C558840.pdf"
+    return comp
+
+# 4Gbit NAND flash compliant with SD2.0 interface, 50Mhz 3.3V, LGA-8
+def XTSD04G():
+    comp = XTSD01G()
+    comp.footprint = "Package_LGA:LGA-8_8x6mm_P1.27mm"
+    comp.datasheet = "https://datasheet.lcsc.com/lcsc/2005251034_XTX-XTSD08GLGEAG_C558840.pdf"
+    return comp
+
+# 8Gbit NAND flash compliant with SD2.0 interface, 50Mhz 3.3V, LGA-8
+def XTSD08G():
+    comp = XTSD01G()
+    comp.footprint = "Package_LGA:LGA-8_8x6mm_P1.27mm"
+    comp.datasheet = "https://datasheet.lcsc.com/lcsc/2005251034_XTX-XTSD08GLGEAG_C558840.pdf"
+    return comp
