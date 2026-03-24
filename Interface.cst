@@ -19,7 +19,7 @@ def _5PB1108PGxx():
             pin: 13, output, "Y2", 400, -200, 300, -200
             pin: 15, output, "Y3", 400, -100, 300, -100
             pin: 16, output, "Y1", 400, -300, 300, -300
-            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "1:8 LVCMOS High-Performance Clock Buffer, 1.8V to 3.3V, TSSOP-16"
@@ -74,7 +74,7 @@ def _6821():
             pin: 38, output, "~{IRQA}", -500, 800, -400, 800
             pin: 39, io, "CA2", 500, -200, 400, -200
             pin: 40, input, "CA1", 500, -300, 400, -300
-            label: params.refdes, -300, -1350, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -1350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Peripheral Interface Adapter 1MHz, DIP-40"
@@ -137,7 +137,7 @@ def _68230():
             pin: 46, io, "D2", -1000, -1300, -700, -1300
             pin: 47, io, "D3", -1000, -1200, -700, -1200
             pin: 48, io, "D4", -1000, -1100, -700, -1100
-            label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -150, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-48_W15.24mm"
             description: "PIT Parallel Interface and Timer"
@@ -192,7 +192,7 @@ def _68681():
             pin: 38, input, "IP5", 1000, 800, 700, 800
             pin: 39, input, "IP4", 1000, 700, 700, 700
             pin: 40, power, "VCC", 0, -1500, 0, -1350
-            label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -150, anchor="center", vanchor="center"
         params:
             description: "dual universal asynchronous receiver/transmitter with parallel port"
             datasheet: "https://www.nxp.com/docs/en/user-guide/MC68681UM.pdf"
@@ -254,7 +254,7 @@ def _68901_PLCC():
             pin: 50, output, "DTACK", -900, 800, -600, 800
             pin: 51, input, "DS", -900, -400, -600, -400
             pin: 52, input, "CS", -900, -500, -600, -500
-            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -100, anchor="center", vanchor="center"
         params:
             description: "Multi-Function Peripheral, USART, Four timers, 8 DIO, 16-source interrupt controller"
             datasheet: "https://www.nxp.com/docs/en/reference-manual/MC68901UM.pdf"
@@ -308,7 +308,7 @@ def _8237():
             pin: 38, io, "A5", 700, -1200, 550, -1200
             pin: 39, io, "A6", 700, -1100, 550, -1100
             pin: 40, io, "A7", 700, -1000, 550, -1000
-            label: params.refdes, -550, -1500, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1500, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Programmable DMA Controller, PDIP-40"
@@ -363,7 +363,7 @@ def _8255():
             pin: 38, io, "PA6", 700, -700, 550, -700
             pin: 39, io, "PA5", 700, -800, 550, -800
             pin: 40, io, "PA4", 700, -900, 550, -900
-            label: params.refdes, -550, -1500, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1500, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Programmable Peripheral Interface, PDIP-40"
@@ -406,7 +406,7 @@ def _8259():
             pin: 26, input, "~{INTA}", -600, 800, -450, 800
             pin: 27, input, "A0", -600, 100, -450, 100
             pin: 28, power, "VCC", 0, -1100, 0, -950
-            label: params.refdes, -400, -1000, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -1000, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-28_W15.24mm"
             description: "8259, Programmable Interrupt Controller, PDIP-28"
@@ -441,7 +441,7 @@ def _8288():
             pin: 18, input, "~{S2}", -700, -400, -550, -400
             pin: 19, input, "~{S0}", -700, -600, -550, -600
             pin: 20, power, "VCC", 0, -900, 0, -750
-            label: params.refdes, -550, -800, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -800, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-20_W7.62mm"
             description: "Bus Controller for Intel 8086/8088/80186/80188 microprocessors, DIP-20"
@@ -496,7 +496,7 @@ def _82C55A_PLCC():
             pin: 42, io, "PA6", 700, -700, 550, -700
             pin: 43, io, "PA5", 700, -800, 550, -800
             pin: 44, io, "PA4", 700, -900, 550, -900
-            label: params.refdes, -550, -1500, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1500, anchor="center", vanchor="center"
         params:
             footprint: "Package_LCC:PLCC-44"
             description: "CHMOS Programmable Peripheral Interface, PLCC-44"
@@ -509,10 +509,10 @@ def _88SE9125C0NegativeNAA():
     return create component:
         pins: 45
         display: create graphic (params):
-            label: "PCIe", 0, -50, anchor="middle", vanchor="middle"
+            label: "PCIe", 0, -50, anchor="center", vanchor="center"
             lineWidth: 10
             rect: -800, -1400, 1600, 2800
-            label: "SATA", 0, 50, anchor="middle", vanchor="middle"
+            label: "SATA", 0, 50, anchor="center", vanchor="center"
             pin: 5, power, "VDD", 400, -1500, 400, -1400
             pin: 9, power, "VDDIO", 100, -1500, 100, -1400
             pin: 17, io, "GPIO3", 900, 600, 800, 600
@@ -558,7 +558,7 @@ def _88SE9125C0NegativeNAA():
             pin: 73, power, "VDDIO", 300, -1500, 300, -1400
             pin: 74, io, "GPIO1", 900, 400, 800, 400
             pin: 75, io, "GPIO2", 900, 500, 800, 500
-            label: params.refdes, -900, -1450, anchor="middle", vanchor="middle"
+            label: params.refdes, -900, -1450, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:QFN-76-1EP_9x9mm_P0.4mm_EP3.8x3.8mm"
             description: "One-Lane PCIe SATA Two-Ports Controller, QFN-76"
@@ -583,7 +583,7 @@ def AD9833xRM():
             pin: 8, input, "~{FSYNC}", -600, 0, -500, 0
             pin: 9, power, "AGND", 100, 500, 100, 400
             pin: 10, output, "VOUT", 600, 100, 500, 100
-            label: params.refdes, -500, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "10 bit 25 MHz Programmable Waveform Generator, 2.3V to 5.5V, 12.65mW, MSOP-10"
@@ -618,7 +618,7 @@ def AD9834():
             pin: 18, power, "AGND", 100, 600, 100, 500
             pin: 19, output, "IOUT", 600, 300, 500, 300
             pin: 20, output, "IOUTB", 600, 200, 500, 200
-            label: params.refdes, -500, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "10 bit 75 MHz Complete Direct Digital Synthesizer, 2.3V to 5.5V, 20mW, TSSOP-20"
@@ -659,7 +659,7 @@ def AD9850():
             pin: 26, input, "D6", -600, 0, -500, 0
             pin: 27, input, "D5", -600, -100, -500, -100
             pin: 28, input, "D4", -600, -200, -500, -200
-            label: params.refdes, -500, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
             description: "CMOS, 125 MHz, Complete DDS Synthesizer, SSOP-28"
@@ -700,7 +700,7 @@ def AD9851():
             pin: 26, input, "D6", -600, 0, -500, 0
             pin: 27, input, "D5", -600, -100, -500, -100
             pin: 28, input, "D4", -600, -200, -500, -200
-            label: params.refdes, -500, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
             description: "CMOS, 180 MHz, DDS/DAC Synthesizer, SSOP-28"
@@ -730,30 +730,30 @@ def AD9910():
             line: 850, 800, 900, 800
             line: 900, 700, 850, 700
             path: "M", 900, 750, "L", 750, 600, "L", 450, 600, "L", 450, 900, "L", 750, 900, "L", 900, 750
-            label: "HIGH SPEED", -625, 0, anchor="middle", vanchor="middle"
-            label: "SERIAL", -600, 1275, anchor="middle", vanchor="middle"
-            label: "PARALLEL DATA", -525, 0, anchor="middle", vanchor="middle"
-            label: "DATA", -500, 1300, anchor="middle", vanchor="middle"
-            label: "INTERFACE", -425, 0, anchor="middle", vanchor="middle"
-            label: "INTERFACE", -400, 1300, anchor="middle", vanchor="middle"
-            label: "1024-", 150, -500, anchor="middle", vanchor="middle"
-            label: "ELEMENT", 150, -400, anchor="middle", vanchor="middle"
-            label: "RAM", 150, -300, anchor="middle", vanchor="middle"
-            label: "LINEAR", 150, 50, anchor="middle", vanchor="middle"
-            label: "RAMP", 150, 150, anchor="middle", vanchor="middle"
-            label: "GENERATOR", 150, 250, anchor="middle", vanchor="middle"
-            label: "1GBPS", 150, 650, anchor="middle", vanchor="middle"
-            label: "DDS", 150, 750, anchor="middle", vanchor="middle"
-            label: "CORE", 150, 850, anchor="middle", vanchor="middle"
-            label: "TIMING", 150, 1200, anchor="middle", vanchor="middle"
-            label: "AND", 150, 1300, anchor="middle", vanchor="middle"
-            label: "CONTROL", 150, 1400, anchor="middle", vanchor="middle"
-            label: "REFCLK", 150, 1850, anchor="middle", vanchor="middle"
-            label: "MULTIPLIER", 150, 1950, anchor="middle", vanchor="middle"
-            label: "DAC", 650, 800, anchor="middle", vanchor="middle"
+            label: "HIGH SPEED", -625, 0, anchor="center", vanchor="center"
+            label: "SERIAL", -600, 1275, anchor="center", vanchor="center"
+            label: "PARALLEL DATA", -525, 0, anchor="center", vanchor="center"
+            label: "DATA", -500, 1300, anchor="center", vanchor="center"
+            label: "INTERFACE", -425, 0, anchor="center", vanchor="center"
+            label: "INTERFACE", -400, 1300, anchor="center", vanchor="center"
+            label: "1024-", 150, -500, anchor="center", vanchor="center"
+            label: "ELEMENT", 150, -400, anchor="center", vanchor="center"
+            label: "RAM", 150, -300, anchor="center", vanchor="center"
+            label: "LINEAR", 150, 50, anchor="center", vanchor="center"
+            label: "RAMP", 150, 150, anchor="center", vanchor="center"
+            label: "GENERATOR", 150, 250, anchor="center", vanchor="center"
+            label: "1GBPS", 150, 650, anchor="center", vanchor="center"
+            label: "DDS", 150, 750, anchor="center", vanchor="center"
+            label: "CORE", 150, 850, anchor="center", vanchor="center"
+            label: "TIMING", 150, 1200, anchor="center", vanchor="center"
+            label: "AND", 150, 1300, anchor="center", vanchor="center"
+            label: "CONTROL", 150, 1400, anchor="center", vanchor="center"
+            label: "REFCLK", 150, 1850, anchor="center", vanchor="center"
+            label: "MULTIPLIER", 150, 1950, anchor="center", vanchor="center"
+            label: "DAC", 650, 800, anchor="center", vanchor="center"
             lineWidth: 10
             rect: -1100, -2400, 2200, 4800
-            label: "14-BIT", 650, 700, anchor="middle", vanchor="middle"
+            label: "14-BIT", 650, 700, anchor="center", vanchor="center"
             pin: 2, input, "PLL_LOOP_FILTER", -1200, 2000, -1100, 2000
             pin: 3, power, "AVDD_1V8", -100, -2500, -100, -2400
             pin: 4, power, "AGND", -200, 2500, -200, 2400
@@ -814,7 +814,7 @@ def AD9910():
             pin: 94, output, "REFCLK_OUT", 1200, 2300, 1100, 2300
             pin: 95, input, "XTAL_SEL", -1200, 2300, -1100, 2300
             pin: 101, power, "EP", 0, 2500, 0, 2400
-            label: params.refdes, -1100, -2450, anchor="middle", vanchor="middle"
+            label: params.refdes, -1100, -2450, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:TQFP-100-1EP_14x14mm_P0.5mm_EP5x5mm"
             description: "1 GSPS, 14-Bit, 3.3V CMOS, Direct Digital Synthesizer, QFP-100"
@@ -862,7 +862,7 @@ def AD9912():
             pin: 62, output, "SDO", -700, -700, -600, -700
             pin: 63, io, "SDIO", -700, -600, -600, -600
             pin: 64, input, "SCLK", -700, -500, -600, -500
-            label: params.refdes, -600, -950, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -950, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-64-1EP_9x9mm_P0.5mm_EP5.21x5.21mm"
             description: "1 GSPS, 14-bit DAC, Direct Digital Synthesizer, LFCSP-64"
@@ -902,7 +902,7 @@ def AD9951():
             pin: 44, power, "SYNC_IN", 700, 400, 550, 400
             pin: 45, output, "SYNC_CLK", -700, -500, -550, -500
             pin: 46, output, "OSK", 700, 500, 550, 500
-            label: params.refdes, -550, -1100, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1100, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:TQFP-48-1EP_7x7mm_P0.5mm_EP3.5x3.5mm"
             description: "14-Bit Direct Digital Synthesizer with 400MSPS DAC, 1.8V, TQFP48"
@@ -947,7 +947,7 @@ def AD9954():
             pin: 46, input, "OSK", 700, 500, 550, 500
             pin: 47, input, "PS0", 700, 700, 550, 700
             pin: 48, input, "PS1", 700, 800, 550, 800
-            label: params.refdes, -550, -1100, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1100, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:TQFP-48-1EP_7x7mm_P0.5mm_EP3.5x3.5mm"
             description: "14-Bit Direct Digital Synthesizer with 400MSPS DAC, 1.8V, TQFP48"
@@ -1028,7 +1028,7 @@ def AM26LS31CD():
             pin: 14, io, "4Y", 500, 600, 400, 600
             pin: 15, input, "4A", -500, 700, -400, 700
             pin: 16, power, "VDD", 0, -1000, 0, -900
-            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -950, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "32Mbps 3.3V RS485 Quad Line Drivers, SOIC-16"
@@ -1108,7 +1108,7 @@ def AM26LV32xD():
             pin: 14, input, "4A", -500, 600, -400, 600
             pin: 15, input, "4B", -500, 800, -400, 800
             pin: 16, power, "VDD", 0, -1000, 0, -900
-            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -950, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "32Mbps 3.3V RS485 Quad Line Receivers, SOIC-16"
@@ -1188,7 +1188,7 @@ def AM26LV32xNS():
             pin: 14, input, "4A", -500, 600, -400, 600
             pin: 15, input, "4B", -500, 800, -400, 800
             pin: 16, power, "VDD", 0, -1000, 0, -900
-            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -950, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16W_5.3x10.2mm_P1.27mm"
             description: "32Mbps 3.3V RS485 Quad Line Receivers, SO-16"
@@ -1212,7 +1212,7 @@ def CDCLVP1102RGT():
             pin: 10, output, "OUTN0", 500, -200, 400, -200
             pin: 11, output, "OUTP1", 500, 0, 400, 0
             pin: 12, output, "OUTN1", 500, 100, 400, 100
-            label: params.refdes, -300, -500, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -500, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias"
             description: "Two-LVPECL Output, High-Performance Clock Buffer, VQFN-16"
@@ -1247,7 +1247,7 @@ def CH376T():
             pin: 18, output, "SD_DO", 600, -200, 450, -200
             pin: 19, output, "SD_CK", 600, -100, 450, -100
             pin: 20, power, "VCC", -100, -900, -100, -750
-            label: params.refdes, -450, -800, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -800, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
             description: "File Management USB Flash Card SD Interface, SSOP-20"
@@ -1310,7 +1310,7 @@ def DS90C124():
             pin: 46, power, "VSSPR0", -400, 1500, -400, 1400
             pin: 47, power, "VDDPR0", -300, -1400, -300, -1300
             pin: 48, input, "REN", -700, -300, -600, -300
-            label: params.refdes, -570, -1350, anchor="middle", vanchor="middle"
+            label: params.refdes, -570, -1350, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:TQFP-48_7x7mm_P0.5mm"
             description: "DC-Balanced 24-Bit FPD-Link II Deserializer, TQFP-48"
@@ -1373,7 +1373,7 @@ def DS90C241():
             pin: 46, input, "DIN17", -800, 700, -700, 700
             pin: 47, input, "DIN18", -800, 800, -700, 800
             pin: 48, input, "DIN19", -800, 900, -700, 900
-            label: params.refdes, -660, -1150, anchor="middle", vanchor="middle"
+            label: params.refdes, -660, -1150, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:TQFP-48_7x7mm_P0.5mm"
             description: "DC-Balanced 24-Bit FPD-Link II Serializer, TQFP-48"
@@ -1388,8 +1388,8 @@ def DS90C402():
         display: create graphic (params):
             lineWidth: 10
             rect: -400, -500, 800, 1000
-            label: "R", -25, -200, anchor="middle", vanchor="middle"
-            label: "R", -25, 200, anchor="middle", vanchor="middle"
+            label: "R", -25, -200, anchor="center", vanchor="center"
+            label: "R", -25, 200, anchor="center", vanchor="center"
             line: -150, -300, -125, -300
             line: -150, -100, -125, -100
             line: -150, 100, -125, 100
@@ -1407,7 +1407,7 @@ def DS90C402():
             pin: 6, output, "RO2", 500, 200, 400, 200
             pin: 7, input, "RI2+", -500, 100, -400, 100
             pin: 8, input, "RI2-", -500, 300, -400, 300
-            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Dual LVDS Receiver, >155Mbps, 5V, SOIC-8"
@@ -1425,7 +1425,7 @@ def DS90LV011A():
             line: 75, -25, 75, -100
             line: 75, 70, 75, 100
             circle: 75, 50, 20
-            label: "D", -75, 0, anchor="middle", vanchor="middle"
+            label: "D", -75, 0, anchor="center", vanchor="center"
             line: -250, 0, -175, 0
             lineWidth: 10
             path: "M", -175, 150, "L", -175, -150, "L", 125, 0, "L", -175, 150
@@ -1436,7 +1436,7 @@ def DS90LV011A():
             pin: 3, output, "OUT-", 500, 100, 400, 100
             pin: 4, output, "OUT+", 500, -100, 400, -100
             pin: 5, input, "IN", -500, 0, -400, 0
-            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "LVDS Single High Speed Differential Driver, 400Mbps, SOT-23-5"
@@ -1457,8 +1457,8 @@ def DS90LV027A():
             line: 75, 270, 75, 300
             circle: 75, -150, 20
             circle: 75, 250, 20
-            label: "D1", -75, -200, anchor="middle", vanchor="middle"
-            label: "D2", -75, 200, anchor="middle", vanchor="middle"
+            label: "D1", -75, -200, anchor="center", vanchor="center"
+            label: "D2", -75, 200, anchor="center", vanchor="center"
             line: -250, -200, -175, -200
             line: -250, 200, -175, 200
             lineWidth: 10
@@ -1476,7 +1476,7 @@ def DS90LV027A():
             pin: 6, output, "DO+2", 500, 100, 400, 100
             pin: 7, output, "DO+1", 500, -300, 400, -300
             pin: 8, output, "DO-1", 500, -100, 400, -100
-            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "LVDS Dual High Speed Differential Driver, >600MBps, SOIC-8"
@@ -1530,7 +1530,7 @@ def FD1771():
             pin: 38, output, "DRQ", 500, -700, 400, -700
             pin: 39, input, "INTRQ", 500, -800, 400, -800
             pin: 40, power, "VDD", -100, -1000, -100, -900
-            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -950, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Floppy disk controller, DIP-40"
@@ -1549,8 +1549,8 @@ def FIN1019M():
             line: 75, 270, 75, 300
             circle: 75, 250, 20
             circle: 125, -100, 20
-            label: "D", -75, 200, anchor="middle", vanchor="middle"
-            label: "R", 0, -200, anchor="middle", vanchor="middle"
+            label: "D", -75, 200, anchor="center", vanchor="center"
+            label: "R", 0, -200, anchor="center", vanchor="center"
             line: -250, -200, -200, -200
             path: "M", -250, 0, "L", -50, 0, "L", -50, -120
             line: -250, 200, -175, 200
@@ -1573,7 +1573,7 @@ def FIN1019M():
             pin: 11, io, "DO-", 500, 300, 400, 300
             pin: 12, io, "DO+", 500, 100, 400, 100
             pin: 14, power, "VCC", -100, -600, -100, -500
-            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "3.3V LVDS High Speed Differential Driver/Receiver, 400Mbps, SOIC-14"
@@ -1592,8 +1592,8 @@ def FIN1019MTC():
             line: 75, 270, 75, 300
             circle: 75, 250, 20
             circle: 125, -100, 20
-            label: "D", -75, 200, anchor="middle", vanchor="middle"
-            label: "R", 0, -200, anchor="middle", vanchor="middle"
+            label: "D", -75, 200, anchor="center", vanchor="center"
+            label: "R", 0, -200, anchor="center", vanchor="center"
             line: -250, -200, -200, -200
             path: "M", -250, 0, "L", -50, 0, "L", -50, -120
             line: -250, 200, -175, 200
@@ -1616,7 +1616,7 @@ def FIN1019MTC():
             pin: 11, io, "DO-", 500, 300, 400, 300
             pin: 12, io, "DO+", 500, 100, 400, 100
             pin: 14, power, "VCC", -100, -600, -100, -500
-            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
             description: "3.3V LVDS High Speed Differential Driver/Receiver, 400Mbps, TSSOP-14"
@@ -1649,7 +1649,7 @@ def HT12D():
             pin: 17, input, "OSC1", 400, 300, 300, 300
             pin: 18, output, "VT", 400, -500, 300, -500
             pin: 19, power, "VDD", 0, -700, 0, -600
-            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOP-20_7.5x12.8mm_P1.27mm"
             description: "2^12 serial decoder, SOP-20"
@@ -1682,7 +1682,7 @@ def HT12E():
             pin: 17, input, "OSC1", 400, 300, 300, 300
             pin: 18, output, "DOUT", 400, -500, 300, -500
             pin: 19, power, "VDD", 0, -700, 0, -600
-            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOP-20_7.5x12.8mm_P1.27mm"
             description: "2^12 serial encoder, SOP-20"
@@ -1762,7 +1762,7 @@ def LTC1518():
             pin: 14, input, "A4", -500, 600, -400, 600
             pin: 15, input, "B4", -500, 800, -400, 800
             pin: 16, power, "VDD", 100, -1000, 100, -900
-            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -950, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "52Mbps Precision Delay RS485 Quad Line Receivers"
@@ -1803,7 +1803,7 @@ def LTC1519():
                 pin: 5, io, "Out2", 500, 100, 400, 100
                 pin: 6, input, "A2", -500, 0, -400, 0
                 pin: 7, input, "B2", -500, 200, -400, 200
-                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -450, anchor="center", vanchor="center"
         unit:
             pins: 7
             display: create graphic (params):
@@ -1834,13 +1834,13 @@ def LTC1519():
                 pin: 13, io, "Out4", 500, 100, 400, 100
                 pin: 14, input, "A4", -500, 0, -400, 0
                 pin: 15, input, "B4", -500, 200, -400, 200
-                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -450, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 8, power, "GND", 0, 300, 0, 200
                 pin: 16, power, "VDD", 0, -300, 0, -200
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "52Mbps Precision Delay RS485 Quad Line Receivers"
@@ -1909,7 +1909,7 @@ def LTC1688():
             pin: 14, output, "DO4A", 500, 500, 400, 500
             pin: 15, input, "DI4", -500, 600, -400, 600
             pin: 16, power, "VDD", 100, -900, 100, -800
-            label: params.refdes, -350, -850, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -850, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "100Mbps RS485 Hot Swapable Quad Drivers"
@@ -1947,7 +1947,7 @@ def LTC1689():
                 pin: 5, output, "DO2B", 500, 200, 400, 200
                 pin: 6, output, "DO2A", 500, 0, 400, 0
                 pin: 7, input, "DI2", -500, 100, -400, 100
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 7
             display: create graphic (params):
@@ -1975,13 +1975,13 @@ def LTC1689():
                 pin: 13, output, "DO4B", 500, 200, 400, 200
                 pin: 14, output, "DO4A", 500, 0, 400, 0
                 pin: 15, input, "DI4", -500, 100, -400, 100
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 8, power, "GND", 0, 300, 0, 200
                 pin: 16, power, "VDD", 0, -300, 0, -200
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "100Mbps RS485 Hot Swapable Quad Drivers"
@@ -2008,7 +2008,7 @@ def LTC6957xDDNegative1():
             pin: 10, output, "OUT1-", 400, -200, 300, -200
             pin: 11, output, "OUT1+", 400, -100, 300, -100
             pin: 12, input, "SD1", -400, 300, -300, 300
-            label: params.refdes, 300, 550, anchor="middle", vanchor="middle"
+            label: params.refdes, 300, 550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-12-1EP_3x3mm_P0.45mm_EP1.65x2.38mm"
             description: "Low Phase Noise, Dual Output Buffer/Driver/Logic Converter, LVPECL, DFN-12"
@@ -2035,7 +2035,7 @@ def LTC6957xDDNegative2():
             pin: 10, output, "OUT1-", 400, -200, 300, -200
             pin: 11, output, "OUT1+", 400, -100, 300, -100
             pin: 12, input, "SD1", -400, 300, -300, 300
-            label: params.refdes, 300, 550, anchor="middle", vanchor="middle"
+            label: params.refdes, 300, 550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-12-1EP_3x3mm_P0.45mm_EP1.65x2.38mm"
             description: "Low Phase Noise, Dual Output Buffer/Driver/Logic Converter, LVDS, DFN-12"
@@ -2062,7 +2062,7 @@ def LTC6957xDDNegative3():
             pin: 10, output, "OUT1", 400, -100, 300, -100
             pin: 11, power, "VDD", 100, -600, 100, -500
             pin: 12, input, "SD1", -400, 300, -300, 300
-            label: params.refdes, 300, 550, anchor="middle", vanchor="middle"
+            label: params.refdes, 300, 550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-12-1EP_3x3mm_P0.45mm_EP1.65x2.38mm"
             description: "Low Phase Noise, Dual Output Buffer/Driver/Logic Converter, CMOS In-Phase Outputs, DFN-12"
@@ -2089,7 +2089,7 @@ def LTC6957xMSNegative1():
             pin: 10, output, "OUT1-", 400, -200, 300, -200
             pin: 11, output, "OUT1+", 400, -100, 300, -100
             pin: 12, input, "SD1", -400, 300, -300, 300
-            label: params.refdes, 300, 550, anchor="middle", vanchor="middle"
+            label: params.refdes, 300, 550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-12_3x4.039mm_P0.65mm"
             description: "Low Phase Noise, Dual Output Buffer/Driver/Logic Converter, LVPECL, MSOP-12"
@@ -2116,7 +2116,7 @@ def LTC6957xMSNegative2():
             pin: 10, output, "OUT1-", 400, -200, 300, -200
             pin: 11, output, "OUT1+", 400, -100, 300, -100
             pin: 12, input, "SD1", -400, 300, -300, 300
-            label: params.refdes, 300, 550, anchor="middle", vanchor="middle"
+            label: params.refdes, 300, 550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-12_3x4.039mm_P0.65mm"
             description: "Low Phase Noise, Dual Output Buffer/Driver/Logic Converter, LVDS, MSOP-12"
@@ -2143,7 +2143,7 @@ def LTC6957xMSNegative3():
             pin: 10, output, "OUT1", 400, -100, 300, -100
             pin: 11, power, "VDD", 100, -600, 100, -500
             pin: 12, input, "SD1", -400, 300, -300, 300
-            label: params.refdes, 300, 550, anchor="middle", vanchor="middle"
+            label: params.refdes, 300, 550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-12_3x4.039mm_P0.65mm"
             description: "Low Phase Noise, Dual Output Buffer/Driver/Logic Converter, CMOS In-Phase Outputs, MSOP-12"
@@ -2162,7 +2162,7 @@ def MAX6816():
             pin: 2, input, "IN", -300, 0, -200, 0
             pin: 3, output, "OUT", 300, 0, 200, 0
             pin: 4, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-143"
             description: "Single Switch  Debouncer, SOT-143"
@@ -2198,7 +2198,7 @@ def MC100EPT22D():
             pin: 6, input, "D1", -400, 100, -300, 100
             pin: 7, input, "D0", -400, -100, -300, -100
             pin: 8, power, "VCC", 0, -500, 0, -400
-            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "3.3 V Dual LVTTL/LVCMOS to Differential LVPECL Translator, SOIC-8"
@@ -2234,7 +2234,7 @@ def MC100EPT22DT():
             pin: 6, input, "D1", -400, 100, -300, 100
             pin: 7, input, "D0", -400, -100, -300, -100
             pin: 8, power, "VCC", 0, -500, 0, -400
-            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-8_3x3mm_P0.65mm"
             description: "3.3 V Dual LVTTL/LVCMOS to Differential LVPECL Translator, TSSOP-8"
@@ -2280,7 +2280,7 @@ def MC6840():
             pin: 26, input, "~{G1}", 500, -700, 400, -700
             pin: 27, output, "O1", 500, -400, 400, -400
             pin: 28, input, "~{C1}", 500, -600, 400, -600
-            label: params.refdes, -100, -1125, anchor="middle", vanchor="middle"
+            label: params.refdes, -100, -1125, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-28_W15.24mm"
             description: "Motorola Programmable Timer Module, 1.0MHz, DIP-28"
@@ -2333,7 +2333,7 @@ def MC6843():
             pin: 38, input, "RDT", 500, -1000, 400, -1000
             pin: 39, output, "WDT", 500, -900, 400, -900
             pin: 40, input, "TRZ", 500, 100, 400, 100
-            label: params.refdes, -300, -1350, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -1350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Floppy Disc Controller, DIP-40"
@@ -2388,7 +2388,7 @@ def MC6844():
             pin: 38, input, "DGRNT", -700, 1100, -600, 1100
             pin: 39, input, "~{RESET}", -700, 200, -600, 200
             pin: 40, input, "E", -700, 400, -600, 400
-            label: params.refdes, -330, -1360, anchor="middle", vanchor="middle"
+            label: params.refdes, -330, -1360, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Direct Memory Access Controller 1MHz, DIP-40"
@@ -2412,7 +2412,7 @@ def NB3N551MN():
             pin: 7, power, "VDD", 0, -400, 0, -300
             pin: 8, input, "OE", -400, 100, -300, 100
             pin: 9, "EP", 100, 400, 100, 300
-            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.9x1.3mm"
             description: "1:4 Low Skew Clock Buffer, DFN-8"
@@ -2439,7 +2439,7 @@ def ONET1191PRGT():
             pin: 12, input, "VAR", 400, 300, 300, 300
             pin: 14, output, "DOUT-", 400, 100, 300, 100
             pin: 15, output, "DOUT+", 400, -100, 300, -100
-            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm"
             description: "11.3-Gbps Limiting Amplifier, VQFN-16"
@@ -2462,7 +2462,7 @@ def PCA9306():
             pin: 6, io, "SCL2", 400, 0, 300, 0
             pin: 7, power, "VREF2", 100, -500, 100, -400
             pin: 8, input, "EN", 400, -100, 300, -100
-            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -450, anchor="center", vanchor="center"
         params:
             description: "Dual bidirectional I2C Bus and SMBus voltage level translator"
             datasheet: "http://www.ti.com/lit/ds/symlink/pca9306.pdf"
@@ -2484,7 +2484,7 @@ def PCA9600D():
             pin: 6, input, "RY", 300, 200, 200, 200
             pin: 7, io, "SY", -300, 100, -200, 100
             pin: 8, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
             description: "Dual bidirectional bus buffer, SO-8"
@@ -2507,7 +2507,7 @@ def PCA9600DP():
             pin: 6, input, "RY", 300, 200, 200, 200
             pin: 7, io, "SY", -300, 100, -200, 100
             pin: 8, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-8_3x3mm_P0.65mm"
             description: "Dual bidirectional bus buffer, TSSOP-8"
@@ -2532,7 +2532,7 @@ def PCA9615DP():
             pin: 8, io, "DSDAP", 500, -200, 400, -200
             pin: 9, io, "DSDAM", 500, -100, 400, -100
             pin: 10, power, "V_{DD(B)}", 0, -400, 0, -300
-            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
             description: "Dual bidirectional hot-swap multipoint bus buffer, SO-8"
@@ -2723,7 +2723,7 @@ def PCI9030NegativePQFP176():
             pin: 174, io, "AD30", -1100, -500, -800, -500
             pin: 175, io, "AD29", -1100, -600, -800, -600
             pin: 176, power, "VSS", 600, 5300, 600, 5000
-            label: params.refdes, -760, -4950, anchor="middle", vanchor="middle"
+            label: params.refdes, -760, -4950, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:LQFP-176_24x24mm_P0.5mm"
             description: "PCI SMARTarget I/O Accelerator"
@@ -2896,7 +2896,7 @@ def S5933_PQ160():
             pin: 158, io, "AD24", -1100, -1600, -800, -1600
             pin: 159, io, "C/BE3#", -1100, -500, -800, -500
             pin: 160, input, "IDSEL", -1100, 600, -800, 600
-            label: params.refdes, -750, -4250, anchor="middle", vanchor="middle"
+            label: params.refdes, -750, -4250, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:PQFP-160_28x28mm_P0.65mm"
             description: "PCI 2.1 Compliant Master/Slave Device, PQFP-160"
@@ -2929,7 +2929,7 @@ def SI9986():
             pin: 6, input, "INB", -500, 200, -300, 200
             pin: 7, input, "INA", -500, -200, -300, -200
             pin: 8, input, "OUTA", 700, -200, 400, -200
-            label: params.refdes, -300, -500, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -500, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Integrated, buffered H-bridge with TTL compatible inputs, 1A, 12V, SOIC-8"
@@ -2960,7 +2960,7 @@ def SLB9660xT():
             pin: 24, power, "VDD", 100, -700, 100, -600
             pin: 26, io, "LAD0", -500, -300, -400, -300
             pin: 27, io, "SERIRQ", -500, 500, -400, 500
-            label: params.refdes, -380, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -380, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
             description: "Trusted Platform Module 1.2 with Low Pin Count interface, TSSOP-28"
@@ -3005,10 +3005,10 @@ def SN65LVDS047D():
             circle: 75, -200, 20
             circle: 75, 100, 20
             circle: 75, 400, 20
-            label: "D1", -35, -550, anchor="middle", vanchor="middle"
-            label: "D2", -35, -250, anchor="middle", vanchor="middle"
-            label: "D3", -35, 50, anchor="middle", vanchor="middle"
-            label: "D4", -35, 350, anchor="middle", vanchor="middle"
+            label: "D1", -35, -550, anchor="center", vanchor="center"
+            label: "D2", -35, -250, anchor="center", vanchor="center"
+            label: "D3", -35, 50, anchor="center", vanchor="center"
+            label: "D4", -35, 350, anchor="center", vanchor="center"
             line: -350, 600, -275, 600
             line: -350, 700, -320, 700
             lineWidth: 10
@@ -3034,7 +3034,7 @@ def SN65LVDS047D():
             pin: 14, output, "DOUT2+", 600, -300, 500, -300
             pin: 15, output, "DOUT1+", 600, -600, 500, -600
             pin: 16, output, "DOUT1-", 600, -500, 500, -500
-            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -850, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "Quad LVDS Differential Line Driver, 400Mbps, SOIC-16"
@@ -3079,10 +3079,10 @@ def SN65LVDS047PW():
             circle: 75, -200, 20
             circle: 75, 100, 20
             circle: 75, 400, 20
-            label: "D1", -35, -550, anchor="middle", vanchor="middle"
-            label: "D2", -35, -250, anchor="middle", vanchor="middle"
-            label: "D3", -35, 50, anchor="middle", vanchor="middle"
-            label: "D4", -35, 350, anchor="middle", vanchor="middle"
+            label: "D1", -35, -550, anchor="center", vanchor="center"
+            label: "D2", -35, -250, anchor="center", vanchor="center"
+            label: "D3", -35, 50, anchor="center", vanchor="center"
+            label: "D4", -35, 350, anchor="center", vanchor="center"
             line: -350, 600, -275, 600
             line: -350, 700, -320, 700
             lineWidth: 10
@@ -3108,7 +3108,7 @@ def SN65LVDS047PW():
             pin: 14, output, "DOUT2+", 600, -300, 500, -300
             pin: 15, output, "DOUT1+", 600, -600, 500, -600
             pin: 16, output, "DOUT1-", 600, -500, 500, -500
-            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -850, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Quad LVDS Differential Line Driver, 400Mbps, TSSOP-16"
@@ -3126,7 +3126,7 @@ def SN65LVDS1D():
             line: 75, -25, 75, -100
             line: 75, 70, 75, 100
             circle: 75, 50, 20
-            label: "D", -75, 0, anchor="middle", vanchor="middle"
+            label: "D", -75, 0, anchor="center", vanchor="center"
             line: -250, 0, -175, 0
             lineWidth: 10
             path: "M", -175, 150, "L", -175, -150, "L", 125, 0, "L", -175, 150
@@ -3140,7 +3140,7 @@ def SN65LVDS1D():
             pin: 6, "NC", 300, 400, 300, 300
             pin: 7, output, "Y", 500, -100, 400, -100
             pin: 8, output, "Z", 500, 100, 400, 100
-            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed Differential Line Driver, 630Mbps, SOIC-8"
@@ -3158,7 +3158,7 @@ def SN65LVDS1DBV():
             line: 75, -25, 75, -100
             line: 75, 70, 75, 100
             circle: 75, 50, 20
-            label: "D", -75, 0, anchor="middle", vanchor="middle"
+            label: "D", -75, 0, anchor="center", vanchor="center"
             line: -250, 0, -175, 0
             lineWidth: 10
             path: "M", -175, 150, "L", -175, -150, "L", 125, 0, "L", -175, 150
@@ -3169,7 +3169,7 @@ def SN65LVDS1DBV():
             pin: 3, output, "Z", 500, 100, 400, 100
             pin: 4, output, "Y", 500, -100, 400, -100
             pin: 5, input, "D", -500, 0, -400, 0
-            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "High-Speed Differential Line Driver, 630Mbps, SOT-23-5"
@@ -3185,7 +3185,7 @@ def SN65LVDS2D():
             lineWidth: 10
             rect: -400, -300, 800, 600
             circle: -125, 65, 20
-            label: "R", 0, 5, anchor="middle", vanchor="middle"
+            label: "R", 0, 5, anchor="center", vanchor="center"
             line: -225, -55, -105, -55
             line: -225, 65, -150, 65
             lineWidth: 10
@@ -3199,7 +3199,7 @@ def SN65LVDS2D():
             pin: 6, "NC", 300, 400, 300, 300
             pin: 7, output, "R", 500, 0, 400, 0
             pin: 8, power, "V_{CC}", 0, -400, 0, -300
-            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed Differential Line Receiver, 630Mbps, SOIC-8"
@@ -3215,7 +3215,7 @@ def SN65LVDS2DBV():
             lineWidth: 10
             rect: -400, -300, 800, 600
             circle: -125, 65, 20
-            label: "R", 0, 5, anchor="middle", vanchor="middle"
+            label: "R", 0, 5, anchor="center", vanchor="center"
             line: -225, -55, -105, -55
             line: -225, 65, -150, 65
             lineWidth: 10
@@ -3226,7 +3226,7 @@ def SN65LVDS2DBV():
             pin: 3, input, "A", -500, -100, -400, -100
             pin: 4, input, "B", -500, 100, -400, 100
             pin: 5, output, "R", 500, 0, 400, 0
-            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "High-Speed Differential Line Receiver, 630Mbps, SOT-23-5"
@@ -3247,7 +3247,7 @@ def SN65LVDT2D():
             rect: -400, -300, 800, 600
             lineWidth: 5.906
             circle: -125, 65, 20
-            label: "R", 0, 5, anchor="middle", vanchor="middle"
+            label: "R", 0, 5, anchor="center", vanchor="center"
             lineWidth: 5.906
             line: -225, -55, -105, -55
             line: -225, 65, -150, 65
@@ -3263,7 +3263,7 @@ def SN65LVDT2D():
             pin: 6, "NC", 300, 400, 300, 300
             pin: 7, output, "R", 500, 0, 400, 0
             pin: 8, power, "V_{CC}", 0, -400, 0, -300
-            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed Differential Line Receiver, 110 Ω Terminated, 630Mbps, SOIC-8"
@@ -3284,7 +3284,7 @@ def SN65LVDT2DBV():
             rect: -400, -300, 800, 600
             lineWidth: 5.906
             circle: -125, 65, 20
-            label: "R", 0, 5, anchor="middle", vanchor="middle"
+            label: "R", 0, 5, anchor="center", vanchor="center"
             lineWidth: 5.906
             line: -225, -55, -105, -55
             line: -225, 65, -150, 65
@@ -3297,7 +3297,7 @@ def SN65LVDT2DBV():
             pin: 3, input, "A", -500, -100, -400, -100
             pin: 4, input, "B", -500, 100, -400, 100
             pin: 5, output, "R", 500, 0, 400, 0
-            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "High-Speed Differential Line Receiver, 110 Ω Terminated, 630Mbps, SOT-23-5"
@@ -3332,7 +3332,7 @@ def SN74LV8153N():
             pin: 18, output, "Y1", 400, -300, 300, -300
             pin: 19, output, "Y0", 400, -400, 300, -400
             pin: 20, power, "V_{CC2}", 100, -600, 100, -500
-            label: params.refdes, -300, -600, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -600, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-20_W7.62mm"
             description: "UART, Single wire input, Output 40mA, Open Collector or Push Pull, PDIP-20"
@@ -3367,7 +3367,7 @@ def SN75160BDW():
             pin: 18, io, "D2", -400, -400, -300, -400
             pin: 19, io, "D1", -400, -500, -300, -500
             pin: 20, power, "VCC", 0, -700, 0, -600
-            label: params.refdes, -150, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -150, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "Octal general-purpose interface bus transceiver, SOIC-20"
@@ -3402,7 +3402,7 @@ def SN75160BN():
             pin: 18, io, "D2", -400, -400, -300, -400
             pin: 19, io, "D1", -400, -500, -300, -500
             pin: 20, power, "VCC", 0, -700, 0, -600
-            label: params.refdes, -150, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -150, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-20_W7.62mm"
             description: "Octal general-purpose interface bus transceiver, DIP-20"
@@ -3433,7 +3433,7 @@ def TB5D1MD():
             pin: 14, output, "DO", 500, 300, 400, 300
             pin: 15, input, "DI", -500, 300, -400, 300
             pin: 16, power, "VCC", 0, -800, 0, -700
-            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, 0, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "Quad differential PECL driver"
@@ -3464,7 +3464,7 @@ def TB5D1MDW():
             pin: 14, output, "DO", 500, 300, 400, 300
             pin: 15, input, "DI", -500, 300, -400, 300
             pin: 16, power, "VCC", 0, -800, 0, -700
-            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, 0, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Quad differential PECL driver"
@@ -3495,7 +3495,7 @@ def TB5R1D():
             pin: 14, input, "DI", -500, 300, -400, 300
             pin: 15, input, "~{DI}", -500, 400, -400, 400
             pin: 16, power, "VCC", 0, -900, 0, -800
-            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, 0, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "Quad differential PECL reciver"
@@ -3526,7 +3526,7 @@ def TB5R1DW():
             pin: 14, input, "DI", -500, 300, -400, 300
             pin: 15, input, "~{DI}", -500, 400, -400, 400
             pin: 16, power, "VCC", 0, -900, 0, -800
-            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, 0, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Quad differential PECL reciver"
@@ -3549,7 +3549,7 @@ def TCA9406DC():
             pin: 6, input, "OE", 400, -100, 300, -100
             pin: 7, power, "VCCB", 100, -500, 100, -400
             pin: 8, io, "SCL_B", 400, 0, 300, 0
-            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -450, anchor="center", vanchor="center"
         params:
             description: "2-Bit Bidirectional 1-MHz, I2C Bus and SMBus Voltage-Level Translator With 8-kV HBM ESD"
             datasheet: "www.ti.com/lit/ds/symlink/tca9406.pdf"
@@ -3571,7 +3571,7 @@ def TCA9800():
             pin: 6, io, "SDAB", 400, 0, 300, 0
             pin: 7, io, "SCLB", 400, -100, 300, -100
             pin: 8, power, "VCCB", 100, -500, 100, -400
-            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
             description: "Level-Translating I2C Bus Buffer/Repeater 0.54mA Current Source, VSSOP-8"
@@ -3602,7 +3602,7 @@ def U2270B():
             pin: 14, power, "VS", 100, -400, 100, -300
             pin: 15, input, "RF", -700, 300, -600, 300
             pin: 16, input, "HIPASS", -700, 400, -600, 400
-            label: params.refdes, -600, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "IDIC read/write base stations in contactless identification and immobilizer systems, SO-16"
@@ -3657,7 +3657,7 @@ def WD2791():
             pin: 38, output, "DRQ", 500, -1500, 400, -1500
             pin: 39, output, "INTRQ", 500, -1600, 400, -1600
             pin: 40, input, "HLT", -500, 1400, -400, 1400
-            label: params.refdes, -350, -1750, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -1750, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Floppy disk controller, DIP-40"
@@ -3712,7 +3712,7 @@ def WD2793():
             pin: 38, output, "DRQ", 500, -1500, 400, -1500
             pin: 39, output, "INTRQ", 500, -1600, 400, -1600
             pin: 40, input, "HLT", -500, 1400, -400, 1400
-            label: params.refdes, -350, -1750, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -1750, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Floppy disk controller, DIP-40"
@@ -3767,7 +3767,7 @@ def WD2795():
             pin: 38, output, "DRQ", 500, -1500, 400, -1500
             pin: 39, output, "INTRQ", 500, -1600, 400, -1600
             pin: 40, input, "HLT", -500, 1400, -400, 1400
-            label: params.refdes, -350, -1750, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -1750, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Floppy disk controller, DIP-40"
@@ -3822,7 +3822,7 @@ def WD2797():
             pin: 38, output, "DRQ", 500, -1500, 400, -1500
             pin: 39, output, "INTRQ", 500, -1600, 400, -1600
             pin: 40, input, "HLT", -500, 1400, -400, 1400
-            label: params.refdes, -350, -1750, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -1750, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Floppy disk controller, DIP-40"
@@ -3877,7 +3877,7 @@ def Z8420():
             pin: 38, io, "D5", -500, -600, -400, -600
             pin: 39, io, "D4", -500, -700, -400, -700
             pin: 40, io, "D3", -500, -800, -400, -800
-            label: params.refdes, -400, -1250, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -1250, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Parallel I/O, DIP-40"

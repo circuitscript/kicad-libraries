@@ -18,7 +18,7 @@ def ADXL343():
             pin: 12, io, "SDO/ADDR", -500, -100, -400, -100
             pin: 13, io, "SDA/SDI/SDIO", -500, 0, -400, 0
             pin: 14, input, "SCL/SCLK", -500, 100, -400, 100
-            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y"
             description: "3-Axis MEMS Accelerometer, 2/4/8/16g range, I2C/SPI, LGA-14"
@@ -45,7 +45,7 @@ def ADXL363():
             pin: 11, output, "INT1", 500, 0, 400, 0
             pin: 12, power, "GND", 0, 500, 0, 400
             pin: 14, power, "V_{S}", 0, -500, 0, -400
-            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -450, anchor="center", vanchor="center"
         params:
             footprint: "Sensor_Motion:Analog_LGA-16_3.25x3mm_P0.5mm_LayoutBorder3x5y"
             description: "Micropower 3-Axis Accelerometer, Thermometer, 2/4/8g range, SPI, LGA-16"
@@ -88,7 +88,7 @@ def BMF055():
             pin: 26, io, "PA01", 800, 600, 700, 600
             pin: 27, io, "PA00", 800, 700, 700, 700
             pin: 28, power, "VDDIO", 100, -900, 100, -800
-            label: params.refdes, -650, -850, anchor="middle", vanchor="middle"
+            label: params.refdes, -650, -850, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-28_5.2x3.8mm_P0.5mm"
             description: "Custom programmable 9-axis motion sensor"
@@ -118,7 +118,7 @@ def BMI088():
             pin: 14, input, "~{CSB1}", -500, -300, -400, -300
             pin: 15, output, "SDO1", -500, 100, -400, 100
             pin: 16, io, "INT1", 500, -300, 400, -300
-            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:Bosch_LGA-16_4.5x3mm_P0.5mm_LayoutBorder7x1y_ClockwisePinNumbering"
             description: "Accelerometer, Gyroscope, 6-Axis Sensor, I2C / SPI interface, LGA-16"
@@ -147,7 +147,7 @@ def BMI160():
             pin: 12, input, "CSB", -500, 100, -400, 100
             pin: 13, input, "SCx", -500, 0, -400, 0
             pin: 14, io, "SDx", -500, -100, -400, -100
-            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm"
             description: "Small, low power inertial measurement unit, LGA-14"
@@ -179,7 +179,7 @@ def BNO055():
             pin: 26, output, "XOUT32", 600, -500, 500, -500
             pin: 27, input, "XIN32", 600, 0, 500, 0
             pin: 28, power, "VDDIO", 100, -700, 100, -600
-            label: params.refdes, -450, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-28_5.2x3.8mm_P0.5mm"
             description: "Intelligent 9-axis absolute orientation sensor, LGA-28"
@@ -204,7 +204,7 @@ def ICMNegative20602():
             pin: 9, power, "GND", 0, 500, 0, 400
             pin: 14, "REGOUT", 500, 100, 400, 100
             pin: 16, power, "VDD", 0, -500, 0, -400
-            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y"
             description: "High performance 6-Axis MEMS motion tracking, SPI/I2C interface, LGA-16"
@@ -231,7 +231,7 @@ def ICMNegative20948():
             pin: 22, input, "~{CS}", -500, 0, -400, 0
             pin: 23, input, "SCL/SCLK", -500, -100, -400, -100
             pin: 24, io, "SDA/SDI", -500, -200, -400, -200
-            label: params.refdes, -450, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -650, anchor="center", vanchor="center"
         params:
             footprint: "Sensor_Motion:InvenSense_QFN-24_3x3mm_P0.4mm"
             description: "InvenSense 9-Axis Motion Sensor, Accelerometer, Gyroscope, Compass, I2C/SPI, QFN-24"
@@ -255,7 +255,7 @@ def IIMNegative42652():
             pin: 12, input, "AP_CS", -900, -200, -800, -200
             pin: 13, input, "AP_SCL/AP_SCLK", -900, 0, -800, 0
             pin: 14, io, "AP_SDA/AP_SDIO/AP_SDI", -900, -100, -800, -100
-            label: params.refdes, -750, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -750, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm"
             description: "6-axis MEMS gyroscope/accelerometer, I2C/I3C/SPI interface, 1.71 to 3.3V, LGA-14"
@@ -279,7 +279,7 @@ def IIS3DWB():
             pin: 12, input, "CS", -400, -200, -300, -200
             pin: 13, input, "SPC", -400, 100, -300, 100
             pin: 14, input, "SDI", -400, -100, -300, -100
-            label: params.refdes, 400, 500, anchor="middle", vanchor="middle"
+            label: params.refdes, 400, 500, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
             description: "Ultra-wide bandwidth, low-noise, 3-axis digital vibration sensor"
@@ -310,7 +310,7 @@ def IPS2200():
             pin: 14, output, "OUT4", -600, 300, -500, 300
             pin: 15, input, "SCK_SCL", -600, -200, -500, -200
             pin: 16, io, "SIO_SDA", -600, -300, -500, -300
-            label: params.refdes, 500, 550, anchor="middle", vanchor="middle"
+            label: params.refdes, 500, 550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Inductive Position Sensor, TSSOP-16"
@@ -338,7 +338,7 @@ def ISM330DHCX():
             pin: 12, input, "CS", -400, 0, -300, 0
             pin: 13, input, "SCL", -400, -100, -300, -100
             pin: 14, io, "SDA", -400, -300, -300, -300
-            label: params.refdes, 230, 650, anchor="middle", vanchor="middle"
+            label: params.refdes, 230, 650, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
             description: "iNEMO inertial module with embedded Machine Learning Core: always-on 3D accelerometer and 3D gyroscope with digital output for industrial applications, LGA-14"
@@ -364,7 +364,7 @@ def KX022Negative1020():
             pin: 10, input, "~{CS}", -400, -200, -300, -200
             pin: 11, "NC", 500, 200, 400, 200
             pin: 12, input, "SCLK/SCL", -400, 100, -300, 100
-            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-12_2x2mm_P0.5mm"
             description: "3-Axis Accelerometer, 2/4/8g range, 256 byte buffer, I2C/SPI interface, LGA-12"
@@ -377,9 +377,9 @@ def KXTJ3Negative1057():
     return create component:
         pins: 8
         display: create graphic (params):
-            label: "X", -50, -25, anchor="middle", vanchor="middle"
-            label: "Z", 0, 50, anchor="middle", vanchor="middle"
-            label: "Y", 50, -25, anchor="middle", vanchor="middle"
+            label: "X", -50, -25, anchor="center", vanchor="center"
+            label: "Z", 0, 50, anchor="center", vanchor="center"
+            label: "Y", 50, -25, anchor="center", vanchor="center"
             lineWidth: 10
             rect: -300, -300, 600, 600
             path: "M", 0, 0, "L", 0, -130, "L", 10, -110, "L", 0, -130, "L", -10, -110, "L", 0, -130, "L", 0, 0, "L", 100, 60, "L", 90, 40, "L", 100, 60, "L", 80, 60, "L", 100, 60, "L", 0, 0, "L", -100, 60, "L", -90, 40, "L", -100, 60, "L", -80, 60
@@ -391,7 +391,7 @@ def KXTJ3Negative1057():
             pin: 6, power, "GND", -200, 400, -200, 300
             pin: 7, power, "VDD", -100, -400, -100, -300
             pin: 12, input, "SCL", 400, -100, 300, -100
-            label: params.refdes, -50, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -50, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:Kionix_LGA-12_2x2mm_P0.5mm_LayoutBorder2x4y"
             description: "±2g / 4g / 8g / 16g Tri-Axis Digital Accelerometer, I2C, 1.71-3.6V, LGA-12"
@@ -422,7 +422,7 @@ def L3GD20():
             pin: 14, "RES(CAP)", -700, -200, -550, -200
             pin: 15, "RES(VDD)", -700, -400, -550, -400
             pin: 16, power, "VDD", 100, -600, 100, -450
-            label: params.refdes, 250, -600, anchor="middle", vanchor="middle"
+            label: params.refdes, 250, -600, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-16_4x4mm_P0.65mm_LayoutBorder4x4y"
             description: "[Not recommended for new designs] 16-bit 3 Axis Digital MEMS Gyroscope, LGA-16"
@@ -446,7 +446,7 @@ def LIS2DH():
             pin: 7, power, "Vdd_IO", 100, -500, 100, -400
             pin: 8, power, "Vdd", 0, -500, 0, -400
             pin: 9, power, "GND", 0, 500, 0, 400
-            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-14_2x2mm_P0.35mm_LayoutBorder3x4y"
             description: "3-Axis Accelerometer, 2/4/8/16g range, I2C/SPI interface, LGA-14"
@@ -471,7 +471,7 @@ def LIS2HH12():
             pin: 10, power, "Vdd_IO", 100, -500, 100, -400
             pin: 11, output, "INT2", 500, 0, 400, 0
             pin: 12, output, "INT1", 500, -100, 400, -100
-            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-12_2x2mm_P0.5mm"
             description: "3-Axis Accelerometer, 2/4/8g range, I2C/SPI interface"
@@ -495,7 +495,7 @@ def LIS331HH():
             pin: 9, output, "INT2", 500, 0, 400, 0
             pin: 11, output, "INT1", 500, -100, 400, -100
             pin: 14, power, "Vdd", 0, -500, 0, -400
-            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y"
             description: "3-Axis Accelerometer, 6/12/24g range, 1000Hz, I2C and SPI interface"
@@ -522,7 +522,7 @@ def LIS3DH():
             pin: 14, power, "VDD", 100, -500, 100, -400
             pin: 15, input, "ADC2", 500, 0, 400, 0
             pin: 16, input, "ADC1", 500, -100, 400, -100
-            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y"
             description: "3-Axis Accelerometer, 2/4/8/16g range, I2C/SPI interface, LGA-16"
@@ -548,7 +548,7 @@ def LSM303C():
             pin: 10, power, "VDDIO", 0, -600, 0, -450
             pin: 11, output, "DRDY_MAG", 700, -200, 550, -200
             pin: 12, output, "INT_XL", 700, 0, 550, 0
-            label: params.refdes, -450, -600, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -600, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-12_2x2mm_P0.5mm"
             description: "I2C/SPI, 3D Accelerometer and 3D Magnetometer"
@@ -575,7 +575,7 @@ def LSM303D():
             pin: 11, output, "INT1", -500, 300, -350, 300
             pin: 14, power, "VDD", 100, -700, 100, -550
             pin: 15, "C1", 500, 300, 350, 300
-            label: params.refdes, -200, -675, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -675, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-16_3x3mm_P0.5mm"
             description: "[not recommended for new designs] I2C/SPI, 3D Accelerometer and 3D Magnetometer"
@@ -601,7 +601,7 @@ def LSM303DLHC():
             pin: 12, "SETP", 500, 200, 350, 200
             pin: 13, "SETC", 500, -300, 350, -300
             pin: 14, power, "VDD", 100, -700, 100, -550
-            label: params.refdes, -200, -675, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -675, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y"
             description: "[not recommended for new designs] I2C, 3D Accelerometer and 3D Magnetometer"
@@ -627,7 +627,7 @@ def LSM6DS3():
             pin: 12, input, "CS", -600, 300, -500, 300
             pin: 13, input, "SCL", -600, 200, -500, 200
             pin: 14, io, "SDA", -600, 100, -500, 100
-            label: params.refdes, -450, -600, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -600, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
             description: "I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope"
@@ -655,7 +655,7 @@ def LSM6DSM():
             pin: 12, input, "CS", -600, 300, -450, 300
             pin: 13, input, "SCL", -600, 200, -450, 200
             pin: 14, io, "SDA", -600, 100, -450, 100
-            label: params.refdes, -450, -600, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -600, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
             description: "I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope, with auxiliary SPI, 1.71V to 3.6V VCC"
@@ -691,7 +691,7 @@ def LSM9DS1():
             pin: 21, "CAP", -700, 500, -600, 500
             pin: 22, power, "VDD", 100, -800, 100, -700
             pin: 24, "C1", -700, 600, -600, 600
-            label: params.refdes, -600, -850, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -850, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-24L_3x3.5mm_P0.43mm"
             description: "I2C SPI 9 axis IMU accelerometer gyroscope magnetometer"
@@ -714,7 +714,7 @@ def MMA8653FCR1():
             pin: 6, power, "GND", 0, 400, 0, 300
             pin: 8, power, "VDDIO", 100, -400, 100, -300
             pin: 10, io, "SDA", -400, -200, -300, -200
-            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-10_2x2mm_P0.4mm"
             description: "3-Axis 10-bit Digital Accelerometer with I2C interface"
@@ -742,7 +742,7 @@ def MPUNegative6000():
             pin: 20, "CPOUT", 700, 200, 500, 200
             pin: 23, input, "SCL/SCLK", -700, -100, -500, -100
             pin: 24, io, "SDA/MOSI", -700, -300, -500, -300
-            label: params.refdes, -450, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -550, anchor="center", vanchor="center"
         params:
             footprint: "Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm"
             description: "InvenSense 6-Axis Motion Sensor, Gyroscope, Accelerometer, I2C/SPI"
@@ -770,7 +770,7 @@ def MPUNegative6050():
             pin: 20, "CPOUT", 700, 200, 500, 200
             pin: 23, input, "SCL", -700, -200, -500, -200
             pin: 24, io, "SDA", -700, -300, -500, -300
-            label: params.refdes, -450, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -550, anchor="center", vanchor="center"
         params:
             footprint: "Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm"
             description: "InvenSense 6-Axis Motion Sensor, Gyroscope, Accelerometer, I2C"
@@ -799,7 +799,7 @@ def MPUNegative9150():
             pin: 20, "CPOUT", 700, 200, 500, 200
             pin: 23, input, "SCL", -700, -200, -500, -200
             pin: 24, io, "SDA", -700, -300, -500, -300
-            label: params.refdes, -450, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -550, anchor="center", vanchor="center"
         params:
             footprint: "Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm"
             description: "InvenSense 9-Axis Motion Sensor, Accelerometer, Gyroscope, Compass, I2C"
@@ -828,7 +828,7 @@ def MPUNegative9250():
             pin: 22, input, "~{CS}", -700, 0, -500, 0
             pin: 23, input, "SCL/SCLK", -700, -100, -500, -100
             pin: 24, io, "SDA/MOSI", -700, -300, -500, -300
-            label: params.refdes, -450, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -750, anchor="center", vanchor="center"
         params:
             footprint: "Sensor_Motion:InvenSense_QFN-24_3x3mm_P0.4mm"
             description: "InvenSense 9-Axis Motion Sensor, Accelerometer, Gyroscope, Compass, I2C/SPI"
@@ -855,7 +855,7 @@ def SC7A20():
             pin: 10, input, "~{CS}", -500, -100, -400, -100
             pin: 11, "NC", 500, -100, 400, -100
             pin: 12, input, "SCx", -500, 200, -400, 200
-            label: params.refdes, -370, -340, anchor="middle", vanchor="middle"
+            label: params.refdes, -370, -340, anchor="center", vanchor="center"
         params:
             footprint: "Package_LGA:LGA-12_2x2mm_P0.5mm"
             description: "3-Axis Accelerometer, 2/4/8g/16g range, I2C/SPI interface, LGA-12"

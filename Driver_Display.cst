@@ -133,7 +133,7 @@ def _315Negative5313A():
             pin: 126, output, "RA6", 600, -200, 450, -200
             pin: 127, output, "RA7", 600, -100, 450, -100
             pin: 128, power, "VDD", -200, -3800, -200, -3650
-            label: params.refdes, -500, -3700, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -3700, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:PQFP-128_28x28mm_P0.8mm"
             description: "Sega VDP / Yamaha YM7101 with integrated Sega PSG / SN76496 (die-shrunk version / Revision A, Yamaha FC1001), PQFP-128"
@@ -188,7 +188,7 @@ def _82720():
             pin: 38, output, "A16", 900, -500, 750, -500
             pin: 39, output, "A17", 900, -600, 750, -600
             pin: 40, power, "VCC", 0, -1400, 0, -1250
-            label: params.refdes, -750, -1300, anchor="middle", vanchor="middle"
+            label: params.refdes, -750, -1300, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "Graphics Display Controller, PDIP-40"
@@ -217,7 +217,7 @@ def ADS7843E():
             pin: 14, input, "DIN", 500, -300, 400, -300
             pin: 15, input, "~{CS}", 500, 100, 400, 100
             pin: 16, input, "DCLK", 500, -100, 400, -100
-            label: params.refdes, -400, -440, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -440, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
             description: "Single-supply, 12bit, 4 ch, touch screen driver, 2.2 - 5.25 VDD, -40 to +85 C, QSPI, SPI, 3-wire serial interface, SSOP-16"
@@ -272,7 +272,7 @@ def AY0438XNegativeL():
             pin: 42, output, "SEG_2", 600, -1400, 500, -1400
             pin: 43, output, "SEG_1", 600, -1500, 500, -1500
             pin: 44, input, "CLOCK", -600, -1600, -500, -1600
-            label: params.refdes, -440, -1860, anchor="middle", vanchor="middle"
+            label: params.refdes, -440, -1860, anchor="center", vanchor="center"
         params:
             footprint: "Package_LCC:PLCC-44"
             description: "32-Segment CMOS LCD Driver, CMOS and TTL-compatible inputs, VDD +3.0V to +8.5V, PLCC-44"
@@ -327,7 +327,7 @@ def AY0438XNegativeP():
             pin: 38, output, "SEG_2", 600, -1400, 500, -1400
             pin: 39, output, "SEG_1", 600, -1500, 500, -1500
             pin: 40, input, "CLOCK", -600, -1600, -500, -1600
-            label: params.refdes, -440, -1860, anchor="middle", vanchor="middle"
+            label: params.refdes, -440, -1860, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "32-Segment CMOS LCD Driver, CMOS and TTL-compatible inputs, VDD +3.0V to +8.5V, DIP-40"
@@ -340,10 +340,10 @@ def CR2013NegativeMI2120():
     return create component:
         pins: 14
         display: create graphic (params):
-            label: "ILI9341", -215, -180, anchor="middle", vanchor="middle"
-            label: "SPI Interface", -215, 20, anchor="middle", vanchor="middle"
-            label: "SD Card Slot", -215, 120, anchor="middle", vanchor="middle"
-            label: "320x240 LCD", 35, -80, anchor="middle", vanchor="middle"
+            label: "ILI9341", -215, -180, anchor="center", vanchor="center"
+            label: "SPI Interface", -215, 20, anchor="center", vanchor="center"
+            label: "SD Card Slot", -215, 120, anchor="center", vanchor="center"
+            label: "320x240 LCD", 35, -80, anchor="center", vanchor="center"
             lineWidth: 10
             rect: -700, -500, 1400, 1000
             rect: -250, -250, 575, 450
@@ -361,7 +361,7 @@ def CR2013NegativeMI2120():
             pin: 12, output, "SD_MISO", -800, -200, -700, -200
             pin: 13, input, "SD_SCK", -800, -100, -700, -100
             pin: 14, input, "FLASH_CD", -800, 0, -700, 0
-            label: params.refdes, -690, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -690, -550, anchor="center", vanchor="center"
         params:
             footprint: "Display:CR2013-MI2120"
             description: "ILI9341 controller, SPI TFT LCD Display, 9-pin breakout PCB, 4-pin SD card interface, 5V/3.3V"
@@ -397,7 +397,7 @@ def HD44780UxxxFS():
                 pin: 44, io, "DB5", -400, 400, -300, 400
                 pin: 45, io, "DB6", -400, 500, -300, 500
                 pin: 46, io, "DB7", -400, 600, -300, 600
-                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -850, anchor="center", vanchor="center"
         unit:
             pins: 8
             display: create graphic (params):
@@ -411,7 +411,7 @@ def HD44780UxxxFS():
                 pin: 52, output, "COM6", 200, 200, 100, 200
                 pin: 53, output, "COM7", 200, 300, 100, 300
                 pin: 54, output, "COM8", 200, 400, 100, 400
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 8
             display: create graphic (params):
@@ -425,7 +425,7 @@ def HD44780UxxxFS():
                 pin: 60, output, "COM14", 200, 200, 100, 200
                 pin: 61, output, "COM15", 200, 300, 100, 300
                 pin: 62, output, "COM16", 200, 400, 100, 400
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 5
             display: create graphic (params):
@@ -436,7 +436,7 @@ def HD44780UxxxFS():
                 pin: 20, output, "SEG3", 200, 0, 100, 0
                 pin: 21, output, "SEG2", 200, -100, 100, -100
                 pin: 22, output, "SEG1", 200, -200, 100, -200
-                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -250, anchor="center", vanchor="center"
         unit:
             pins: 5
             display: create graphic (params):
@@ -447,7 +447,7 @@ def HD44780UxxxFS():
                 pin: 15, output, "SEG8", 200, 0, 100, 0
                 pin: 16, output, "SEG7", 200, -100, 100, -100
                 pin: 17, output, "SEG6", 200, -200, 100, -200
-                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -250, anchor="center", vanchor="center"
         unit:
             pins: 5
             display: create graphic (params):
@@ -458,7 +458,7 @@ def HD44780UxxxFS():
                 pin: 10, output, "SEG13", 200, 0, 100, 0
                 pin: 11, output, "SEG12", 200, -100, 100, -100
                 pin: 12, output, "SEG11", 200, -200, 100, -200
-                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -250, anchor="center", vanchor="center"
         unit:
             pins: 5
             display: create graphic (params):
@@ -469,7 +469,7 @@ def HD44780UxxxFS():
                 pin: 5, output, "SEG18", 200, 0, 100, 0
                 pin: 6, output, "SEG17", 200, -100, 100, -100
                 pin: 7, output, "SEG16", 200, -200, 100, -200
-                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -250, anchor="center", vanchor="center"
         unit:
             pins: 5
             display: create graphic (params):
@@ -480,7 +480,7 @@ def HD44780UxxxFS():
                 pin: 78, output, "SEG25", 200, 200, 100, 200
                 pin: 79, output, "SEG24", 200, 100, 100, 100
                 pin: 80, output, "SEG23", 200, 0, 100, 0
-                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -250, anchor="center", vanchor="center"
         unit:
             pins: 5
             display: create graphic (params):
@@ -491,7 +491,7 @@ def HD44780UxxxFS():
                 pin: 75, output, "SEG28", 200, 0, 100, 0
                 pin: 76, output, "SEG27", 200, -100, 100, -100
                 pin: 77, output, "SEG26", 200, -200, 100, -200
-                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -250, anchor="center", vanchor="center"
         unit:
             pins: 5
             display: create graphic (params):
@@ -502,7 +502,7 @@ def HD44780UxxxFS():
                 pin: 70, output, "SEG33", 200, 0, 100, 0
                 pin: 71, output, "SEG32", 200, -100, 100, -100
                 pin: 72, output, "SEG31", 200, -200, 100, -200
-                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -250, anchor="center", vanchor="center"
         unit:
             pins: 5
             display: create graphic (params):
@@ -513,7 +513,7 @@ def HD44780UxxxFS():
                 pin: 65, output, "SEG38", 200, 0, 100, 0
                 pin: 66, output, "SEG37", 200, -100, 100, -100
                 pin: 67, output, "SEG36", 200, -200, 100, -200
-                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -250, anchor="center", vanchor="center"
         unit:
             pins: 4
             display: create graphic (params):
@@ -523,7 +523,7 @@ def HD44780UxxxFS():
                 pin: 32, output, "CL2", 200, -100, 100, -100
                 pin: 34, output, "M", 200, 0, 100, 0
                 pin: 35, output, "D", 200, 200, 100, 200
-                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:Hitachi_FP80B_PQFP-80_14x20mm_P0.8mm"
             description: "Dot Matrix LCD controller / driver LSI display, 8x2 characters, 9920-bit CGROM (240 character fonts), 80 x 8-bit display data RAM, PQFP-80 (Hitachi FP-80B)"
@@ -555,7 +555,7 @@ def HV5622PG():
                 pin: 31, input, "~{LE}", -500, 200, -400, 200
                 pin: 32, input, "DATA_IN", -500, -100, -400, -100
                 pin: 33, input, "~{BL}", -500, 400, -400, 400
-                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -550, anchor="center", vanchor="center"
         unit:
             pins: 8
             display: create graphic (params):
@@ -569,7 +569,7 @@ def HV5622PG():
                 pin: 12, output, "HVOUT11", 300, -100, 200, -100
                 pin: 13, output, "HVOUT10", 300, -200, 200, -200
                 pin: 14, output, "HVOUT9", 300, -300, 200, -300
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 8
             display: create graphic (params):
@@ -583,7 +583,7 @@ def HV5622PG():
                 pin: 6, output, "HVOUT17", 300, -300, 200, -300
                 pin: 43, output, "HVOUT24", 300, 400, 200, 400
                 pin: 44, output, "HVOUT23", 300, 300, 200, 300
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 8
             display: create graphic (params):
@@ -597,7 +597,7 @@ def HV5622PG():
                 pin: 40, output, "HVOUT27", 300, -100, 200, -100
                 pin: 41, output, "HVOUT26", 300, -200, 200, -200
                 pin: 42, output, "HVOUT25", 300, -300, 200, -300
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:PQFP-44_10x10mm_P0.8mm"
             description: "32-Channel, Serial to Parallel Converter w/ Open Drain Outputs, PQFP-44"
@@ -624,7 +624,7 @@ def TSC2007xPW():
             pin: 13, input, "A1", 500, 300, 400, 300
             pin: 14, input, "A0", 500, 200, 400, 200
             pin: 16, input, "AUX", -500, 300, -400, 300
-            label: params.refdes, -400, -440, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -440, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "12-bit, 4-wire touchscreen controller, 1.2 - 3.6V single supply, I2C interface, TSSOP-16"
@@ -651,7 +651,7 @@ def TSC2007xYZG():
             pin: 10, output, "~{PENIRQ}", 500, 0, 400, 0
             pin: 11, input, "A0", 500, 200, 400, 200
             pin: 12, input, "A1", 500, 300, 400, 300
-            label: params.refdes, -400, -440, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -440, anchor="center", vanchor="center"
         params:
             footprint: "Package_BGA:Texas_DSBGA-12_2.11x1.61mm_Layout4x3_P0.5mm"
             description: "12-bit, 4-wire touchscreen controller, 1.2 - 3.6V single supply, I2C interface, UFBGA-12 (Texas DSBGA / YZG)"
@@ -682,7 +682,7 @@ def XPT2046QF():
             pin: 14, power, "IOVDD", 0, -500, 0, -400
             pin: 15, output, "~{PENIRQ}", 500, 200, 400, 200
             pin: 16, output, "DOUT", 500, -200, 400, -200
-            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm"
             description: "Single-supply, 12bit, 4 ch, touch screen driver, 2.2 - 5.25 VDD, -40 to +85 C, QSPI, SPI, 3-wire serial interface, QFN-16"
@@ -713,7 +713,7 @@ def XPT2046TS():
             pin: 14, input, "DIN", 500, -300, 400, -300
             pin: 15, input, "~{CS}", 500, 100, 400, 100
             pin: 16, input, "DCLK", 500, -100, 400, -100
-            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Single-supply, 12bit, 4 ch, touch screen driver, 2.2 - 5.25 VDD, -40 to +85 C, QSPI, SPI, 3-wire serial interface, TSSOP-16"
