@@ -5,29 +5,29 @@ def AG12864E():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -700, 800, 1400
-            pin: 1, power, "VCC", 0, -800, 0, -700
-            pin: 2, power, "GND", 0, 800, 0, 700
-            pin: 3, "VO", 500, -600, 400, -600
-            pin: 4, io, "DB0", -500, -100, -400, -100
-            pin: 5, io, "DB1", -500, 0, -400, 0
-            pin: 6, io, "DB2", -500, 100, -400, 100
-            pin: 7, io, "DB3", -500, 200, -400, 200
-            pin: 8, io, "DB4", -500, 300, -400, 300
-            pin: 9, io, "DB5", -500, 400, -400, 400
-            pin: 10, io, "DB6", -500, 500, -400, 500
-            pin: 11, io, "DB7", -500, 600, -400, 600
-            pin: 12, input, "~{CS1}", 500, 500, 400, 500
-            pin: 13, input, "~{CS2}", 500, 600, 400, 600
-            pin: 14, input, "~{RST}", -500, -400, -400, -400
-            pin: 15, input, "R/~{W}", -500, -300, -400, -300
-            pin: 16, input, "D/~{I}", -500, -500, -400, -500
-            pin: 17, input, "E", -500, -600, -400, -600
-            pin: 18, "VEE", 500, -300, 400, -300
-            pin: 19, "LEDA/EL", 500, 100, 400, 100
-            pin: 20, "LEDK/EL", 500, 200, 400, 200
-            label: params.refdes, -330, -750, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -800, 0, -700
+            pin: 2, "GND", "power_reference", 0, 800, 0, 700
+            pin: 3, "VO", "passive", 500, -600, 400, -600
+            pin: 4, "DB0", "io", -500, -100, -400, -100
+            pin: 5, "DB1", "io", -500, 0, -400, 0
+            pin: 6, "DB2", "io", -500, 100, -400, 100
+            pin: 7, "DB3", "io", -500, 200, -400, 200
+            pin: 8, "DB4", "io", -500, 300, -400, 300
+            pin: 9, "DB5", "io", -500, 400, -400, 400
+            pin: 10, "DB6", "io", -500, 500, -400, 500
+            pin: 11, "DB7", "io", -500, 600, -400, 600
+            pin: 12, "~{CS1}", "input", 500, 500, 400, 500
+            pin: 13, "~{CS2}", "input", 500, 600, 400, 600
+            pin: 14, "~{RST}", "input", -500, -400, -400, -400
+            pin: 15, "R/~{W}", "input", -500, -300, -400, -300
+            pin: 16, "D/~{I}", "input", -500, -500, -400, -500
+            pin: 17, "E", "input", -500, -600, -400, -600
+            pin: 18, "VEE", "passive", 500, -300, 400, -300
+            pin: 19, "LEDA/EL", "passive", 500, 100, 400, 100
+            pin: 20, "LEDK/EL", "passive", 500, 200, 400, 200
+            label: params.refdes, -330, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:AG12864E"
             description: "Graphics Display 128x64px,  8b parallel, 1/64 Duty, 3.3V or 5V VDD"
@@ -40,34 +40,34 @@ def EA_DOGL128XNegative6():
     return create component:
         pins: 25
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1400
-            pin: 1, power, "A1+", 200, -800, 200, -700
-            pin: 2, power, "A2+", 300, -800, 300, -700
-            pin: 3, power, "A3+", 400, -800, 400, -700
-            pin: 18, power, "C1-", 200, 800, 200, 700
-            pin: 19, power, "C2-", 300, 800, 300, 700
-            pin: 20, power, "C3-", 400, 800, 400, 700
-            pin: 21, "V0", 600, -200, 500, -200
-            pin: 22, "V1", 600, -100, 500, -100
-            pin: 23, "V2", 600, 0, 500, 0
-            pin: 24, "V3", 600, 100, 500, 100
-            pin: 25, "V4", 600, 200, 500, 200
-            pin: 26, power, "VSS", 0, 800, 0, 700
-            pin: 27, "CAP2N", -600, 500, -500, 500
-            pin: 28, "CAP2P", -600, 600, -500, 600
-            pin: 29, "CAP1P", -600, 100, -500, 100
-            pin: 30, "CAP1N", -600, 200, -500, 200
-            pin: 31, "CAP3P", -600, 300, -500, 300
-            pin: 32, output, "VOUT", 600, 400, 500, 400
-            pin: 34, power, "VDD2", -100, -800, -100, -700
-            pin: 35, power, "VDD", 0, -800, 0, -700
-            pin: 36, input, "SI", -600, -200, -500, -200
-            pin: 37, input, "SCL", -600, -100, -500, -100
-            pin: 38, input, "A0", -600, -300, -500, -300
-            pin: 39, input, "~{RST}", -600, -500, -500, -500
-            pin: 40, input, "~{CS1B}", -600, -400, -500, -400
-            label: params.refdes, -500, -750, anchor="center", vanchor="center"
+            pin: 1, "A1+", "power_input", 200, -800, 200, -700
+            pin: 2, "A2+", "power_input", 300, -800, 300, -700
+            pin: 3, "A3+", "power_input", 400, -800, 400, -700
+            pin: 18, "C1-", "power_input", 200, 800, 200, 700
+            pin: 19, "C2-", "power_input", 300, 800, 300, 700
+            pin: 20, "C3-", "power_input", 400, 800, 400, 700
+            pin: 21, "V0", "passive", 600, -200, 500, -200
+            pin: 22, "V1", "passive", 600, -100, 500, -100
+            pin: 23, "V2", "passive", 600, 0, 500, 0
+            pin: 24, "V3", "passive", 600, 100, 500, 100
+            pin: 25, "V4", "passive", 600, 200, 500, 200
+            pin: 26, "VSS", "power_reference", 0, 800, 0, 700
+            pin: 27, "CAP2N", "passive", -600, 500, -500, 500
+            pin: 28, "CAP2P", "passive", -600, 600, -500, 600
+            pin: 29, "CAP1P", "passive", -600, 100, -500, 100
+            pin: 30, "CAP1N", "passive", -600, 200, -500, 200
+            pin: 31, "CAP3P", "passive", -600, 300, -500, 300
+            pin: 32, "VOUT", "output", 600, 400, 500, 400
+            pin: 34, "VDD2", "power_input", -100, -800, -100, -700
+            pin: 35, "VDD", "power_input", 0, -800, 0, -700
+            pin: 36, "SI", "input", -600, -200, -500, -200
+            pin: 37, "SCL", "input", -600, -100, -500, -100
+            pin: 38, "A0", "input", -600, -300, -500, -300
+            pin: 39, "~{RST}", "input", -600, -500, -500, -500
+            pin: 40, "~{CS1B}", "input", -600, -400, -500, -400
+            label: params.refdes, -500, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_DOGL128-6"
             description: "EA DOGL128X-6 Graphical Display 128x64 optional backlight SPI 3.0-3.3V"
@@ -80,34 +80,34 @@ def EA_DOGM128XNegative6():
     return create component:
         pins: 25
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1400
-            pin: 1, power, "A1+", 200, -800, 200, -700
-            pin: 2, power, "A2+", 300, -800, 300, -700
-            pin: 3, power, "A3+", 400, -800, 400, -700
-            pin: 18, power, "C1-", 200, 800, 200, 700
-            pin: 19, power, "C2-", 300, 800, 300, 700
-            pin: 20, power, "C3-", 400, 800, 400, 700
-            pin: 21, "V0", 600, -200, 500, -200
-            pin: 22, "V1", 600, -100, 500, -100
-            pin: 23, "V2", 600, 0, 500, 0
-            pin: 24, "V3", 600, 100, 500, 100
-            pin: 25, "V4", 600, 200, 500, 200
-            pin: 26, power, "VSS", 0, 800, 0, 700
-            pin: 27, "CAP2N", -600, 500, -500, 500
-            pin: 28, "CAP2P", -600, 600, -500, 600
-            pin: 29, "CAP1P", -600, 100, -500, 100
-            pin: 30, "CAP1N", -600, 200, -500, 200
-            pin: 31, "CAP3P", -600, 300, -500, 300
-            pin: 32, output, "VOUT", 600, 400, 500, 400
-            pin: 34, power, "VDD2", -100, -800, -100, -700
-            pin: 35, power, "VDD", 0, -800, 0, -700
-            pin: 36, input, "SI", -600, -200, -500, -200
-            pin: 37, input, "SCL", -600, -100, -500, -100
-            pin: 38, input, "A0", -600, -300, -500, -300
-            pin: 39, input, "~{RST}", -600, -500, -500, -500
-            pin: 40, input, "~{CS1B}", -600, -400, -500, -400
-            label: params.refdes, -450, -750, anchor="center", vanchor="center"
+            pin: 1, "A1+", "power_input", 200, -800, 200, -700
+            pin: 2, "A2+", "power_input", 300, -800, 300, -700
+            pin: 3, "A3+", "power_input", 400, -800, 400, -700
+            pin: 18, "C1-", "power_input", 200, 800, 200, 700
+            pin: 19, "C2-", "power_input", 300, 800, 300, 700
+            pin: 20, "C3-", "power_input", 400, 800, 400, 700
+            pin: 21, "V0", "passive", 600, -200, 500, -200
+            pin: 22, "V1", "passive", 600, -100, 500, -100
+            pin: 23, "V2", "passive", 600, 0, 500, 0
+            pin: 24, "V3", "passive", 600, 100, 500, 100
+            pin: 25, "V4", "passive", 600, 200, 500, 200
+            pin: 26, "VSS", "power_reference", 0, 800, 0, 700
+            pin: 27, "CAP2N", "passive", -600, 500, -500, 500
+            pin: 28, "CAP2P", "passive", -600, 600, -500, 600
+            pin: 29, "CAP1P", "passive", -600, 100, -500, 100
+            pin: 30, "CAP1N", "passive", -600, 200, -500, 200
+            pin: 31, "CAP3P", "passive", -600, 300, -500, 300
+            pin: 32, "VOUT", "output", 600, 400, 500, 400
+            pin: 34, "VDD2", "power_input", -100, -800, -100, -700
+            pin: 35, "VDD", "power_input", 0, -800, 0, -700
+            pin: 36, "SI", "input", -600, -200, -500, -200
+            pin: 37, "SCL", "input", -600, -100, -500, -100
+            pin: 38, "A0", "input", -600, -300, -500, -300
+            pin: 39, "~{RST}", "input", -600, -500, -500, -500
+            pin: 40, "~{CS1B}", "input", -600, -400, -500, -400
+            label: params.refdes, -450, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_DOGM128-6"
             description: "EA DOGM128X-6 Graphical Display 128x64 optional backlight SPI 3.0-3.3V"
@@ -120,19 +120,19 @@ def EA_DOGS104BNegativeA():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 11, output, "VOUT", 400, -200, 300, -200
-            pin: 12, input, "IM1", 400, -300, 300, -300
-            pin: 13, power, "VDD", 0, -500, 0, -400
-            pin: 14, power, "VSS", 0, 500, 0, 400
-            pin: 15, output, "SOD", -400, -200, -300, -200
-            pin: 16, input, "SID", -400, -300, -300, -300
-            pin: 17, input, "SCLK", -400, -100, -300, -100
-            pin: 18, input, "~{CS}", -400, 300, -300, 300
-            pin: 19, input, "SA0", -400, 200, -300, 200
-            pin: 20, input, "~{RST}", -400, 100, -300, 100
-            label: params.refdes, -230, -460, anchor="center", vanchor="center"
+            pin: 11, "VOUT", "output", 400, -200, 300, -200
+            pin: 12, "IM1", "input", 400, -300, 300, -300
+            pin: 13, "VDD", "power_input", 0, -500, 0, -400
+            pin: 14, "VSS", "power_reference", 0, 500, 0, 400
+            pin: 15, "SOD", "output", -400, -200, -300, -200
+            pin: 16, "SID", "input", -400, -300, -300, -300
+            pin: 17, "SCLK", "input", -400, -100, -300, -100
+            pin: 18, "~{CS}", "input", -400, 300, -300, 300
+            pin: 19, "SA0", "input", -400, 200, -300, 200
+            pin: 20, "~{RST}", "input", -400, 100, -300, 100
+            label: params.refdes, -230, -460, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_DOGS104X-A"
             description: "LCD 4x10 character display blue transmissive background, +3.3V VDD, I2C or SPI"
@@ -145,31 +145,31 @@ def EA_DOGXL160Negative7():
     return create component:
         pins: 22
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1300
-            pin: 1, power, "A1+", 200, -700, 200, -600
-            pin: 2, power, "A2+", 300, -700, 300, -600
-            pin: 3, power, "A3+", 400, -700, 400, -600
-            pin: 14, power, "C1-", 200, 800, 200, 700
-            pin: 15, power, "C2-", 300, 800, 300, 700
-            pin: 16, power, "C3-", 400, 800, 400, 700
-            pin: 17, "VLCD", 600, 400, 500, 400
-            pin: 18, "VB0+", 600, -300, 500, -300
-            pin: 19, "VB1+", 600, -200, 500, -200
-            pin: 20, "VB1-", 600, 200, 500, 200
-            pin: 21, "VB0-", 600, 300, 500, 300
-            pin: 22, power, "VDD", 0, -700, 0, -600
-            pin: 23, power, "VDD2/3", -100, -700, -100, -600
-            pin: 24, power, "VSS2", -100, 800, -100, 700
-            pin: 25, power, "VSS", 0, 800, 0, 700
-            pin: 26, input, "BM0", -600, 400, -500, 400
-            pin: 27, input, "CD", -600, -100, -500, -100
-            pin: 28, input, "~{CS0}/A2", -600, -200, -500, -200
-            pin: 29, input, "~{RST}", -600, -300, -500, -300
-            pin: 30, input, "D6", -600, 300, -500, 300
-            pin: 31, io, "D3/SDA", -600, 0, -500, 0
-            pin: 32, input, "D0/SCK", -600, 100, -500, 100
-            label: params.refdes, -460, -650, anchor="center", vanchor="center"
+            pin: 1, "A1+", "power_input", 200, -700, 200, -600
+            pin: 2, "A2+", "power_input", 300, -700, 300, -600
+            pin: 3, "A3+", "power_input", 400, -700, 400, -600
+            pin: 14, "C1-", "power_input", 200, 800, 200, 700
+            pin: 15, "C2-", "power_input", 300, 800, 300, 700
+            pin: 16, "C3-", "power_input", 400, 800, 400, 700
+            pin: 17, "VLCD", "passive", 600, 400, 500, 400
+            pin: 18, "VB0+", "passive", 600, -300, 500, -300
+            pin: 19, "VB1+", "passive", 600, -200, 500, -200
+            pin: 20, "VB1-", "passive", 600, 200, 500, 200
+            pin: 21, "VB0-", "passive", 600, 300, 500, 300
+            pin: 22, "VDD", "power_input", 0, -700, 0, -600
+            pin: 23, "VDD2/3", "power_input", -100, -700, -100, -600
+            pin: 24, "VSS2", "power_reference", -100, 800, -100, 700
+            pin: 25, "VSS", "power_reference", 0, 800, 0, 700
+            pin: 26, "BM0", "input", -600, 400, -500, 400
+            pin: 27, "CD", "input", -600, -100, -500, -100
+            pin: 28, "~{CS0}/A2", "input", -600, -200, -500, -200
+            pin: 29, "~{RST}", "input", -600, -300, -500, -300
+            pin: 30, "D6", "input", -600, 300, -500, 300
+            pin: 31, "D3/SDA", "io", -600, 0, -500, 0
+            pin: 32, "D0/SCK", "input", -600, 100, -500, 100
+            label: params.refdes, -460, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_DOGXL160-7"
             description: "EA DOGXL160-7 Graphical Display 160x104 no back light I2C SPI 2.7-3.3V"
@@ -182,35 +182,35 @@ def EA_eDIP128BNegative6LW():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -900, 800, 1900
-            pin: 1, power, "GND", 0, 1100, 0, 1000
-            pin: 2, power, "VDD", 0, -1000, 0, -900
-            pin: 5, input, "~{RESET}", -500, -400, -400, -400
-            pin: 6, input, "BAUD0", -500, 0, -400, 0
-            pin: 7, input, "BAUD1", -500, 100, -400, 100
-            pin: 8, input, "BAUD2", -500, 200, -400, 200
-            pin: 9, input, "ADR0", -500, 400, -400, 400
-            pin: 10, input, "RxD", -500, -700, -400, -700
-            pin: 11, output, "TxD", -500, -600, -400, -600
-            pin: 12, output, "EN485", -500, -200, -400, -200
-            pin: 13, input, "WUP", 500, 600, 400, 600
-            pin: 14, input, "ADR1", -500, 500, -400, 500
-            pin: 15, input, "ADR2", -500, 600, -400, 600
-            pin: 16, output, "BUZZ", -500, -300, -400, -300
-            pin: 17, input, "DPROT", 500, 500, 400, 500
-            pin: 18, output, "PWR", 500, 400, 400, 400
-            pin: 21, power, "GND", 100, 1100, 100, 1000
-            pin: 22, power, "VDD", 100, -1000, 100, -900
-            pin: 25, io, "IN8/OUT1", 500, -600, 400, -600
-            pin: 26, io, "IN7/OUT2", 500, -500, 400, -500
-            pin: 27, io, "IN6/OUT3", 500, -400, 400, -400
-            pin: 28, io, "IN5/OUT4", 500, -300, 400, -300
-            pin: 29, io, "IN4/OUT5", 500, -200, 400, -200
-            pin: 30, io, "IN3/OUT6", 500, -100, 400, -100
-            pin: 31, io, "IN2/OUT7", 500, 0, 400, 0
-            pin: 32, io, "IN1/OUT8", 500, 100, 400, 100
-            label: params.refdes, -340, -950, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 2, "VDD", "power_input", 0, -1000, 0, -900
+            pin: 5, "~{RESET}", "input", -500, -400, -400, -400
+            pin: 6, "BAUD0", "input", -500, 0, -400, 0
+            pin: 7, "BAUD1", "input", -500, 100, -400, 100
+            pin: 8, "BAUD2", "input", -500, 200, -400, 200
+            pin: 9, "ADR0", "input", -500, 400, -400, 400
+            pin: 10, "RxD", "input", -500, -700, -400, -700
+            pin: 11, "TxD", "output", -500, -600, -400, -600
+            pin: 12, "EN485", "output", -500, -200, -400, -200
+            pin: 13, "WUP", "input", 500, 600, 400, 600
+            pin: 14, "ADR1", "input", -500, 500, -400, 500
+            pin: 15, "ADR2", "input", -500, 600, -400, 600
+            pin: 16, "BUZZ", "output", -500, -300, -400, -300
+            pin: 17, "DPROT", "input", 500, 500, 400, 500
+            pin: 18, "PWR", "output", 500, 400, 400, 400
+            pin: 21, "GND", "power_reference", 100, 1100, 100, 1000
+            pin: 22, "VDD", "power_input", 100, -1000, 100, -900
+            pin: 25, "IN8/OUT1", "io", 500, -600, 400, -600
+            pin: 26, "IN7/OUT2", "io", 500, -500, 400, -500
+            pin: 27, "IN6/OUT3", "io", 500, -400, 400, -400
+            pin: 28, "IN5/OUT4", "io", 500, -300, 400, -300
+            pin: 29, "IN4/OUT5", "io", 500, -200, 400, -200
+            pin: 30, "IN3/OUT6", "io", 500, -100, 400, -100
+            pin: 31, "IN2/OUT7", "io", 500, 0, 400, 0
+            pin: 32, "IN1/OUT8", "io", 500, 100, 400, 100
+            label: params.refdes, -340, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA-eDIP128B-XXX"
             description: "LCD-graphical display with LED backlight blue negative, 3.3V - 5V VDD, RS-232. I2C or SPI"
@@ -223,36 +223,36 @@ def EA_eDIP160BNegative7LW():
     return create component:
         pins: 27
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1100, 800, 2300
-            pin: 1, power, "GND", 0, 1300, 0, 1200
-            pin: 2, power, "VDD", 0, -1200, 0, -1100
-            pin: 5, input, "~{RESET}", -500, -600, -400, -600
-            pin: 6, input, "BAUD0", -500, -200, -400, -200
-            pin: 7, input, "BAUD1", -500, -100, -400, -100
-            pin: 8, input, "BAUD2", -500, 0, -400, 0
-            pin: 9, input, "ADR0", -500, 200, -400, 200
-            pin: 10, input, "RxD", -500, -900, -400, -900
-            pin: 11, output, "TxD", -500, -800, -400, -800
-            pin: 12, output, "EN485", -500, -400, -400, -400
-            pin: 13, input, "WUP", 500, 300, 400, 300
-            pin: 14, input, "ADR1", -500, 300, -400, 300
-            pin: 15, input, "ADR2", -500, 400, -400, 400
-            pin: 16, output, "BUZZ", -500, -500, -400, -500
-            pin: 17, input, "DPROT", 500, 200, 400, 200
-            pin: 18, output, "PWR", 500, 100, 400, 100
-            pin: 20, output, "TEST_SBUF", -500, 600, -400, 600
-            pin: 21, power, "GND", 100, 1300, 100, 1200
-            pin: 22, power, "VDD", 100, -1200, 100, -1100
-            pin: 25, io, "IN8/OUT1", 500, -800, 400, -800
-            pin: 26, io, "IN7/OUT2", 500, -700, 400, -700
-            pin: 27, io, "IN6/OUT3", 500, -600, 400, -600
-            pin: 28, io, "IN5/OUT4", 500, -500, 400, -500
-            pin: 29, io, "IN4/OUT5", 500, -400, 400, -400
-            pin: 30, io, "IN3/OUT6", 500, -300, 400, -300
-            pin: 31, io, "IN2/OUT7", 500, -200, 400, -200
-            pin: 32, io, "IN1/OUT8", 500, -100, 400, -100
-            label: params.refdes, -330, -1160, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 2, "VDD", "power_input", 0, -1200, 0, -1100
+            pin: 5, "~{RESET}", "input", -500, -600, -400, -600
+            pin: 6, "BAUD0", "input", -500, -200, -400, -200
+            pin: 7, "BAUD1", "input", -500, -100, -400, -100
+            pin: 8, "BAUD2", "input", -500, 0, -400, 0
+            pin: 9, "ADR0", "input", -500, 200, -400, 200
+            pin: 10, "RxD", "input", -500, -900, -400, -900
+            pin: 11, "TxD", "output", -500, -800, -400, -800
+            pin: 12, "EN485", "output", -500, -400, -400, -400
+            pin: 13, "WUP", "input", 500, 300, 400, 300
+            pin: 14, "ADR1", "input", -500, 300, -400, 300
+            pin: 15, "ADR2", "input", -500, 400, -400, 400
+            pin: 16, "BUZZ", "output", -500, -500, -400, -500
+            pin: 17, "DPROT", "input", 500, 200, 400, 200
+            pin: 18, "PWR", "output", 500, 100, 400, 100
+            pin: 20, "TEST_SBUF", "open_collector", -500, 600, -400, 600
+            pin: 21, "GND", "power_reference", 100, 1300, 100, 1200
+            pin: 22, "VDD", "power_input", 100, -1200, 100, -1100
+            pin: 25, "IN8/OUT1", "io", 500, -800, 400, -800
+            pin: 26, "IN7/OUT2", "io", 500, -700, 400, -700
+            pin: 27, "IN6/OUT3", "io", 500, -600, 400, -600
+            pin: 28, "IN5/OUT4", "io", 500, -500, 400, -500
+            pin: 29, "IN4/OUT5", "io", 500, -400, 400, -400
+            pin: 30, "IN3/OUT6", "io", 500, -300, 400, -300
+            pin: 31, "IN2/OUT7", "io", 500, -200, 400, -200
+            pin: 32, "IN1/OUT8", "io", 500, -100, 400, -100
+            label: params.refdes, -330, -1160, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_eDIP160-XXX"
             description: "LCD-graphical display 160x104 with LED backlight, blue negative, 3.3V - 5V VDD, RS-232, I2C or SPI"
@@ -265,29 +265,29 @@ def EA_eDIP240BNegative7LW():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1100, 800, 2300
-            pin: 1, power, "GND", 0, 1300, 0, 1200
-            pin: 2, power, "VDD", 0, -1200, 0, -1100
-            pin: 3, input, "VADJ", -500, 800, -400, 800
-            pin: 4, output, "VOUT", -500, 900, -400, 900
-            pin: 5, input, "~{RESET}", -500, -600, -400, -600
-            pin: 6, input, "BAUD0", -500, -200, -400, -200
-            pin: 7, input, "BAUD1", -500, -100, -400, -100
-            pin: 8, input, "BAUD2", -500, 0, -400, 0
-            pin: 9, input, "ADR0", -500, 200, -400, 200
-            pin: 10, input, "RxD", -500, -900, -400, -900
-            pin: 11, output, "TxD", -500, -800, -400, -800
-            pin: 12, output, "EN485", -500, -400, -400, -400
-            pin: 13, input, "DPOM", 500, -600, 400, -600
-            pin: 14, input, "ADR1", -500, 300, -400, 300
-            pin: 15, input, "ADR2", -500, 400, -400, 400
-            pin: 16, output, "BUZZ", -500, -500, -400, -500
-            pin: 17, io, "EEP_SDA", 500, -500, 400, -500
-            pin: 18, output, "EEP_SCL", 500, -400, 400, -400
-            pin: 19, input, "EEP_WP", 500, -300, 400, -300
-            pin: 20, output, "TEST_SBUF", -500, 600, -400, 600
-            label: params.refdes, -330, -1150, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 2, "VDD", "power_input", 0, -1200, 0, -1100
+            pin: 3, "VADJ", "input", -500, 800, -400, 800
+            pin: 4, "VOUT", "output", -500, 900, -400, 900
+            pin: 5, "~{RESET}", "input", -500, -600, -400, -600
+            pin: 6, "BAUD0", "input", -500, -200, -400, -200
+            pin: 7, "BAUD1", "input", -500, -100, -400, -100
+            pin: 8, "BAUD2", "input", -500, 0, -400, 0
+            pin: 9, "ADR0", "input", -500, 200, -400, 200
+            pin: 10, "RxD", "input", -500, -900, -400, -900
+            pin: 11, "TxD", "output", -500, -800, -400, -800
+            pin: 12, "EN485", "output", -500, -400, -400, -400
+            pin: 13, "DPOM", "input", 500, -600, 400, -600
+            pin: 14, "ADR1", "input", -500, 300, -400, 300
+            pin: 15, "ADR2", "input", -500, 400, -400, 400
+            pin: 16, "BUZZ", "output", -500, -500, -400, -500
+            pin: 17, "EEP_SDA", "io", 500, -500, 400, -500
+            pin: 18, "EEP_SCL", "output", 500, -400, 400, -400
+            pin: 19, "EEP_WP", "input", 500, -300, 400, -300
+            pin: 20, "TEST_SBUF", "open_collector", -500, 600, -400, 600
+            label: params.refdes, -330, -1150, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_eDIP240-XXX"
             description: "LCD graphical display with white LED background blue negative, 240x128, +5V VDD, RS-232, I2C or SPI"
@@ -300,31 +300,31 @@ def EA_eDIP320BNegative8LW():
     return create component:
         pins: 22
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1100, 800, 2700
-            pin: 1, power, "GND", 0, 1700, 0, 1600
-            pin: 2, power, "VDD", 0, -1200, 0, -1100
-            pin: 3, input, "VADJ", -500, 800, -400, 800
-            pin: 4, output, "VOUT", -500, 900, -400, 900
-            pin: 5, input, "~{RESET}", -500, -600, -400, -600
-            pin: 6, input, "BAUD0", -500, -200, -400, -200
-            pin: 7, input, "BAUD1", -500, -100, -400, -100
-            pin: 8, input, "BAUD2", -500, 0, -400, 0
-            pin: 9, input, "ADR0", -500, 200, -400, 200
-            pin: 10, input, "RxD", -500, -900, -400, -900
-            pin: 11, output, "TxD", -500, -800, -400, -800
-            pin: 12, output, "EN485", -500, -400, -400, -400
-            pin: 13, input, "WUP", 500, -600, 400, -600
-            pin: 14, input, "ADR1", -500, 300, -400, 300
-            pin: 15, input, "ADR2", -500, 400, -400, 400
-            pin: 16, output, "BUZZ", -500, -500, -400, -500
-            pin: 17, input, "DPROT", 500, -500, 400, -500
-            pin: 18, output, "DPWR", 500, -400, 400, -400
-            pin: 19, input, "WP", 500, -300, 400, -300
-            pin: 20, output, "TEST_SBUF", -500, 600, -400, 600
-            pin: 21, input, "PDI", -500, 1000, -400, 1000
-            pin: 22, output, "PDO", -500, 1100, -400, 1100
-            label: params.refdes, -340, -1160, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1700, 0, 1600
+            pin: 2, "VDD", "power_input", 0, -1200, 0, -1100
+            pin: 3, "VADJ", "input", -500, 800, -400, 800
+            pin: 4, "VOUT", "output", -500, 900, -400, 900
+            pin: 5, "~{RESET}", "input", -500, -600, -400, -600
+            pin: 6, "BAUD0", "input", -500, -200, -400, -200
+            pin: 7, "BAUD1", "input", -500, -100, -400, -100
+            pin: 8, "BAUD2", "input", -500, 0, -400, 0
+            pin: 9, "ADR0", "input", -500, 200, -400, 200
+            pin: 10, "RxD", "input", -500, -900, -400, -900
+            pin: 11, "TxD", "output", -500, -800, -400, -800
+            pin: 12, "EN485", "output", -500, -400, -400, -400
+            pin: 13, "WUP", "input", 500, -600, 400, -600
+            pin: 14, "ADR1", "input", -500, 300, -400, 300
+            pin: 15, "ADR2", "input", -500, 400, -400, 400
+            pin: 16, "BUZZ", "output", -500, -500, -400, -500
+            pin: 17, "DPROT", "input", 500, -500, 400, -500
+            pin: 18, "DPWR", "output", 500, -400, 400, -400
+            pin: 19, "WP", "input", 500, -300, 400, -300
+            pin: 20, "TEST_SBUF", "open_collector", -500, 600, -400, 600
+            pin: 21, "PDI", "input", -500, 1000, -400, 1000
+            pin: 22, "PDO", "output", -500, 1100, -400, 1100
+            label: params.refdes, -340, -1160, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_eDIP320X-XXX"
             description: "LCD graphical display 320x240 white LED backlight blue negative, +5V VDD, RS-232, I2C or SPI"
@@ -337,47 +337,47 @@ def EA_eDIPTFT32NegativeA():
     return create component:
         pins: 38
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1200, 900, 2400
-            pin: 1, power, "GND", -100, 1300, -100, 1200
-            pin: 2, power, "VDD", -100, -1300, -100, -1200
-            pin: 5, input, "~{RESET}", -600, -700, -500, -700
-            pin: 6, input, "BA0", -600, -100, -500, -100
-            pin: 7, input, "BA1", -600, 0, -500, 0
-            pin: 8, input, "SA0", -600, 300, -500, 300
-            pin: 9, input, "SA1", -600, 400, -500, 400
-            pin: 10, input, "SA2", -600, 500, -500, 500
-            pin: 11, input, "BA2", -600, 100, -500, 100
-            pin: 12, input, "I2CMO", -600, -300, -500, -300
-            pin: 13, input, "DPOM", 500, 1000, 400, 1000
-            pin: 14, io, "SDA", -600, -1000, -500, -1000
-            pin: 15, input, "SCL", -600, -900, -500, -900
-            pin: 16, output, "BUZZ", -600, -600, -500, -600
-            pin: 17, input, "DPROT", 500, 900, 400, 900
-            pin: 18, output, "DNC", 500, 800, 400, 800
-            pin: 19, input, "WP", -600, 900, -500, 900
-            pin: 20, io, "TEST_SBUF", -600, 800, -500, 800
-            pin: 21, power, "GND", 0, 1300, 0, 1200
-            pin: 22, power, "VDD", 0, -1300, 0, -1200
-            pin: 23, input, "AIN1", -600, -500, -500, -500
-            pin: 24, input, "AIN2", -600, -400, -500, -400
-            pin: 25, output, "OUT1/MO8", 500, -100, 400, -100
-            pin: 26, output, "OUT2/MO7", 500, 0, 400, 0
-            pin: 27, output, "OUT3/MO6", 500, 100, 400, 100
-            pin: 28, output, "OUT4/MO5", 500, 200, 400, 200
-            pin: 29, output, "OUT5/MO4", 500, 300, 400, 300
-            pin: 30, output, "OUT6/MO3", 500, 400, 400, 400
-            pin: 31, output, "OUT7/MO2", 500, 500, 400, 500
-            pin: 32, output, "OUT8/MO1", 500, 600, 400, 600
-            pin: 33, input, "IN1/MI8", 500, -1000, 400, -1000
-            pin: 34, input, "IN2/MI7", 500, -900, 400, -900
-            pin: 35, input, "IN3/MI6", 500, -800, 400, -800
-            pin: 36, input, "IN4/MI5", 500, -700, 400, -700
-            pin: 37, input, "IN5/MI4", 500, -600, 400, -600
-            pin: 38, input, "IN6/MI3", 500, -500, 400, -500
-            pin: 39, input, "IN7/MI2", 500, -400, 400, -400
-            pin: 40, input, "IN8/MI1", 500, -300, 400, -300
-            label: params.refdes, -450, -1250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 1300, -100, 1200
+            pin: 2, "VDD", "power_input", -100, -1300, -100, -1200
+            pin: 5, "~{RESET}", "input", -600, -700, -500, -700
+            pin: 6, "BA0", "input", -600, -100, -500, -100
+            pin: 7, "BA1", "input", -600, 0, -500, 0
+            pin: 8, "SA0", "input", -600, 300, -500, 300
+            pin: 9, "SA1", "input", -600, 400, -500, 400
+            pin: 10, "SA2", "input", -600, 500, -500, 500
+            pin: 11, "BA2", "input", -600, 100, -500, 100
+            pin: 12, "I2CMO", "input", -600, -300, -500, -300
+            pin: 13, "DPOM", "input", 500, 1000, 400, 1000
+            pin: 14, "SDA", "io", -600, -1000, -500, -1000
+            pin: 15, "SCL", "input", -600, -900, -500, -900
+            pin: 16, "BUZZ", "output", -600, -600, -500, -600
+            pin: 17, "DPROT", "input", 500, 900, 400, 900
+            pin: 18, "DNC", "output", 500, 800, 400, 800
+            pin: 19, "WP", "input", -600, 900, -500, 900
+            pin: 20, "TEST_SBUF", "io", -600, 800, -500, 800
+            pin: 21, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 22, "VDD", "power_input", 0, -1300, 0, -1200
+            pin: 23, "AIN1", "input", -600, -500, -500, -500
+            pin: 24, "AIN2", "input", -600, -400, -500, -400
+            pin: 25, "OUT1/MO8", "output", 500, -100, 400, -100
+            pin: 26, "OUT2/MO7", "output", 500, 0, 400, 0
+            pin: 27, "OUT3/MO6", "output", 500, 100, 400, 100
+            pin: 28, "OUT4/MO5", "output", 500, 200, 400, 200
+            pin: 29, "OUT5/MO4", "output", 500, 300, 400, 300
+            pin: 30, "OUT6/MO3", "output", 500, 400, 400, 400
+            pin: 31, "OUT7/MO2", "output", 500, 500, 400, 500
+            pin: 32, "OUT8/MO1", "output", 500, 600, 400, 600
+            pin: 33, "IN1/MI8", "input", 500, -1000, 400, -1000
+            pin: 34, "IN2/MI7", "input", 500, -900, 400, -900
+            pin: 35, "IN3/MI6", "input", 500, -800, 400, -800
+            pin: 36, "IN4/MI5", "input", 500, -700, 400, -700
+            pin: 37, "IN5/MI4", "input", 500, -600, 400, -600
+            pin: 38, "IN6/MI3", "input", 500, -500, 400, -500
+            pin: 39, "IN7/MI2", "input", 500, -400, 400, -400
+            pin: 40, "IN8/MI1", "input", 500, -300, 400, -300
+            label: params.refdes, -450, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_eDIPTFT32-XXX"
             description: "TFT graphical display, 320x240, 16 bit colour, LED backlight, 3.3V - 5V VDD, RS-232, I2C or SPI"
@@ -390,47 +390,47 @@ def EA_eDIPTFT43NegativeA():
     return create component:
         pins: 38
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1200, 900, 2400
-            pin: 1, power, "GND", -100, 1300, -100, 1200
-            pin: 2, power, "VDD", -100, -1300, -100, -1200
-            pin: 5, input, "~{RESET}", -600, -700, -500, -700
-            pin: 6, input, "BAUD0", -600, -100, -500, -100
-            pin: 7, input, "BAUD1", -600, 0, -500, 0
-            pin: 8, input, "BAUD2", -600, 100, -500, 100
-            pin: 9, input, "ADR0", -600, 300, -500, 300
-            pin: 10, input, "RxD", -600, -1000, -500, -1000
-            pin: 11, output, "TxD", -600, -900, -500, -900
-            pin: 12, output, "EN485", -600, -500, -500, -500
-            pin: 13, input, "DPOM", 500, 1000, 400, 1000
-            pin: 14, input, "ADR1", -600, 400, -500, 400
-            pin: 15, input, "ADR2", -600, 500, -500, 500
-            pin: 16, output, "BUZZ", -600, -600, -500, -600
-            pin: 17, input, "DPROT", 500, 900, 400, 900
-            pin: 18, output, "DNC", 500, 800, 400, 800
-            pin: 19, input, "WP", -600, 900, -500, 900
-            pin: 20, io, "TEST_SBUF", -600, 800, -500, 800
-            pin: 21, power, "GND", 0, 1300, 0, 1200
-            pin: 22, power, "VDD", 0, -1300, 0, -1200
-            pin: 23, input, "AIN1", -600, -400, -500, -400
-            pin: 24, input, "AIN2", -600, -300, -500, -300
-            pin: 25, output, "OUT1/MO8", 500, -100, 400, -100
-            pin: 26, output, "OUT2/MO7", 500, 0, 400, 0
-            pin: 27, output, "OUT3/MO6", 500, 100, 400, 100
-            pin: 28, output, "OUT4/MO5", 500, 200, 400, 200
-            pin: 29, output, "OUT5/MO4", 500, 300, 400, 300
-            pin: 30, output, "OUT6/MO3", 500, 400, 400, 400
-            pin: 31, output, "OUT7/MO2", 500, 500, 400, 500
-            pin: 32, output, "OUT8/MO1", 500, 600, 400, 600
-            pin: 33, input, "IN1/MI8", 500, -1000, 400, -1000
-            pin: 34, input, "IN2/MI7", 500, -900, 400, -900
-            pin: 35, input, "IN3/MI6", 500, -800, 400, -800
-            pin: 36, input, "IN4/MI5", 500, -700, 400, -700
-            pin: 37, input, "IN5/MI4", 500, -600, 400, -600
-            pin: 38, input, "IN6/MI3", 500, -500, 400, -500
-            pin: 39, input, "IN7/MI2", 500, -400, 400, -400
-            pin: 40, input, "IN8/MI1", 500, -300, 400, -300
-            label: params.refdes, -440, -1250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 1300, -100, 1200
+            pin: 2, "VDD", "power_input", -100, -1300, -100, -1200
+            pin: 5, "~{RESET}", "input", -600, -700, -500, -700
+            pin: 6, "BAUD0", "input", -600, -100, -500, -100
+            pin: 7, "BAUD1", "input", -600, 0, -500, 0
+            pin: 8, "BAUD2", "input", -600, 100, -500, 100
+            pin: 9, "ADR0", "input", -600, 300, -500, 300
+            pin: 10, "RxD", "input", -600, -1000, -500, -1000
+            pin: 11, "TxD", "output", -600, -900, -500, -900
+            pin: 12, "EN485", "output", -600, -500, -500, -500
+            pin: 13, "DPOM", "input", 500, 1000, 400, 1000
+            pin: 14, "ADR1", "input", -600, 400, -500, 400
+            pin: 15, "ADR2", "input", -600, 500, -500, 500
+            pin: 16, "BUZZ", "output", -600, -600, -500, -600
+            pin: 17, "DPROT", "input", 500, 900, 400, 900
+            pin: 18, "DNC", "output", 500, 800, 400, 800
+            pin: 19, "WP", "input", -600, 900, -500, 900
+            pin: 20, "TEST_SBUF", "io", -600, 800, -500, 800
+            pin: 21, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 22, "VDD", "power_input", 0, -1300, 0, -1200
+            pin: 23, "AIN1", "input", -600, -400, -500, -400
+            pin: 24, "AIN2", "input", -600, -300, -500, -300
+            pin: 25, "OUT1/MO8", "output", 500, -100, 400, -100
+            pin: 26, "OUT2/MO7", "output", 500, 0, 400, 0
+            pin: 27, "OUT3/MO6", "output", 500, 100, 400, 100
+            pin: 28, "OUT4/MO5", "output", 500, 200, 400, 200
+            pin: 29, "OUT5/MO4", "output", 500, 300, 400, 300
+            pin: 30, "OUT6/MO3", "output", 500, 400, 400, 400
+            pin: 31, "OUT7/MO2", "output", 500, 500, 400, 500
+            pin: 32, "OUT8/MO1", "output", 500, 600, 400, 600
+            pin: 33, "IN1/MI8", "input", 500, -1000, 400, -1000
+            pin: 34, "IN2/MI7", "input", 500, -900, 400, -900
+            pin: 35, "IN3/MI6", "input", 500, -800, 400, -800
+            pin: 36, "IN4/MI5", "input", 500, -700, 400, -700
+            pin: 37, "IN5/MI4", "input", 500, -600, 400, -600
+            pin: 38, "IN6/MI3", "input", 500, -500, 400, -500
+            pin: 39, "IN7/MI2", "input", 500, -400, 400, -400
+            pin: 40, "IN8/MI1", "input", 500, -300, 400, -300
+            label: params.refdes, -440, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_eDIPTFT43-XXX"
             description: "TFT graphical display, 480x272, 16 bit colour, LED backlight, 5V VDD, RS-232, I2C or SPI"
@@ -443,47 +443,47 @@ def EA_eDIPTFT43NegativeATC():
     return create component:
         pins: 38
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1200, 900, 2400
-            pin: 1, power, "GND", -100, 1300, -100, 1200
-            pin: 2, power, "VDD", -100, -1300, -100, -1200
-            pin: 5, input, "~{RESET}", -600, -700, -500, -700
-            pin: 6, input, "BAUD0", -600, -100, -500, -100
-            pin: 7, input, "BAUD1", -600, 0, -500, 0
-            pin: 8, input, "BAUD2", -600, 100, -500, 100
-            pin: 9, input, "ADR0", -600, 300, -500, 300
-            pin: 10, input, "RxD", -600, -1000, -500, -1000
-            pin: 11, output, "TxD", -600, -900, -500, -900
-            pin: 12, output, "EN485", -600, -500, -500, -500
-            pin: 13, input, "DPOM", 500, 1000, 400, 1000
-            pin: 14, input, "ADR1", -600, 400, -500, 400
-            pin: 15, input, "ADR2", -600, 500, -500, 500
-            pin: 16, output, "BUZZ", -600, -600, -500, -600
-            pin: 17, input, "DPROT", 500, 900, 400, 900
-            pin: 18, output, "DNC", 500, 800, 400, 800
-            pin: 19, input, "WP", -600, 900, -500, 900
-            pin: 20, io, "TEST_SBUF", -600, 800, -500, 800
-            pin: 21, power, "GND", 0, 1300, 0, 1200
-            pin: 22, power, "VDD", 0, -1300, 0, -1200
-            pin: 23, input, "AIN1", -600, -400, -500, -400
-            pin: 24, input, "AIN2", -600, -300, -500, -300
-            pin: 25, output, "OUT1/MO8", 500, -100, 400, -100
-            pin: 26, output, "OUT2/MO7", 500, 0, 400, 0
-            pin: 27, output, "OUT3/MO6", 500, 100, 400, 100
-            pin: 28, output, "OUT4/MO5", 500, 200, 400, 200
-            pin: 29, output, "OUT5/MO4", 500, 300, 400, 300
-            pin: 30, output, "OUT6/MO3", 500, 400, 400, 400
-            pin: 31, output, "OUT7/MO2", 500, 500, 400, 500
-            pin: 32, output, "OUT8/MO1", 500, 600, 400, 600
-            pin: 33, input, "IN1/MI8", 500, -1000, 400, -1000
-            pin: 34, input, "IN2/MI7", 500, -900, 400, -900
-            pin: 35, input, "IN3/MI6", 500, -800, 400, -800
-            pin: 36, input, "IN4/MI5", 500, -700, 400, -700
-            pin: 37, input, "IN5/MI4", 500, -600, 400, -600
-            pin: 38, input, "IN6/MI3", 500, -500, 400, -500
-            pin: 39, input, "IN7/MI2", 500, -400, 400, -400
-            pin: 40, input, "IN8/MI1", 500, -300, 400, -300
-            label: params.refdes, -440, -1250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 1300, -100, 1200
+            pin: 2, "VDD", "power_input", -100, -1300, -100, -1200
+            pin: 5, "~{RESET}", "input", -600, -700, -500, -700
+            pin: 6, "BAUD0", "input", -600, -100, -500, -100
+            pin: 7, "BAUD1", "input", -600, 0, -500, 0
+            pin: 8, "BAUD2", "input", -600, 100, -500, 100
+            pin: 9, "ADR0", "input", -600, 300, -500, 300
+            pin: 10, "RxD", "input", -600, -1000, -500, -1000
+            pin: 11, "TxD", "output", -600, -900, -500, -900
+            pin: 12, "EN485", "output", -600, -500, -500, -500
+            pin: 13, "DPOM", "input", 500, 1000, 400, 1000
+            pin: 14, "ADR1", "input", -600, 400, -500, 400
+            pin: 15, "ADR2", "input", -600, 500, -500, 500
+            pin: 16, "BUZZ", "output", -600, -600, -500, -600
+            pin: 17, "DPROT", "input", 500, 900, 400, 900
+            pin: 18, "DNC", "output", 500, 800, 400, 800
+            pin: 19, "WP", "input", -600, 900, -500, 900
+            pin: 20, "TEST_SBUF", "io", -600, 800, -500, 800
+            pin: 21, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 22, "VDD", "power_input", 0, -1300, 0, -1200
+            pin: 23, "AIN1", "input", -600, -400, -500, -400
+            pin: 24, "AIN2", "input", -600, -300, -500, -300
+            pin: 25, "OUT1/MO8", "output", 500, -100, 400, -100
+            pin: 26, "OUT2/MO7", "output", 500, 0, 400, 0
+            pin: 27, "OUT3/MO6", "output", 500, 100, 400, 100
+            pin: 28, "OUT4/MO5", "output", 500, 200, 400, 200
+            pin: 29, "OUT5/MO4", "output", 500, 300, 400, 300
+            pin: 30, "OUT6/MO3", "output", 500, 400, 400, 400
+            pin: 31, "OUT7/MO2", "output", 500, 500, 400, 500
+            pin: 32, "OUT8/MO1", "output", 500, 600, 400, 600
+            pin: 33, "IN1/MI8", "input", 500, -1000, 400, -1000
+            pin: 34, "IN2/MI7", "input", 500, -900, 400, -900
+            pin: 35, "IN3/MI6", "input", 500, -800, 400, -800
+            pin: 36, "IN4/MI5", "input", 500, -700, 400, -700
+            pin: 37, "IN5/MI4", "input", 500, -600, 400, -600
+            pin: 38, "IN6/MI3", "input", 500, -500, 400, -500
+            pin: 39, "IN7/MI2", "input", 500, -400, 400, -400
+            pin: 40, "IN8/MI1", "input", 500, -300, 400, -300
+            label: params.refdes, -440, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_eDIPTFT43-ATC"
             description: "TFT graphical display, 480x272, 16 bit colour, LED backlight, 5V VDD, RS-232, I2C or SPI"
@@ -496,49 +496,49 @@ def EA_eDIPTFT57NegativeA():
     return create component:
         pins: 40
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1400, 900, 2900
-            pin: 1, power, "GND", 0, 1600, 0, 1500
-            pin: 2, power, "VDD", 0, -1500, 0, -1400
-            pin: 3, output, "SND+", -500, 500, -400, 500
-            pin: 4, input, "SND-", -500, 600, -400, 600
-            pin: 5, input, "~{RESET}", -500, -900, -400, -900
-            pin: 6, input, "BAUD0", -500, -300, -400, -300
-            pin: 7, input, "BAUD1", -500, -200, -400, -200
-            pin: 8, input, "BAUD2", -500, -100, -400, -100
-            pin: 9, input, "ADR0", -500, 100, -400, 100
-            pin: 10, input, "RxD", -500, -1200, -400, -1200
-            pin: 11, output, "TxD", -500, -1100, -400, -1100
-            pin: 12, output, "EN485", -500, -700, -400, -700
-            pin: 13, input, "DPOM", 600, 1000, 500, 1000
-            pin: 14, input, "ADR1", -500, 200, -400, 200
-            pin: 15, input, "ADR2", -500, 300, -400, 300
-            pin: 16, output, "BUZZ", -500, -800, -400, -800
-            pin: 17, input, "DPROT", 600, 900, 500, 900
-            pin: 18, output, "DNC", 600, 800, 500, 800
-            pin: 19, input, "WP", -500, 900, -400, 900
-            pin: 20, io, "TEST_SBUF", -500, 800, -400, 800
-            pin: 29, power, "GND", 100, 1600, 100, 1500
-            pin: 30, power, "VDD", 100, -1500, 100, -1400
-            pin: 31, input, "AIN1", -500, -600, -400, -600
-            pin: 32, input, "AIN2", -500, -500, -400, -500
-            pin: 33, output, "OUT1/MO8", 600, -300, 500, -300
-            pin: 34, output, "OUT2/MO7", 600, -200, 500, -200
-            pin: 35, output, "OUT3/MO6", 600, -100, 500, -100
-            pin: 36, output, "OUT4/MO5", 600, 0, 500, 0
-            pin: 37, output, "OUT5/MO4", 600, 100, 500, 100
-            pin: 38, output, "OUT6/MO3", 600, 200, 500, 200
-            pin: 39, output, "OUT7/MO2", 600, 300, 500, 300
-            pin: 40, output, "OUT8/MO1", 600, 400, 500, 400
-            pin: 41, input, "IN1/MI8", 600, -1200, 500, -1200
-            pin: 42, input, "IN2/MI7", 600, -1100, 500, -1100
-            pin: 43, input, "IN3/MI6", 600, -1000, 500, -1000
-            pin: 44, input, "IN4/MI5", 600, -900, 500, -900
-            pin: 45, input, "IN5/MI4", 600, -800, 500, -800
-            pin: 46, input, "IN6/MI3", 600, -700, 500, -700
-            pin: 47, input, "IN7/MI2", 600, -600, 500, -600
-            pin: 48, input, "IN8/MI1", 600, -500, 500, -500
-            label: params.refdes, -340, -1450, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1600, 0, 1500
+            pin: 2, "VDD", "power_input", 0, -1500, 0, -1400
+            pin: 3, "SND+", "output", -500, 500, -400, 500
+            pin: 4, "SND-", "input", -500, 600, -400, 600
+            pin: 5, "~{RESET}", "input", -500, -900, -400, -900
+            pin: 6, "BAUD0", "input", -500, -300, -400, -300
+            pin: 7, "BAUD1", "input", -500, -200, -400, -200
+            pin: 8, "BAUD2", "input", -500, -100, -400, -100
+            pin: 9, "ADR0", "input", -500, 100, -400, 100
+            pin: 10, "RxD", "input", -500, -1200, -400, -1200
+            pin: 11, "TxD", "output", -500, -1100, -400, -1100
+            pin: 12, "EN485", "output", -500, -700, -400, -700
+            pin: 13, "DPOM", "input", 600, 1000, 500, 1000
+            pin: 14, "ADR1", "input", -500, 200, -400, 200
+            pin: 15, "ADR2", "input", -500, 300, -400, 300
+            pin: 16, "BUZZ", "output", -500, -800, -400, -800
+            pin: 17, "DPROT", "input", 600, 900, 500, 900
+            pin: 18, "DNC", "output", 600, 800, 500, 800
+            pin: 19, "WP", "input", -500, 900, -400, 900
+            pin: 20, "TEST_SBUF", "io", -500, 800, -400, 800
+            pin: 29, "GND", "power_reference", 100, 1600, 100, 1500
+            pin: 30, "VDD", "power_input", 100, -1500, 100, -1400
+            pin: 31, "AIN1", "input", -500, -600, -400, -600
+            pin: 32, "AIN2", "input", -500, -500, -400, -500
+            pin: 33, "OUT1/MO8", "output", 600, -300, 500, -300
+            pin: 34, "OUT2/MO7", "output", 600, -200, 500, -200
+            pin: 35, "OUT3/MO6", "output", 600, -100, 500, -100
+            pin: 36, "OUT4/MO5", "output", 600, 0, 500, 0
+            pin: 37, "OUT5/MO4", "output", 600, 100, 500, 100
+            pin: 38, "OUT6/MO3", "output", 600, 200, 500, 200
+            pin: 39, "OUT7/MO2", "output", 600, 300, 500, 300
+            pin: 40, "OUT8/MO1", "output", 600, 400, 500, 400
+            pin: 41, "IN1/MI8", "input", 600, -1200, 500, -1200
+            pin: 42, "IN2/MI7", "input", 600, -1100, 500, -1100
+            pin: 43, "IN3/MI6", "input", 600, -1000, 500, -1000
+            pin: 44, "IN4/MI5", "input", 600, -900, 500, -900
+            pin: 45, "IN5/MI4", "input", 600, -800, 500, -800
+            pin: 46, "IN6/MI3", "input", 600, -700, 500, -700
+            pin: 47, "IN7/MI2", "input", 600, -600, 500, -600
+            pin: 48, "IN8/MI1", "input", 600, -500, 500, -500
+            label: params.refdes, -340, -1450, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_eDIPTFT57-XXX"
             description: "TFT-graphical display. 640x480, LED backlight, +5V VDD, RS-232, I2C or SPI"
@@ -551,49 +551,49 @@ def EA_eDIPTFT70NegativeA():
     return create component:
         pins: 40
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1400, 900, 2900
-            pin: 1, power, "GND", 0, 1600, 0, 1500
-            pin: 2, power, "VDD", 0, -1500, 0, -1400
-            pin: 3, output, "SND+", -500, 500, -400, 500
-            pin: 4, input, "SND-", -500, 600, -400, 600
-            pin: 5, input, "~{RESET}", -500, -900, -400, -900
-            pin: 6, input, "BAUD0", -500, -300, -400, -300
-            pin: 7, input, "BAUD1", -500, -200, -400, -200
-            pin: 8, input, "BAUD2", -500, -100, -400, -100
-            pin: 9, input, "ADR0", -500, 100, -400, 100
-            pin: 10, input, "RxD", -500, -1200, -400, -1200
-            pin: 11, output, "TxD", -500, -1100, -400, -1100
-            pin: 12, output, "EN485", -500, -700, -400, -700
-            pin: 13, input, "DPOM", 600, 1000, 500, 1000
-            pin: 14, input, "ADR1", -500, 200, -400, 200
-            pin: 15, input, "ADR2", -500, 300, -400, 300
-            pin: 16, output, "BUZZ", -500, -800, -400, -800
-            pin: 17, input, "DPROT", 600, 900, 500, 900
-            pin: 18, output, "DNC", 600, 800, 500, 800
-            pin: 19, input, "WP", -500, 900, -400, 900
-            pin: 20, io, "TEST_SBUF", -500, 800, -400, 800
-            pin: 29, power, "GND", 100, 1600, 100, 1500
-            pin: 30, power, "VDD", 100, -1500, 100, -1400
-            pin: 31, input, "AIN1", -500, -600, -400, -600
-            pin: 32, input, "AIN2", -500, -500, -400, -500
-            pin: 33, output, "OUT1/MO8", 600, -300, 500, -300
-            pin: 34, output, "OUT2/MO7", 600, -200, 500, -200
-            pin: 35, output, "OUT3/MO6", 600, -100, 500, -100
-            pin: 36, output, "OUT4/MO5", 600, 0, 500, 0
-            pin: 37, output, "OUT5/MO4", 600, 100, 500, 100
-            pin: 38, output, "OUT6/MO3", 600, 200, 500, 200
-            pin: 39, output, "OUT7/MO2", 600, 300, 500, 300
-            pin: 40, output, "OUT8/MO1", 600, 400, 500, 400
-            pin: 41, input, "IN1/MI8", 600, -1200, 500, -1200
-            pin: 42, input, "IN2/MI7", 600, -1100, 500, -1100
-            pin: 43, input, "IN3/MI6", 600, -1000, 500, -1000
-            pin: 44, input, "IN4/MI5", 600, -900, 500, -900
-            pin: 45, input, "IN5/MI4", 600, -800, 500, -800
-            pin: 46, input, "IN6/MI3", 600, -700, 500, -700
-            pin: 47, input, "IN7/MI2", 600, -600, 500, -600
-            pin: 48, input, "IN8/MI1", 600, -500, 500, -500
-            label: params.refdes, -340, -1450, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1600, 0, 1500
+            pin: 2, "VDD", "power_input", 0, -1500, 0, -1400
+            pin: 3, "SND+", "output", -500, 500, -400, 500
+            pin: 4, "SND-", "input", -500, 600, -400, 600
+            pin: 5, "~{RESET}", "input", -500, -900, -400, -900
+            pin: 6, "BAUD0", "input", -500, -300, -400, -300
+            pin: 7, "BAUD1", "input", -500, -200, -400, -200
+            pin: 8, "BAUD2", "input", -500, -100, -400, -100
+            pin: 9, "ADR0", "input", -500, 100, -400, 100
+            pin: 10, "RxD", "input", -500, -1200, -400, -1200
+            pin: 11, "TxD", "output", -500, -1100, -400, -1100
+            pin: 12, "EN485", "output", -500, -700, -400, -700
+            pin: 13, "DPOM", "input", 600, 1000, 500, 1000
+            pin: 14, "ADR1", "input", -500, 200, -400, 200
+            pin: 15, "ADR2", "input", -500, 300, -400, 300
+            pin: 16, "BUZZ", "output", -500, -800, -400, -800
+            pin: 17, "DPROT", "input", 600, 900, 500, 900
+            pin: 18, "DNC", "output", 600, 800, 500, 800
+            pin: 19, "WP", "input", -500, 900, -400, 900
+            pin: 20, "TEST_SBUF", "io", -500, 800, -400, 800
+            pin: 29, "GND", "power_reference", 100, 1600, 100, 1500
+            pin: 30, "VDD", "power_input", 100, -1500, 100, -1400
+            pin: 31, "AIN1", "input", -500, -600, -400, -600
+            pin: 32, "AIN2", "input", -500, -500, -400, -500
+            pin: 33, "OUT1/MO8", "output", 600, -300, 500, -300
+            pin: 34, "OUT2/MO7", "output", 600, -200, 500, -200
+            pin: 35, "OUT3/MO6", "output", 600, -100, 500, -100
+            pin: 36, "OUT4/MO5", "output", 600, 0, 500, 0
+            pin: 37, "OUT5/MO4", "output", 600, 100, 500, 100
+            pin: 38, "OUT6/MO3", "output", 600, 200, 500, 200
+            pin: 39, "OUT7/MO2", "output", 600, 300, 500, 300
+            pin: 40, "OUT8/MO1", "output", 600, 400, 500, 400
+            pin: 41, "IN1/MI8", "input", 600, -1200, 500, -1200
+            pin: 42, "IN2/MI7", "input", 600, -1100, 500, -1100
+            pin: 43, "IN3/MI6", "input", 600, -1000, 500, -1000
+            pin: 44, "IN4/MI5", "input", 600, -900, 500, -900
+            pin: 45, "IN5/MI4", "input", 600, -800, 500, -800
+            pin: 46, "IN6/MI3", "input", 600, -700, 500, -700
+            pin: 47, "IN7/MI2", "input", 600, -600, 500, -600
+            pin: 48, "IN8/MI1", "input", 600, -500, 500, -500
+            label: params.refdes, -340, -1450, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_eDIPTFT70-XXX"
             description: "TFT-graphical display with LED background, 800x480, 16-bit colours, +5V VDD, RS-232, I2C or SPI"
@@ -606,49 +606,49 @@ def EA_eDIPTFT70NegativeATC():
     return create component:
         pins: 40
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1400, 900, 2900
-            pin: 1, power, "GND", 0, 1600, 0, 1500
-            pin: 2, power, "VDD", 0, -1500, 0, -1400
-            pin: 3, output, "SND+", -500, 500, -400, 500
-            pin: 4, input, "SND-", -500, 600, -400, 600
-            pin: 5, input, "~{RESET}", -500, -900, -400, -900
-            pin: 6, input, "BAUD0", -500, -300, -400, -300
-            pin: 7, input, "BAUD1", -500, -200, -400, -200
-            pin: 8, input, "BAUD2", -500, -100, -400, -100
-            pin: 9, input, "ADR0", -500, 100, -400, 100
-            pin: 10, input, "RxD", -500, -1200, -400, -1200
-            pin: 11, output, "TxD", -500, -1100, -400, -1100
-            pin: 12, output, "EN485", -500, -700, -400, -700
-            pin: 13, input, "DPOM", 600, 1000, 500, 1000
-            pin: 14, input, "ADR1", -500, 200, -400, 200
-            pin: 15, input, "ADR2", -500, 300, -400, 300
-            pin: 16, output, "BUZZ", -500, -800, -400, -800
-            pin: 17, input, "DPROT", 600, 900, 500, 900
-            pin: 18, output, "DNC", 600, 800, 500, 800
-            pin: 19, input, "WP", -500, 900, -400, 900
-            pin: 20, io, "TEST_SBUF", -500, 800, -400, 800
-            pin: 29, power, "GND", 100, 1600, 100, 1500
-            pin: 30, power, "VDD", 100, -1500, 100, -1400
-            pin: 31, input, "AIN1", -500, -600, -400, -600
-            pin: 32, input, "AIN2", -500, -500, -400, -500
-            pin: 33, output, "OUT1/MO8", 600, -300, 500, -300
-            pin: 34, output, "OUT2/MO7", 600, -200, 500, -200
-            pin: 35, output, "OUT3/MO6", 600, -100, 500, -100
-            pin: 36, output, "OUT4/MO5", 600, 0, 500, 0
-            pin: 37, output, "OUT5/MO4", 600, 100, 500, 100
-            pin: 38, output, "OUT6/MO3", 600, 200, 500, 200
-            pin: 39, output, "OUT7/MO2", 600, 300, 500, 300
-            pin: 40, output, "OUT8/MO1", 600, 400, 500, 400
-            pin: 41, input, "IN1/MI8", 600, -1200, 500, -1200
-            pin: 42, input, "IN2/MI7", 600, -1100, 500, -1100
-            pin: 43, input, "IN3/MI6", 600, -1000, 500, -1000
-            pin: 44, input, "IN4/MI5", 600, -900, 500, -900
-            pin: 45, input, "IN5/MI4", 600, -800, 500, -800
-            pin: 46, input, "IN6/MI3", 600, -700, 500, -700
-            pin: 47, input, "IN7/MI2", 600, -600, 500, -600
-            pin: 48, input, "IN8/MI1", 600, -500, 500, -500
-            label: params.refdes, -340, -1450, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1600, 0, 1500
+            pin: 2, "VDD", "power_input", 0, -1500, 0, -1400
+            pin: 3, "SND+", "output", -500, 500, -400, 500
+            pin: 4, "SND-", "input", -500, 600, -400, 600
+            pin: 5, "~{RESET}", "input", -500, -900, -400, -900
+            pin: 6, "BAUD0", "input", -500, -300, -400, -300
+            pin: 7, "BAUD1", "input", -500, -200, -400, -200
+            pin: 8, "BAUD2", "input", -500, -100, -400, -100
+            pin: 9, "ADR0", "input", -500, 100, -400, 100
+            pin: 10, "RxD", "input", -500, -1200, -400, -1200
+            pin: 11, "TxD", "output", -500, -1100, -400, -1100
+            pin: 12, "EN485", "output", -500, -700, -400, -700
+            pin: 13, "DPOM", "input", 600, 1000, 500, 1000
+            pin: 14, "ADR1", "input", -500, 200, -400, 200
+            pin: 15, "ADR2", "input", -500, 300, -400, 300
+            pin: 16, "BUZZ", "output", -500, -800, -400, -800
+            pin: 17, "DPROT", "input", 600, 900, 500, 900
+            pin: 18, "DNC", "output", 600, 800, 500, 800
+            pin: 19, "WP", "input", -500, 900, -400, 900
+            pin: 20, "TEST_SBUF", "io", -500, 800, -400, 800
+            pin: 29, "GND", "power_reference", 100, 1600, 100, 1500
+            pin: 30, "VDD", "power_input", 100, -1500, 100, -1400
+            pin: 31, "AIN1", "input", -500, -600, -400, -600
+            pin: 32, "AIN2", "input", -500, -500, -400, -500
+            pin: 33, "OUT1/MO8", "output", 600, -300, 500, -300
+            pin: 34, "OUT2/MO7", "output", 600, -200, 500, -200
+            pin: 35, "OUT3/MO6", "output", 600, -100, 500, -100
+            pin: 36, "OUT4/MO5", "output", 600, 0, 500, 0
+            pin: 37, "OUT5/MO4", "output", 600, 100, 500, 100
+            pin: 38, "OUT6/MO3", "output", 600, 200, 500, 200
+            pin: 39, "OUT7/MO2", "output", 600, 300, 500, 300
+            pin: 40, "OUT8/MO1", "output", 600, 400, 500, 400
+            pin: 41, "IN1/MI8", "input", 600, -1200, 500, -1200
+            pin: 42, "IN2/MI7", "input", 600, -1100, 500, -1100
+            pin: 43, "IN3/MI6", "input", 600, -1000, 500, -1000
+            pin: 44, "IN4/MI5", "input", 600, -900, 500, -900
+            pin: 45, "IN5/MI4", "input", 600, -800, 500, -800
+            pin: 46, "IN6/MI3", "input", 600, -700, 500, -700
+            pin: 47, "IN7/MI2", "input", 600, -600, 500, -600
+            pin: 48, "IN8/MI1", "input", 600, -500, 500, -500
+            label: params.refdes, -340, -1450, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:EA_eDIPTFT70-ATC"
             description: "TFT-graphical display with LED background and capacitive touch panel, 800x480, 16-bit colours, +5V VDD, RS-232, I2C or SPI"
@@ -661,29 +661,29 @@ def ERM19264():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -700, 800, 1400
-            pin: 1, power, "VSS", 0, 800, 0, 700
-            pin: 2, power, "VDD", 0, -800, 0, -700
-            pin: 3, "VO", 500, -600, 400, -600
-            pin: 4, input, "RS", -500, -500, -400, -500
-            pin: 5, input, "R/~{W}", -500, -300, -400, -300
-            pin: 6, input, "E", -500, -600, -400, -600
-            pin: 7, io, "DB0", -500, -100, -400, -100
-            pin: 8, io, "DB1", -500, 0, -400, 0
-            pin: 9, io, "DB2", -500, 100, -400, 100
-            pin: 10, io, "DB3", -500, 200, -400, 200
-            pin: 11, io, "DB4", -500, 300, -400, 300
-            pin: 12, io, "DB5", -500, 400, -400, 400
-            pin: 13, io, "DB6", -500, 500, -400, 500
-            pin: 14, io, "DB7", -500, 600, -400, 600
-            pin: 15, input, "~{CS1}", 500, 400, 400, 400
-            pin: 16, input, "~{RST}", -500, -400, -400, -400
-            pin: 17, input, "~{CS2}", 500, 500, 400, 500
-            pin: 18, input, "~{CS3}", 500, 600, 400, 600
-            pin: 19, "VOUT", 500, -300, 400, -300
-            pin: 20, "BLA", 500, 100, 400, 100
-            label: params.refdes, -330, -750, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 0, 800, 0, 700
+            pin: 2, "VDD", "power_input", 0, -800, 0, -700
+            pin: 3, "VO", "passive", 500, -600, 400, -600
+            pin: 4, "RS", "input", -500, -500, -400, -500
+            pin: 5, "R/~{W}", "input", -500, -300, -400, -300
+            pin: 6, "E", "input", -500, -600, -400, -600
+            pin: 7, "DB0", "io", -500, -100, -400, -100
+            pin: 8, "DB1", "io", -500, 0, -400, 0
+            pin: 9, "DB2", "io", -500, 100, -400, 100
+            pin: 10, "DB3", "io", -500, 200, -400, 200
+            pin: 11, "DB4", "io", -500, 300, -400, 300
+            pin: 12, "DB5", "io", -500, 400, -400, 400
+            pin: 13, "DB6", "io", -500, 500, -400, 500
+            pin: 14, "DB7", "io", -500, 600, -400, 600
+            pin: 15, "~{CS1}", "input", 500, 400, 400, 400
+            pin: 16, "~{RST}", "input", -500, -400, -400, -400
+            pin: 17, "~{CS2}", "input", 500, 500, 400, 500
+            pin: 18, "~{CS3}", "input", 500, 600, 400, 600
+            pin: 19, "VOUT", "passive", 500, -300, 400, -300
+            pin: 20, "BLA", "passive", 500, 100, 400, 100
+            label: params.refdes, -330, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:ERM19264"
             description: "Graphics Display 192x64px,  8b parallel, 1/64 Duty, 3.3V or 5V VDD"
@@ -697,13 +697,13 @@ def ER_OLEDM0_91_1xNegativeI2C():
         type: "diode"
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, power, "VCC", 0, -400, 0, -300
-            pin: 3, input, "SCL", -400, -100, -300, -100
-            pin: 4, io, "SDA", -400, 100, -300, 100
-            label: params.refdes, 0, 0, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "VCC", "power_input", 0, -400, 0, -300
+            pin: 3, "SCL", "input", -400, -100, -300, -100
+            pin: 4, "SDA", "io", -400, 100, -300, 100
+            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:ER_OLEDM0.91_1x-I2C"
             description: "SSD1306 OLED module, 0.91 inch, 128x32, I2C"
@@ -716,30 +716,30 @@ def NHDNegativeC12832A1ZNegativeFSRGB():
     return create component:
         pins: 21
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
-            pin: 1, "V0", 400, 0, 300, 0
-            pin: 2, "V1", 400, 100, 300, 100
-            pin: 3, "V2", 400, 200, 300, 200
-            pin: 4, "V3", 400, 300, 300, 300
-            pin: 5, "V4", 400, 400, 300, 400
-            pin: 6, "C2-", 400, -200, 300, -200
-            pin: 7, "C2+", 400, -300, 300, -300
-            pin: 8, "C1+", 400, -500, 300, -500
-            pin: 9, "C1-", 400, -400, 300, -400
-            pin: 10, "V_{out}", 400, 500, 300, 500
-            pin: 11, power, "V_{ss}", 0, 700, 0, 600
-            pin: 12, power, "V_{dd}", 0, -700, 0, -600
-            pin: 13, input, "SDA(SI)", -400, 0, -300, 0
-            pin: 14, input, "SCL", -400, 100, -300, 100
-            pin: 15, input, "A0", -400, 300, -300, 300
-            pin: 16, input, "~{RST}", -400, 500, -300, 500
-            pin: 17, input, "~{CS1B}", -400, 200, -300, 200
-            pin: 18, "LED+", -400, -500, -300, -500
-            pin: 19, "(R)LED-", -400, -400, -300, -400
-            pin: 20, "(G)LED-", -400, -300, -300, -300
-            pin: 21, "(B)LED-", -400, -200, -300, -200
-            label: params.refdes, -300, -625, anchor="center", vanchor="center"
+            pin: 1, "V0", "passive", 400, 0, 300, 0
+            pin: 2, "V1", "passive", 400, 100, 300, 100
+            pin: 3, "V2", "passive", 400, 200, 300, 200
+            pin: 4, "V3", "passive", 400, 300, 300, 300
+            pin: 5, "V4", "passive", 400, 400, 300, 400
+            pin: 6, "C2-", "passive", 400, -200, 300, -200
+            pin: 7, "C2+", "passive", 400, -300, 300, -300
+            pin: 8, "C1+", "passive", 400, -500, 300, -500
+            pin: 9, "C1-", "passive", 400, -400, 300, -400
+            pin: 10, "V_{out}", "passive", 400, 500, 300, 500
+            pin: 11, "V_{ss}", "power_input", 0, 700, 0, 600
+            pin: 12, "V_{dd}", "power_input", 0, -700, 0, -600
+            pin: 13, "SDA(SI)", "input", -400, 0, -300, 0
+            pin: 14, "SCL", "input", -400, 100, -300, 100
+            pin: 15, "A0", "input", -400, 300, -300, 300
+            pin: 16, "~{RST}", "input", -400, 500, -300, 500
+            pin: 17, "~{CS1B}", "input", -400, 200, -300, 200
+            pin: 18, "LED+", "passive", -400, -500, -300, -500
+            pin: 19, "(R)LED-", "passive", -400, -400, -300, -400
+            pin: 20, "(G)LED-", "passive", -400, -300, -300, -300
+            pin: 21, "(B)LED-", "passive", -400, -200, -300, -200
+            label: params.refdes, -300, -625, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:NHD-C12832A1Z-FSRGB"
             description: "128x32 graphical LCD module with common anode RGB backlight, 1/33 duty, 3.3V"
@@ -753,37 +753,37 @@ def OLEDNegative128O064D():
         type: "diode"
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1400, 800, 2800
-            pin: 1, power, "GND", -100, 1500, -100, 1400
-            pin: 2, "C2N", -500, -1300, -400, -1300
-            pin: 3, "C2P", -500, -1200, -400, -1200
-            pin: 4, "C1P", -500, -1100, -400, -1100
-            pin: 5, "C1N", -500, -1000, -400, -1000
-            pin: 6, power, "VBAT", -100, -1500, -100, -1400
-            pin: 8, power, "VSS", 0, 1500, 0, 1400
-            pin: 9, power, "VDD", 0, -1500, 0, -1400
-            pin: 10, input, "BS0", -500, -800, -400, -800
-            pin: 11, input, "BS1", -500, -700, -400, -700
-            pin: 12, input, "BS2", -500, -600, -400, -600
-            pin: 13, input, "~{CS}", -500, -400, -400, -400
-            pin: 14, input, "~{RES}", -500, -300, -400, -300
-            pin: 15, input, "D/~{C}", -500, -200, -400, -200
-            pin: 16, input, "R/~{W}", -500, -100, -400, -100
-            pin: 17, input, "E/~{RD}", -500, 0, -400, 0
-            pin: 18, io, "D0", -500, 200, -400, 200
-            pin: 19, io, "D1", -500, 300, -400, 300
-            pin: 20, io, "D2", -500, 400, -400, 400
-            pin: 21, io, "D3", -500, 500, -400, 500
-            pin: 22, io, "D4", -500, 600, -400, 600
-            pin: 23, io, "D5", -500, 700, -400, 700
-            pin: 24, io, "D6", -500, 800, -400, 800
-            pin: 25, io, "D7", -500, 900, -400, 900
-            pin: 26, "IREF", -500, 1100, -400, 1100
-            pin: 27, "VCOMH", -500, 1200, -400, 1200
-            pin: 28, power, "VCC", 100, -1500, 100, -1400
-            pin: 29, power, "VLSS", 100, 1500, 100, 1400
-            label: params.refdes, -400, -1500, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 1500, -100, 1400
+            pin: 2, "C2N", "passive", -500, -1300, -400, -1300
+            pin: 3, "C2P", "passive", -500, -1200, -400, -1200
+            pin: 4, "C1P", "passive", -500, -1100, -400, -1100
+            pin: 5, "C1N", "passive", -500, -1000, -400, -1000
+            pin: 6, "VBAT", "power_input", -100, -1500, -100, -1400
+            pin: 8, "VSS", "power_reference", 0, 1500, 0, 1400
+            pin: 9, "VDD", "power_input", 0, -1500, 0, -1400
+            pin: 10, "BS0", "input", -500, -800, -400, -800
+            pin: 11, "BS1", "input", -500, -700, -400, -700
+            pin: 12, "BS2", "input", -500, -600, -400, -600
+            pin: 13, "~{CS}", "input", -500, -400, -400, -400
+            pin: 14, "~{RES}", "input", -500, -300, -400, -300
+            pin: 15, "D/~{C}", "input", -500, -200, -400, -200
+            pin: 16, "R/~{W}", "input", -500, -100, -400, -100
+            pin: 17, "E/~{RD}", "input", -500, 0, -400, 0
+            pin: 18, "D0", "io", -500, 200, -400, 200
+            pin: 19, "D1", "io", -500, 300, -400, 300
+            pin: 20, "D2", "io", -500, 400, -400, 400
+            pin: 21, "D3", "io", -500, 500, -400, 500
+            pin: 22, "D4", "io", -500, 600, -400, 600
+            pin: 23, "D5", "io", -500, 700, -400, 700
+            pin: 24, "D6", "io", -500, 800, -400, 800
+            pin: 25, "D7", "io", -500, 900, -400, 900
+            pin: 26, "IREF", "passive", -500, 1100, -400, 1100
+            pin: 27, "VCOMH", "passive", -500, 1200, -400, 1200
+            pin: 28, "VCC", "power_input", 100, -1500, 100, -1400
+            pin: 29, "VLSS", "power_input", 100, 1500, 100, 1400
+            label: params.refdes, -400, -1500, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:OLED-128O064D"
             description: "OLED display 128x64"

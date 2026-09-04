@@ -5,25 +5,25 @@ def FX614():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -750, 900, 1500
-            pin: 1, output, "XTALN", -600, 600, -450, 600
-            pin: 2, input, "XTAL/CLK", -600, 400, -450, 400
-            pin: 3, input, "M0", 600, 300, 450, 300
-            pin: 4, input, "M1", 600, 400, 450, 400
-            pin: 5, input, "RXIN", -600, -400, -450, -400
-            pin: 6, output, "RXFB", -600, -600, -450, -600
-            pin: 7, output, "TXOP", -600, -100, -450, -100
-            pin: 8, power, "VSS", 0, 900, 0, 750
-            pin: 9, "VBIAS", 600, 600, 450, 600
-            pin: 10, input, "RXEQ", 600, -600, 450, -600
-            pin: 11, input, "TXD", 600, -100, 450, -100
-            pin: 12, input, "CLK", 600, -300, 450, -300
-            pin: 13, output, "RXD", 600, -400, 450, -400
-            pin: 14, output, "DET", 600, 100, 450, 100
-            pin: 15, output, "~{RDYN}", 600, -200, 450, -200
-            pin: 16, power, "VDD", 0, -900, 0, -750
-            label: params.refdes, -450, -800, anchor="center", vanchor="center"
+            pin: 1, "XTALN", "output", -600, 600, -450, 600
+            pin: 2, "XTAL/CLK", "input", -600, 400, -450, 400
+            pin: 3, "M0", "input", 600, 300, 450, 300
+            pin: 4, "M1", "input", 600, 400, 450, 400
+            pin: 5, "RXIN", "input", -600, -400, -450, -400
+            pin: 6, "RXFB", "output", -600, -600, -450, -600
+            pin: 7, "TXOP", "output", -600, -100, -450, -100
+            pin: 8, "VSS", "power_reference", 0, 900, 0, 750
+            pin: 9, "VBIAS", "passive", 600, 600, 450, 600
+            pin: 10, "RXEQ", "input", 600, -600, 450, -600
+            pin: 11, "TXD", "input", 600, -100, 450, -100
+            pin: 12, "CLK", "input", 600, -300, 450, -300
+            pin: 13, "RXD", "output", 600, -400, 450, -400
+            pin: 14, "DET", "output", 600, 100, 450, 100
+            pin: 15, "~{RDYN}", "output", 600, -200, 450, -200
+            pin: 16, "VDD", "power_input", 0, -900, 0, -750
+            label: params.refdes, -450, -800, anchor="middle", vanchor="middle"
         params:
             description: "Bell 202 Compatible Modem, DIP-16/SO-16"
             datasheet: "https://www.cmlmicro.com/wp-content/uploads/2017/06/FX614_ds.pdf"
@@ -35,27 +35,27 @@ def HT9170D():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
-            pin: 1, input, "VP", -500, -500, -400, -500
-            pin: 2, input, "VN", -500, -400, -400, -400
-            pin: 3, output, "GS", -500, -300, -400, -300
-            pin: 4, power, "VREF", -500, -100, -400, -100
-            pin: 5, input, "INH", -500, 0, -400, 0
-            pin: 6, input, "PWDN", -500, 100, -400, 100
-            pin: 7, input, "X1", -500, 400, -400, 400
-            pin: 8, output, "X2", -500, 500, -400, 500
-            pin: 9, power, "VSS", 0, 700, 0, 600
-            pin: 10, input, "OE", -500, 200, -400, 200
-            pin: 11, io, "D0", 500, 200, 400, 200
-            pin: 12, io, "D1", 500, 100, 400, 100
-            pin: 13, io, "D2", 500, 0, 400, 0
-            pin: 14, io, "D3", 500, -100, 400, -100
-            pin: 15, output, "DV", 500, -200, 400, -200
-            pin: 16, output, "EST", 500, -400, 400, -400
-            pin: 17, io, "RT/GT", 500, -500, 400, -500
-            pin: 18, power, "VDD", 0, -700, 0, -600
-            label: params.refdes, -400, -650, anchor="center", vanchor="center"
+            pin: 1, "VP", "input", -500, -500, -400, -500
+            pin: 2, "VN", "input", -500, -400, -400, -400
+            pin: 3, "GS", "output", -500, -300, -400, -300
+            pin: 4, "VREF", "power_output", -500, -100, -400, -100
+            pin: 5, "INH", "input", -500, 0, -400, 0
+            pin: 6, "PWDN", "input", -500, 100, -400, 100
+            pin: 7, "X1", "input", -500, 400, -400, 400
+            pin: 8, "X2", "output", -500, 500, -400, 500
+            pin: 9, "VSS", "power_reference", 0, 700, 0, 600
+            pin: 10, "OE", "input", -500, 200, -400, 200
+            pin: 11, "D0", "io", 500, 200, 400, 200
+            pin: 12, "D1", "io", 500, 100, 400, 100
+            pin: 13, "D2", "io", 500, 0, 400, 0
+            pin: 14, "D3", "io", 500, -100, 400, -100
+            pin: 15, "DV", "output", 500, -200, 400, -200
+            pin: 16, "EST", "output", 500, -400, 400, -400
+            pin: 17, "RT/GT", "io", 500, -500, 400, -500
+            pin: 18, "VDD", "power_input", 0, -700, 0, -600
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
             description: "DTMF receiver with 4 bit output, SOIC-18"
@@ -68,47 +68,47 @@ def Si3210():
     return create component:
         pins: 38
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -1300, 1600, 2700
-            pin: 1, input, "~{CS}", 1000, -600, 800, -600
-            pin: 2, output, "~{INT}", 1000, 100, 800, 100
-            pin: 3, input, "PCLK", 1000, -300, 800, -300
-            pin: 4, input, "DRX", 1000, -200, 800, -200
-            pin: 5, output, "DTX", 1000, -100, 800, -100
-            pin: 6, input, "FSYNC", 1000, -400, 800, -400
-            pin: 7, input, "~{RESET}", 1000, 200, 800, 200
-            pin: 8, output, "SDCH", -300, 1600, -300, 1400
-            pin: 9, output, "SDCL", -400, 1600, -400, 1400
-            pin: 10, power, "VDDA1", -200, -1500, -200, -1300
-            pin: 11, output, "IREF", 1000, 700, 800, 700
-            pin: 12, output, "CAPP", 1000, 800, 800, 800
-            pin: 13, power, "QGND", 1000, 1000, 800, 1000
-            pin: 14, output, "CAPM", 1000, 900, 800, 900
-            pin: 15, input, "STIPDC", -1000, -800, -800, -800
-            pin: 16, input, "SRINGDC", -1000, 1000, -800, 1000
-            pin: 17, input, "STIPE", -1000, 100, -800, 100
-            pin: 18, input, "SVBAT", -1000, 500, -800, 500
-            pin: 19, input, "SRINGE", -1000, 200, -800, 200
-            pin: 20, input, "STIPAC", -1000, -700, -800, -700
-            pin: 21, input, "SRINGAC", -1000, 900, -800, 900
-            pin: 22, output, "IGMN", 1000, 500, 800, 500
-            pin: 23, power, "GNDA", 300, 1600, 300, 1400
-            pin: 24, output, "IGMP", 1000, 400, 800, 400
-            pin: 25, input, "IRINGN", -1000, -200, -800, -200
-            pin: 26, input, "IRINGP", -1000, 0, -800, 0
-            pin: 27, power, "VDDA2", 0, -1500, 0, -1300
-            pin: 28, input, "ITIPP", -1000, -100, -800, -100
-            pin: 29, input, "ITIPN", -1000, -300, -800, -300
-            pin: 30, power, "VDDD", 200, -1500, 200, -1300
-            pin: 31, power, "GNDD", 100, 1600, 100, 1400
-            pin: 32, input, "TEST", -1000, -1000, -800, -1000
-            pin: 33, output, "DCFF", -100, 1600, -100, 1400
-            pin: 34, output, "DCDRV", -200, 1600, -200, 1400
-            pin: 35, output, "SDITHRU", 1000, -800, 800, -800
-            pin: 36, output, "SDO", 1000, -700, 800, -700
-            pin: 37, input, "SDI", 1000, -900, 800, -900
-            pin: 38, input, "SCLK", 1000, -1000, 800, -1000
-            label: params.refdes, -550, -1425, anchor="center", vanchor="center"
+            pin: 1, "~{CS}", "input", 1000, -600, 800, -600
+            pin: 2, "~{INT}", "output", 1000, 100, 800, 100
+            pin: 3, "PCLK", "input", 1000, -300, 800, -300
+            pin: 4, "DRX", "input", 1000, -200, 800, -200
+            pin: 5, "DTX", "output", 1000, -100, 800, -100
+            pin: 6, "FSYNC", "input", 1000, -400, 800, -400
+            pin: 7, "~{RESET}", "input", 1000, 200, 800, 200
+            pin: 8, "SDCH", "output", -300, 1600, -300, 1400
+            pin: 9, "SDCL", "output", -400, 1600, -400, 1400
+            pin: 10, "VDDA1", "power_input", -200, -1500, -200, -1300
+            pin: 11, "IREF", "output", 1000, 700, 800, 700
+            pin: 12, "CAPP", "output", 1000, 800, 800, 800
+            pin: 13, "QGND", "power_input", 1000, 1000, 800, 1000
+            pin: 14, "CAPM", "output", 1000, 900, 800, 900
+            pin: 15, "STIPDC", "input", -1000, -800, -800, -800
+            pin: 16, "SRINGDC", "input", -1000, 1000, -800, 1000
+            pin: 17, "STIPE", "input", -1000, 100, -800, 100
+            pin: 18, "SVBAT", "input", -1000, 500, -800, 500
+            pin: 19, "SRINGE", "input", -1000, 200, -800, 200
+            pin: 20, "STIPAC", "input", -1000, -700, -800, -700
+            pin: 21, "SRINGAC", "input", -1000, 900, -800, 900
+            pin: 22, "IGMN", "output", 1000, 500, 800, 500
+            pin: 23, "GNDA", "power_reference", 300, 1600, 300, 1400
+            pin: 24, "IGMP", "output", 1000, 400, 800, 400
+            pin: 25, "IRINGN", "input", -1000, -200, -800, -200
+            pin: 26, "IRINGP", "input", -1000, 0, -800, 0
+            pin: 27, "VDDA2", "power_input", 0, -1500, 0, -1300
+            pin: 28, "ITIPP", "input", -1000, -100, -800, -100
+            pin: 29, "ITIPN", "input", -1000, -300, -800, -300
+            pin: 30, "VDDD", "power_input", 200, -1500, 200, -1300
+            pin: 31, "GNDD", "power_reference", 100, 1600, 100, 1400
+            pin: 32, "TEST", "input", -1000, -1000, -800, -1000
+            pin: 33, "DCFF", "output", -100, 1600, -100, 1400
+            pin: 34, "DCDRV", "output", -200, 1600, -200, 1400
+            pin: 35, "SDITHRU", "output", 1000, -800, 800, -800
+            pin: 36, "SDO", "output", 1000, -700, 800, -700
+            pin: 37, "SDI", "input", 1000, -900, 800, -900
+            pin: 38, "SCLK", "input", 1000, -1000, 800, -1000
+            label: params.refdes, -550, -1425, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-38_4.4x9.7mm_P0.5mm"
             description: "ProSLIC Programmable cmos slic/codec with ringing/battery voltage generation"

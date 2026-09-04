@@ -6,7 +6,7 @@ def IRG4PF50W():
         pins: 3
         display: create graphic (params):
             line: 0, 0, 10, 0
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, -75, "L", 10, 75, "L", 10, 75
             line: 30, -80, 30, -40
             line: 30, -20, 30, 20
@@ -16,12 +16,12 @@ def IRG4PF50W():
             line: 100, -95, 30, -60
             line: 100, 35, 30, 0
             line: 100, 95, 30, 60
-            lineWidth: 10
+            line_width: 10
             circle: 50, 0, 111
-            pin: 1, input, "G", -200, 0, 0, 0
-            pin: 2, "C", 100, -200, 100, -100
-            pin: 3, "E", 100, 200, 100, 100
-            label: params.refdes, 200, -75, anchor="center", vanchor="center"
+            pin: 1, "G", "input", -200, 0, 0, 0, display_name=false
+            pin: 2, "C", "passive", 100, -200, 100, -100, display_name=false
+            pin: 3, "E", "passive", 100, 200, 100, 100, display_name=false
+            label: params.refdes, 200, -75, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-247-3_Vertical"
             description: "28A, 900V, N-Channel IGBT"
@@ -41,7 +41,7 @@ def STGP7NC60HD():
             line: 100, -150, 100, 150
             path: "M", 100, -25, "L", 80, 25, "L", 120, 25, "L", 100, -25
             circle: 40, 0, 121
-            lineWidth: 10
+            line_width: 10
             path: "M", -40, -75, "L", -40, 75, "L", -40, 75
             line: -20, -80, -20, -40
             line: -20, -20, -20, 20
@@ -51,10 +51,10 @@ def STGP7NC60HD():
             line: 50, -95, -20, -60
             line: 50, 35, -20, 0
             line: 50, 95, -20, 60
-            pin: 1, input, "G", -200, 0, -50, 0
-            pin: 2, "C", 100, -200, 100, -100
-            pin: 3, "E", 100, 200, 100, 100
-            label: params.refdes, 250, -75, anchor="center", vanchor="center"
+            pin: 1, "G", "input", -200, 0, -50, 0, display_name=false
+            pin: 2, "C", "passive", 100, -200, 100, -100, display_name=false
+            pin: 3, "E", "passive", 100, 200, 100, 100, display_name=false
+            label: params.refdes, 250, -75, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-220-3_Vertical"
             description: "25A, 600V, N-Channel IGBT, TO-220"

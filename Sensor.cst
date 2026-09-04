@@ -5,33 +5,33 @@ def ADE7758():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1000, 800, 2000
-            pin: 1, output, "APCF", 500, -300, 400, -300
-            pin: 2, power, "DGND", 200, 1100, 200, 1000
-            pin: 3, power, "DVDD", 0, -1100, 0, -1000
-            pin: 4, power, "AVDD", -200, -1100, -200, -1000
-            pin: 5, input, "IAP", -500, -700, -400, -700
-            pin: 6, input, "IAN", -500, -600, -400, -600
-            pin: 7, input, "IBP", -500, -300, -400, -300
-            pin: 8, input, "IBN", -500, -200, -400, -200
-            pin: 9, input, "ICP", -500, 100, -400, 100
-            pin: 10, input, "ICN", -500, 200, -400, 200
-            pin: 11, power, "AGND", 0, 1100, 0, 1000
-            pin: 12, input, "REFIN/OUT", 500, 700, 400, 700
-            pin: 13, power, "VN", -200, 1100, -200, 1000
-            pin: 14, input, "VCP", -500, 700, -400, 700
-            pin: 15, input, "VBP", -500, 600, -400, 600
-            pin: 16, input, "VAP", -500, 500, -400, 500
-            pin: 17, output, "VARCF", 500, -200, 400, -200
-            pin: 18, output, "~{IRQ}", 500, 500, 400, 500
-            pin: 19, input, "CLKIN", 500, -500, 400, -500
-            pin: 20, output, "CLKOUT", 500, -700, 400, -700
-            pin: 21, input, "~{CS}", 500, 300, 400, 300
-            pin: 22, input, "DIN", 500, 100, 400, 100
-            pin: 23, input, "SCLK", 500, 200, 400, 200
-            pin: 24, output, "DOUT", 500, 0, 400, 0
-            label: params.refdes, -300, -1125, anchor="center", vanchor="center"
+            pin: 1, "APCF", "output", 500, -300, 400, -300
+            pin: 2, "DGND", "power_reference", 200, 1100, 200, 1000
+            pin: 3, "DVDD", "power_input", 0, -1100, 0, -1000
+            pin: 4, "AVDD", "power_input", -200, -1100, -200, -1000
+            pin: 5, "IAP", "input", -500, -700, -400, -700
+            pin: 6, "IAN", "input", -500, -600, -400, -600
+            pin: 7, "IBP", "input", -500, -300, -400, -300
+            pin: 8, "IBN", "input", -500, -200, -400, -200
+            pin: 9, "ICP", "input", -500, 100, -400, 100
+            pin: 10, "ICN", "input", -500, 200, -400, 200
+            pin: 11, "AGND", "power_reference", 0, 1100, 0, 1000
+            pin: 12, "REFIN/OUT", "input", 500, 700, 400, 700
+            pin: 13, "VN", "power_input", -200, 1100, -200, 1000
+            pin: 14, "VCP", "input", -500, 700, -400, 700
+            pin: 15, "VBP", "input", -500, 600, -400, 600
+            pin: 16, "VAP", "input", -500, 500, -400, 500
+            pin: 17, "VARCF", "output", 500, -200, 400, -200
+            pin: 18, "~{IRQ}", "open_collector", 500, 500, 400, 500
+            pin: 19, "CLKIN", "input", 500, -500, 400, -500
+            pin: 20, "CLKOUT", "output", 500, -700, 400, -700
+            pin: 21, "~{CS}", "input", 500, 300, 400, 300
+            pin: 22, "DIN", "input", 500, 100, 400, 100
+            pin: 23, "SCLK", "input", 500, 200, 400, 200
+            pin: 24, "DOUT", "output", 500, 0, 400, 0
+            label: params.refdes, -300, -1125, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm"
             description: "Poly Phase Multifunction Energy Metering, SO-24"
@@ -44,29 +44,29 @@ def ADE7763xRS():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1000, 800, 2000
-            pin: 1, input, "~{RESET}", 500, -200, 400, -200
-            pin: 2, power, "DVDD", 200, -1100, 200, -1000
-            pin: 3, power, "AVDD", -200, -1100, -200, -1000
-            pin: 4, input, "V1P", -500, -700, -400, -700
-            pin: 5, input, "V1N", -500, -500, -400, -500
-            pin: 6, input, "V2N", -500, 300, -400, 300
-            pin: 7, input, "V2P", -500, 100, -400, 100
-            pin: 8, power, "AGND", -200, 1100, -200, 1000
-            pin: 9, input, "REFIN/OUT", -500, 700, -400, 700
-            pin: 10, power, "DGND", 200, 1100, 200, 1000
-            pin: 11, output, "CF", 500, 800, 400, 800
-            pin: 12, output, "ZX", 500, 700, 400, 700
-            pin: 13, output, "~{SAG}", 500, 600, 400, 600
-            pin: 14, output, "~{IRQ}", 500, 500, 400, 500
-            pin: 15, input, "CLKIN", 500, -700, 400, -700
-            pin: 16, output, "CLKOUT", 500, -400, 400, -400
-            pin: 17, input, "~{CS}", 500, 300, 400, 300
-            pin: 18, input, "SCLK", 500, 200, 400, 200
-            pin: 19, output, "DOUT", 500, 0, 400, 0
-            pin: 20, input, "DIN", 500, 100, 400, 100
-            label: params.refdes, -300, -1125, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}", "input", 500, -200, 400, -200
+            pin: 2, "DVDD", "power_input", 200, -1100, 200, -1000
+            pin: 3, "AVDD", "power_input", -200, -1100, -200, -1000
+            pin: 4, "V1P", "input", -500, -700, -400, -700
+            pin: 5, "V1N", "input", -500, -500, -400, -500
+            pin: 6, "V2N", "input", -500, 300, -400, 300
+            pin: 7, "V2P", "input", -500, 100, -400, 100
+            pin: 8, "AGND", "power_reference", -200, 1100, -200, 1000
+            pin: 9, "REFIN/OUT", "input", -500, 700, -400, 700
+            pin: 10, "DGND", "power_reference", 200, 1100, 200, 1000
+            pin: 11, "CF", "output", 500, 800, 400, 800
+            pin: 12, "ZX", "output", 500, 700, 400, 700
+            pin: 13, "~{SAG}", "open_collector", 500, 600, 400, 600
+            pin: 14, "~{IRQ}", "open_collector", 500, 500, 400, 500
+            pin: 15, "CLKIN", "input", 500, -700, 400, -700
+            pin: 16, "CLKOUT", "output", 500, -400, 400, -400
+            pin: 17, "~{CS}", "input", 500, 300, 400, 300
+            pin: 18, "SCLK", "input", 500, 200, 400, 200
+            pin: 19, "DOUT", "output", 500, 0, 400, 0
+            pin: 20, "DIN", "input", 500, 100, 400, 100
+            label: params.refdes, -300, -1125, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
             description: "Single-Phase Active and Apparent Energy Metering, SSOP-20"
@@ -79,37 +79,37 @@ def ADE7953xCP():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -900, 800, 1800
-            pin: 1, output, "ZX", 500, -800, 400, -800
-            pin: 2, input, "~{RESET}", -500, -800, -400, -800
-            pin: 3, power, "VINTD", 0, -1000, 0, -900
-            pin: 4, power, "DGND", -100, 1000, -100, 900
-            pin: 5, input, "IAP", -500, -600, -400, -600
-            pin: 6, input, "IAN", -500, -500, -400, -500
-            pin: 8, input, "PULL_HIGH", -500, 300, -400, 300
-            pin: 9, input, "IBP", -500, -300, -400, -300
-            pin: 10, input, "IBN", -500, -200, -400, -200
-            pin: 11, input, "VN", -500, 0, -400, 0
-            pin: 12, input, "VP", -500, 100, -400, 100
-            pin: 13, input, "REF", 500, 500, 400, 500
-            pin: 14, input, "PULL_LOW", -500, 400, -400, 400
-            pin: 15, power, "VINTA", 100, -1000, 100, -900
-            pin: 16, power, "AGND", 0, 1000, 0, 900
-            pin: 17, power, "VDD", -100, -1000, -100, -900
-            pin: 18, input, "CLKIN", 500, 800, 400, 800
-            pin: 19, output, "CLKOUT", 500, 700, 400, 700
-            pin: 20, output, "~{REVP}", 500, -700, 400, -700
-            pin: 21, output, "ZX_I", 500, -600, 400, -600
-            pin: 22, output, "~{IRQ}", 500, 400, 400, 400
-            pin: 23, output, "CF1", 500, 100, 400, 100
-            pin: 24, output, "CF2", 500, 200, 400, 200
-            pin: 25, input, "SCLK", 500, -100, 400, -100
-            pin: 26, io, "MISO/SDA/TX", 500, -200, 400, -200
-            pin: 27, input, "MOSI/SCL/RX", 500, -300, 400, -300
-            pin: 28, input, "~{CS}", 500, -400, 400, -400
-            pin: 29, "EP", 100, 1000, 100, 900
-            label: params.refdes, -500, -900, anchor="center", vanchor="center"
+            pin: 1, "ZX", "output", 500, -800, 400, -800
+            pin: 2, "~{RESET}", "input", -500, -800, -400, -800
+            pin: 3, "VINTD", "power_output", 0, -1000, 0, -900
+            pin: 4, "DGND", "power_reference", -100, 1000, -100, 900
+            pin: 5, "IAP", "input", -500, -600, -400, -600
+            pin: 6, "IAN", "input", -500, -500, -400, -500
+            pin: 8, "PULL_HIGH", "input", -500, 300, -400, 300
+            pin: 9, "IBP", "input", -500, -300, -400, -300
+            pin: 10, "IBN", "input", -500, -200, -400, -200
+            pin: 11, "VN", "input", -500, 0, -400, 0
+            pin: 12, "VP", "input", -500, 100, -400, 100
+            pin: 13, "REF", "input", 500, 500, 400, 500
+            pin: 14, "PULL_LOW", "input", -500, 400, -400, 400
+            pin: 15, "VINTA", "power_output", 100, -1000, 100, -900
+            pin: 16, "AGND", "power_reference", 0, 1000, 0, 900
+            pin: 17, "VDD", "power_input", -100, -1000, -100, -900
+            pin: 18, "CLKIN", "input", 500, 800, 400, 800
+            pin: 19, "CLKOUT", "output", 500, 700, 400, 700
+            pin: 20, "~{REVP}", "output", 500, -700, 400, -700
+            pin: 21, "ZX_I", "output", 500, -600, 400, -600
+            pin: 22, "~{IRQ}", "open_collector", 500, 400, 400, 400
+            pin: 23, "CF1", "output", 500, 100, 400, 100
+            pin: 24, "CF2", "output", 500, 200, 400, 200
+            pin: 25, "SCLK", "input", 500, -100, 400, -100
+            pin: 26, "MISO/SDA/TX", "io", 500, -200, 400, -200
+            pin: 27, "MOSI/SCL/RX", "input", 500, -300, 400, -300
+            pin: 28, "~{CS}", "input", 500, -400, 400, -400
+            pin: 29, "EP", "passive", 100, 1000, 100, 900
+            label: params.refdes, -500, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-28-1EP_5x5mm_P0.5mm_EP3.14x3.14mm"
             description: "Single Phase Multifunction Energy Metering with Neutral Current Measurement, LFCSP-28"
@@ -122,12 +122,12 @@ def AM2302():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, io, "SDA", 300, 0, 200, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "SDA", "io", 300, 0, 200, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor:ASAIR_AM2302_P2.54mm_Vertical"
             description: "3.3 to 5.0V, Temperature and humidity module,  DHT22, AM2302"
@@ -140,17 +140,17 @@ def APDSNegative9960():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, io, "SDA", -400, 0, -300, 0
-            pin: 2, output, "INT", -400, 100, -300, 100
-            pin: 3, "LDR", 400, 100, 300, 100
-            pin: 4, "LED_K", 400, 0, 300, 0
-            pin: 5, "LED_A", 400, -100, 300, -100
-            pin: 6, power, "GND", 0, 400, 0, 300
-            pin: 7, input, "SCL", -400, -100, -300, -100
-            pin: 8, power, "VDD", 0, -400, 0, -300
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -400, 0, -300, 0
+            pin: 2, "INT", "open_collector", -400, 100, -300, 100
+            pin: 3, "LDR", "passive", 400, 100, 300, 100
+            pin: 4, "LED_K", "passive", 400, 0, 300, 0
+            pin: 5, "LED_A", "passive", 400, -100, 300, -100
+            pin: 6, "GND", "power_reference", 0, 400, 0, 300
+            pin: 7, "SCL", "input", -400, -100, -300, -100
+            pin: 8, "VDD", "power_input", 0, -400, 0, -300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor:Avago_APDS-9960"
             description: "Digital Proximity, Ambient Light, RGB and Gesture Sensor"
@@ -163,25 +163,25 @@ def AS3935():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, input, "ACG", -500, -200, -400, -200
-            pin: 2, input, "IN-", -500, -100, -400, -100
-            pin: 3, input, "IN+", -500, 0, -400, 0
-            pin: 4, power, "GND", 100, 500, 100, 400
-            pin: 5, power, "Vdd", 100, -500, 100, -400
-            pin: 6, "VReg", -100, -500, -100, -400
-            pin: 7, input, "EN", -500, -300, -400, -300
-            pin: 8, input, "CS", 500, -200, 400, -200
-            pin: 9, input, "SI", 500, 300, 400, 300
-            pin: 10, io, "IRQ", 500, 200, 400, 200
-            pin: 11, io, "SCL", 500, 100, 400, 100
-            pin: 12, output, "MISO", 500, -100, 400, -100
-            pin: 13, io, "MOSI/SDA", 500, 0, 400, 0
-            pin: 15, input, "AD0", -500, 200, -400, 200
-            pin: 16, input, "AD1", -500, 300, -400, 300
-            pin: 17, power, "GNDPAD", -100, 500, -100, 400
-            label: params.refdes, 200, -600, anchor="center", vanchor="center"
+            pin: 1, "ACG", "input", -500, -200, -400, -200
+            pin: 2, "IN-", "input", -500, -100, -400, -100
+            pin: 3, "IN+", "input", -500, 0, -400, 0
+            pin: 4, "GND", "power_reference", 100, 500, 100, 400
+            pin: 5, "Vdd", "power_input", 100, -500, 100, -400
+            pin: 6, "VReg", "passive", -100, -500, -100, -400
+            pin: 7, "EN", "input", -500, -300, -400, -300
+            pin: 8, "CS", "input", 500, -200, 400, -200
+            pin: 9, "SI", "input", 500, 300, 400, 300
+            pin: 10, "IRQ", "io", 500, 200, 400, 200
+            pin: 11, "SCL", "io", 500, 100, 400, 100
+            pin: 12, "MISO", "output", 500, -100, 400, -100
+            pin: 13, "MOSI/SDA", "io", 500, 0, 400, 0
+            pin: 15, "AD0", "input", -500, 200, -400, 200
+            pin: 16, "AD1", "input", -500, 300, -400, 300
+            pin: 17, "GNDPAD", "power_reference", -100, 500, -100, 400
+            label: params.refdes, 200, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:MLPQ-16-1EP_4x4mm_P0.65mm_EP2.8x2.8mm"
             description: "Programmable fully integrated Lightning Sensor IC"
@@ -194,17 +194,17 @@ def BL0937():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, input, "IP", -400, -100, -300, -100
-            pin: 3, input, "IN", -400, 0, -300, 0
-            pin: 4, input, "VP", -400, 100, -300, 100
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 6, output, "CF", 400, -100, 300, -100
-            pin: 7, output, "CF1", 400, 0, 300, 0
-            pin: 8, input, "SEL", 400, 100, 300, 100
-            label: params.refdes, 100, 400, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "IP", "input", -400, -100, -300, -100
+            pin: 3, "IN", "input", -400, 0, -300, 0
+            pin: 4, "VP", "input", -400, 100, -300, 100
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 6, "CF", "output", 400, -100, 300, -100
+            pin: 7, "CF1", "output", 400, 0, 300, 0
+            pin: 8, "SEL", "input", 400, 100, 300, 100
+            label: params.refdes, 100, 400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:JEITA_SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Single Phase Energy Meter IC with Integrated Oscillator, JEITA SOIC-8 (SOP-8)"
@@ -217,17 +217,17 @@ def BME280():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, power, "GND", -100, 600, -100, 400
-            pin: 2, input, "CSB", 600, 300, 400, 300
-            pin: 3, io, "SDI", 600, 100, 400, 100
-            pin: 4, input, "SCK", 600, -100, 400, -100
-            pin: 5, io, "SDO", 600, -300, 400, -300
-            pin: 6, power, "VDDIO", -100, -600, -100, -400
-            pin: 7, power, "GND", 100, 600, 100, 400
-            pin: 8, power, "VDD", 100, -600, 100, -400
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 600, -100, 400
+            pin: 2, "CSB", "input", 600, 300, 400, 300
+            pin: 3, "SDI", "io", 600, 100, 400, 100
+            pin: 4, "SCK", "input", 600, -100, 400, -100
+            pin: 5, "SDO", "io", 600, -300, 400, -300
+            pin: 6, "VDDIO", "power_input", -100, -600, -100, -400
+            pin: 7, "GND", "power_reference", 100, 600, 100, 400
+            pin: 8, "VDD", "power_input", 100, -600, 100, -400
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering"
             description: "3-in-1 sensor, humidity, pressure, temperature, I2C and SPI interface, 1.71-3.6V, LGA-8"
@@ -240,17 +240,17 @@ def BME680():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, power, "GND", -100, 600, -100, 400
-            pin: 2, input, "CSB", 600, 300, 400, 300
-            pin: 3, io, "SDI", 600, 100, 400, 100
-            pin: 4, input, "SCK", 600, -100, 400, -100
-            pin: 5, io, "SDO", 600, -300, 400, -300
-            pin: 6, power, "VDDIO", -100, -600, -100, -400
-            pin: 7, power, "GND", 100, 600, 100, 400
-            pin: 8, power, "VDD", 100, -600, 100, -400
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 600, -100, 400
+            pin: 2, "CSB", "input", 600, 300, 400, 300
+            pin: 3, "SDI", "io", 600, 100, 400, 100
+            pin: 4, "SCK", "input", 600, -100, 400, -100
+            pin: 5, "SDO", "io", 600, -300, 400, -300
+            pin: 6, "VDDIO", "power_input", -100, -600, -100, -400
+            pin: 7, "GND", "power_reference", 100, 600, 100, 400
+            pin: 8, "VDD", "power_input", 100, -600, 100, -400
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:Bosch_LGA-8_3x3mm_P0.8mm_ClockwisePinNumbering"
             description: "4-in-1 sensor, gas, humidity, pressure, temperature, I2C and SPI interface, 1.71-3.6V, LGA-8"
@@ -263,12 +263,12 @@ def DHT11():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, io, "DATA", 300, 0, 200, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "DATA", "io", 300, 0, 200, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor:Aosong_DHT11_5.5x12.0_P2.54mm"
             description: "3.3V to 5.5V, temperature and humidity module, DHT11"
@@ -281,19 +281,19 @@ def INA260():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, "IN+", -400, -200, -300, -200
-            pin: 4, input, "A1", 400, 200, 300, 200
-            pin: 5, input, "A0", 400, 100, 300, 100
-            pin: 6, power, "GND", 0, 400, 0, 300
-            pin: 7, output, "ALERT", 400, -200, 300, -200
-            pin: 8, io, "SDA", 400, 0, 300, 0
-            pin: 9, input, "SCL", 400, -100, 300, -100
-            pin: 10, power, "VS", 0, -400, 0, -300
-            pin: 12, "VBUS", -400, -100, -300, -100
-            pin: 14, "IN-", -400, 200, -300, 200
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "IN+", "passive", -400, -200, -300, -200
+            pin: 4, "A1", "input", 400, 200, 300, 200
+            pin: 5, "A0", "input", 400, 100, 300, 100
+            pin: 6, "GND", "power_reference", 0, 400, 0, 300
+            pin: 7, "ALERT", "open_collector", 400, -200, 300, -200
+            pin: 8, "SDA", "io", 400, 0, 300, 0
+            pin: 9, "SCL", "input", 400, -100, 300, -100
+            pin: 10, "VS", "power_input", 0, -400, 0, -300
+            pin: 12, "VBUS", "passive", -400, -100, -300, -100
+            pin: 14, "IN-", "passive", -400, 200, -300, 200
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Current/power/voltage monitor with Integrated 2mΩ Shunt Resistor, 2.7V - 5.5V, I2C, TSSOP-16"
@@ -306,19 +306,19 @@ def LTC2990():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -450, 900, 900
-            pin: 1, "V1", 0, -600, 0, -450
-            pin: 2, "V2", -300, -600, -300, -450
-            pin: 3, "V3", -600, -200, -450, -200
-            pin: 4, "V4", -600, 200, -450, 200
-            pin: 5, power, "GND", 0, 600, 0, 450
-            pin: 6, io, "SDA", 600, -100, 450, -100
-            pin: 7, input, "SCL", 600, 0, 450, 0
-            pin: 8, input, "ADR0", 600, 200, 450, 200
-            pin: 9, input, "ADR1", 600, 300, 450, 300
-            pin: 10, power, "VCC", 300, -600, 300, -450
-            label: params.refdes, -600, -500, anchor="center", vanchor="center"
+            pin: 1, "V1", "passive", 0, -600, 0, -450
+            pin: 2, "V2", "passive", -300, -600, -300, -450
+            pin: 3, "V3", "passive", -600, -200, -450, -200
+            pin: 4, "V4", "passive", -600, 200, -450, 200
+            pin: 5, "GND", "power_reference", 0, 600, 0, 450
+            pin: 6, "SDA", "io", 600, -100, 450, -100
+            pin: 7, "SCL", "input", 600, 0, 450, 0
+            pin: 8, "ADR0", "input", 600, 200, 450, 200
+            pin: 9, "ADR1", "input", 600, 300, 450, 300
+            pin: 10, "VCC", "power_input", 300, -600, 300, -450
+            label: params.refdes, -600, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "Temperature Voltage and Current Monitor, I2C Interface, MSOP-10"
@@ -331,16 +331,16 @@ def MAX30102():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 2, input, "SCL", -400, -100, -300, -100
-            pin: 3, io, "SDA", -400, 0, -300, 0
-            pin: 4, power, "PGND", -100, 500, -100, 400
-            pin: 9, power, "VLED+", 0, -500, 0, -400
-            pin: 11, power, "VDD", -200, -500, -200, -400
-            pin: 12, power, "GND", 100, 500, 100, 400
-            pin: 13, output, "~{INT}", 400, 0, 300, 0
-            label: params.refdes, 300, -600, anchor="center", vanchor="center"
+            pin: 2, "SCL", "input", -400, -100, -300, -100
+            pin: 3, "SDA", "io", -400, 0, -300, 0
+            pin: 4, "PGND", "power_input", -100, 500, -100, 400
+            pin: 9, "VLED+", "power_input", 0, -500, 0, -400
+            pin: 11, "VDD", "power_input", -200, -500, -200, -400
+            pin: 12, "GND", "power_reference", 100, 500, 100, 400
+            pin: 13, "~{INT}", "output", 400, 0, 300, 0
+            label: params.refdes, 300, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Maxim_OLGA-14_3.3x5.6mm_P0.8mm"
             description: "Heart Rate Sensor, 14-OLGA"
@@ -353,7 +353,7 @@ def NuclearNegativeRadiation_Detector():
     return create component:
         pins: 2
         display: create graphic (params):
-            label: "+", 80, -125, anchor="center", vanchor="center"
+            label: "+", 80, -125, anchor="middle", vanchor="middle"
             path: "M", -100, -140, "L", -120, -120, "L", -80, -100, "L", -100, -140
             line: -45, -60, 45, -60
             line: -45, 60, 45, 60
@@ -368,9 +368,9 @@ def NuclearNegativeRadiation_Detector():
             arc: -164.999, -175.001, 15.811, 251.559, 18.441
             arc: -164.999, -95.001, 15.811, 251.559, 18.441
             arc: -135.001, -164.999, 15.811, 71.559, 198.441
-            pin: 1, "1", 0, -200, 0, -100
-            pin: 2, "2", 0, 200, 0, 100
-            label: params.refdes, 200, -50, anchor="center", vanchor="center"
+            pin: 1, "1", "passive", 0, -200, 0, -100, display_name=false
+            pin: 2, "2", "passive", 0, 200, 0, 100, display_name=false
+            label: params.refdes, 200, -50, anchor="middle", vanchor="middle"
         params:
             description: "Generic radiation detector"
             value: "Nuclear-Radiation_Detector"
@@ -381,17 +381,17 @@ def RPRNegative0521RS():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "VDD", 0, -400, 0, -300
-            pin: 2, input, "SCL", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, "LED_A", 400, -100, 300, -100
-            pin: 5, "LED_K", 400, 0, 300, 0
-            pin: 6, "LDR", 400, 100, 300, 100
-            pin: 7, output, "INT", -400, 100, -300, 100
-            pin: 8, io, "SDA", -400, 0, -300, 0
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -400, 0, -300
+            pin: 2, "SCL", "input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "LED_A", "passive", 400, -100, 300, -100
+            pin: 5, "LED_K", "passive", 400, 0, 300, 0
+            pin: 6, "LDR", "passive", 400, 100, 300, 100
+            pin: 7, "INT", "open_collector", -400, 100, -300, 100
+            pin: 8, "SDA", "io", -400, 0, -300, 0
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor:Rohm_RPR-0521RS"
             description: "Digital Proximity and Ambient Light Sensor"
@@ -404,13 +404,13 @@ def SHT1x():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 1, power, "GND", -100, 300, -100, 200
-            pin: 2, io, "DATA", 300, -100, 200, -100
-            pin: 3, input, "SCK", 300, 100, 200, 100
-            pin: 4, power, "VDD", -100, -300, -100, -200
-            label: params.refdes, 150, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 300, -100, 200
+            pin: 2, "DATA", "io", 300, -100, 200, -100
+            pin: 3, "SCK", "input", 300, 100, 200, 100
+            pin: 4, "VDD", "power_input", -100, -300, -100, -200
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor:SHT1x"
             description: "Temperature and humidity module"

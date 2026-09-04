@@ -5,17 +5,17 @@ def DIO705():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, "~{MR}", -400, 0, -300, 0
-            pin: 2, power, "V_{CC}", 0, -300, 0, -200
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, input, "PFI", -400, -100, -300, -100
-            pin: 5, output, "~{PFO}", 400, -100, 300, -100
-            pin: 6, input, "WDI", 400, 0, 300, 0
-            pin: 7, output, "~{RESET}", 400, 100, 300, 100
-            pin: 8, output, "~{WDO}", -400, 100, -300, 100
-            label: params.refdes, -280, 250, anchor="center", vanchor="center"
+            pin: 1, "~{MR}", "passive", -400, 0, -300, 0
+            pin: 2, "V_{CC}", "power_input", 0, -300, 0, -200
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "PFI", "input", -400, -100, -300, -100
+            pin: 5, "~{PFO}", "output", 400, -100, 300, -100
+            pin: 6, "WDI", "input", 400, 0, 300, 0
+            pin: 7, "~{RESET}", "output", 400, 100, 300, 100
+            pin: 8, "~{WDO}", "output", -400, 100, -300, 100
+            label: params.refdes, -280, 250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Microprocessor Reset (active-low) circuit with manual reset and watchdog, 4.65Vnom threshold, SO-8"
@@ -28,15 +28,15 @@ def LM3880():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "VCC", 0, -300, 0, -200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "EN", -400, 0, -300, 0
-            pin: 4, output, "FLAG3", 400, 100, 300, 100
-            pin: 5, output, "FLAG2", 400, 0, 300, 0
-            pin: 6, output, "FLAG1", 400, -100, 300, -100
-            label: params.refdes, 50, -350, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -300, 0, -200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "EN", "input", -400, 0, -300, 0
+            pin: 4, "FLAG3", "open_collector", 400, 100, 300, 100
+            pin: 5, "FLAG2", "open_collector", 400, 0, 300, 0
+            pin: 6, "FLAG1", "open_collector", 400, -100, 300, -100
+            label: params.refdes, 50, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Simple Power Sequencer, SOT-23-6"
@@ -49,12 +49,12 @@ def LM809():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, output, "~{RESET}", 300, 0, 200, 0
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, 100, -500, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "~{RESET}", "output", 300, 0, 200, 0
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            label: params.refdes, 100, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "Microprocessor Reset (active-low) Circuit, SOT-23"
@@ -67,12 +67,12 @@ def LM810():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, output, "RESET", 300, 0, 200, 0
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, 100, -500, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "RESET", "output", 300, 0, 200, 0
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            label: params.refdes, 100, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "Microprocessor Reset (active-high) Circuit, SOT-23"
@@ -85,37 +85,37 @@ def MAX16050xTI():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1200, 800, 2400
-            pin: 1, power, "VCC", 0, -1300, 0, -1200
-            pin: 2, power, "GND", 0, 1300, 0, 1200
-            pin: 3, "ABP", -500, 1100, -400, 1100
-            pin: 4, input, "EN", -500, -1100, -400, -1100
-            pin: 5, input, "SET4", -500, 600, -400, 600
-            pin: 6, output, "OUT4", 500, 600, 400, 600
-            pin: 7, input, "DISC4", -500, 700, -400, 700
-            pin: 8, input, "SET3", -500, 300, -400, 300
-            pin: 9, output, "OUT3", 500, 300, 400, 300
-            pin: 10, input, "DISC3", -500, 400, -400, 400
-            pin: 11, input, "SET2", -500, 0, -400, 0
-            pin: 12, output, "OUT2", 500, 0, 400, 0
-            pin: 13, input, "DISC2", -500, 100, -400, 100
-            pin: 14, input, "~{EN_HOLD}", -500, -1000, -400, -1000
-            pin: 15, output, "REM", 500, -1100, 400, -1100
-            pin: 16, input, "DISC1", -500, -200, -400, -200
-            pin: 17, output, "OUT1", 500, -300, 400, -300
-            pin: 18, input, "SET1", -500, -300, -400, -300
-            pin: 19, output, "~{OV_OUT}", 500, -1000, 400, -1000
-            pin: 20, output, "~{RESET}", 500, -900, 400, -900
-            pin: 21, io, "~{FAULT}", 500, -800, 400, -800
-            pin: 22, input, "~{SHDN}", -500, -900, -400, -900
-            pin: 23, "DELAY", -500, 1000, -400, 1000
-            pin: 24, "TIMEOUT", -500, 900, -400, 900
-            pin: 25, input, "SEQ1", -500, -700, -400, -700
-            pin: 26, input, "SEQ2", -500, -600, -400, -600
-            pin: 27, input, "SEQ3", -500, -500, -400, -500
-            pin: 28, power, "CP_OUT", 500, 900, 400, 900
-            label: params.refdes, -350, -1250, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -1300, 0, -1200
+            pin: 2, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 3, "ABP", "passive", -500, 1100, -400, 1100
+            pin: 4, "EN", "input", -500, -1100, -400, -1100
+            pin: 5, "SET4", "input", -500, 600, -400, 600
+            pin: 6, "OUT4", "open_collector", 500, 600, 400, 600
+            pin: 7, "DISC4", "input", -500, 700, -400, 700
+            pin: 8, "SET3", "input", -500, 300, -400, 300
+            pin: 9, "OUT3", "open_collector", 500, 300, 400, 300
+            pin: 10, "DISC3", "input", -500, 400, -400, 400
+            pin: 11, "SET2", "input", -500, 0, -400, 0
+            pin: 12, "OUT2", "open_collector", 500, 0, 400, 0
+            pin: 13, "DISC2", "input", -500, 100, -400, 100
+            pin: 14, "~{EN_HOLD}", "input", -500, -1000, -400, -1000
+            pin: 15, "REM", "open_collector", 500, -1100, 400, -1100
+            pin: 16, "DISC1", "input", -500, -200, -400, -200
+            pin: 17, "OUT1", "open_collector", 500, -300, 400, -300
+            pin: 18, "SET1", "input", -500, -300, -400, -300
+            pin: 19, "~{OV_OUT}", "open_collector", 500, -1000, 400, -1000
+            pin: 20, "~{RESET}", "open_collector", 500, -900, 400, -900
+            pin: 21, "~{FAULT}", "io", 500, -800, 400, -800
+            pin: 22, "~{SHDN}", "input", -500, -900, -400, -900
+            pin: 23, "DELAY", "passive", -500, 1000, -400, 1000
+            pin: 24, "TIMEOUT", "passive", -500, 900, -400, 900
+            pin: 25, "SEQ1", "input", -500, -700, -400, -700
+            pin: 26, "SEQ2", "input", -500, -600, -400, -600
+            pin: 27, "SEQ3", "input", -500, -500, -400, -500
+            pin: 28, "CP_OUT", "power_output", 500, 900, 400, 900
+            label: params.refdes, -350, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm"
             description: "5 Voltage Monitor/Sequencer with Reverse-Sequencing Capability, WQFN-28"
@@ -128,37 +128,37 @@ def MAX16051xTI():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1200, 800, 2400
-            pin: 1, power, "VCC", 0, -1300, 0, -1200
-            pin: 2, power, "GND", 0, 1300, 0, 1200
-            pin: 3, "ABP", -500, 1100, -400, 1100
-            pin: 4, input, "EN", -500, -1100, -400, -1100
-            pin: 5, input, "SET4", -500, 300, -400, 300
-            pin: 6, output, "OUT4", 500, 300, 400, 300
-            pin: 7, input, "DISC4", -500, 400, -400, 400
-            pin: 8, input, "SET3", -500, 0, -400, 0
-            pin: 9, output, "OUT3", 500, 0, 400, 0
-            pin: 10, input, "DISC3", -500, 100, -400, 100
-            pin: 11, input, "SET2", -500, -300, -400, -300
-            pin: 12, output, "OUT2", 500, -300, 400, -300
-            pin: 13, input, "DISC2", -500, -200, -400, -200
-            pin: 14, input, "~{EN_HOLD}", -500, -1000, -400, -1000
-            pin: 15, output, "REM", 500, -1100, 400, -1100
-            pin: 16, input, "DISC1", -500, -500, -400, -500
-            pin: 17, output, "OUT1", 500, -600, 400, -600
-            pin: 18, input, "SET1", -500, -600, -400, -600
-            pin: 19, output, "~{OV_OUT}", 500, -1000, 400, -1000
-            pin: 20, output, "~{RESET}", 500, -900, 400, -900
-            pin: 21, io, "~{FAULT}", 500, -800, 400, -800
-            pin: 22, input, "~{SHDN}", -500, -900, -400, -900
-            pin: 23, "DELAY", -500, 1000, -400, 1000
-            pin: 24, "TIMEOUT", -500, 900, -400, 900
-            pin: 25, input, "DISC5", -500, 700, -400, 700
-            pin: 26, output, "OUT5", 500, 600, 400, 600
-            pin: 27, input, "SET5", -500, 600, -400, 600
-            pin: 28, power, "CP_OUT", 500, 900, 400, 900
-            label: params.refdes, -350, -1250, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -1300, 0, -1200
+            pin: 2, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 3, "ABP", "passive", -500, 1100, -400, 1100
+            pin: 4, "EN", "input", -500, -1100, -400, -1100
+            pin: 5, "SET4", "input", -500, 300, -400, 300
+            pin: 6, "OUT4", "open_collector", 500, 300, 400, 300
+            pin: 7, "DISC4", "input", -500, 400, -400, 400
+            pin: 8, "SET3", "input", -500, 0, -400, 0
+            pin: 9, "OUT3", "open_collector", 500, 0, 400, 0
+            pin: 10, "DISC3", "input", -500, 100, -400, 100
+            pin: 11, "SET2", "input", -500, -300, -400, -300
+            pin: 12, "OUT2", "open_collector", 500, -300, 400, -300
+            pin: 13, "DISC2", "input", -500, -200, -400, -200
+            pin: 14, "~{EN_HOLD}", "input", -500, -1000, -400, -1000
+            pin: 15, "REM", "open_collector", 500, -1100, 400, -1100
+            pin: 16, "DISC1", "input", -500, -500, -400, -500
+            pin: 17, "OUT1", "open_collector", 500, -600, 400, -600
+            pin: 18, "SET1", "input", -500, -600, -400, -600
+            pin: 19, "~{OV_OUT}", "open_collector", 500, -1000, 400, -1000
+            pin: 20, "~{RESET}", "open_collector", 500, -900, 400, -900
+            pin: 21, "~{FAULT}", "io", 500, -800, 400, -800
+            pin: 22, "~{SHDN}", "input", -500, -900, -400, -900
+            pin: 23, "DELAY", "passive", -500, 1000, -400, 1000
+            pin: 24, "TIMEOUT", "passive", -500, 900, -400, 900
+            pin: 25, "DISC5", "input", -500, 700, -400, 700
+            pin: 26, "OUT5", "open_collector", 500, 600, 400, 600
+            pin: 27, "SET5", "input", -500, 600, -400, 600
+            pin: 28, "CP_OUT", "power_output", 500, 900, 400, 900
+            label: params.refdes, -350, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm"
             description: "6 Voltage Monitor/Sequencer with Reverse-Sequencing Capability, WQFN-28"
@@ -171,15 +171,15 @@ def MAX6355():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -300, 1200, 600
-            pin: 1, output, "~{RST}", 700, 0, 600, 0
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, input, "~{MR}", -700, 200, -600, 200
-            pin: 4, power, "VCC2", 700, -200, 600, -200
-            pin: 5, input, "RSTIN", -700, 0, -600, 0
-            pin: 6, power, "VCC1", -700, -200, -600, -200
-            label: params.refdes, -550, -350, anchor="center", vanchor="center"
+            pin: 1, "~{RST}", "open_collector", 700, 0, 600, 0
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "~{MR}", "input", -700, 200, -600, 200
+            pin: 4, "VCC2", "power_input", 700, -200, 600, -200
+            pin: 5, "RSTIN", "input", -700, 0, -600, 0
+            pin: 6, "VCC1", "power_input", -700, -200, -600, -200
+            label: params.refdes, -550, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Dual Voltage μP Supervisory Circuits, SOT-23-6"
@@ -192,16 +192,16 @@ def MAX6369():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "WDI", -400, -200, -300, -200
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 4, input, "SET0", -400, 0, -300, 0
-            pin: 5, input, "SET1", -400, 100, -300, 100
-            pin: 6, input, "SET2", -400, 200, -300, 200
-            pin: 7, output, "~{WDO}", 400, -200, 300, -200
-            pin: 8, power, "VCC", 0, -500, 0, -400
-            label: params.refdes, -140, -530, anchor="center", vanchor="center"
+            pin: 1, "WDI", "input", -400, -200, -300, -200
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 4, "SET0", "input", -400, 0, -300, 0
+            pin: 5, "SET1", "input", -400, 100, -300, 100
+            pin: 6, "SET2", "input", -400, 200, -300, 200
+            pin: 7, "~{WDO}", "open_collector", 400, -200, 300, -200
+            pin: 8, "VCC", "power_input", 0, -500, 0, -400
+            label: params.refdes, -140, -530, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-8"
             description: "Precision Pin-Selectable Watchdog Timer, 200us to 60s, SOT-23-8"
@@ -214,16 +214,16 @@ def MAX6370():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "WDI", -400, -200, -300, -200
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 4, input, "SET0", -400, 0, -300, 0
-            pin: 5, input, "SET1", -400, 100, -300, 100
-            pin: 6, input, "SET2", -400, 200, -300, 200
-            pin: 7, output, "~{WDO}", 400, -200, 300, -200
-            pin: 8, power, "VCC", 0, -500, 0, -400
-            label: params.refdes, -140, -530, anchor="center", vanchor="center"
+            pin: 1, "WDI", "input", -400, -200, -300, -200
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 4, "SET0", "input", -400, 0, -300, 0
+            pin: 5, "SET1", "input", -400, 100, -300, 100
+            pin: 6, "SET2", "input", -400, 200, -300, 200
+            pin: 7, "~{WDO}", "output", 400, -200, 300, -200
+            pin: 8, "VCC", "power_input", 0, -500, 0, -400
+            label: params.refdes, -140, -530, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-8"
             description: "Precision Pin-Selectable Watchdog Timer, 200us to 60s, SOT-23-8"
@@ -236,17 +236,17 @@ def MAX690xPA():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 500
-            pin: 1, power, "VOUT", 500, -200, 400, -200
-            pin: 2, power, "VCC", -100, -400, -100, -300
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, input, "PFI", -500, -100, -400, -100
-            pin: 5, output, "~{PFO}", 500, 100, 400, 100
-            pin: 6, input, "WDI", -500, -200, -400, -200
-            pin: 7, output, "~{RESET}", 500, 0, 400, 0
-            pin: 8, power, "VBATT", 0, -400, 0, -300
-            label: params.refdes, -360, -360, anchor="center", vanchor="center"
+            pin: 1, "VOUT", "power_output", 500, -200, 400, -200
+            pin: 2, "VCC", "power_input", -100, -400, -100, -300
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "PFI", "input", -500, -100, -400, -100
+            pin: 5, "~{PFO}", "output", 500, 100, 400, 100
+            pin: 6, "WDI", "input", -500, -200, -400, -200
+            pin: 7, "~{RESET}", "output", 500, 0, 400, 0
+            pin: 8, "VBATT", "power_input", 0, -400, 0, -300
+            label: params.refdes, -360, -360, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Microprocessor Supervisory Circuit, Battery-Backup Power Switching, Power-Fail Comparator, VCC 4.75...5.5V, VBATT 2.0...4.25V, Reset Voltage Threshold 4.65V, Reset Timeout Delay 50ms, Watchdog Timeout 1.6s, DIP-8"
@@ -259,25 +259,25 @@ def MAX691xPE():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -650, -500, 1300, 1100
-            pin: 1, power, "VBATT", -750, 250, -650, 250
-            pin: 2, power, "VOUT", 750, 300, 650, 300
-            pin: 3, power, "VCC", 0, -600, 0, -500
-            pin: 4, power, "GND", 0, 700, 0, 600
-            pin: 5, output, "BATT_ON", 750, 200, 650, 200
-            pin: 6, output, "~{LOW_LINE}", 750, 0, 650, 0
-            pin: 7, input, "OSC_IN", -750, -150, -650, -150
-            pin: 8, input, "OSC_SEL", -750, -50, -650, -50
-            pin: 9, input, "PFI", -750, -250, -650, -250
-            pin: 10, output, "~{PFO}", 750, -100, 650, -100
-            pin: 11, input, "WDI", -750, 100, -650, 100
-            pin: 12, output, "~{CE_OUT}", 750, 400, 650, 400
-            pin: 13, input, "~{CE_IN}", -750, 400, -650, 400
-            pin: 14, output, "~{WDO}", 750, 100, 650, 100
-            pin: 15, output, "~{RESET}", 750, -300, 650, -300
-            pin: 16, output, "RESET", 750, -200, 650, -200
-            label: params.refdes, -600, -550, anchor="center", vanchor="center"
+            pin: 1, "VBATT", "power_input", -750, 250, -650, 250
+            pin: 2, "VOUT", "power_output", 750, 300, 650, 300
+            pin: 3, "VCC", "power_input", 0, -600, 0, -500
+            pin: 4, "GND", "power_reference", 0, 700, 0, 600
+            pin: 5, "BATT_ON", "output", 750, 200, 650, 200
+            pin: 6, "~{LOW_LINE}", "output", 750, 0, 650, 0
+            pin: 7, "OSC_IN", "input", -750, -150, -650, -150
+            pin: 8, "OSC_SEL", "input", -750, -50, -650, -50
+            pin: 9, "PFI", "input", -750, -250, -650, -250
+            pin: 10, "~{PFO}", "output", 750, -100, 650, -100
+            pin: 11, "WDI", "input", -750, 100, -650, 100
+            pin: 12, "~{CE_OUT}", "output", 750, 400, 650, 400
+            pin: 13, "~{CE_IN}", "input", -750, 400, -650, 400
+            pin: 14, "~{WDO}", "output", 750, 100, 650, 100
+            pin: 15, "~{RESET}", "output", 750, -300, 650, -300
+            pin: 16, "RESET", "output", 750, -200, 650, -200
+            label: params.refdes, -600, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-16_W7.62mm"
             description: "Microprocessor Supervisory Circuit, DIP-16"
@@ -290,25 +290,25 @@ def MAX691xWE():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -650, -500, 1300, 1100
-            pin: 1, power, "VBATT", -750, 250, -650, 250
-            pin: 2, power, "VOUT", 750, 300, 650, 300
-            pin: 3, power, "VCC", 0, -600, 0, -500
-            pin: 4, power, "GND", 0, 700, 0, 600
-            pin: 5, output, "BATT_ON", 750, 200, 650, 200
-            pin: 6, output, "~{LOW_LINE}", 750, 0, 650, 0
-            pin: 7, input, "OSC_IN", -750, -150, -650, -150
-            pin: 8, input, "OSC_SEL", -750, -50, -650, -50
-            pin: 9, input, "PFI", -750, -250, -650, -250
-            pin: 10, output, "~{PFO}", 750, -100, 650, -100
-            pin: 11, input, "WDI", -750, 100, -650, 100
-            pin: 12, output, "~{CE_OUT}", 750, 400, 650, 400
-            pin: 13, input, "~{CE_IN}", -750, 400, -650, 400
-            pin: 14, output, "~{WDO}", 750, 100, 650, 100
-            pin: 15, output, "~{RESET}", 750, -300, 650, -300
-            pin: 16, output, "RESET", 750, -200, 650, -200
-            label: params.refdes, -600, -550, anchor="center", vanchor="center"
+            pin: 1, "VBATT", "power_input", -750, 250, -650, 250
+            pin: 2, "VOUT", "power_output", 750, 300, 650, 300
+            pin: 3, "VCC", "power_input", 0, -600, 0, -500
+            pin: 4, "GND", "power_reference", 0, 700, 0, 600
+            pin: 5, "BATT_ON", "output", 750, 200, 650, 200
+            pin: 6, "~{LOW_LINE}", "output", 750, 0, 650, 0
+            pin: 7, "OSC_IN", "input", -750, -150, -650, -150
+            pin: 8, "OSC_SEL", "input", -750, -50, -650, -50
+            pin: 9, "PFI", "input", -750, -250, -650, -250
+            pin: 10, "~{PFO}", "output", 750, -100, 650, -100
+            pin: 11, "WDI", "input", -750, 100, -650, 100
+            pin: 12, "~{CE_OUT}", "output", 750, 400, 650, 400
+            pin: 13, "~{CE_IN}", "input", -750, 400, -650, 400
+            pin: 14, "~{WDO}", "output", 750, 100, 650, 100
+            pin: 15, "~{RESET}", "output", 750, -300, 650, -300
+            pin: 16, "RESET", "output", 750, -200, 650, -200
+            label: params.refdes, -600, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Microprocessor Supervisory Circuit, SOIC-16"
@@ -321,17 +321,17 @@ def MAX805LCSA():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 500
-            pin: 1, power, "VOUT", 500, -200, 400, -200
-            pin: 2, power, "VCC", -100, -400, -100, -300
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, input, "PFI", -500, -100, -400, -100
-            pin: 5, output, "~{PFO}", 500, 100, 400, 100
-            pin: 6, input, "WDI", -500, -200, -400, -200
-            pin: 7, output, "RESET", 500, 0, 400, 0
-            pin: 8, power, "VBATT", 0, -400, 0, -300
-            label: params.refdes, -360, -360, anchor="center", vanchor="center"
+            pin: 1, "VOUT", "power_output", 500, -200, 400, -200
+            pin: 2, "VCC", "power_input", -100, -400, -100, -300
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "PFI", "input", -500, -100, -400, -100
+            pin: 5, "~{PFO}", "output", 500, 100, 400, 100
+            pin: 6, "WDI", "input", -500, -200, -400, -200
+            pin: 7, "RESET", "output", 500, 0, 400, 0
+            pin: 8, "VBATT", "power_input", 0, -400, 0, -300
+            label: params.refdes, -360, -360, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Microprocessor Supervisory Circuit, Battery-Backup Power Switching, Power-Fail Comparator, VCC / VBATT 1.1...5.5V, Reset Threshold 4.65V, Reset Pulse Width 200ms, Watchdog Timeout 1.60s, Reset active-high, SOIC-8"
@@ -344,12 +344,12 @@ def MC34064D():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -150, 500, 300
-            pin: 1, output, "~{RESET}", 350, -50, 250, -50
-            pin: 2, input, "IN", -350, -50, -250, -50
-            pin: 4, power, "GND", 0, 250, 0, 150
-            label: params.refdes, -150, -200, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}", "open_collector", 350, -50, 250, -50
+            pin: 2, "IN", "input", -350, -50, -250, -50
+            pin: 4, "GND", "power_reference", 0, 250, 0, 150
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Undervoltage Sensing Circuit, SOIC-8"
@@ -362,12 +362,12 @@ def MC34064DM():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -150, 500, 300
-            pin: 1, output, "~{RESET}", 350, -50, 250, -50
-            pin: 2, input, "IN", -350, -50, -250, -50
-            pin: 4, power, "GND", 0, 250, 0, 150
-            label: params.refdes, -150, -200, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}", "open_collector", 350, -50, 250, -50
+            pin: 2, "IN", "input", -350, -50, -250, -50
+            pin: 4, "GND", "power_reference", 0, 250, 0, 150
+            label: params.refdes, -150, -200, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Undervoltage Sensing Circuit, MSOP-8"
@@ -380,12 +380,12 @@ def MC34064P():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -150, 500, 350
-            pin: 1, output, "~{RESET}", 350, -50, 250, -50
-            pin: 2, input, "IN", -350, -50, -250, -50
-            pin: 3, input, "GND", 0, 300, 0, 200
-            label: params.refdes, -200, -200, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}", "open_collector", 350, -50, 250, -50
+            pin: 2, "IN", "input", -350, -50, -250, -50
+            pin: 3, "GND", "input", 0, 300, 0, 200
+            label: params.refdes, -200, -200, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92L_Inline"
             description: "Undervoltage Sensing Circuit, TO-92"
@@ -398,12 +398,12 @@ def MC34064SN():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -150, 500, 300
-            pin: 1, power, "GND", 0, 250, 0, 150
-            pin: 2, input, "IN", -350, -50, -250, -50
-            pin: 3, output, "~{RESET}", 350, -50, 250, -50
-            label: params.refdes, -200, -200, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 250, 0, 150
+            pin: 2, "IN", "input", -350, -50, -250, -50
+            pin: 3, "~{RESET}", "open_collector", 350, -50, 250, -50
+            label: params.refdes, -200, -200, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSOP-5_1.65x3.05mm_P0.95mm"
             description: "Undervoltage Sensing Circuit, TSOP-5"
@@ -416,12 +416,12 @@ def MCP100Negative270D():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, output, "~{RST}", 300, 0, 200, 0
-            pin: 2, power, "VDD", -100, -400, -100, -300
-            pin: 3, power, "VSS", -100, 400, -100, 300
-            label: params.refdes, 0, -350, anchor="center", vanchor="center"
+            pin: 1, "~{RST}", "output", 300, 0, 200, 0
+            pin: 2, "VDD", "power_input", -100, -400, -100, -300
+            pin: 3, "VSS", "power_reference", -100, 400, -100, 300
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             description: "Microcontroller reset monitor, 2.70V threshold, active low output"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
@@ -433,12 +433,12 @@ def MCP101Negative270D():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, output, "RST", 300, 0, 200, 0
-            pin: 2, power, "VDD", -100, -400, -100, -300
-            pin: 3, power, "VSS", -100, 400, -100, 300
-            label: params.refdes, 0, -350, anchor="center", vanchor="center"
+            pin: 1, "RST", "output", 300, 0, 200, 0
+            pin: 2, "VDD", "power_input", -100, -400, -100, -300
+            pin: 3, "VSS", "power_reference", -100, 400, -100, 300
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             description: "Microcontroller reset monitor, 2.70V threshold, active high output"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/11187f.pdf"
@@ -450,12 +450,12 @@ def MCP120NegativexxxDxTO():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, output, "~{RST}", 300, 0, 200, 0
-            pin: 2, power, "VDD", 0, -400, 0, -300
-            pin: 3, power, "VSS", 0, 400, 0, 300
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "~{RST}", "open_collector", 300, 0, 200, 0
+            pin: 2, "VDD", "power_input", 0, -400, 0, -300
+            pin: 3, "VSS", "power_reference", 0, 400, 0, 300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "Microcontroller supervisory circuit, TO-92"
@@ -468,12 +468,12 @@ def MCP120NegativexxxGxTO():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "VDD", 0, -400, 0, -300
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, output, "~{RST}", 300, 0, 200, 0
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -400, 0, -300
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "~{RST}", "open_collector", 300, 0, 200, 0
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "Microcontroller supervisory circuit, TO-92"
@@ -486,12 +486,12 @@ def MCP120NegativexxxHxTO():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "VDD", 0, -400, 0, -300
-            pin: 2, output, "~{RST}", 300, 0, 200, 0
-            pin: 3, power, "VSS", 0, 400, 0, 300
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -400, 0, -300
+            pin: 2, "~{RST}", "open_collector", 300, 0, 200, 0
+            pin: 3, "VSS", "power_reference", 0, 400, 0, 300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "Microcontroller supervisory circuit, TO-92"
@@ -504,12 +504,12 @@ def MCP120NegativexxxxSN():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, output, "~{RST}", 300, 0, 200, 0
-            pin: 2, power, "VDD", 0, -400, 0, -300
-            pin: 4, power, "VSS", 0, 400, 0, 300
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "~{RST}", "open_collector", 300, 0, 200, 0
+            pin: 2, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "VSS", "power_reference", 0, 400, 0, 300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Microcontroller supervisory circuit, SOIC-8"
@@ -522,12 +522,12 @@ def MCP120NegativexxxxTT():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, output, "~{RST}", 300, 0, 200, 0
-            pin: 2, power, "VDD", 0, -400, 0, -300
-            pin: 3, power, "VSS", 0, 400, 0, 300
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "~{RST}", "open_collector", 300, 0, 200, 0
+            pin: 2, "VDD", "power_input", 0, -400, 0, -300
+            pin: 3, "VSS", "power_reference", 0, 400, 0, 300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "Microcontroller supervisory circuit, SOT-23"
@@ -540,12 +540,12 @@ def MCP130NegativexxxFxTO():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "VSS", 0, 400, 0, 300
-            pin: 2, output, "~{RST}", 300, 0, 200, 0
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 2, "~{RST}", "open_collector", 300, 0, 200, 0
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "Microcontroller supervisory circuit with internal 5 kΩ pull-up, TO-92"
@@ -558,14 +558,14 @@ def MIC2779HNegativexxM5():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "HTH", -400, 100, -300, 100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "LTH", -400, -100, -300, -100
-            pin: 4, output, "RST", 400, 0, 300, 0
-            pin: 5, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "HTH", "input", -400, 100, -300, 100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "LTH", "input", -400, -100, -300, -100
+            pin: 4, "RST", "output", 400, 0, 300, 0
+            pin: 5, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Voltage Monitor with Adjustable Hysteresis, Active-High, SOT-23-5"
@@ -578,14 +578,14 @@ def MIC2779LNegativexxM5():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "HTH", -400, 100, -300, 100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "LTH", -400, -100, -300, -100
-            pin: 4, output, "~{RST}", 400, 0, 300, 0
-            pin: 5, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "HTH", "input", -400, 100, -300, 100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "LTH", "input", -400, -100, -300, -100
+            pin: 4, "~{RST}", "output", 400, 0, 300, 0
+            pin: 5, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Voltage Monitor with Adjustable Hysteresis, Active-Low, SOT-23-5"
@@ -598,13 +598,13 @@ def MIC811LUY():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, output, "~{RESET}", 400, 0, 300, 0
-            pin: 3, input, "~{MR}", -400, 0, -300, 0
-            pin: 4, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "~{RESET}", "output", 400, 0, 300, 0
+            pin: 3, "~{MR}", "input", -400, 0, -300, 0
+            pin: 4, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-143"
             description: "Power supply supervisor, Manual reset, Threshold 4.63V, SOT-143"
@@ -617,12 +617,12 @@ def TCM809():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "GND", -100, 400, -100, 300
-            pin: 2, output, "~{RESET}", 300, 0, 200, 0
-            pin: 3, power, "V_{DD}", -100, -400, -100, -300
-            label: params.refdes, 0, -350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 400, -100, 300
+            pin: 2, "~{RESET}", "output", 300, 0, 200, 0
+            pin: 3, "V_{DD}", "power_input", -100, -400, -100, -300
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             description: "Microcontroller reset monitor, active low output"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21661E.pdf"
@@ -634,12 +634,12 @@ def TCM810():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "GND", -100, 400, -100, 300
-            pin: 2, output, "RESET", 300, 0, 200, 0
-            pin: 3, power, "V_{DD}", -100, -400, -100, -300
-            label: params.refdes, 0, -350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 400, -100, 300
+            pin: 2, "RESET", "output", 300, 0, 200, 0
+            pin: 3, "V_{DD}", "power_input", -100, -400, -100, -300
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             description: "Microcontroller reset monitor, active high output"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21661E.pdf"
@@ -651,17 +651,17 @@ def TL7702A():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, output, "REF", 500, 200, 400, 200
-            pin: 2, input, "~{RESIN}", -500, 0, -400, 0
-            pin: 3, "CT", -500, 200, -400, 200
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, output, "~{RESET}", 500, -200, 400, -200
-            pin: 6, output, "RESET", 500, 0, 400, 0
-            pin: 7, input, "SENSE", -500, -200, -400, -200
-            pin: 8, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "REF", "output", 500, 200, 400, 200
+            pin: 2, "~{RESIN}", "input", -500, 0, -400, 0
+            pin: 3, "CT", "passive", -500, 200, -400, 200
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "~{RESET}", "open_collector", 500, -200, 400, -200
+            pin: 6, "RESET", "open_collector", 500, 0, 400, 0
+            pin: 7, "SENSE", "input", -500, -200, -400, -200
+            pin: 8, "VCC", "power_input", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             description: "Supply-Voltage Supervisors, 2.53V, PDIP-8/SOIC-8"
             datasheet: "http://www.ti.com.cn/cn/lit/ds/symlink/tl7705a.pdf"
@@ -673,17 +673,17 @@ def TL7705AxPS():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, output, "REF", 500, 200, 400, 200
-            pin: 2, input, "~{RESIN}", -500, 0, -400, 0
-            pin: 3, "CT", -500, 200, -400, 200
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, output, "~{RESET}", 500, -200, 400, -200
-            pin: 6, output, "RESET", 500, 0, 400, 0
-            pin: 7, input, "SENSE", -500, -200, -400, -200
-            pin: 8, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "REF", "output", 500, 200, 400, 200
+            pin: 2, "~{RESIN}", "input", -500, 0, -400, 0
+            pin: 3, "CT", "passive", -500, 200, -400, 200
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "~{RESET}", "open_collector", 500, -200, 400, -200
+            pin: 6, "RESET", "open_collector", 500, 0, 400, 0
+            pin: 7, "SENSE", "input", -500, -200, -400, -200
+            pin: 8, "VCC", "power_input", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_5.3x6.2mm_P1.27mm"
             description: "Supply-Voltage Supervisors, 4.55V, SOIC-8 (208 mil)"
@@ -696,18 +696,18 @@ def TPS3430WDRC():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, power, "VDD1", 0, -500, 0, -400
-            pin: 2, "CWD", -400, 0, -300, 0
-            pin: 3, input, "SET0", -400, 100, -300, 100
-            pin: 4, "CRST", -400, -100, -300, -100
-            pin: 5, power, "GND", 0, 500, 0, 400
-            pin: 6, input, "SET1", -400, 200, -300, 200
-            pin: 7, input, "WDI", -400, -300, -300, -300
-            pin: 8, output, "~{WDO}", 400, 0, 300, 0
-            pin: 10, power, "VDD2", 100, -500, 100, -400
-            label: params.refdes, 160, 450, anchor="center", vanchor="center"
+            pin: 1, "VDD1", "power_input", 0, -500, 0, -400
+            pin: 2, "CWD", "passive", -400, 0, -300, 0
+            pin: 3, "SET0", "input", -400, 100, -300, 100
+            pin: 4, "CRST", "passive", -400, -100, -300, -100
+            pin: 5, "GND", "power_reference", 0, 500, 0, 400
+            pin: 6, "SET1", "input", -400, 200, -300, 200
+            pin: 7, "WDI", "input", -400, -300, -300, -300
+            pin: 8, "~{WDO}", "open_collector", 400, 0, 300, 0
+            pin: 10, "VDD2", "power_input", 100, -500, 100, -400
+            label: params.refdes, 160, 450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm"
             description: "Window watchdog timer with programmable reset delay"
@@ -720,15 +720,15 @@ def TPS3702():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, output, "UV", 400, 0, 300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "SENSE", -400, -100, -300, -100
-            pin: 4, input, "SET", -400, 0, -300, 0
-            pin: 5, power, "VDD", 0, -300, 0, -200
-            pin: 6, output, "OV", 400, -100, 300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "UV", "output", 400, 0, 300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "SENSE", "input", -400, -100, -300, -100
+            pin: 4, "SET", "input", -400, 0, -300, 0
+            pin: 5, "VDD", "power_input", 0, -300, 0, -200
+            pin: 6, "OV", "output", 400, -100, 300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "High-Accuracy, Overvoltage and Undervoltage Monitor, SOT-23-6"
@@ -741,15 +741,15 @@ def TPS3808DBV():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, output, "~{RESET}", 400, 0, 300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "~{MR}", -400, 0, -300, 0
-            pin: 4, input, "CT", -400, 100, -300, 100
-            pin: 5, input, "SENSE", -400, -100, -300, -100
-            pin: 6, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, 0, -350, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}", "output", 400, 0, 300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "~{MR}", "input", -400, 0, -300, 0
+            pin: 4, "CT", "input", -400, 100, -300, 100
+            pin: 5, "SENSE", "input", -400, -100, -300, -100
+            pin: 6, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Low-Quiescent-Current, Programmable-Delay Supervisory Circuit, SOT-23-6"
@@ -762,14 +762,14 @@ def TPS3823NegativexxDBV():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, output, "~{RESET}", 400, 0, 300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "~{MR}", -400, 100, -300, 100
-            pin: 4, input, "WDI", -400, -100, -300, -100
-            pin: 5, power, "V_{DD}", 0, -300, 0, -200
-            label: params.refdes, 225, -250, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}", "output", 400, 0, 300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "~{MR}", "input", -400, 100, -300, 100
+            pin: 4, "WDI", "input", -400, -100, -300, -100
+            pin: 5, "V_{DD}", "power_input", 0, -300, 0, -200
+            label: params.refdes, 225, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Supervisory Circuit with watchdog & manual reset, push-pull ~{RESET} output, SOT-23-6"
@@ -782,14 +782,14 @@ def TPS3831():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 500, 400
-            pin: 1, output, "~{RESET}", 400, 0, 300, 0
-            pin: 2, input, "~{MR}", -300, 0, -200, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            pin: 5, power, "TP", 100, 300, 100, 200
-            label: params.refdes, 100, -350, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}", "output", 400, 0, 300, 0
+            pin: 2, "~{MR}", "input", -300, 0, -200, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            pin: 5, "TP", "power_input", 100, 300, 100, 200
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Texas_X2SON-4_1x1mm_P0.65mm"
             description: "150-nA, Ultralow Power, Supply Voltage Monitor, X2SON-4"
@@ -802,12 +802,12 @@ def TPS3839DBZ():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -200, 400, 400
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, output, "~{RESET}", 400, 0, 300, 0
-            pin: 3, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, 100, -350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "~{RESET}", "output", 400, 0, 300, 0
+            pin: 3, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "150-nA, Ultralow Power, Supply Voltage Monitor, SOT-23"
@@ -820,13 +820,13 @@ def TPS3839DQN():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -200, 400, 400
-            pin: 1, output, "~{RESET}", 400, 0, 300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            pin: 5, power, "TP", 100, 300, 100, 200
-            label: params.refdes, 100, -350, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}", "output", 400, 0, 300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            pin: 5, "TP", "power_input", 100, 300, 100, 200
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Texas_X2SON-4_1x1mm_P0.65mm"
             description: "150-nA, Ultralow Power, Supply Voltage Monitor, X2SON-4"

@@ -5,49 +5,49 @@ def MC6845():
     return create component:
         pins: 40
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1300, 1000, 2600
-            pin: 1, power, "GND", 0, 1400, 0, 1300
-            pin: 2, input, "~{RESET}", -600, 100, -500, 100
-            pin: 3, input, "LPSTB", -600, 500, -500, 500
-            pin: 4, output, "MA0", 600, -1200, 500, -1200
-            pin: 5, output, "MA1", 600, -1100, 500, -1100
-            pin: 6, output, "MA2", 600, -1000, 500, -1000
-            pin: 7, output, "MA3", 600, -900, 500, -900
-            pin: 8, output, "MA4", 600, -800, 500, -800
-            pin: 9, output, "MA5", 600, -700, 500, -700
-            pin: 10, output, "MA6", 600, -600, 500, -600
-            pin: 11, output, "MA7", 600, -500, 500, -500
-            pin: 12, output, "MA8", 600, -400, 500, -400
-            pin: 13, output, "MA9", 600, -300, 500, -300
-            pin: 14, output, "MA10", 600, -200, 500, -200
-            pin: 15, output, "MA11", 600, -100, 500, -100
-            pin: 16, output, "MA12", 600, 0, 500, 0
-            pin: 17, output, "MA13", 600, 100, 500, 100
-            pin: 18, output, "DE", 600, 900, 500, 900
-            pin: 19, output, "CURSOR", 600, 1200, 500, 1200
-            pin: 20, power, "VCC", 0, -1400, 0, -1300
-            pin: 21, input, "CLK", -600, 300, -500, 300
-            pin: 22, input, "R/~{W}", -600, -300, -500, -300
-            pin: 23, input, "E", -600, 0, -500, 0
-            pin: 24, input, "RS", -600, -100, -500, -100
-            pin: 25, input, "~{CS}", -600, -200, -500, -200
-            pin: 26, io, "D7", -600, -500, -500, -500
-            pin: 27, io, "D6", -600, -600, -500, -600
-            pin: 28, io, "D5", -600, -700, -500, -700
-            pin: 29, io, "D4", -600, -800, -500, -800
-            pin: 30, io, "D3", -600, -900, -500, -900
-            pin: 31, io, "D2", -600, -1000, -500, -1000
-            pin: 32, io, "D1", -600, -1100, -500, -1100
-            pin: 33, io, "D0", -600, -1200, -500, -1200
-            pin: 34, output, "RA4", 600, 700, 500, 700
-            pin: 35, output, "RA3", 600, 600, 500, 600
-            pin: 36, output, "RA2", 600, 500, 500, 500
-            pin: 37, output, "RA1", 600, 400, 500, 400
-            pin: 38, output, "RA0", 600, 300, 500, 300
-            pin: 39, output, "HS", 600, 1000, 500, 1000
-            pin: 40, output, "VS", 600, 1100, 500, 1100
-            label: params.refdes, -400, -1350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1400, 0, 1300
+            pin: 2, "~{RESET}", "input", -600, 100, -500, 100
+            pin: 3, "LPSTB", "input", -600, 500, -500, 500
+            pin: 4, "MA0", "output", 600, -1200, 500, -1200
+            pin: 5, "MA1", "output", 600, -1100, 500, -1100
+            pin: 6, "MA2", "output", 600, -1000, 500, -1000
+            pin: 7, "MA3", "output", 600, -900, 500, -900
+            pin: 8, "MA4", "output", 600, -800, 500, -800
+            pin: 9, "MA5", "output", 600, -700, 500, -700
+            pin: 10, "MA6", "output", 600, -600, 500, -600
+            pin: 11, "MA7", "output", 600, -500, 500, -500
+            pin: 12, "MA8", "output", 600, -400, 500, -400
+            pin: 13, "MA9", "output", 600, -300, 500, -300
+            pin: 14, "MA10", "output", 600, -200, 500, -200
+            pin: 15, "MA11", "output", 600, -100, 500, -100
+            pin: 16, "MA12", "output", 600, 0, 500, 0
+            pin: 17, "MA13", "output", 600, 100, 500, 100
+            pin: 18, "DE", "output", 600, 900, 500, 900
+            pin: 19, "CURSOR", "output", 600, 1200, 500, 1200
+            pin: 20, "VCC", "power_input", 0, -1400, 0, -1300
+            pin: 21, "CLK", "input", -600, 300, -500, 300
+            pin: 22, "R/~{W}", "input", -600, -300, -500, -300
+            pin: 23, "E", "input", -600, 0, -500, 0
+            pin: 24, "RS", "input", -600, -100, -500, -100
+            pin: 25, "~{CS}", "input", -600, -200, -500, -200
+            pin: 26, "D7", "io", -600, -500, -500, -500
+            pin: 27, "D6", "io", -600, -600, -500, -600
+            pin: 28, "D5", "io", -600, -700, -500, -700
+            pin: 29, "D4", "io", -600, -800, -500, -800
+            pin: 30, "D3", "io", -600, -900, -500, -900
+            pin: 31, "D2", "io", -600, -1000, -500, -1000
+            pin: 32, "D1", "io", -600, -1100, -500, -1100
+            pin: 33, "D0", "io", -600, -1200, -500, -1200
+            pin: 34, "RA4", "output", 600, 700, 500, 700
+            pin: 35, "RA3", "output", 600, 600, 500, 600
+            pin: 36, "RA2", "output", 600, 500, 500, 500
+            pin: 37, "RA1", "output", 600, 400, 500, 400
+            pin: 38, "RA0", "output", 600, 300, 500, 300
+            pin: 39, "HS", "output", 600, 1000, 500, 1000
+            pin: 40, "VS", "output", 600, 1100, 500, 1100
+            label: params.refdes, -400, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "CRT Controller 1MHz, DIP-40"

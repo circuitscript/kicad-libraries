@@ -14,16 +14,16 @@ def PLT5_450B():
             line: -130, -80, -130, -40
             line: -120, -110, -140, -50
             line: -70, -80, -170, -80
-            lineWidth: 6
+            line_width: 6
             line: -60, -50, -60, 50
             path: "M", -10, -60, "L", -30, -100, "L", -18.571, -95.823, "L", -30, -100, "L", -33.406, -87.799
             path: "M", 21.425, -75.272, "L", 1.425, -115.272, "L", 12.854, -111.094, "L", 1.425, -115.272, "L", -1.98, -103.071
             line: 100, 0, -200, 0
             path: "M", 40, 50, "L", 40, -50, "L", -60, 0, "L", 40, 50
             path: "M", 42.449, -85.677, "L", -30, -50, "L", -30, -50
-            pin: 1, "A", 200, 0, 100, 0
-            pin: 3, "C", -300, 0, -200, 0
-            label: params.refdes, -50, -175, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", 200, 0, 100, 0, display_name=false
+            pin: 3, "C", "passive", -300, 0, -200, 0, display_name=false
+            label: params.refdes, -50, -175, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:LaserDiode_TO56-3"
             description: "100mW, Blue Laser Diode (450nm), TO-56"
@@ -36,7 +36,7 @@ def PLT5_488():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -90, -240, 260, 410
             line: -100, 0, -60, 0
             line: -60, -210, 0, -150
@@ -53,10 +53,10 @@ def PLT5_488():
             line: 0, 55, 0, 85
             line: 30, -180, -70, -180
             path: "M", 40, -160, "L", 100, -220, "L", 100, -200, "L", 100, -220, "L", 80, -220
-            lineWidth: 6
+            line_width: 6
             line: 40, -150, 40, -50
             line: 40, 30, 60, 30
-            lineWidth: 6
+            line_width: 6
             line: 40, 50, 40, 150
             path: "M", 90, -160, "L", 150, -220, "L", 150, -200
             path: "M", 100, -30, "L", 40, 30, "L", 40, 10
@@ -72,7 +72,7 @@ def PLT5_488():
             pin: 1, 300, -100, 200, -100
             pin: 2, -200, 0, -100, 0
             pin: 3, 300, 100, 200, 100
-            label: params.refdes, 0, -275, anchor="center", vanchor="center"
+            label: params.refdes, 0, -275, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:LaserDiode_TO56-3"
             description: "60mW, Cyan Laser Diode (488nm), TO-56"
@@ -94,16 +94,16 @@ def SPL_PL90():
             line: -130, -80, -130, -40
             line: -120, -110, -140, -50
             line: -70, -80, -170, -80
-            lineWidth: 6
+            line_width: 6
             line: -60, -50, -60, 50
             line: -40, -60, 30, -60
             path: "M", -20, -60, "L", -20, -110, "L", -10, -100, "L", -20, -110, "L", -30, -100
             path: "M", 10, -60, "L", 10, -110, "L", 20, -100, "L", 10, -110, "L", 0, -100
             line: 100, 0, -200, 0
             path: "M", 40, 50, "L", 40, -50, "L", -60, 0, "L", 40, 50
-            pin: 1, "C", -300, 0, -200, 0
-            pin: 2, "A", 200, 0, 100, 0
-            label: params.refdes, -50, -175, anchor="center", vanchor="center"
+            pin: 1, "C", "passive", -300, 0, -200, 0, display_name=false
+            pin: 2, "A", "passive", 200, 0, 100, 0, display_name=false
+            label: params.refdes, -50, -175, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_THT:LED_D5.0mm"
             description: "Pulsed Laser Diode in Plastic Package 25W Peak Power"

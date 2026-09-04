@@ -5,37 +5,37 @@ def AD390JD():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -1150, 1100, 2300
-            pin: 1, input, "D0", -700, -1000, -550, -1000
-            pin: 2, input, "D1", -700, -900, -550, -900
-            pin: 3, input, "D2", -700, -800, -550, -800
-            pin: 4, input, "D3", -700, -700, -550, -700
-            pin: 5, input, "D4", -700, -600, -550, -600
-            pin: 6, input, "D5", -700, -500, -550, -500
-            pin: 7, input, "D6", -700, -400, -550, -400
-            pin: 8, input, "D7", -700, -300, -550, -300
-            pin: 9, input, "D8", -700, -200, -550, -200
-            pin: 10, input, "D9", -700, -100, -550, -100
-            pin: 11, input, "D10", -700, 0, -550, 0
-            pin: 12, input, "D11", -700, 100, -550, 100
-            pin: 13, power, "GND", 0, 1300, 0, 1150
-            pin: 14, power, "-VS", 200, -1300, 200, -1150
-            pin: 15, "AGND", 700, 1000, 550, 1000
-            pin: 16, "REFOUT", 700, 700, 550, 700
-            pin: 17, "REFIN", 700, 500, 550, 500
-            pin: 18, "VOUT1", 700, -800, 550, -800
-            pin: 19, "VOUT2", 700, -600, 550, -600
-            pin: 20, "VOUT3", 700, -400, 550, -400
-            pin: 21, "VOUT4", 700, -200, 550, -200
-            pin: 22, power, "+VS", -200, -1300, -200, -1150
-            pin: 23, input, "~{A1}", -700, 500, -550, 500
-            pin: 24, input, "~{A0}", -700, 400, -550, 400
-            pin: 25, input, "~{CS1}", -700, 700, -550, 700
-            pin: 26, input, "~{CS2}", -700, 800, -550, 800
-            pin: 27, input, "~{CS3}", -700, 900, -550, 900
-            pin: 28, input, "~{CS4}", -700, 1000, -550, 1000
-            label: params.refdes, -550, -1200, anchor="center", vanchor="center"
+            pin: 1, "D0", "input", -700, -1000, -550, -1000
+            pin: 2, "D1", "input", -700, -900, -550, -900
+            pin: 3, "D2", "input", -700, -800, -550, -800
+            pin: 4, "D3", "input", -700, -700, -550, -700
+            pin: 5, "D4", "input", -700, -600, -550, -600
+            pin: 6, "D5", "input", -700, -500, -550, -500
+            pin: 7, "D6", "input", -700, -400, -550, -400
+            pin: 8, "D7", "input", -700, -300, -550, -300
+            pin: 9, "D8", "input", -700, -200, -550, -200
+            pin: 10, "D9", "input", -700, -100, -550, -100
+            pin: 11, "D10", "input", -700, 0, -550, 0
+            pin: 12, "D11", "input", -700, 100, -550, 100
+            pin: 13, "GND", "power_reference", 0, 1300, 0, 1150
+            pin: 14, "-VS", "power_input", 200, -1300, 200, -1150
+            pin: 15, "AGND", "passive", 700, 1000, 550, 1000
+            pin: 16, "REFOUT", "passive", 700, 700, 550, 700
+            pin: 17, "REFIN", "passive", 700, 500, 550, 500
+            pin: 18, "VOUT1", "passive", 700, -800, 550, -800
+            pin: 19, "VOUT2", "passive", 700, -600, 550, -600
+            pin: 20, "VOUT3", "passive", 700, -400, 550, -400
+            pin: 21, "VOUT4", "passive", 700, -200, 550, -200
+            pin: 22, "+VS", "power_input", -200, -1300, -200, -1150
+            pin: 23, "~{A1}", "input", -700, 500, -550, 500
+            pin: 24, "~{A0}", "input", -700, 400, -550, 400
+            pin: 25, "~{CS1}", "input", -700, 700, -550, 700
+            pin: 26, "~{CS2}", "input", -700, 800, -550, 800
+            pin: 27, "~{CS3}", "input", -700, 900, -550, 900
+            pin: 28, "~{CS4}", "input", -700, 1000, -550, 1000
+            label: params.refdes, -550, -1200, anchor="middle", vanchor="middle"
         params:
             description: "Quad 12bit DAC, 4LSB Gain Error, DH-28"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD390MIL.pdf"
@@ -47,25 +47,25 @@ def AD558JN():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -350, -650, 700, 1300
-            pin: 1, input, "DB0", -500, -500, -350, -500
-            pin: 2, input, "DB1", -500, -400, -350, -400
-            pin: 3, input, "DB2", -500, -300, -350, -300
-            pin: 4, input, "DB3", -500, -200, -350, -200
-            pin: 5, input, "DB4", -500, -100, -350, -100
-            pin: 6, input, "DB5", -500, 0, -350, 0
-            pin: 7, input, "DB6", -500, 100, -350, 100
-            pin: 8, input, "DB7", -500, 200, -350, 200
-            pin: 9, input, "~{CE}", -500, 400, -350, 400
-            pin: 10, input, "~{CS}", -500, 500, -350, 500
-            pin: 11, power, "V+", 0, -800, 0, -650
-            pin: 12, power, "DGND", 0, 800, 0, 650
-            pin: 13, power, "AGND", 500, 500, 350, 500
-            pin: 14, input, "VSEL", 500, 200, 350, 200
-            pin: 15, input, "VSEN", 500, 0, 350, 0
-            pin: 16, output, "VOUT", 500, -300, 350, -300
-            label: params.refdes, -350, -700, anchor="center", vanchor="center"
+            pin: 1, "DB0", "input", -500, -500, -350, -500
+            pin: 2, "DB1", "input", -500, -400, -350, -400
+            pin: 3, "DB2", "input", -500, -300, -350, -300
+            pin: 4, "DB3", "input", -500, -200, -350, -200
+            pin: 5, "DB4", "input", -500, -100, -350, -100
+            pin: 6, "DB5", "input", -500, 0, -350, 0
+            pin: 7, "DB6", "input", -500, 100, -350, 100
+            pin: 8, "DB7", "input", -500, 200, -350, 200
+            pin: 9, "~{CE}", "input", -500, 400, -350, 400
+            pin: 10, "~{CS}", "input", -500, 500, -350, 500
+            pin: 11, "V+", "power_input", 0, -800, 0, -650
+            pin: 12, "DGND", "power_reference", 0, 800, 0, 650
+            pin: 13, "AGND", "power_reference", 500, 500, 350, 500
+            pin: 14, "VSEL", "input", 500, 200, 350, 200
+            pin: 15, "VSEN", "input", 500, 0, 350, 0
+            pin: 16, "VOUT", "output", 500, -300, 350, -300
+            label: params.refdes, -350, -700, anchor="middle", vanchor="middle"
         params:
             description: "Single 8-bit DAC, Internal Reference, Output Amp, Single Supply, DIP-16"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD558.pdf"
@@ -77,25 +77,25 @@ def AD558JP():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -350, -650, 700, 1300
-            pin: 2, input, "DB0", -500, -500, -350, -500
-            pin: 3, input, "DB1", -500, -400, -350, -400
-            pin: 4, input, "DB2", -500, -300, -350, -300
-            pin: 5, input, "DB3", -500, -200, -350, -200
-            pin: 7, input, "DB4", -500, -100, -350, -100
-            pin: 8, input, "DB5", -500, 0, -350, 0
-            pin: 9, input, "DB6", -500, 100, -350, 100
-            pin: 10, input, "DB7", -500, 200, -350, 200
-            pin: 12, input, "~{CE}", -500, 400, -350, 400
-            pin: 13, input, "~{CS}", -500, 500, -350, 500
-            pin: 14, power, "V+", 0, -800, 0, -650
-            pin: 15, power, "DGND", 0, 800, 0, 650
-            pin: 17, power, "AGND", 500, 500, 350, 500
-            pin: 18, input, "VSEL", 500, 200, 350, 200
-            pin: 19, input, "VSEN", 500, 0, 350, 0
-            pin: 20, output, "VOUT", 500, -300, 350, -300
-            label: params.refdes, -350, -700, anchor="center", vanchor="center"
+            pin: 2, "DB0", "input", -500, -500, -350, -500
+            pin: 3, "DB1", "input", -500, -400, -350, -400
+            pin: 4, "DB2", "input", -500, -300, -350, -300
+            pin: 5, "DB3", "input", -500, -200, -350, -200
+            pin: 7, "DB4", "input", -500, -100, -350, -100
+            pin: 8, "DB5", "input", -500, 0, -350, 0
+            pin: 9, "DB6", "input", -500, 100, -350, 100
+            pin: 10, "DB7", "input", -500, 200, -350, 200
+            pin: 12, "~{CE}", "input", -500, 400, -350, 400
+            pin: 13, "~{CS}", "input", -500, 500, -350, 500
+            pin: 14, "V+", "power_input", 0, -800, 0, -650
+            pin: 15, "DGND", "power_reference", 0, 800, 0, 650
+            pin: 17, "AGND", "power_reference", 500, 500, 350, 500
+            pin: 18, "VSEL", "input", 500, 200, 350, 200
+            pin: 19, "VSEN", "input", 500, 0, 350, 0
+            pin: 20, "VOUT", "output", 500, -300, 350, -300
+            label: params.refdes, -350, -700, anchor="middle", vanchor="middle"
         params:
             description: "Single 8-bit DAC, Internal Reference, Output Amp, Single Supply, PLCC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD558.pdf"
@@ -107,23 +107,23 @@ def AD5687BCPZ():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, output, "VOUTA", 400, -200, 300, -200
-            pin: 2, power, "GND", 100, 600, 100, 500
-            pin: 3, power, "VDD", 100, -600, 100, -500
-            pin: 5, output, "VOUTB", 400, -100, 300, -100
-            pin: 6, output, "SDO", 400, 100, 300, 100
-            pin: 7, input, "~{LDAC}", -400, 0, -300, 0
-            pin: 8, input, "GAIN", -400, 300, -300, 300
-            pin: 9, power, "VLOGIC", 0, -600, 0, -500
-            pin: 10, input, "SCLK", -400, -400, -300, -400
-            pin: 11, input, "~{SYNC}", -400, -200, -300, -200
-            pin: 12, input, "SDIN", -400, -300, -300, -300
-            pin: 13, input, "~{RESET}", -400, 100, -300, 100
-            pin: 14, input, "RSTSEL", -400, 400, -300, 400
-            pin: 15, power, "VREF", 200, -600, 200, -500
-            label: params.refdes, 350, -450, anchor="center", vanchor="center"
+            pin: 1, "VOUTA", "output", 400, -200, 300, -200
+            pin: 2, "GND", "power_reference", 100, 600, 100, 500
+            pin: 3, "VDD", "power_input", 100, -600, 100, -500
+            pin: 5, "VOUTB", "output", 400, -100, 300, -100
+            pin: 6, "SDO", "output", 400, 100, 300, 100
+            pin: 7, "~{LDAC}", "input", -400, 0, -300, 0
+            pin: 8, "GAIN", "input", -400, 300, -300, 300
+            pin: 9, "VLOGIC", "power_input", 0, -600, 0, -500
+            pin: 10, "SCLK", "input", -400, -400, -300, -400
+            pin: 11, "~{SYNC}", "input", -400, -200, -300, -200
+            pin: 12, "SDIN", "input", -400, -300, -300, -300
+            pin: 13, "~{RESET}", "input", -400, 100, -300, 100
+            pin: 14, "RSTSEL", "input", -400, 400, -300, 400
+            pin: 15, "VREF", "power_input", 200, -600, 200, -500
+            label: params.refdes, 350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.854x1.854mm"
             description: "Dual, 12-Bit nanoDAC+ with SPI Interface, LFCSP-16"
@@ -136,23 +136,23 @@ def AD5687BRUZ():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, power, "VREF", 200, -600, 200, -500
-            pin: 3, output, "VOUTA", 400, -200, 300, -200
-            pin: 4, power, "GND", 100, 600, 100, 500
-            pin: 5, power, "VDD", 100, -600, 100, -500
-            pin: 7, output, "VOUTB", 400, -100, 300, -100
-            pin: 8, output, "SDO", 400, 100, 300, 100
-            pin: 9, input, "~{LDAC}", -400, 0, -300, 0
-            pin: 10, input, "GAIN", -400, 300, -300, 300
-            pin: 11, power, "VLOGIC", 0, -600, 0, -500
-            pin: 12, input, "SCLK", -400, -400, -300, -400
-            pin: 13, input, "~{SYNC}", -400, -200, -300, -200
-            pin: 14, input, "SDIN", -400, -300, -300, -300
-            pin: 15, input, "~{RESET}", -400, 100, -300, 100
-            pin: 16, input, "RSTSEL", -400, 400, -300, 400
-            label: params.refdes, 350, -450, anchor="center", vanchor="center"
+            pin: 1, "VREF", "power_input", 200, -600, 200, -500
+            pin: 3, "VOUTA", "output", 400, -200, 300, -200
+            pin: 4, "GND", "power_reference", 100, 600, 100, 500
+            pin: 5, "VDD", "power_input", 100, -600, 100, -500
+            pin: 7, "VOUTB", "output", 400, -100, 300, -100
+            pin: 8, "SDO", "output", 400, 100, 300, 100
+            pin: 9, "~{LDAC}", "input", -400, 0, -300, 0
+            pin: 10, "GAIN", "input", -400, 300, -300, 300
+            pin: 11, "VLOGIC", "power_input", 0, -600, 0, -500
+            pin: 12, "SCLK", "input", -400, -400, -300, -400
+            pin: 13, "~{SYNC}", "input", -400, -200, -300, -200
+            pin: 14, "SDIN", "input", -400, -300, -300, -300
+            pin: 15, "~{RESET}", "input", -400, 100, -300, 100
+            pin: 16, "RSTSEL", "input", -400, 400, -300, 400
+            label: params.refdes, 350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Dual, 12-Bit nanoDAC+ with SPI Interface, TSSOP-16"
@@ -165,19 +165,19 @@ def AD5691RxRM():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "VDD", 100, -400, 100, -300
-            pin: 2, power, "VLOGIC", 0, -400, 0, -300
-            pin: 3, input, "~{RESET}", -400, 0, -300, 0
-            pin: 4, input, "~{LDAC}", -400, 100, -300, 100
-            pin: 5, power, "GND", 0, 400, 0, 300
-            pin: 6, input, "A0", -400, 200, -300, 200
-            pin: 7, input, "SCL", -400, -200, -300, -200
-            pin: 8, io, "SDA", -400, -100, -300, -100
-            pin: 9, "VREF", 400, 100, 300, 100
-            pin: 10, output, "VOUT", 400, 0, 300, 0
-            label: params.refdes, 350, -250, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 100, -400, 100, -300
+            pin: 2, "VLOGIC", "power_input", 0, -400, 0, -300
+            pin: 3, "~{RESET}", "input", -400, 0, -300, 0
+            pin: 4, "~{LDAC}", "input", -400, 100, -300, 100
+            pin: 5, "GND", "power_reference", 0, 400, 0, 300
+            pin: 6, "A0", "input", -400, 200, -300, 200
+            pin: 7, "SCL", "input", -400, -200, -300, -200
+            pin: 8, "SDA", "io", -400, -100, -300, -100
+            pin: 9, "VREF", "passive", 400, 100, 300, 100
+            pin: 10, "VOUT", "output", 400, 0, 300, 0
+            label: params.refdes, 350, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "Tiny, 12-Bit, I2C, nanoDAC+, 2 ppm/°C Reference, MSOP-10"
@@ -190,23 +190,23 @@ def AD5697RBCPZ():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, output, "VOUTA", 400, -200, 300, -200
-            pin: 2, power, "GND", 100, 600, 100, 500
-            pin: 3, power, "VDD", 100, -600, 100, -500
-            pin: 5, output, "VOUTB", 400, -100, 300, -100
-            pin: 6, io, "SDA", -400, -300, -300, -300
-            pin: 7, input, "~{LDAC}", -400, -200, -300, -200
-            pin: 8, input, "GAIN", -400, 300, -300, 300
-            pin: 9, power, "VLOGIC", 0, -600, 0, -500
-            pin: 10, input, "A0", -400, 200, -300, 200
-            pin: 11, input, "SCL", -400, -400, -300, -400
-            pin: 12, input, "A1", -400, 100, -300, 100
-            pin: 13, input, "~{RESET}", -400, -100, -300, -100
-            pin: 14, input, "RSTSEL", -400, 400, -300, 400
-            pin: 15, power, "VREF", 200, -600, 200, -500
-            label: params.refdes, 350, -450, anchor="center", vanchor="center"
+            pin: 1, "VOUTA", "output", 400, -200, 300, -200
+            pin: 2, "GND", "power_reference", 100, 600, 100, 500
+            pin: 3, "VDD", "power_input", 100, -600, 100, -500
+            pin: 5, "VOUTB", "output", 400, -100, 300, -100
+            pin: 6, "SDA", "io", -400, -300, -300, -300
+            pin: 7, "~{LDAC}", "input", -400, -200, -300, -200
+            pin: 8, "GAIN", "input", -400, 300, -300, 300
+            pin: 9, "VLOGIC", "power_input", 0, -600, 0, -500
+            pin: 10, "A0", "input", -400, 200, -300, 200
+            pin: 11, "SCL", "input", -400, -400, -300, -400
+            pin: 12, "A1", "input", -400, 100, -300, 100
+            pin: 13, "~{RESET}", "input", -400, -100, -300, -100
+            pin: 14, "RSTSEL", "input", -400, 400, -300, 400
+            pin: 15, "VREF", "power_input", 200, -600, 200, -500
+            label: params.refdes, 350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.854x1.854mm"
             description: "Dual, 12-Bit nanoDAC+ with 2 ppm/°C Reference, I2C Interface, LFCSP-16"
@@ -219,23 +219,23 @@ def AD5697RBRUZ():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, power, "VREF", 200, -600, 200, -500
-            pin: 3, output, "VOUTA", 400, -200, 300, -200
-            pin: 4, power, "GND", 100, 600, 100, 500
-            pin: 5, power, "VDD", 100, -600, 100, -500
-            pin: 7, output, "VOUTB", 400, -100, 300, -100
-            pin: 8, io, "SDA", -400, -300, -300, -300
-            pin: 9, input, "~{LDAC}", -400, -200, -300, -200
-            pin: 10, input, "GAIN", -400, 300, -300, 300
-            pin: 11, power, "VLOGIC", 0, -600, 0, -500
-            pin: 12, input, "A0", -400, 200, -300, 200
-            pin: 13, input, "SCL", -400, -400, -300, -400
-            pin: 14, input, "A1", -400, 100, -300, 100
-            pin: 15, input, "~{RESET}", -400, -100, -300, -100
-            pin: 16, input, "RSTSEL", -400, 400, -300, 400
-            label: params.refdes, 350, -450, anchor="center", vanchor="center"
+            pin: 1, "VREF", "power_input", 200, -600, 200, -500
+            pin: 3, "VOUTA", "output", 400, -200, 300, -200
+            pin: 4, "GND", "power_reference", 100, 600, 100, 500
+            pin: 5, "VDD", "power_input", 100, -600, 100, -500
+            pin: 7, "VOUTB", "output", 400, -100, 300, -100
+            pin: 8, "SDA", "io", -400, -300, -300, -300
+            pin: 9, "~{LDAC}", "input", -400, -200, -300, -200
+            pin: 10, "GAIN", "input", -400, 300, -300, 300
+            pin: 11, "VLOGIC", "power_input", 0, -600, 0, -500
+            pin: 12, "A0", "input", -400, 200, -300, 200
+            pin: 13, "SCL", "input", -400, -400, -300, -400
+            pin: 14, "A1", "input", -400, 100, -300, 100
+            pin: 15, "~{RESET}", "input", -400, -100, -300, -100
+            pin: 16, "RSTSEL", "input", -400, 400, -300, 400
+            label: params.refdes, 350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Dual, 12-Bit nanoDAC+ with 2 ppm/°C Reference, I2C Interface, TSSOP-16"
@@ -248,29 +248,29 @@ def AD5781xRUZ():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1300
-            pin: 1, output, "INV", 500, 0, 400, 0
-            pin: 2, output, "V_{OUT}", 500, 300, 400, 300
-            pin: 3, output, "V_{REFPS}", 100, -700, 100, -600
-            pin: 4, input, "V_{REFPF}", 0, -700, 0, -600
-            pin: 5, power, "V_{DD}", 300, -700, 300, -600
-            pin: 6, input, "~{RESET}", -500, 400, -400, 400
-            pin: 7, input, "~{CLR}", -500, 300, -400, 300
-            pin: 8, input, "~{LDAC}", -500, 200, -400, 200
-            pin: 9, power, "V_{CC}", -300, -700, -300, -600
-            pin: 10, power, "IOV_{CC}", -200, -700, -200, -600
-            pin: 11, output, "SDO", -500, 0, -400, 0
-            pin: 12, input, "SDIN", -500, -100, -400, -100
-            pin: 13, input, "SCLK", -500, -200, -400, -200
-            pin: 14, input, "~{SYNC}", -500, -300, -400, -300
-            pin: 15, power, "DGND", -300, 800, -300, 700
-            pin: 16, input, "V_{REFNF}", 0, 800, 0, 700
-            pin: 17, output, "V_{REFNS}", 100, 800, 100, 700
-            pin: 18, power, "V_{SS}", 300, 800, 300, 700
-            pin: 19, power, "AGND", -200, 800, -200, 700
-            pin: 20, "R_{FB}", 500, -300, 400, -300
-            label: params.refdes, -400, -700, anchor="center", vanchor="center"
+            pin: 1, "INV", "output", 500, 0, 400, 0
+            pin: 2, "V_{OUT}", "output", 500, 300, 400, 300
+            pin: 3, "V_{REFPS}", "output", 100, -700, 100, -600
+            pin: 4, "V_{REFPF}", "input", 0, -700, 0, -600
+            pin: 5, "V_{DD}", "power_input", 300, -700, 300, -600
+            pin: 6, "~{RESET}", "input", -500, 400, -400, 400
+            pin: 7, "~{CLR}", "input", -500, 300, -400, 300
+            pin: 8, "~{LDAC}", "input", -500, 200, -400, 200
+            pin: 9, "V_{CC}", "power_input", -300, -700, -300, -600
+            pin: 10, "IOV_{CC}", "power_input", -200, -700, -200, -600
+            pin: 11, "SDO", "output", -500, 0, -400, 0
+            pin: 12, "SDIN", "input", -500, -100, -400, -100
+            pin: 13, "SCLK", "input", -500, -200, -400, -200
+            pin: 14, "~{SYNC}", "input", -500, -300, -400, -300
+            pin: 15, "DGND", "power_reference", -300, 800, -300, 700
+            pin: 16, "V_{REFNF}", "input", 0, 800, 0, 700
+            pin: 17, "V_{REFNS}", "output", 100, 800, 100, 700
+            pin: 18, "V_{SS}", "power_input", 300, 800, 300, 700
+            pin: 19, "AGND", "power_reference", -200, 800, -200, 700
+            pin: 20, "R_{FB}", "passive", 500, -300, 400, -300
+            label: params.refdes, -400, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "18Bit, ±0,5 LSB INL, Voltage Output DAC, TSSOP-20"
@@ -283,27 +283,27 @@ def AD7224KN():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, power, "VSS", 100, -1000, 100, -850
-            pin: 2, output, "VOUT", 700, -400, 550, -400
-            pin: 3, "VREF", 700, 400, 550, 400
-            pin: 4, "AGND", 700, 700, 550, 700
-            pin: 5, power, "DGND", 0, 1000, 0, 850
-            pin: 6, input, "DB7(MSB)", -700, 0, -550, 0
-            pin: 7, input, "DB6", -700, -100, -550, -100
-            pin: 8, input, "DB5", -700, -200, -550, -200
-            pin: 9, input, "DB4", -700, -300, -550, -300
-            pin: 10, input, "DB3", -700, -400, -550, -400
-            pin: 11, input, "DB2", -700, -500, -550, -500
-            pin: 12, input, "DB1", -700, -600, -550, -600
-            pin: 13, input, "DB0(LSB)", -700, -700, -550, -700
-            pin: 14, input, "~{CS}", -700, 200, -550, 200
-            pin: 15, input, "~{WR}", -700, 300, -550, 300
-            pin: 16, input, "~{LDAC}", -700, 400, -550, 400
-            pin: 17, input, "~{RST}", -700, 700, -550, 700
-            pin: 18, power, "VDD", -100, -1000, -100, -850
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 100, -1000, 100, -850
+            pin: 2, "VOUT", "output", 700, -400, 550, -400
+            pin: 3, "VREF", "passive", 700, 400, 550, 400
+            pin: 4, "AGND", "passive", 700, 700, 550, 700
+            pin: 5, "DGND", "power_reference", 0, 1000, 0, 850
+            pin: 6, "DB7(MSB)", "input", -700, 0, -550, 0
+            pin: 7, "DB6", "input", -700, -100, -550, -100
+            pin: 8, "DB5", "input", -700, -200, -550, -200
+            pin: 9, "DB4", "input", -700, -300, -550, -300
+            pin: 10, "DB3", "input", -700, -400, -550, -400
+            pin: 11, "DB2", "input", -700, -500, -550, -500
+            pin: 12, "DB1", "input", -700, -600, -550, -600
+            pin: 13, "DB0(LSB)", "input", -700, -700, -550, -700
+            pin: 14, "~{CS}", "input", -700, 200, -550, 200
+            pin: 15, "~{WR}", "input", -700, 300, -550, 300
+            pin: 16, "~{LDAC}", "input", -700, 400, -550, 400
+            pin: 17, "~{RST}", "input", -700, 700, -550, 700
+            pin: 18, "VDD", "power_input", -100, -1000, -100, -850
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "8bit DAC, Dual or Single Supply, DIP-18"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7224.pdf"
@@ -315,27 +315,27 @@ def AD7224KP():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 2, power, "VSS", 100, -1000, 100, -850
-            pin: 3, output, "VOUT", 700, -400, 550, -400
-            pin: 4, "VREF", 700, 400, 550, 400
-            pin: 5, "AGND", 700, 700, 550, 700
-            pin: 6, power, "DGND", 0, 1000, 0, 850
-            pin: 7, input, "DB7(MSB)", -700, 0, -550, 0
-            pin: 8, input, "DB6", -700, -100, -550, -100
-            pin: 9, input, "DB5", -700, -200, -550, -200
-            pin: 10, input, "DB4", -700, -300, -550, -300
-            pin: 12, input, "DB3", -700, -400, -550, -400
-            pin: 13, input, "DB2", -700, -500, -550, -500
-            pin: 14, input, "DB1", -700, -600, -550, -600
-            pin: 15, input, "DB0(LSB)", -700, -700, -550, -700
-            pin: 16, input, "~{CS}", -700, 200, -550, 200
-            pin: 17, input, "~{WR}", -700, 300, -550, 300
-            pin: 18, input, "~{LDAC}", -700, 400, -550, 400
-            pin: 19, input, "~{RST}", -700, 700, -550, 700
-            pin: 20, power, "VDD", -100, -1000, -100, -850
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 2, "VSS", "power_reference", 100, -1000, 100, -850
+            pin: 3, "VOUT", "output", 700, -400, 550, -400
+            pin: 4, "VREF", "passive", 700, 400, 550, 400
+            pin: 5, "AGND", "passive", 700, 700, 550, 700
+            pin: 6, "DGND", "power_reference", 0, 1000, 0, 850
+            pin: 7, "DB7(MSB)", "input", -700, 0, -550, 0
+            pin: 8, "DB6", "input", -700, -100, -550, -100
+            pin: 9, "DB5", "input", -700, -200, -550, -200
+            pin: 10, "DB4", "input", -700, -300, -550, -300
+            pin: 12, "DB3", "input", -700, -400, -550, -400
+            pin: 13, "DB2", "input", -700, -500, -550, -500
+            pin: 14, "DB1", "input", -700, -600, -550, -600
+            pin: 15, "DB0(LSB)", "input", -700, -700, -550, -700
+            pin: 16, "~{CS}", "input", -700, 200, -550, 200
+            pin: 17, "~{WR}", "input", -700, 300, -550, 300
+            pin: 18, "~{LDAC}", "input", -700, 400, -550, 400
+            pin: 19, "~{RST}", "input", -700, 700, -550, 700
+            pin: 20, "VDD", "power_input", -100, -1000, -100, -850
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "8bit DAC, Dual or Single Supply, PLCC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7224.pdf"
@@ -347,27 +347,27 @@ def AD7224KRNegative1():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, power, "VSS", 100, -1000, 100, -850
-            pin: 2, output, "VOUT", 700, -400, 550, -400
-            pin: 3, "VREF", 700, 400, 550, 400
-            pin: 4, "AGND", 700, 700, 550, 700
-            pin: 5, power, "DGND", 0, 1000, 0, 850
-            pin: 6, input, "DB7(MSB)", -700, 0, -550, 0
-            pin: 7, input, "DB6", -700, -100, -550, -100
-            pin: 8, input, "DB5", -700, -200, -550, -200
-            pin: 9, input, "DB4", -700, -300, -550, -300
-            pin: 12, input, "DB3", -700, -400, -550, -400
-            pin: 13, input, "DB2", -700, -500, -550, -500
-            pin: 14, input, "DB1", -700, -600, -550, -600
-            pin: 15, input, "DB0(LSB)", -700, -700, -550, -700
-            pin: 16, input, "~{CS}", -700, 200, -550, 200
-            pin: 17, input, "~{WR}", -700, 300, -550, 300
-            pin: 18, input, "~{LDAC}", -700, 400, -550, 400
-            pin: 19, input, "~{RST}", -700, 700, -550, 700
-            pin: 20, power, "VDD", -100, -1000, -100, -850
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 100, -1000, 100, -850
+            pin: 2, "VOUT", "output", 700, -400, 550, -400
+            pin: 3, "VREF", "passive", 700, 400, 550, 400
+            pin: 4, "AGND", "passive", 700, 700, 550, 700
+            pin: 5, "DGND", "power_reference", 0, 1000, 0, 850
+            pin: 6, "DB7(MSB)", "input", -700, 0, -550, 0
+            pin: 7, "DB6", "input", -700, -100, -550, -100
+            pin: 8, "DB5", "input", -700, -200, -550, -200
+            pin: 9, "DB4", "input", -700, -300, -550, -300
+            pin: 12, "DB3", "input", -700, -400, -550, -400
+            pin: 13, "DB2", "input", -700, -500, -550, -500
+            pin: 14, "DB1", "input", -700, -600, -550, -600
+            pin: 15, "DB0(LSB)", "input", -700, -700, -550, -700
+            pin: 16, "~{CS}", "input", -700, 200, -550, 200
+            pin: 17, "~{WR}", "input", -700, 300, -550, 300
+            pin: 18, "~{LDAC}", "input", -700, 400, -550, 400
+            pin: 19, "~{RST}", "input", -700, 700, -550, 700
+            pin: 20, "VDD", "power_input", -100, -1000, -100, -850
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "8bit DAC, Dual or Single Supply, SOIC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7224.pdf"
@@ -379,27 +379,27 @@ def AD7224KRNegative18():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, power, "VSS", 100, -1000, 100, -850
-            pin: 2, output, "VOUT", 700, -400, 550, -400
-            pin: 3, "VREF", 700, 400, 550, 400
-            pin: 4, "AGND", 700, 700, 550, 700
-            pin: 5, power, "DGND", 0, 1000, 0, 850
-            pin: 6, input, "DB7(MSB)", -700, 0, -550, 0
-            pin: 7, input, "DB6", -700, -100, -550, -100
-            pin: 8, input, "DB5", -700, -200, -550, -200
-            pin: 9, input, "DB4", -700, -300, -550, -300
-            pin: 10, input, "DB3", -700, -400, -550, -400
-            pin: 11, input, "DB2", -700, -500, -550, -500
-            pin: 12, input, "DB1", -700, -600, -550, -600
-            pin: 13, input, "DB0(LSB)", -700, -700, -550, -700
-            pin: 14, input, "~{CS}", -700, 200, -550, 200
-            pin: 15, input, "~{WR}", -700, 300, -550, 300
-            pin: 16, input, "~{LDAC}", -700, 400, -550, 400
-            pin: 17, input, "~{RST}", -700, 700, -550, 700
-            pin: 18, power, "VDD", -100, -1000, -100, -850
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 100, -1000, 100, -850
+            pin: 2, "VOUT", "output", 700, -400, 550, -400
+            pin: 3, "VREF", "passive", 700, 400, 550, 400
+            pin: 4, "AGND", "passive", 700, 700, 550, 700
+            pin: 5, "DGND", "power_reference", 0, 1000, 0, 850
+            pin: 6, "DB7(MSB)", "input", -700, 0, -550, 0
+            pin: 7, "DB6", "input", -700, -100, -550, -100
+            pin: 8, "DB5", "input", -700, -200, -550, -200
+            pin: 9, "DB4", "input", -700, -300, -550, -300
+            pin: 10, "DB3", "input", -700, -400, -550, -400
+            pin: 11, "DB2", "input", -700, -500, -550, -500
+            pin: 12, "DB1", "input", -700, -600, -550, -600
+            pin: 13, "DB0(LSB)", "input", -700, -700, -550, -700
+            pin: 14, "~{CS}", "input", -700, 200, -550, 200
+            pin: 15, "~{WR}", "input", -700, 300, -550, 300
+            pin: 16, "~{LDAC}", "input", -700, 400, -550, 400
+            pin: 17, "~{RST}", "input", -700, 700, -550, 700
+            pin: 18, "VDD", "power_input", -100, -1000, -100, -850
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "8bit DAC, Dual or Single Supply, SOIC-18"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7224.pdf"
@@ -411,33 +411,33 @@ def AD7225BRS():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, output, "VOUTB", 700, -500, 550, -500
-            pin: 2, output, "VOUTA", 700, -600, 550, -600
-            pin: 3, power, "VSS", 200, -1000, 200, -850
-            pin: 4, input, "VREFB", 700, 100, 550, 100
-            pin: 5, input, "VREFA", 700, 0, 550, 0
-            pin: 6, input, "AGND", 700, 700, 550, 700
-            pin: 7, power, "GND", 0, 1000, 0, 850
-            pin: 8, input, "~{LDAC}", -700, 300, -550, 300
-            pin: 9, input, "DB7", -700, 0, -550, 0
-            pin: 10, input, "DB6", -700, -100, -550, -100
-            pin: 11, input, "DB5", -700, -200, -550, -200
-            pin: 12, input, "DB4", -700, -300, -550, -300
-            pin: 13, input, "DB3", -700, -400, -550, -400
-            pin: 14, input, "DB2", -700, -500, -550, -500
-            pin: 15, input, "DB1", -700, -600, -550, -600
-            pin: 16, input, "DB0", -700, -700, -550, -700
-            pin: 17, input, "~{WR}", -700, 200, -550, 200
-            pin: 18, input, "A1", -700, 700, -550, 700
-            pin: 19, input, "A0", -700, 600, -550, 600
-            pin: 20, input, "VREFD", 700, 300, 550, 300
-            pin: 21, input, "VREFC", 700, 200, 550, 200
-            pin: 22, power, "VDD", -200, -1000, -200, -850
-            pin: 23, output, "VOUTD", 700, -300, 550, -300
-            pin: 24, output, "VOUTC", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VOUTB", "output", 700, -500, 550, -500
+            pin: 2, "VOUTA", "output", 700, -600, 550, -600
+            pin: 3, "VSS", "power_reference", 200, -1000, 200, -850
+            pin: 4, "VREFB", "input", 700, 100, 550, 100
+            pin: 5, "VREFA", "input", 700, 0, 550, 0
+            pin: 6, "AGND", "input", 700, 700, 550, 700
+            pin: 7, "GND", "power_reference", 0, 1000, 0, 850
+            pin: 8, "~{LDAC}", "input", -700, 300, -550, 300
+            pin: 9, "DB7", "input", -700, 0, -550, 0
+            pin: 10, "DB6", "input", -700, -100, -550, -100
+            pin: 11, "DB5", "input", -700, -200, -550, -200
+            pin: 12, "DB4", "input", -700, -300, -550, -300
+            pin: 13, "DB3", "input", -700, -400, -550, -400
+            pin: 14, "DB2", "input", -700, -500, -550, -500
+            pin: 15, "DB1", "input", -700, -600, -550, -600
+            pin: 16, "DB0", "input", -700, -700, -550, -700
+            pin: 17, "~{WR}", "input", -700, 200, -550, 200
+            pin: 18, "A1", "input", -700, 700, -550, 700
+            pin: 19, "A0", "input", -700, 600, -550, 600
+            pin: 20, "VREFD", "input", 700, 300, 550, 300
+            pin: 21, "VREFC", "input", 700, 200, 550, 200
+            pin: 22, "VDD", "power_input", -200, -1000, -200, -850
+            pin: 23, "VOUTD", "output", 700, -300, 550, -300
+            pin: 24, "VOUTC", "output", 700, -400, 550, -400
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "Quad 8bit DAC, Separate Reference Voltage, SSOP-24"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7225.pdf"
@@ -449,33 +449,33 @@ def AD7225KN():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, output, "VOUTB", 700, -500, 550, -500
-            pin: 2, output, "VOUTA", 700, -600, 550, -600
-            pin: 3, power, "VSS", 200, -1000, 200, -850
-            pin: 4, input, "VREFB", 700, 100, 550, 100
-            pin: 5, input, "VREFA", 700, 0, 550, 0
-            pin: 6, input, "AGND", 700, 700, 550, 700
-            pin: 7, power, "GND", 0, 1000, 0, 850
-            pin: 8, input, "~{LDAC}", -700, 300, -550, 300
-            pin: 9, input, "DB7", -700, 0, -550, 0
-            pin: 10, input, "DB6", -700, -100, -550, -100
-            pin: 11, input, "DB5", -700, -200, -550, -200
-            pin: 12, input, "DB4", -700, -300, -550, -300
-            pin: 13, input, "DB3", -700, -400, -550, -400
-            pin: 14, input, "DB2", -700, -500, -550, -500
-            pin: 15, input, "DB1", -700, -600, -550, -600
-            pin: 16, input, "DB0", -700, -700, -550, -700
-            pin: 17, input, "~{WR}", -700, 200, -550, 200
-            pin: 18, input, "A1", -700, 700, -550, 700
-            pin: 19, input, "A0", -700, 600, -550, 600
-            pin: 20, input, "VREFD", 700, 300, 550, 300
-            pin: 21, input, "VREFC", 700, 200, 550, 200
-            pin: 22, power, "VDD", -200, -1000, -200, -850
-            pin: 23, output, "VOUTD", 700, -300, 550, -300
-            pin: 24, output, "VOUTC", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VOUTB", "output", 700, -500, 550, -500
+            pin: 2, "VOUTA", "output", 700, -600, 550, -600
+            pin: 3, "VSS", "power_reference", 200, -1000, 200, -850
+            pin: 4, "VREFB", "input", 700, 100, 550, 100
+            pin: 5, "VREFA", "input", 700, 0, 550, 0
+            pin: 6, "AGND", "input", 700, 700, 550, 700
+            pin: 7, "GND", "power_reference", 0, 1000, 0, 850
+            pin: 8, "~{LDAC}", "input", -700, 300, -550, 300
+            pin: 9, "DB7", "input", -700, 0, -550, 0
+            pin: 10, "DB6", "input", -700, -100, -550, -100
+            pin: 11, "DB5", "input", -700, -200, -550, -200
+            pin: 12, "DB4", "input", -700, -300, -550, -300
+            pin: 13, "DB3", "input", -700, -400, -550, -400
+            pin: 14, "DB2", "input", -700, -500, -550, -500
+            pin: 15, "DB1", "input", -700, -600, -550, -600
+            pin: 16, "DB0", "input", -700, -700, -550, -700
+            pin: 17, "~{WR}", "input", -700, 200, -550, 200
+            pin: 18, "A1", "input", -700, 700, -550, 700
+            pin: 19, "A0", "input", -700, 600, -550, 600
+            pin: 20, "VREFD", "input", 700, 300, 550, 300
+            pin: 21, "VREFC", "input", 700, 200, 550, 200
+            pin: 22, "VDD", "power_input", -200, -1000, -200, -850
+            pin: 23, "VOUTD", "output", 700, -300, 550, -300
+            pin: 24, "VOUTC", "output", 700, -400, 550, -400
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "Quad 8bit DAC, Separate Reference Voltage, PDIP-24"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7225.pdf"
@@ -487,33 +487,33 @@ def AD7225KP():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 2, output, "VOUTB", 700, -500, 550, -500
-            pin: 3, output, "VOUTA", 700, -600, 550, -600
-            pin: 4, power, "VSS", 200, -1000, 200, -850
-            pin: 5, input, "VREFB", 700, 100, 550, 100
-            pin: 6, input, "VREFA", 700, 0, 550, 0
-            pin: 7, input, "AGND", 700, 700, 550, 700
-            pin: 9, power, "GND", 0, 1000, 0, 850
-            pin: 10, input, "~{LDAC}", -700, 300, -550, 300
-            pin: 11, input, "DB7", -700, 0, -550, 0
-            pin: 12, input, "DB6", -700, -100, -550, -100
-            pin: 13, input, "DB5", -700, -200, -550, -200
-            pin: 14, input, "DB4", -700, -300, -550, -300
-            pin: 16, input, "DB3", -700, -400, -550, -400
-            pin: 17, input, "DB2", -700, -500, -550, -500
-            pin: 18, input, "DB1", -700, -600, -550, -600
-            pin: 19, input, "DB0", -700, -700, -550, -700
-            pin: 20, input, "~{WR}", -700, 200, -550, 200
-            pin: 21, input, "A0", -700, 600, -550, 600
-            pin: 23, input, "A1", -700, 700, -550, 700
-            pin: 24, input, "VREFD", 700, 300, 550, 300
-            pin: 25, input, "VREFC", 700, 200, 550, 200
-            pin: 26, power, "VDD", -200, -1000, -200, -850
-            pin: 27, output, "VOUTD", 700, -300, 550, -300
-            pin: 28, output, "VOUTC", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 2, "VOUTB", "output", 700, -500, 550, -500
+            pin: 3, "VOUTA", "output", 700, -600, 550, -600
+            pin: 4, "VSS", "power_reference", 200, -1000, 200, -850
+            pin: 5, "VREFB", "input", 700, 100, 550, 100
+            pin: 6, "VREFA", "input", 700, 0, 550, 0
+            pin: 7, "AGND", "input", 700, 700, 550, 700
+            pin: 9, "GND", "power_reference", 0, 1000, 0, 850
+            pin: 10, "~{LDAC}", "input", -700, 300, -550, 300
+            pin: 11, "DB7", "input", -700, 0, -550, 0
+            pin: 12, "DB6", "input", -700, -100, -550, -100
+            pin: 13, "DB5", "input", -700, -200, -550, -200
+            pin: 14, "DB4", "input", -700, -300, -550, -300
+            pin: 16, "DB3", "input", -700, -400, -550, -400
+            pin: 17, "DB2", "input", -700, -500, -550, -500
+            pin: 18, "DB1", "input", -700, -600, -550, -600
+            pin: 19, "DB0", "input", -700, -700, -550, -700
+            pin: 20, "~{WR}", "input", -700, 200, -550, 200
+            pin: 21, "A0", "input", -700, 600, -550, 600
+            pin: 23, "A1", "input", -700, 700, -550, 700
+            pin: 24, "VREFD", "input", 700, 300, 550, 300
+            pin: 25, "VREFC", "input", 700, 200, 550, 200
+            pin: 26, "VDD", "power_input", -200, -1000, -200, -850
+            pin: 27, "VOUTD", "output", 700, -300, 550, -300
+            pin: 28, "VOUTC", "output", 700, -400, 550, -400
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "Quad 8bit DAC, Separate Reference Voltage, PLCC-28"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7225.pdf"
@@ -525,33 +525,33 @@ def AD7225KR():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, output, "VOUTB", 700, -500, 550, -500
-            pin: 2, output, "VOUTA", 700, -600, 550, -600
-            pin: 3, power, "VSS", 200, -1000, 200, -850
-            pin: 4, input, "VREFB", 700, 100, 550, 100
-            pin: 5, input, "VREFA", 700, 0, 550, 0
-            pin: 6, input, "AGND", 700, 700, 550, 700
-            pin: 7, power, "GND", 0, 1000, 0, 850
-            pin: 8, input, "~{LDAC}", -700, 300, -550, 300
-            pin: 9, input, "DB7", -700, 0, -550, 0
-            pin: 10, input, "DB6", -700, -100, -550, -100
-            pin: 11, input, "DB5", -700, -200, -550, -200
-            pin: 12, input, "DB4", -700, -300, -550, -300
-            pin: 13, input, "DB3", -700, -400, -550, -400
-            pin: 14, input, "DB2", -700, -500, -550, -500
-            pin: 15, input, "DB1", -700, -600, -550, -600
-            pin: 16, input, "DB0", -700, -700, -550, -700
-            pin: 17, input, "~{WR}", -700, 200, -550, 200
-            pin: 18, input, "A1", -700, 700, -550, 700
-            pin: 19, input, "A0", -700, 600, -550, 600
-            pin: 20, input, "VREFD", 700, 300, 550, 300
-            pin: 21, input, "VREFC", 700, 200, 550, 200
-            pin: 22, power, "VDD", -200, -1000, -200, -850
-            pin: 23, output, "VOUTD", 700, -300, 550, -300
-            pin: 24, output, "VOUTC", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VOUTB", "output", 700, -500, 550, -500
+            pin: 2, "VOUTA", "output", 700, -600, 550, -600
+            pin: 3, "VSS", "power_reference", 200, -1000, 200, -850
+            pin: 4, "VREFB", "input", 700, 100, 550, 100
+            pin: 5, "VREFA", "input", 700, 0, 550, 0
+            pin: 6, "AGND", "input", 700, 700, 550, 700
+            pin: 7, "GND", "power_reference", 0, 1000, 0, 850
+            pin: 8, "~{LDAC}", "input", -700, 300, -550, 300
+            pin: 9, "DB7", "input", -700, 0, -550, 0
+            pin: 10, "DB6", "input", -700, -100, -550, -100
+            pin: 11, "DB5", "input", -700, -200, -550, -200
+            pin: 12, "DB4", "input", -700, -300, -550, -300
+            pin: 13, "DB3", "input", -700, -400, -550, -400
+            pin: 14, "DB2", "input", -700, -500, -550, -500
+            pin: 15, "DB1", "input", -700, -600, -550, -600
+            pin: 16, "DB0", "input", -700, -700, -550, -700
+            pin: 17, "~{WR}", "input", -700, 200, -550, 200
+            pin: 18, "A1", "input", -700, 700, -550, 700
+            pin: 19, "A0", "input", -700, 600, -550, 600
+            pin: 20, "VREFD", "input", 700, 300, 550, 300
+            pin: 21, "VREFC", "input", 700, 200, 550, 200
+            pin: 22, "VDD", "power_input", -200, -1000, -200, -850
+            pin: 23, "VOUTD", "output", 700, -300, 550, -300
+            pin: 24, "VOUTC", "output", 700, -400, 550, -400
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "Quad 8bit DAC, Separate Reference Voltage, SOIC-24"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7225.pdf"
@@ -563,29 +563,29 @@ def AD7226BRSZ():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, output, "VOUTB", 700, -500, 550, -500
-            pin: 2, output, "VOUTA", 700, -600, 550, -600
-            pin: 3, power, "VSS", 200, -1000, 200, -850
-            pin: 4, input, "VREF", 700, 0, 550, 0
-            pin: 5, input, "AGND", 700, 700, 550, 700
-            pin: 6, power, "GND", 0, 1000, 0, 850
-            pin: 7, input, "DB7", -700, 0, -550, 0
-            pin: 8, input, "DB6", -700, -100, -550, -100
-            pin: 9, input, "DB5", -700, -200, -550, -200
-            pin: 10, input, "DB4", -700, -300, -550, -300
-            pin: 11, input, "DB3", -700, -400, -550, -400
-            pin: 12, input, "DB2", -700, -500, -550, -500
-            pin: 13, input, "DB1", -700, -600, -550, -600
-            pin: 14, input, "DB0", -700, -700, -550, -700
-            pin: 15, input, "~{WR}", -700, 200, -550, 200
-            pin: 16, input, "A1", -700, 700, -550, 700
-            pin: 17, input, "A0", -700, 600, -550, 600
-            pin: 18, power, "VDD", -200, -1000, -200, -850
-            pin: 19, output, "VOUTD", 700, -300, 550, -300
-            pin: 20, output, "VOUTC", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VOUTB", "output", 700, -500, 550, -500
+            pin: 2, "VOUTA", "output", 700, -600, 550, -600
+            pin: 3, "VSS", "power_reference", 200, -1000, 200, -850
+            pin: 4, "VREF", "input", 700, 0, 550, 0
+            pin: 5, "AGND", "input", 700, 700, 550, 700
+            pin: 6, "GND", "power_reference", 0, 1000, 0, 850
+            pin: 7, "DB7", "input", -700, 0, -550, 0
+            pin: 8, "DB6", "input", -700, -100, -550, -100
+            pin: 9, "DB5", "input", -700, -200, -550, -200
+            pin: 10, "DB4", "input", -700, -300, -550, -300
+            pin: 11, "DB3", "input", -700, -400, -550, -400
+            pin: 12, "DB2", "input", -700, -500, -550, -500
+            pin: 13, "DB1", "input", -700, -600, -550, -600
+            pin: 14, "DB0", "input", -700, -700, -550, -700
+            pin: 15, "~{WR}", "input", -700, 200, -550, 200
+            pin: 16, "A1", "input", -700, 700, -550, 700
+            pin: 17, "A0", "input", -700, 600, -550, 600
+            pin: 18, "VDD", "power_input", -200, -1000, -200, -850
+            pin: 19, "VOUTD", "output", 700, -300, 550, -300
+            pin: 20, "VOUTC", "output", 700, -400, 550, -400
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "Quad 8bit DAC, 4 Channel, Single Reference Voltage, SSOP-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7226.pdf"
@@ -597,29 +597,29 @@ def AD7226KN():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, output, "VOUTB", 700, -500, 550, -500
-            pin: 2, output, "VOUTA", 700, -600, 550, -600
-            pin: 3, power, "VSS", 200, -1000, 200, -850
-            pin: 4, input, "VREF", 700, 0, 550, 0
-            pin: 5, input, "AGND", 700, 700, 550, 700
-            pin: 6, power, "GND", 0, 1000, 0, 850
-            pin: 7, input, "DB7", -700, 0, -550, 0
-            pin: 8, input, "DB6", -700, -100, -550, -100
-            pin: 9, input, "DB5", -700, -200, -550, -200
-            pin: 10, input, "DB4", -700, -300, -550, -300
-            pin: 11, input, "DB3", -700, -400, -550, -400
-            pin: 12, input, "DB2", -700, -500, -550, -500
-            pin: 13, input, "DB1", -700, -600, -550, -600
-            pin: 14, input, "DB0", -700, -700, -550, -700
-            pin: 15, input, "~{WR}", -700, 200, -550, 200
-            pin: 16, input, "A1", -700, 700, -550, 700
-            pin: 17, input, "A0", -700, 600, -550, 600
-            pin: 18, power, "VDD", -200, -1000, -200, -850
-            pin: 19, output, "VOUTD", 700, -300, 550, -300
-            pin: 20, output, "VOUTC", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VOUTB", "output", 700, -500, 550, -500
+            pin: 2, "VOUTA", "output", 700, -600, 550, -600
+            pin: 3, "VSS", "power_reference", 200, -1000, 200, -850
+            pin: 4, "VREF", "input", 700, 0, 550, 0
+            pin: 5, "AGND", "input", 700, 700, 550, 700
+            pin: 6, "GND", "power_reference", 0, 1000, 0, 850
+            pin: 7, "DB7", "input", -700, 0, -550, 0
+            pin: 8, "DB6", "input", -700, -100, -550, -100
+            pin: 9, "DB5", "input", -700, -200, -550, -200
+            pin: 10, "DB4", "input", -700, -300, -550, -300
+            pin: 11, "DB3", "input", -700, -400, -550, -400
+            pin: 12, "DB2", "input", -700, -500, -550, -500
+            pin: 13, "DB1", "input", -700, -600, -550, -600
+            pin: 14, "DB0", "input", -700, -700, -550, -700
+            pin: 15, "~{WR}", "input", -700, 200, -550, 200
+            pin: 16, "A1", "input", -700, 700, -550, 700
+            pin: 17, "A0", "input", -700, 600, -550, 600
+            pin: 18, "VDD", "power_input", -200, -1000, -200, -850
+            pin: 19, "VOUTD", "output", 700, -300, 550, -300
+            pin: 20, "VOUTC", "output", 700, -400, 550, -400
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "Quad 8bit DAC, 4 Channel, Single Reference Voltage, DIP-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7226.pdf"
@@ -631,29 +631,29 @@ def AD7226KP():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, output, "VOUTB", 700, -500, 550, -500
-            pin: 2, output, "VOUTA", 700, -600, 550, -600
-            pin: 3, power, "VSS", 200, -1000, 200, -850
-            pin: 4, input, "VREF", 700, 0, 550, 0
-            pin: 5, input, "AGND", 700, 700, 550, 700
-            pin: 6, power, "GND", 0, 1000, 0, 850
-            pin: 7, input, "DB7", -700, 0, -550, 0
-            pin: 8, input, "DB6", -700, -100, -550, -100
-            pin: 9, input, "DB5", -700, -200, -550, -200
-            pin: 10, input, "DB4", -700, -300, -550, -300
-            pin: 11, input, "DB3", -700, -400, -550, -400
-            pin: 12, input, "DB2", -700, -500, -550, -500
-            pin: 13, input, "DB1", -700, -600, -550, -600
-            pin: 14, input, "DB0", -700, -700, -550, -700
-            pin: 15, input, "~{WR}", -700, 200, -550, 200
-            pin: 16, input, "A1", -700, 700, -550, 700
-            pin: 17, input, "A0", -700, 600, -550, 600
-            pin: 18, power, "VDD", -200, -1000, -200, -850
-            pin: 19, output, "VOUTD", 700, -300, 550, -300
-            pin: 20, output, "VOUTC", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VOUTB", "output", 700, -500, 550, -500
+            pin: 2, "VOUTA", "output", 700, -600, 550, -600
+            pin: 3, "VSS", "power_reference", 200, -1000, 200, -850
+            pin: 4, "VREF", "input", 700, 0, 550, 0
+            pin: 5, "AGND", "input", 700, 700, 550, 700
+            pin: 6, "GND", "power_reference", 0, 1000, 0, 850
+            pin: 7, "DB7", "input", -700, 0, -550, 0
+            pin: 8, "DB6", "input", -700, -100, -550, -100
+            pin: 9, "DB5", "input", -700, -200, -550, -200
+            pin: 10, "DB4", "input", -700, -300, -550, -300
+            pin: 11, "DB3", "input", -700, -400, -550, -400
+            pin: 12, "DB2", "input", -700, -500, -550, -500
+            pin: 13, "DB1", "input", -700, -600, -550, -600
+            pin: 14, "DB0", "input", -700, -700, -550, -700
+            pin: 15, "~{WR}", "input", -700, 200, -550, 200
+            pin: 16, "A1", "input", -700, 700, -550, 700
+            pin: 17, "A0", "input", -700, 600, -550, 600
+            pin: 18, "VDD", "power_input", -200, -1000, -200, -850
+            pin: 19, "VOUTD", "output", 700, -300, 550, -300
+            pin: 20, "VOUTC", "output", 700, -400, 550, -400
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "Quad 8bit DAC, 4 Channel, Single Reference Voltage, PLCC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7226.pdf"
@@ -665,29 +665,29 @@ def AD7226KR():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, output, "VOUTB", 700, -500, 550, -500
-            pin: 2, output, "VOUTA", 700, -600, 550, -600
-            pin: 3, power, "VSS", 200, -1000, 200, -850
-            pin: 4, input, "VREF", 700, 0, 550, 0
-            pin: 5, input, "AGND", 700, 700, 550, 700
-            pin: 6, power, "GND", 0, 1000, 0, 850
-            pin: 7, input, "DB7", -700, 0, -550, 0
-            pin: 8, input, "DB6", -700, -100, -550, -100
-            pin: 9, input, "DB5", -700, -200, -550, -200
-            pin: 10, input, "DB4", -700, -300, -550, -300
-            pin: 11, input, "DB3", -700, -400, -550, -400
-            pin: 12, input, "DB2", -700, -500, -550, -500
-            pin: 13, input, "DB1", -700, -600, -550, -600
-            pin: 14, input, "DB0", -700, -700, -550, -700
-            pin: 15, input, "~{WR}", -700, 200, -550, 200
-            pin: 16, input, "A1", -700, 700, -550, 700
-            pin: 17, input, "A0", -700, 600, -550, 600
-            pin: 18, power, "VDD", -200, -1000, -200, -850
-            pin: 19, output, "VOUTD", 700, -300, 550, -300
-            pin: 20, output, "VOUTC", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VOUTB", "output", 700, -500, 550, -500
+            pin: 2, "VOUTA", "output", 700, -600, 550, -600
+            pin: 3, "VSS", "power_reference", 200, -1000, 200, -850
+            pin: 4, "VREF", "input", 700, 0, 550, 0
+            pin: 5, "AGND", "input", 700, 700, 550, 700
+            pin: 6, "GND", "power_reference", 0, 1000, 0, 850
+            pin: 7, "DB7", "input", -700, 0, -550, 0
+            pin: 8, "DB6", "input", -700, -100, -550, -100
+            pin: 9, "DB5", "input", -700, -200, -550, -200
+            pin: 10, "DB4", "input", -700, -300, -550, -300
+            pin: 11, "DB3", "input", -700, -400, -550, -400
+            pin: 12, "DB2", "input", -700, -500, -550, -500
+            pin: 13, "DB1", "input", -700, -600, -550, -600
+            pin: 14, "DB0", "input", -700, -700, -550, -700
+            pin: 15, "~{WR}", "input", -700, 200, -550, 200
+            pin: 16, "A1", "input", -700, 700, -550, 700
+            pin: 17, "A0", "input", -700, 600, -550, 600
+            pin: 18, "VDD", "power_input", -200, -1000, -200, -850
+            pin: 19, "VOUTD", "output", 700, -300, 550, -300
+            pin: 20, "VOUTC", "output", 700, -400, 550, -400
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "Quad 8bit DAC, 4 Channel, Single Reference Voltage, SOIC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7226.pdf"
@@ -699,33 +699,33 @@ def AD7228ABN():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, power, "VDD", -200, -1000, -200, -850
-            pin: 2, output, "VOUT8", 700, 0, 550, 0
-            pin: 3, output, "VOUT7", 700, -100, 550, -100
-            pin: 4, output, "VOUT6", 700, -200, 550, -200
-            pin: 5, output, "VOUT5", 700, -300, 550, -300
-            pin: 6, output, "VOUT4", 700, -400, 550, -400
-            pin: 7, output, "VOUT3", 700, -500, 550, -500
-            pin: 8, output, "VOUT2", 700, -600, 550, -600
-            pin: 9, output, "VOUT1", 700, -700, 550, -700
-            pin: 10, power, "VSS", 200, -1000, 200, -850
-            pin: 11, "VREF", 700, 700, 550, 700
-            pin: 12, power, "GND", 0, 1000, 0, 850
-            pin: 13, input, "DB7", -700, 0, -550, 0
-            pin: 14, input, "DB6", -700, -100, -550, -100
-            pin: 15, input, "DB5", -700, -200, -550, -200
-            pin: 16, input, "DB4", -700, -300, -550, -300
-            pin: 17, input, "DB3", -700, -400, -550, -400
-            pin: 18, input, "DB2", -700, -500, -550, -500
-            pin: 19, input, "DB1", -700, -600, -550, -600
-            pin: 20, input, "DB0", -700, -700, -550, -700
-            pin: 21, input, "~{WR}", -700, 200, -550, 200
-            pin: 22, input, "A2", -700, 700, -550, 700
-            pin: 23, input, "A1", -700, 600, -550, 600
-            pin: 24, input, "A0", -700, 500, -550, 500
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", -200, -1000, -200, -850
+            pin: 2, "VOUT8", "output", 700, 0, 550, 0
+            pin: 3, "VOUT7", "output", 700, -100, 550, -100
+            pin: 4, "VOUT6", "output", 700, -200, 550, -200
+            pin: 5, "VOUT5", "output", 700, -300, 550, -300
+            pin: 6, "VOUT4", "output", 700, -400, 550, -400
+            pin: 7, "VOUT3", "output", 700, -500, 550, -500
+            pin: 8, "VOUT2", "output", 700, -600, 550, -600
+            pin: 9, "VOUT1", "output", 700, -700, 550, -700
+            pin: 10, "VSS", "power_reference", 200, -1000, 200, -850
+            pin: 11, "VREF", "passive", 700, 700, 550, 700
+            pin: 12, "GND", "power_reference", 0, 1000, 0, 850
+            pin: 13, "DB7", "input", -700, 0, -550, 0
+            pin: 14, "DB6", "input", -700, -100, -550, -100
+            pin: 15, "DB5", "input", -700, -200, -550, -200
+            pin: 16, "DB4", "input", -700, -300, -550, -300
+            pin: 17, "DB3", "input", -700, -400, -550, -400
+            pin: 18, "DB2", "input", -700, -500, -550, -500
+            pin: 19, "DB1", "input", -700, -600, -550, -600
+            pin: 20, "DB0", "input", -700, -700, -550, -700
+            pin: 21, "~{WR}", "input", -700, 200, -550, 200
+            pin: 22, "A2", "input", -700, 700, -550, 700
+            pin: 23, "A1", "input", -700, 600, -550, 600
+            pin: 24, "A0", "input", -700, 500, -550, 500
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "8bit DAC 8 Channel, Single Reference, DIP-24"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7228.pdf"
@@ -737,33 +737,33 @@ def AD7228ABP():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 2, power, "VDD", -200, -1000, -200, -850
-            pin: 3, output, "VOUT8", 700, 0, 550, 0
-            pin: 4, output, "VOUT7", 700, -100, 550, -100
-            pin: 5, output, "VOUT6", 700, -200, 550, -200
-            pin: 6, output, "VOUT5", 700, -300, 550, -300
-            pin: 7, output, "VOUT4", 700, -400, 550, -400
-            pin: 9, output, "VOUT3", 700, -500, 550, -500
-            pin: 10, output, "VOUT2", 700, -600, 550, -600
-            pin: 11, output, "VOUT1", 700, -700, 550, -700
-            pin: 12, power, "VSS", 200, -1000, 200, -850
-            pin: 13, "VREF", 700, 700, 550, 700
-            pin: 14, power, "GND", 0, 1000, 0, 850
-            pin: 16, input, "DB7", -700, 0, -550, 0
-            pin: 17, input, "DB6", -700, -100, -550, -100
-            pin: 18, input, "DB5", -700, -200, -550, -200
-            pin: 19, input, "DB4", -700, -300, -550, -300
-            pin: 20, input, "DB3", -700, -400, -550, -400
-            pin: 21, input, "DB2", -700, -500, -550, -500
-            pin: 23, input, "DB1", -700, -600, -550, -600
-            pin: 24, input, "DB0", -700, -700, -550, -700
-            pin: 25, input, "~{WR}", -700, 200, -550, 200
-            pin: 26, input, "A2", -700, 700, -550, 700
-            pin: 27, input, "A1", -700, 600, -550, 600
-            pin: 28, input, "A0", -700, 500, -550, 500
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 2, "VDD", "power_input", -200, -1000, -200, -850
+            pin: 3, "VOUT8", "output", 700, 0, 550, 0
+            pin: 4, "VOUT7", "output", 700, -100, 550, -100
+            pin: 5, "VOUT6", "output", 700, -200, 550, -200
+            pin: 6, "VOUT5", "output", 700, -300, 550, -300
+            pin: 7, "VOUT4", "output", 700, -400, 550, -400
+            pin: 9, "VOUT3", "output", 700, -500, 550, -500
+            pin: 10, "VOUT2", "output", 700, -600, 550, -600
+            pin: 11, "VOUT1", "output", 700, -700, 550, -700
+            pin: 12, "VSS", "power_reference", 200, -1000, 200, -850
+            pin: 13, "VREF", "passive", 700, 700, 550, 700
+            pin: 14, "GND", "power_reference", 0, 1000, 0, 850
+            pin: 16, "DB7", "input", -700, 0, -550, 0
+            pin: 17, "DB6", "input", -700, -100, -550, -100
+            pin: 18, "DB5", "input", -700, -200, -550, -200
+            pin: 19, "DB4", "input", -700, -300, -550, -300
+            pin: 20, "DB3", "input", -700, -400, -550, -400
+            pin: 21, "DB2", "input", -700, -500, -550, -500
+            pin: 23, "DB1", "input", -700, -600, -550, -600
+            pin: 24, "DB0", "input", -700, -700, -550, -700
+            pin: 25, "~{WR}", "input", -700, 200, -550, 200
+            pin: 26, "A2", "input", -700, 700, -550, 700
+            pin: 27, "A1", "input", -700, 600, -550, 600
+            pin: 28, "A0", "input", -700, 500, -550, 500
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "8bit DAC 8 Channel, Single Reference, PLCC-28"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7228.pdf"
@@ -775,33 +775,33 @@ def AD7228ABR():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -850, 1100, 1700
-            pin: 1, power, "VDD", -200, -1000, -200, -850
-            pin: 2, output, "VOUT8", 700, 0, 550, 0
-            pin: 3, output, "VOUT7", 700, -100, 550, -100
-            pin: 4, output, "VOUT6", 700, -200, 550, -200
-            pin: 5, output, "VOUT5", 700, -300, 550, -300
-            pin: 6, output, "VOUT4", 700, -400, 550, -400
-            pin: 7, output, "VOUT3", 700, -500, 550, -500
-            pin: 8, output, "VOUT2", 700, -600, 550, -600
-            pin: 9, output, "VOUT1", 700, -700, 550, -700
-            pin: 10, power, "VSS", 200, -1000, 200, -850
-            pin: 11, "VREF", 700, 700, 550, 700
-            pin: 12, power, "GND", 0, 1000, 0, 850
-            pin: 13, input, "DB7", -700, 0, -550, 0
-            pin: 14, input, "DB6", -700, -100, -550, -100
-            pin: 15, input, "DB5", -700, -200, -550, -200
-            pin: 16, input, "DB4", -700, -300, -550, -300
-            pin: 17, input, "DB3", -700, -400, -550, -400
-            pin: 18, input, "DB2", -700, -500, -550, -500
-            pin: 19, input, "DB1", -700, -600, -550, -600
-            pin: 20, input, "DB0", -700, -700, -550, -700
-            pin: 21, input, "~{WR}", -700, 200, -550, 200
-            pin: 22, input, "A2", -700, 700, -550, 700
-            pin: 23, input, "A1", -700, 600, -550, 600
-            pin: 24, input, "A0", -700, 500, -550, 500
-            label: params.refdes, -550, -900, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", -200, -1000, -200, -850
+            pin: 2, "VOUT8", "output", 700, 0, 550, 0
+            pin: 3, "VOUT7", "output", 700, -100, 550, -100
+            pin: 4, "VOUT6", "output", 700, -200, 550, -200
+            pin: 5, "VOUT5", "output", 700, -300, 550, -300
+            pin: 6, "VOUT4", "output", 700, -400, 550, -400
+            pin: 7, "VOUT3", "output", 700, -500, 550, -500
+            pin: 8, "VOUT2", "output", 700, -600, 550, -600
+            pin: 9, "VOUT1", "output", 700, -700, 550, -700
+            pin: 10, "VSS", "power_reference", 200, -1000, 200, -850
+            pin: 11, "VREF", "passive", 700, 700, 550, 700
+            pin: 12, "GND", "power_reference", 0, 1000, 0, 850
+            pin: 13, "DB7", "input", -700, 0, -550, 0
+            pin: 14, "DB6", "input", -700, -100, -550, -100
+            pin: 15, "DB5", "input", -700, -200, -550, -200
+            pin: 16, "DB4", "input", -700, -300, -550, -300
+            pin: 17, "DB3", "input", -700, -400, -550, -400
+            pin: 18, "DB2", "input", -700, -500, -550, -500
+            pin: 19, "DB1", "input", -700, -600, -550, -600
+            pin: 20, "DB0", "input", -700, -700, -550, -700
+            pin: 21, "~{WR}", "input", -700, 200, -550, 200
+            pin: 22, "A2", "input", -700, 700, -550, 700
+            pin: 23, "A1", "input", -700, 600, -550, 600
+            pin: 24, "A0", "input", -700, 500, -550, 500
+            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
         params:
             description: "8bit DAC 8 Channel, Single Reference, SOIC-24"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7228.pdf"
@@ -813,25 +813,25 @@ def AD7304():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, output, "VOUTB", 500, -300, 400, -300
-            pin: 2, output, "VOUTA", 500, -400, 400, -400
-            pin: 3, power, "VSS", 0, 600, 0, 500
-            pin: 4, input, "VREFA", 500, 100, 400, 100
-            pin: 5, input, "VREFB", 500, 200, 400, 200
-            pin: 6, power, "GND", -100, 600, -100, 500
-            pin: 7, output, "~{LDAC}", -500, 100, -400, 100
-            pin: 8, output, "~{CLR}", -500, 200, -400, 200
-            pin: 9, input, "~{CS}", -500, 0, -400, 0
-            pin: 10, input, "CLK", -500, -200, -400, -200
-            pin: 11, input, "SDI/SHDN", -500, -100, -400, -100
-            pin: 12, input, "VREFC", 500, 300, 400, 300
-            pin: 13, input, "VREFD", 500, 400, 400, 400
-            pin: 14, power, "VDD", 0, -600, 0, -500
-            pin: 15, output, "VOUTD", 500, -100, 400, -100
-            pin: 16, output, "VOUTC", 500, -200, 400, -200
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            pin: 1, "VOUTB", "output", 500, -300, 400, -300
+            pin: 2, "VOUTA", "output", 500, -400, 400, -400
+            pin: 3, "VSS", "power_reference", 0, 600, 0, 500
+            pin: 4, "VREFA", "input", 500, 100, 400, 100
+            pin: 5, "VREFB", "input", 500, 200, 400, 200
+            pin: 6, "GND", "power_reference", -100, 600, -100, 500
+            pin: 7, "~{LDAC}", "output", -500, 100, -400, 100
+            pin: 8, "~{CLR}", "output", -500, 200, -400, 200
+            pin: 9, "~{CS}", "input", -500, 0, -400, 0
+            pin: 10, "CLK", "input", -500, -200, -400, -200
+            pin: 11, "SDI/SHDN", "input", -500, -100, -400, -100
+            pin: 12, "VREFC", "input", 500, 300, 400, 300
+            pin: 13, "VREFD", "input", 500, 400, 400, 400
+            pin: 14, "VDD", "power_input", 0, -600, 0, -500
+            pin: 15, "VOUTD", "output", 500, -100, 400, -100
+            pin: 16, "VOUTC", "output", 500, -200, 400, -200
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             description: "3V/5V, Rail-to-Rail, Quad, 8-Bit DAC, SPI Interface, SOIC-16/TSSOP-16"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD7304_7305.pdf"
@@ -843,29 +843,29 @@ def AD7305():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
-            pin: 1, output, "VOUTB", 500, -400, 400, -400
-            pin: 2, output, "VOUTA", 500, -500, 400, -500
-            pin: 3, power, "VSS", 0, 700, 0, 600
-            pin: 4, input, "VREF", 500, 0, 400, 0
-            pin: 5, power, "GND", 100, 700, 100, 600
-            pin: 6, input, "~{LDAC}", -500, 400, -400, 400
-            pin: 7, input, "DB7", -500, -500, -400, -500
-            pin: 8, input, "DB6", -500, -400, -400, -400
-            pin: 9, input, "DB5", -500, -300, -400, -300
-            pin: 10, input, "DB4", -500, -200, -400, -200
-            pin: 11, input, "DB3", -500, -100, -400, -100
-            pin: 12, input, "DB2", -500, 0, -400, 0
-            pin: 13, input, "DB1", -500, 100, -400, 100
-            pin: 14, input, "DB0", -500, 200, -400, 200
-            pin: 15, output, "~{WR}", -500, 500, -400, 500
-            pin: 16, input, "A1", 500, 300, 400, 300
-            pin: 17, input, "A0/SHDN", 500, 200, 400, 200
-            pin: 18, power, "VDD", 0, -700, 0, -600
-            pin: 19, output, "VOUTD", 500, -200, 400, -200
-            pin: 20, output, "VOUTC", 500, -300, 400, -300
-            label: params.refdes, -400, -650, anchor="center", vanchor="center"
+            pin: 1, "VOUTB", "output", 500, -400, 400, -400
+            pin: 2, "VOUTA", "output", 500, -500, 400, -500
+            pin: 3, "VSS", "power_reference", 0, 700, 0, 600
+            pin: 4, "VREF", "input", 500, 0, 400, 0
+            pin: 5, "GND", "power_reference", 100, 700, 100, 600
+            pin: 6, "~{LDAC}", "input", -500, 400, -400, 400
+            pin: 7, "DB7", "input", -500, -500, -400, -500
+            pin: 8, "DB6", "input", -500, -400, -400, -400
+            pin: 9, "DB5", "input", -500, -300, -400, -300
+            pin: 10, "DB4", "input", -500, -200, -400, -200
+            pin: 11, "DB3", "input", -500, -100, -400, -100
+            pin: 12, "DB2", "input", -500, 0, -400, 0
+            pin: 13, "DB1", "input", -500, 100, -400, 100
+            pin: 14, "DB0", "input", -500, 200, -400, 200
+            pin: 15, "~{WR}", "output", -500, 500, -400, 500
+            pin: 16, "A1", "input", 500, 300, 400, 300
+            pin: 17, "A0/SHDN", "input", 500, 200, 400, 200
+            pin: 18, "VDD", "power_input", 0, -700, 0, -600
+            pin: 19, "VOUTD", "output", 500, -200, 400, -200
+            pin: 20, "VOUTC", "output", 500, -300, 400, -300
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
         params:
             description: "3V/5V, Rail-to-Rail, Quad, 8-Bit DAC, Parallel Interface, SOIC-20/TSSOP-20"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD7304_7305.pdf"
@@ -877,17 +877,17 @@ def AD7390():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 500, 0, "L", 200, -300, "L", -400, -300, "L", -400, 300, "L", 200, 300, "L", 500, 0
-            pin: 1, input, "~{LD}", -500, -100, -400, -100
-            pin: 2, input, "CLK", -500, 0, -400, 0
-            pin: 3, input, "SDI", -500, 100, -400, 100
-            pin: 4, input, "~{CLR}", -500, 200, -400, 200
-            pin: 5, power, "Vss", 0, 400, 0, 300
-            pin: 6, output, "Vout", 600, 0, 500, 0
-            pin: 7, power, "Vdd", 0, -400, 0, -300
-            pin: 8, input, "Vref", -100, -400, -100, -300
-            label: params.refdes, 50, -425, anchor="center", vanchor="center"
+            pin: 1, "~{LD}", "input", -500, -100, -400, -100
+            pin: 2, "CLK", "input", -500, 0, -400, 0
+            pin: 3, "SDI", "input", -500, 100, -400, 100
+            pin: 4, "~{CLR}", "input", -500, 200, -400, 200
+            pin: 5, "Vss", "power_reference", 0, 400, 0, 300
+            pin: 6, "Vout", "output", 600, 0, 500, 0
+            pin: 7, "Vdd", "power_input", 0, -400, 0, -300
+            pin: 8, "Vref", "input", -100, -400, -100, -300
+            label: params.refdes, 50, -425, anchor="middle", vanchor="middle"
         params:
             description: "Serial-Input Micropower 12-Bit DAC, DIP-8/SOIC-8/TSSOP-8"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD7390_7391.pdf"
@@ -899,25 +899,25 @@ def AD7533JN():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -650, 900, 1300
-            pin: 1, "I_OUT1", 600, -200, 450, -200
-            pin: 2, "I_OUT2", 600, 100, 450, 100
-            pin: 3, power, "GND", 0, 800, 0, 650
-            pin: 4, input, "D9(MSB)", -600, 400, -450, 400
-            pin: 5, input, "D8", -600, 300, -450, 300
-            pin: 6, input, "D7", -600, 200, -450, 200
-            pin: 7, input, "D6", -600, 100, -450, 100
-            pin: 8, input, "D5", -600, 0, -450, 0
-            pin: 9, input, "D4", -600, -100, -450, -100
-            pin: 10, input, "D3", -600, -200, -450, -200
-            pin: 11, input, "D2", -600, -300, -450, -300
-            pin: 12, input, "D1", -600, -400, -450, -400
-            pin: 13, input, "D0(LSB)", -600, -500, -450, -500
-            pin: 14, power, "VCC", 0, -800, 0, -650
-            pin: 15, "VREF", 600, 400, 450, 400
-            pin: 16, "RFBACK", 600, -500, 450, -500
-            label: params.refdes, -450, -700, anchor="center", vanchor="center"
+            pin: 1, "I_OUT1", "passive", 600, -200, 450, -200
+            pin: 2, "I_OUT2", "passive", 600, 100, 450, 100
+            pin: 3, "GND", "power_reference", 0, 800, 0, 650
+            pin: 4, "D9(MSB)", "input", -600, 400, -450, 400
+            pin: 5, "D8", "input", -600, 300, -450, 300
+            pin: 6, "D7", "input", -600, 200, -450, 200
+            pin: 7, "D6", "input", -600, 100, -450, 100
+            pin: 8, "D5", "input", -600, 0, -450, 0
+            pin: 9, "D4", "input", -600, -100, -450, -100
+            pin: 10, "D3", "input", -600, -200, -450, -200
+            pin: 11, "D2", "input", -600, -300, -450, -300
+            pin: 12, "D1", "input", -600, -400, -450, -400
+            pin: 13, "D0(LSB)", "input", -600, -500, -450, -500
+            pin: 14, "VCC", "power_input", 0, -800, 0, -650
+            pin: 15, "VREF", "passive", 600, 400, 450, 400
+            pin: 16, "RFBACK", "passive", 600, -500, 450, -500
+            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
         params:
             description: "10bit Multiplying DAC, 1 Channel, DIP-16"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7533.pdf"
@@ -929,25 +929,25 @@ def AD7533JP():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -650, 900, 1300
-            pin: 2, "I_OUT1", 600, -200, 450, -200
-            pin: 3, "I_OUT2", 600, 100, 450, 100
-            pin: 4, power, "GND", 0, 800, 0, 650
-            pin: 5, input, "D9(MSB)", -600, 400, -450, 400
-            pin: 7, input, "D8", -600, 300, -450, 300
-            pin: 8, input, "D7", -600, 200, -450, 200
-            pin: 9, input, "D6", -600, 100, -450, 100
-            pin: 10, input, "D5", -600, 0, -450, 0
-            pin: 12, input, "D4", -600, -100, -450, -100
-            pin: 13, input, "D3", -600, -200, -450, -200
-            pin: 14, input, "D2", -600, -300, -450, -300
-            pin: 15, input, "D1", -600, -400, -450, -400
-            pin: 17, input, "D0(LSB)", -600, -500, -450, -500
-            pin: 18, power, "VDD", 0, -800, 0, -650
-            pin: 19, "VREF", 600, 500, 450, 500
-            pin: 20, "RFBACK", 600, -500, 450, -500
-            label: params.refdes, -450, -700, anchor="center", vanchor="center"
+            pin: 2, "I_OUT1", "passive", 600, -200, 450, -200
+            pin: 3, "I_OUT2", "passive", 600, 100, 450, 100
+            pin: 4, "GND", "power_reference", 0, 800, 0, 650
+            pin: 5, "D9(MSB)", "input", -600, 400, -450, 400
+            pin: 7, "D8", "input", -600, 300, -450, 300
+            pin: 8, "D7", "input", -600, 200, -450, 200
+            pin: 9, "D6", "input", -600, 100, -450, 100
+            pin: 10, "D5", "input", -600, 0, -450, 0
+            pin: 12, "D4", "input", -600, -100, -450, -100
+            pin: 13, "D3", "input", -600, -200, -450, -200
+            pin: 14, "D2", "input", -600, -300, -450, -300
+            pin: 15, "D1", "input", -600, -400, -450, -400
+            pin: 17, "D0(LSB)", "input", -600, -500, -450, -500
+            pin: 18, "VDD", "power_input", 0, -800, 0, -650
+            pin: 19, "VREF", "passive", 600, 500, 450, 500
+            pin: 20, "RFBACK", "passive", 600, -500, 450, -500
+            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
         params:
             description: "10bit Multiplying DAC, 1 Channel, PLCC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7533.pdf"
@@ -959,25 +959,25 @@ def AD7533KR():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -650, 900, 1300
-            pin: 1, "I_OUT1", 600, -200, 450, -200
-            pin: 2, "I_OUT2", 600, 100, 450, 100
-            pin: 3, power, "GND", 0, 800, 0, 650
-            pin: 4, input, "D9(MSB)", -600, 400, -450, 400
-            pin: 5, input, "D8", -600, 300, -450, 300
-            pin: 6, input, "D7", -600, 200, -450, 200
-            pin: 7, input, "D6", -600, 100, -450, 100
-            pin: 8, input, "D5", -600, 0, -450, 0
-            pin: 9, input, "D4", -600, -100, -450, -100
-            pin: 10, input, "D3", -600, -200, -450, -200
-            pin: 11, input, "D2", -600, -300, -450, -300
-            pin: 12, input, "D1", -600, -400, -450, -400
-            pin: 13, input, "D0(LSB)", -600, -500, -450, -500
-            pin: 14, power, "VCC", 0, -800, 0, -650
-            pin: 15, "VREF", 600, 400, 450, 400
-            pin: 16, "RFBACK", 600, -500, 450, -500
-            label: params.refdes, -450, -700, anchor="center", vanchor="center"
+            pin: 1, "I_OUT1", "passive", 600, -200, 450, -200
+            pin: 2, "I_OUT2", "passive", 600, 100, 450, 100
+            pin: 3, "GND", "power_reference", 0, 800, 0, 650
+            pin: 4, "D9(MSB)", "input", -600, 400, -450, 400
+            pin: 5, "D8", "input", -600, 300, -450, 300
+            pin: 6, "D7", "input", -600, 200, -450, 200
+            pin: 7, "D6", "input", -600, 100, -450, 100
+            pin: 8, "D5", "input", -600, 0, -450, 0
+            pin: 9, "D4", "input", -600, -100, -450, -100
+            pin: 10, "D3", "input", -600, -200, -450, -200
+            pin: 11, "D2", "input", -600, -300, -450, -300
+            pin: 12, "D1", "input", -600, -400, -450, -400
+            pin: 13, "D0(LSB)", "input", -600, -500, -450, -500
+            pin: 14, "VCC", "power_input", 0, -800, 0, -650
+            pin: 15, "VREF", "passive", 600, 400, 450, 400
+            pin: 16, "RFBACK", "passive", 600, -500, 450, -500
+            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
         params:
             description: "10bit Multiplying DAC, 1 Channel, SOIC-16"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7533.pdf"
@@ -989,33 +989,33 @@ def AD775():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -650, 1100, 1300
-            pin: 1, input, "~{OE}", 700, 400, 550, 400
-            pin: 2, power, "DGND", 100, 800, 100, 650
-            pin: 3, io, "D0", 700, -500, 550, -500
-            pin: 4, io, "D1", 700, -400, 550, -400
-            pin: 5, io, "D2", 700, -300, 550, -300
-            pin: 6, io, "D3", 700, -200, 550, -200
-            pin: 7, io, "D4", 700, -100, 550, -100
-            pin: 8, io, "D5", 700, 0, 550, 0
-            pin: 9, io, "D6", 700, 100, 550, 100
-            pin: 10, io, "D7", 700, 200, 550, 200
-            pin: 11, power, "DVDD", 100, -800, 100, -650
-            pin: 12, input, "CLK", 700, 500, 550, 500
-            pin: 13, power, "DVDD", 200, -800, 200, -650
-            pin: 14, power, "AVDD", -300, -800, -300, -650
-            pin: 15, power, "AVDD", -200, -800, -200, -650
-            pin: 16, input, "VRTS", -700, 0, -550, 0
-            pin: 17, input, "VRT", -700, 100, -550, 100
-            pin: 18, power, "AVDD", -100, -800, -100, -650
-            pin: 19, input, "VIN", -700, -300, -550, -300
-            pin: 20, power, "AGND", -200, 800, -200, 650
-            pin: 21, power, "AGND", -100, 800, -100, 650
-            pin: 22, input, "VRBS", -700, 500, -550, 500
-            pin: 23, input, "VRB", -700, 400, -550, 400
-            pin: 24, power, "DGND", 200, 800, 200, 650
-            label: params.refdes, -550, -700, anchor="center", vanchor="center"
+            pin: 1, "~{OE}", "input", 700, 400, 550, 400
+            pin: 2, "DGND", "power_reference", 100, 800, 100, 650
+            pin: 3, "D0", "io", 700, -500, 550, -500
+            pin: 4, "D1", "io", 700, -400, 550, -400
+            pin: 5, "D2", "io", 700, -300, 550, -300
+            pin: 6, "D3", "io", 700, -200, 550, -200
+            pin: 7, "D4", "io", 700, -100, 550, -100
+            pin: 8, "D5", "io", 700, 0, 550, 0
+            pin: 9, "D6", "io", 700, 100, 550, 100
+            pin: 10, "D7", "io", 700, 200, 550, 200
+            pin: 11, "DVDD", "power_input", 100, -800, 100, -650
+            pin: 12, "CLK", "input", 700, 500, 550, 500
+            pin: 13, "DVDD", "power_input", 200, -800, 200, -650
+            pin: 14, "AVDD", "power_input", -300, -800, -300, -650
+            pin: 15, "AVDD", "power_input", -200, -800, -200, -650
+            pin: 16, "VRTS", "input", -700, 0, -550, 0
+            pin: 17, "VRT", "input", -700, 100, -550, 100
+            pin: 18, "AVDD", "power_input", -100, -800, -100, -650
+            pin: 19, "VIN", "input", -700, -300, -550, -300
+            pin: 20, "AGND", "power_reference", -200, 800, -200, 650
+            pin: 21, "AGND", "power_reference", -100, 800, -100, 650
+            pin: 22, "VRBS", "input", -700, 500, -550, 500
+            pin: 23, "VRB", "input", -700, 400, -550, 400
+            pin: 24, "DGND", "power_reference", 200, 800, 200, 650
+            label: params.refdes, -550, -700, anchor="middle", vanchor="middle"
         params:
             description: "DA Converter 8 bits - 20MHz, PDIP/SOIC-24"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD775.pdf"
@@ -1027,7 +1027,7 @@ def AD9106BCP():
     return create component:
         pins: 31
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1100, 1200, 2200
             line: 200, -700, 300, -700
             line: 200, -600, 300, -600
@@ -1037,46 +1037,46 @@ def AD9106BCP():
             line: 200, 0, 300, 0
             line: 200, 200, 300, 200
             line: 200, 300, 300, 300
-            label: "DAC", 70, -650, anchor="center", vanchor="center"
-            label: "DAC", 70, -350, anchor="center", vanchor="center"
-            label: "DAC", 70, -50, anchor="center", vanchor="center"
-            label: "DAC", 70, 250, anchor="center", vanchor="center"
+            label: "DAC", 70, -650, anchor="middle", vanchor="middle"
+            label: "DAC", 70, -350, anchor="middle", vanchor="middle"
+            label: "DAC", 70, -50, anchor="middle", vanchor="middle"
+            label: "DAC", 70, 250, anchor="middle", vanchor="middle"
             path: "M", -50, -750, "L", 150, -750, "L", 250, -650, "L", 150, -550, "L", -50, -550, "L", -50, -750
             path: "M", -50, -450, "L", 150, -450, "L", 250, -350, "L", 150, -250, "L", -50, -250, "L", -50, -450
             path: "M", -50, -150, "L", 150, -150, "L", 250, -50, "L", 150, 50, "L", -50, 50, "L", -50, -150
             path: "M", -50, 150, "L", 150, 150, "L", 250, 250, "L", 150, 350, "L", -50, 350, "L", -50, 150
-            pin: 1, input, "SCLK", -700, -400, -600, -400
-            pin: 2, io, "SDIO", -700, -300, -600, -300
-            pin: 3, power, "DGND", -200, 1200, -200, 1100
-            pin: 4, power, "DLDO2", -700, 700, -600, 700
-            pin: 5, power, "DVDD", -200, -1200, -200, -1100
-            pin: 6, power, "DLDO1", -700, 600, -600, 600
-            pin: 7, output, "SDO", -700, -200, -600, -200
-            pin: 8, input, "~{CS}", -700, -500, -600, -500
-            pin: 9, input, "~{RESET}", -700, -700, -600, -700
-            pin: 10, output, "IOUTP4", 700, 200, 600, 200
-            pin: 11, output, "IOUTN4", 700, 300, 600, 300
-            pin: 12, power, "AVDD2", 200, -1200, 200, -1100
-            pin: 13, output, "IOUTN3", 700, 0, 600, 0
-            pin: 14, output, "IOUTP3", 700, -100, 600, -100
-            pin: 15, power, "AGND", 200, 1200, 200, 1100
-            pin: 16, output, "FSADJ3", 700, 700, 600, 700
-            pin: 17, output, "FSADJ4", 700, 800, 600, 800
-            pin: 18, io, "REFIO", -700, 900, -600, 900
-            pin: 19, power, "CLKGND", -100, 1200, -100, 1100
-            pin: 20, input, "CLKN", -700, 300, -600, 300
-            pin: 21, input, "CLKP", -700, 200, -600, 200
-            pin: 22, io, "CLDO", -700, 500, -600, 500
-            pin: 23, power, "CLKVDD", -100, -1200, -100, -1100
-            pin: 24, io, "FSADJ2/CAL_SENSE", 700, 600, 600, 600
-            pin: 25, output, "FSADJ1", 700, 500, 600, 500
-            pin: 27, output, "IOUTP1", 700, -700, 600, -700
-            pin: 28, output, "IOUTN1", 700, -600, 600, -600
-            pin: 29, power, "AVDD1", 100, -1200, 100, -1100
-            pin: 30, output, "IOUTN2", 700, -300, 600, -300
-            pin: 31, output, "IOUTP2", 700, -400, 600, -400
-            pin: 32, input, "~{TRIGGER}", -700, 0, -600, 0
-            label: params.refdes, -550, -1150, anchor="center", vanchor="center"
+            pin: 1, "SCLK", "input", -700, -400, -600, -400
+            pin: 2, "SDIO", "io", -700, -300, -600, -300
+            pin: 3, "DGND", "power_reference", -200, 1200, -200, 1100
+            pin: 4, "DLDO2", "power_output", -700, 700, -600, 700
+            pin: 5, "DVDD", "power_input", -200, -1200, -200, -1100
+            pin: 6, "DLDO1", "power_output", -700, 600, -600, 600
+            pin: 7, "SDO", "output", -700, -200, -600, -200
+            pin: 8, "~{CS}", "input", -700, -500, -600, -500
+            pin: 9, "~{RESET}", "input", -700, -700, -600, -700
+            pin: 10, "IOUTP4", "output", 700, 200, 600, 200
+            pin: 11, "IOUTN4", "output", 700, 300, 600, 300
+            pin: 12, "AVDD2", "power_input", 200, -1200, 200, -1100
+            pin: 13, "IOUTN3", "output", 700, 0, 600, 0
+            pin: 14, "IOUTP3", "output", 700, -100, 600, -100
+            pin: 15, "AGND", "power_reference", 200, 1200, 200, 1100
+            pin: 16, "FSADJ3", "output", 700, 700, 600, 700
+            pin: 17, "FSADJ4", "output", 700, 800, 600, 800
+            pin: 18, "REFIO", "io", -700, 900, -600, 900
+            pin: 19, "CLKGND", "power_input", -100, 1200, -100, 1100
+            pin: 20, "CLKN", "input", -700, 300, -600, 300
+            pin: 21, "CLKP", "input", -700, 200, -600, 200
+            pin: 22, "CLDO", "io", -700, 500, -600, 500
+            pin: 23, "CLKVDD", "power_input", -100, -1200, -100, -1100
+            pin: 24, "FSADJ2/CAL_SENSE", "io", 700, 600, 600, 600
+            pin: 25, "FSADJ1", "output", 700, 500, 600, 500
+            pin: 27, "IOUTP1", "output", 700, -700, 600, -700
+            pin: 28, "IOUTN1", "output", 700, -600, 600, -600
+            pin: 29, "AVDD1", "power_input", 100, -1200, 100, -1100
+            pin: 30, "IOUTN2", "output", 700, -300, 600, -300
+            pin: 31, "IOUTP2", "output", 700, -400, 600, -400
+            pin: 32, "~{TRIGGER}", "input", -700, 0, -600, 0
+            label: params.refdes, -550, -1150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm"
             description: "Analog Devices Quad, Low Power, 12-Bit, 180 MSPS, Digital-to-Analog Converter and Waveform Generator"
@@ -1104,71 +1104,71 @@ def AD9142():
             line: 250, -1300, 300, -1300
             line: 250, -800, 300, -800
             line: 250, -700, 300, -700
-            label: "IFC", -250, -100, anchor="center", vanchor="center"
-            label: "PLL", 50, 1850, anchor="center", vanchor="center"
-            label: "DAC", 100, -1350, anchor="center", vanchor="center"
-            label: "DAC", 100, -750, anchor="center", vanchor="center"
-            label: "CTRL", 250, 800, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "IFC", -250, -100, anchor="middle", vanchor="middle"
+            label: "PLL", 50, 1850, anchor="middle", vanchor="middle"
+            label: "DAC", 100, -1350, anchor="middle", vanchor="middle"
+            label: "DAC", 100, -750, anchor="middle", vanchor="middle"
+            label: "CTRL", 250, 800, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -600, -2300, 1200, 4600
-            pin: 1, power, "CVDD18", 0, -2400, 0, -2300
-            pin: 2, input, "REFP/SYNCP", -700, 1800, -600, 1800
-            pin: 3, input, "REFN/SYNCN", -700, 1900, -600, 1900
-            pin: 5, input, "~{RESET}", 700, 1100, 600, 1100
-            pin: 6, input, "TXEN", 700, 1200, 600, 1200
-            pin: 7, power, "DVDD18", -100, -2400, -100, -2300
-            pin: 8, input, "FRAMEP", -700, -2100, -600, -2100
-            pin: 9, input, "FRAMEN", -700, -2000, -600, -2000
-            pin: 10, input, "D15P", -700, 1200, -600, 1200
-            pin: 11, input, "D15N", -700, 1300, -600, 1300
-            pin: 13, input, "D14P", -700, 1000, -600, 1000
-            pin: 14, input, "D14N", -700, 1100, -600, 1100
-            pin: 15, input, "D13P", -700, 800, -600, 800
-            pin: 16, input, "D13N", -700, 900, -600, 900
-            pin: 17, input, "D12P", -700, 600, -600, 600
-            pin: 18, input, "D12N", -700, 700, -600, 700
-            pin: 20, input, "D11P", -700, 400, -600, 400
-            pin: 21, input, "D11N", -700, 500, -600, 500
-            pin: 22, input, "D10P", -700, 200, -600, 200
-            pin: 23, input, "D10N", -700, 300, -600, 300
-            pin: 24, input, "D9P", -700, 0, -600, 0
-            pin: 25, input, "D9N", -700, 100, -600, 100
-            pin: 26, input, "D8P", -700, -200, -600, -200
-            pin: 27, input, "D8N", -700, -100, -600, -100
-            pin: 28, input, "DCIP", -700, 1500, -600, 1500
-            pin: 29, input, "DCIN", -700, 1600, -600, 1600
-            pin: 30, input, "D7P", -700, -400, -600, -400
-            pin: 31, input, "D7N", -700, -300, -600, -300
-            pin: 32, input, "D6P", -700, -600, -600, -600
-            pin: 33, input, "D6N", -700, -500, -600, -500
-            pin: 34, input, "D5P", -700, -800, -600, -800
-            pin: 35, input, "D5N", -700, -700, -600, -700
-            pin: 37, input, "D4P", -700, -1000, -600, -1000
-            pin: 38, input, "D4N", -700, -900, -600, -900
-            pin: 39, input, "D3P", -700, -1200, -600, -1200
-            pin: 40, input, "D3N", -700, -1100, -600, -1100
-            pin: 41, input, "D2P", -700, -1400, -600, -1400
-            pin: 42, input, "D2N", -700, -1300, -600, -1300
-            pin: 44, input, "D1P", -700, -1600, -600, -1600
-            pin: 45, input, "D1N", -700, -1500, -600, -1500
-            pin: 46, input, "D0P", -700, -1800, -600, -1800
-            pin: 47, input, "D0N", -700, -1700, -600, -1700
-            pin: 50, input, "~{IRQ2}", 700, 600, 600, 600
-            pin: 51, input, "~{IRQ1}", 700, 500, 600, 500
-            pin: 52, io, "SDIO", 700, 700, 600, 700
-            pin: 53, input, "SCLK", 700, 800, 600, 800
-            pin: 54, input, "~{CS}", 700, 900, 600, 900
-            pin: 55, power, "AVDD33", 100, -2400, 100, -2300
-            pin: 56, output, "IOUT2P", 700, -800, 600, -800
-            pin: 57, output, "IOUT2N", 700, -700, 600, -700
-            pin: 61, input, "DACCLKN", -700, 2100, -600, 2100
-            pin: 62, input, "DACCLKP", -700, 2000, -600, 2000
-            pin: 66, output, "IOUT1N", 700, -1300, 600, -1300
-            pin: 67, output, "IOUT1P", 700, -1400, 600, -1400
-            pin: 69, input, "FSADJ", 700, 0, 600, 0
-            pin: 70, input, "REFIO", 700, 100, 600, 100
-            pin: 73, power, "AVSS", 0, 2400, 0, 2300
-            label: params.refdes, 0, 0, anchor="center", vanchor="center"
+            pin: 1, "CVDD18", "power_input", 0, -2400, 0, -2300
+            pin: 2, "REFP/SYNCP", "input", -700, 1800, -600, 1800
+            pin: 3, "REFN/SYNCN", "input", -700, 1900, -600, 1900
+            pin: 5, "~{RESET}", "input", 700, 1100, 600, 1100
+            pin: 6, "TXEN", "input", 700, 1200, 600, 1200
+            pin: 7, "DVDD18", "power_input", -100, -2400, -100, -2300
+            pin: 8, "FRAMEP", "input", -700, -2100, -600, -2100
+            pin: 9, "FRAMEN", "input", -700, -2000, -600, -2000
+            pin: 10, "D15P", "input", -700, 1200, -600, 1200
+            pin: 11, "D15N", "input", -700, 1300, -600, 1300
+            pin: 13, "D14P", "input", -700, 1000, -600, 1000
+            pin: 14, "D14N", "input", -700, 1100, -600, 1100
+            pin: 15, "D13P", "input", -700, 800, -600, 800
+            pin: 16, "D13N", "input", -700, 900, -600, 900
+            pin: 17, "D12P", "input", -700, 600, -600, 600
+            pin: 18, "D12N", "input", -700, 700, -600, 700
+            pin: 20, "D11P", "input", -700, 400, -600, 400
+            pin: 21, "D11N", "input", -700, 500, -600, 500
+            pin: 22, "D10P", "input", -700, 200, -600, 200
+            pin: 23, "D10N", "input", -700, 300, -600, 300
+            pin: 24, "D9P", "input", -700, 0, -600, 0
+            pin: 25, "D9N", "input", -700, 100, -600, 100
+            pin: 26, "D8P", "input", -700, -200, -600, -200
+            pin: 27, "D8N", "input", -700, -100, -600, -100
+            pin: 28, "DCIP", "input", -700, 1500, -600, 1500
+            pin: 29, "DCIN", "input", -700, 1600, -600, 1600
+            pin: 30, "D7P", "input", -700, -400, -600, -400
+            pin: 31, "D7N", "input", -700, -300, -600, -300
+            pin: 32, "D6P", "input", -700, -600, -600, -600
+            pin: 33, "D6N", "input", -700, -500, -600, -500
+            pin: 34, "D5P", "input", -700, -800, -600, -800
+            pin: 35, "D5N", "input", -700, -700, -600, -700
+            pin: 37, "D4P", "input", -700, -1000, -600, -1000
+            pin: 38, "D4N", "input", -700, -900, -600, -900
+            pin: 39, "D3P", "input", -700, -1200, -600, -1200
+            pin: 40, "D3N", "input", -700, -1100, -600, -1100
+            pin: 41, "D2P", "input", -700, -1400, -600, -1400
+            pin: 42, "D2N", "input", -700, -1300, -600, -1300
+            pin: 44, "D1P", "input", -700, -1600, -600, -1600
+            pin: 45, "D1N", "input", -700, -1500, -600, -1500
+            pin: 46, "D0P", "input", -700, -1800, -600, -1800
+            pin: 47, "D0N", "input", -700, -1700, -600, -1700
+            pin: 50, "~{IRQ2}", "input", 700, 600, 600, 600
+            pin: 51, "~{IRQ1}", "input", 700, 500, 600, 500
+            pin: 52, "SDIO", "io", 700, 700, 600, 700
+            pin: 53, "SCLK", "input", 700, 800, 600, 800
+            pin: 54, "~{CS}", "input", 700, 900, 600, 900
+            pin: 55, "AVDD33", "power_input", 100, -2400, 100, -2300
+            pin: 56, "IOUT2P", "output", 700, -800, 600, -800
+            pin: 57, "IOUT2N", "output", 700, -700, 600, -700
+            pin: 61, "DACCLKN", "input", -700, 2100, -600, 2100
+            pin: 62, "DACCLKP", "input", -700, 2000, -600, 2000
+            pin: 66, "IOUT1N", "output", 700, -1300, 600, -1300
+            pin: 67, "IOUT1P", "output", 700, -1400, 600, -1400
+            pin: 69, "FSADJ", "input", 700, 0, 600, 0
+            pin: 70, "REFIO", "input", 700, 100, 600, 100
+            pin: 73, "AVSS", "power_input", 0, 2400, 0, 2300
+            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-72-1EP_10x10mm_P0.5mm_EP6.15x6.15mm"
             description: "1.6GSPS 16bit dual-channel DAC, LFCSP-72"
@@ -1181,35 +1181,35 @@ def AD9744():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -900, 1000, 1800
-            pin: 1, input, "D13", -600, 600, -500, 600
-            pin: 2, input, "D12", -600, 500, -500, 500
-            pin: 3, input, "D11", -600, 400, -500, 400
-            pin: 4, input, "D10", -600, 300, -500, 300
-            pin: 5, input, "D9", -600, 200, -500, 200
-            pin: 6, input, "D8", -600, 100, -500, 100
-            pin: 7, input, "D7", -600, 0, -500, 0
-            pin: 8, input, "D6", -600, -100, -500, -100
-            pin: 9, input, "D5", -600, -200, -500, -200
-            pin: 10, input, "D4", -600, -300, -500, -300
-            pin: 11, input, "D3", -600, -400, -500, -400
-            pin: 12, input, "D2", -600, -500, -500, -500
-            pin: 13, input, "D1", -600, -600, -500, -600
-            pin: 14, input, "D0", -600, -700, -500, -700
-            pin: 15, input, "SLEEP", 600, -100, 500, -100
-            pin: 16, input, "REFLO", 600, 600, 500, 600
-            pin: 17, input, "REFIO", 600, 500, 500, 500
-            pin: 18, input, "FS_ADJ", 600, 100, 500, 100
-            pin: 20, power, "AGND", -100, 1000, -100, 900
-            pin: 21, output, "IOUTB", 600, -400, 500, -400
-            pin: 22, output, "IOUTA", 600, -500, 500, -500
-            pin: 24, power, "AVDD", 0, -1000, 0, -900
-            pin: 25, input, "MODE", 600, 0, 500, 0
-            pin: 26, power, "DGND", 0, 1000, 0, 900
-            pin: 27, power, "DVDD", -100, -1000, -100, -900
-            pin: 28, input, "CLK", -600, 800, -500, 800
-            label: params.refdes, -400, 950, anchor="center", vanchor="center"
+            pin: 1, "D13", "input", -600, 600, -500, 600
+            pin: 2, "D12", "input", -600, 500, -500, 500
+            pin: 3, "D11", "input", -600, 400, -500, 400
+            pin: 4, "D10", "input", -600, 300, -500, 300
+            pin: 5, "D9", "input", -600, 200, -500, 200
+            pin: 6, "D8", "input", -600, 100, -500, 100
+            pin: 7, "D7", "input", -600, 0, -500, 0
+            pin: 8, "D6", "input", -600, -100, -500, -100
+            pin: 9, "D5", "input", -600, -200, -500, -200
+            pin: 10, "D4", "input", -600, -300, -500, -300
+            pin: 11, "D3", "input", -600, -400, -500, -400
+            pin: 12, "D2", "input", -600, -500, -500, -500
+            pin: 13, "D1", "input", -600, -600, -500, -600
+            pin: 14, "D0", "input", -600, -700, -500, -700
+            pin: 15, "SLEEP", "input", 600, -100, 500, -100
+            pin: 16, "REFLO", "input", 600, 600, 500, 600
+            pin: 17, "REFIO", "input", 600, 500, 500, 500
+            pin: 18, "FS_ADJ", "input", 600, 100, 500, 100
+            pin: 20, "AGND", "power_reference", -100, 1000, -100, 900
+            pin: 21, "IOUTB", "output", 600, -400, 500, -400
+            pin: 22, "IOUTA", "output", 600, -500, 500, -500
+            pin: 24, "AVDD", "power_input", 0, -1000, 0, -900
+            pin: 25, "MODE", "input", 600, 0, 500, 0
+            pin: 26, "DGND", "power_reference", 0, 1000, 0, 900
+            pin: 27, "DVDD", "power_input", -100, -1000, -100, -900
+            pin: 28, "CLK", "input", -600, 800, -500, 800
+            label: params.refdes, -400, 950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
             description: "210MSPS 14bit DAC, TSSOP-28"
@@ -1222,25 +1222,25 @@ def ADS7830():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, input, "CH0", -500, -400, -400, -400
-            pin: 2, input, "CH1", -500, -300, -400, -300
-            pin: 3, input, "CH2", -500, -200, -400, -200
-            pin: 4, input, "CH3", -500, -100, -400, -100
-            pin: 5, input, "CH4", -500, 0, -400, 0
-            pin: 6, input, "CH5", -500, 100, -400, 100
-            pin: 7, input, "CH6", -500, 200, -400, 200
-            pin: 8, input, "CH7", -500, 300, -400, 300
-            pin: 9, power, "GND", 0, 600, 0, 500
-            pin: 10, io, "REFin/REFout", 500, 0, 400, 0
-            pin: 11, input, "COM", -500, 400, -400, 400
-            pin: 12, input, "A0", 500, 300, 400, 300
-            pin: 13, input, "A1", 500, 200, 400, 200
-            pin: 14, input, "SCL", 500, -300, 400, -300
-            pin: 15, io, "SDA", 500, -400, 400, -400
-            pin: 16, power, "VDD", 0, -600, 0, -500
-            label: params.refdes, -400, -540, anchor="center", vanchor="center"
+            pin: 1, "CH0", "input", -500, -400, -400, -400
+            pin: 2, "CH1", "input", -500, -300, -400, -300
+            pin: 3, "CH2", "input", -500, -200, -400, -200
+            pin: 4, "CH3", "input", -500, -100, -400, -100
+            pin: 5, "CH4", "input", -500, 0, -400, 0
+            pin: 6, "CH5", "input", -500, 100, -400, 100
+            pin: 7, "CH6", "input", -500, 200, -400, 200
+            pin: 8, "CH7", "input", -500, 300, -400, 300
+            pin: 9, "GND", "power_reference", 0, 600, 0, 500
+            pin: 10, "REFin/REFout", "io", 500, 0, 400, 0
+            pin: 11, "COM", "input", -500, 400, -400, 400
+            pin: 12, "A0", "input", 500, 300, 400, 300
+            pin: 13, "A1", "input", 500, 200, 400, 200
+            pin: 14, "SCL", "input", 500, -300, 400, -300
+            pin: 15, "SDA", "io", 500, -400, 400, -400
+            pin: 16, "VDD", "power_input", 0, -600, 0, -500
+            label: params.refdes, -400, -540, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Single-supply, 8bit, 8 ch, SAR, 70kHz SR, 2.7 - 5 VDD, I2C, TSSOP-16"
@@ -1253,19 +1253,19 @@ def CS434xNegativexZZ():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "SDIN", -500, -200, -400, -200
-            pin: 2, input, "~{DEM}/SCLK", -500, -100, -400, -100
-            pin: 3, input, "LRCK", -500, 0, -400, 0
-            pin: 4, input, "MCLK", -500, 200, -400, 200
-            pin: 5, "VQ", 500, 200, 400, 200
-            pin: 6, "FILT+", 500, 100, 400, 100
-            pin: 7, output, "AOUTL", 500, -200, 400, -200
-            pin: 8, power, "AGND", 0, 400, 0, 300
-            pin: 9, power, "VA", 0, -400, 0, -300
-            pin: 10, output, "AOUTR", 500, -100, 400, -100
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "SDIN", "input", -500, -200, -400, -200
+            pin: 2, "~{DEM}/SCLK", "input", -500, -100, -400, -100
+            pin: 3, "LRCK", "input", -500, 0, -400, 0
+            pin: 4, "MCLK", "input", -500, 200, -400, 200
+            pin: 5, "VQ", "passive", 500, 200, 400, 200
+            pin: 6, "FILT+", "passive", 500, 100, 400, 100
+            pin: 7, "AOUTL", "output", 500, -200, 400, -200
+            pin: 8, "AGND", "power_reference", 0, 400, 0, 300
+            pin: 9, "VA", "power_input", 0, -400, 0, -300
+            pin: 10, "AOUTR", "output", 500, -100, 400, -100
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
             description: "24-Bit, 192-kHz Stereo D/A Converter, TSSOP-10"
@@ -1278,25 +1278,25 @@ def DAC08():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -650, 900, 1300
-            pin: 1, input, "VLC", 600, -500, 450, -500
-            pin: 2, output, "I+", 600, -200, 450, -200
-            pin: 3, power, "V-", 0, 800, 0, 650
-            pin: 4, output, "I-", 600, 0, 450, 0
-            pin: 5, input, "B0", -600, -500, -450, -500
-            pin: 6, input, "B1", -600, -400, -450, -400
-            pin: 7, input, "B2", -600, -300, -450, -300
-            pin: 8, input, "B3", -600, -200, -450, -200
-            pin: 9, input, "B4", -600, -100, -450, -100
-            pin: 10, input, "B5", -600, 0, -450, 0
-            pin: 11, input, "B6", -600, 100, -450, 100
-            pin: 12, input, "B7", -600, 200, -450, 200
-            pin: 13, power, "V+", 0, -800, 0, -650
-            pin: 14, input, "R+", 600, 200, 450, 200
-            pin: 15, input, "R-", 600, 400, 450, 400
-            pin: 16, input, "CMP", -600, 500, -450, 500
-            label: params.refdes, -450, -700, anchor="center", vanchor="center"
+            pin: 1, "VLC", "input", 600, -500, 450, -500
+            pin: 2, "I+", "output", 600, -200, 450, -200
+            pin: 3, "V-", "power_input", 0, 800, 0, 650
+            pin: 4, "I-", "output", 600, 0, 450, 0
+            pin: 5, "B0", "input", -600, -500, -450, -500
+            pin: 6, "B1", "input", -600, -400, -450, -400
+            pin: 7, "B2", "input", -600, -300, -450, -300
+            pin: 8, "B3", "input", -600, -200, -450, -200
+            pin: 9, "B4", "input", -600, -100, -450, -100
+            pin: 10, "B5", "input", -600, 0, -450, 0
+            pin: 11, "B6", "input", -600, 100, -450, 100
+            pin: 12, "B7", "input", -600, 200, -450, 200
+            pin: 13, "V+", "power_input", 0, -800, 0, -650
+            pin: 14, "R+", "input", 600, 200, 450, 200
+            pin: 15, "R-", "input", 600, 400, 450, 400
+            pin: 16, "CMP", "input", -600, 500, -450, 500
+            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
         params:
             description: "DA Converter 8 bits"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/DAC08.pdf"
@@ -1308,15 +1308,15 @@ def DAC081C081CIMK():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, output, "VOUT", 400, 0, 300, 0
-            pin: 2, power, "VA", 0, -300, 0, -200
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, io, "SDA", -400, 0, -300, 0
-            pin: 5, input, "SCL", -400, -100, -300, -100
-            pin: 6, input, "ADR0", -400, 100, -300, 100
-            label: params.refdes, 100, -350, anchor="center", vanchor="center"
+            pin: 1, "VOUT", "output", 400, 0, 300, 0
+            pin: 2, "VA", "power_input", 0, -300, 0, -200
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "SDA", "io", -400, 0, -300, 0
+            pin: 5, "SCL", "input", -400, -100, -300, -100
+            pin: 6, "ADR0", "input", -400, 100, -300, 100
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "8-bit Micropower DAC with I2C-Compatible Interface, SOT-23-6"
@@ -1329,7 +1329,7 @@ def DAC1007LCN():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -1000, -1000, 2000, 2000
             rect: 675, -250, 50, 100
             line: -850, -600, -400, -600
@@ -1415,33 +1415,33 @@ def DAC1007LCN():
             path: "M", 750, -425, "L", 750, -375, "L", 775, -400, "L", 750, -425
             path: "M", 750, -325, "L", 750, -275, "L", 775, -300, "L", 750, -325
             path: "M", 750, -125, "L", 750, -75, "L", 725, -100, "L", 750, -125
-            label: "1st", -325, 400, anchor="center", vanchor="center"
+            label: "1st", -325, 400, anchor="middle", vanchor="middle"
             label: "BYTE
-STROBE", -250, 525, anchor="center", vanchor="center"
-            label: "2st", -175, 400, anchor="center", vanchor="center"
+STROBE", -250, 525, anchor="middle", vanchor="middle"
+            label: "2st", -175, 400, anchor="middle", vanchor="middle"
             label: "XFER
-STROBE", 100, 450, anchor="center", vanchor="center"
-            pin: 1, input, "~{CS}", -1100, 400, -1000, 400
-            pin: 2, input, "~{WR}", -1100, 500, -1000, 500
-            pin: 3, input, "Byte1/~{Byte2}", -1100, 600, -1000, 600
-            pin: 4, input, "~{XFER}", -1100, 700, -1000, 700
-            pin: 5, input, "DI5", -1100, -200, -1000, -200
-            pin: 6, input, "DI6", -1100, -100, -1000, -100
-            pin: 7, input, "DI7", -1100, 0, -1000, 0
-            pin: 8, input, "DI8", -1100, 100, -1000, 100
-            pin: 9, input, "DI9(MSB)", -1100, 200, -1000, 200
-            pin: 10, power, "GND", 0, 1100, 0, 1000
-            pin: 11, output, "I_{OUT}2", 1100, -400, 1000, -400
-            pin: 12, output, "I_{OUT}1", 1100, -300, 1000, -300
-            pin: 13, input, "V_{REF}", 1100, -600, 1000, -600
-            pin: 14, input, "R_{FB}", 1100, -100, 1000, -100
-            pin: 15, input, "DI0(LSB)", -1100, -700, -1000, -700
-            pin: 16, input, "DI1", -1100, -600, -1000, -600
-            pin: 17, input, "DI2", -1100, -500, -1000, -500
-            pin: 18, input, "DI3", -1100, -400, -1000, -400
-            pin: 19, input, "DI4", -1100, -300, -1000, -300
-            pin: 20, power, "VCC", 0, -1100, 0, -1000
-            label: params.refdes, -975, -1050, anchor="center", vanchor="center"
+STROBE", 100, 450, anchor="middle", vanchor="middle"
+            pin: 1, "~{CS}", "input", -1100, 400, -1000, 400
+            pin: 2, "~{WR}", "input", -1100, 500, -1000, 500
+            pin: 3, "Byte1/~{Byte2}", "input", -1100, 600, -1000, 600
+            pin: 4, "~{XFER}", "input", -1100, 700, -1000, 700
+            pin: 5, "DI5", "input", -1100, -200, -1000, -200
+            pin: 6, "DI6", "input", -1100, -100, -1000, -100
+            pin: 7, "DI7", "input", -1100, 0, -1000, 0
+            pin: 8, "DI8", "input", -1100, 100, -1000, 100
+            pin: 9, "DI9(MSB)", "input", -1100, 200, -1000, 200
+            pin: 10, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 11, "I_{OUT}2", "output", 1100, -400, 1000, -400
+            pin: 12, "I_{OUT}1", "output", 1100, -300, 1000, -300
+            pin: 13, "V_{REF}", "input", 1100, -600, 1000, -600
+            pin: 14, "R_{FB}", "input", 1100, -100, 1000, -100
+            pin: 15, "DI0(LSB)", "input", -1100, -700, -1000, -700
+            pin: 16, "DI1", "input", -1100, -600, -1000, -600
+            pin: 17, "DI2", "input", -1100, -500, -1000, -500
+            pin: 18, "DI3", "input", -1100, -400, -1000, -400
+            pin: 19, "DI4", "input", -1100, -300, -1000, -300
+            pin: 20, "VCC", "power_input", 0, -1100, 0, -1000
+            label: params.refdes, -975, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-20_W7.62mm"
             description: "Double-Buffered D to A Converters, DIP-20"
@@ -1454,22 +1454,22 @@ def DAC1220E():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, power, "DVDD", -100, -500, -100, -400
-            pin: 2, output, "XOUT", 500, 100, 400, 100
-            pin: 3, input, "XIN", 500, 300, 400, 300
-            pin: 4, power, "DGND", -100, 500, -100, 400
-            pin: 5, power, "AVDD", 100, -500, 100, -400
-            pin: 9, "C1", -500, -100, -400, -100
-            pin: 10, "C2", 500, -100, 400, -100
-            pin: 11, output, "VOUT", 500, -300, 400, -300
-            pin: 12, input, "VREF", -500, -300, -400, -300
-            pin: 13, power, "AGND", 100, 500, 100, 400
-            pin: 14, input, "~{CS}", -500, 100, -400, 100
-            pin: 15, io, "SDIO", -500, 200, -400, 200
-            pin: 16, input, "SCLK", -500, 300, -400, 300
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "DVDD", "power_input", -100, -500, -100, -400
+            pin: 2, "XOUT", "output", 500, 100, 400, 100
+            pin: 3, "XIN", "input", 500, 300, 400, 300
+            pin: 4, "DGND", "power_reference", -100, 500, -100, 400
+            pin: 5, "AVDD", "power_input", 100, -500, 100, -400
+            pin: 9, "C1", "passive", -500, -100, -400, -100
+            pin: 10, "C2", "passive", 500, -100, 400, -100
+            pin: 11, "VOUT", "output", 500, -300, 400, -300
+            pin: 12, "VREF", "input", -500, -300, -400, -300
+            pin: 13, "AGND", "power_reference", 100, 500, 100, 400
+            pin: 14, "~{CS}", "input", -500, 100, -400, 100
+            pin: 15, "SDIO", "io", -500, 200, -400, 200
+            pin: 16, "SCLK", "input", -500, 300, -400, 300
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
             description: "20-Bit , Low-Power Digital-to-Analog Converter, SSOP-16"
@@ -1482,15 +1482,15 @@ def DAC5311xDCK():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "~{SYNC}", -400, 100, -300, 100
-            pin: 2, input, "SCLK", -400, 0, -300, 0
-            pin: 3, input, "DIN", -400, -100, -300, -100
-            pin: 4, power, "AVDD/AVREF", 0, -500, 0, -400
-            pin: 5, power, "GND", 0, 500, 0, 400
-            pin: 6, output, "VOUT", 400, 0, 300, 0
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "~{SYNC}", "input", -400, 100, -300, 100
+            pin: 2, "SCLK", "input", -400, 0, -300, 0
+            pin: 3, "DIN", "input", -400, -100, -300, -100
+            pin: 4, "AVDD/AVREF", "power_input", 0, -500, 0, -400
+            pin: 5, "GND", "power_reference", 0, 500, 0, 400
+            pin: 6, "VOUT", "output", 400, 0, 300, 0
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "8-Bit, Single-Channel, Voltage Output, Serial Interface Digital-to-Analog Converters, SC-70"
@@ -1503,25 +1503,25 @@ def DAC5578xPW():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, input, "~{LDAC}", -400, -400, -300, -400
-            pin: 2, input, "ADDR0", -400, 100, -300, 100
-            pin: 3, power, "AVDD", 0, -600, 0, -500
-            pin: 4, output, "VOUTA", 400, -300, 300, -300
-            pin: 5, output, "VOUTC", 400, -100, 300, -100
-            pin: 6, output, "VOUTE", 400, 100, 300, 100
-            pin: 7, output, "VOUTG", 400, 300, 300, 300
-            pin: 8, input, "VREFIN", -400, 0, -300, 0
-            pin: 9, input, "~{CLR}", -400, -300, -300, -300
-            pin: 10, output, "VOUTH", 400, 400, 300, 400
-            pin: 11, output, "VOUTF", 400, 200, 300, 200
-            pin: 12, output, "VOUTD", 400, 0, 300, 0
-            pin: 13, output, "VOUTB", 400, -200, 300, -200
-            pin: 14, power, "GND", 0, 600, 0, 500
-            pin: 15, io, "SDA", -400, 400, -300, 400
-            pin: 16, input, "SCL", -400, 300, -300, 300
-            label: params.refdes, -300, -550, anchor="center", vanchor="center"
+            pin: 1, "~{LDAC}", "input", -400, -400, -300, -400
+            pin: 2, "ADDR0", "input", -400, 100, -300, 100
+            pin: 3, "AVDD", "power_input", 0, -600, 0, -500
+            pin: 4, "VOUTA", "output", 400, -300, 300, -300
+            pin: 5, "VOUTC", "output", 400, -100, 300, -100
+            pin: 6, "VOUTE", "output", 400, 100, 300, 100
+            pin: 7, "VOUTG", "output", 400, 300, 300, 300
+            pin: 8, "VREFIN", "input", -400, 0, -300, 0
+            pin: 9, "~{CLR}", "input", -400, -300, -300, -300
+            pin: 10, "VOUTH", "output", 400, 400, 300, 400
+            pin: 11, "VOUTF", "output", 400, 200, 300, 200
+            pin: 12, "VOUTD", "output", 400, 0, 300, 0
+            pin: 13, "VOUTB", "output", 400, -200, 300, -200
+            pin: 14, "GND", "power_reference", 0, 600, 0, 500
+            pin: 15, "SDA", "io", -400, 400, -300, 400
+            pin: 16, "SCL", "input", -400, 300, -300, 300
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "8-Bit, Octal-Channel, Ultra-Low Glitch, Voltage Output, Two-Wire Interface Digital-to-Analog Converters, TSSOP-16"
@@ -1534,29 +1534,29 @@ def DAC5578xRGE():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 2, power, "AVDD", 0, -600, 0, -500
-            pin: 3, output, "VOUTA", 400, -300, 300, -300
-            pin: 4, output, "VOUTC", 400, -100, 300, -100
-            pin: 5, output, "VOUTE", 400, 100, 300, 100
-            pin: 6, output, "VOUTG", 400, 300, 300, 300
-            pin: 8, input, "VREFIN", -400, 0, -300, 0
-            pin: 9, input, "RSTSEL", -400, -200, -300, -200
-            pin: 10, input, "ADDR1", -400, 200, -300, 200
-            pin: 11, input, "ADDR0", -400, 100, -300, 100
-            pin: 12, input, "~{CLR}", -400, -300, -300, -300
-            pin: 13, output, "VOUTH", 400, 400, 300, 400
-            pin: 14, output, "VOUTF", 400, 200, 300, 200
-            pin: 15, output, "VOUTD", 400, 0, 300, 0
-            pin: 16, output, "VOUTB", 400, -200, 300, -200
-            pin: 17, power, "GND", 0, 600, 0, 500
-            pin: 19, io, "SDA", -400, 400, -300, 400
-            pin: 20, input, "SCL", -400, 300, -300, 300
-            pin: 21, input, "TWOC", -400, -100, -300, -100
-            pin: 22, input, "~{LDAC}", -400, -400, -300, -400
-            pin: 25, "EP", -100, 600, -100, 500
-            label: params.refdes, -300, -550, anchor="center", vanchor="center"
+            pin: 2, "AVDD", "power_input", 0, -600, 0, -500
+            pin: 3, "VOUTA", "output", 400, -300, 300, -300
+            pin: 4, "VOUTC", "output", 400, -100, 300, -100
+            pin: 5, "VOUTE", "output", 400, 100, 300, 100
+            pin: 6, "VOUTG", "output", 400, 300, 300, 300
+            pin: 8, "VREFIN", "input", -400, 0, -300, 0
+            pin: 9, "RSTSEL", "input", -400, -200, -300, -200
+            pin: 10, "ADDR1", "input", -400, 200, -300, 200
+            pin: 11, "ADDR0", "input", -400, 100, -300, 100
+            pin: 12, "~{CLR}", "input", -400, -300, -300, -300
+            pin: 13, "VOUTH", "output", 400, 400, 300, 400
+            pin: 14, "VOUTF", "output", 400, 200, 300, 200
+            pin: 15, "VOUTD", "output", 400, 0, 300, 0
+            pin: 16, "VOUTB", "output", 400, -200, 300, -200
+            pin: 17, "GND", "power_reference", 0, 600, 0, 500
+            pin: 19, "SDA", "io", -400, 400, -300, 400
+            pin: 20, "SCL", "input", -400, 300, -300, 300
+            pin: 21, "TWOC", "input", -400, -100, -300, -100
+            pin: 22, "~{LDAC}", "input", -400, -400, -300, -400
+            pin: 25, "EP", "passive", -100, 600, -100, 500
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
             description: "8-Bit, Octal-Channel, Ultra-Low Glitch, Voltage Output, Two-Wire Interface Digital-to-Analog Converters, QFN-24"
@@ -1569,17 +1569,17 @@ def DAC7513_DCN():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -350, 900, 700
-            pin: 1, output, "VOUT", 600, -200, 450, -200
-            pin: 2, input, "VFB", 600, 0, 450, 0
-            pin: 3, input, "VREF", 600, 200, 450, 200
-            pin: 4, power, "VCC", 0, -500, 0, -350
-            pin: 5, power, "GND", 0, 500, 0, 350
-            pin: 6, input, "DIN", -600, -200, -450, -200
-            pin: 7, input, "SCLK", -600, 0, -450, 0
-            pin: 8, input, "~{SYNC}", -600, 200, -450, 200
-            label: params.refdes, -100, -475, anchor="center", vanchor="center"
+            pin: 1, "VOUT", "output", 600, -200, 450, -200
+            pin: 2, "VFB", "input", 600, 0, 450, 0
+            pin: 3, "VREF", "input", 600, 200, 450, 200
+            pin: 4, "VCC", "power_input", 0, -500, 0, -350
+            pin: 5, "GND", "power_reference", 0, 500, 0, 350
+            pin: 6, "DIN", "input", -600, -200, -450, -200
+            pin: 7, "SCLK", "input", -600, 0, -450, 0
+            pin: 8, "~{SYNC}", "input", -600, 200, -450, 200
+            label: params.refdes, -100, -475, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-8"
             description: "Low-Power, Rail-to-Rail Output, 12-Bit Serial Input DAC"
@@ -1592,19 +1592,19 @@ def DAC80502():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 900
-            pin: 1, power, "VDD", 0, -500, 0, -400
-            pin: 2, output, "VOUTA", 500, 0, 400, 0
-            pin: 3, input, "RSTSEL", -500, -100, -400, -100
-            pin: 4, power, "AGND", 0, 600, 0, 500
-            pin: 5, input, "SPI2C", -500, -200, -400, -200
-            pin: 6, input, "SCLK/SCL", -500, 200, -400, 200
-            pin: 7, input, "~{SYNC}/A0", -500, 300, -400, 300
-            pin: 8, io, "SDIN/SDA", -500, 100, -400, 100
-            pin: 9, output, "VOUTB", 500, 200, 400, 200
-            pin: 10, io, "VREFIO", 500, -200, 400, -200
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -500, 0, -400
+            pin: 2, "VOUTA", "output", 500, 0, 400, 0
+            pin: 3, "RSTSEL", "input", -500, -100, -400, -100
+            pin: 4, "AGND", "power_reference", 0, 600, 0, 500
+            pin: 5, "SPI2C", "input", -500, -200, -400, -200
+            pin: 6, "SCLK/SCL", "input", -500, 200, -400, 200
+            pin: 7, "~{SYNC}/A0", "input", -500, 300, -400, 300
+            pin: 8, "SDIN/SDA", "io", -500, 100, -400, 100
+            pin: 9, "VOUTB", "output", 500, 200, 400, 200
+            pin: 10, "VREFIO", "io", 500, -200, 400, -200
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Texas_DRX_WSON-10_2.5x2.5mm_P0.5mm"
             description: "16-bit dual-channel voltage output DAC, 2.5V 5ppm/°C internal reference, WSON-10"
@@ -1617,26 +1617,26 @@ def DAC80504():
     return create component:
         pins: 17
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
-            pin: 1, io, "REF", 500, 500, 400, 500
-            pin: 2, output, "OUT0", 500, -500, 400, -500
-            pin: 3, output, "OUT1", 500, -300, 400, -300
-            pin: 4, output, "OUT2", 500, -100, 400, -100
-            pin: 5, output, "OUT3", 500, 100, 400, 100
-            pin: 6, power, "GND", 100, 700, 100, 600
-            pin: 7, power, "VDD", 100, -700, 100, -600
-            pin: 8, input, "GAIN", -500, -500, -400, -500
-            pin: 9, input, "RSTSEL", -500, -400, -400, -400
-            pin: 10, input, "REFDIV", -500, -300, -400, -300
-            pin: 11, input, "~{LDAC}", -500, 0, -400, 0
-            pin: 12, input, "~{CS}", -500, 400, -400, 400
-            pin: 13, input, "SCLK", -500, 500, -400, 500
-            pin: 14, input, "SDI", -500, 300, -400, 300
-            pin: 15, output, "SDO/~{ALARM}", 500, 300, 400, 300
-            pin: 16, power, "VIO", -100, -700, -100, -600
-            pin: 17, "EP", -100, 700, -100, 600
-            label: params.refdes, -480, -650, anchor="center", vanchor="center"
+            pin: 1, "REF", "io", 500, 500, 400, 500
+            pin: 2, "OUT0", "output", 500, -500, 400, -500
+            pin: 3, "OUT1", "output", 500, -300, 400, -300
+            pin: 4, "OUT2", "output", 500, -100, 400, -100
+            pin: 5, "OUT3", "output", 500, 100, 400, 100
+            pin: 6, "GND", "power_reference", 100, 700, 100, 600
+            pin: 7, "VDD", "power_input", 100, -700, 100, -600
+            pin: 8, "GAIN", "input", -500, -500, -400, -500
+            pin: 9, "RSTSEL", "input", -500, -400, -400, -400
+            pin: 10, "REFDIV", "input", -500, -300, -400, -300
+            pin: 11, "~{LDAC}", "input", -500, 0, -400, 0
+            pin: 12, "~{CS}", "input", -500, 400, -400, 400
+            pin: 13, "SCLK", "input", -500, 500, -400, 500
+            pin: 14, "SDI", "input", -500, 300, -400, 300
+            pin: 15, "SDO/~{ALARM}", "output", 500, 300, 400, 300
+            pin: 16, "VIO", "power_input", -100, -700, -100, -600
+            pin: 17, "EP", "passive", -100, 700, -100, 600
+            label: params.refdes, -480, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_RTE0016D_WQFN-16-1EP_3x3mm_P0.5mm_EP0.8x0.8mm_ThermalVias"
             description: "16-bit quad-channel voltage output DAC, 2.5V 2ppm/°C internal reference, WQFN-16"
@@ -1649,25 +1649,25 @@ def DAC8165():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             rect: -400, -800, 800, 1400
-            pin: 1, output, "VOUTA", 500, -500, 400, -500
-            pin: 2, output, "VOUTB", 500, -400, 400, -400
-            pin: 3, io, "VREFH/VREFOUT", -500, 0, -400, 0
-            pin: 4, power, "AVDD", -100, -900, -100, -800
-            pin: 5, input, "VREFL", -500, 100, -400, 100
-            pin: 6, power, "GND", 0, 700, 0, 600
-            pin: 7, output, "VOUTC", 500, -300, 400, -300
-            pin: 8, output, "VOUTD", 500, -200, 400, -200
-            pin: 9, input, "~{SYNC}", -500, -400, -400, -400
-            pin: 10, input, "SCLK", -500, -300, -400, -300
-            pin: 11, input, "DIN", -500, -200, -400, -200
-            pin: 12, power, "IOVDD", 100, -900, 100, -800
-            pin: 13, input, "~{RST}", -500, 300, -400, 300
-            pin: 14, input, "RSTSEL", -500, 400, -400, 400
-            pin: 15, input, "~{ENABLE}", -500, 500, -400, 500
-            pin: 16, input, "LDAC", -500, -500, -400, -500
-            label: params.refdes, -350, -850, anchor="center", vanchor="center"
+            pin: 1, "VOUTA", "output", 500, -500, 400, -500
+            pin: 2, "VOUTB", "output", 500, -400, 400, -400
+            pin: 3, "VREFH/VREFOUT", "io", -500, 0, -400, 0
+            pin: 4, "AVDD", "power_input", -100, -900, -100, -800
+            pin: 5, "VREFL", "input", -500, 100, -400, 100
+            pin: 6, "GND", "power_reference", 0, 700, 0, 600
+            pin: 7, "VOUTC", "output", 500, -300, 400, -300
+            pin: 8, "VOUTD", "output", 500, -200, 400, -200
+            pin: 9, "~{SYNC}", "input", -500, -400, -400, -400
+            pin: 10, "SCLK", "input", -500, -300, -400, -300
+            pin: 11, "DIN", "input", -500, -200, -400, -200
+            pin: 12, "IOVDD", "power_input", 100, -900, 100, -800
+            pin: 13, "~{RST}", "input", -500, 300, -400, 300
+            pin: 14, "RSTSEL", "input", -500, 400, -400, 400
+            pin: 15, "~{ENABLE}", "input", -500, 500, -400, 500
+            pin: 16, "LDAC", "input", -500, -500, -400, -500
+            label: params.refdes, -350, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "14-bit quad-channel voltage output DAC with 2.5V internal reference"
@@ -1680,7 +1680,7 @@ def DAC8501E():
     return create component:
         pins: 8
         display: create graphic (params):
-            label: "DAC", 25, 25, anchor="center", vanchor="center"
+            label: "DAC", 25, 25, anchor="middle", vanchor="middle"
             line: 150, 25, 250, 25
             path: "M", 150, 25, "L", 100, -50, "L", -75, -50, "L", -75, 100, "L", 100, 100, "L", 150, 25
             path: "M", 250, -25, "L", 200, -25, "L", 200, -150
@@ -1691,18 +1691,18 @@ def DAC8501E():
             path: "M", -100, -300, "L", -100, -275, "L", 25, -275, "L", 25, -50
             path: "M", 375, 0, "L", 485, 0, "L", 485, 100, "L", 500, 100
             path: "M", 500, -100, "L", 485, -100, "L", 485, -150, "L", 200, -150
-            label: "CTRL", -225, 200, anchor="center", vanchor="center"
-            label: "-", 275, -25, anchor="center", vanchor="center"
-            label: "+", 275, 25, anchor="center", vanchor="center"
-            pin: 1, power, "V_{DD}", 100, -400, 100, -300
-            pin: 2, input, "V_{REF}", -100, -400, -100, -300
-            pin: 3, input, "V_{FB}", 600, -100, 500, -100
-            pin: 4, output, "V_{OUT}", 600, 100, 500, 100
-            pin: 5, input, "~{SYNC}", -600, 100, -500, 100
-            pin: 6, input, "SCLK", -600, -100, -500, -100
-            pin: 7, input, "D_{IN}", -600, 0, -500, 0
-            pin: 8, power, "GND", 0, 400, 0, 300
-            label: params.refdes, 250, -350, anchor="center", vanchor="center"
+            label: "CTRL", -225, 200, anchor="middle", vanchor="middle"
+            label: "-", 275, -25, anchor="middle", vanchor="middle"
+            label: "+", 275, 25, anchor="middle", vanchor="middle"
+            pin: 1, "V_{DD}", "power_input", 100, -400, 100, -300
+            pin: 2, "V_{REF}", "input", -100, -400, -100, -300
+            pin: 3, "V_{FB}", "input", 600, -100, 500, -100
+            pin: 4, "V_{OUT}", "output", 600, 100, 500, 100
+            pin: 5, "~{SYNC}", "input", -600, 100, -500, 100
+            pin: 6, "SCLK", "input", -600, -100, -500, -100
+            pin: 7, "D_{IN}", "input", -600, 0, -500, 0
+            pin: 8, "GND", "power_reference", 0, 400, 0, 300
+            label: params.refdes, 250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "16-bit DAC, Voltage Output, Rail-to-Rail Output, SPI interface, MSOP-8 3x3mm package"
@@ -1719,7 +1719,7 @@ def DAC8532xDGK():
             line: 129, -50, 120, -50
             line: 205, -50, 205, -35
             line: 205, 25, 205, 40
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 900, 600
             path: "M", 120, -50, "L", 20, -100, "L", 20, 0, "L", 120, -50
             line: 148, -56, 170, -75
@@ -1729,17 +1729,17 @@ def DAC8532xDGK():
             circle: 180, -50, 10
             circle: 205, -25, 10
             circle: 205, 15, 10
-            label: "DAC", -80, -50, anchor="center", vanchor="center"
-            label: "...", 30, 50, anchor="center", vanchor="center"
-            pin: 1, power, "V_{DD}", 0, -400, 0, -300
-            pin: 2, power, "V_{REF}", 200, -400, 200, -300
-            pin: 3, output, "V_{OUT}B", 600, 0, 500, 0
-            pin: 4, output, "V_{OUT}A", 600, -100, 500, -100
-            pin: 5, input, "~{SYNC}", -500, 100, -400, 100
-            pin: 6, input, "SCLK", -500, 0, -400, 0
-            pin: 7, input, "D_{IN}", -500, -100, -400, -100
-            pin: 8, power, "GND", 0, 400, 0, 300
-            label: params.refdes, -360, -360, anchor="center", vanchor="center"
+            label: "DAC", -80, -50, anchor="middle", vanchor="middle"
+            label: "...", 30, 50, anchor="middle", vanchor="middle"
+            pin: 1, "V_{DD}", "power_input", 0, -400, 0, -300
+            pin: 2, "V_{REF}", "power_input", 200, -400, 200, -300
+            pin: 3, "V_{OUT}B", "output", 600, 0, 500, 0
+            pin: 4, "V_{OUT}A", "output", 600, -100, 500, -100
+            pin: 5, "~{SYNC}", "input", -500, 100, -400, 100
+            pin: 6, "SCLK", "input", -500, 0, -400, 0
+            pin: 7, "D_{IN}", "input", -500, -100, -400, -100
+            pin: 8, "GND", "power_reference", 0, 400, 0, 300
+            label: params.refdes, -360, -360, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
             description: "Dual Channel, 16-bit, Low Power, Serial Input Digital-To-Analog Converter, VDD = 2.7..5.5V, up to 30MHz (VDD = 5V), VSSOP-8"
@@ -1752,17 +1752,17 @@ def DAC8552():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "V_{DD}", 0, -400, 0, -300
-            pin: 2, power, "V_{REF}", 200, -400, 200, -300
-            pin: 3, output, "V_{OUT}B", 400, 200, 300, 200
-            pin: 4, output, "V_{OUT}A", 400, 100, 300, 100
-            pin: 5, input, "~{SYNC}", -400, 200, -300, 200
-            pin: 6, input, "SCLK", -400, -100, -300, -100
-            pin: 7, input, "D_{IN}", -400, -200, -300, -200
-            pin: 8, power, "GND", 0, 400, 0, 300
-            label: params.refdes, 280, -430, anchor="center", vanchor="center"
+            pin: 1, "V_{DD}", "power_input", 0, -400, 0, -300
+            pin: 2, "V_{REF}", "power_input", 200, -400, 200, -300
+            pin: 3, "V_{OUT}B", "output", 400, 200, 300, 200
+            pin: 4, "V_{OUT}A", "output", 400, 100, 300, 100
+            pin: 5, "~{SYNC}", "input", -400, 200, -300, 200
+            pin: 6, "SCLK", "input", -400, -100, -300, -100
+            pin: 7, "D_{IN}", "input", -400, -200, -300, -200
+            pin: 8, "GND", "power_reference", 0, 400, 0, 300
+            label: params.refdes, 280, -430, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:Texas_S-PDSO-G8_3x3mm_P0.65mm"
             description: "Digital to analog converter, 16 Bit, 2 ch, ultra-low glitch, 2.7 - 5.5 VDD, MSOP-8"
@@ -1775,7 +1775,7 @@ def DAC8560IxDGK():
     return create component:
         pins: 8
         display: create graphic (params):
-            label: "DAC", 25, 25, anchor="center", vanchor="center"
+            label: "DAC", 25, 25, anchor="middle", vanchor="middle"
             line: 150, 25, 250, 25
             path: "M", 150, 25, "L", 100, -50, "L", -75, -50, "L", -75, 100, "L", 100, 100, "L", 150, 25
             path: "M", 250, -25, "L", 200, -25, "L", 200, -150
@@ -1788,19 +1788,19 @@ def DAC8560IxDGK():
             path: "M", -100, -300, "L", -100, -275, "L", 25, -275, "L", 25, -50
             path: "M", 375, 0, "L", 485, 0, "L", 485, 100, "L", 500, 100
             path: "M", 500, -100, "L", 485, -100, "L", 485, -150, "L", 200, -150
-            label: "2.5V", -300, -200, anchor="center", vanchor="center"
-            label: "CTRL", -225, 200, anchor="center", vanchor="center"
-            label: "-", 275, -25, anchor="center", vanchor="center"
-            label: "+", 275, 25, anchor="center", vanchor="center"
-            pin: 1, power, "V_{DD}", 100, -400, 100, -300
-            pin: 2, io, "V_{REF}", -100, -400, -100, -300
-            pin: 3, input, "V_{FB}", 600, -100, 500, -100
-            pin: 4, output, "V_{OUT}", 600, 100, 500, 100
-            pin: 5, input, "~{SYNC}", -600, 100, -500, 100
-            pin: 6, input, "SCLK", -600, -100, -500, -100
-            pin: 7, input, "D_{IN}", -600, 0, -500, 0
-            pin: 8, power, "GND", 0, 400, 0, 300
-            label: params.refdes, 250, -325, anchor="center", vanchor="center"
+            label: "2.5V", -300, -200, anchor="middle", vanchor="middle"
+            label: "CTRL", -225, 200, anchor="middle", vanchor="middle"
+            label: "-", 275, -25, anchor="middle", vanchor="middle"
+            label: "+", 275, 25, anchor="middle", vanchor="middle"
+            pin: 1, "V_{DD}", "power_input", 100, -400, 100, -300
+            pin: 2, "V_{REF}", "io", -100, -400, -100, -300
+            pin: 3, "V_{FB}", "input", 600, -100, 500, -100
+            pin: 4, "V_{OUT}", "output", 600, 100, 500, 100
+            pin: 5, "~{SYNC}", "input", -600, 100, -500, 100
+            pin: 6, "SCLK", "input", -600, -100, -500, -100
+            pin: 7, "D_{IN}", "input", -600, 0, -500, 0
+            pin: 8, "GND", "power_reference", 0, 400, 0, 300
+            label: params.refdes, 250, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:VSON-8-1EP_3x3mm_P0.65mm_EP1.65x2.4mm"
             description: "16-bit DAC, Voltage Output, Ultra-Low Glitch, Rail-to-Rail Output, 2.5V 2-ppm/°C Internal Reference, SPI interface, VSON-8 3x3mm package"
@@ -1813,7 +1813,7 @@ def DAC8571IDGK():
     return create component:
         pins: 8
         display: create graphic (params):
-            label: "DAC", 25, 25, anchor="center", vanchor="center"
+            label: "DAC", 25, 25, anchor="middle", vanchor="middle"
             line: 150, 25, 250, 25
             path: "M", 150, 25, "L", 100, -50, "L", -75, -50, "L", -75, 100, "L", 100, 100, "L", 150, 25
             path: "M", 250, -25, "L", 200, -25, "L", 200, -150
@@ -1824,18 +1824,18 @@ def DAC8571IDGK():
             path: "M", -100, -300, "L", -100, -275, "L", 25, -275, "L", 25, -50
             path: "M", 375, 0, "L", 485, 0, "L", 485, 100, "L", 500, 100
             path: "M", 500, -100, "L", 485, -100, "L", 485, -150, "L", 200, -150
-            label: "CTRL", -225, 200, anchor="center", vanchor="center"
-            label: "-", 275, -25, anchor="center", vanchor="center"
-            label: "+", 275, 25, anchor="center", vanchor="center"
-            pin: 1, power, "V_{DD}", 100, -400, 100, -300
-            pin: 2, input, "V_{REF}", -100, -400, -100, -300
-            pin: 3, input, "V_{SENSE}", 600, -100, 500, -100
-            pin: 4, output, "V_{OUT}", 600, 100, 500, 100
-            pin: 5, input, "A0", -600, 100, -500, 100
-            pin: 6, input, "SCL", -600, -100, -500, -100
-            pin: 7, io, "SDA", -600, 0, -500, 0
-            pin: 8, power, "GND", 0, 400, 0, 300
-            label: params.refdes, 200, -350, anchor="center", vanchor="center"
+            label: "CTRL", -225, 200, anchor="middle", vanchor="middle"
+            label: "-", 275, -25, anchor="middle", vanchor="middle"
+            label: "+", 275, 25, anchor="middle", vanchor="middle"
+            pin: 1, "V_{DD}", "power_input", 100, -400, 100, -300
+            pin: 2, "V_{REF}", "input", -100, -400, -100, -300
+            pin: 3, "V_{SENSE}", "input", 600, -100, 500, -100
+            pin: 4, "V_{OUT}", "output", 600, 100, 500, 100
+            pin: 5, "A0", "input", -600, 100, -500, 100
+            pin: 6, "SCL", "input", -600, -100, -500, -100
+            pin: 7, "SDA", "io", -600, 0, -500, 0
+            pin: 8, "GND", "power_reference", 0, 400, 0, 300
+            label: params.refdes, 200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "DAC, 16-Bit, Low Power, Voltage Output, Rail-to-Rail Output, I2C Interface, MSOP-8 3x3mm package"
@@ -1848,28 +1848,28 @@ def DAC8750xRHA():
     return create component:
         pins: 19
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -700, 800, 1400
-            pin: 2, output, "~{ALARM}", 500, -300, 400, -300
-            pin: 4, power, "GND", 0, 800, 0, 700
-            pin: 5, input, "CLR", -500, -400, -400, -400
-            pin: 6, input, "LATCH", -500, -300, -400, -300
-            pin: 7, input, "SCLK", -500, -500, -400, -500
-            pin: 8, input, "DIN", -500, -600, -400, -600
-            pin: 9, output, "SDO", -500, 600, -400, 600
-            pin: 16, "ISET-R", 500, 600, 400, 600
-            pin: 17, output, "REFOUT", 500, 400, 400, 400
-            pin: 18, input, "REFIN", 500, 500, 400, 500
-            pin: 23, input, "DVDD-EN", -500, 0, -400, 0
-            pin: 24, input, "HART-IN", -500, 200, -400, 200
-            pin: 25, output, "R3-SENSE", 500, 0, 400, 0
-            pin: 26, output, "IOUT", 500, 200, 400, 200
-            pin: 27, output, "BOOST", 500, 100, 400, 100
-            pin: 28, "CAP1", 500, -600, 400, -600
-            pin: 29, "CAP2", 500, -500, 400, -500
-            pin: 36, power, "AVDD", 100, -800, 100, -700
-            pin: 39, power, "DVDD", 0, -800, 0, -700
-            label: params.refdes, -350, -750, anchor="center", vanchor="center"
+            pin: 2, "~{ALARM}", "open_collector", 500, -300, 400, -300
+            pin: 4, "GND", "power_reference", 0, 800, 0, 700
+            pin: 5, "CLR", "input", -500, -400, -400, -400
+            pin: 6, "LATCH", "input", -500, -300, -400, -300
+            pin: 7, "SCLK", "input", -500, -500, -400, -500
+            pin: 8, "DIN", "input", -500, -600, -400, -600
+            pin: 9, "SDO", "output", -500, 600, -400, 600
+            pin: 16, "ISET-R", "passive", 500, 600, 400, 600
+            pin: 17, "REFOUT", "output", 500, 400, 400, 400
+            pin: 18, "REFIN", "input", 500, 500, 400, 500
+            pin: 23, "DVDD-EN", "input", -500, 0, -400, 0
+            pin: 24, "HART-IN", "input", -500, 200, -400, 200
+            pin: 25, "R3-SENSE", "output", 500, 0, 400, 0
+            pin: 26, "IOUT", "output", 500, 200, 400, 200
+            pin: 27, "BOOST", "output", 500, 100, 400, 100
+            pin: 28, "CAP1", "passive", 500, -600, 400, -600
+            pin: 29, "CAP2", "passive", 500, -500, 400, -500
+            pin: 36, "AVDD", "power_input", 100, -800, 100, -700
+            pin: 39, "DVDD", "power_input", 0, -800, 0, -700
+            label: params.refdes, -350, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_RHA_VQFN-40-1EP_6x6mm_P0.5mm_EP4.6x4.6mm_ThermalVias"
             description: "Single-Channel, 16bit Programmable Current Output DAC for 4-mA to 20-mA Current Loop Applications, VQFN-40"
@@ -1882,17 +1882,17 @@ def LTC1257():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -350, 900, 700
-            pin: 1, input, "CKL", -600, 0, -450, 0
-            pin: 2, input, "DIN", -600, -200, -450, -200
-            pin: 3, input, "~{LOAD}", -600, 200, -450, 200
-            pin: 4, output, "DOUT", -600, -100, -450, -100
-            pin: 5, power, "GND", 0, 500, 0, 350
-            pin: 6, io, "VREF", 600, 200, 450, 200
-            pin: 7, output, "VOUT", 600, -200, 450, -200
-            pin: 8, power, "VCC", 0, -500, 0, -350
-            label: params.refdes, -450, -400, anchor="center", vanchor="center"
+            pin: 1, "CKL", "input", -600, 0, -450, 0
+            pin: 2, "DIN", "input", -600, -200, -450, -200
+            pin: 3, "~{LOAD}", "input", -600, 200, -450, 200
+            pin: 4, "DOUT", "output", -600, -100, -450, -100
+            pin: 5, "GND", "power_reference", 0, 500, 0, 350
+            pin: 6, "VREF", "io", 600, 200, 450, 200
+            pin: 7, "VOUT", "output", 600, -200, 450, -200
+            pin: 8, "VCC", "power_input", 0, -500, 0, -350
+            label: params.refdes, -450, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single Supply 12-bit DAC with Internal Reference Voltage, SOIC-8"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1257fc.pdf"
@@ -1913,25 +1913,25 @@ def LTC1446():
             line: 325, 70, 325, 25
             line: 340, 35, 345, 30
             path: "M", 340, 35, "L", 310, 35, "L", 305, 40
-            label: "CNTRL", -100, 100, anchor="center", vanchor="center"
-            label: "DAC", 150, -50, anchor="center", vanchor="center"
-            label: "DAC", 150, 150, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "CNTRL", -100, 100, anchor="middle", vanchor="middle"
+            label: "DAC", 150, -50, anchor="middle", vanchor="middle"
+            label: "DAC", 150, 150, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -400, -300, 800, 700
             path: "M", -75, -150, "L", -180, -150, "L", -180, 150, "L", -115, 150, "L", -115, 250, "L", -75, 250, "L", -75, -150
             line: 50, -50, -75, -50
             line: 50, 150, -75, 150
             path: "M", 275, -50, "L", 225, -125, "L", 50, -125, "L", 50, 25, "L", 225, 25, "L", 275, -50
             path: "M", 275, 150, "L", 225, 75, "L", 50, 75, "L", 50, 225, "L", 225, 225, "L", 275, 150
-            pin: 1, input, "SCK", -500, -100, -400, -100
-            pin: 2, input, "SDI", -500, 0, -400, 0
-            pin: 3, input, "~{CS}/LD", -500, 200, -400, 200
-            pin: 4, output, "SDO", -500, 100, -400, 100
-            pin: 5, output, "VA", 500, -100, 400, -100
-            pin: 6, power, "GND", 0, 500, 0, 400
-            pin: 7, power, "VCC", 0, -400, 0, -300
-            pin: 8, output, "VB", 500, 200, 400, 200
-            label: params.refdes, -100, -425, anchor="center", vanchor="center"
+            pin: 1, "SCK", "input", -500, -100, -400, -100
+            pin: 2, "SDI", "input", -500, 0, -400, 0
+            pin: 3, "~{CS}/LD", "input", -500, 200, -400, 200
+            pin: 4, "SDO", "output", -500, 100, -400, 100
+            pin: 5, "VA", "output", 500, -100, 400, -100
+            pin: 6, "GND", "power_reference", 0, 500, 0, 400
+            pin: 7, "VCC", "power_input", 0, -400, 0, -300
+            pin: 8, "VB", "output", 500, 200, 400, 200
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
         params:
             description: "2-Channel 12-Bit Rail-To-Rail D/A Converters with SPI Interface and Internal Reference (4.096V)"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1446fa.pdf"
@@ -1943,21 +1943,21 @@ def LTC1664CGN():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -350, -450, 700, 900
-            pin: 1, power, "GND", 0, 600, 0, 450
-            pin: 2, output, "OUTA", 500, -300, 350, -300
-            pin: 3, output, "OUTB", 500, -200, 350, -200
-            pin: 4, output, "OUTC", 500, -100, 350, -100
-            pin: 5, output, "OUTD", 500, 0, 350, 0
-            pin: 6, input, "REF", 500, 300, 350, 300
-            pin: 7, input, "~{CS}/LD", -500, 0, -350, 0
-            pin: 8, input, "SCK", -500, -100, -350, -100
-            pin: 9, input, "DIN", -500, -300, -350, -300
-            pin: 10, output, "DOUT", -500, -200, -350, -200
-            pin: 11, input, "~{CLR}", -500, 300, -350, 300
-            pin: 16, power, "VCC", 0, -600, 0, -450
-            label: params.refdes, -350, -500, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 600, 0, 450
+            pin: 2, "OUTA", "output", 500, -300, 350, -300
+            pin: 3, "OUTB", "output", 500, -200, 350, -200
+            pin: 4, "OUTC", "output", 500, -100, 350, -100
+            pin: 5, "OUTD", "output", 500, 0, 350, 0
+            pin: 6, "REF", "input", 500, 300, 350, 300
+            pin: 7, "~{CS}/LD", "input", -500, 0, -350, 0
+            pin: 8, "SCK", "input", -500, -100, -350, -100
+            pin: 9, "DIN", "input", -500, -300, -350, -300
+            pin: 10, "DOUT", "output", -500, -200, -350, -200
+            pin: 11, "~{CLR}", "input", -500, 300, -350, 300
+            pin: 16, "VCC", "power_input", 0, -600, 0, -450
+            label: params.refdes, -350, -500, anchor="middle", vanchor="middle"
         params:
             description: "Quad Micropower 10-bit DAC, Standard, SSOP-16"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1664fa.pdf"
@@ -1969,22 +1969,22 @@ def MAX5139():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -700, 600, 1400
-            pin: 2, input, "M/~{Z}", -400, -300, -300, -300
-            pin: 3, input, "~{LDAC}", -400, -200, -300, -200
-            pin: 5, input, "SCLK", -400, 0, -300, 0
-            pin: 6, input, "~{CS}", -400, 200, -300, 200
-            pin: 7, input, "DIN", -400, 100, -300, 100
-            pin: 8, power, "AGND", 100, 800, 100, 700
-            pin: 10, output, "~{READY}", -400, 400, -300, 400
-            pin: 11, power, "DVDD", -100, -800, -100, -700
-            pin: 12, output, "OUT", 400, -300, 300, -300
-            pin: 13, power, "AVDD", 100, -800, 100, -700
-            pin: 14, input, "REFI", 400, 100, 300, 100
-            pin: 15, output, "REFO", 400, 0, 300, 0
-            pin: 16, power, "AGND", -100, 800, -100, 700
-            label: params.refdes, 350, -675, anchor="center", vanchor="center"
+            pin: 2, "M/~{Z}", "input", -400, -300, -300, -300
+            pin: 3, "~{LDAC}", "input", -400, -200, -300, -200
+            pin: 5, "SCLK", "input", -400, 0, -300, 0
+            pin: 6, "~{CS}", "input", -400, 200, -300, 200
+            pin: 7, "DIN", "input", -400, 100, -300, 100
+            pin: 8, "AGND", "power_reference", 100, 800, 100, 700
+            pin: 10, "~{READY}", "output", -400, 400, -300, 400
+            pin: 11, "DVDD", "power_input", -100, -800, -100, -700
+            pin: 12, "OUT", "output", 400, -300, 300, -300
+            pin: 13, "AVDD", "power_input", 100, -800, 100, -700
+            pin: 14, "REFI", "input", 400, 100, 300, 100
+            pin: 15, "REFO", "output", 400, 0, 300, 0
+            pin: 16, "AGND", "power_reference", -100, 800, -100, 700
+            label: params.refdes, 350, -675, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm"
             description: "Low-Power, Single, 12-Bit, Buffered Voltage-Output DAC"
@@ -1997,17 +1997,17 @@ def MAX5215():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "REF", 100, -400, 100, -300
-            pin: 2, input, "ADDR", -400, 200, -300, 200
-            pin: 3, input, "SCL", -400, -200, -300, -200
-            pin: 4, io, "SDA", -400, -100, -300, -100
-            pin: 5, input, "~{AUX}", -400, 100, -300, 100
-            pin: 6, output, "OUT", 400, 0, 300, 0
-            pin: 7, power, "VDD", 0, -400, 0, -300
-            pin: 8, power, "GND", 0, 400, 0, 300
-            label: params.refdes, 350, -250, anchor="center", vanchor="center"
+            pin: 1, "REF", "power_input", 100, -400, 100, -300
+            pin: 2, "ADDR", "input", -400, 200, -300, 200
+            pin: 3, "SCL", "input", -400, -200, -300, -200
+            pin: 4, "SDA", "io", -400, -100, -300, -100
+            pin: 5, "~{AUX}", "input", -400, 100, -300, 100
+            pin: 6, "OUT", "output", 400, 0, 300, 0
+            pin: 7, "VDD", "power_input", 0, -400, 0, -300
+            pin: 8, "GND", "power_reference", 0, 400, 0, 300
+            label: params.refdes, 350, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Digital to analog, 14 Bit, 1 ch, 2.7 - 5.5 VDD, I2C, uMAX-8"
@@ -2020,22 +2020,22 @@ def MAX5717xSD():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, "RFB", 500, -200, 400, -200
-            pin: 2, output, "OUT", 500, 0, 400, 0
-            pin: 3, power, "AGNDF", 0, 500, 0, 400
-            pin: 4, power, "AGNDS", 100, 500, 100, 400
-            pin: 5, input, "REFS", -500, -200, -400, -200
-            pin: 6, input, "REFF", -500, -300, -400, -300
-            pin: 7, input, "~{CS}", -500, 0, -400, 0
-            pin: 8, input, "SCLK", -500, 200, -400, 200
-            pin: 10, input, "DIN", -500, 100, -400, 100
-            pin: 11, input, "~{LDAC}", -500, 300, -400, 300
-            pin: 12, power, "DGND", -100, 500, -100, 400
-            pin: 13, "INV", 500, 200, 400, 200
-            pin: 14, power, "VDD", 0, -500, 0, -400
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 1, "RFB", "passive", 500, -200, 400, -200
+            pin: 2, "OUT", "output", 500, 0, 400, 0
+            pin: 3, "AGNDF", "power_reference", 0, 500, 0, 400
+            pin: 4, "AGNDS", "power_reference", 100, 500, 100, 400
+            pin: 5, "REFS", "input", -500, -200, -400, -200
+            pin: 6, "REFF", "input", -500, -300, -400, -300
+            pin: 7, "~{CS}", "input", -500, 0, -400, 0
+            pin: 8, "SCLK", "input", -500, 200, -400, 200
+            pin: 10, "DIN", "input", -500, 100, -400, 100
+            pin: 11, "~{LDAC}", "input", -500, 300, -400, 300
+            pin: 12, "DGND", "power_reference", -100, 500, -100, 400
+            pin: 13, "INV", "passive", 500, 200, 400, 200
+            pin: 14, "VDD", "power_input", 0, -500, 0, -400
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "16-bit Voltage Digital-to-Analog converter, SOIC-14"
@@ -2048,19 +2048,19 @@ def MAX5741():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "~{CS}", -500, -200, -400, -200
-            pin: 2, input, "SCLK", -500, 0, -400, 0
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, input, "DIN", -500, 100, -400, 100
-            pin: 6, power, "REF", -100, -400, -100, -300
-            pin: 7, output, "OUTA", 500, -200, 400, -200
-            pin: 8, output, "OUTB", 500, -100, 400, -100
-            pin: 9, output, "OUTC", 500, 0, 400, 0
-            pin: 10, output, "OUTD", 500, 100, 400, 100
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "~{CS}", "input", -500, -200, -400, -200
+            pin: 2, "SCLK", "input", -500, 0, -400, 0
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "DIN", "input", -500, 100, -400, 100
+            pin: 6, "REF", "power_input", -100, -400, -100, -300
+            pin: 7, "OUTA", "output", 500, -200, 400, -200
+            pin: 8, "OUTB", "output", 500, -100, 400, -100
+            pin: 9, "OUTC", "output", 500, 0, 400, 0
+            pin: 10, "OUTD", "output", 500, 100, 400, 100
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "Digital to analog, 10 Bit, 4 ch, 2.7 - 5.5 VDD, SPI, uMAX-10"
@@ -2073,23 +2073,23 @@ def MAX5813():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, power, "REF", 100, -500, 100, -400
-            pin: 2, output, "OUTA", 500, -100, 400, -100
-            pin: 3, output, "OUTB", 500, 0, 400, 0
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, output, "OUTC", 500, 100, 400, 100
-            pin: 6, output, "OUTD", 500, 200, 400, 200
-            pin: 7, power, "VDD", -100, -500, -100, -400
-            pin: 8, input, "ADDR1", -500, 300, -400, 300
-            pin: 9, input, "ADDR0", -500, 200, -400, 200
-            pin: 10, input, "SCL", -500, -200, -400, -200
-            pin: 11, io, "SDA", -500, -300, -400, -300
-            pin: 12, input, "~{CLR}", -500, 100, -400, 100
-            pin: 13, power, "VDDIO", 0, -500, 0, -400
-            pin: 14, input, "~{LDAC}", -500, 0, -400, 0
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "REF", "power_input", 100, -500, 100, -400
+            pin: 2, "OUTA", "output", 500, -100, 400, -100
+            pin: 3, "OUTB", "output", 500, 0, 400, 0
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "OUTC", "output", 500, 100, 400, 100
+            pin: 6, "OUTD", "output", 500, 200, 400, 200
+            pin: 7, "VDD", "power_input", -100, -500, -100, -400
+            pin: 8, "ADDR1", "input", -500, 300, -400, 300
+            pin: 9, "ADDR0", "input", -500, 200, -400, 200
+            pin: 10, "SCL", "input", -500, -200, -400, -200
+            pin: 11, "SDA", "io", -500, -300, -400, -300
+            pin: 12, "~{CLR}", "input", -500, 100, -400, 100
+            pin: 13, "VDDIO", "power_input", 0, -500, 0, -400
+            pin: 14, "~{LDAC}", "input", -500, 0, -400, 0
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             description: "Digital to analog, 8 Bit, 4 ch, 2.7 - 5.5 VDD, I2C, TSSOP-14"
             datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX5813-MAX5815.pdf"
@@ -2101,21 +2101,21 @@ def MAX5813WLP():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, io, "SDA", -500, -200, -400, -200
-            pin: 2, input, "SCL", -500, -100, -400, -100
-            pin: 3, input, "~{CLR}", -500, 100, -400, 100
-            pin: 4, input, "ADDR0", -500, 200, -400, 200
-            pin: 5, power, "VDD", -100, -400, -100, -300
-            pin: 6, power, "VDDIO", 0, -400, 0, -300
-            pin: 7, power, "GND", 0, 400, 0, 300
-            pin: 8, power, "REF", 100, -400, 100, -300
-            pin: 9, output, "OUTA", 500, -100, 400, -100
-            pin: 10, output, "OUTB", 500, 0, 400, 0
-            pin: 11, output, "OUTC", 500, 100, 400, 100
-            pin: 12, output, "OUTD", 500, 200, 400, 200
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -500, -200, -400, -200
+            pin: 2, "SCL", "input", -500, -100, -400, -100
+            pin: 3, "~{CLR}", "input", -500, 100, -400, 100
+            pin: 4, "ADDR0", "input", -500, 200, -400, 200
+            pin: 5, "VDD", "power_input", -100, -400, -100, -300
+            pin: 6, "VDDIO", "power_input", 0, -400, 0, -300
+            pin: 7, "GND", "power_reference", 0, 400, 0, 300
+            pin: 8, "REF", "power_input", 100, -400, 100, -300
+            pin: 9, "OUTA", "output", 500, -100, 400, -100
+            pin: 10, "OUTB", "output", 500, 0, 400, 0
+            pin: 11, "OUTC", "output", 500, 100, 400, 100
+            pin: 12, "OUTD", "output", 500, 200, 400, 200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             description: "Digital to analog, 8 Bit, 4 ch, 2.7 - 5.5 VDD, I2C, TSSOP-14, Maxim_WLP-12"
             datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX5813-MAX5815.pdf"
@@ -2127,24 +2127,24 @@ def MC1408_DIP():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 900
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 3, power, "VEE", 100, 500, 100, 400
-            pin: 4, input, "I0", 400, -100, 300, -100
-            pin: 5, input, "A8", -400, -400, -300, -400
-            pin: 6, input, "A7", -400, -300, -300, -300
-            pin: 7, input, "A6", -400, -200, -300, -200
-            pin: 8, input, "A5", -400, -100, -300, -100
-            pin: 9, input, "A4", -400, 0, -300, 0
-            pin: 10, input, "A3", -400, 100, -300, 100
-            pin: 11, input, "A2", -400, 200, -300, 200
-            pin: 12, input, "A1", -400, 300, -300, 300
-            pin: 13, power, "VCC", 0, -600, 0, -500
-            pin: 14, output, "VREF+", 400, -400, 300, -400
-            pin: 15, output, "VREF-", 400, -300, 300, -300
-            pin: 16, "COMPEN", 400, 100, 300, 100
-            label: params.refdes, 100, -650, anchor="center", vanchor="center"
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 3, "VEE", "power_input", 100, 500, 100, 400
+            pin: 4, "I0", "input", 400, -100, 300, -100
+            pin: 5, "A8", "input", -400, -400, -300, -400
+            pin: 6, "A7", "input", -400, -300, -300, -300
+            pin: 7, "A6", "input", -400, -200, -300, -200
+            pin: 8, "A5", "input", -400, -100, -300, -100
+            pin: 9, "A4", "input", -400, 0, -300, 0
+            pin: 10, "A3", "input", -400, 100, -300, 100
+            pin: 11, "A2", "input", -400, 200, -300, 200
+            pin: 12, "A1", "input", -400, 300, -300, 300
+            pin: 13, "VCC", "power_input", 0, -600, 0, -500
+            pin: 14, "VREF+", "output", 400, -400, 300, -400
+            pin: 15, "VREF-", "output", 400, -300, 300, -300
+            pin: 16, "COMPEN", "passive", 400, 100, 300, 100
+            label: params.refdes, 100, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-16_W7.62mm"
             description: "8-bit multiplying DAC"
@@ -2157,24 +2157,24 @@ def MC1408_SOIC():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 900
-            pin: 1, power, "VCC", 0, -600, 0, -500
-            pin: 2, output, "VREF+", 400, -400, 300, -400
-            pin: 3, output, "VREF-", 400, -300, 300, -300
-            pin: 4, "COMPEN", 400, 100, 300, 100
-            pin: 6, power, "GND", 0, 500, 0, 400
-            pin: 7, power, "VEE", 100, 500, 100, 400
-            pin: 8, input, "I0", 400, -100, 300, -100
-            pin: 9, input, "A1", -400, 300, -300, 300
-            pin: 10, input, "A2", -400, 200, -300, 200
-            pin: 11, input, "A3", -400, 100, -300, 100
-            pin: 12, input, "A4", -400, 0, -300, 0
-            pin: 13, input, "A5", -400, -100, -300, -100
-            pin: 14, input, "A6", -400, -200, -300, -200
-            pin: 15, input, "A7", -400, -300, -300, -300
-            pin: 16, input, "A8", -400, -400, -300, -400
-            label: params.refdes, 100, -650, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -600, 0, -500
+            pin: 2, "VREF+", "output", 400, -400, 300, -400
+            pin: 3, "VREF-", "output", 400, -300, 300, -300
+            pin: 4, "COMPEN", "passive", 400, 100, 300, 100
+            pin: 6, "GND", "power_reference", 0, 500, 0, 400
+            pin: 7, "VEE", "power_input", 100, 500, 100, 400
+            pin: 8, "I0", "input", 400, -100, 300, -100
+            pin: 9, "A1", "input", -400, 300, -300, 300
+            pin: 10, "A2", "input", -400, 200, -300, 200
+            pin: 11, "A3", "input", -400, 100, -300, 100
+            pin: 12, "A4", "input", -400, 0, -300, 0
+            pin: 13, "A5", "input", -400, -100, -300, -100
+            pin: 14, "A6", "input", -400, -200, -300, -200
+            pin: 15, "A7", "input", -400, -300, -300, -300
+            pin: 16, "A8", "input", -400, -400, -300, -400
+            label: params.refdes, 100, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "8-bit multiplying DAC"
@@ -2187,15 +2187,15 @@ def MCP4725xxxNegativexCH():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, output, "VOUT", 400, 0, 300, 0
-            pin: 2, power, "VSS", 0, 300, 0, 200
-            pin: 3, power, "VDD", 0, -300, 0, -200
-            pin: 4, io, "SDA", -400, 0, -300, 0
-            pin: 5, input, "SCL", -400, -100, -300, -100
-            pin: 6, input, "A0", -400, 100, -300, 100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "VOUT", "output", 400, 0, 300, 0
+            pin: 2, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 3, "VDD", "power_input", 0, -300, 0, -200
+            pin: 4, "SDA", "io", -400, 0, -300, 0
+            pin: 5, "SCL", "input", -400, -100, -300, -100
+            pin: 6, "A0", "input", -400, 100, -300, 100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "12-bit Digital-to-Analog Converter, integrated EEPROM, I2C interface, SOT-23-6"
@@ -2208,19 +2208,19 @@ def MCP4728():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -200, 1000, 500
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, input, "SCL", -600, -100, -500, -100
-            pin: 3, io, "SDA", -600, 0, -500, 0
-            pin: 4, input, "~{LDAC}", -600, 100, -500, 100
-            pin: 5, output, "RDY/~{BSY}", -600, 200, -500, 200
-            pin: 6, output, "VOUTA", 600, -100, 500, -100
-            pin: 7, output, "VOUTB", 600, 0, 500, 0
-            pin: 8, output, "VOUTC", 600, 100, 500, 100
-            pin: 9, output, "VOUTD", 600, 200, 500, 200
-            pin: 10, power, "VSS", 0, 400, 0, 300
-            label: params.refdes, -500, -250, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "SCL", "input", -600, -100, -500, -100
+            pin: 3, "SDA", "io", -600, 0, -500, 0
+            pin: 4, "~{LDAC}", "input", -600, 100, -500, 100
+            pin: 5, "RDY/~{BSY}", "output", -600, 200, -500, 200
+            pin: 6, "VOUTA", "output", 600, -100, 500, -100
+            pin: 7, "VOUTB", "output", 600, 0, 500, 0
+            pin: 8, "VOUTC", "output", 600, 100, 500, 100
+            pin: 9, "VOUTD", "output", 600, 200, 500, 200
+            pin: 10, "VSS", "power_reference", 0, 400, 0, 300
+            label: params.refdes, -500, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "12-bit digital to analog converter, quad output, 2.048V internal reference, integrated EEPROM, I2C interface"
@@ -2233,17 +2233,17 @@ def MCP4801():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 500, 0, "L", 200, -300, "L", -400, -300, "L", -400, 300, "L", 200, 300, "L", 500, 0
-            pin: 1, power, "Vdd", 0, -400, 0, -300
-            pin: 2, input, "~{CS}", -500, 0, -400, 0
-            pin: 3, input, "SCK", -500, 100, -400, 100
-            pin: 4, input, "SDI", -500, 200, -400, 200
-            pin: 5, input, "~{LDAC}", -500, -100, -400, -100
-            pin: 6, input, "~{SHDN}", -500, -200, -400, -200
-            pin: 7, power, "Vss", 0, 400, 0, 300
-            pin: 8, output, "Vout", 600, 0, 500, 0
-            label: params.refdes, 50, -425, anchor="center", vanchor="center"
+            pin: 1, "Vdd", "power_input", 0, -400, 0, -300
+            pin: 2, "~{CS}", "input", -500, 0, -400, 0
+            pin: 3, "SCK", "input", -500, 100, -400, 100
+            pin: 4, "SDI", "input", -500, 200, -400, 200
+            pin: 5, "~{LDAC}", "input", -500, -100, -400, -100
+            pin: 6, "~{SHDN}", "input", -500, -200, -400, -200
+            pin: 7, "Vss", "power_reference", 0, 400, 0, 300
+            pin: 8, "Vout", "output", 600, 0, 500, 0
+            label: params.refdes, 50, -425, anchor="middle", vanchor="middle"
         params:
             description: "8-Bit D/A Converters with SPI Interface, internal Reference (2.048V)"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/22244B.pdf"
@@ -2255,18 +2255,18 @@ def MCP4801NegativeEMC():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 500, 0, "L", 200, -300, "L", -400, -300, "L", -400, 300, "L", 200, 300, "L", 500, 0
-            pin: 1, power, "Vdd", 0, -400, 0, -300
-            pin: 2, input, "~{CS}", -500, 0, -400, 0
-            pin: 3, input, "SCK", -500, 100, -400, 100
-            pin: 4, input, "SDI", -500, 200, -400, 200
-            pin: 5, input, "~{LDAC}", -500, -100, -400, -100
-            pin: 6, input, "~{SHDN}", -500, -200, -400, -200
-            pin: 7, power, "Vss", 0, 400, 0, 300
-            pin: 8, output, "Vout", 600, 0, 500, 0
-            pin: 9, power, "PAD/Vss", 100, 400, 100, 300
-            label: params.refdes, 50, -425, anchor="center", vanchor="center"
+            pin: 1, "Vdd", "power_input", 0, -400, 0, -300
+            pin: 2, "~{CS}", "input", -500, 0, -400, 0
+            pin: 3, "SCK", "input", -500, 100, -400, 100
+            pin: 4, "SDI", "input", -500, 200, -400, 200
+            pin: 5, "~{LDAC}", "input", -500, -100, -400, -100
+            pin: 6, "~{SHDN}", "input", -500, -200, -400, -200
+            pin: 7, "Vss", "power_reference", 0, 400, 0, 300
+            pin: 8, "Vout", "output", 600, 0, 500, 0
+            pin: 9, "PAD/Vss", "power_input", 100, 400, 100, 300
+            label: params.refdes, 50, -425, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.75x1.45mm"
             description: "8-Bit D/A Converters with SPI Interface, internal Reference (2.048V)"
@@ -2288,25 +2288,25 @@ def MCP4802():
             line: 90, 45, 90, 75
             path: "M", 275, -50, "L", 375, -50, "L", 375, -100, "L", 400, -100
             path: "M", 275, 150, "L", 375, 150, "L", 375, 200, "L", 400, 200
-            label: "CNTRL", -80, 165, anchor="center", vanchor="center"
-            label: "DAC", 150, -50, anchor="center", vanchor="center"
-            label: "DAC", 150, 150, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "CNTRL", -80, 165, anchor="middle", vanchor="middle"
+            label: "DAC", 150, -50, anchor="middle", vanchor="middle"
+            label: "DAC", 150, 150, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -400, -300, 800, 700
             rect: -150, -150, 100, 400
             line: 50, -50, -50, -50
             line: 50, 150, -50, 150
             path: "M", 275, -50, "L", 225, -125, "L", 50, -125, "L", 50, 25, "L", 225, 25, "L", 275, -50
             path: "M", 275, 150, "L", 225, 75, "L", 50, 75, "L", 50, 225, "L", 225, 225, "L", 275, 150
-            pin: 1, power, "Vdd", 0, -400, 0, -300
-            pin: 2, input, "~{CS}", -500, 200, -400, 200
-            pin: 3, input, "SCK", -500, -100, -400, -100
-            pin: 4, input, "SDI", -500, 100, -400, 100
-            pin: 5, input, "~{LDAC}", -500, 0, -400, 0
-            pin: 6, output, "VB", 500, 200, 400, 200
-            pin: 7, power, "Vss", 0, 500, 0, 400
-            pin: 8, output, "VA", 500, -100, 400, -100
-            label: params.refdes, -100, -425, anchor="center", vanchor="center"
+            pin: 1, "Vdd", "power_input", 0, -400, 0, -300
+            pin: 2, "~{CS}", "input", -500, 200, -400, 200
+            pin: 3, "SCK", "input", -500, -100, -400, -100
+            pin: 4, "SDI", "input", -500, 100, -400, 100
+            pin: 5, "~{LDAC}", "input", -500, 0, -400, 0
+            pin: 6, "VB", "output", 500, 200, 400, 200
+            pin: 7, "Vss", "power_reference", 0, 500, 0, 400
+            pin: 8, "VA", "output", 500, -100, 400, -100
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
         params:
             description: "2-Channel 8-Bit D/A Converters with SPI Interface and Internal Reference (2.048V)"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20002249B.pdf"
@@ -2318,17 +2318,17 @@ def MCP4901():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 600, 0, "L", 300, -300, "L", -300, -300, "L", -300, 300, "L", 300, 300, "L", 600, 0
-            pin: 1, power, "Vdd", 0, -400, 0, -300
-            pin: 2, input, "~{CS}", -400, 0, -300, 0
-            pin: 3, input, "SCK", -400, 100, -300, 100
-            pin: 4, input, "SDI", -400, 200, -300, 200
-            pin: 5, input, "~{LDAC}", -400, -100, -300, -100
-            pin: 6, power, "Vref", 200, -400, 200, -300
-            pin: 7, power, "Vss", 0, 400, 0, 300
-            pin: 8, output, "Vout", 700, 0, 600, 0
-            label: params.refdes, 250, -425, anchor="center", vanchor="center"
+            pin: 1, "Vdd", "power_input", 0, -400, 0, -300
+            pin: 2, "~{CS}", "input", -400, 0, -300, 0
+            pin: 3, "SCK", "input", -400, 100, -300, 100
+            pin: 4, "SDI", "input", -400, 200, -300, 200
+            pin: 5, "~{LDAC}", "input", -400, -100, -300, -100
+            pin: 6, "Vref", "power_input", 200, -400, 200, -300
+            pin: 7, "Vss", "power_reference", 0, 400, 0, 300
+            pin: 8, "Vout", "output", 700, 0, 600, 0
+            label: params.refdes, 250, -425, anchor="middle", vanchor="middle"
         params:
             description: "8-Bit D/A Converters with SPI Interface"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/22248a.pdf"
@@ -2340,18 +2340,18 @@ def MCP4901NegativeEMC():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 600, 0, "L", 300, -300, "L", -300, -300, "L", -300, 300, "L", 300, 300, "L", 600, 0
-            pin: 1, power, "Vdd", 0, -400, 0, -300
-            pin: 2, input, "~{CS}", -400, 0, -300, 0
-            pin: 3, input, "SCK", -400, 100, -300, 100
-            pin: 4, input, "SDI", -400, 200, -300, 200
-            pin: 5, input, "~{LDAC}", -400, -100, -300, -100
-            pin: 6, power, "Vref", 200, -400, 200, -300
-            pin: 7, power, "Vss", 0, 400, 0, 300
-            pin: 8, output, "Vout", 700, 0, 600, 0
-            pin: 9, power, "PAD/Vss", 200, 400, 200, 300
-            label: params.refdes, 250, -425, anchor="center", vanchor="center"
+            pin: 1, "Vdd", "power_input", 0, -400, 0, -300
+            pin: 2, "~{CS}", "input", -400, 0, -300, 0
+            pin: 3, "SCK", "input", -400, 100, -300, 100
+            pin: 4, "SDI", "input", -400, 200, -300, 200
+            pin: 5, "~{LDAC}", "input", -400, -100, -300, -100
+            pin: 6, "Vref", "power_input", 200, -400, 200, -300
+            pin: 7, "Vss", "power_reference", 0, 400, 0, 300
+            pin: 8, "Vout", "output", 700, 0, 600, 0
+            pin: 9, "PAD/Vss", "power_input", 200, 400, 200, 300
+            label: params.refdes, 250, -425, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.75x1.45mm"
             description: "8-Bit D/A Converters with SPI Interface"
@@ -2374,28 +2374,28 @@ def MCP4902():
             path: "M", 275, 150, "L", 375, 150, "L", 375, 200, "L", 400, 200
             line: 400, -200, 370, -200
             line: 400, 300, 370, 300
-            label: "CNTRL", -80, 265, anchor="center", vanchor="center"
-            label: "DAC", 150, -50, anchor="center", vanchor="center"
-            label: "DAC", 150, 150, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "CNTRL", -80, 265, anchor="middle", vanchor="middle"
+            label: "DAC", 150, -50, anchor="middle", vanchor="middle"
+            label: "DAC", 150, 150, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -400, -300, 800, 700
             rect: -150, -75, 100, 425
             line: 50, -50, -50, -50
             line: 50, 150, -50, 150
             path: "M", 275, -50, "L", 225, -125, "L", 50, -125, "L", 50, 25, "L", 225, 25, "L", 275, -50
             path: "M", 275, 150, "L", 225, 75, "L", 50, 75, "L", 50, 225, "L", 225, 225, "L", 275, 150
-            pin: 1, power, "Vdd", 0, -400, 0, -300
-            pin: 3, input, "~{CS}", -500, 300, -400, 300
-            pin: 4, input, "SCK", -500, 0, -400, 0
-            pin: 5, input, "SDI", -500, 200, -400, 200
-            pin: 8, input, "~{LDAC}", -500, 100, -400, 100
-            pin: 9, input, "~{SHDN}", -500, -200, -400, -200
-            pin: 10, output, "VB", 500, 200, 400, 200
-            pin: 11, input, "VrefB", 500, 300, 400, 300
-            pin: 12, power, "Vss", 0, 500, 0, 400
-            pin: 13, input, "VrefA", 500, -200, 400, -200
-            pin: 14, output, "VA", 500, -100, 400, -100
-            label: params.refdes, -75, -425, anchor="center", vanchor="center"
+            pin: 1, "Vdd", "power_input", 0, -400, 0, -300
+            pin: 3, "~{CS}", "input", -500, 300, -400, 300
+            pin: 4, "SCK", "input", -500, 0, -400, 0
+            pin: 5, "SDI", "input", -500, 200, -400, 200
+            pin: 8, "~{LDAC}", "input", -500, 100, -400, 100
+            pin: 9, "~{SHDN}", "input", -500, -200, -400, -200
+            pin: 10, "VB", "output", 500, 200, 400, 200
+            pin: 11, "VrefB", "input", 500, 300, 400, 300
+            pin: 12, "Vss", "power_reference", 0, 500, 0, 400
+            pin: 13, "VrefA", "input", 500, -200, 400, -200
+            pin: 14, "VA", "output", 500, -100, 400, -100
+            label: params.refdes, -75, -425, anchor="middle", vanchor="middle"
         params:
             description: "2-Channel 8-Bit D/A Converters with SPI Interface"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/22250A.pdf"
@@ -2407,17 +2407,17 @@ def MCP4921NegativeEMS():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -450, -250, "L", 200, -250, "L", 450, 0, "L", 200, 250, "L", -450, 250, "L", -450, -250
-            pin: 1, power, "VDD", -100, -400, -100, -250
-            pin: 2, input, "~{CS}", -600, 0, -450, 0
-            pin: 3, input, "SCK", -600, -100, -450, -100
-            pin: 4, input, "SDI", -600, -200, -450, -200
-            pin: 5, input, "~{LDAC}", -600, 100, -450, 100
-            pin: 6, "VrefA", 100, 400, 100, 250
-            pin: 7, power, "AVSS", -100, 400, -100, 250
-            pin: 8, "VoutA", 600, 0, 450, 0
-            label: params.refdes, -450, -300, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", -100, -400, -100, -250
+            pin: 2, "~{CS}", "input", -600, 0, -450, 0
+            pin: 3, "SCK", "input", -600, -100, -450, -100
+            pin: 4, "SDI", "input", -600, -200, -450, -200
+            pin: 5, "~{LDAC}", "input", -600, 100, -450, 100
+            pin: 6, "VrefA", "passive", 100, 400, 100, 250
+            pin: 7, "AVSS", "power_input", -100, 400, -100, 250
+            pin: 8, "VoutA", "passive", 600, 0, 450, 0
+            label: params.refdes, -450, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single 12-bit Digital to Analog Converter, SPI Interface, MSOP-8"
             datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/21897a.pdf"
@@ -2429,20 +2429,20 @@ def MCP4922NegativeEP():
     return create component:
         pins: 11
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -450, -350, "L", 250, -350, "L", 600, 0, "L", 250, 350, "L", -450, 350, "L", -450, -350
-            pin: 1, power, "VDD", -100, -500, -100, -350
-            pin: 3, input, "~{CS}", -600, 0, -450, 0
-            pin: 4, input, "SCK", -600, -100, -450, -100
-            pin: 5, input, "SDI", -600, -200, -450, -200
-            pin: 8, input, "~{LDAC}", -600, 100, -450, 100
-            pin: 9, input, "~{SHDN}", -600, 200, -450, 200
-            pin: 10, "VoutB", 600, 200, 400, 200
-            pin: 11, "VrefB", 100, 500, 100, 350
-            pin: 12, power, "AVSS", -100, 500, -100, 350
-            pin: 13, "VrefA", 100, -500, 100, -350
-            pin: 14, "VoutA", 600, -200, 400, -200
-            label: params.refdes, -400, -400, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", -100, -500, -100, -350
+            pin: 3, "~{CS}", "input", -600, 0, -450, 0
+            pin: 4, "SCK", "input", -600, -100, -450, -100
+            pin: 5, "SDI", "input", -600, -200, -450, -200
+            pin: 8, "~{LDAC}", "input", -600, 100, -450, 100
+            pin: 9, "~{SHDN}", "input", -600, 200, -450, 200
+            pin: 10, "VoutB", "passive", 600, 200, 400, 200
+            pin: 11, "VrefB", "passive", 100, 500, 100, 350
+            pin: 12, "AVSS", "power_input", -100, 500, -100, 350
+            pin: 13, "VrefA", "passive", 100, -500, 100, -350
+            pin: 14, "VoutA", "passive", 600, -200, 400, -200
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
         params:
             description: "Dual 12-bit Digital to Analog Converter, SPI Interface, PDIP-14"
             datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/21897a.pdf"
@@ -2454,31 +2454,31 @@ def THS5641AxDW():
     return create component:
         pins: 22
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -800, 800, 1600
-            pin: 1, input, "D7", -500, 500, -400, 500
-            pin: 2, input, "D6", -500, 400, -400, 400
-            pin: 3, input, "D5", -500, 300, -400, 300
-            pin: 4, input, "D4", -500, 200, -400, 200
-            pin: 5, input, "D3", -500, 100, -400, 100
-            pin: 6, input, "D2", -500, 0, -400, 0
-            pin: 7, input, "D1", -500, -100, -400, -100
-            pin: 8, input, "D0", -500, -200, -400, -200
-            pin: 15, input, "SLEEP", 500, 500, 400, 500
-            pin: 16, io, "EXTLO", 500, -100, 400, -100
-            pin: 17, io, "EXTIO", 500, 0, 400, 0
-            pin: 18, "BIASJ", 500, 400, 400, 400
-            pin: 19, input, "COMP1", 500, -600, 400, -600
-            pin: 20, power, "AGND", 0, 900, 0, 800
-            pin: 21, output, "~{IOUT2}", 500, -300, 400, -300
-            pin: 22, output, "IOUT1", 500, -400, 400, -400
-            pin: 23, input, "COMP2", 500, 200, 400, 200
-            pin: 24, power, "AVDD", 0, -900, 0, -800
-            pin: 25, input, "MODE", -500, -500, -400, -500
-            pin: 26, power, "DGND", -100, 900, -100, 800
-            pin: 27, power, "DVDD", -100, -900, -100, -800
-            pin: 28, input, "CLK", -500, -300, -400, -300
-            label: params.refdes, -400, -900, anchor="center", vanchor="center"
+            pin: 1, "D7", "input", -500, 500, -400, 500
+            pin: 2, "D6", "input", -500, 400, -400, 400
+            pin: 3, "D5", "input", -500, 300, -400, 300
+            pin: 4, "D4", "input", -500, 200, -400, 200
+            pin: 5, "D3", "input", -500, 100, -400, 100
+            pin: 6, "D2", "input", -500, 0, -400, 0
+            pin: 7, "D1", "input", -500, -100, -400, -100
+            pin: 8, "D0", "input", -500, -200, -400, -200
+            pin: 15, "SLEEP", "input", 500, 500, 400, 500
+            pin: 16, "EXTLO", "io", 500, -100, 400, -100
+            pin: 17, "EXTIO", "io", 500, 0, 400, 0
+            pin: 18, "BIASJ", "passive", 500, 400, 400, 400
+            pin: 19, "COMP1", "input", 500, -600, 400, -600
+            pin: 20, "AGND", "power_reference", 0, 900, 0, 800
+            pin: 21, "~{IOUT2}", "output", 500, -300, 400, -300
+            pin: 22, "IOUT1", "output", 500, -400, 400, -400
+            pin: 23, "COMP2", "input", 500, 200, 400, 200
+            pin: 24, "AVDD", "power_input", 0, -900, 0, -800
+            pin: 25, "MODE", "input", -500, -500, -400, -500
+            pin: 26, "DGND", "power_reference", -100, 900, -100, 800
+            pin: 27, "DVDD", "power_input", -100, -900, -100, -800
+            pin: 28, "CLK", "input", -500, -300, -400, -300
+            label: params.refdes, -400, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
             description: "8-Bit, 100 MSPS, CommsDAC, Parallel Current DAC, SOIC-28"
@@ -2491,31 +2491,31 @@ def THS5641AxPW():
     return create component:
         pins: 22
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -800, 800, 1600
-            pin: 1, input, "D7", -500, 500, -400, 500
-            pin: 2, input, "D6", -500, 400, -400, 400
-            pin: 3, input, "D5", -500, 300, -400, 300
-            pin: 4, input, "D4", -500, 200, -400, 200
-            pin: 5, input, "D3", -500, 100, -400, 100
-            pin: 6, input, "D2", -500, 0, -400, 0
-            pin: 7, input, "D1", -500, -100, -400, -100
-            pin: 8, input, "D0", -500, -200, -400, -200
-            pin: 15, input, "SLEEP", 500, 500, 400, 500
-            pin: 16, io, "EXTLO", 500, -100, 400, -100
-            pin: 17, io, "EXTIO", 500, 0, 400, 0
-            pin: 18, "BIASJ", 500, 400, 400, 400
-            pin: 19, input, "COMP1", 500, -600, 400, -600
-            pin: 20, power, "AGND", 0, 900, 0, 800
-            pin: 21, output, "~{IOUT2}", 500, -300, 400, -300
-            pin: 22, output, "IOUT1", 500, -400, 400, -400
-            pin: 23, input, "COMP2", 500, 200, 400, 200
-            pin: 24, power, "AVDD", 0, -900, 0, -800
-            pin: 25, input, "MODE", -500, -500, -400, -500
-            pin: 26, power, "DGND", -100, 900, -100, 800
-            pin: 27, power, "DVDD", -100, -900, -100, -800
-            pin: 28, input, "CLK", -500, -300, -400, -300
-            label: params.refdes, -400, -900, anchor="center", vanchor="center"
+            pin: 1, "D7", "input", -500, 500, -400, 500
+            pin: 2, "D6", "input", -500, 400, -400, 400
+            pin: 3, "D5", "input", -500, 300, -400, 300
+            pin: 4, "D4", "input", -500, 200, -400, 200
+            pin: 5, "D3", "input", -500, 100, -400, 100
+            pin: 6, "D2", "input", -500, 0, -400, 0
+            pin: 7, "D1", "input", -500, -100, -400, -100
+            pin: 8, "D0", "input", -500, -200, -400, -200
+            pin: 15, "SLEEP", "input", 500, 500, 400, 500
+            pin: 16, "EXTLO", "io", 500, -100, 400, -100
+            pin: 17, "EXTIO", "io", 500, 0, 400, 0
+            pin: 18, "BIASJ", "passive", 500, 400, 400, 400
+            pin: 19, "COMP1", "input", 500, -600, 400, -600
+            pin: 20, "AGND", "power_reference", 0, 900, 0, 800
+            pin: 21, "~{IOUT2}", "output", 500, -300, 400, -300
+            pin: 22, "IOUT1", "output", 500, -400, 400, -400
+            pin: 23, "COMP2", "input", 500, 200, 400, 200
+            pin: 24, "AVDD", "power_input", 0, -900, 0, -800
+            pin: 25, "MODE", "input", -500, -500, -400, -500
+            pin: 26, "DGND", "power_reference", -100, 900, -100, 800
+            pin: 27, "DVDD", "power_input", -100, -900, -100, -800
+            pin: 28, "CLK", "input", -500, -300, -400, -300
+            label: params.refdes, -400, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
             description: "8-Bit, 100 MSPS, CommsDAC, Parallel Current DAC, TSSOP-28"
@@ -2528,25 +2528,25 @@ def TLV5627CD():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -450, 1100, 900
-            pin: 1, power, "DVDD", -200, -600, -200, -450
-            pin: 2, input, "~{PD}", -700, 300, -550, 300
-            pin: 3, input, "~{LDAC}", -700, 100, -550, 100
-            pin: 4, input, "DIN", -700, -300, -550, -300
-            pin: 5, input, "SCLK", -700, -200, -550, -200
-            pin: 6, input, "~{CS}", -700, 0, -550, 0
-            pin: 7, input, "FS", -700, -100, -550, -100
-            pin: 8, power, "DGND", -200, 600, -200, 450
-            pin: 9, power, "AGND", 100, 600, 100, 450
-            pin: 10, input, "REFINCD", 700, 300, 550, 300
-            pin: 11, output, "OUTD", 700, 200, 550, 200
-            pin: 12, output, "OUTC", 700, 100, 550, 100
-            pin: 13, output, "OUTB", 700, -200, 550, -200
-            pin: 14, output, "OUTA", 700, -300, 550, -300
-            pin: 15, input, "REFINAB", 700, -100, 550, -100
-            pin: 16, power, "AVDD", 100, -600, 100, -450
-            label: params.refdes, -550, -500, anchor="center", vanchor="center"
+            pin: 1, "DVDD", "power_input", -200, -600, -200, -450
+            pin: 2, "~{PD}", "input", -700, 300, -550, 300
+            pin: 3, "~{LDAC}", "input", -700, 100, -550, 100
+            pin: 4, "DIN", "input", -700, -300, -550, -300
+            pin: 5, "SCLK", "input", -700, -200, -550, -200
+            pin: 6, "~{CS}", "input", -700, 0, -550, 0
+            pin: 7, "FS", "input", -700, -100, -550, -100
+            pin: 8, "DGND", "power_reference", -200, 600, -200, 450
+            pin: 9, "AGND", "power_reference", 100, 600, 100, 450
+            pin: 10, "REFINCD", "input", 700, 300, 550, 300
+            pin: 11, "OUTD", "output", 700, 200, 550, 200
+            pin: 12, "OUTC", "output", 700, 100, 550, 100
+            pin: 13, "OUTB", "output", 700, -200, 550, -200
+            pin: 14, "OUTA", "output", 700, -300, 550, -300
+            pin: 15, "REFINAB", "input", 700, -100, 550, -100
+            pin: 16, "AVDD", "power_input", 100, -600, 100, -450
+            label: params.refdes, -550, -500, anchor="middle", vanchor="middle"
         params:
             description: "4-Channel DAC, 8bit, w/ Power Down, SOIC-16"
             datasheet: "http://www.ti.com/lit/ds/symlink/tlv5627.pdf"

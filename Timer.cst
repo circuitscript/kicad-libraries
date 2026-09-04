@@ -5,27 +5,27 @@ def _8284():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -700, 600, 1400
-            pin: 1, input, "CSYNC", -400, 200, -300, 200
-            pin: 2, output, "PCLK", 400, 0, 300, 0
-            pin: 3, input, "~{AEN1}", -400, -200, -300, -200
-            pin: 4, input, "RDY1", -400, -400, -300, -400
-            pin: 5, output, "READY", 400, -400, 300, -400
-            pin: 6, input, "RDY2", -400, -300, -300, -300
-            pin: 7, input, "~{AEN2}", -400, -100, -300, -100
-            pin: 8, output, "CLK", 400, -600, 300, -600
-            pin: 9, power, "GND", 0, 800, 0, 700
-            pin: 10, output, "RESET", 400, -200, 300, -200
-            pin: 11, input, "~{RES}", -400, -600, -300, -600
-            pin: 12, output, "OSC", 400, 100, 300, 100
-            pin: 13, input, "F/~{C}", -400, 400, -300, 400
-            pin: 14, input, "EFI", -400, 600, -300, 600
-            pin: 15, input, "~{ASYNC}", -400, 100, -300, 100
-            pin: 16, output, "X2", 400, 600, 300, 600
-            pin: 17, input, "X1", 400, 400, 300, 400
-            pin: 18, power, "VCC", 0, -800, 0, -700
-            label: params.refdes, -150, -750, anchor="center", vanchor="center"
+            pin: 1, "CSYNC", "input", -400, 200, -300, 200
+            pin: 2, "PCLK", "output", 400, 0, 300, 0
+            pin: 3, "~{AEN1}", "input", -400, -200, -300, -200
+            pin: 4, "RDY1", "input", -400, -400, -300, -400
+            pin: 5, "READY", "output", 400, -400, 300, -400
+            pin: 6, "RDY2", "input", -400, -300, -300, -300
+            pin: 7, "~{AEN2}", "input", -400, -100, -300, -100
+            pin: 8, "CLK", "output", 400, -600, 300, -600
+            pin: 9, "GND", "power_reference", 0, 800, 0, 700
+            pin: 10, "RESET", "output", 400, -200, 300, -200
+            pin: 11, "~{RES}", "input", -400, -600, -300, -600
+            pin: 12, "OSC", "output", 400, 100, 300, 100
+            pin: 13, "F/~{C}", "input", -400, 400, -300, 400
+            pin: 14, "EFI", "input", -400, 600, -300, 600
+            pin: 15, "~{ASYNC}", "input", -400, 100, -300, 100
+            pin: 16, "X2", "output", 400, 600, 300, 600
+            pin: 17, "X1", "input", 400, 400, 300, 400
+            pin: 18, "VCC", "power_input", 0, -800, 0, -700
+            label: params.refdes, -150, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-18_W7.62mm"
             description: "Clock Generator and Driver for i8086/88 Microcontrollers, PDIP-18"
@@ -38,33 +38,33 @@ def _82C54():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -900, 600, 1800
-            pin: 1, io, "D7", -400, 0, -300, 0
-            pin: 2, io, "D6", -400, -100, -300, -100
-            pin: 3, io, "D5", -400, -200, -300, -200
-            pin: 4, io, "D4", -400, -300, -300, -300
-            pin: 5, io, "D3", -400, -400, -300, -400
-            pin: 6, io, "D2", -400, -500, -300, -500
-            pin: 7, io, "D1", -400, -600, -300, -600
-            pin: 8, io, "D0", -400, -700, -300, -700
-            pin: 9, input, "CLK0", 400, -600, 300, -600
-            pin: 10, output, "OUT0", 400, -400, 300, -400
-            pin: 11, input, "G0", 400, -500, 300, -500
-            pin: 12, power, "GND", 0, 1000, 0, 900
-            pin: 13, output, "OUT1", 400, 100, 300, 100
-            pin: 14, input, "G1", 400, 0, 300, 0
-            pin: 15, input, "CLK1", 400, -100, 300, -100
-            pin: 16, input, "G2", 400, 500, 300, 500
-            pin: 17, output, "OUT2", 400, 600, 300, 600
-            pin: 18, input, "CLK2", 400, 400, 300, 400
-            pin: 19, input, "A0", -400, 400, -300, 400
-            pin: 20, input, "A1", -400, 500, -300, 500
-            pin: 21, input, "~{CS}", -400, 700, -300, 700
-            pin: 22, input, "~{RD}", -400, 200, -300, 200
-            pin: 23, input, "~{WR}", -400, 300, -300, 300
-            pin: 24, power, "VCC", 0, -1000, 0, -900
-            label: params.refdes, -200, -950, anchor="center", vanchor="center"
+            pin: 1, "D7", "io", -400, 0, -300, 0
+            pin: 2, "D6", "io", -400, -100, -300, -100
+            pin: 3, "D5", "io", -400, -200, -300, -200
+            pin: 4, "D4", "io", -400, -300, -300, -300
+            pin: 5, "D3", "io", -400, -400, -300, -400
+            pin: 6, "D2", "io", -400, -500, -300, -500
+            pin: 7, "D1", "io", -400, -600, -300, -600
+            pin: 8, "D0", "io", -400, -700, -300, -700
+            pin: 9, "CLK0", "input", 400, -600, 300, -600
+            pin: 10, "OUT0", "output", 400, -400, 300, -400
+            pin: 11, "G0", "input", 400, -500, 300, -500
+            pin: 12, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 13, "OUT1", "output", 400, 100, 300, 100
+            pin: 14, "G1", "input", 400, 0, 300, 0
+            pin: 15, "CLK1", "input", 400, -100, 300, -100
+            pin: 16, "G2", "input", 400, 500, 300, 500
+            pin: 17, "OUT2", "output", 400, 600, 300, 600
+            pin: 18, "CLK2", "input", 400, 400, 300, 400
+            pin: 19, "A0", "input", -400, 400, -300, 400
+            pin: 20, "A1", "input", -400, 500, -300, 500
+            pin: 21, "~{CS}", "input", -400, 700, -300, 700
+            pin: 22, "~{RD}", "input", -400, 200, -300, 200
+            pin: 23, "~{WR}", "input", -400, 300, -300, 300
+            pin: 24, "VCC", "power_input", 0, -1000, 0, -900
+            label: params.refdes, -200, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-24_W15.24mm"
             description: "CHMOS Programmable Interval Timer, PDIP-24"
@@ -77,33 +77,33 @@ def _82C54_PLCC():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -900, 600, 1800
-            pin: 2, io, "D7", -400, 0, -300, 0
-            pin: 3, io, "D6", -400, -100, -300, -100
-            pin: 4, io, "D5", -400, -200, -300, -200
-            pin: 5, io, "D4", -400, -300, -300, -300
-            pin: 6, io, "D3", -400, -400, -300, -400
-            pin: 7, io, "D2", -400, -500, -300, -500
-            pin: 8, io, "D1", -400, -600, -300, -600
-            pin: 9, io, "D0", -400, -700, -300, -700
-            pin: 10, input, "CLK0", 400, -600, 300, -600
-            pin: 12, output, "OUT0", 400, -400, 300, -400
-            pin: 13, input, "G0", 400, -500, 300, -500
-            pin: 14, power, "GND", 0, 1000, 0, 900
-            pin: 16, output, "OUT1", 400, 100, 300, 100
-            pin: 17, input, "G1", 400, 0, 300, 0
-            pin: 18, input, "CLK1", 400, -100, 300, -100
-            pin: 19, input, "G2", 400, 500, 300, 500
-            pin: 20, output, "OUT2", 400, 600, 300, 600
-            pin: 21, input, "CLK2", 400, 400, 300, 400
-            pin: 22, input, "A0", -400, 400, -300, 400
-            pin: 23, input, "A1", -400, 500, -300, 500
-            pin: 24, input, "~{CS}", -400, 700, -300, 700
-            pin: 26, input, "~{RD}", -400, 200, -300, 200
-            pin: 27, input, "~{WR}", -400, 300, -300, 300
-            pin: 28, power, "VCC", 0, -1000, 0, -900
-            label: params.refdes, -150, -950, anchor="center", vanchor="center"
+            pin: 2, "D7", "io", -400, 0, -300, 0
+            pin: 3, "D6", "io", -400, -100, -300, -100
+            pin: 4, "D5", "io", -400, -200, -300, -200
+            pin: 5, "D4", "io", -400, -300, -300, -300
+            pin: 6, "D3", "io", -400, -400, -300, -400
+            pin: 7, "D2", "io", -400, -500, -300, -500
+            pin: 8, "D1", "io", -400, -600, -300, -600
+            pin: 9, "D0", "io", -400, -700, -300, -700
+            pin: 10, "CLK0", "input", 400, -600, 300, -600
+            pin: 12, "OUT0", "output", 400, -400, 300, -400
+            pin: 13, "G0", "input", 400, -500, 300, -500
+            pin: 14, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 16, "OUT1", "output", 400, 100, 300, 100
+            pin: 17, "G1", "input", 400, 0, 300, 0
+            pin: 18, "CLK1", "input", 400, -100, 300, -100
+            pin: 19, "G2", "input", 400, 500, 300, 500
+            pin: 20, "OUT2", "output", 400, 600, 300, 600
+            pin: 21, "CLK2", "input", 400, 400, 300, 400
+            pin: 22, "A0", "input", -400, 400, -300, 400
+            pin: 23, "A1", "input", -400, 500, -300, 500
+            pin: 24, "~{CS}", "input", -400, 700, -300, 700
+            pin: 26, "~{RD}", "input", -400, 200, -300, 200
+            pin: 27, "~{WR}", "input", -400, 300, -300, 300
+            pin: 28, "VCC", "power_input", 0, -1000, 0, -900
+            label: params.refdes, -150, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LCC:PLCC-28"
             description: "CHMOS Programmable Interval Timer, PLCC-28"
@@ -116,41 +116,41 @@ def AD9513():
     return create component:
         pins: 32
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, power, "VS", -400, -1100, -400, -1000
-            pin: 2, input, "CLK", -600, 400, -500, 400
-            pin: 3, input, "CLKB", -600, 500, -500, 500
-            pin: 4, power, "VS", -300, -1100, -300, -1000
-            pin: 5, input, "SYNCB", -600, 700, -500, 700
-            pin: 6, power, "VREF", 600, -800, 500, -800
-            pin: 7, input, "S10", -600, 200, -500, 200
-            pin: 8, input, "S9", -600, 100, -500, 100
-            pin: 9, input, "S8", -600, 0, -500, 0
-            pin: 10, input, "S7", -600, -100, -500, -100
-            pin: 11, input, "S6", -600, -200, -500, -200
-            pin: 12, input, "S5", -600, -300, -500, -300
-            pin: 13, input, "S4", -600, -400, -500, -400
-            pin: 14, input, "S3", -600, -500, -500, -500
-            pin: 15, input, "S2", -600, -600, -500, -600
-            pin: 16, input, "S1", -600, -700, -500, -700
-            pin: 17, power, "VS", -200, -1100, -200, -1000
-            pin: 18, output, "OUT2B", 600, 500, 500, 500
-            pin: 19, output, "OUT2", 600, 400, 500, 400
-            pin: 20, power, "VS", -100, -1100, -100, -1000
-            pin: 21, power, "VS", 0, -1100, 0, -1000
-            pin: 22, output, "OUT1B", 600, 200, 500, 200
-            pin: 23, output, "OUT1", 600, 100, 500, 100
-            pin: 24, power, "VS", 100, -1100, 100, -1000
-            pin: 25, input, "S0", -600, -800, -500, -800
-            pin: 26, power, "VS", 200, -1100, 200, -1000
-            pin: 27, output, "OUT0B", 600, -100, 500, -100
-            pin: 28, output, "OUT0", 600, -200, 500, -200
-            pin: 29, power, "VS", 300, -1100, 300, -1000
-            pin: 30, power, "VS", 400, -1100, 400, -1000
-            pin: 31, power, "GND", 0, 1100, 0, 1000
-            pin: 32, "RSET", -600, 900, -500, 900
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "VS", "power_input", -400, -1100, -400, -1000
+            pin: 2, "CLK", "input", -600, 400, -500, 400
+            pin: 3, "CLKB", "input", -600, 500, -500, 500
+            pin: 4, "VS", "power_input", -300, -1100, -300, -1000
+            pin: 5, "SYNCB", "input", -600, 700, -500, 700
+            pin: 6, "VREF", "power_output", 600, -800, 500, -800
+            pin: 7, "S10", "input", -600, 200, -500, 200
+            pin: 8, "S9", "input", -600, 100, -500, 100
+            pin: 9, "S8", "input", -600, 0, -500, 0
+            pin: 10, "S7", "input", -600, -100, -500, -100
+            pin: 11, "S6", "input", -600, -200, -500, -200
+            pin: 12, "S5", "input", -600, -300, -500, -300
+            pin: 13, "S4", "input", -600, -400, -500, -400
+            pin: 14, "S3", "input", -600, -500, -500, -500
+            pin: 15, "S2", "input", -600, -600, -500, -600
+            pin: 16, "S1", "input", -600, -700, -500, -700
+            pin: 17, "VS", "power_input", -200, -1100, -200, -1000
+            pin: 18, "OUT2B", "output", 600, 500, 500, 500
+            pin: 19, "OUT2", "output", 600, 400, 500, 400
+            pin: 20, "VS", "power_input", -100, -1100, -100, -1000
+            pin: 21, "VS", "power_input", 0, -1100, 0, -1000
+            pin: 22, "OUT1B", "output", 600, 200, 500, 200
+            pin: 23, "OUT1", "output", 600, 100, 500, 100
+            pin: 24, "VS", "power_input", 100, -1100, 100, -1000
+            pin: 25, "S0", "input", -600, -800, -500, -800
+            pin: 26, "VS", "power_input", 200, -1100, 200, -1000
+            pin: 27, "OUT0B", "output", 600, -100, 500, -100
+            pin: 28, "OUT0", "output", 600, -200, 500, -200
+            pin: 29, "VS", "power_input", 300, -1100, 300, -1000
+            pin: 30, "VS", "power_input", 400, -1100, 400, -1000
+            pin: 31, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 32, "RSET", "passive", -600, 900, -500, 900
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "800 MHz, 3 Outputs, Clock Distribution IC, Divider, Delay Adjust, LFCSP-32"
@@ -163,41 +163,41 @@ def AD9514():
     return create component:
         pins: 32
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, power, "VS", -400, -1100, -400, -1000
-            pin: 2, input, "CLK", -600, 400, -500, 400
-            pin: 3, input, "CLKB", -600, 500, -500, 500
-            pin: 4, power, "VS", -300, -1100, -300, -1000
-            pin: 5, input, "SYNCB", -600, 700, -500, 700
-            pin: 6, power, "VREF", 600, -800, 500, -800
-            pin: 7, input, "S10", -600, 200, -500, 200
-            pin: 8, input, "S9", -600, 100, -500, 100
-            pin: 9, input, "S8", -600, 0, -500, 0
-            pin: 10, input, "S7", -600, -100, -500, -100
-            pin: 11, input, "S6", -600, -200, -500, -200
-            pin: 12, input, "S5", -600, -300, -500, -300
-            pin: 13, input, "S4", -600, -400, -500, -400
-            pin: 14, input, "S3", -600, -500, -500, -500
-            pin: 15, input, "S2", -600, -600, -500, -600
-            pin: 16, input, "S1", -600, -700, -500, -700
-            pin: 17, power, "VS", -200, -1100, -200, -1000
-            pin: 18, output, "OUT2B", 600, 500, 500, 500
-            pin: 19, output, "OUT2", 600, 400, 500, 400
-            pin: 20, power, "VS", -100, -1100, -100, -1000
-            pin: 21, power, "VS", 0, -1100, 0, -1000
-            pin: 22, output, "OUT1B", 600, 200, 500, 200
-            pin: 23, output, "OUT1", 600, 100, 500, 100
-            pin: 24, power, "VS", 100, -1100, 100, -1000
-            pin: 25, input, "S0", -600, -800, -500, -800
-            pin: 26, power, "VS", 200, -1100, 200, -1000
-            pin: 27, output, "OUT0B", 600, -100, 500, -100
-            pin: 28, output, "OUT0", 600, -200, 500, -200
-            pin: 29, power, "VS", 300, -1100, 300, -1000
-            pin: 30, power, "VS", 400, -1100, 400, -1000
-            pin: 31, power, "GND", 0, 1100, 0, 1000
-            pin: 32, "RSET", -600, 900, -500, 900
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "VS", "power_input", -400, -1100, -400, -1000
+            pin: 2, "CLK", "input", -600, 400, -500, 400
+            pin: 3, "CLKB", "input", -600, 500, -500, 500
+            pin: 4, "VS", "power_input", -300, -1100, -300, -1000
+            pin: 5, "SYNCB", "input", -600, 700, -500, 700
+            pin: 6, "VREF", "power_output", 600, -800, 500, -800
+            pin: 7, "S10", "input", -600, 200, -500, 200
+            pin: 8, "S9", "input", -600, 100, -500, 100
+            pin: 9, "S8", "input", -600, 0, -500, 0
+            pin: 10, "S7", "input", -600, -100, -500, -100
+            pin: 11, "S6", "input", -600, -200, -500, -200
+            pin: 12, "S5", "input", -600, -300, -500, -300
+            pin: 13, "S4", "input", -600, -400, -500, -400
+            pin: 14, "S3", "input", -600, -500, -500, -500
+            pin: 15, "S2", "input", -600, -600, -500, -600
+            pin: 16, "S1", "input", -600, -700, -500, -700
+            pin: 17, "VS", "power_input", -200, -1100, -200, -1000
+            pin: 18, "OUT2B", "output", 600, 500, 500, 500
+            pin: 19, "OUT2", "output", 600, 400, 500, 400
+            pin: 20, "VS", "power_input", -100, -1100, -100, -1000
+            pin: 21, "VS", "power_input", 0, -1100, 0, -1000
+            pin: 22, "OUT1B", "open_emitter", 600, 200, 500, 200
+            pin: 23, "OUT1", "open_emitter", 600, 100, 500, 100
+            pin: 24, "VS", "power_input", 100, -1100, 100, -1000
+            pin: 25, "S0", "input", -600, -800, -500, -800
+            pin: 26, "VS", "power_input", 200, -1100, 200, -1000
+            pin: 27, "OUT0B", "open_emitter", 600, -100, 500, -100
+            pin: 28, "OUT0", "open_emitter", 600, -200, 500, -200
+            pin: 29, "VS", "power_input", 300, -1100, 300, -1000
+            pin: 30, "VS", "power_input", 400, -1100, 400, -1000
+            pin: 31, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 32, "RSET", "passive", -600, 900, -500, 900
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "1.6 GHz, 3 Outputs, Clock Distribution IC, Divider, Delay Adjust, LFCSP-32"
@@ -210,39 +210,39 @@ def AD9515():
     return create component:
         pins: 30
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, power, "VS", -400, -1100, -400, -1000
-            pin: 2, input, "CLK", -600, 400, -500, 400
-            pin: 3, input, "CLKB", -600, 500, -500, 500
-            pin: 4, power, "VS", -300, -1100, -300, -1000
-            pin: 5, input, "SYNCB", -600, 700, -500, 700
-            pin: 6, power, "VREF", 600, -800, 500, -800
-            pin: 7, input, "S10", -600, 200, -500, 200
-            pin: 8, input, "S9", -600, 100, -500, 100
-            pin: 9, input, "S8", -600, 0, -500, 0
-            pin: 10, input, "S7", -600, -100, -500, -100
-            pin: 11, input, "S6", -600, -200, -500, -200
-            pin: 12, input, "S5", -600, -300, -500, -300
-            pin: 13, input, "S4", -600, -400, -500, -400
-            pin: 14, input, "S3", -600, -500, -500, -500
-            pin: 15, input, "S2", -600, -600, -500, -600
-            pin: 16, input, "S1", -600, -700, -500, -700
-            pin: 17, power, "VS", -200, -1100, -200, -1000
-            pin: 18, output, "OUT1B", 600, 200, 500, 200
-            pin: 19, output, "OUT1", 600, 100, 500, 100
-            pin: 20, power, "VS", -100, -1100, -100, -1000
-            pin: 21, power, "VS", 0, -1100, 0, -1000
-            pin: 22, output, "OUT0B", 600, -100, 500, -100
-            pin: 23, output, "OUT0", 600, -200, 500, -200
-            pin: 24, power, "VS", 100, -1100, 100, -1000
-            pin: 25, input, "S0", -600, -800, -500, -800
-            pin: 26, power, "VS", 200, -1100, 200, -1000
-            pin: 29, power, "VS", 300, -1100, 300, -1000
-            pin: 30, power, "VS", 400, -1100, 400, -1000
-            pin: 31, power, "GND", 0, 1100, 0, 1000
-            pin: 32, "RSET", -600, 900, -500, 900
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "VS", "power_input", -400, -1100, -400, -1000
+            pin: 2, "CLK", "input", -600, 400, -500, 400
+            pin: 3, "CLKB", "input", -600, 500, -500, 500
+            pin: 4, "VS", "power_input", -300, -1100, -300, -1000
+            pin: 5, "SYNCB", "input", -600, 700, -500, 700
+            pin: 6, "VREF", "power_output", 600, -800, 500, -800
+            pin: 7, "S10", "input", -600, 200, -500, 200
+            pin: 8, "S9", "input", -600, 100, -500, 100
+            pin: 9, "S8", "input", -600, 0, -500, 0
+            pin: 10, "S7", "input", -600, -100, -500, -100
+            pin: 11, "S6", "input", -600, -200, -500, -200
+            pin: 12, "S5", "input", -600, -300, -500, -300
+            pin: 13, "S4", "input", -600, -400, -500, -400
+            pin: 14, "S3", "input", -600, -500, -500, -500
+            pin: 15, "S2", "input", -600, -600, -500, -600
+            pin: 16, "S1", "input", -600, -700, -500, -700
+            pin: 17, "VS", "power_input", -200, -1100, -200, -1000
+            pin: 18, "OUT1B", "output", 600, 200, 500, 200
+            pin: 19, "OUT1", "output", 600, 100, 500, 100
+            pin: 20, "VS", "power_input", -100, -1100, -100, -1000
+            pin: 21, "VS", "power_input", 0, -1100, 0, -1000
+            pin: 22, "OUT0B", "output", 600, -100, 500, -100
+            pin: 23, "OUT0", "output", 600, -200, 500, -200
+            pin: 24, "VS", "power_input", 100, -1100, 100, -1000
+            pin: 25, "S0", "input", -600, -800, -500, -800
+            pin: 26, "VS", "power_input", 200, -1100, 200, -1000
+            pin: 29, "VS", "power_input", 300, -1100, 300, -1000
+            pin: 30, "VS", "power_input", 400, -1100, 400, -1000
+            pin: 31, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 32, "RSET", "passive", -600, 900, -500, 900
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "1.6 GHz, 2 Outputs, Clock Distribution IC, Divider, Delay Adjust, LFCSP-32"
@@ -255,21 +255,21 @@ def CD4541BE():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, input, "R_{TC}", -400, -400, -300, -400
-            pin: 2, input, "C_{TC}", -400, -300, -300, -300
-            pin: 3, input, "R_{S}", -400, -200, -300, -200
-            pin: 5, input, "AR", -400, 400, -300, 400
-            pin: 6, input, "MR", -400, 300, -300, 300
-            pin: 7, power, "V_{SS}", 0, 600, 0, 500
-            pin: 8, output, "OUTPUT/Q", 400, 0, 300, 0
-            pin: 9, input, "Q/~{Q}_SELECT", -400, 200, -300, 200
-            pin: 10, input, "MODE", -400, -100, -300, -100
-            pin: 12, input, "A", -400, 100, -300, 100
-            pin: 13, input, "B", -400, 0, -300, 0
-            pin: 14, power, "V_{DD}", 0, -600, 0, -500
-            label: params.refdes, -300, -600, anchor="center", vanchor="center"
+            pin: 1, "R_{TC}", "input", -400, -400, -300, -400
+            pin: 2, "C_{TC}", "input", -400, -300, -300, -300
+            pin: 3, "R_{S}", "input", -400, -200, -300, -200
+            pin: 5, "AR", "input", -400, 400, -300, 400
+            pin: 6, "MR", "input", -400, 300, -300, 300
+            pin: 7, "V_{SS}", "power_input", 0, 600, 0, 500
+            pin: 8, "OUTPUT/Q", "output", 400, 0, 300, 0
+            pin: 9, "Q/~{Q}_SELECT", "input", -400, 200, -300, 200
+            pin: 10, "MODE", "input", -400, -100, -300, -100
+            pin: 12, "A", "input", -400, 100, -300, 100
+            pin: 13, "B", "input", -400, 0, -300, 0
+            pin: 14, "V_{DD}", "power_input", 0, -600, 0, -500
+            label: params.refdes, -300, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "20V, Programmable Timer, PDIP-14"
@@ -283,23 +283,23 @@ def DS1023S():
         pins: 16
         display: create graphic (params):
             rect: -300, -700, 600, 1500
-            pin: 1, input, "IN", -400, -600, -300, -600
-            pin: 2, input, "LE", -400, -400, -300, -400
-            pin: 3, input, "Q/P0", -400, 0, -300, 0
-            pin: 4, input, "CLK/P1", -400, 100, -300, 100
-            pin: 5, input, "D/P2", -400, 200, -300, 200
-            pin: 6, input, "P3", -400, 300, -300, 300
-            pin: 7, input, "P4", -400, 400, -300, 400
-            pin: 8, power, "GND", 0, 900, 0, 800
-            pin: 9, output, "REF/PWM", 400, -400, 300, -400
-            pin: 10, input, "P5", -400, 500, -300, 500
-            pin: 11, input, "MS", -400, -300, -300, -300
-            pin: 12, input, "P6", -400, 600, -300, 600
-            pin: 13, input, "P7", -400, 700, -300, 700
-            pin: 14, input, "~{P}/S", -400, -200, -300, -200
-            pin: 15, output, "OUT/~{OUT}", 400, -200, 300, -200
-            pin: 16, power, "V_{CC}", 0, -800, 0, -700
-            label: params.refdes, 100, -750, anchor="center", vanchor="center"
+            pin: 1, "IN", "input", -400, -600, -300, -600
+            pin: 2, "LE", "input", -400, -400, -300, -400
+            pin: 3, "Q/P0", "input", -400, 0, -300, 0
+            pin: 4, "CLK/P1", "input", -400, 100, -300, 100
+            pin: 5, "D/P2", "input", -400, 200, -300, 200
+            pin: 6, "P3", "input", -400, 300, -300, 300
+            pin: 7, "P4", "input", -400, 400, -300, 400
+            pin: 8, "GND", "power_reference", 0, 900, 0, 800
+            pin: 9, "REF/PWM", "output", 400, -400, 300, -400
+            pin: 10, "P5", "input", -400, 500, -300, 500
+            pin: 11, "MS", "input", -400, -300, -300, -300
+            pin: 12, "P6", "input", -400, 600, -300, 600
+            pin: 13, "P7", "input", -400, 700, -300, 700
+            pin: 14, "~{P}/S", "input", -400, -200, -300, -200
+            pin: 15, "OUT/~{OUT}", "output", 400, -200, 300, -200
+            pin: 16, "V_{CC}", "power_input", 0, -800, 0, -700
+            label: params.refdes, 100, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "8-bit Programamble Delay Line / Timing Element, 5V supply, SOIC-16W package."
@@ -312,16 +312,16 @@ def ICM7209():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -200, 1000, 400
-            pin: 1, output, "OSC_OUT", 600, 100, 500, 100
-            pin: 2, input, "OSC_IN", -600, -100, -500, -100
-            pin: 3, input, "DISABLE", -600, 0, -500, 0
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            pin: 5, output, "OUT/1", 600, 0, 500, 0
-            pin: 6, output, "OUT/8", 600, -100, 500, -100
-            pin: 8, power, "VSS", 0, 300, 0, 200
-            label: params.refdes, -450, -250, anchor="center", vanchor="center"
+            pin: 1, "OSC_OUT", "output", 600, 100, 500, 100
+            pin: 2, "OSC_IN", "input", -600, -100, -500, -100
+            pin: 3, "DISABLE", "input", -600, 0, -500, 0
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            pin: 5, "OUT/1", "output", 600, 0, 500, 0
+            pin: 6, "OUT/8", "output", 600, -100, 500, -100
+            pin: 8, "VSS", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -450, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Timebase generator, DIP-8"
@@ -335,23 +335,23 @@ def LM556():
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 1, input, "DISCH", -400, -100, -300, -100
-                pin: 2, input, "THRES", -400, 100, -300, 100
-                pin: 3, input, "CONT", 0, -400, 0, -300
-                pin: 4, input, "~{RST}", -400, -200, -300, -200
-                pin: 5, output, "OUT", 400, 0, 300, 0
-                pin: 6, input, "TRIG", -400, 200, -300, 200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 1, "DISCH", "input", -400, -100, -300, -100
+                pin: 2, "THRES", "input", -400, 100, -300, 100
+                pin: 3, "CONT", "input", 0, -400, 0, -300
+                pin: 4, "~{RST}", "input", -400, -200, -300, -200
+                pin: 5, "OUT", "output", 400, 0, 300, 0
+                pin: 6, "TRIG", "input", -400, 200, -300, 200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 8, input, "TRIG", -400, 200, -300, 200
-                pin: 9, output, "OUT", 400, 0, 300, 0
-                pin: 10, input, "~{RST}", -400, -200, -300, -200
-                pin: 11, input, "CONT", 0, -400, 0, -300
-                pin: 12, input, "THRES", -400, 100, -300, 100
-                pin: 13, input, "DISCH", -400, -100, -300, -100
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 8, "TRIG", "input", -400, 200, -300, 200
+                pin: 9, "OUT", "output", 400, 0, 300, 0
+                pin: 10, "~{RST}", "input", -400, -200, -300, -200
+                pin: 11, "CONT", "input", 0, -400, 0, -300
+                pin: 12, "THRES", "input", -400, 100, -300, 100
+                pin: 13, "DISCH", "input", -400, -100, -300, -100
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual Timer, DIP-14/SOIC-14"
             datasheet: "https://www.mouser.com/datasheet/2/405/lm556-405954.pdf"
@@ -363,17 +363,17 @@ def LMC555xTP():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, power, "VCC", 100, -400, 100, -300
-            pin: 3, input, "~{RST}", -400, -200, -300, -200
-            pin: 4, input, "DISCH", -400, -100, -300, -100
-            pin: 5, input, "THRES", -400, 100, -300, 100
-            pin: 6, input, "TRIG", -400, 200, -300, 200
-            pin: 7, input, "CONT", 0, -400, 0, -300
-            pin: 8, output, "OUT", 400, 0, 300, 0
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "VCC", "power_input", 100, -400, 100, -300
+            pin: 3, "~{RST}", "input", -400, -200, -300, -200
+            pin: 4, "DISCH", "input", -400, -100, -300, -100
+            pin: 5, "THRES", "input", -400, 100, -300, 100
+            pin: 6, "TRIG", "input", -400, 200, -300, 200
+            pin: 7, "CONT", "input", 0, -400, 0, -300
+            pin: 8, "OUT", "output", 400, 0, 300, 0
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Texas_DSBGA-8_1.43x1.41mm_Layout3x3_P0.5mm"
             description: "CMOS Timer, DSBGA-8"
@@ -386,19 +386,19 @@ def LTC6902():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "V+", 0, -400, 0, -300
-            pin: 2, input, "DIV", -400, 100, -300, 100
-            pin: 3, input, "PH", -400, 200, -300, 200
-            pin: 4, output, "OUT1", 400, -200, 300, -200
-            pin: 5, output, "OUT2", 400, -100, 300, -100
-            pin: 6, output, "OUT3", 400, 0, 300, 0
-            pin: 7, output, "OUT4", 400, 100, 300, 100
-            pin: 8, power, "GND", 0, 400, 0, 300
-            pin: 9, "MOD", -400, -100, -300, -100
-            pin: 10, "SET", -400, -200, -300, -200
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "V+", "power_input", 0, -400, 0, -300
+            pin: 2, "DIV", "input", -400, 100, -300, 100
+            pin: 3, "PH", "input", -400, 200, -300, 200
+            pin: 4, "OUT1", "output", 400, -200, 300, -200
+            pin: 5, "OUT2", "output", 400, -100, 300, -100
+            pin: 6, "OUT3", "output", 400, 0, 300, 0
+            pin: 7, "OUT4", "output", 400, 100, 300, 100
+            pin: 8, "GND", "power_reference", 0, 400, 0, 300
+            pin: 9, "MOD", "passive", -400, -100, -300, -100
+            pin: 10, "SET", "passive", -400, -200, -300, -200
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "Multiphase oscillator, spread spectrum frequency modulation, MSOP-10"
@@ -411,25 +411,25 @@ def LTC6909():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 900
-            pin: 1, power, "V+A", -100, -500, -100, -400
-            pin: 2, power, "GND", 0, 600, 0, 500
-            pin: 3, input, "PH0", -400, 0, -300, 0
-            pin: 4, input, "PH1", -400, 100, -300, 100
-            pin: 5, io, "OUT1", 400, -300, 300, -300
-            pin: 6, io, "OUT2", 400, -200, 300, -200
-            pin: 7, io, "OUT3", 400, -100, 300, -100
-            pin: 8, io, "OUT4", 400, 0, 300, 0
-            pin: 9, io, "OUT5", 400, 100, 300, 100
-            pin: 10, io, "OUT6", 400, 200, 300, 200
-            pin: 11, io, "OUT7", 400, 300, 300, 300
-            pin: 12, io, "OUT8", 400, 400, 300, 400
-            pin: 13, power, "V+D", 0, -500, 0, -400
-            pin: 14, "MOD", -400, 400, -300, 400
-            pin: 15, input, "PH2", -400, 200, -300, 200
-            pin: 16, "SET", -400, -100, -300, -100
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "V+A", "power_input", -100, -500, -100, -400
+            pin: 2, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "PH0", "input", -400, 0, -300, 0
+            pin: 4, "PH1", "input", -400, 100, -300, 100
+            pin: 5, "OUT1", "io", 400, -300, 300, -300
+            pin: 6, "OUT2", "io", 400, -200, 300, -200
+            pin: 7, "OUT3", "io", 400, -100, 300, -100
+            pin: 8, "OUT4", "io", 400, 0, 300, 0
+            pin: 9, "OUT5", "io", 400, 100, 300, 100
+            pin: 10, "OUT6", "io", 400, 200, 300, 200
+            pin: 11, "OUT7", "io", 400, 300, 300, 300
+            pin: 12, "OUT8", "io", 400, 400, 300, 400
+            pin: 13, "V+D", "power_input", 0, -500, 0, -400
+            pin: 14, "MOD", "passive", -400, 400, -300, 400
+            pin: 15, "PH2", "input", -400, 200, -300, 200
+            pin: 16, "SET", "passive", -400, -100, -300, -100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-16_3x4.039mm_P0.5mm"
             description: "Multiphase oscillator, spread spectrum frequency modulation, MSOP-16"
@@ -442,15 +442,15 @@ def LTC6993xS6Negative1():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -200, 500, 400
-            pin: 1, input, "TRIG", -400, 0, -250, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, "SET", -400, 100, -250, 100
-            pin: 4, input, "DIV", -400, -100, -250, -100
-            pin: 5, power, "V+", 0, -300, 0, -200
-            pin: 6, output, "OUT", 400, 0, 250, 0
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "TRIG", "input", -400, 0, -250, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "SET", "passive", -400, 100, -250, 100
+            pin: 4, "DIV", "input", -400, -100, -250, -100
+            pin: 5, "V+", "power_input", 0, -300, 0, -200
+            pin: 6, "OUT", "output", 400, 0, 250, 0
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:TSOT-23-6"
             description: "TimerBlox Monostable Pulse Generator (One Shot), Rising-edge input, non-retriggerable, TSOT-23-6"
@@ -463,15 +463,15 @@ def LTC6994xDCBNegative1():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -200, 500, 400
-            pin: 1, power, "V+", 0, -300, 0, -200
-            pin: 2, input, "DIV", -400, -100, -250, -100
-            pin: 3, "SET", -400, 100, -250, 100
-            pin: 4, input, "IN", -400, 0, -250, 0
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 6, output, "OUT", 400, 0, 250, 0
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "V+", "power_input", 0, -300, 0, -200
+            pin: 2, "DIV", "input", -400, -100, -250, -100
+            pin: 3, "SET", "passive", -400, 100, -250, 100
+            pin: 4, "IN", "input", -400, 0, -250, 0
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 6, "OUT", "output", 400, 0, 250, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-6-1EP_3x2mm_P0.5mm_EP1.65x1.35mm"
             description: "TimerBlox Delay Block, Programmable, Noise Discriminator, Rising or Falling Edge, DFN-6"
@@ -484,15 +484,15 @@ def LTC6994xS6Negative1():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -200, 500, 400
-            pin: 1, input, "IN", -400, 0, -250, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, "SET", -400, 100, -250, 100
-            pin: 4, input, "DIV", -400, -100, -250, -100
-            pin: 5, power, "V+", 0, -300, 0, -200
-            pin: 6, output, "OUT", 400, 0, 250, 0
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "IN", "input", -400, 0, -250, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "SET", "passive", -400, 100, -250, 100
+            pin: 4, "DIV", "input", -400, -100, -250, -100
+            pin: 5, "V+", "power_input", 0, -300, 0, -200
+            pin: 6, "OUT", "output", 400, 0, 250, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:TSOT-23-6"
             description: "TimerBlox Delay Block, Programmable, Noise Discriminator, Rising or Falling Edge, TSOT-23-6"
@@ -505,17 +505,17 @@ def MN3101():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, output, "CP1", 400, 100, 300, 100
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "CP2", 400, 200, 300, 200
-            pin: 5, input, "OX3", -400, 200, -300, 200
-            pin: 6, input, "OX2", -400, 0, -300, 0
-            pin: 7, input, "OX1", -400, -200, -300, -200
-            pin: 8, power, "VGG_OUT", 400, 0, 300, 0
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "CP1", "output", 400, 100, 300, 100
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "CP2", "output", 400, 200, 300, 200
+            pin: 5, "OX3", "input", -400, 200, -300, 200
+            pin: 6, "OX2", "input", -400, 0, -300, 0
+            pin: 7, "OX1", "input", -400, -200, -300, -200
+            pin: 8, "VGG_OUT", "power_output", 400, 0, 300, 0
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Clock Generator Driver/Driver for MN3000 Series BBD (bucket brigade device), -8V to -16V, DIP-8"
@@ -528,17 +528,17 @@ def MN3102():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "VDD", 0, -400, 0, -300
-            pin: 2, output, "CP1", 400, 100, 300, 100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, output, "CP2", 400, 200, 300, 200
-            pin: 5, input, "OX3", -400, 200, -300, 200
-            pin: 6, input, "OX2", -400, 0, -300, 0
-            pin: 7, input, "OX1", -400, -200, -300, -200
-            pin: 8, power, "VGG_OUT", 400, 0, 300, 0
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -400, 0, -300
+            pin: 2, "CP1", "output", 400, 100, 300, 100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "CP2", "output", 400, 200, 300, 200
+            pin: 5, "OX3", "input", -400, 200, -300, 200
+            pin: 6, "OX2", "input", -400, 0, -300, 0
+            pin: 7, "OX1", "input", -400, -200, -300, -200
+            pin: 8, "VGG_OUT", "power_output", 400, 0, 300, 0
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Clock Generator Driver/Driver for MN3000 Series BBD (bucket brigade device), 4V to 10V, DIP-8"
@@ -551,17 +551,17 @@ def NE555D():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, input, "TRIG", -400, 200, -300, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, input, "~{RST}", -400, -200, -300, -200
-            pin: 5, output, "CONT", 0, -400, 0, -300
-            pin: 6, input, "THRES", -400, 100, -300, 100
-            pin: 7, input, "DISCH", -400, -100, -300, -100
-            pin: 8, power, "VCC", 100, -400, 100, -300
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "TRIG", "input", -400, 200, -300, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "~{RST}", "input", -400, -200, -300, -200
+            pin: 5, "CONT", "open_collector", 0, -400, 0, -300
+            pin: 6, "THRES", "input", -400, 100, -300, 100
+            pin: 7, "DISCH", "input", -400, -100, -300, -100
+            pin: 8, "VCC", "power_input", 100, -400, 100, -300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Precision Timers, 555 compatible, SOIC-8"
@@ -574,17 +574,17 @@ def NE567():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 900, 600
-            pin: 1, output, "OFLT_C", 600, 200, 500, 200
-            pin: 2, output, "LP_FLT_C", 600, 0, 500, 0
-            pin: 3, input, "INPUT", -500, -200, -400, -200
-            pin: 4, power, "VCC", 0, -400, 0, -300
-            pin: 5, input, "TIM_R", -500, 0, -400, 0
-            pin: 6, input, "TIM_RC", -500, 200, -400, 200
-            pin: 7, power, "GND", 0, 400, 0, 300
-            pin: 8, output, "OUTPUT", 600, -200, 500, -200
-            label: params.refdes, -100, -425, anchor="center", vanchor="center"
+            pin: 1, "OFLT_C", "output", 600, 200, 500, 200
+            pin: 2, "LP_FLT_C", "output", 600, 0, 500, 0
+            pin: 3, "INPUT", "input", -500, -200, -400, -200
+            pin: 4, "VCC", "power_input", 0, -400, 0, -300
+            pin: 5, "TIM_R", "input", -500, 0, -400, 0
+            pin: 6, "TIM_RC", "input", -500, 200, -400, 200
+            pin: 7, "GND", "power_reference", 0, 400, 0, 300
+            pin: 8, "OUTPUT", "output", 600, -200, 500, -200
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
         params:
             description: "Tone Decoder/Phase-Locked Loop, DIP-8/SOIC-8"
             datasheet: "http://www.ti.com/lit/ds/symlink/lm567.pdf"
@@ -596,15 +596,15 @@ def PL611Negative01NegativexxxT():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, output, "CLK1", 500, -100, 400, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, input, "XIN,FIN", -500, -200, -400, -200
-            pin: 4, output, "XOUT", -500, 200, -400, 200
-            pin: 5, io, "CLK2,OE,~{PDB},FSEL", 500, 0, 400, 0
-            pin: 6, power, "VDD", 0, -400, 0, -300
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "CLK1", "output", 500, -100, 400, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "XIN,FIN", "input", -500, -200, -400, -200
+            pin: 4, "XOUT", "output", -500, 200, -400, 200
+            pin: 5, "CLK2,OE,~{PDB},FSEL", "io", 500, 0, 400, 0
+            pin: 6, "VDD", "power_input", 0, -400, 0, -300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Programmable Clock, Dual Programmable Clock Outputs, Up To 200MHz, SOT-23-6"
@@ -617,38 +617,38 @@ def SY58031U():
     return create component:
         pins: 29
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1200, 1000, 2400
-            pin: 1, power, "VCC", -400, -1300, -400, -1200
-            pin: 2, power, "GND", 0, 1300, 0, 1200
-            pin: 3, input, "IN", -600, -500, -500, -500
-            pin: 4, "VT", -600, 400, -500, 400
-            pin: 5, "VREF-AC", -600, 500, -500, 500
-            pin: 6, input, "~{IN}", -600, -400, -500, -400
-            pin: 8, power, "VCC", -300, -1300, -300, -1200
-            pin: 9, power, "VCC", -200, -1300, -200, -1200
-            pin: 10, output, "~{Q7}", 600, 1100, 500, 1100
-            pin: 11, output, "Q7", 600, 1000, 500, 1000
-            pin: 12, output, "~{Q6}", 600, 800, 500, 800
-            pin: 13, output, "Q6", 600, 700, 500, 700
-            pin: 14, output, "~{Q5}", 600, 500, 500, 500
-            pin: 15, output, "Q5", 600, 400, 500, 400
-            pin: 16, power, "VCC", -100, -1300, -100, -1200
-            pin: 18, power, "VCC", 0, -1300, 0, -1200
-            pin: 19, output, "~{Q4}", 600, 200, 500, 200
-            pin: 20, output, "Q4", 600, 100, 500, 100
-            pin: 21, output, "~{Q3}", 600, -100, 500, -100
-            pin: 22, output, "Q3", 600, -200, 500, -200
-            pin: 23, power, "VCC", 100, -1300, 100, -1200
-            pin: 25, power, "VCC", 200, -1300, 200, -1200
-            pin: 26, output, "~{Q2}", 600, -400, 500, -400
-            pin: 27, output, "Q2", 600, -500, 500, -500
-            pin: 28, output, "~{Q1}", 600, -700, 500, -700
-            pin: 29, output, "Q1", 600, -800, 500, -800
-            pin: 30, output, "~{Q0}", 600, -1000, 500, -1000
-            pin: 31, output, "Q0", 600, -1100, 500, -1100
-            pin: 32, power, "VCC", 300, -1300, 300, -1200
-            label: params.refdes, 500, 1250, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", -400, -1300, -400, -1200
+            pin: 2, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 3, "IN", "input", -600, -500, -500, -500
+            pin: 4, "VT", "passive", -600, 400, -500, 400
+            pin: 5, "VREF-AC", "passive", -600, 500, -500, 500
+            pin: 6, "~{IN}", "input", -600, -400, -500, -400
+            pin: 8, "VCC", "power_input", -300, -1300, -300, -1200
+            pin: 9, "VCC", "power_input", -200, -1300, -200, -1200
+            pin: 10, "~{Q7}", "output", 600, 1100, 500, 1100
+            pin: 11, "Q7", "output", 600, 1000, 500, 1000
+            pin: 12, "~{Q6}", "output", 600, 800, 500, 800
+            pin: 13, "Q6", "output", 600, 700, 500, 700
+            pin: 14, "~{Q5}", "output", 600, 500, 500, 500
+            pin: 15, "Q5", "output", 600, 400, 500, 400
+            pin: 16, "VCC", "power_input", -100, -1300, -100, -1200
+            pin: 18, "VCC", "power_input", 0, -1300, 0, -1200
+            pin: 19, "~{Q4}", "output", 600, 200, 500, 200
+            pin: 20, "Q4", "output", 600, 100, 500, 100
+            pin: 21, "~{Q3}", "output", 600, -100, 500, -100
+            pin: 22, "Q3", "output", 600, -200, 500, -200
+            pin: 23, "VCC", "power_input", 100, -1300, 100, -1200
+            pin: 25, "VCC", "power_input", 200, -1300, 200, -1200
+            pin: 26, "~{Q2}", "output", 600, -400, 500, -400
+            pin: 27, "Q2", "output", 600, -500, 500, -500
+            pin: 28, "~{Q1}", "output", 600, -700, 500, -700
+            pin: 29, "Q1", "output", 600, -800, 500, -800
+            pin: 30, "~{Q0}", "output", 600, -1000, 500, -1000
+            pin: 31, "Q0", "output", 600, -1100, 500, -1100
+            pin: 32, "VCC", "power_input", 300, -1300, 300, -1200
+            label: params.refdes, 500, 1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias"
             description: "1:8 CML Fanout Buffer 75fsRMS, QFN-32"
@@ -661,38 +661,38 @@ def SY58032U():
     return create component:
         pins: 29
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1200, 1000, 2400
-            pin: 1, power, "VCC", -400, -1300, -400, -1200
-            pin: 2, power, "GND", 0, 1300, 0, 1200
-            pin: 3, input, "IN", -600, -500, -500, -500
-            pin: 4, "VT", -600, 400, -500, 400
-            pin: 5, "VREF-AC", -600, 500, -500, 500
-            pin: 6, input, "~{IN}", -600, -400, -500, -400
-            pin: 8, power, "VCC", -300, -1300, -300, -1200
-            pin: 9, power, "VCC", -200, -1300, -200, -1200
-            pin: 10, output, "~{Q7}", 600, 1100, 500, 1100
-            pin: 11, output, "Q7", 600, 1000, 500, 1000
-            pin: 12, output, "~{Q6}", 600, 800, 500, 800
-            pin: 13, output, "Q6", 600, 700, 500, 700
-            pin: 14, output, "~{Q5}", 600, 500, 500, 500
-            pin: 15, output, "Q5", 600, 400, 500, 400
-            pin: 16, power, "VCC", -100, -1300, -100, -1200
-            pin: 18, power, "VCC", 0, -1300, 0, -1200
-            pin: 19, output, "~{Q4}", 600, 200, 500, 200
-            pin: 20, output, "Q4", 600, 100, 500, 100
-            pin: 21, output, "~{Q3}", 600, -100, 500, -100
-            pin: 22, output, "Q3", 600, -200, 500, -200
-            pin: 23, power, "VCC", 100, -1300, 100, -1200
-            pin: 25, power, "VCC", 200, -1300, 200, -1200
-            pin: 26, output, "~{Q2}", 600, -400, 500, -400
-            pin: 27, output, "Q2", 600, -500, 500, -500
-            pin: 28, output, "~{Q1}", 600, -700, 500, -700
-            pin: 29, output, "Q1", 600, -800, 500, -800
-            pin: 30, output, "~{Q0}", 600, -1000, 500, -1000
-            pin: 31, output, "Q0", 600, -1100, 500, -1100
-            pin: 32, power, "VCC", 300, -1300, 300, -1200
-            label: params.refdes, 500, 1250, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", -400, -1300, -400, -1200
+            pin: 2, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 3, "IN", "input", -600, -500, -500, -500
+            pin: 4, "VT", "passive", -600, 400, -500, 400
+            pin: 5, "VREF-AC", "passive", -600, 500, -500, 500
+            pin: 6, "~{IN}", "input", -600, -400, -500, -400
+            pin: 8, "VCC", "power_input", -300, -1300, -300, -1200
+            pin: 9, "VCC", "power_input", -200, -1300, -200, -1200
+            pin: 10, "~{Q7}", "open_emitter", 600, 1100, 500, 1100
+            pin: 11, "Q7", "open_emitter", 600, 1000, 500, 1000
+            pin: 12, "~{Q6}", "open_emitter", 600, 800, 500, 800
+            pin: 13, "Q6", "open_emitter", 600, 700, 500, 700
+            pin: 14, "~{Q5}", "open_emitter", 600, 500, 500, 500
+            pin: 15, "Q5", "open_emitter", 600, 400, 500, 400
+            pin: 16, "VCC", "power_input", -100, -1300, -100, -1200
+            pin: 18, "VCC", "power_input", 0, -1300, 0, -1200
+            pin: 19, "~{Q4}", "open_emitter", 600, 200, 500, 200
+            pin: 20, "Q4", "open_emitter", 600, 100, 500, 100
+            pin: 21, "~{Q3}", "open_emitter", 600, -100, 500, -100
+            pin: 22, "Q3", "open_emitter", 600, -200, 500, -200
+            pin: 23, "VCC", "power_input", 100, -1300, 100, -1200
+            pin: 25, "VCC", "power_input", 200, -1300, 200, -1200
+            pin: 26, "~{Q2}", "open_emitter", 600, -400, 500, -400
+            pin: 27, "Q2", "open_emitter", 600, -500, 500, -500
+            pin: 28, "~{Q1}", "open_emitter", 600, -700, 500, -700
+            pin: 29, "Q1", "open_emitter", 600, -800, 500, -800
+            pin: 30, "~{Q0}", "open_emitter", 600, -1000, 500, -1000
+            pin: 31, "Q0", "open_emitter", 600, -1100, 500, -1100
+            pin: 32, "VCC", "power_input", 300, -1300, 300, -1200
+            label: params.refdes, 500, 1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias"
             description: "1:8 LVPECL Fanout Buffer 75fsRMS, QFN-32"
@@ -705,17 +705,17 @@ def TLC555xPW():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 3, input, "TRIG", -400, 200, -300, 200
-            pin: 5, output, "OUT", 400, 0, 300, 0
-            pin: 7, input, "~{RST}", -400, -200, -300, -200
-            pin: 8, input, "CONT", 0, -400, 0, -300
-            pin: 10, input, "THRES", -400, 100, -300, 100
-            pin: 12, input, "DISCH", -400, -100, -300, -100
-            pin: 14, power, "VDD", 100, -400, 100, -300
-            label: params.refdes, 100, -450, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "TRIG", "input", -400, 200, -300, 200
+            pin: 5, "OUT", "output", 400, 0, 300, 0
+            pin: 7, "~{RST}", "input", -400, -200, -300, -200
+            pin: 8, "CONT", "input", 0, -400, 0, -300
+            pin: 10, "THRES", "input", -400, 100, -300, 100
+            pin: 12, "DISCH", "input", -400, -100, -300, -100
+            pin: 14, "VDD", "power_input", 100, -400, 100, -300
+            label: params.refdes, 100, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
             description: "Single LinCMOS Timer, TSSOP-14"
@@ -728,15 +728,15 @@ def TPL5010():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -300, 900, 600
-            pin: 1, power, "VDD", 0, -400, 0, -300
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, input, "DELAY/M_RST", -600, 0, -500, 0
-            pin: 4, input, "DONE", 500, 0, 400, 0
-            pin: 5, output, "WAKE", 500, 100, 400, 100
-            pin: 6, output, "~{RST}", 500, -100, 400, -100
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -400, 0, -300
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "DELAY/M_RST", "input", -600, 0, -500, 0
+            pin: 4, "DONE", "input", 500, 0, 400, 0
+            pin: 5, "WAKE", "output", 500, 100, 400, 100
+            pin: 6, "~{RST}", "open_collector", 500, -100, 400, -100
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Timer, Nano Power, Watchdog, 35 nA, 100 ms to 7200 s, VDD 1.8V to 5.5V, Iout max 1mA"
@@ -749,15 +749,15 @@ def TPL5110():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -300, 900, 700
-            pin: 1, power, "VDD", 0, -400, 0, -300
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 3, input, "DELAY/M_DRV", -600, 100, -500, 100
-            pin: 4, input, "DONE", 500, 100, 400, 100
-            pin: 5, output, "DRV", 500, 0, 400, 0
-            pin: 6, input, "EN/ONE_SHOT", -600, 0, -500, 0
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -400, 0, -300
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 3, "DELAY/M_DRV", "input", -600, 100, -500, 100
+            pin: 4, "DONE", "input", 500, 100, 400, 100
+            pin: 5, "DRV", "output", 500, 0, 400, 0
+            pin: 6, "EN/ONE_SHOT", "input", -600, 0, -500, 0
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Timer, Nano Power, Active-Low, 35 nA, 100 ms to 7200 s, VDD 1.8V to 5.5V, Iout max 1mA, SOT-23-6"
@@ -770,15 +770,15 @@ def TPL5111():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -400, 900, 700
-            pin: 1, power, "VDD", 0, -500, 0, -400
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, input, "DELAY/M_DRV", -600, 0, -500, 0
-            pin: 4, input, "DONE", 500, 0, 400, 0
-            pin: 5, output, "~{DRV}", 500, -100, 400, -100
-            pin: 6, input, "EN/ONE_SHOT", -600, -100, -500, -100
-            label: params.refdes, -450, -450, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -500, 0, -400
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "DELAY/M_DRV", "input", -600, 0, -500, 0
+            pin: 4, "DONE", "input", 500, 0, 400, 0
+            pin: 5, "~{DRV}", "output", 500, -100, 400, -100
+            pin: 6, "EN/ONE_SHOT", "input", -600, -100, -500, -100
+            label: params.refdes, -450, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Timer, Nano Power, Active-High, 35 nA, 100 ms to 7200 s, VDD 1.8V to 5.5V, Iout max 1mA, SOT-23-6"

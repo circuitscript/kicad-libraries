@@ -6,33 +6,33 @@ def ATM90E26NegativeYU():
         pins: 26
         display: create graphic (params):
             rect: -500, -800, 1000, 1600
-            pin: 1, input, "MMD1", -600, -500, -500, -500
-            pin: 2, power, "DGND", 100, 900, 100, 800
-            pin: 3, power, "DVDD", 100, -900, 100, -800
-            pin: 4, input, "~{Reset}", -600, -300, -500, -300
-            pin: 5, power, "AVDD", -100, -900, -100, -800
-            pin: 6, power, "AGND", -100, 900, -100, 800
-            pin: 7, input, "I2P", -600, 0, -500, 0
-            pin: 8, input, "I2N", -600, 100, -500, 100
-            pin: 10, input, "I1P", -600, 200, -500, 200
-            pin: 11, input, "I1N", -600, 300, -500, 300
-            pin: 12, input, "USEL", -600, 400, -500, 400
-            pin: 13, output, "Vref", -600, 500, -500, 500
-            pin: 15, input, "VN", 600, 600, 500, 600
-            pin: 16, input, "VP", 600, 500, 500, 500
-            pin: 17, output, "WarnOut", 600, 400, 500, 400
-            pin: 18, output, "CF1", 600, 300, 500, 300
-            pin: 19, output, "CF2", 600, 200, 500, 200
-            pin: 20, output, "IRQ", 600, 100, 500, 100
-            pin: 21, output, "ZX", 600, 0, 500, 0
-            pin: 22, input, "OSCI", 600, -100, 500, -100
-            pin: 23, output, "OSCO", 600, -200, 500, -200
-            pin: 24, input, "~{CS}", 600, -300, 500, -300
-            pin: 25, input, "SCLK", 600, -400, 500, -400
-            pin: 26, output, "SDO/UTX", 600, -500, 500, -500
-            pin: 27, input, "SDI/URX", 600, -600, 500, -600
-            pin: 28, input, "MMD0", -600, -600, -500, -600
-            label: params.refdes, -400, -837, anchor="center", vanchor="center"
+            pin: 1, "MMD1", "input", -600, -500, -500, -500
+            pin: 2, "DGND", "power_reference", 100, 900, 100, 800
+            pin: 3, "DVDD", "power_input", 100, -900, 100, -800
+            pin: 4, "~{Reset}", "input", -600, -300, -500, -300
+            pin: 5, "AVDD", "power_input", -100, -900, -100, -800
+            pin: 6, "AGND", "power_reference", -100, 900, -100, 800
+            pin: 7, "I2P", "input", -600, 0, -500, 0
+            pin: 8, "I2N", "input", -600, 100, -500, 100
+            pin: 10, "I1P", "input", -600, 200, -500, 200
+            pin: 11, "I1N", "input", -600, 300, -500, 300
+            pin: 12, "USEL", "input", -600, 400, -500, 400
+            pin: 13, "Vref", "output", -600, 500, -500, 500
+            pin: 15, "VN", "input", 600, 600, 500, 600
+            pin: 16, "VP", "input", 600, 500, 500, 500
+            pin: 17, "WarnOut", "output", 600, 400, 500, 400
+            pin: 18, "CF1", "output", 600, 300, 500, 300
+            pin: 19, "CF2", "output", 600, 200, 500, 200
+            pin: 20, "IRQ", "output", 600, 100, 500, 100
+            pin: 21, "ZX", "output", 600, 0, 500, 0
+            pin: 22, "OSCI", "input", 600, -100, 500, -100
+            pin: 23, "OSCO", "output", 600, -200, 500, -200
+            pin: 24, "~{CS}", "input", 600, -300, 500, -300
+            pin: 25, "SCLK", "input", 600, -400, 500, -400
+            pin: 26, "SDO/UTX", "output", 600, -500, 500, -500
+            pin: 27, "SDI/URX", "input", 600, -600, 500, -600
+            pin: 28, "MMD0", "input", -600, -600, -500, -600
+            label: params.refdes, -400, -837, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
             description: "High precision energy metering device for single-phase two-wire and single-phase three-wire, SSOP-28"
@@ -45,17 +45,17 @@ def INA219AxD():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "A1", 400, 100, 300, 100
-            pin: 2, input, "A0", 400, 200, 300, 200
-            pin: 3, io, "SDA", 400, -200, 300, -200
-            pin: 4, input, "SCL", 400, -100, 300, -100
-            pin: 5, power, "VS", 0, -400, 0, -300
-            pin: 6, power, "GND", 0, 400, 0, 300
-            pin: 7, input, "IN-", -400, 100, -300, 100
-            pin: 8, input, "IN+", -400, -100, -300, -100
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "A1", "input", 400, 100, 300, 100
+            pin: 2, "A0", "input", 400, 200, 300, 200
+            pin: 3, "SDA", "io", 400, -200, 300, -200
+            pin: 4, "SCL", "input", 400, -100, 300, -100
+            pin: 5, "VS", "power_input", 0, -400, 0, -300
+            pin: 6, "GND", "power_reference", 0, 400, 0, 300
+            pin: 7, "IN-", "input", -400, 100, -300, 100
+            pin: 8, "IN+", "input", -400, -100, -300, -100
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Zero-Drift, Bidirectional Current/Power Monitor (0-26V) With I2C Interface, SOIC-8"
@@ -68,17 +68,17 @@ def INA219AxDCN():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "IN+", -400, -100, -300, -100
-            pin: 2, input, "IN-", -400, 100, -300, 100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "VS", 0, -400, 0, -300
-            pin: 5, input, "SCL", 400, -100, 300, -100
-            pin: 6, io, "SDA", 400, -200, 300, -200
-            pin: 7, input, "A0", 400, 200, 300, 200
-            pin: 8, input, "A1", 400, 100, 300, 100
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "IN+", "input", -400, -100, -300, -100
+            pin: 2, "IN-", "input", -400, 100, -300, 100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "VS", "power_input", 0, -400, 0, -300
+            pin: 5, "SCL", "input", 400, -100, 300, -100
+            pin: 6, "SDA", "io", 400, -200, 300, -200
+            pin: 7, "A0", "input", 400, 200, 300, 200
+            pin: 8, "A1", "input", 400, 100, 300, 100
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-8"
             description: "Zero-Drift, Bidirectional Current/Power Monitor (0-26V) With I2C Interface, SOT-23-8"
@@ -91,19 +91,19 @@ def INA226():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "A1", 400, -300, 300, -300
-            pin: 2, input, "A0", 400, -200, 300, -200
-            pin: 3, output, "~{Alert}", 400, 300, 300, 300
-            pin: 4, io, "SDA", 400, 0, 300, 0
-            pin: 5, input, "SCL", 400, 100, 300, 100
-            pin: 6, power, "VS", 0, -500, 0, -400
-            pin: 7, power, "GND", 0, 500, 0, 400
-            pin: 8, input, "Vbus", -400, -300, -300, -300
-            pin: 9, input, "Vin-", -400, 200, -300, 200
-            pin: 10, input, "Vin+", -400, 100, -300, 100
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "A1", "input", 400, -300, 300, -300
+            pin: 2, "A0", "input", 400, -200, 300, -200
+            pin: 3, "~{Alert}", "open_collector", 400, 300, 300, 300
+            pin: 4, "SDA", "io", 400, 0, 300, 0
+            pin: 5, "SCL", "input", 400, 100, 300, 100
+            pin: 6, "VS", "power_input", 0, -500, 0, -400
+            pin: 7, "GND", "power_reference", 0, 500, 0, 400
+            pin: 8, "Vbus", "input", -400, -300, -300, -300
+            pin: 9, "Vin-", "input", -400, 200, -300, 200
+            pin: 10, "Vin+", "input", -400, 100, -300, 100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
             description: "High-Side or Low-Side Measurement, Bi-Directional Current and Power Monitor (0-36V) with I2C Compatible Interface, TSSOP-10 (Texas DGS0010A / VSSOP)"
@@ -116,19 +116,19 @@ def LTC4151xMS():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, input, "SENSE+", -400, -300, -300, -300
-            pin: 2, power, "VIN", 0, -600, 0, -500
-            pin: 3, input, "ADR1", 400, 200, 300, 200
-            pin: 4, input, "ADR0", 400, 300, 300, 300
-            pin: 5, input, "ADIN", -400, 300, -300, 300
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, io, "SDA", 400, -100, 300, -100
-            pin: 8, input, "~{SHDN}", 400, -300, 300, -300
-            pin: 9, power, "GND", 0, 600, 0, 500
-            pin: 10, input, "SENSE-", -400, -100, -300, -100
-            label: params.refdes, -250, -550, anchor="center", vanchor="center"
+            pin: 1, "SENSE+", "input", -400, -300, -300, -300
+            pin: 2, "VIN", "power_input", 0, -600, 0, -500
+            pin: 3, "ADR1", "input", 400, 200, 300, 200
+            pin: 4, "ADR0", "input", 400, 300, 300, 300
+            pin: 5, "ADIN", "input", -400, 300, -300, 300
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "SDA", "io", 400, -100, 300, -100
+            pin: 8, "~{SHDN}", "input", 400, -300, 300, -300
+            pin: 9, "GND", "power_reference", 0, 600, 0, 500
+            pin: 10, "SENSE-", "input", -400, -100, -300, -100
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "High Voltage I2C Current and Voltage Monitor, MSOP-10"
@@ -141,32 +141,32 @@ def MCP39F521():
     return create component:
         pins: 23
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1500
-            pin: 1, output, "EVENT", 600, 100, 500, 100
-            pin: 4, "COMMON_B", -600, 200, -500, 200
-            pin: 5, "COMMON_A", -600, 100, -500, 100
-            pin: 6, input, "OSCI", -600, 600, -500, 600
-            pin: 7, "OSCO", -600, 700, -500, 700
-            pin: 10, input, "~{RESET}", -600, -600, -500, -600
-            pin: 11, power, "AVDD", -100, -800, -100, -700
-            pin: 12, input, "A0", 600, -400, 500, -400
-            pin: 13, input, "SCL", 600, -200, 500, -200
-            pin: 14, io, "SDA", 600, -100, 500, -100
-            pin: 15, input, "A1", 600, -300, 500, -300
-            pin: 16, input, "I1+", -600, -400, -500, -400
-            pin: 17, input, "I1-", -600, -300, -500, -300
-            pin: 18, input, "V1-", -600, -100, -500, -100
-            pin: 19, input, "V1+", -600, -200, -500, -200
-            pin: 20, input, "AN_IN", -600, 400, -500, 400
-            pin: 21, power, "AGND", -100, 900, -100, 800
-            pin: 22, output, "ZCD", 600, 200, 500, 200
-            pin: 23, io, "REFIN+/OUT", 600, 400, 500, 400
-            pin: 24, power, "DGND", 100, 900, 100, 800
-            pin: 25, power, "DVDD", 100, -800, 100, -700
-            pin: 26, input, "~{MCLR}", 600, -600, 500, -600
-            pin: 28, output, "~{DR}", 600, 600, 500, 600
-            label: params.refdes, -450, -750, anchor="center", vanchor="center"
+            pin: 1, "EVENT", "output", 600, 100, 500, 100
+            pin: 4, "COMMON_B", "passive", -600, 200, -500, 200
+            pin: 5, "COMMON_A", "passive", -600, 100, -500, 100
+            pin: 6, "OSCI", "input", -600, 600, -500, 600
+            pin: 7, "OSCO", "passive", -600, 700, -500, 700
+            pin: 10, "~{RESET}", "input", -600, -600, -500, -600
+            pin: 11, "AVDD", "power_input", -100, -800, -100, -700
+            pin: 12, "A0", "input", 600, -400, 500, -400
+            pin: 13, "SCL", "input", 600, -200, 500, -200
+            pin: 14, "SDA", "io", 600, -100, 500, -100
+            pin: 15, "A1", "input", 600, -300, 500, -300
+            pin: 16, "I1+", "input", -600, -400, -500, -400
+            pin: 17, "I1-", "input", -600, -300, -500, -300
+            pin: 18, "V1-", "input", -600, -100, -500, -100
+            pin: 19, "V1+", "input", -600, -200, -500, -200
+            pin: 20, "AN_IN", "input", -600, 400, -500, 400
+            pin: 21, "AGND", "power_reference", -100, 900, -100, 800
+            pin: 22, "ZCD", "output", 600, 200, 500, 200
+            pin: 23, "REFIN+/OUT", "io", 600, 400, 500, 400
+            pin: 24, "DGND", "power_reference", 100, 900, 100, 800
+            pin: 25, "DVDD", "power_input", 100, -800, 100, -700
+            pin: 26, "~{MCLR}", "input", 600, -600, 500, -600
+            pin: 28, "~{DR}", "output", 600, 600, 500, 600
+            label: params.refdes, -450, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm"
             description: "Power Monitor, Calculation and Energy Accumulation, I2C, 16-bit, QFN-28"
@@ -180,17 +180,17 @@ def PAC1931xNegativexJ6CX():
         pins: 10
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SENSE1+", -500, -500, -400, -500
-            pin: 2, input, "SENSE1-", -500, -400, -400, -400
-            pin: 3, power, "V_{DD}", 0, -800, 0, -700
-            pin: 4, power, "GND", 0, 800, 0, 700
-            pin: 5, input, "V_{DD}IO", 200, -800, 200, -700
-            pin: 6, input, "SCL", 500, -400, 400, -400
-            pin: 7, io, "SDA", 500, -300, 400, -300
-            pin: 8, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 9, input, "SLOW", 500, 100, 400, 100
-            pin: 10, "ADDRSEL", 500, 400, 400, 400
-            label: params.refdes, 700, -900, anchor="center", vanchor="center"
+            pin: 1, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 2, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 3, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 4, "GND", "power_reference", 0, 800, 0, 700
+            pin: 5, "V_{DD}IO", "input", 200, -800, 200, -700
+            pin: 6, "SCL", "input", 500, -400, 400, -400
+            pin: 7, "SDA", "io", 500, -300, 400, -300
+            pin: 8, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 9, "SLOW", "input", 500, 100, 400, 100
+            pin: 10, "ADDRSEL", "passive", 500, 400, 400, 400
+            label: params.refdes, 700, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-16_2.225x2.17mm_Layout4x4_P0.5mm"
             description: "One Channel High-side Power Monitor, 32V, I2C, WLCSP-16"
@@ -204,19 +204,19 @@ def PAC1932xNegativexJ6CX():
         pins: 12
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SENSE1+", -500, -500, -400, -500
-            pin: 2, input, "SENSE1-", -500, -400, -400, -400
-            pin: 3, input, "SENSE2+", -500, -200, -400, -200
-            pin: 4, input, "SENSE2-", -500, -100, -400, -100
-            pin: 5, power, "V_{DD}", 0, -800, 0, -700
-            pin: 6, power, "GND", 0, 800, 0, 700
-            pin: 7, input, "V_{DD}IO", 200, -800, 200, -700
-            pin: 8, input, "SCL", 500, -400, 400, -400
-            pin: 9, io, "SDA", 500, -300, 400, -300
-            pin: 10, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 11, input, "SLOW", 500, 100, 400, 100
-            pin: 12, "ADDRSEL", 500, 400, 400, 400
-            label: params.refdes, 700, -900, anchor="center", vanchor="center"
+            pin: 1, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 2, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 3, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 4, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 5, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 6, "GND", "power_reference", 0, 800, 0, 700
+            pin: 7, "V_{DD}IO", "input", 200, -800, 200, -700
+            pin: 8, "SCL", "input", 500, -400, 400, -400
+            pin: 9, "SDA", "io", 500, -300, 400, -300
+            pin: 10, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 11, "SLOW", "input", 500, 100, 400, 100
+            pin: 12, "ADDRSEL", "passive", 500, 400, 400, 400
+            label: params.refdes, 700, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-16_2.225x2.17mm_Layout4x4_P0.5mm"
             description: "Two Channel High-side Power Monitor, 32V, I2C, WLCSP-16"
@@ -230,20 +230,20 @@ def PAC1932xNegativexJQ():
         pins: 13
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SLOW", 500, 100, 400, 100
-            pin: 2, power, "V_{DD}", 0, -800, 0, -700
-            pin: 3, power, "GND", 0, 800, 0, 700
-            pin: 4, input, "SCL", 500, -400, 400, -400
-            pin: 5, io, "SDA", 500, -300, 400, -300
-            pin: 6, "ADDRSEL", 500, 400, 400, 400
-            pin: 11, input, "SENSE1+", -500, -500, -400, -500
-            pin: 12, input, "SENSE1-", -500, -400, -400, -400
-            pin: 13, input, "SENSE2+", -500, -200, -400, -200
-            pin: 14, input, "SENSE2-", -500, -100, -400, -100
-            pin: 15, input, "V_{DD}IO", 200, -800, 200, -700
-            pin: 16, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 17, "EP", 100, 800, 100, 700
-            label: params.refdes, 700, -900, anchor="center", vanchor="center"
+            pin: 1, "SLOW", "input", 500, 100, 400, 100
+            pin: 2, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 3, "GND", "power_reference", 0, 800, 0, 700
+            pin: 4, "SCL", "input", 500, -400, 400, -400
+            pin: 5, "SDA", "io", 500, -300, 400, -300
+            pin: 6, "ADDRSEL", "passive", 500, 400, 400, 400
+            pin: 11, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 12, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 13, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 14, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 15, "V_{DD}IO", "input", 200, -800, 200, -700
+            pin: 16, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 17, "EP", "passive", 100, 800, 100, 700
+            label: params.refdes, 700, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:UQFN-16-1EP_4x4mm_P0.65mm_EP2.6x2.6mm"
             description: "Two Channel High-side Power Monitor, 32V, I2C, UQFN-16"
@@ -257,21 +257,21 @@ def PAC1933xNegativexJ6CX():
         pins: 14
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SENSE1+", -500, -500, -400, -500
-            pin: 2, input, "SENSE1-", -500, -400, -400, -400
-            pin: 3, input, "SENSE2+", -500, -200, -400, -200
-            pin: 4, input, "SENSE2-", -500, -100, -400, -100
-            pin: 5, input, "SENSE3+", -500, 100, -400, 100
-            pin: 6, input, "SENSE3-", -500, 200, -400, 200
-            pin: 7, power, "V_{DD}", 0, -800, 0, -700
-            pin: 8, power, "GND", 0, 800, 0, 700
-            pin: 9, input, "V_{DD}IO", 200, -800, 200, -700
-            pin: 10, input, "SCL", 500, -400, 400, -400
-            pin: 11, io, "SDA", 500, -300, 400, -300
-            pin: 12, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 13, input, "SLOW", 500, 100, 400, 100
-            pin: 14, "ADDRSEL", 500, 400, 400, 400
-            label: params.refdes, 700, -900, anchor="center", vanchor="center"
+            pin: 1, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 2, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 3, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 4, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 5, "SENSE3+", "input", -500, 100, -400, 100
+            pin: 6, "SENSE3-", "input", -500, 200, -400, 200
+            pin: 7, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 8, "GND", "power_reference", 0, 800, 0, 700
+            pin: 9, "V_{DD}IO", "input", 200, -800, 200, -700
+            pin: 10, "SCL", "input", 500, -400, 400, -400
+            pin: 11, "SDA", "io", 500, -300, 400, -300
+            pin: 12, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 13, "SLOW", "input", 500, 100, 400, 100
+            pin: 14, "ADDRSEL", "passive", 500, 400, 400, 400
+            label: params.refdes, 700, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-16_2.225x2.17mm_Layout4x4_P0.5mm"
             description: "Three Channel High-side Power Monitor, 32V, I2C, WLCSP-16"
@@ -285,22 +285,22 @@ def PAC1933xNegativexJQ():
         pins: 15
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SLOW", 500, 100, 400, 100
-            pin: 2, power, "V_{DD}", 0, -800, 0, -700
-            pin: 3, power, "GND", 0, 800, 0, 700
-            pin: 4, input, "SCL", 500, -400, 400, -400
-            pin: 5, io, "SDA", 500, -300, 400, -300
-            pin: 6, "ADDRSEL", 500, 400, 400, 400
-            pin: 7, input, "SENSE3-", -500, 200, -400, 200
-            pin: 8, input, "SENSE3+", -500, 100, -400, 100
-            pin: 11, input, "SENSE1+", -500, -500, -400, -500
-            pin: 12, input, "SENSE1-", -500, -400, -400, -400
-            pin: 13, input, "SENSE2+", -500, -200, -400, -200
-            pin: 14, input, "SENSE2-", -500, -100, -400, -100
-            pin: 15, input, "V_{DD}IO", 200, -800, 200, -700
-            pin: 16, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 17, "EP", 100, 800, 100, 700
-            label: params.refdes, 700, -900, anchor="center", vanchor="center"
+            pin: 1, "SLOW", "input", 500, 100, 400, 100
+            pin: 2, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 3, "GND", "power_reference", 0, 800, 0, 700
+            pin: 4, "SCL", "input", 500, -400, 400, -400
+            pin: 5, "SDA", "io", 500, -300, 400, -300
+            pin: 6, "ADDRSEL", "passive", 500, 400, 400, 400
+            pin: 7, "SENSE3-", "input", -500, 200, -400, 200
+            pin: 8, "SENSE3+", "input", -500, 100, -400, 100
+            pin: 11, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 12, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 13, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 14, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 15, "V_{DD}IO", "input", 200, -800, 200, -700
+            pin: 16, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 17, "EP", "passive", 100, 800, 100, 700
+            label: params.refdes, 700, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:UQFN-16-1EP_4x4mm_P0.65mm_EP2.6x2.6mm"
             description: "Three Channel High-side Power Monitor, 32V, I2C, UQFN-16"
@@ -314,23 +314,23 @@ def PAC1934xNegativexJ6CX():
         pins: 16
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SENSE1+", -500, -500, -400, -500
-            pin: 2, input, "SENSE1-", -500, -400, -400, -400
-            pin: 3, input, "SENSE2+", -500, -200, -400, -200
-            pin: 4, input, "SENSE2-", -500, -100, -400, -100
-            pin: 5, input, "SENSE3+", -500, 100, -400, 100
-            pin: 6, input, "SENSE3-", -500, 200, -400, 200
-            pin: 7, input, "SENSE4+", -500, 400, -400, 400
-            pin: 8, input, "SENSE4-", -500, 500, -400, 500
-            pin: 9, power, "V_{DD}", 0, -800, 0, -700
-            pin: 10, power, "GND", 0, 800, 0, 700
-            pin: 11, input, "V_{DD}IO", 200, -800, 200, -700
-            pin: 12, input, "SCL", 500, -400, 400, -400
-            pin: 13, io, "SDA", 500, -300, 400, -300
-            pin: 14, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 15, input, "SLOW", 500, 100, 400, 100
-            pin: 16, "ADDRSEL", 500, 400, 400, 400
-            label: params.refdes, 700, -900, anchor="center", vanchor="center"
+            pin: 1, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 2, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 3, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 4, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 5, "SENSE3+", "input", -500, 100, -400, 100
+            pin: 6, "SENSE3-", "input", -500, 200, -400, 200
+            pin: 7, "SENSE4+", "input", -500, 400, -400, 400
+            pin: 8, "SENSE4-", "input", -500, 500, -400, 500
+            pin: 9, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 10, "GND", "power_reference", 0, 800, 0, 700
+            pin: 11, "V_{DD}IO", "input", 200, -800, 200, -700
+            pin: 12, "SCL", "input", 500, -400, 400, -400
+            pin: 13, "SDA", "io", 500, -300, 400, -300
+            pin: 14, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 15, "SLOW", "input", 500, 100, 400, 100
+            pin: 16, "ADDRSEL", "passive", 500, 400, 400, 400
+            label: params.refdes, 700, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-16_2.225x2.17mm_Layout4x4_P0.5mm"
             description: "Four Channel High-side Power Monitor, 32V, I2C, WLCSP-16"
@@ -344,24 +344,24 @@ def PAC1934xNegativexJQ():
         pins: 17
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SLOW", 500, 100, 400, 100
-            pin: 2, power, "V_{DD}", 0, -800, 0, -700
-            pin: 3, power, "GND", 0, 800, 0, 700
-            pin: 4, input, "SCL", 500, -400, 400, -400
-            pin: 5, io, "SDA", 500, -300, 400, -300
-            pin: 6, "ADDRSEL", 500, 400, 400, 400
-            pin: 7, input, "SENSE3-", -500, 200, -400, 200
-            pin: 8, input, "SENSE3+", -500, 100, -400, 100
-            pin: 9, input, "SENSE4-", -500, 500, -400, 500
-            pin: 10, input, "SENSE4+", -500, 400, -400, 400
-            pin: 11, input, "SENSE1+", -500, -500, -400, -500
-            pin: 12, input, "SENSE1-", -500, -400, -400, -400
-            pin: 13, input, "SENSE2+", -500, -200, -400, -200
-            pin: 14, input, "SENSE2-", -500, -100, -400, -100
-            pin: 15, input, "V_{DD}IO", 200, -800, 200, -700
-            pin: 16, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 17, "EP", 100, 800, 100, 700
-            label: params.refdes, 700, -900, anchor="center", vanchor="center"
+            pin: 1, "SLOW", "input", 500, 100, 400, 100
+            pin: 2, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 3, "GND", "power_reference", 0, 800, 0, 700
+            pin: 4, "SCL", "input", 500, -400, 400, -400
+            pin: 5, "SDA", "io", 500, -300, 400, -300
+            pin: 6, "ADDRSEL", "passive", 500, 400, 400, 400
+            pin: 7, "SENSE3-", "input", -500, 200, -400, 200
+            pin: 8, "SENSE3+", "input", -500, 100, -400, 100
+            pin: 9, "SENSE4-", "input", -500, 500, -400, 500
+            pin: 10, "SENSE4+", "input", -500, 400, -400, 400
+            pin: 11, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 12, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 13, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 14, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 15, "V_{DD}IO", "input", 200, -800, 200, -700
+            pin: 16, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 17, "EP", "passive", 100, 800, 100, 700
+            label: params.refdes, 700, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:UQFN-16-1EP_4x4mm_P0.65mm_EP2.6x2.6mm"
             description: "Four Channel High-side Power Monitor, 32V, I2C, UQFN-16"
@@ -375,18 +375,18 @@ def PAC1951xNegative1xNegative4MX():
         pins: 11
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SLOW", 500, 100, 400, 100
-            pin: 2, power, "V_{DD}", 0, -800, 0, -700
-            pin: 3, power, "GND", 0, 800, 0, 700
-            pin: 4, input, "SCL", 500, -400, 400, -400
-            pin: 5, io, "SDA", 500, -300, 400, -300
-            pin: 6, "ADDRSEL", 500, 400, 400, 400
-            pin: 11, input, "SENSE1+", -500, -500, -400, -500
-            pin: 12, input, "SENSE1-", -500, -400, -400, -400
-            pin: 15, io, "GPIO", 500, 200, 400, 200
-            pin: 16, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 17, "EP", 100, 800, 100, 700
-            label: params.refdes, 400, -900, anchor="center", vanchor="center"
+            pin: 1, "SLOW", "input", 500, 100, 400, 100
+            pin: 2, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 3, "GND", "power_reference", 0, 800, 0, 700
+            pin: 4, "SCL", "input", 500, -400, 400, -400
+            pin: 5, "SDA", "io", 500, -300, 400, -300
+            pin: 6, "ADDRSEL", "passive", 500, 400, 400, 400
+            pin: 11, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 12, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 15, "GPIO", "io", 500, 200, 400, 200
+            pin: 16, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 17, "EP", "passive", 100, 800, 100, 700
+            label: params.refdes, 400, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.1x1.1mm"
             description: "One Channel High-side Power Monitor, 32V, I2C, VQFN-16"
@@ -400,17 +400,17 @@ def PAC1951xNegative1xNegativeJ6CX():
         pins: 10
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SENSE1+", -500, -500, -400, -500
-            pin: 2, input, "SENSE1-", -500, -400, -400, -400
-            pin: 3, power, "V_{DD}", 0, -800, 0, -700
-            pin: 4, power, "GND", 0, 800, 0, 700
-            pin: 5, input, "SCL", 500, -400, 400, -400
-            pin: 6, io, "SDA", 500, -300, 400, -300
-            pin: 7, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 8, input, "SLOW", 500, 100, 400, 100
-            pin: 9, io, "GPIO", 500, 200, 400, 200
-            pin: 10, "ADDRSEL", 500, 400, 400, 400
-            label: params.refdes, 400, -900, anchor="center", vanchor="center"
+            pin: 1, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 2, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 3, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 4, "GND", "power_reference", 0, 800, 0, 700
+            pin: 5, "SCL", "input", 500, -400, 400, -400
+            pin: 6, "SDA", "io", 500, -300, 400, -300
+            pin: 7, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 8, "SLOW", "input", 500, 100, 400, 100
+            pin: 9, "GPIO", "io", 500, 200, 400, 200
+            pin: 10, "ADDRSEL", "passive", 500, 400, 400, 400
+            label: params.refdes, 400, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-16_2.225x2.17mm_Layout4x4_P0.5mm"
             description: "One Channel High-side Power Monitor, 32V, I2C, WLCSP-16"
@@ -424,20 +424,20 @@ def PAC1951xNegative2xNegative4MX():
         pins: 13
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SLOW", 500, 100, 400, 100
-            pin: 2, power, "V_{DD}", 0, -800, 0, -700
-            pin: 3, power, "GND", 0, 800, 0, 700
-            pin: 4, input, "SCL", 500, -400, 400, -400
-            pin: 5, io, "SDA", 500, -300, 400, -300
-            pin: 6, "ADDRSEL", 500, 400, 400, 400
-            pin: 11, input, "SENSE1+", -500, -400, -400, -400
-            pin: 12, input, "SENSE1-", -500, -300, -400, -300
-            pin: 13, input, "V_{BUS1+}", -500, -500, -400, -500
-            pin: 14, input, "V_{BUS1-}", -500, -200, -400, -200
-            pin: 15, io, "GPIO", 500, 200, 400, 200
-            pin: 16, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 17, "EP", 100, 800, 100, 700
-            label: params.refdes, 300, -900, anchor="center", vanchor="center"
+            pin: 1, "SLOW", "input", 500, 100, 400, 100
+            pin: 2, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 3, "GND", "power_reference", 0, 800, 0, 700
+            pin: 4, "SCL", "input", 500, -400, 400, -400
+            pin: 5, "SDA", "io", 500, -300, 400, -300
+            pin: 6, "ADDRSEL", "passive", 500, 400, 400, 400
+            pin: 11, "SENSE1+", "input", -500, -400, -400, -400
+            pin: 12, "SENSE1-", "input", -500, -300, -400, -300
+            pin: 13, "V_{BUS1+}", "input", -500, -500, -400, -500
+            pin: 14, "V_{BUS1-}", "input", -500, -200, -400, -200
+            pin: 15, "GPIO", "io", 500, 200, 400, 200
+            pin: 16, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 17, "EP", "passive", 100, 800, 100, 700
+            label: params.refdes, 300, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.1x1.1mm"
             description: "One Channel Low-side Power Monitor, 32V, I2C, VQFN-16"
@@ -451,19 +451,19 @@ def PAC1951xNegative2xNegativeJ6CX():
         pins: 12
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "V_{BUS1+}", -500, -500, -400, -500
-            pin: 2, input, "SENSE1+", -500, -400, -400, -400
-            pin: 3, input, "SENSE1-", -500, -300, -400, -300
-            pin: 4, input, "V_{BUS1-}", -500, -200, -400, -200
-            pin: 5, power, "V_{DD}", 0, -800, 0, -700
-            pin: 6, power, "GND", 0, 800, 0, 700
-            pin: 7, input, "SCL", 500, -400, 400, -400
-            pin: 8, io, "SDA", 500, -300, 400, -300
-            pin: 9, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 10, input, "SLOW", 500, 100, 400, 100
-            pin: 11, io, "GPIO", 500, 200, 400, 200
-            pin: 12, "ADDRSEL", 500, 400, 400, 400
-            label: params.refdes, 300, -900, anchor="center", vanchor="center"
+            pin: 1, "V_{BUS1+}", "input", -500, -500, -400, -500
+            pin: 2, "SENSE1+", "input", -500, -400, -400, -400
+            pin: 3, "SENSE1-", "input", -500, -300, -400, -300
+            pin: 4, "V_{BUS1-}", "input", -500, -200, -400, -200
+            pin: 5, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 6, "GND", "power_reference", 0, 800, 0, 700
+            pin: 7, "SCL", "input", 500, -400, 400, -400
+            pin: 8, "SDA", "io", 500, -300, 400, -300
+            pin: 9, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 10, "SLOW", "input", 500, 100, 400, 100
+            pin: 11, "GPIO", "io", 500, 200, 400, 200
+            pin: 12, "ADDRSEL", "passive", 500, 400, 400, 400
+            label: params.refdes, 300, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-16_2.225x2.17mm_Layout4x4_P0.5mm"
             description: "One Channel Low-side Power Monitor, 32V, I2C, WLCSP-16"
@@ -477,20 +477,20 @@ def PAC1952xNegative1xNegative4MX():
         pins: 13
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SLOW", 500, 100, 400, 100
-            pin: 2, power, "V_{DD}", 0, -800, 0, -700
-            pin: 3, power, "GND", 0, 800, 0, 700
-            pin: 4, input, "SCL", 500, -400, 400, -400
-            pin: 5, io, "SDA", 500, -300, 400, -300
-            pin: 6, "ADDRSEL", 500, 400, 400, 400
-            pin: 11, input, "SENSE1+", -500, -500, -400, -500
-            pin: 12, input, "SENSE1-", -500, -400, -400, -400
-            pin: 13, input, "SENSE2+", -500, -200, -400, -200
-            pin: 14, input, "SENSE2-", -500, -100, -400, -100
-            pin: 15, io, "GPIO", 500, 200, 400, 200
-            pin: 16, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 17, "EP", 100, 800, 100, 700
-            label: params.refdes, 300, -900, anchor="center", vanchor="center"
+            pin: 1, "SLOW", "input", 500, 100, 400, 100
+            pin: 2, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 3, "GND", "power_reference", 0, 800, 0, 700
+            pin: 4, "SCL", "input", 500, -400, 400, -400
+            pin: 5, "SDA", "io", 500, -300, 400, -300
+            pin: 6, "ADDRSEL", "passive", 500, 400, 400, 400
+            pin: 11, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 12, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 13, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 14, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 15, "GPIO", "io", 500, 200, 400, 200
+            pin: 16, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 17, "EP", "passive", 100, 800, 100, 700
+            label: params.refdes, 300, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.1x1.1mm"
             description: "Two Channel High-side Power Monitor, 32V, I2C, VQFN-16"
@@ -504,19 +504,19 @@ def PAC1952xNegative1xNegativeJ6CX():
         pins: 12
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SENSE1+", -500, -500, -400, -500
-            pin: 2, input, "SENSE1-", -500, -400, -400, -400
-            pin: 3, input, "SENSE2+", -500, -200, -400, -200
-            pin: 4, input, "SENSE2-", -500, -100, -400, -100
-            pin: 5, power, "V_{DD}", 0, -800, 0, -700
-            pin: 6, power, "GND", 0, 800, 0, 700
-            pin: 7, input, "SCL", 500, -400, 400, -400
-            pin: 8, io, "SDA", 500, -300, 400, -300
-            pin: 9, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 10, input, "SLOW", 500, 100, 400, 100
-            pin: 11, io, "GPIO", 500, 200, 400, 200
-            pin: 12, "ADDRSEL", 500, 400, 400, 400
-            label: params.refdes, 300, -900, anchor="center", vanchor="center"
+            pin: 1, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 2, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 3, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 4, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 5, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 6, "GND", "power_reference", 0, 800, 0, 700
+            pin: 7, "SCL", "input", 500, -400, 400, -400
+            pin: 8, "SDA", "io", 500, -300, 400, -300
+            pin: 9, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 10, "SLOW", "input", 500, 100, 400, 100
+            pin: 11, "GPIO", "io", 500, 200, 400, 200
+            pin: 12, "ADDRSEL", "passive", 500, 400, 400, 400
+            label: params.refdes, 300, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-16_2.225x2.17mm_Layout4x4_P0.5mm"
             description: "Two Channel High-side Power Monitor, 32V, I2C, WLCSP-16"
@@ -530,24 +530,24 @@ def PAC1952xNegative2xNegative4MX():
         pins: 17
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SLOW", 500, 100, 400, 100
-            pin: 2, power, "V_{DD}", 0, -800, 0, -700
-            pin: 3, power, "GND", 0, 800, 0, 700
-            pin: 4, input, "SCL", 500, -400, 400, -400
-            pin: 5, io, "SDA", 500, -300, 400, -300
-            pin: 6, "ADDRSEL", 500, 400, 400, 400
-            pin: 7, input, "V_{BUS2-}", -500, 500, -400, 500
-            pin: 8, input, "V_{BUS2+}", -500, 200, -400, 200
-            pin: 9, input, "SENSE2-", -500, 400, -400, 400
-            pin: 10, input, "SENSE2+", -500, 300, -400, 300
-            pin: 11, input, "SENSE1+", -500, -400, -400, -400
-            pin: 12, input, "SENSE1-", -500, -300, -400, -300
-            pin: 13, input, "V_{BUS1+}", -500, -500, -400, -500
-            pin: 14, input, "V_{BUS1-}", -500, -200, -400, -200
-            pin: 15, io, "GPIO", 500, 200, 400, 200
-            pin: 16, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 17, "EP", 100, 800, 100, 700
-            label: params.refdes, 300, -900, anchor="center", vanchor="center"
+            pin: 1, "SLOW", "input", 500, 100, 400, 100
+            pin: 2, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 3, "GND", "power_reference", 0, 800, 0, 700
+            pin: 4, "SCL", "input", 500, -400, 400, -400
+            pin: 5, "SDA", "io", 500, -300, 400, -300
+            pin: 6, "ADDRSEL", "passive", 500, 400, 400, 400
+            pin: 7, "V_{BUS2-}", "input", -500, 500, -400, 500
+            pin: 8, "V_{BUS2+}", "input", -500, 200, -400, 200
+            pin: 9, "SENSE2-", "input", -500, 400, -400, 400
+            pin: 10, "SENSE2+", "input", -500, 300, -400, 300
+            pin: 11, "SENSE1+", "input", -500, -400, -400, -400
+            pin: 12, "SENSE1-", "input", -500, -300, -400, -300
+            pin: 13, "V_{BUS1+}", "input", -500, -500, -400, -500
+            pin: 14, "V_{BUS1-}", "input", -500, -200, -400, -200
+            pin: 15, "GPIO", "io", 500, 200, 400, 200
+            pin: 16, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 17, "EP", "passive", 100, 800, 100, 700
+            label: params.refdes, 300, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.1x1.1mm"
             description: "Two Channel Low-side Power Monitor, 32V, I2C, VQFN-16"
@@ -561,23 +561,23 @@ def PAC1952xNegative2xNegativeJ6CX():
         pins: 16
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "V_{BUS1+}", -500, -500, -400, -500
-            pin: 2, input, "SENSE1+", -500, -400, -400, -400
-            pin: 3, input, "SENSE1-", -500, -300, -400, -300
-            pin: 4, input, "V_{BUS1-}", -500, -200, -400, -200
-            pin: 5, input, "V_{BUS2+}", -500, 200, -400, 200
-            pin: 6, input, "SENSE2+", -500, 300, -400, 300
-            pin: 7, input, "SENSE2-", -500, 400, -400, 400
-            pin: 8, input, "V_{BUS2-}", -500, 500, -400, 500
-            pin: 9, power, "V_{DD}", 0, -800, 0, -700
-            pin: 10, power, "GND", 0, 800, 0, 700
-            pin: 11, input, "SCL", 500, -400, 400, -400
-            pin: 12, io, "SDA", 500, -300, 400, -300
-            pin: 13, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 14, input, "SLOW", 500, 100, 400, 100
-            pin: 15, io, "GPIO", 500, 200, 400, 200
-            pin: 16, "ADDRSEL", 500, 400, 400, 400
-            label: params.refdes, 300, -900, anchor="center", vanchor="center"
+            pin: 1, "V_{BUS1+}", "input", -500, -500, -400, -500
+            pin: 2, "SENSE1+", "input", -500, -400, -400, -400
+            pin: 3, "SENSE1-", "input", -500, -300, -400, -300
+            pin: 4, "V_{BUS1-}", "input", -500, -200, -400, -200
+            pin: 5, "V_{BUS2+}", "input", -500, 200, -400, 200
+            pin: 6, "SENSE2+", "input", -500, 300, -400, 300
+            pin: 7, "SENSE2-", "input", -500, 400, -400, 400
+            pin: 8, "V_{BUS2-}", "input", -500, 500, -400, 500
+            pin: 9, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 10, "GND", "power_reference", 0, 800, 0, 700
+            pin: 11, "SCL", "input", 500, -400, 400, -400
+            pin: 12, "SDA", "io", 500, -300, 400, -300
+            pin: 13, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 14, "SLOW", "input", 500, 100, 400, 100
+            pin: 15, "GPIO", "io", 500, 200, 400, 200
+            pin: 16, "ADDRSEL", "passive", 500, 400, 400, 400
+            label: params.refdes, 300, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-16_2.225x2.17mm_Layout4x4_P0.5mm"
             description: "Two Channel Low-side Power Monitor, 32V, I2C, WLCSP-16"
@@ -591,22 +591,22 @@ def PAC1953xNegativex4MX():
         pins: 15
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SLOW", 500, 100, 400, 100
-            pin: 2, power, "V_{DD}", 0, -800, 0, -700
-            pin: 3, power, "GND", 0, 800, 0, 700
-            pin: 4, input, "SCL", 500, -400, 400, -400
-            pin: 5, io, "SDA", 500, -300, 400, -300
-            pin: 6, "ADDRSEL", 500, 400, 400, 400
-            pin: 7, input, "SENSE3-", -500, 200, -400, 200
-            pin: 8, input, "SENSE3+", -500, 100, -400, 100
-            pin: 11, input, "SENSE1+", -500, -500, -400, -500
-            pin: 12, input, "SENSE1-", -500, -400, -400, -400
-            pin: 13, input, "SENSE2+", -500, -200, -400, -200
-            pin: 14, input, "SENSE2-", -500, -100, -400, -100
-            pin: 15, io, "GPIO", 500, 200, 400, 200
-            pin: 16, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 17, "EP", 100, 800, 100, 700
-            label: params.refdes, 300, -900, anchor="center", vanchor="center"
+            pin: 1, "SLOW", "input", 500, 100, 400, 100
+            pin: 2, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 3, "GND", "power_reference", 0, 800, 0, 700
+            pin: 4, "SCL", "input", 500, -400, 400, -400
+            pin: 5, "SDA", "io", 500, -300, 400, -300
+            pin: 6, "ADDRSEL", "passive", 500, 400, 400, 400
+            pin: 7, "SENSE3-", "input", -500, 200, -400, 200
+            pin: 8, "SENSE3+", "input", -500, 100, -400, 100
+            pin: 11, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 12, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 13, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 14, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 15, "GPIO", "io", 500, 200, 400, 200
+            pin: 16, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 17, "EP", "passive", 100, 800, 100, 700
+            label: params.refdes, 300, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.1x1.1mm"
             description: "Three Channel High-Side Power Monitor, 32V, I2C, VQFN-16"
@@ -620,21 +620,21 @@ def PAC1953xNegativexJ6CX():
         pins: 14
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SENSE1+", -500, -500, -400, -500
-            pin: 2, input, "SENSE1-", -500, -400, -400, -400
-            pin: 3, input, "SENSE2+", -500, -200, -400, -200
-            pin: 4, input, "SENSE2-", -500, -100, -400, -100
-            pin: 5, input, "SENSE3+", -500, 100, -400, 100
-            pin: 6, input, "SENSE3-", -500, 200, -400, 200
-            pin: 7, power, "V_{DD}", 0, -800, 0, -700
-            pin: 8, power, "GND", 0, 800, 0, 700
-            pin: 9, input, "SCL", 500, -400, 400, -400
-            pin: 10, io, "SDA", 500, -300, 400, -300
-            pin: 11, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 12, input, "SLOW", 500, 100, 400, 100
-            pin: 13, io, "GPIO", 500, 200, 400, 200
-            pin: 14, "ADDRSEL", 500, 400, 400, 400
-            label: params.refdes, 300, -900, anchor="center", vanchor="center"
+            pin: 1, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 2, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 3, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 4, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 5, "SENSE3+", "input", -500, 100, -400, 100
+            pin: 6, "SENSE3-", "input", -500, 200, -400, 200
+            pin: 7, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 8, "GND", "power_reference", 0, 800, 0, 700
+            pin: 9, "SCL", "input", 500, -400, 400, -400
+            pin: 10, "SDA", "io", 500, -300, 400, -300
+            pin: 11, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 12, "SLOW", "input", 500, 100, 400, 100
+            pin: 13, "GPIO", "io", 500, 200, 400, 200
+            pin: 14, "ADDRSEL", "passive", 500, 400, 400, 400
+            label: params.refdes, 300, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-16_2.225x2.17mm_Layout4x4_P0.5mm"
             description: "Three Channel High-Side Power Monitor, 32V, I2C, WLCSP-16"
@@ -648,24 +648,24 @@ def PAC1954xNegativex4MX():
         pins: 17
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SLOW", 500, 100, 400, 100
-            pin: 2, power, "V_{DD}", 0, -800, 0, -700
-            pin: 3, power, "GND", 0, 800, 0, 700
-            pin: 4, input, "SCL", 500, -400, 400, -400
-            pin: 5, io, "SDA", 500, -300, 400, -300
-            pin: 6, "ADDRSEL", 500, 400, 400, 400
-            pin: 7, input, "SENSE3-", -500, 200, -400, 200
-            pin: 8, input, "SENSE3+", -500, 100, -400, 100
-            pin: 9, input, "SENSE4-", -500, 500, -400, 500
-            pin: 10, input, "SENSE4+", -500, 400, -400, 400
-            pin: 11, input, "SENSE1+", -500, -500, -400, -500
-            pin: 12, input, "SENSE1-", -500, -400, -400, -400
-            pin: 13, input, "SENSE2+", -500, -200, -400, -200
-            pin: 14, input, "SENSE2-", -500, -100, -400, -100
-            pin: 15, io, "GPIO", 500, 200, 400, 200
-            pin: 16, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 17, "EP", 100, 800, 100, 700
-            label: params.refdes, 300, -900, anchor="center", vanchor="center"
+            pin: 1, "SLOW", "input", 500, 100, 400, 100
+            pin: 2, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 3, "GND", "power_reference", 0, 800, 0, 700
+            pin: 4, "SCL", "input", 500, -400, 400, -400
+            pin: 5, "SDA", "io", 500, -300, 400, -300
+            pin: 6, "ADDRSEL", "passive", 500, 400, 400, 400
+            pin: 7, "SENSE3-", "input", -500, 200, -400, 200
+            pin: 8, "SENSE3+", "input", -500, 100, -400, 100
+            pin: 9, "SENSE4-", "input", -500, 500, -400, 500
+            pin: 10, "SENSE4+", "input", -500, 400, -400, 400
+            pin: 11, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 12, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 13, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 14, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 15, "GPIO", "io", 500, 200, 400, 200
+            pin: 16, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 17, "EP", "passive", 100, 800, 100, 700
+            label: params.refdes, 300, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.1x1.1mm"
             description: "Four Channel High-side Power Monitor, 32V, I2C, VQFN-16"
@@ -679,23 +679,23 @@ def PAC1954xNegativexJ6CX():
         pins: 16
         display: create graphic (params):
             rect: -400, -700, 800, 1400
-            pin: 1, input, "SENSE1+", -500, -500, -400, -500
-            pin: 2, input, "SENSE1-", -500, -400, -400, -400
-            pin: 3, input, "SENSE2+", -500, -200, -400, -200
-            pin: 4, input, "SENSE2-", -500, -100, -400, -100
-            pin: 5, input, "SENSE3+", -500, 100, -400, 100
-            pin: 6, input, "SENSE3-", -500, 200, -400, 200
-            pin: 7, input, "SENSE4+", -500, 400, -400, 400
-            pin: 8, input, "SENSE4-", -500, 500, -400, 500
-            pin: 9, power, "V_{DD}", 0, -800, 0, -700
-            pin: 10, power, "GND", 0, 800, 0, 700
-            pin: 11, input, "SCL", 500, -400, 400, -400
-            pin: 12, io, "SDA", 500, -300, 400, -300
-            pin: 13, input, "~{PWRDN}", 500, 0, 400, 0
-            pin: 14, input, "SLOW", 500, 100, 400, 100
-            pin: 15, io, "GPIO", 500, 200, 400, 200
-            pin: 16, "ADDRSEL", 500, 400, 400, 400
-            label: params.refdes, 300, -900, anchor="center", vanchor="center"
+            pin: 1, "SENSE1+", "input", -500, -500, -400, -500
+            pin: 2, "SENSE1-", "input", -500, -400, -400, -400
+            pin: 3, "SENSE2+", "input", -500, -200, -400, -200
+            pin: 4, "SENSE2-", "input", -500, -100, -400, -100
+            pin: 5, "SENSE3+", "input", -500, 100, -400, 100
+            pin: 6, "SENSE3-", "input", -500, 200, -400, 200
+            pin: 7, "SENSE4+", "input", -500, 400, -400, 400
+            pin: 8, "SENSE4-", "input", -500, 500, -400, 500
+            pin: 9, "V_{DD}", "power_input", 0, -800, 0, -700
+            pin: 10, "GND", "power_reference", 0, 800, 0, 700
+            pin: 11, "SCL", "input", 500, -400, 400, -400
+            pin: 12, "SDA", "io", 500, -300, 400, -300
+            pin: 13, "~{PWRDN}", "input", 500, 0, 400, 0
+            pin: 14, "SLOW", "input", 500, 100, 400, 100
+            pin: 15, "GPIO", "io", 500, 200, 400, 200
+            pin: 16, "ADDRSEL", "passive", 500, 400, 400, 400
+            label: params.refdes, 300, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-16_2.225x2.17mm_Layout4x4_P0.5mm"
             description: "Four Channel High-side Power Monitor, 32V, I2C, WLCSP-16"

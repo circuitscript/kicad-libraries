@@ -5,74 +5,74 @@ def ADV7611():
     return create component:
         pins: 65
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -1200, -1900, 2400, 3800
-            pin: 1, io, "HPA_A/INT2", -1300, -600, -1200, -600
-            pin: 2, power, "CVDD", -800, -2000, -800, -1900
-            pin: 3, input, "RXA_C-", -1300, -1000, -1200, -1000
-            pin: 4, input, "RXA_C+", -1300, -1100, -1200, -1100
-            pin: 5, power, "TVDD", 200, -2000, 200, -1900
-            pin: 6, input, "RXA_0-", -1300, -1200, -1200, -1200
-            pin: 7, input, "RXA_0+", -1300, -1300, -1200, -1300
-            pin: 8, power, "TVDD", 300, -2000, 300, -1900
-            pin: 9, input, "RXA_1-", -1300, -1400, -1200, -1400
-            pin: 10, input, "RXA_1+", -1300, -1500, -1200, -1500
-            pin: 11, power, "TVDD", 400, -2000, 400, -1900
-            pin: 12, input, "RXA_2-", -1300, -1600, -1200, -1600
-            pin: 13, input, "RXA_2+", -1300, -1700, -1200, -1700
-            pin: 14, power, "CVDD", -700, -2000, -700, -1900
-            pin: 15, output, "P23", 1300, -1700, 1200, -1700
-            pin: 16, output, "P22", 1300, -1600, 1200, -1600
-            pin: 17, output, "P21", 1300, -1500, 1200, -1500
-            pin: 18, output, "P20", 1300, -1400, 1200, -1400
-            pin: 19, output, "P19", 1300, -1300, 1200, -1300
-            pin: 20, output, "P18", 1300, -1200, 1200, -1200
-            pin: 21, output, "P17", 1300, -1100, 1200, -1100
-            pin: 22, output, "P16", 1300, -1000, 1200, -1000
-            pin: 23, power, "DVDDIO", 600, -2000, 600, -1900
-            pin: 24, power, "DVDD", -500, -2000, -500, -1900
-            pin: 25, output, "LLC", 1300, 1100, 1200, 1100
-            pin: 26, output, "P15", 1300, -900, 1200, -900
-            pin: 27, output, "P14", 1300, -800, 1200, -800
-            pin: 28, output, "P13", 1300, -700, 1200, -700
-            pin: 29, output, "P12", 1300, -600, 1200, -600
-            pin: 30, output, "P11", 1300, -500, 1200, -500
-            pin: 31, output, "P10", 1300, -400, 1200, -400
-            pin: 32, output, "P9", 1300, -300, 1200, -300
-            pin: 33, output, "P8", 1300, -200, 1200, -200
-            pin: 34, power, "DVDDIO", 700, -2000, 700, -1900
-            pin: 35, output, "P7", 1300, -100, 1200, -100
-            pin: 36, output, "P6", 1300, 0, 1200, 0
-            pin: 37, output, "P5", 1300, 100, 1200, 100
-            pin: 38, output, "P4", 1300, 200, 1200, 200
-            pin: 39, output, "P3", 1300, 300, 1200, 300
-            pin: 40, power, "DVDD", -400, -2000, -400, -1900
-            pin: 41, output, "P2", 1300, 400, 1200, 400
-            pin: 42, output, "P1", 1300, 500, 1200, 500
-            pin: 43, output, "P0", 1300, 600, 1200, 600
-            pin: 44, power, "DVDDIO", 800, -2000, 800, -1900
-            pin: 45, output, "DE", 1300, 800, 1200, 800
-            pin: 46, output, "HS", 1300, 900, 1200, 900
-            pin: 47, io, "VS/FIELD/ALSB", 1300, 1000, 1200, 1000
-            pin: 48, output, "AP", 1300, 1300, 1200, 1300
-            pin: 49, output, "SCLK/INT2", 1300, 1400, 1200, 1400
-            pin: 50, output, "LRCLK", 1300, 1500, 1200, 1500
-            pin: 51, output, "MCLK/INT2", 1300, 1600, 1200, 1600
-            pin: 52, power, "DVDD", -300, -2000, -300, -1900
-            pin: 53, input, "SCL", -1300, -300, -1200, -300
-            pin: 54, io, "SDA", -1300, -200, -1200, -200
-            pin: 55, output, "INT1", 1300, 1700, 1200, 1700
-            pin: 56, input, "~{RESET}", -1300, 0, -1200, 0
-            pin: 57, power, "PVDD", 0, -2000, 0, -1900
-            pin: 58, input, "XTALP", -1300, 200, -1200, 200
-            pin: 59, input, "XTALN", -1300, 300, -1200, 300
-            pin: 60, power, "DVDD", -200, -2000, -200, -1900
-            pin: 61, io, "CEC", -1300, -900, -1200, -900
-            pin: 62, input, "DDCA_SCL", -1300, -800, -1200, -800
-            pin: 63, io, "DDCA_SDA", -1300, -700, -1200, -700
-            pin: 64, input, "RXA_5V", -1300, -500, -1200, -500
-            pin: 65, power, "GND", 0, 2000, 0, 1900
-            label: params.refdes, -1200, -1950, anchor="center", vanchor="center"
+            pin: 1, "HPA_A/INT2", "io", -1300, -600, -1200, -600
+            pin: 2, "CVDD", "power_input", -800, -2000, -800, -1900
+            pin: 3, "RXA_C-", "input", -1300, -1000, -1200, -1000
+            pin: 4, "RXA_C+", "input", -1300, -1100, -1200, -1100
+            pin: 5, "TVDD", "power_input", 200, -2000, 200, -1900
+            pin: 6, "RXA_0-", "input", -1300, -1200, -1200, -1200
+            pin: 7, "RXA_0+", "input", -1300, -1300, -1200, -1300
+            pin: 8, "TVDD", "power_input", 300, -2000, 300, -1900
+            pin: 9, "RXA_1-", "input", -1300, -1400, -1200, -1400
+            pin: 10, "RXA_1+", "input", -1300, -1500, -1200, -1500
+            pin: 11, "TVDD", "power_input", 400, -2000, 400, -1900
+            pin: 12, "RXA_2-", "input", -1300, -1600, -1200, -1600
+            pin: 13, "RXA_2+", "input", -1300, -1700, -1200, -1700
+            pin: 14, "CVDD", "power_input", -700, -2000, -700, -1900
+            pin: 15, "P23", "output", 1300, -1700, 1200, -1700
+            pin: 16, "P22", "output", 1300, -1600, 1200, -1600
+            pin: 17, "P21", "output", 1300, -1500, 1200, -1500
+            pin: 18, "P20", "output", 1300, -1400, 1200, -1400
+            pin: 19, "P19", "output", 1300, -1300, 1200, -1300
+            pin: 20, "P18", "output", 1300, -1200, 1200, -1200
+            pin: 21, "P17", "output", 1300, -1100, 1200, -1100
+            pin: 22, "P16", "output", 1300, -1000, 1200, -1000
+            pin: 23, "DVDDIO", "power_input", 600, -2000, 600, -1900
+            pin: 24, "DVDD", "power_input", -500, -2000, -500, -1900
+            pin: 25, "LLC", "output", 1300, 1100, 1200, 1100
+            pin: 26, "P15", "output", 1300, -900, 1200, -900
+            pin: 27, "P14", "output", 1300, -800, 1200, -800
+            pin: 28, "P13", "output", 1300, -700, 1200, -700
+            pin: 29, "P12", "output", 1300, -600, 1200, -600
+            pin: 30, "P11", "output", 1300, -500, 1200, -500
+            pin: 31, "P10", "output", 1300, -400, 1200, -400
+            pin: 32, "P9", "output", 1300, -300, 1200, -300
+            pin: 33, "P8", "output", 1300, -200, 1200, -200
+            pin: 34, "DVDDIO", "power_input", 700, -2000, 700, -1900
+            pin: 35, "P7", "output", 1300, -100, 1200, -100
+            pin: 36, "P6", "output", 1300, 0, 1200, 0
+            pin: 37, "P5", "output", 1300, 100, 1200, 100
+            pin: 38, "P4", "output", 1300, 200, 1200, 200
+            pin: 39, "P3", "output", 1300, 300, 1200, 300
+            pin: 40, "DVDD", "power_input", -400, -2000, -400, -1900
+            pin: 41, "P2", "output", 1300, 400, 1200, 400
+            pin: 42, "P1", "output", 1300, 500, 1200, 500
+            pin: 43, "P0", "output", 1300, 600, 1200, 600
+            pin: 44, "DVDDIO", "power_input", 800, -2000, 800, -1900
+            pin: 45, "DE", "output", 1300, 800, 1200, 800
+            pin: 46, "HS", "output", 1300, 900, 1200, 900
+            pin: 47, "VS/FIELD/ALSB", "io", 1300, 1000, 1200, 1000
+            pin: 48, "AP", "output", 1300, 1300, 1200, 1300
+            pin: 49, "SCLK/INT2", "output", 1300, 1400, 1200, 1400
+            pin: 50, "LRCLK", "output", 1300, 1500, 1200, 1500
+            pin: 51, "MCLK/INT2", "output", 1300, 1600, 1200, 1600
+            pin: 52, "DVDD", "power_input", -300, -2000, -300, -1900
+            pin: 53, "SCL", "input", -1300, -300, -1200, -300
+            pin: 54, "SDA", "io", -1300, -200, -1200, -200
+            pin: 55, "INT1", "output", 1300, 1700, 1200, 1700
+            pin: 56, "~{RESET}", "input", -1300, 0, -1200, 0
+            pin: 57, "PVDD", "power_input", 0, -2000, 0, -1900
+            pin: 58, "XTALP", "input", -1300, 200, -1200, 200
+            pin: 59, "XTALN", "input", -1300, 300, -1200, 300
+            pin: 60, "DVDD", "power_input", -200, -2000, -200, -1900
+            pin: 61, "CEC", "io", -1300, -900, -1200, -900
+            pin: 62, "DDCA_SCL", "input", -1300, -800, -1200, -800
+            pin: 63, "DDCA_SDA", "io", -1300, -700, -1200, -700
+            pin: 64, "RXA_5V", "input", -1300, -500, -1200, -500
+            pin: 65, "GND", "power_reference", 0, 2000, 0, 1900
+            label: params.refdes, -1200, -1950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:LQFP-64-1EP_10x10mm_P0.5mm_EP5x5mm"
             description: "Low Power 165MHz HDMI Receiver, LQFP-64"
@@ -85,30 +85,30 @@ def TPD12S520DBT():
     return create component:
         pins: 21
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -1000, 1400, 2000
-            pin: 1, power, "5V_SUPPLY", -100, -1100, -100, -1000
-            pin: 2, power, "LV_SUPPLY", 100, -1100, 100, -1000
-            pin: 3, power, "GND", -100, 1100, -100, 1000
-            pin: 4, "TMDS_D2+", -800, -900, -700, -900
-            pin: 5, "TMDS_GND", 100, 1100, 100, 1000
-            pin: 6, "TMDS_D2-", -800, -800, -700, -800
-            pin: 7, "TMDS_D1+", -800, -700, -700, -700
-            pin: 9, "TMDS_D1-", -800, -600, -700, -600
-            pin: 10, "TMDS_D0+", -800, -500, -700, -500
-            pin: 12, "TMDS_D0-", -800, -400, -700, -400
-            pin: 13, "TMDS_CK+", -800, -300, -700, -300
-            pin: 15, "TMDS_CK-", -800, -200, -700, -200
-            pin: 16, io, "CE_REMOTE_IN", -800, 0, -700, 0
-            pin: 17, io, "DDC_CLK_IN", -800, 200, -700, 200
-            pin: 18, io, "DDC_DAT_IN", -800, 300, -700, 300
-            pin: 19, io, "HOTPLUG_DET_IN", -800, 500, -700, 500
-            pin: 20, io, "HOTPLUG_DET_OUT", 800, 500, 700, 500
-            pin: 21, io, "DDC_DAT_OUT", 800, 300, 700, 300
-            pin: 22, io, "DDC_CLK_OUT", 800, 200, 700, 200
-            pin: 23, io, "CE_REMOTE_OUT", 800, 0, 700, 0
-            pin: 37, "ESD_BYP", 800, -900, 700, -900
-            label: params.refdes, -700, -1050, anchor="center", vanchor="center"
+            pin: 1, "5V_SUPPLY", "power_input", -100, -1100, -100, -1000
+            pin: 2, "LV_SUPPLY", "power_input", 100, -1100, 100, -1000
+            pin: 3, "GND", "power_reference", -100, 1100, -100, 1000
+            pin: 4, "TMDS_D2+", "passive", -800, -900, -700, -900
+            pin: 5, "TMDS_GND", "passive", 100, 1100, 100, 1000
+            pin: 6, "TMDS_D2-", "passive", -800, -800, -700, -800
+            pin: 7, "TMDS_D1+", "passive", -800, -700, -700, -700
+            pin: 9, "TMDS_D1-", "passive", -800, -600, -700, -600
+            pin: 10, "TMDS_D0+", "passive", -800, -500, -700, -500
+            pin: 12, "TMDS_D0-", "passive", -800, -400, -700, -400
+            pin: 13, "TMDS_CK+", "passive", -800, -300, -700, -300
+            pin: 15, "TMDS_CK-", "passive", -800, -200, -700, -200
+            pin: 16, "CE_REMOTE_IN", "io", -800, 0, -700, 0
+            pin: 17, "DDC_CLK_IN", "io", -800, 200, -700, 200
+            pin: 18, "DDC_DAT_IN", "io", -800, 300, -700, 300
+            pin: 19, "HOTPLUG_DET_IN", "io", -800, 500, -700, 500
+            pin: 20, "HOTPLUG_DET_OUT", "io", 800, 500, 700, 500
+            pin: 21, "DDC_DAT_OUT", "io", 800, 300, 700, 300
+            pin: 22, "DDC_CLK_OUT", "io", 800, 200, 700, 200
+            pin: 23, "CE_REMOTE_OUT", "io", 800, 0, 700, 0
+            pin: 37, "ESD_BYP", "passive", 800, -900, 700, -900
+            label: params.refdes, -700, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-38_4.4x9.7mm_P0.5mm"
             description: "HDMI Receiver Port Protection and Interface Device, TSSOP-38"

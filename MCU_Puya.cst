@@ -5,29 +5,29 @@ def PY32F002AF15P():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -900, 1000, 1800
-            pin: 1, power, "GND", 0, 1000, 0, 900
-            pin: 2, io, "PA13/SWD", 600, 100, 500, 100
-            pin: 3, io, "PA14/SWC", 600, 200, 500, 200
-            pin: 4, io, "PB3", 600, 700, 500, 700
-            pin: 5, io, "PB6/PF4/BOOT0", -600, -100, -500, -100
-            pin: 6, io, "PA6", 600, -200, 500, -200
-            pin: 7, io, "PA5", 600, -300, 500, -300
-            pin: 8, io, "PF0/OSCIN", -600, -500, -500, -500
-            pin: 9, io, "PF1/OSCOUT", -600, -400, -500, -400
-            pin: 10, io, "PF2/~{RST}", -600, -300, -500, -300
-            pin: 11, io, "PA0", 600, -800, 500, -800
-            pin: 12, io, "PA1", 600, -700, 500, -700
-            pin: 13, io, "PA2", 600, -600, 500, -600
-            pin: 14, io, "PA3", 600, -500, 500, -500
-            pin: 15, io, "PA4", 600, -400, 500, -400
-            pin: 16, io, "PA7", 600, -100, 500, -100
-            pin: 17, io, "PB0", 600, 400, 500, 400
-            pin: 18, io, "PB2", 600, 600, 500, 600
-            pin: 19, io, "PB1", 600, 500, 500, 500
-            pin: 20, power, "VCC", 0, -1000, 0, -900
-            label: params.refdes, -450, -970, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 2, "PA13/SWD", "io", 600, 100, 500, 100
+            pin: 3, "PA14/SWC", "io", 600, 200, 500, 200
+            pin: 4, "PB3", "io", 600, 700, 500, 700
+            pin: 5, "PB6/PF4/BOOT0", "io", -600, -100, -500, -100
+            pin: 6, "PA6", "io", 600, -200, 500, -200
+            pin: 7, "PA5", "io", 600, -300, 500, -300
+            pin: 8, "PF0/OSCIN", "io", -600, -500, -500, -500
+            pin: 9, "PF1/OSCOUT", "io", -600, -400, -500, -400
+            pin: 10, "PF2/~{RST}", "io", -600, -300, -500, -300
+            pin: 11, "PA0", "io", 600, -800, 500, -800
+            pin: 12, "PA1", "io", 600, -700, 500, -700
+            pin: 13, "PA2", "io", 600, -600, 500, -600
+            pin: 14, "PA3", "io", 600, -500, 500, -500
+            pin: 15, "PA4", "io", 600, -400, 500, -400
+            pin: 16, "PA7", "io", 600, -100, 500, -100
+            pin: 17, "PB0", "io", 600, 400, 500, 400
+            pin: 18, "PB2", "io", 600, 600, 500, 600
+            pin: 19, "PB1", "io", 600, 500, 500, 500
+            pin: 20, "VCC", "power_input", 0, -1000, 0, -900
+            label: params.refdes, -450, -970, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "Puya PY32 ARM Cortex-M0 MCU, 20 KB Flash, 3 KB RAM, 24 MHz, 1.7-5.5V, 18 GPIO, TSSOP20"
@@ -40,26 +40,26 @@ def PY32F002AW15U():
     return create component:
         pins: 17
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "PB1", -600, 100, -500, 100
-            pin: 2, io, "PA12", -600, -400, -500, -400
-            pin: 3, io, "PA13/SWD", -600, -300, -500, -300
-            pin: 4, io, "PA14/SWC", -600, -200, -500, -200
-            pin: 5, io, "PF2/~{RST}", -600, 300, -500, 300
-            pin: 6, io, "PA0", 600, -400, 500, -400
-            pin: 7, io, "PA1", 600, -300, 500, -300
-            pin: 8, io, "PA2", 600, -200, 500, -200
-            pin: 9, io, "PA3", 600, -100, 500, -100
-            pin: 10, io, "PA4", 600, 0, 500, 0
-            pin: 11, io, "PA5", 600, 100, 500, 100
-            pin: 12, io, "PA6", 600, 200, 500, 200
-            pin: 13, io, "PA7", 600, 300, 500, 300
-            pin: 14, io, "PB0", -600, 0, -500, 0
-            pin: 15, power, "VCC", 0, -600, 0, -500
-            pin: 16, io, "PA8", 600, 400, 500, 400
-            pin: 17, power, "VSS", 0, 600, 0, 500
-            label: params.refdes, -460, -550, anchor="center", vanchor="center"
+            pin: 1, "PB1", "io", -600, 100, -500, 100
+            pin: 2, "PA12", "io", -600, -400, -500, -400
+            pin: 3, "PA13/SWD", "io", -600, -300, -500, -300
+            pin: 4, "PA14/SWC", "io", -600, -200, -500, -200
+            pin: 5, "PF2/~{RST}", "io", -600, 300, -500, 300
+            pin: 6, "PA0", "io", 600, -400, 500, -400
+            pin: 7, "PA1", "io", 600, -300, 500, -300
+            pin: 8, "PA2", "io", 600, -200, 500, -200
+            pin: 9, "PA3", "io", 600, -100, 500, -100
+            pin: 10, "PA4", "io", 600, 0, 500, 0
+            pin: 11, "PA5", "io", 600, 100, 500, 100
+            pin: 12, "PA6", "io", 600, 200, 500, 200
+            pin: 13, "PA7", "io", 600, 300, 500, 300
+            pin: 14, "PB0", "io", -600, 0, -500, 0
+            pin: 15, "VCC", "power_input", 0, -600, 0, -500
+            pin: 16, "PA8", "io", 600, 400, 500, 400
+            pin: 17, "VSS", "power_reference", 0, 600, 0, 500
+            label: params.refdes, -460, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.75x1.75mm"
             description: "32-bit ARM Cortex-M0+ Microcontroller, 20 KB Flash, 3 KB SRAM, 24 MHz, 1.7V - 5.5V, 15 GPIO, WQFN-16"

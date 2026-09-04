@@ -5,14 +5,14 @@ def AD586():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 2, power, "V+", 0, -300, 0, -200
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, input, "TRIM", -400, 0, -300, 0
-            pin: 6, power, "VOUT", 400, 0, 300, 0
-            pin: 8, input, "NR", -400, 100, -300, 100
-            label: params.refdes, 250, -250, anchor="center", vanchor="center"
+            pin: 2, "V+", "power_input", 0, -300, 0, -200
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "TRIM", "input", -400, 0, -300, 0
+            pin: 6, "VOUT", "power_output", 400, 0, 300, 0
+            pin: 8, "NR", "input", -400, 100, -300, 100
+            label: params.refdes, 250, -250, anchor="middle", vanchor="middle"
         params:
             description: "High Precision, 5V Reference, DIP-8, SO-8"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD586.pdf"
@@ -24,8 +24,8 @@ def ADR1399KEZ():
     return create component:
         pins: 6
         display: create graphic (params):
-            label: "+", -150, -75, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "+", -150, -75, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -250, -100, 400, 200
             path: "M", -200, 100, "L", -200, 60, "L", -180, 60, "L", -180, 40, "L", -220, 40, "L", -220, 20, "L", -180, 20, "L", -180, 0, "L", -220, 0, "L", -220, -20, "L", -180, -20, "L", -180, -40, "L", -220, -40, "L", -220, -60, "L", -200, -60, "L", -200, -100
             path: "M", 100, -100, "L", 100, -50, "L", 0, -50
@@ -35,18 +35,18 @@ def ADR1399KEZ():
             path: "M", -30, -30, "L", 30, -30, "L", 30, -20
             path: "M", -30, 30, "L", 30, 30, "L", 0, -30, "L", -30, 30
             line: 0, -100, 0, 100
-            label: "-", -150, 75, anchor="center", vanchor="center"
-            label: "F", 25, -75, anchor="center", vanchor="center"
-            label: "F", 25, 75, anchor="center", vanchor="center"
-            label: "S", 125, -75, anchor="center", vanchor="center"
-            label: "S", 125, 75, anchor="center", vanchor="center"
-            pin: 1, "-REFS", 100, 200, 100, 100
-            pin: 2, "-REFF", 0, 200, 0, 100
-            pin: 3, power, "HEATER+", -200, -200, -200, -100
-            pin: 5, power, "HEATER-", -200, 200, -200, 100
-            pin: 6, "+REFF", 0, -200, 0, -100
-            pin: 7, "+REFS", 100, -200, 100, -100
-            label: params.refdes, 150, -50, anchor="center", vanchor="center"
+            label: "-", -150, 75, anchor="middle", vanchor="middle"
+            label: "F", 25, -75, anchor="middle", vanchor="middle"
+            label: "F", 25, 75, anchor="middle", vanchor="middle"
+            label: "S", 125, -75, anchor="middle", vanchor="middle"
+            label: "S", 125, 75, anchor="middle", vanchor="middle"
+            pin: 1, "-REFS", "passive", 100, 200, 100, 100, display_name=false
+            pin: 2, "-REFF", "passive", 0, 200, 0, 100, display_name=false
+            pin: 3, "HEATER+", "power_input", -200, -200, -200, -100, display_name=false
+            pin: 5, "HEATER-", "power_input", -200, 200, -200, 100, display_name=false
+            pin: 6, "+REFF", "passive", 0, -200, 0, -100, display_name=false
+            pin: 7, "+REFS", "passive", 100, -200, 100, -100, display_name=false
+            label: params.refdes, 150, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LCC:Analog_LCC-8_5x5mm_P1.27mm"
             description: "Oven-Compensated, Buried Zener, 7.05 V Voltage Reference, LCC-8"
@@ -59,19 +59,19 @@ def ADR1399KHZ():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "+", -50, -75, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "+", -50, -75, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -150, -100, 300, 200
             path: "M", -100, 100, "L", -100, 60, "L", -80, 60, "L", -80, 40, "L", -120, 40, "L", -120, 20, "L", -80, 20, "L", -80, 0, "L", -120, 0, "L", -120, -20, "L", -80, -20, "L", -80, -40, "L", -120, -40, "L", -120, -60, "L", -100, -60, "L", -100, -100
             path: "M", 70, -30, "L", 130, -30, "L", 130, -20
             path: "M", 70, 30, "L", 130, 30, "L", 100, -30, "L", 70, 30
             line: 100, -100, 100, 100
-            label: "-", -50, 75, anchor="center", vanchor="center"
+            label: "-", -50, 75, anchor="middle", vanchor="middle"
             pin: 1, 100, -200, 100, -100
             pin: 2, 100, 200, 100, 100
-            pin: 3, power, -100, -200, -100, -100
-            pin: 4, power, -100, 200, -100, 100
-            label: params.refdes, 150, -50, anchor="center", vanchor="center"
+            pin: 3, "", "power_input", -100, -200, -100, -100, display_name=false
+            pin: 4, "", "power_input", -100, 200, -100, 100, display_name=false
+            label: params.refdes, 150, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:Analog_TO-46-4_ThermalShield"
             description: "Oven-Compensated, Buried Zener, 7.05 V Voltage Reference, TO-46-4"
@@ -84,13 +84,13 @@ def ADR420ARMZ():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 2, power, "VIN", -100, -300, -100, -200
-            pin: 4, power, "GND", -100, 300, -100, 200
-            pin: 5, "TRIM", 300, 100, 200, 100
-            pin: 6, output, "OUT", 300, -100, 200, -100
-            label: params.refdes, 0, -250, anchor="center", vanchor="center"
+            pin: 2, "VIN", "power_input", -100, -300, -100, -200
+            pin: 4, "GND", "power_reference", -100, 300, -100, 200
+            pin: 5, "TRIM", "passive", 300, 100, 200, 100
+            pin: 6, "OUT", "output", 300, -100, 200, -100
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "2.048V Voltage Reference, Ultraprecision, Low Noise, MSOP-8"
@@ -103,13 +103,13 @@ def ADR440ARMZ():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 2, power, "V_{IN}", -100, -300, -100, -200
-            pin: 4, power, "GND", -100, 300, -100, 200
-            pin: 5, "TRIM", 300, 100, 200, 100
-            pin: 6, output, "V_{OUT}", 300, -100, 200, -100
-            label: params.refdes, 50, -330, anchor="center", vanchor="center"
+            pin: 2, "V_{IN}", "power_input", -100, -300, -100, -200
+            pin: 4, "GND", "power_reference", -100, 300, -100, 200
+            pin: 5, "TRIM", "passive", 300, 100, 200, 100
+            pin: 6, "V_{OUT}", "output", 300, -100, 200, -100
+            label: params.refdes, 50, -330, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "2.048V Voltage Reference, Ultraprecision, Low Noise, MSOP-8"
@@ -124,12 +124,12 @@ def CJ432():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 20, 40, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 1, "REF", 0, -100, 0, 0
-            pin: 2, "K", 100, 0, 50, 0
-            pin: 3, "A", -100, 0, -50, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 1, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            pin: 2, "K", "passive", 100, 0, 50, 0, display_name=false, display_id=false
+            pin: 3, "A", "passive", -100, 0, -50, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "Shunt Regulator, SOT-23"
@@ -142,12 +142,12 @@ def ISL21070DIH306ZNegativeTK():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 1, power, "Vin", -100, -300, -100, -200
-            pin: 2, power, "Vout", 300, 0, 200, 0
-            pin: 3, power, "GND", -100, 300, -100, 200
-            label: params.refdes, -25, -325, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", -100, -300, -100, -200
+            pin: 2, "Vout", "power_output", 300, 0, 200, 0
+            pin: 3, "GND", "power_reference", -100, 300, -100, 200
+            label: params.refdes, -25, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "0.6V 25μA Micropower Voltage Reference, SOT-23"
@@ -161,12 +161,12 @@ def LM285DNegative1_2():
         pins: 2
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 4, "A", -150, 0, -50, 0
-            pin: 8, "K", 150, 0, 50, 0
-            label: params.refdes, 0, -125, anchor="center", vanchor="center"
+            pin: 4, "A", "passive", -150, 0, -50, 0, display_name=false
+            pin: 8, "K", "passive", 150, 0, 50, 0, display_name=false
+            label: params.refdes, 0, -125, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "1.235V Micropower Voltage Reference Diodes, SO-8"
@@ -180,15 +180,15 @@ def LM285MNegativeADJ():
         pins: 3
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             line: 0, -100, 0, -15
-            lineWidth: 8
+            line_width: 8
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 4, "A", -150, 0, -50, 0
-            pin: 5, input, "FB", 0, -200, 0, -100
-            pin: 8, "K", 150, 0, 50, 0
-            label: params.refdes, 75, -150, anchor="center", vanchor="center"
+            pin: 4, "A", "passive", -150, 0, -50, 0, display_name=false
+            pin: 5, "FB", "input", 0, -200, 0, -100, display_name=false
+            pin: 8, "K", "passive", 150, 0, 50, 0, display_name=false
+            label: params.refdes, 75, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Adjustable Micropower Voltage Reference Diodes, SO-8"
@@ -202,12 +202,12 @@ def LM285SNegative1_2():
         pins: 2
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 4, "A", -150, 0, -50, 0
-            pin: 8, "K", 150, 0, 50, 0
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 4, "A", "passive", -150, 0, -50, 0, display_name=false
+            pin: 8, "K", "passive", 150, 0, 50, 0, display_name=false
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "1.235V Micropower Voltage Reference Diodes, SO-8"
@@ -221,12 +221,12 @@ def LM285ZNegative2_5():
         pins: 2
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 2, "K", 150, 0, 50, 0
-            pin: 3, "A", -150, 0, -50, 0
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 2, "K", "passive", 150, 0, 50, 0, display_name=false
+            pin: 3, "A", "passive", -150, 0, -50, 0, display_name=false
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "2.5V Micropower Voltage Reference Diodes, TO-92"
@@ -240,15 +240,15 @@ def LM285ZNegativeADJ():
         pins: 3
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             line: 0, -100, 0, -15
-            lineWidth: 8
+            line_width: 8
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 1, input, "FB", 0, -200, 0, -100
-            pin: 2, "K", 150, 0, 50, 0
-            pin: 3, "A", -150, 0, -50, 0
-            label: params.refdes, 75, -150, anchor="center", vanchor="center"
+            pin: 1, "FB", "input", 0, -200, 0, -100, display_name=false
+            pin: 2, "K", "passive", 150, 0, 50, 0, display_name=false
+            pin: 3, "A", "passive", -150, 0, -50, 0, display_name=false
+            label: params.refdes, 75, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "Adjustable Micropower Voltage Reference Diodes, TO-92"
@@ -262,12 +262,12 @@ def LM329xZ():
         pins: 2
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 2, "K", 150, 0, 50, 0
-            pin: 3, "A", -150, 0, -50, 0
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 2, "K", "passive", 150, 0, 50, 0, display_name=false
+            pin: 3, "A", "passive", -150, 0, -50, 0, display_name=false
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "6.9V Precision Voltage Reference, TO-92"
@@ -280,8 +280,8 @@ def LM399():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "+", -50, -155, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "+", -50, -155, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -150, -100, 300, 200
             path: "M", -100, 100, "L", -100, 40, "L", -80, 40, "L", -80, 15, "L", -120, 15, "L", -120, -10, "L", -80, -10, "L", -80, -35, "L", -120, -35, "L", -120, -60, "L", -80, -60, "L", -80, -85, "L", -100, -85, "L", -100, -100
             circle: -100, 60, 10
@@ -292,12 +292,12 @@ def LM399():
             path: "M", 70, 0, "L", 130, 0, "L", 100, -60, "L", 70, 0
             line: 100, -100, 100, 100
             line: 100, 60, -100, 60
-            label: "-", -50, 145, anchor="center", vanchor="center"
+            label: "-", -50, 145, anchor="middle", vanchor="middle"
             pin: 1, 100, -200, 100, -100
             pin: 2, 100, 200, 100, 100
-            pin: 3, power, -100, -200, -100, -100
-            pin: 4, power, -100, 200, -100, 100
-            label: params.refdes, 150, -50, anchor="center", vanchor="center"
+            pin: 3, "", "power_input", -100, -200, -100, -100, display_name=false
+            pin: 4, "", "power_input", -100, 200, -100, 100, display_name=false
+            label: params.refdes, 150, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:Analog_TO-46-4_ThermalShield"
             description: "Precision Reference, 6.95V, Buried Zener Diode with Thermal Shielding Can, TO-46-4"
@@ -311,12 +311,12 @@ def LM4030Negative4_096():
         pins: 2
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 4, "K", 150, 0, 50, 0
-            pin: 5, "A", -150, 0, -50, 0
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 4, "K", "passive", 150, 0, 50, 0, display_name=false
+            pin: 5, "A", "passive", -150, 0, -50, 0, display_name=false
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "4.096V Ultra-High Precision Shunt Voltage Reference, SOT-23-5"
@@ -330,12 +330,12 @@ def LM4040DBZNegative2_0():
         pins: 2
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 1, "K", 150, 0, 50, 0
-            pin: 2, "A", -150, 0, -50, 0
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", 150, 0, 50, 0, display_name=false
+            pin: 2, "A", "passive", -150, 0, -50, 0, display_name=false
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "2.048V Precision Micropower Shunt Voltage Reference, SOT-23"
@@ -349,12 +349,12 @@ def LM4040DCKNegative2_0():
         pins: 2
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 1, "A", -150, 0, -50, 0
-            pin: 3, "K", 150, 0, 50, 0
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", -150, 0, -50, 0, display_name=false
+            pin: 3, "K", "passive", 150, 0, 50, 0, display_name=false
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "2.048V Precision Micropower Shunt Voltage Reference, SC-70"
@@ -368,15 +368,15 @@ def LM4041LPNegativeADJ():
         pins: 3
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             line: 0, -100, 0, -20
-            lineWidth: 8
+            line_width: 8
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 1, input, "FB", 0, -200, 0, -100
-            pin: 2, "K", 150, 0, 50, 0
-            pin: 3, "A", -150, 0, -50, 0
-            label: params.refdes, 100, -150, anchor="center", vanchor="center"
+            pin: 1, "FB", "input", 0, -200, 0, -100, display_name=false
+            pin: 2, "K", "passive", 150, 0, 50, 0, display_name=false
+            pin: 3, "A", "passive", -150, 0, -50, 0, display_name=false
+            label: params.refdes, 100, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "Adjustable Precision Micropower Shunt Voltage Reference, TO-92"
@@ -389,12 +389,12 @@ def LM4125AIM5Negative2_5():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -75, -200, 275, 400
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 4, power, "Vin", 0, -300, 0, -200
-            pin: 5, power, "Vout", 300, 0, 200, 0
-            label: params.refdes, 50, -325, anchor="center", vanchor="center"
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "Vin", "power_input", 0, -300, 0, -200
+            pin: 5, "Vout", "power_output", 300, 0, 200, 0
+            label: params.refdes, 50, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "2.5V ±0.2% Precision Micropower Low Dropout Voltage Reference, SOT-23-5"
@@ -407,13 +407,13 @@ def LM4128():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "EN", -300, 0, -200, 0
-            pin: 4, power, "VIN", -300, -100, -200, -100
-            pin: 5, power, "VREF", 300, -100, 200, -100
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "EN", "input", -300, 0, -200, 0
+            pin: 4, "VIN", "power_input", -300, -100, -200, -100
+            pin: 5, "VREF", "power_output", 300, -100, 200, -100
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "2.5V ±0.2% Precision Micropower Low Dropout Voltage Reference, SOT-23-5"
@@ -426,13 +426,13 @@ def LM4132xMFNegative1_8():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "EN", -300, 0, -200, 0
-            pin: 4, power, "VIN", -300, -100, -200, -100
-            pin: 5, power, "VREF", 300, -100, 200, -100
-            label: params.refdes, -170, -240, anchor="center", vanchor="center"
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "EN", "input", -300, 0, -200, 0
+            pin: 4, "VIN", "power_input", -300, -100, -200, -100
+            pin: 5, "VREF", "power_output", 300, -100, 200, -100
+            label: params.refdes, -170, -240, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Precision Low Dropout Voltage Reference, 1.8V, ±0.05% to ±0.5%, SOT-23-5"
@@ -446,15 +446,15 @@ def LT1009xS8():
         pins: 3
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             line: 0, -100, 0, -15
-            lineWidth: 8
+            line_width: 8
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 4, "A", -150, 0, -50, 0
-            pin: 5, input, "FB", 0, -200, 0, -100
-            pin: 6, "K", 150, 0, 50, 0
-            label: params.refdes, 75, -150, anchor="center", vanchor="center"
+            pin: 4, "A", "passive", -150, 0, -50, 0, display_name=false
+            pin: 5, "FB", "input", 0, -200, 0, -100, display_name=false
+            pin: 6, "K", "passive", 150, 0, 50, 0, display_name=false
+            label: params.refdes, 75, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Adjustable Micropower Voltage Reference Diodes, TO-92"
@@ -467,14 +467,14 @@ def LT1019xN8():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 500, 400
-            pin: 2, power, "IN", 0, -300, 0, -200
-            pin: 3, "TEMP", -300, 0, -200, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, "TRIM", 400, 100, 300, 100
-            pin: 6, power, "OUT", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 2, "IN", "power_input", 0, -300, 0, -200
+            pin: 3, "TEMP", "passive", -300, 0, -200, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "TRIM", "passive", 400, 100, 300, 100
+            pin: 6, "OUT", "power_output", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Precision Reference, Ultra Low Drift, DIP-8"
@@ -487,13 +487,13 @@ def LT1461AxS8Negative2_5():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, power, "VIN", 0, -300, 0, -200
-            pin: 3, input, "~{SHDN}", -400, 0, -300, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 6, power, "VOUT", 400, 0, 300, 0
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 2, "VIN", "power_input", 0, -300, 0, -200
+            pin: 3, "~{SHDN}", "input", -400, 0, -300, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 6, "VOUT", "power_output", 400, 0, 300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Voltage Reference, ±0.04%, 2.5V, 100mA, 3V-20V Vin, SOIC-8"
@@ -507,15 +507,15 @@ def LT1634BCMS8Negative1_25():
         pins: 3
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             line: 0, -100, 0, -15
-            lineWidth: 8
+            line_width: 8
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 4, "A", -150, 0, -50, 0
-            pin: 5, input, "Test", 0, -200, 0, -100
-            pin: 6, "K", 150, 0, 50, 0
-            label: params.refdes, 50, -150, anchor="center", vanchor="center"
+            pin: 4, "A", "passive", -150, 0, -50, 0, display_name=false
+            pin: 5, "Test", "input", 0, -200, 0, -100, display_name=false
+            pin: 6, "K", "passive", 150, 0, 50, 0, display_name=false
+            label: params.refdes, 50, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "1.25V Micropower Precision Shunt Voltage Reference, MSOP-8"
@@ -529,15 +529,15 @@ def LT1634CCZNegative1_25():
         pins: 3
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             line: 0, -100, 0, -15
-            lineWidth: 8
+            line_width: 8
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 1, input, "Test", 0, -200, 0, -100
-            pin: 2, "K", 150, 0, 50, 0
-            pin: 3, "A", -150, 0, -50, 0
-            label: params.refdes, 50, -150, anchor="center", vanchor="center"
+            pin: 1, "Test", "input", 0, -200, 0, -100, display_name=false
+            pin: 2, "K", "passive", 150, 0, 50, 0, display_name=false
+            pin: 3, "A", "passive", -150, 0, -50, 0, display_name=false
+            label: params.refdes, 50, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "1.25V Micropower Precision Shunt Voltage Reference, TO-92"
@@ -551,15 +551,15 @@ def LT1634xxS8Negative1_25():
         pins: 3
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, 50, "L", 25, 0, "L", -50, -50, "L", -50, 50
             line: 0, -100, 0, -15
-            lineWidth: 8
+            line_width: 8
             path: "M", 0, 50, "L", 25, 50, "L", 25, -50, "L", 50, -50
-            pin: 4, "A", -150, 0, -50, 0
-            pin: 5, input, "Test", 0, -200, 0, -100
-            pin: 6, "K", 150, 0, 50, 0
-            label: params.refdes, 50, -150, anchor="center", vanchor="center"
+            pin: 4, "A", "passive", -150, 0, -50, 0, display_name=false
+            pin: 5, "Test", "input", 0, -200, 0, -100, display_name=false
+            pin: 6, "K", "passive", 150, 0, 50, 0, display_name=false
+            label: params.refdes, 50, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
             description: "1.25V Micropower Precision Shunt Voltage Reference, SO-8"
@@ -572,12 +572,12 @@ def LT1790Negative1_25():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -200, 200, 400
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 4, power, "Vin", 0, -300, 0, -200
-            pin: 6, output, "Vout", 200, 0, 100, 0
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "Vin", "power_input", 0, -300, 0, -200
+            pin: 6, "Vout", "output", 200, 0, 100, 0
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:TSOT-23-6"
             description: "1.25V Voltage Reference, Low Dropout, Micropower, TSOT-23-6"
@@ -590,13 +590,13 @@ def LT6657AHMS8Negative2_5():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, power, "Vin", 0, -300, 0, -200
-            pin: 3, input, "~{SHDN}", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 6, power, "OUT", 400, 0, 300, 0
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 2, "Vin", "power_input", 0, -300, 0, -200
+            pin: 3, "~{SHDN}", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 6, "OUT", "power_output", 400, 0, 300, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Precision voltage reference, 40V input, 10mA output, 1.5ppm/C drift, 2.5V output, MSOP-8"
@@ -609,12 +609,12 @@ def MAX6035xSA25():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 2, power, "IN", -100, -300, -100, -200
-            pin: 4, power, "GND", -100, 300, -100, 200
-            pin: 6, power, "OUT", 300, 0, 200, 0
-            label: params.refdes, 0, -250, anchor="center", vanchor="center"
+            pin: 2, "IN", "power_input", -100, -300, -100, -200
+            pin: 4, "GND", "power_reference", -100, 300, -100, 200
+            pin: 6, "OUT", "power_output", 300, 0, 200, 0
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "2.5V, High-Supply-Voltage, Precision Voltage Reference, SOIC-8"
@@ -627,15 +627,15 @@ def MAX6070AAUT12PositiveT():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, "FILTER", -400, 100, -300, 100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "EN", -400, -100, -300, -100
-            pin: 4, power, "VIN", 0, -300, 0, -200
-            pin: 5, input, "OUTS", 400, 100, 300, 100
-            pin: 6, output, "OUTF", 400, -100, 300, -100
-            label: params.refdes, 50, -350, anchor="center", vanchor="center"
+            pin: 1, "FILTER", "passive", -400, 100, -300, 100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "EN", "input", -400, -100, -300, -100
+            pin: 4, "VIN", "power_input", 0, -300, 0, -200
+            pin: 5, "OUTS", "input", 400, 100, 300, 100
+            pin: 6, "OUTF", "output", 400, -100, 300, -100
+            label: params.refdes, 50, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Low-Noise, High-Precision Series Voltage Reference, 1.25V, ±0.04% initial accuracy, SOT-23-6"
@@ -648,15 +648,15 @@ def MAX6071AAUT12PositiveT():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "GNDF", -100, 300, -100, 200
-            pin: 2, power, "GNDS", 0, 300, 0, 200
-            pin: 3, input, "EN", -400, -100, -300, -100
-            pin: 4, power, "VIN", 0, -300, 0, -200
-            pin: 5, input, "OUTS", 400, 100, 300, 100
-            pin: 6, output, "OUTF", 400, -100, 300, -100
-            label: params.refdes, 50, -350, anchor="center", vanchor="center"
+            pin: 1, "GNDF", "power_reference", -100, 300, -100, 200
+            pin: 2, "GNDS", "power_reference", 0, 300, 0, 200
+            pin: 3, "EN", "input", -400, -100, -300, -100
+            pin: 4, "VIN", "power_input", 0, -300, 0, -200
+            pin: 5, "OUTS", "input", 400, 100, 300, 100
+            pin: 6, "OUTF", "output", 400, -100, 300, -100
+            label: params.refdes, 50, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Low-Noise, High-Precision Series Voltage Reference, 1.25V, ±0.04% initial accuracy, SOT-23-6"
@@ -669,12 +669,12 @@ def MAX6100():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 1, power, "IN", -100, -300, -100, -200
-            pin: 2, power, "OUT", 300, 0, 200, 0
-            pin: 3, power, "GND", -100, 300, -100, 200
-            label: params.refdes, 0, -250, anchor="center", vanchor="center"
+            pin: 1, "IN", "power_input", -100, -300, -100, -200
+            pin: 2, "OUT", "power_output", 300, 0, 200, 0
+            pin: 3, "GND", "power_reference", -100, 300, -100, 200
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "Low-dropout high current voltage reference, 1.800V, ±0.4% accuracy, SOT-23"
@@ -687,14 +687,14 @@ def MAX6350():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 2, power, "IN", 0, -300, 0, -200
-            pin: 3, "NR", -400, 200, -300, 200
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, "TRIM", 400, 200, 300, 200
-            pin: 6, power, "OUT", 400, -100, 300, -100
-            label: params.refdes, 50, -250, anchor="center", vanchor="center"
+            pin: 2, "IN", "power_input", 0, -300, 0, -200
+            pin: 3, "NR", "passive", -400, 200, -300, 200
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "TRIM", "passive", 400, 200, 300, 200
+            pin: 6, "OUT", "power_output", 400, -100, 300, -100
+            label: params.refdes, 50, -250, anchor="middle", vanchor="middle"
         params:
             description: "0.5ppm/°C Low-Noise +5V Voltage Reference, SO-8/DIP-8"
             datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX6325-MAX6350.pdf"
@@ -706,15 +706,15 @@ def MAX874():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -200, 800, 400
-            pin: 2, power, "VIN", 0, -300, 0, -200
-            pin: 3, output, "Temper", 500, 100, 400, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, input, "TRIM", -500, 100, -400, 100
-            pin: 6, power, "Vout", 500, -100, 400, -100
-            pin: 8, "COMP", 500, 0, 400, 0
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 2, "VIN", "power_input", 0, -300, 0, -200
+            pin: 3, "Temper", "output", 500, 100, 400, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "TRIM", "input", -500, 100, -400, 100
+            pin: 6, "Vout", "power_output", 500, -100, 400, -100
+            pin: 8, "COMP", "passive", 500, 0, 400, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             description: "10µA Low-Dropout Precision Voltage Reference, SO-8/DIP-8"
             datasheet: "https://pdfserv.maximintegrated.com/en/ds/MAX872-MAX874.pdf"
@@ -726,13 +726,13 @@ def MCP1501Negative10xCH():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "OUT", 400, 0, 300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 4, input, "~{SHDN}", -400, 0, -300, 0
-            pin: 6, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "OUT", "power_output", 400, 0, 300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "~{SHDN}", "input", -400, 0, -300, 0
+            pin: 6, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "1.024V, 0.1%, 20mA, Precision Voltage Reference, SOT-23-6"
@@ -745,14 +745,14 @@ def MCP1501Negative10xRW():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "~{SHDN}", -400, 0, -300, 0
-            pin: 7, power, "OUT", 400, 100, 300, 100
-            pin: 8, input, "FB", 400, -100, 300, -100
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "~{SHDN}", "input", -400, 0, -300, 0
+            pin: 7, "OUT", "power_output", 400, 100, 300, 100
+            pin: 8, "FB", "input", 400, -100, 300, -100
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
             description: "1.024V, 0.1%, 20mA, Precision Voltage Reference, WDFN-8"
@@ -765,14 +765,14 @@ def MCP1501Negative10xSN():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "~{SHDN}", -400, 0, -300, 0
-            pin: 7, power, "OUT", 400, 100, 300, 100
-            pin: 8, input, "FB", 400, -100, 300, -100
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "~{SHDN}", "input", -400, 0, -300, 0
+            pin: 7, "OUT", "power_output", 400, 100, 300, 100
+            pin: 8, "FB", "input", 400, -100, 300, -100
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "1.024V, 0.1%, 20mA, Precision Voltage Reference, SOIC-8"
@@ -785,12 +785,12 @@ def MCP1525NegativeTO():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -200, 400, 400
-            pin: 1, power, "Vss", 0, 300, 0, 200
-            pin: 2, power, "Vout", 400, 0, 300, 0
-            pin: 3, power, "Vin", 0, -300, 0, -200
-            label: params.refdes, 50, -350, anchor="center", vanchor="center"
+            pin: 1, "Vss", "power_reference", 0, 300, 0, 200
+            pin: 2, "Vout", "power_output", 400, 0, 300, 0
+            pin: 3, "Vin", "power_input", 0, -300, 0, -200
+            label: params.refdes, 50, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "2.5V Voltage Reference, TO-92"
@@ -803,12 +803,12 @@ def MCP1525NegativeTT():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -200, 400, 400
-            pin: 1, power, "Vin", 0, -300, 0, -200
-            pin: 2, power, "Vout", 400, 0, 300, 0
-            pin: 3, power, "Vss", 0, 300, 0, 200
-            label: params.refdes, 50, -325, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", 0, -300, 0, -200
+            pin: 2, "Vout", "power_output", 400, 0, 300, 0
+            pin: 3, "Vss", "power_reference", 0, 300, 0, 200
+            label: params.refdes, 50, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "2.5V Voltage Reference, SOT-23"
@@ -821,14 +821,14 @@ def REF02AP():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 500, 400
-            pin: 2, power, "VIN", 0, -300, 0, -200
-            pin: 3, "TEMP", -300, 0, -200, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, "TRIM", 400, 100, 300, 100
-            pin: 6, power, "VOUT", 400, -100, 300, -100
-            label: params.refdes, 25, -325, anchor="center", vanchor="center"
+            pin: 2, "VIN", "power_input", 0, -300, 0, -200
+            pin: 3, "TEMP", "passive", -300, 0, -200, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "TRIM", "passive", 400, 100, 300, 100
+            pin: 6, "VOUT", "power_output", 400, -100, 300, -100
+            label: params.refdes, 25, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "5V ±15mV Precision Voltage Reference, PDIP-8"
@@ -841,15 +841,15 @@ def REF102AP():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 500, 400
-            pin: 2, power, "Vin", -100, -300, -100, -200
-            pin: 3, "TEMP", -400, 0, -300, 0
-            pin: 4, power, "GND", -100, 300, -100, 200
-            pin: 5, "TRIM", 300, 100, 200, 100
-            pin: 6, power, "Vout", 300, -100, 200, -100
-            pin: 8, "NR", 300, 0, 200, 0
-            label: params.refdes, -25, -325, anchor="center", vanchor="center"
+            pin: 2, "Vin", "power_input", -100, -300, -100, -200
+            pin: 3, "TEMP", "passive", -400, 0, -300, 0
+            pin: 4, "GND", "power_reference", -100, 300, -100, 200
+            pin: 5, "TRIM", "passive", 300, 100, 200, 100
+            pin: 6, "Vout", "power_output", 300, -100, 200, -100
+            pin: 8, "NR", "passive", 300, 0, 200, 0
+            label: params.refdes, -25, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "10V ±10mV Precision Voltage Reference, PDIP-8"
@@ -862,15 +862,15 @@ def REF102AU():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 500, 400
-            pin: 2, power, "Vin", -100, -300, -100, -200
-            pin: 3, "TEMP", -400, 0, -300, 0
-            pin: 4, power, "GND", -100, 300, -100, 200
-            pin: 5, "TRIM", 300, 100, 200, 100
-            pin: 6, power, "Vout", 300, -100, 200, -100
-            pin: 8, "NR", 300, 0, 200, 0
-            label: params.refdes, 0, -325, anchor="center", vanchor="center"
+            pin: 2, "Vin", "power_input", -100, -300, -100, -200
+            pin: 3, "TEMP", "passive", -400, 0, -300, 0
+            pin: 4, "GND", "power_reference", -100, 300, -100, 200
+            pin: 5, "TRIM", "passive", 300, 100, 200, 100
+            pin: 6, "Vout", "power_output", 300, -100, 200, -100
+            pin: 8, "NR", "passive", 300, 0, 200, 0
+            label: params.refdes, 0, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "10V ±10mV Precision Voltage Reference, SO-8"
@@ -883,13 +883,13 @@ def REF191():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 500, 400
-            pin: 2, power, "Vin", 0, -300, 0, -200
-            pin: 3, input, "~{Sleep}", -400, 0, -300, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 6, power, "Vout", 300, 0, 200, 0
-            label: params.refdes, 100, -350, anchor="center", vanchor="center"
+            pin: 2, "Vin", "power_input", 0, -300, 0, -200
+            pin: 3, "~{Sleep}", "input", -400, 0, -300, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 6, "Vout", "power_output", 300, 0, 200, 0
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
         params:
             description: "Precision voltage references 2.048V, DIP-8/SO-8/TSSOP-8"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/REF19xSeries.pdf"
@@ -901,17 +901,17 @@ def REF2025():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -25, 25, "L", 25, 25, "L", 0, -25, "L", -25, 25
             line: 0, -75, 0, 75
             path: "M", 25, -40, "L", 25, -25, "L", -25, -25, "L", -25, -10
-            pin: 1, output, "Vbias", 300, 100, 200, 100
-            pin: 2, power, "GND", -100, 300, -100, 200
-            pin: 3, input, "EN", -300, 0, -200, 0
-            pin: 4, power, "IN", -100, -300, -100, -200
-            pin: 5, output, "Vref", 300, 0, 200, 0
-            label: params.refdes, 200, -300, anchor="center", vanchor="center"
+            pin: 1, "Vbias", "output", 300, 100, 200, 100
+            pin: 2, "GND", "power_reference", -100, 300, -100, 200
+            pin: 3, "EN", "input", -300, 0, -200, 0
+            pin: 4, "IN", "power_input", -100, -300, -100, -200
+            pin: 5, "Vref", "output", 300, 0, 200, 0
+            label: params.refdes, 200, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "2.5V Low-Drift, Low-Power, Dual-Output, VREF and VREF / 2 Voltage Reference, SOT-23-5"
@@ -924,15 +924,15 @@ def REF3012():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -35, 25, "L", 15, 25, "L", -10, -25, "L", -35, 25
             line: -10, -75, -10, 75
             path: "M", 15, -40, "L", 15, -25, "L", -35, -25, "L", -35, -10
-            pin: 1, power, "IN", -100, -300, -100, -200
-            pin: 2, power, "OUT", 300, 0, 200, 0
-            pin: 3, power, "GND", -100, 300, -100, 200
-            label: params.refdes, 0, -250, anchor="center", vanchor="center"
+            pin: 1, "IN", "power_input", -100, -300, -100, -200
+            pin: 2, "OUT", "power_output", 300, 0, 200, 0
+            pin: 3, "GND", "power_reference", -100, 300, -100, 200
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "1.25V 50-ppm/°C Max, 50-μA, CMOS Voltage Reference, SOT-23-3"
@@ -945,15 +945,15 @@ def REF3212AMDBVREP():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "GNDF", 0, 400, 0, 300
-            pin: 2, input, "GNDS", -100, 400, -100, 300
-            pin: 3, input, "ENABLE", -400, 0, -300, 0
-            pin: 4, power, "VIN", 0, -300, 0, -200
-            pin: 5, input, "OUT_S", 400, 100, 300, 100
-            pin: 6, output, "OUT_F", 400, 0, 300, 0
-            label: params.refdes, 50, -350, anchor="center", vanchor="center"
+            pin: 1, "GNDF", "power_reference", 0, 400, 0, 300
+            pin: 2, "GNDS", "input", -100, 400, -100, 300
+            pin: 3, "ENABLE", "input", -400, 0, -300, 0
+            pin: 4, "VIN", "power_input", 0, -300, 0, -200
+            pin: 5, "OUT_S", "input", 400, 100, 300, 100
+            pin: 6, "OUT_F", "output", 400, 0, 300, 0
+            label: params.refdes, 50, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "1.25V 100μA Micropower Precision Voltage Reference, SOT-23-6"
@@ -966,14 +966,14 @@ def REF35102QDBVR():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "EN", -300, 0, -200, 0
-            pin: 4, power, "VIN", 0, -300, 0, -200
-            pin: 5, output, "NR", 300, 100, 200, 100
-            pin: 6, power, "VREF", 300, 0, 200, 0
-            label: params.refdes, 150, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "EN", "input", -300, 0, -200, 0
+            pin: 4, "VIN", "power_input", 0, -300, 0, -200
+            pin: 5, "NR", "output", 300, 100, 200, 100
+            pin: 6, "VREF", "power_output", 300, 0, 200, 0
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "1.024V, Ultra Low-Power, High-Precision Voltage Reference, SOT-23-6"
@@ -986,14 +986,14 @@ def REF5020AD():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, power, "Vin", -100, -300, -100, -200
-            pin: 3, "Temp", -400, 0, -300, 0
-            pin: 4, power, "GND", -100, 300, -100, 200
-            pin: 5, "Trim/NR", 400, 100, 300, 100
-            pin: 6, power, "Vout", 400, -100, 300, -100
-            label: params.refdes, -50, -325, anchor="center", vanchor="center"
+            pin: 2, "Vin", "power_input", -100, -300, -100, -200
+            pin: 3, "Temp", "passive", -400, 0, -300, 0
+            pin: 4, "GND", "power_reference", -100, 300, -100, 200
+            pin: 5, "Trim/NR", "passive", 400, 100, 300, 100
+            pin: 6, "Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -50, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "2.048V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8"
@@ -1006,14 +1006,14 @@ def REF5020ADGK():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, power, "Vin", -100, -300, -100, -200
-            pin: 3, "Temp", -400, 0, -300, 0
-            pin: 4, power, "GND", -100, 300, -100, 200
-            pin: 5, "Trim/NR", 400, 100, 300, 100
-            pin: 6, power, "Vout", 400, -100, 300, -100
-            label: params.refdes, 25, -325, anchor="center", vanchor="center"
+            pin: 2, "Vin", "power_input", -100, -300, -100, -200
+            pin: 3, "Temp", "passive", -400, 0, -300, 0
+            pin: 4, "GND", "power_reference", -100, 300, -100, 200
+            pin: 5, "Trim/NR", "passive", 400, 100, 300, 100
+            pin: 6, "Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, 25, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "2.048V 0.1% 10mA Low Noise Precision Voltage Reference, MSOP-8"
@@ -1026,17 +1026,17 @@ def REF6025xDGK():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, power, "VIN", 0, -400, 0, -300
-            pin: 2, input, "EN", -500, -200, -400, -200
-            pin: 3, "SS", -500, 200, -400, 200
-            pin: 4, "FILT", -500, 0, -400, 0
-            pin: 5, input, "OUT_S", 500, -100, 400, -100
-            pin: 6, output, "OUT_F", 500, 100, 400, 100
-            pin: 7, power, "GND_F", 100, 400, 100, 300
-            pin: 8, power, "GND_S", -100, 400, -100, 300
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "VIN", "power_input", 0, -400, 0, -300
+            pin: 2, "EN", "input", -500, -200, -400, -200
+            pin: 3, "SS", "passive", -500, 200, -400, 200
+            pin: 4, "FILT", "passive", -500, 0, -400, 0
+            pin: 5, "OUT_S", "input", 500, -100, 400, -100
+            pin: 6, "OUT_F", "output", 500, 100, 400, 100
+            pin: 7, "GND_F", "power_reference", 100, 400, 100, 300
+            pin: 8, "GND_S", "power_reference", -100, 400, -100, 300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
             description: "2.5V 0.05% 4mA Extremely Low Noise High Precision Voltage Reference, VSSOP-8"
@@ -1051,13 +1051,13 @@ def TL431D():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
             line: 0, -50, 0, 0
-            pin: 1, "K", 100, 0, 0, 0
-            pin: 2, "A", -100, 0, 0, 0
-            pin: 8, "REF", 0, -100, 0, 0
-            label: params.refdes, 0, 100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+            pin: 8, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 0, 100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Shunt Regulator, SO-8"
@@ -1072,13 +1072,13 @@ def TL431DBV():
         display: create graphic (params):
             path: "M", -100, 0, "L", 0, 0, "L", 100, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
             line: 0, -50, 0, 0
-            pin: 3, "K", 100, 0, 50, 0
-            pin: 4, "REF", 0, -100, 0, 0
-            pin: 5, "A", -100, 0, -50, 0
-            label: params.refdes, 0, 100, anchor="center", vanchor="center"
+            pin: 3, "K", "passive", 100, 0, 50, 0, display_name=false, display_id=false
+            pin: 4, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            pin: 5, "A", "passive", -100, 0, -50, 0, display_name=false, display_id=false
+            label: params.refdes, 0, 100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Shunt Regulator, SOT-23-5"
@@ -1093,12 +1093,12 @@ def TL431DBZ():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 1, "K", 100, 0, 0, 0
-            pin: 2, "REF", 0, -100, 0, 0
-            pin: 3, "A", -100, 0, 0, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            pin: 2, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            pin: 3, "A", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "Shunt Regulator, SOT-23"
@@ -1113,12 +1113,12 @@ def TL431DCK():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 1, "K", 100, 0, 50, 0
-            pin: 3, "REF", 0, -100, 0, 0
-            pin: 6, "A", -100, 0, -50, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", 100, 0, 50, 0, display_name=false, display_id=false
+            pin: 3, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            pin: 6, "A", "passive", -100, 0, -50, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "Shunt Regulator, SC-70"
@@ -1133,12 +1133,12 @@ def TL431KTP():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 1, "REF", 0, -100, 0, 0
-            pin: 2, "A", -100, 0, 0, 0
-            pin: 3, "K", 100, 0, 0, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 1, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+            pin: 3, "K", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:TO-252-2"
             description: "Shunt Regulator, TO-252"
@@ -1153,12 +1153,12 @@ def TL431LP():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 1, "REF", 0, -100, 0, 0
-            pin: 2, "A", -100, 0, 0, 0
-            pin: 3, "K", 100, 0, 0, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 1, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+            pin: 3, "K", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "Shunt Regulator, TO-92"
@@ -1173,12 +1173,12 @@ def TL431P():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 1, "K", 100, 0, 50, 0
-            pin: 6, "A", -100, 0, -50, 0
-            pin: 8, "REF", 0, -100, 0, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", 100, 0, 50, 0, display_name=false, display_id=false
+            pin: 6, "A", "passive", -100, 0, -50, 0, display_name=false, display_id=false
+            pin: 8, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Shunt Regulator, PDIP-8"
@@ -1193,12 +1193,12 @@ def TL431PK():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 1, "REF", 0, -100, 0, 0
-            pin: 2, "A", -100, 0, -50, 0
-            pin: 3, "K", 100, 0, 50, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 1, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", -100, 0, -50, 0, display_name=false, display_id=false
+            pin: 3, "K", "passive", 100, 0, 50, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-89-3"
             description: "Shunt Regulator, SOT-89"
@@ -1213,12 +1213,12 @@ def TL431PS():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 1, "K", 100, 0, 50, 0
-            pin: 6, "A", -100, 0, -50, 0
-            pin: 8, "REF", 0, -100, 0, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", 100, 0, 50, 0, display_name=false, display_id=false
+            pin: 6, "A", "passive", -100, 0, -50, 0, display_name=false, display_id=false
+            pin: 8, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Shunt Regulator, MSOP-8"
@@ -1233,12 +1233,12 @@ def TL431PW():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 1, "K", 100, 0, 0, 0
-            pin: 6, "A", -100, 0, 0, 0
-            pin: 8, "REF", 0, -100, 0, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            pin: 6, "A", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+            pin: 8, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_3x3mm_P0.65mm"
             description: "Shunt Regulator, TSSOP-8"
@@ -1253,12 +1253,12 @@ def TL432DBV():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 2, "A", -100, 0, -50, 0
-            pin: 4, "K", 100, 0, 50, 0
-            pin: 5, "REF", 0, -100, 0, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 2, "A", "passive", -100, 0, -50, 0, display_name=false, display_id=false
+            pin: 4, "K", "passive", 100, 0, 50, 0, display_name=false, display_id=false
+            pin: 5, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Shunt Regulator, SOT-23-5"
@@ -1273,12 +1273,12 @@ def TL432DBZ():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 1, "REF", 0, -100, 0, 0
-            pin: 2, "K", 100, 0, 50, 0
-            pin: 3, "A", -100, 0, -50, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 1, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            pin: 2, "K", "passive", 100, 0, 50, 0, display_name=false, display_id=false
+            pin: 3, "A", "passive", -100, 0, -50, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "Shunt Regulator, SOT-23"
@@ -1293,12 +1293,12 @@ def TL432PK():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 0, "L", 50, 0
             path: "M", -30, 30, "L", -30, -30, "L", 30, 0, "L", -30, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", 10, 30, "L", 30, 30, "L", 30, -30, "L", 30, -30
-            pin: 1, "K", 100, 0, 0, 0
-            pin: 2, "A", -100, 0, 0, 0
-            pin: 3, "REF", 0, -100, 0, 0
-            label: params.refdes, -100, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+            pin: 3, "REF", "passive", 0, -100, 0, 0, display_name=false, display_id=false
+            label: params.refdes, -100, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-89-3"
             description: "Shunt Regulator, SOT-89"
@@ -1311,12 +1311,12 @@ def TLE2425xD():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "OUT", 400, 0, 300, 0
-            pin: 2, power, "COMMON", 0, 300, 0, 200
-            pin: 3, power, "IN", -400, 0, -300, 0
-            label: params.refdes, -350, -250, anchor="center", vanchor="center"
+            pin: 1, "OUT", "power_output", 400, 0, 300, 0
+            pin: 2, "COMMON", "power_input", 0, 300, 0, 200
+            pin: 3, "IN", "power_input", -400, 0, -300, 0
+            label: params.refdes, -350, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Precision virtual ground, 2.5V output, SOIC-8"
@@ -1329,13 +1329,13 @@ def TLE2426xD():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 700
-            pin: 1, power, "OUT", 500, -200, 400, -200
-            pin: 2, power, "COMMON", 0, 500, 0, 400
-            pin: 3, power, "IN", -500, -200, -400, -200
-            pin: 8, "NOISE_REDUCTION", -500, -100, -400, -100
-            label: params.refdes, -410, -350, anchor="center", vanchor="center"
+            pin: 1, "OUT", "power_output", 500, -200, 400, -200
+            pin: 2, "COMMON", "power_input", 0, 500, 0, 400
+            pin: 3, "IN", "power_input", -500, -200, -400, -200
+            pin: 8, "NOISE_REDUCTION", "passive", -500, -100, -400, -100
+            label: params.refdes, -410, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Precision virtual ground, noise reduction pin, 4V to 40V input, SOIC-8"
@@ -1348,12 +1348,12 @@ def TLE2426xLP():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "OUT", 400, 0, 300, 0
-            pin: 2, power, "COMMON", 0, 300, 0, 200
-            pin: 3, power, "IN", -400, 0, -300, 0
-            label: params.refdes, -310, -250, anchor="center", vanchor="center"
+            pin: 1, "OUT", "power_output", 400, 0, 300, 0
+            pin: 2, "COMMON", "power_input", 0, 300, 0, 200
+            pin: 3, "IN", "power_input", -400, 0, -300, 0
+            label: params.refdes, -310, -250, anchor="middle", vanchor="middle"
         params:
             description: "Precision virtual ground, 4V to 40V input, TO-92"
             datasheet: "http://www.ti.com/lit/ds/symlink/tle2426.pdf"

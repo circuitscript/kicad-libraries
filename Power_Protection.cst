@@ -5,7 +5,7 @@ def CDNBS08NegativeSLVU2_8Negative4():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
             line: -200, -300, -135, -300
             line: -200, -100, -135, -100
@@ -51,15 +51,15 @@ def CDNBS08NegativeSLVU2_8Negative4():
             line: 200, -100, 135, -100
             line: 200, 100, 135, 100
             line: 200, 300, 135, 300
-            pin: 1, "TVS1", 300, 300, 200, 300
-            pin: 2, "TVS2", 300, 100, 200, 100
-            pin: 3, "TVS1", 300, -100, 200, -100
-            pin: 4, "TVS2", 300, -300, 200, -300
-            pin: 5, "TVS1", -300, -300, -200, -300
-            pin: 6, "TVS2", -300, -100, -200, -100
-            pin: 7, "TVS1", -300, 100, -200, 100
-            pin: 8, "TVS2", -300, 300, -200, 300
-            label: params.refdes, 50, -450, anchor="center", vanchor="center"
+            pin: 1, "TVS1", "passive", 300, 300, 200, 300, display_name=false
+            pin: 2, "TVS2", "passive", 300, 100, 200, 100, display_name=false
+            pin: 3, "TVS1", "passive", 300, -100, 200, -100, display_name=false
+            pin: 4, "TVS2", "passive", 300, -300, 200, -300, display_name=false
+            pin: 5, "TVS1", "passive", -300, -300, -200, -300, display_name=false
+            pin: 6, "TVS2", "passive", -300, -100, -200, -100, display_name=false
+            pin: 7, "TVS1", "passive", -300, 100, -200, 100, display_name=false
+            pin: 8, "TVS2", "passive", -300, 300, -200, 300, display_name=false
+            label: params.refdes, 50, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Quad bidirectional transil, Suppressor for ESD protection, 5V Standoff, 4 Channels, SOIC-8"
@@ -72,7 +72,7 @@ def CM1213ANegative01SO():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -120, -75, 240, 195
             line: -100, 80, -100, 0
             line: -75, 105, -75, 55
@@ -98,10 +98,10 @@ def CM1213ANegative01SO():
             circle: -100, 0, 8
             circle: 0, 80, 8
             circle: 100, 0, 8
-            pin: 1, "CH1", 0, 200, 0, 100
-            pin: 2, "VP", -200, 0, -100, 0
-            pin: 3, "VN", 200, 0, 100, 0
-            label: params.refdes, 0, -200, anchor="center", vanchor="center"
+            pin: 1, "CH1", "passive", 0, 200, 0, 100, display_name=false
+            pin: 2, "VP", "passive", -200, 0, -100, 0, display_name=false
+            pin: 3, "VN", "passive", 200, 0, 100, 0, display_name=false
+            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "Single Channel ESD Protection Array"
@@ -114,26 +114,26 @@ def CM1624():
     return create component:
         pins: 17
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
-            pin: 1, "SDData1", 500, 200, 400, 200
-            pin: 2, "SDData0", 500, 100, 400, 100
-            pin: 3, "SDCLK", 500, -100, 400, -100
-            pin: 4, "ESD1", 500, 400, 400, 400
-            pin: 5, "ESD3", 500, 500, 400, 500
-            pin: 6, "SDCMD", 500, -300, 400, -300
-            pin: 7, "SDData3", 500, -400, 400, -400
-            pin: 8, "SDData2", 500, -500, 400, -500
-            pin: 9, "Data2", -500, 0, -400, 0
-            pin: 10, "Data3", -500, 100, -400, 100
-            pin: 11, "CMD", -500, -400, -400, -400
-            pin: 12, power, "VCC", 0, -700, 0, -600
-            pin: 13, "ESD1", -500, 400, -400, 400
-            pin: 14, "CLK", -500, -500, -400, -500
-            pin: 15, "Data0", -500, -200, -400, -200
-            pin: 16, "Data1", -500, -100, -400, -100
-            pin: 17, power, "GND", 0, 700, 0, 600
-            label: params.refdes, -200, -700, anchor="center", vanchor="center"
+            pin: 1, "SDData1", "passive", 500, 200, 400, 200
+            pin: 2, "SDData0", "passive", 500, 100, 400, 100
+            pin: 3, "SDCLK", "passive", 500, -100, 400, -100
+            pin: 4, "ESD1", "passive", 500, 400, 400, 400
+            pin: 5, "ESD3", "passive", 500, 500, 400, 500
+            pin: 6, "SDCMD", "passive", 500, -300, 400, -300
+            pin: 7, "SDData3", "passive", 500, -400, 400, -400
+            pin: 8, "SDData2", "passive", 500, -500, 400, -500
+            pin: 9, "Data2", "passive", -500, 0, -400, 0
+            pin: 10, "Data3", "passive", -500, 100, -400, 100
+            pin: 11, "CMD", "passive", -500, -400, -400, -400
+            pin: 12, "VCC", "power_input", 0, -700, 0, -600
+            pin: 13, "ESD1", "passive", -500, 400, -400, 400
+            pin: 14, "CLK", "passive", -500, -500, -400, -500
+            pin: 15, "Data0", "passive", -500, -200, -400, -200
+            pin: 16, "Data1", "passive", -500, -100, -400, -100
+            pin: 17, "GND", "power_reference", 0, 700, 0, 600
+            label: params.refdes, -200, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:OnSemi_UDFN-16-1EP_1.35x3.3mm_P0.4mm_EP0.4x2.8mm"
             description: "MMC interface, EMI filter, TVS, Line termination, UDFN-16"
@@ -146,38 +146,38 @@ def D3V3X8U9LP3810():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -350, -100, 800, 200
-            lineWidth: 6
+            line_width: 6
             path: "M", -325, -35, "L", -325, -25, "L", -275, -25, "L", -275, -15
             path: "M", -325, 25, "L", -275, 25, "L", -300, -25, "L", -325, 25
             path: "M", -300, -100, "L", -300, 70, "L", 400, 70, "L", 400, -100
-            lineWidth: 6
+            line_width: 6
             path: "M", -225, -35, "L", -225, -25, "L", -175, -25, "L", -175, -15
             path: "M", -225, 25, "L", -175, 25, "L", -200, -25, "L", -225, 25
             line: -200, -100, -200, 75
-            lineWidth: 6
+            line_width: 6
             path: "M", -125, -35, "L", -125, -25, "L", -75, -25, "L", -75, -15
             path: "M", -125, 25, "L", -75, 25, "L", -100, -25, "L", -125, 25
             line: -100, -100, -100, 75
-            lineWidth: 6
+            line_width: 6
             path: "M", -25, -35, "L", -25, -25, "L", 25, -25, "L", 25, -15
             path: "M", -25, 25, "L", 25, 25, "L", 0, -25, "L", -25, 25
             line: 0, -100, 0, 75
-            lineWidth: 6
+            line_width: 6
             line: 0, 75, 0, 100
             path: "M", 75, -35, "L", 75, -25, "L", 125, -25, "L", 125, -15
             path: "M", 75, 25, "L", 125, 25, "L", 100, -25, "L", 75, 25
             line: 100, -100, 100, 75
-            lineWidth: 6
+            line_width: 6
             path: "M", 175, -35, "L", 175, -25, "L", 225, -25, "L", 225, -15
             path: "M", 175, 25, "L", 225, 25, "L", 200, -25, "L", 175, 25
             line: 200, -100, 200, 75
-            lineWidth: 6
+            line_width: 6
             path: "M", 275, -35, "L", 275, -25, "L", 325, -25, "L", 325, -15
             path: "M", 275, 25, "L", 325, 25, "L", 300, -25, "L", 275, 25
             line: 300, -100, 300, 75
-            lineWidth: 6
+            line_width: 6
             path: "M", 375, -35, "L", 375, -25, "L", 425, -25, "L", 425, -15
             path: "M", 375, 25, "L", 425, 25, "L", 400, -25, "L", 375, 25
             circle: -200, 70, 5
@@ -187,16 +187,16 @@ def D3V3X8U9LP3810():
             circle: 100, 70, 5
             circle: 200, 70, 5
             circle: 300, 70, 5
-            pin: 1, "Line-1", -300, -200, -300, -100
-            pin: 2, "Line-3", -200, -200, -200, -100
-            pin: 3, "GND", 0, 200, 0, 100
-            pin: 4, "Line-6", -100, -200, -100, -100
-            pin: 5, "Line-8", 0, -200, 0, -100
-            pin: 6, "Line-7", 100, -200, 100, -100
-            pin: 7, "Line-5", 200, -200, 200, -100
-            pin: 8, "Line-4", 300, -200, 300, -100
-            pin: 9, "Line-2", 400, -200, 400, -100
-            label: params.refdes, -100, 150, anchor="center", vanchor="center"
+            pin: 1, "Line-1", "passive", -300, -200, -300, -100, display_name=false
+            pin: 2, "Line-3", "passive", -200, -200, -200, -100, display_name=false
+            pin: 3, "GND", "passive", 0, 200, 0, 100, display_name=false
+            pin: 4, "Line-6", "passive", -100, -200, -100, -100, display_name=false
+            pin: 5, "Line-8", "passive", 0, -200, 0, -100, display_name=false
+            pin: 6, "Line-7", "passive", 100, -200, 100, -100, display_name=false
+            pin: 7, "Line-5", "passive", 200, -200, 200, -100, display_name=false
+            pin: 8, "Line-4", "passive", 300, -200, 300, -100, display_name=false
+            pin: 9, "Line-2", "passive", 400, -200, 400, -100, display_name=false
+            label: params.refdes, -100, 150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Diodes_UDFN3810-9_TYPE_B"
             description: "3V3 Reverse Working, 8 channel low capacitance 0.45pF, TVS diode array, 5.5-7V Breakdown, U-DFN3810-9"
@@ -213,7 +213,7 @@ def D3V3XA4B10LP():
             line: -125, 260, -125, -255
             line: 5, -255, 5, 260
             line: 125, -255, 125, 260
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             line: -305, -100, -125, -100
             line: -300, 100, -225, 100
@@ -252,14 +252,14 @@ def D3V3XA4B10LP():
             circle: 225, -100, 11
             pin: 1, -500, -100, -300, -100
             pin: 2, -500, 100, -300, 100
-            pin: 3, power, "VSS", 0, 500, 0, 300
+            pin: 3, "VSS", "power_reference", 0, 500, 0, 300
             pin: 4, 500, -100, 300, -100
             pin: 5, 500, 100, 300, 100
-            pin: 6, "NC", 500, 300, 300, 300
-            pin: 7, "NC", 500, -300, 300, -300
-            pin: 9, "NC", -500, 300, -300, 300
-            pin: 10, "NC", -500, -300, -300, -300
-            label: params.refdes, -25, -350, anchor="center", vanchor="center"
+            pin: 6, "NC", "any", 500, 300, 300, 300
+            pin: 7, "NC", "any", 500, -300, 300, -300
+            pin: 9, "NC", "any", -500, 300, -300, 300
+            pin: 10, "NC", "any", -500, -300, -300, -300
+            label: params.refdes, -25, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
             description: "4-Channel Low Capacitance TVS Diode Array, DFN-10 / USON-10"
@@ -272,7 +272,7 @@ def ECMF02Negative2AMX6():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: -300, -100, -60, -100
             line: -300, 0, -60, 0
@@ -292,8 +292,8 @@ def ECMF02Negative2AMX6():
             arc: 0, -0, 20.055, 184.244, 355.756
             arc: 40, -100, 20.055, 4.244, 175.756
             arc: 40, -0, 20.055, 184.244, 355.756
-            label: "D+", 0, -140, anchor="center", vanchor="center"
-            label: "D-", 0, 50, anchor="center", vanchor="center"
+            label: "D+", 0, -140, anchor="middle", vanchor="middle"
+            label: "D-", 0, 50, anchor="middle", vanchor="middle"
             path: "M", -205, 100, "L", -155, 100, "L", -180, 50, "L", -205, 100
             path: "M", -155, 65, "L", -155, 50, "L", -205, 50
             path: "M", -135, 100, "L", -85, 100, "L", -110, 50, "L", -135, 100
@@ -311,13 +311,13 @@ def ECMF02Negative2AMX6():
             circle: 110, 0, 10
             circle: 110, 150, 10
             circle: 180, -100, 10
-            pin: 1, "D+_in", -400, -100, -300, -100
-            pin: 2, "D-_in", -400, 0, -300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, "NC", 100, 300, 100, 200
-            pin: 5, "D-_out", 400, 0, 300, 0
-            pin: 6, "D+_out", 400, -100, 300, -100
-            label: params.refdes, 0, -400, anchor="center", vanchor="center"
+            pin: 1, "D+_in", "passive", -400, -100, -300, -100, display_name=false
+            pin: 2, "D-_in", "passive", -400, 0, -300, 0, display_name=false
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200, display_name=false
+            pin: 4, "NC", "any", 100, 300, 100, 200, display_name=false
+            pin: 5, "D-_out", "passive", 400, 0, 300, 0, display_name=false
+            pin: 6, "D+_out", "passive", 400, -100, 300, -100, display_name=false
+            label: params.refdes, 0, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:ST_UQFN-6L_1.5x1.7mm_P0.5mm"
             description: "Single Pair Common Mode Filter with ESD Protection, UQFN-6L"
@@ -330,7 +330,7 @@ def EMI2121MTTAG():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             line: -200, -100, 35, -100
             line: -200, 0, 35, 0
@@ -358,13 +358,13 @@ def EMI2121MTTAG():
             circle: 0, 150, 10
             circle: 170, -80, 10
             circle: 170, -20, 10
-            pin: 1, "In_1+", -300, 0, -200, 0
-            pin: 2, "In_1-", -300, -100, -200, -100
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 6, power, "VDD", 0, -300, 0, -200
-            pin: 7, "Out_1-", 300, -100, 200, -100
-            pin: 8, "Out_1+", 300, 0, 200, 0
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "In_1+", "passive", -300, 0, -200, 0, display_name=false
+            pin: 2, "In_1-", "passive", -300, -100, -200, -100, display_name=false
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200, display_name=false
+            pin: 6, "VDD", "power_input", 0, -300, 0, -200, display_name=false
+            pin: 7, "Out_1-", "passive", 300, -100, 200, -100, display_name=false
+            pin: 8, "Out_1+", "passive", 300, 0, 200, 0, display_name=false
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WDFN-8-1EP_2x2.2mm_P0.5mm_EP0.80x0.54"
             description: "Single Pair Common Mode Filter with ESD Protection, WDFN-8"
@@ -377,7 +377,7 @@ def EMI8132():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
             line: -500, -400, 250, -400
             line: -500, -300, 250, -300
@@ -442,16 +442,16 @@ def EMI8132():
             arc: 375, 0.107, 25, 180.244, 359.756
             arc: 425, -299.893, 25, 180.244, 359.756
             arc: 425, 0.107, 25, 180.244, 359.756
-            pin: 1, "In_1+", -600, -400, -500, -400
-            pin: 2, "In_1-", -600, -300, -500, -300
-            pin: 3, power, "GND", 0, 600, 0, 500
-            pin: 4, "In_1+", -600, -100, -500, -100
-            pin: 5, "In_1-", -600, 0, -500, 0
-            pin: 6, "Out_1+", 600, 0, 500, 0
-            pin: 7, "Out_1+", 600, -100, 500, -100
-            pin: 9, "Out_1+", 600, -300, 500, -300
-            pin: 10, "Out_1+", 600, -400, 500, -400
-            label: params.refdes, -450, -550, anchor="center", vanchor="center"
+            pin: 1, "In_1+", "passive", -600, -400, -500, -400, display_name=false
+            pin: 2, "In_1-", "passive", -600, -300, -500, -300, display_name=false
+            pin: 3, "GND", "power_reference", 0, 600, 0, 500, display_name=false
+            pin: 4, "In_1+", "passive", -600, -100, -500, -100, display_name=false
+            pin: 5, "In_1-", "passive", -600, 0, -500, 0, display_name=false
+            pin: 6, "Out_1+", "passive", 600, 0, 500, 0, display_name=false
+            pin: 7, "Out_1+", "passive", 600, -100, 500, -100, display_name=false
+            pin: 9, "Out_1+", "passive", 600, -300, 500, -300, display_name=false
+            pin: 10, "Out_1+", "passive", 600, -400, 500, -400, display_name=false
+            label: params.refdes, -450, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:OnSemi_XDFN-10_1.35x2.2mm_P0.4mm"
             description: "On Semi, Dual Pair Common Mode Filter with ESD Protection, 3.3V working voltage, XDFN-10"
@@ -466,9 +466,9 @@ def ESD224DQA():
         display: create graphic (params):
             line: -100, 225, -100, -100
             line: 0, 0, 0, 275
-            lineWidth: 10
+            line_width: 10
             rect: -300, -275, 600, 550
-            lineWidth: 6
+            line_width: 6
             rect: 125, -225, 125, 50
             rect: 125, -125, 125, 50
             rect: 125, -25, 125, 50
@@ -477,7 +477,7 @@ def ESD224DQA():
             line: -300, -100, -200, -100
             line: -300, 0, 50, 0
             line: -300, 100, 125, 100
-            lineWidth: 6
+            line_width: 6
             path: "M", -200, -200, "L", -200, 225, "L", 100, 225, "L", 100, 100
             line: -175, 150, -225, 150
             path: "M", -175, 200, "L", -225, 200, "L", -200, 150, "L", -175, 200
@@ -486,13 +486,13 @@ def ESD224DQA():
             line: 0, 275, 0, 300
             line: 25, 150, -25, 150
             path: "M", 25, 200, "L", -25, 200, "L", 0, 150, "L", 25, 200
-            lineWidth: 6
+            line_width: 6
             line: 125, -200, -300, -200
             path: "M", 125, -100, "L", 0, -100, "L", 0, -100, "L", -150, -100, "L", -150, -100, "L", -200, -100
             line: 125, 0, 50, 0
             line: 125, 150, 75, 150
             path: "M", 125, 200, "L", 75, 200, "L", 100, 150, "L", 125, 200
-            lineWidth: 6
+            line_width: 6
             line: 300, -200, 250, -200
             line: 300, -100, 250, -100
             line: 300, 0, 250, 0
@@ -505,14 +505,14 @@ def ESD224DQA():
             circle: 100, 100, 11
             pin: 1, -400, -200, -300, -200
             pin: 2, -400, -100, -300, -100
-            pin: 3, power, "VSS", 0, 400, 0, 300
+            pin: 3, "VSS", "power_reference", 0, 400, 0, 300
             pin: 4, -400, 0, -300, 0
             pin: 5, -400, 100, -300, 100
             pin: 6, 400, 100, 300, 100
             pin: 7, 400, 0, 300, 0
             pin: 9, 400, -100, 300, -100
             pin: 10, 400, -200, 300, -200
-            label: params.refdes, -25, -325, anchor="center", vanchor="center"
+            label: params.refdes, -25, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
             description: "4-Channel Low Capacitance TVS Diode Array, DFN-10 / USON-10"
@@ -525,7 +525,7 @@ def ESDA6V1Negative5SC6():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -100, 600, 200
             path: "M", -225, -25, "L", -175, -25, "L", -175, -15
             path: "M", -225, 25, "L", -175, 25, "L", -200, -25, "L", -225, 25
@@ -544,13 +544,13 @@ def ESDA6V1Negative5SC6():
             circle: -100, 75, 5
             circle: 0, 75, 5
             circle: 100, 75, 5
-            pin: 1, "IO1", -200, -200, -200, -100
-            pin: 2, "GND", 0, 200, 0, 100
-            pin: 3, "IO2", -100, -200, -100, -100
-            pin: 4, "IO3", 0, -200, 0, -100
-            pin: 5, "IO4", 100, -200, 100, -100
-            pin: 6, "IO5", 200, -200, 200, -100
-            label: params.refdes, -200, 150, anchor="center", vanchor="center"
+            pin: 1, "IO1", "passive", -200, -200, -200, -100, display_name=false
+            pin: 2, "GND", "passive", 0, 200, 0, 100, display_name=false
+            pin: 3, "IO2", "passive", -100, -200, -100, -100, display_name=false
+            pin: 4, "IO3", "passive", 0, -200, 0, -100, display_name=false
+            pin: 5, "IO4", "passive", 100, -200, 100, -100, display_name=false
+            pin: 6, "IO5", "passive", 200, -200, 200, -100, display_name=false
+            label: params.refdes, -200, 150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Quintuple bidirectional transil, Suppressor for ESD protection, 6V1 Breakdown, SOT-23-6"
@@ -563,7 +563,7 @@ def ESDA6V1BC6():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -225, -100, "L", -175, -100, "L", -175, -90
             path: "M", -225, 40, "L", -225, 50, "L", -175, 50
@@ -598,12 +598,12 @@ def ESDA6V1BC6():
             circle: -100, 100, 10
             circle: 0, 100, 10
             circle: 100, 100, 10
-            pin: 1, "TVS1", -200, -300, -200, -200
-            pin: 2, "COM", 0, 300, 0, 200
-            pin: 3, "TVS2", -100, -300, -100, -200
-            pin: 4, "TVS3", 100, -300, 100, -200
-            pin: 6, "TVS4", 200, -300, 200, -200
-            label: params.refdes, -100, 250, anchor="center", vanchor="center"
+            pin: 1, "TVS1", "passive", -200, -300, -200, -200, display_name=false
+            pin: 2, "COM", "passive", 0, 300, 0, 200, display_name=false
+            pin: 3, "TVS2", "passive", -100, -300, -100, -200, display_name=false
+            pin: 4, "TVS3", "passive", 100, -300, 100, -200, display_name=false
+            pin: 6, "TVS4", "passive", 200, -300, 200, -200, display_name=false
+            label: params.refdes, -100, 250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Quad bidirectional transil, Suppressor for ESD protection, 5V Standoff, 4 Channels, SOT-23-6"
@@ -616,15 +616,15 @@ def IP3319CX6():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -200, 800, 400
-            pin: 1, "D+_IN", -600, -100, -400, -100
-            pin: 2, "D-_IN", -600, 0, -400, 0
-            pin: 3, "ID", -600, 100, -400, 100
-            pin: 4, power, "GND", 0, 400, 0, 200
-            pin: 5, "D+_OUT", 600, -100, 400, -100
-            pin: 6, "D-_OUT", 600, 0, 400, 0
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "D+_IN", "passive", -600, -100, -400, -100
+            pin: 2, "D-_IN", "passive", -600, 0, -400, 0
+            pin: 3, "ID", "passive", -600, 100, -400, 100
+            pin: 4, "GND", "power_reference", 0, 400, 0, 200
+            pin: 5, "D+_OUT", "passive", 600, -100, 400, -100
+            pin: 6, "D-_OUT", "passive", 600, 0, 400, 0
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-6_1.4x1.0mm_P0.4mm"
             description: "Single channel common mode filter with integrated ESD protection network"
@@ -640,7 +640,7 @@ def IP4234CZ6():
             rect: -230, -250, 460, 500
             line: -70, 250, -70, -250
             line: 70, -250, 70, 250
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             line: -300, -100, 110, -100
             line: -300, 100, -190, 100
@@ -679,12 +679,12 @@ def IP4234CZ6():
             path: "M", 250, -160, "L", 210, -160, "L", 230, -200, "L", 250, -160
             path: "M", 250, 200, "L", 210, 200, "L", 230, 160, "L", 250, 200
             pin: 1, -400, 100, -300, 100
-            pin: 2, "VN", 0, 400, 0, 300
+            pin: 2, "VN", "passive", 0, 400, 0, 300
             pin: 3, 400, 100, 300, 100
             pin: 4, 400, -100, 300, -100
-            pin: 5, "VP", 0, -400, 0, -300
+            pin: 5, "VP", "passive", 0, -400, 0, -300
             pin: 6, -400, -100, -300, -100
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SC-74-6_1.55x2.9mm_P0.95mm"
             description: "ESD Protection, 2 channel, USB 2.0 to IEC 61000-4-2 level 4, 5.5V, SOT457 (SC-74-6)"
@@ -697,7 +697,7 @@ def IP4252CZ12():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -400, 1200, 800
             line: -275, -250, -275, -300
             path: "M", -275, -150, "L", -275, -250, "L", -275, -100
@@ -712,7 +712,7 @@ def IP4252CZ12():
             path: "M", 225, -275, "L", 225, -250, "L", 325, -250, "L", 325, -225
             line: 275, -250, 275, -300
             path: "M", 275, -150, "L", 275, -250, "L", 275, -100
-            lineWidth: 12
+            line_width: 12
             path: "M", -275, -250, "L", -225, -150, "L", -325, -150, "L", -275, -250
             path: "M", -225, -275, "L", -225, -250, "L", -325, -250, "L", -325, -225
             line: -175, -225, -75, -225
@@ -721,20 +721,20 @@ def IP4252CZ12():
             line: 75, -225, 175, -225
             line: 175, -190, 75, -190
             path: "M", 275, -250, "L", 225, -150, "L", 325, -150, "L", 275, -250
-            pin: 1, "CH1", -700, -300, -600, -300
-            pin: 2, "CH2", -700, -200, -600, -200
-            pin: 3, "CH3", -700, -100, -600, -100
-            pin: 4, "CH4", -700, 0, -600, 0
-            pin: 5, "CH5", -700, 100, -600, 100
-            pin: 6, "CH6", -700, 200, -600, 200
-            pin: 7, "CH6", 700, 200, 600, 200
-            pin: 8, "CH5", 700, 100, 600, 100
-            pin: 9, "CH4", 700, 0, 600, 0
-            pin: 10, "CH3", 700, -100, 600, -100
-            pin: 11, "CH2", 700, -200, 600, -200
-            pin: 12, "CH1", 700, -300, 600, -300
-            pin: 13, power, "GND", 0, 500, 0, 400
-            label: params.refdes, -600, -450, anchor="center", vanchor="center"
+            pin: 1, "CH1", "passive", -700, -300, -600, -300
+            pin: 2, "CH2", "passive", -700, -200, -600, -200
+            pin: 3, "CH3", "passive", -700, -100, -600, -100
+            pin: 4, "CH4", "passive", -700, 0, -600, 0
+            pin: 5, "CH5", "passive", -700, 100, -600, 100
+            pin: 6, "CH6", "passive", -700, 200, -600, 200
+            pin: 7, "CH6", "passive", 700, 200, 600, 200
+            pin: 8, "CH5", "passive", 700, 100, 600, 100
+            pin: 9, "CH4", "passive", 700, 0, 600, 0
+            pin: 10, "CH3", "passive", 700, -100, 600, -100
+            pin: 11, "CH2", "passive", 700, -200, 600, -200
+            pin: 12, "CH1", "passive", 700, -300, 600, -300
+            pin: 13, "GND", "power_reference", 0, 500, 0, 400
+            label: params.refdes, -600, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Nexperia_HUSON-12_USON-12-1EP_1.35x2.5mm_P0.4mm_EP0.4x2mm"
             description: "6 channel EMI filters with integrated ESD protection, 12 pF, 40 Ohm"
@@ -747,7 +747,7 @@ def IP4252CZ16():
     return create component:
         pins: 17
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -500, 1200, 900
             line: -275, -350, -275, -400
             path: "M", -275, -250, "L", -275, -350, "L", -275, -200
@@ -761,7 +761,7 @@ def IP4252CZ16():
             line: 125, -290, 125, -200
             line: 275, -350, 275, -400
             path: "M", 275, -250, "L", 275, -350, "L", 275, -200
-            lineWidth: 12
+            line_width: 12
             path: "M", -275, -350, "L", -225, -250, "L", -325, -250, "L", -275, -350
             path: "M", -225, -375, "L", -225, -350, "L", -325, -350, "L", -325, -325
             line: -175, -325, -75, -325
@@ -771,24 +771,24 @@ def IP4252CZ16():
             line: 175, -290, 75, -290
             path: "M", 225, -375, "L", 225, -350, "L", 325, -350, "L", 325, -325
             path: "M", 275, -350, "L", 225, -250, "L", 325, -250, "L", 275, -350
-            pin: 1, "CH1", -700, -400, -600, -400
-            pin: 2, "CH2", -700, -300, -600, -300
-            pin: 3, "CH3", -700, -200, -600, -200
-            pin: 4, "CH4", -700, -100, -600, -100
-            pin: 5, "CH5", -700, 0, -600, 0
-            pin: 6, "CH6", -700, 100, -600, 100
-            pin: 7, "CH7", -700, 200, -600, 200
-            pin: 8, "CH8", -700, 300, -600, 300
-            pin: 9, "CH8", 700, 300, 600, 300
-            pin: 10, "CH7", 700, 200, 600, 200
-            pin: 11, "CH6", 700, 100, 600, 100
-            pin: 12, "CH5", 700, 0, 600, 0
-            pin: 13, "CH4", 700, -100, 600, -100
-            pin: 14, "CH3", 700, -200, 600, -200
-            pin: 15, "CH2", 700, -300, 600, -300
-            pin: 16, "CH1", 700, -400, 600, -400
-            pin: 17, power, "GND", 0, 500, 0, 400
-            label: params.refdes, -600, -550, anchor="center", vanchor="center"
+            pin: 1, "CH1", "passive", -700, -400, -600, -400
+            pin: 2, "CH2", "passive", -700, -300, -600, -300
+            pin: 3, "CH3", "passive", -700, -200, -600, -200
+            pin: 4, "CH4", "passive", -700, -100, -600, -100
+            pin: 5, "CH5", "passive", -700, 0, -600, 0
+            pin: 6, "CH6", "passive", -700, 100, -600, 100
+            pin: 7, "CH7", "passive", -700, 200, -600, 200
+            pin: 8, "CH8", "passive", -700, 300, -600, 300
+            pin: 9, "CH8", "passive", 700, 300, 600, 300
+            pin: 10, "CH7", "passive", 700, 200, 600, 200
+            pin: 11, "CH6", "passive", 700, 100, 600, 100
+            pin: 12, "CH5", "passive", 700, 0, 600, 0
+            pin: 13, "CH4", "passive", 700, -100, 600, -100
+            pin: 14, "CH3", "passive", 700, -200, 600, -200
+            pin: 15, "CH2", "passive", 700, -300, 600, -300
+            pin: 16, "CH1", "passive", 700, -400, 600, -400
+            pin: 17, "GND", "power_reference", 0, 500, 0, 400
+            label: params.refdes, -600, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Nexperia_HUSON-16_USON-16-1EP_1.35x3.3mm_P0.4mm_EP0.4x2.8mm"
             description: "8 channel EMI filters with integrated ESD protection,  12 pF, 40 Ohm"
@@ -801,7 +801,7 @@ def IP4252CZ8():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -200, 1200, 500
             line: -275, -50, -275, -100
             path: "M", -275, 50, "L", -275, -50, "L", -275, 100
@@ -815,7 +815,7 @@ def IP4252CZ8():
             line: 125, 10, 125, 100
             line: 275, -50, 275, -100
             path: "M", 275, 50, "L", 275, -50, "L", 275, 100
-            lineWidth: 12
+            line_width: 12
             path: "M", -275, -50, "L", -225, 50, "L", -325, 50, "L", -275, -50
             path: "M", -225, -75, "L", -225, -50, "L", -325, -50, "L", -325, -25
             line: -175, -25, -75, -25
@@ -825,16 +825,16 @@ def IP4252CZ8():
             line: 175, 10, 75, 10
             path: "M", 225, -75, "L", 225, -50, "L", 325, -50, "L", 325, -25
             path: "M", 275, -50, "L", 225, 50, "L", 325, 50, "L", 275, -50
-            pin: 1, "CH1", -700, -100, -600, -100
-            pin: 2, "CH2", -700, 0, -600, 0
-            pin: 3, "CH3", -700, 100, -600, 100
-            pin: 4, "CH4", -700, 200, -600, 200
-            pin: 5, "CH4", 700, 200, 600, 200
-            pin: 6, "CH3", 700, 100, 600, 100
-            pin: 7, "CH2", 700, 0, 600, 0
-            pin: 8, "CH1", 700, -100, 600, -100
-            pin: 9, power, "GND", 0, 400, 0, 300
-            label: params.refdes, -600, -250, anchor="center", vanchor="center"
+            pin: 1, "CH1", "passive", -700, -100, -600, -100
+            pin: 2, "CH2", "passive", -700, 0, -600, 0
+            pin: 3, "CH3", "passive", -700, 100, -600, 100
+            pin: 4, "CH4", "passive", -700, 200, -600, 200
+            pin: 5, "CH4", "passive", 700, 200, 600, 200
+            pin: 6, "CH3", "passive", 700, 100, 600, 100
+            pin: 7, "CH2", "passive", 700, 0, 600, 0
+            pin: 8, "CH1", "passive", 700, -100, 600, -100
+            pin: 9, "GND", "power_reference", 0, 400, 0, 300
+            label: params.refdes, -600, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Nexperia_HUSON-8_USON-8-1EP_1.35x1.7mm_P0.4mm_EP0.4x1.2mm"
             description: "4 channel EMI filters with integrated ESD protection, 12 pF, 40 Ohm"
@@ -847,14 +847,14 @@ def NCP349MN():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "IN", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "~{FLAG}", 400, 100, 300, 100
-            pin: 4, power, "OUT", 400, -100, 300, -100
-            pin: 6, input, "~{EN}", -400, 100, -300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "IN", "power_input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "~{FLAG}", "open_collector", 400, 100, 300, 100
+            pin: 4, "OUT", "power_output", 400, -100, 300, -100
+            pin: 6, "~{EN}", "input", -400, 100, -300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-6-1EP_2x1.6mm_P0.5mm_EP1.15x1.3mm"
             description: "28V Positive Overvoltage Protection Controller, DFN-6"
@@ -867,14 +867,14 @@ def NCP361MU():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "~{EN}", -400, 100, -300, 100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, power, "IN", -400, -100, -300, -100
-            pin: 4, power, "OUT", 400, -100, 300, -100
-            pin: 6, output, "~{FLAG}", 400, 100, 300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "~{EN}", "input", -400, 100, -300, 100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "IN", "power_input", -400, -100, -300, -100
+            pin: 4, "OUT", "power_output", 400, -100, 300, -100
+            pin: 6, "~{FLAG}", "open_collector", 400, 100, 300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
             description: "USB Positive Overvoltage Protection Controller with Internal PMOS FET and Overcurrent Protection, DFN-6"
@@ -887,14 +887,14 @@ def NCP361SN():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "IN", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "~{EN}", -400, 100, -300, 100
-            pin: 4, output, "~{FLAG}", 400, 100, 300, 100
-            pin: 5, power, "OUT", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "IN", "power_input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "~{EN}", "input", -400, 100, -300, 100
+            pin: 4, "~{FLAG}", "open_collector", 400, 100, 300, 100
+            pin: 5, "OUT", "power_output", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSOP-5_1.65x3.05mm_P0.95mm"
             description: "USB Positive Overvoltage Protection Controller with Internal PMOS FET and Overcurrent Protection, TSOP-5"
@@ -907,7 +907,7 @@ def NUF4401MN():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -300, 1400, 500
             line: -275, -150, -275, -200
             path: "M", -275, -150, "L", -225, -50, "L", -325, -50, "L", -275, -150
@@ -930,16 +930,16 @@ def NUF4401MN():
             line: 275, -150, 275, -200
             path: "M", 275, -150, "L", 225, -50, "L", 325, -50, "L", 275, -150
             path: "M", 275, -50, "L", 275, -150, "L", 275, 0
-            pin: 1, "IN1", -800, -200, -700, -200
-            pin: 2, "IN2", -800, -100, -700, -100
-            pin: 3, "IN3", -800, 0, -700, 0
-            pin: 4, "IN4", -800, 100, -700, 100
-            pin: 5, "OUT4", 800, 100, 700, 100
-            pin: 6, "OUT3", 800, 0, 700, 0
-            pin: 7, "OUT2", 800, -100, 700, -100
-            pin: 8, "OUT1", 800, -200, 700, -200
-            pin: 9, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -675, -350, anchor="center", vanchor="center"
+            pin: 1, "IN1", "passive", -800, -200, -700, -200
+            pin: 2, "IN2", "passive", -800, -100, -700, -100
+            pin: 3, "IN3", "passive", -800, 0, -700, 0
+            pin: 4, "IN4", "passive", -800, 100, -700, 100
+            pin: 5, "OUT4", "passive", 800, 100, 700, 100
+            pin: 6, "OUT3", "passive", 800, 0, 700, 0
+            pin: 7, "OUT2", "passive", 800, -100, 700, -100
+            pin: 8, "OUT1", "passive", 800, -200, 700, -200
+            pin: 9, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -675, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.6x1.2mm"
             description: "4 channel EMI filters with integrated ESD protection, DFN-8"
@@ -952,7 +952,7 @@ def NUP2105L():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -175, -100, 350, 200
             path: "M", -150, -50, "L", -125, -25, "L", -75, -25, "L", -50, 0
             line: -100, -100, -100, -25
@@ -964,10 +964,10 @@ def NUP2105L():
             line: 100, -100, 100, -25
             path: "M", 100, -25, "L", 75, 25, "L", 125, 25, "L", 100, -25
             path: "M", 100, -25, "L", 125, -75, "L", 75, -75, "L", 100, -25
-            pin: 1, "K", -100, -200, -100, -100
-            pin: 2, "K", 100, -200, 100, -100
-            pin: 3, "A", 0, 200, 0, 100
-            label: params.refdes, 225, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -100, -200, -100, -100, display_name=false
+            pin: 2, "K", "passive", 100, -200, 100, -100, display_name=false
+            pin: 3, "A", "passive", 0, 200, 0, 100, display_name=false
+            label: params.refdes, 225, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "Dual Line CAN Bus Protector, 24Vrwm"
@@ -980,7 +980,7 @@ def NUP2202():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -120, -120, 240, 240
             line: -105, -75, -55, -75
             path: "M", -105, -50, "L", -55, -50, "L", -80, -75, "L", -105, -50
@@ -1022,7 +1022,7 @@ def NUP2202():
             pin: 2, 0, 200, 0, 100
             pin: 5, 0, -200, 0, -100
             pin: 6, 200, 0, 100, 0
-            label: params.refdes, -210, 100, anchor="center", vanchor="center"
+            label: params.refdes, -210, 100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "Transient voltage suppressor designed to protect high speed data lines from ESD, EFT, and lightning"
@@ -1035,7 +1035,7 @@ def NUP4202():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -210, -120, 410, 240
             line: -175, -75, -125, -75
             path: "M", -175, -50, "L", -125, -50, "L", -150, -75, "L", -175, -50
@@ -1111,7 +1111,7 @@ def NUP4202():
             pin: 4, 100, -200, 100, -100
             pin: 5, 0, -200, 0, -100
             pin: 6, -100, -200, -100, -100
-            label: params.refdes, -275, 100, anchor="center", vanchor="center"
+            label: params.refdes, -275, 100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "Transient voltage suppressor designed to protect high speed data lines from ESD, EFT, and lightning"
@@ -1135,12 +1135,12 @@ def PCMF3USB3S():
                 circle: 0, 150, 10
                 circle: 170, -80, 10
                 circle: 170, -20, 10
-                pin: 1, "CH1_IN+", -300, -100, -200, -100
-                pin: 2, "CH1_IN-", -300, 0, -200, 0
-                pin: 3, power, "GND_CH1", 0, 300, 0, 200
-                pin: 4, "CH1_OUT+", 300, -100, 200, -100
-                pin: 5, "CH1_OUT-", 300, 0, 200, 0
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "CH1_IN+", "passive", -300, -100, -200, -100, display_name=false
+                pin: 2, "CH1_IN-", "passive", -300, 0, -200, 0, display_name=false
+                pin: 3, "GND_CH1", "power_reference", 0, 300, 0, 200, display_name=false
+                pin: 4, "CH1_OUT+", "passive", 300, -100, 200, -100, display_name=false
+                pin: 5, "CH1_OUT-", "passive", 300, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 5
             display: create graphic (params):
@@ -1154,12 +1154,12 @@ def PCMF3USB3S():
                 circle: 0, 150, 10
                 circle: 170, -80, 10
                 circle: 170, -20, 10
-                pin: 1, "CH2_IN+", -300, -100, -200, -100
-                pin: 2, "CH2_IN-", -300, 0, -200, 0
-                pin: 3, power, "GND_CH2", 0, 300, 0, 200
-                pin: 4, "CH2_OUT+", 300, -100, 200, -100
-                pin: 5, "CH2_OUT-", 300, 0, 200, 0
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "CH2_IN+", "passive", -300, -100, -200, -100, display_name=false
+                pin: 2, "CH2_IN-", "passive", -300, 0, -200, 0, display_name=false
+                pin: 3, "GND_CH2", "power_reference", 0, 300, 0, 200, display_name=false
+                pin: 4, "CH2_OUT+", "passive", 300, -100, 200, -100, display_name=false
+                pin: 5, "CH2_OUT-", "passive", 300, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 5
             display: create graphic (params):
@@ -1173,12 +1173,12 @@ def PCMF3USB3S():
                 circle: 0, 150, 10
                 circle: 170, -80, 10
                 circle: 170, -20, 10
-                pin: 1, "CH3_IN+", -300, -100, -200, -100
-                pin: 2, "CH3_IN-", -300, 0, -200, 0
-                pin: 3, power, "GND_CH3", 0, 300, 0, 200
-                pin: 4, "CH3_OUT+", 300, -100, 200, -100
-                pin: 5, "CH3_OUT-", 300, 0, 200, 0
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "CH3_IN+", "passive", -300, -100, -200, -100, display_name=false
+                pin: 2, "CH3_IN-", "passive", -300, 0, -200, 0, display_name=false
+                pin: 3, "GND_CH3", "power_reference", 0, 300, 0, 200, display_name=false
+                pin: 4, "CH3_OUT+", "passive", 300, -100, 200, -100, display_name=false
+                pin: 5, "CH3_OUT-", "passive", 300, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:Nexperia_WLCSP-15_2.37x1.17mm_Layout6x3_P0.4mmP0.8mm"
             description: "Common-mode EMI filter for differential channels with integrated ESD protection"
@@ -1192,24 +1192,24 @@ def PESD3V3L4UF():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "K1", -100, 0, 0, 0
-                pin: 2, "A", 100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "K1", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 3, "K2", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "K2", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 4, "K3", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "K3", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 6, "K4", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 6, "K4", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-886"
             description: "Low capacitance unidirectional quadruple ESD protection diode array, 3.3V, Common Anode, SOT-886"
@@ -1223,24 +1223,24 @@ def PESD3V3L4UG():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "K1", -100, 0, 0, 0
-                pin: 2, "A", 100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "K1", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 3, "K2", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "K2", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 4, "K3", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "K3", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 5, "K4", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "K4", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Low capacitance unidirectional quadruple ESD protection diode array, 3.3V, Common Anode, SOT-353"
@@ -1254,24 +1254,24 @@ def PESD3V3L4UW():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "K1", -100, 0, 0, 0
-                pin: 2, "A", 100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "K1", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 3, "K2", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "K2", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 4, "K3", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "K3", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 5, "K4", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "K4", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-665"
             description: "Low capacitance unidirectional quadruple ESD protection diode array, 3.3V, Common Anode, SOT-665"
@@ -1285,29 +1285,29 @@ def PESD3V3L5UF():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "K1", -100, 0, 0, 0
-                pin: 2, "A", 100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "K1", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 3, "K2", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "K2", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 4, "K3", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "K3", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 5, "K4", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "K4", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 6, "K5", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 6, "K5", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-886"
             description: "Low capacitance unidirectional fivefold ESD protection diode array, 3.3V, Common Anode, SOT-886"
@@ -1321,29 +1321,29 @@ def PESD3V3L5UV():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "K1", -100, 0, 0, 0
-                pin: 2, "A", 100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "K1", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 3, "K2", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "K2", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 4, "K3", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "K3", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 5, "K4", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "K4", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 6, "K5", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 6, "K5", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-666"
             description: "Low capacitance unidirectional fivefold ESD protection diode array, 3.3V, Common Anode, SOT-666"
@@ -1357,29 +1357,29 @@ def PESD3V3L5UY():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "K1", -100, 0, 0, 0
-                pin: 2, "A", 100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "K1", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 3, "K2", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "K2", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 4, "K3", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "K3", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 5, "K4", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "K4", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 1
             display: create graphic (params):
-                pin: 6, "K5", -100, 0, 0, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 6, "K5", "passive", -100, 0, 0, 0, display_name=false, display_id=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "Low capacitance unidirectional fivefold ESD protection diode array, 3.3V, Common Anode, SOT-363"
@@ -1392,7 +1392,7 @@ def PRTR5V0U2X():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             rect: -100, -250, 200, 500
             path: "M", -140, -110, "L", -60, -110, "L", -100, -190, "L", -140, -110
@@ -1412,11 +1412,11 @@ def PRTR5V0U2X():
             circle: 0, -250, 10
             circle: 0, 250, 10
             circle: 100, 0, 10
-            pin: 1, "GND", 0, 500, 0, 300
-            pin: 2, "I/O1", -500, 0, -300, 0
-            pin: 3, "I/O2", 500, 0, 300, 0
-            pin: 4, "VCC", 0, -500, 0, -300
-            label: params.refdes, 110, -340, anchor="center", vanchor="center"
+            pin: 1, "GND", "passive", 0, 500, 0, 300
+            pin: 2, "I/O1", "passive", -500, 0, -300, 0
+            pin: 3, "I/O2", "passive", 500, 0, 300, 0
+            pin: 4, "VCC", "passive", 0, -500, 0, -300
+            label: params.refdes, 110, -340, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-143"
             description: "Ultra low capacitance double rail-to-rail ESD protection diode, SOT-143"
@@ -1431,21 +1431,21 @@ def RCLAMP0502B():
         display: create graphic (params):
             line: -100, 0, -50, 0
             line: -50, -100, -50, 100
-            lineWidth: 6
+            line_width: 6
             line: 0, -100, -50, -100
-            lineWidth: 10
+            line_width: 10
             path: "M", 0, -50, "L", 0, -150, "L", 100, -100, "L", 0, -50
             path: "M", 100, -150, "L", 100, -50, "L", 80, -50
-            lineWidth: 6
+            line_width: 6
             line: 0, 100, -50, 100
-            lineWidth: 10
+            line_width: 10
             path: "M", 0, 150, "L", 0, 50, "L", 100, 100, "L", 0, 150
             path: "M", 100, 50, "L", 100, 150, "L", 80, 150
             circle: -50, 0, 10
-            pin: 1, "K1", 200, -100, 100, -100
-            pin: 2, "K2", 200, 100, 100, 100
-            pin: 3, "A", -200, 0, -100, 0
-            label: params.refdes, 0, -200, anchor="center", vanchor="center"
+            pin: 1, "K1", "passive", 200, -100, 100, -100, display_name=false
+            pin: 2, "K2", "passive", 200, 100, 100, 100, display_name=false
+            pin: 3, "A", "passive", -200, 0, -100, 0, display_name=false
+            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-416"
             description: "Low capacitance unidirectional dual ESD protection diode, SC-75"
@@ -1458,7 +1458,7 @@ def RCLAMP3328P():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -425, -200, 950, 400
             path: "M", -380, -15, "L", -380, -25, "L", -325, -25, "L", -320, -25
             path: "M", -380, -15, "L", -380, -25, "L", -325, -25, "L", -320, -25
@@ -1598,16 +1598,16 @@ def RCLAMP3328P():
             circle: 350, 0, 10
             circle: 350, 150, 10
             circle: 450, 0, 10
-            pin: 1, "K1", -300, -300, -300, -200
-            pin: 2, "K2", -200, -300, -200, -200
-            pin: 3, "A", 0, 300, 0, 200
-            pin: 4, "K3", -100, -300, -100, -200
-            pin: 5, "K4", 0, -300, 0, -200
-            pin: 6, "K5", 100, -300, 100, -200
-            pin: 7, "K6", 200, -300, 200, -200
-            pin: 8, "K7", 300, -300, 300, -200
-            pin: 9, "K8", 400, -300, 400, -200
-            label: params.refdes, 550, -100, anchor="center", vanchor="center"
+            pin: 1, "K1", "passive", -300, -300, -300, -200, display_name=false
+            pin: 2, "K2", "passive", -200, -300, -200, -200, display_name=false
+            pin: 3, "A", "passive", 0, 300, 0, 200, display_name=false
+            pin: 4, "K3", "passive", -100, -300, -100, -200, display_name=false
+            pin: 5, "K4", "passive", 0, -300, 0, -200, display_name=false
+            pin: 6, "K5", "passive", 100, -300, 100, -200, display_name=false
+            pin: 7, "K6", "passive", 200, -300, 200, -200, display_name=false
+            pin: 8, "K7", "passive", 300, -300, 300, -200, display_name=false
+            pin: 9, "K8", "passive", 400, -300, 400, -200, display_name=false
+            label: params.refdes, 550, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:UDFN-9_1.0x3.8mm_P0.5mm"
             description: "Low Capacitance TVS Diode Array, 3.3V Standoff, 8 Channels, UDFN-9"
@@ -1629,11 +1629,11 @@ def SN65220():
             line: 400, 0, -400, 0
             circle: -100, 0, 10
             circle: 100, 0, 10
-            pin: 2, "GND", 100, 300, 100, 100
-            pin: 4, "B", 600, 0, 400, 0
-            pin: 5, "GND", -100, 300, -100, 100
-            pin: 6, "A", -600, 0, -400, 0
-            label: params.refdes, 0, -225, anchor="center", vanchor="center"
+            pin: 2, "GND", "passive", 100, 300, 100, 100
+            pin: 4, "B", "passive", 600, 0, 400, 0
+            pin: 5, "GND", "passive", -100, 300, -100, 100
+            pin: 6, "A", "passive", -600, 0, -400, 0
+            label: params.refdes, 0, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "USB port transient suppressors"
@@ -1647,19 +1647,19 @@ def SN75240():
         unit:
             pins: 4
             display: create graphic (params):
-                pin: 5, "GND", -100, 300, -100, 100
-                pin: 6, "B", 500, 0, 300, 0
-                pin: 7, "GND", 100, 300, 100, 100
-                pin: 8, "A", -500, 0, -300, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "GND", "passive", -100, 300, -100, 100
+                pin: 6, "B", "passive", 500, 0, 300, 0
+                pin: 7, "GND", "passive", 100, 300, 100, 100
+                pin: 8, "A", "passive", -500, 0, -300, 0
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 4
             display: create graphic (params):
-                pin: 1, power, "GND", -100, 300, -100, 100
-                pin: 2, input, "C", -500, 0, -300, 0
-                pin: 3, power, "GND", 100, 300, 100, 100
-                pin: 4, input, "D", 500, 0, 300, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "GND", "power_reference", -100, 300, -100, 100
+                pin: 2, "C", "input", -500, 0, -300, 0
+                pin: 3, "GND", "power_reference", 100, 300, 100, 100
+                pin: 4, "D", "input", 500, 0, 300, 0
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             description: "USB port transient suppressors"
             datasheet: "http://www.ti.com/lit/ds/symlink/sn65220.pdf"
@@ -1671,7 +1671,7 @@ def SP0502BAHT():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -175, -100, 350, 200
             path: "M", -130, -40, "L", -130, -50, "L", -75, -50, "L", -70, -50
             line: -100, -100, -100, -50
@@ -1682,10 +1682,10 @@ def SP0502BAHT():
             line: 100, -100, 100, -50
             path: "M", 100, -50, "L", 75, 0, "L", 125, 0, "L", 100, -50
             circle: 0, 50, 10
-            pin: 1, "K", -100, -200, -100, -100
-            pin: 2, "K", 100, -200, 100, -100
-            pin: 3, "A", 0, 200, 0, 100
-            label: params.refdes, 225, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -100, -200, -100, -100, display_name=false
+            pin: 2, "K", "passive", 100, -200, 100, -100, display_name=false
+            pin: 3, "A", "passive", 0, 200, 0, 100, display_name=false
+            label: params.refdes, 225, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package"
@@ -1698,7 +1698,7 @@ def SP0502BAJT():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -175, -100, 350, 200
             path: "M", -130, -40, "L", -130, -50, "L", -75, -50, "L", -70, -50
             line: -100, -100, -100, -50
@@ -1709,10 +1709,10 @@ def SP0502BAJT():
             line: 100, -100, 100, -50
             path: "M", 100, -50, "L", 75, 0, "L", 125, 0, "L", 100, -50
             circle: 0, 50, 10
-            pin: 1, "K", -100, -200, -100, -100
-            pin: 2, "K", 100, -200, 100, -100
-            pin: 3, "A", 0, 200, 0, 100
-            label: params.refdes, 225, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -100, -200, -100, -100, display_name=false
+            pin: 2, "K", "passive", 100, -200, 100, -100, display_name=false
+            pin: 3, "A", "passive", 0, 200, 0, 100, display_name=false
+            label: params.refdes, 225, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-323_SC-70"
             description: "TVS Diode Array, 5.5V Standoff, 2 Channels, SC-70 package"
@@ -1725,7 +1725,7 @@ def SP0503BAHT():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -175, -100, 350, 200
             path: "M", -130, -40, "L", -130, -50, "L", -75, -50, "L", -70, -50
             line: -100, -100, -100, -50
@@ -1741,11 +1741,11 @@ def SP0503BAHT():
             line: 100, -100, 100, -50
             path: "M", 100, -50, "L", 75, 0, "L", 125, 0, "L", 100, -50
             circle: 0, 50, 10
-            pin: 1, "A", 0, 200, 0, 100
-            pin: 2, "K", -100, -200, -100, -100
-            pin: 3, "K", 0, -200, 0, -100
-            pin: 4, "K", 100, -200, 100, -100
-            label: params.refdes, 225, -100, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", 0, 200, 0, 100, display_name=false
+            pin: 2, "K", "passive", -100, -200, -100, -100, display_name=false
+            pin: 3, "K", "passive", 0, -200, 0, -100, display_name=false
+            pin: 4, "K", "passive", 100, -200, 100, -100, display_name=false
+            label: params.refdes, 225, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-143"
             description: "TVS Diode Array, 5.5V Standoff, 3 Channels, SOT-143 package"
@@ -1758,7 +1758,7 @@ def SP0504BAHT():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -175, -100, 450, 200
             path: "M", -130, -40, "L", -130, -50, "L", -70, -50
             line: -100, -100, -100, -50
@@ -1778,12 +1778,12 @@ def SP0504BAHT():
             path: "M", 200, -50, "L", 175, 0, "L", 225, 0, "L", 200, -50
             circle: 0, 50, 10
             circle: 100, 50, 10
-            pin: 1, "K", -100, -200, -100, -100
-            pin: 2, "A", 0, 200, 0, 100
-            pin: 3, "K", 0, -200, 0, -100
-            pin: 4, "K", 100, -200, 100, -100
-            pin: 5, "K", 200, -200, 200, -100
-            label: params.refdes, 300, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -100, -200, -100, -100, display_name=false
+            pin: 2, "A", "passive", 0, 200, 0, 100, display_name=false
+            pin: 3, "K", "passive", 0, -200, 0, -100, display_name=false
+            pin: 4, "K", "passive", 100, -200, 100, -100, display_name=false
+            pin: 5, "K", "passive", 200, -200, 200, -100, display_name=false
+            label: params.refdes, 300, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "TVS Diode Array, 5.5V Standoff, 4 Channels, SOT-23-5 package"
@@ -1796,7 +1796,7 @@ def SP0504BAJT():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -175, -100, 450, 200
             path: "M", -130, -40, "L", -130, -50, "L", -75, -50, "L", -70, -50
             line: -100, -100, -100, -50
@@ -1817,12 +1817,12 @@ def SP0504BAJT():
             path: "M", 200, -50, "L", 175, 0, "L", 225, 0, "L", 200, -50
             circle: 0, 50, 10
             circle: 100, 50, 10
-            pin: 1, "K", -100, -200, -100, -100
-            pin: 2, "A", 0, 200, 0, 100
-            pin: 3, "K", 0, -200, 0, -100
-            pin: 4, "K", 100, -200, 100, -100
-            pin: 5, "K", 200, -200, 200, -100
-            label: params.refdes, 300, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -100, -200, -100, -100, display_name=false
+            pin: 2, "A", "passive", 0, 200, 0, 100, display_name=false
+            pin: 3, "K", "passive", 0, -200, 0, -100, display_name=false
+            pin: 4, "K", "passive", 100, -200, 100, -100, display_name=false
+            pin: 5, "K", "passive", 200, -200, 200, -100, display_name=false
+            label: params.refdes, 300, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "TVS Diode Array, 5.5V Standoff, 4 Channels, SC-70-5 package"
@@ -1835,7 +1835,7 @@ def SP0505BAHT():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -275, -100, 550, 200
             path: "M", -230, -40, "L", -230, -50, "L", -175, -50, "L", -170, -50
             line: -200, -100, -200, -50
@@ -1861,13 +1861,13 @@ def SP0505BAHT():
             circle: -100, 50, 10
             circle: 0, 50, 10
             circle: 100, 50, 10
-            pin: 1, "K", -200, -200, -200, -100
-            pin: 2, "A", 0, 200, 0, 100
-            pin: 3, "K", -100, -200, -100, -100
-            pin: 4, "K", 0, -200, 0, -100
-            pin: 5, "K", 100, -200, 100, -100
-            pin: 6, "K", 200, -200, 200, -100
-            label: params.refdes, 300, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, -200, -200, -100, display_name=false
+            pin: 2, "A", "passive", 0, 200, 0, 100, display_name=false
+            pin: 3, "K", "passive", -100, -200, -100, -100, display_name=false
+            pin: 4, "K", "passive", 0, -200, 0, -100, display_name=false
+            pin: 5, "K", "passive", 100, -200, 100, -100, display_name=false
+            pin: 6, "K", "passive", 200, -200, 200, -100, display_name=false
+            label: params.refdes, 300, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "TVS Diode Array, 5.5V Standoff, 5 Channels, SOT-23-6 package"
@@ -1880,7 +1880,7 @@ def SP0505BAJT():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -275, -100, 550, 200
             path: "M", -230, -40, "L", -230, -50, "L", -175, -50, "L", -170, -50
             line: -200, -100, -200, -50
@@ -1906,13 +1906,13 @@ def SP0505BAJT():
             circle: -100, 50, 10
             circle: 0, 50, 10
             circle: 100, 50, 10
-            pin: 1, "K", -200, -200, -200, -100
-            pin: 2, "A", 0, 200, 0, 100
-            pin: 3, "K", -100, -200, -100, -100
-            pin: 4, "K", 0, -200, 0, -100
-            pin: 5, "K", 100, -200, 100, -100
-            pin: 6, "K", 200, -200, 200, -100
-            label: params.refdes, 300, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, -200, -200, -100, display_name=false
+            pin: 2, "A", "passive", 0, 200, 0, 100, display_name=false
+            pin: 3, "K", "passive", -100, -200, -100, -100, display_name=false
+            pin: 4, "K", "passive", 0, -200, 0, -100, display_name=false
+            pin: 5, "K", "passive", 100, -200, 100, -100, display_name=false
+            pin: 6, "K", "passive", 200, -200, 200, -100, display_name=false
+            label: params.refdes, 300, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "TVS Diode Array, 5.5V Standoff, 5 Channels, SC-70-6 package"
@@ -1928,7 +1928,7 @@ def SRV05Negative4():
             rect: -225, -255, 450, 515
             line: -125, 260, -125, -255
             line: 125, -255, 125, 260
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             line: -305, -100, -125, -100
             line: -300, 100, -225, 100
@@ -1963,13 +1963,13 @@ def SRV05Negative4():
             circle: 125, 100, 11
             circle: 125, 260, 11
             circle: 225, -100, 11
-            pin: 1, "IO1", -500, -100, -300, -100
-            pin: 2, "VN", 0, 500, 0, 400
-            pin: 3, "IO2", -500, 100, -300, 100
-            pin: 4, "IO3", 500, -100, 300, -100
-            pin: 5, "VP", 0, -500, 0, -400
-            pin: 6, "IO4", 500, 100, 300, 100
-            label: params.refdes, -200, -450, anchor="center", vanchor="center"
+            pin: 1, "IO1", "passive", -500, -100, -300, -100
+            pin: 2, "VN", "passive", 0, 500, 0, 400
+            pin: 3, "IO2", "passive", -500, 100, -300, 100
+            pin: 4, "IO3", "passive", 500, -100, 300, -100
+            pin: 5, "VP", "passive", 0, -500, 0, -400
+            pin: 6, "IO4", "passive", 500, 100, 300, 100
+            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "ESD Protection Diodes with Low Clamping Voltage, SOT-23-6"
@@ -1982,13 +1982,13 @@ def TBUNegativeCA025Negative050NegativeWH():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -30, -100, 60, 200
             path: "M", -60, -100, "L", -60, -60, "L", 60, 60, "L", 60, 100
             line: 0, -100, 0, 100
-            pin: 1, 0, -150, 0, -100
-            pin: 3, 0, 150, 0, 100
-            label: params.refdes, -100, 0, anchor="center", vanchor="center"
+            pin: 1, 0, -150, 0, -100, display_id=false
+            pin: 3, 0, 150, 0, 100, display_id=false
+            label: params.refdes, -100, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "Fuse:Fuse_Bourns_TBU-CA"
             description: "low capacitance single bidirectional high-speed protection, 250V 50mA 13.3ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
@@ -2001,7 +2001,7 @@ def TPD1E05U06DPY():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -120, -75, 240, 195
             line: -100, 80, -100, 0
             path: "M", -75, 80, "L", -25, 55, "L", -25, 105, "L", -75, 80
@@ -2024,9 +2024,9 @@ def TPD1E05U06DPY():
             line: 100, 80, 100, 0
             circle: 0, 80, 8
             circle: 100, 0, 8
-            pin: 1, "I/O", 0, 200, 0, 100
-            pin: 2, power, "GND", 200, 0, 100, 0
-            label: params.refdes, -100, -125, anchor="center", vanchor="center"
+            pin: 1, "I/O", "passive", 0, 200, 0, 100, display_name=false
+            pin: 2, "GND", "power_reference", 200, 0, 100, 0, display_name=false
+            label: params.refdes, -100, -125, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm"
             description: "1-Channel ESD Protection for Super-Speed USB 3.0 Interface, X1SON-2"
@@ -2039,7 +2039,7 @@ def TPD2E2U06DCK():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 300, 400
             rect: -140, -170, 140, 340
             path: "M", -140, -150, "L", -160, -120, "L", -120, -120, "L", -140, -150
@@ -2064,7 +2064,7 @@ def TPD2E2U06DCK():
             pin: 1, -300, -100, -200, -100
             pin: 2, -300, 100, -200, 100
             pin: 3, 0, 300, 0, 200
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-323_SC-70"
             description: "Dual-Channel High-Speed ESD Protection, SC-70"
@@ -2077,7 +2077,7 @@ def TPD2E2U06DRL():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             rect: -140, -170, 140, 340
             path: "M", -140, -150, "L", -160, -120, "L", -120, -120, "L", -140, -150
@@ -2099,12 +2099,12 @@ def TPD2E2U06DRL():
             circle: -80, 100, 10
             circle: -80, 170, 10
             circle: 0, 170, 10
-            pin: 1, "NC", 300, -100, 200, -100
-            pin: 2, "NC", 300, 100, 200, 100
+            pin: 1, "NC", "passive", 300, -100, 200, -100
+            pin: 2, "NC", "passive", 300, 100, 200, 100
             pin: 3, -300, -100, -200, -100
             pin: 4, 0, 300, 0, 200
             pin: 5, -300, 100, -200, 100
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-553"
             description: "Dual-Channel High-Speed ESD Protection, SOT-553"
@@ -2117,7 +2117,7 @@ def TPD2EUSB30():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             rect: -125, -150, 250, 300
             line: -200, 0, -125, 0
@@ -2137,10 +2137,10 @@ def TPD2EUSB30():
             circle: 0, -150, 11
             circle: 0, 150, 11
             circle: 125, 0, 11
-            pin: 1, "D+", -400, 0, -200, 0
-            pin: 2, "D-", 400, 0, 200, 0
-            pin: 3, "GND", 0, 400, 0, 200
-            label: params.refdes, 0, -250, anchor="center", vanchor="center"
+            pin: 1, "D+", "passive", -400, 0, -200, 0
+            pin: 2, "D-", "passive", 400, 0, 200, 0
+            pin: 3, "GND", "passive", 0, 400, 0, 200
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:Texas_DRT-3"
             description: "2-Channel ESD Protection for Super-Speed USB 3.0 Interface, DRT-3"
@@ -2153,7 +2153,7 @@ def TPD2S017():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
             path: "M", -200, -100, "L", 200, -100, "L", 200, -100
             path: "M", -200, 100, "L", 200, 100, "L", 200, 100
@@ -2199,13 +2199,13 @@ def TPD2S017():
             path: "M", 130, 130, "L", 110, 160, "L", 150, 160, "L", 130, 130, "L", 130, 130
             path: "M", 130, 130, "L", 130, 40, "L", 130, 70, "L", 130, 70, "L", 130, 70
             path: "M", 130, 190, "L", 130, 130, "L", 130, 160, "L", 130, 160
-            pin: 1, "CH1Out", 500, -100, 200, -100
-            pin: 2, power, "GND", 0, 500, 0, 300
-            pin: 3, "CH1In", -500, -100, -200, -100
-            pin: 4, "CH2Int", -500, 100, -200, 100
-            pin: 5, power, "VCC", 0, -500, 0, -300
-            pin: 6, "CH2Out", 500, 100, 200, 100
-            label: params.refdes, 100, -350, anchor="center", vanchor="center"
+            pin: 1, "CH1Out", "passive", 500, -100, 200, -100
+            pin: 2, "GND", "power_reference", 0, 500, 0, 300
+            pin: 3, "CH1In", "passive", -500, -100, -200, -100
+            pin: 4, "CH2Int", "passive", -500, 100, -200, 100
+            pin: 5, "VCC", "power_input", 0, -500, 0, -300
+            pin: 6, "CH2Out", "passive", 500, 100, 200, 100
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "2-Channel Ultra-Low Clamp Voltage ESD Solution With Series-Resistor Isolation, SOT-23"
@@ -2218,7 +2218,7 @@ def TPD3E001DRLR():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, -180, 300, 360
             path: "M", -300, 0, "L", -280, 0, "L", -280, -180, "L", -200, -180
@@ -2249,12 +2249,12 @@ def TPD3E001DRLR():
             circle: 0, 0, 10
             circle: 0, 180, 10
             circle: 100, 100, 10
-            pin: 1, "IO1", 400, -100, 300, -100
-            pin: 2, "IO2", 400, 0, 300, 0
+            pin: 1, "IO1", "passive", 400, -100, 300, -100
+            pin: 2, "IO2", "passive", 400, 0, 300, 0
             pin: 3, 0, 300, 0, 200
-            pin: 4, "IO3", 400, 100, 300, 100
+            pin: 4, "IO3", "passive", 400, 100, 300, 100
             pin: 5, -400, 0, -300, 0
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-553"
             description: "TPD3E001 Low-Capacitance 3-Channel ESD-Protection for High-Speed Data Interfaces"
@@ -2267,7 +2267,7 @@ def TPD3F303DPV():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -300, 1400, 600
             path: "M", -270, -60, "L", -270, -30, "L", -190, -30, "L", -190, 0
             path: "M", -230, -80, "L", -230, -30, "L", -230, 80
@@ -2288,15 +2288,15 @@ def TPD3F303DPV():
             path: "M", 220, -80, "L", 220, -30, "L", 220, 80
             path: "M", 220, -30, "L", 250, 40, "L", 190, 40, "L", 220, -30
             path: "M", 260, -60, "L", 260, -30, "L", 180, -30, "L", 180, 0
-            pin: 1, "DATA1_OUT", 800, -100, 700, -100
-            pin: 2, "CLK_OUT", 800, 0, 700, 0
-            pin: 3, "DATA2_OUT", 800, 100, 700, 100
-            pin: 5, power, "V_{CC}", 0, -400, 0, -300
-            pin: 6, "DATA2_IN", -800, 100, -700, 100
-            pin: 7, "CLK_IN", -800, 0, -700, 0
-            pin: 8, "DATA1_IN", -800, -100, -700, -100
-            pin: 9, power, "GND", 0, 400, 0, 300
-            label: params.refdes, -675, -350, anchor="center", vanchor="center"
+            pin: 1, "DATA1_OUT", "passive", 800, -100, 700, -100
+            pin: 2, "CLK_OUT", "passive", 800, 0, 700, 0
+            pin: 3, "DATA2_OUT", "passive", 800, 100, 700, 100
+            pin: 5, "V_{CC}", "power_input", 0, -400, 0, -300
+            pin: 6, "DATA2_IN", "passive", -800, 100, -700, 100
+            pin: 7, "CLK_IN", "passive", -800, 0, -700, 0
+            pin: 8, "DATA1_IN", "passive", -800, -100, -700, -100
+            pin: 9, "GND", "power_reference", 0, 400, 0, 300
+            label: params.refdes, -675, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Texas_R-PUSON-N8_USON-8-1EP_1.6x2.1mm_P0.5mm_EP0.4x1.7mm"
             description: "3 channel EMI filters with integrated ESD protection for SIM Card Interface, USON-8"
@@ -2309,15 +2309,15 @@ def TPD3S014():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "EN", -400, 100, -300, 100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, power, "IN", -400, -100, -300, -100
-            pin: 4, "OUT", 400, -100, 300, -100
-            pin: 5, "D1", 400, 0, 300, 0
-            pin: 6, "D2", 400, 100, 300, 100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -400, 100, -300, 100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "IN", "power_input", -400, -100, -300, -100
+            pin: 4, "OUT", "passive", 400, -100, 300, -100
+            pin: 5, "D1", "passive", 400, 0, 300, 0
+            pin: 6, "D2", "passive", 400, 100, 300, 100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Current Limit Switch and D+/D– ESD Protection for USB Host Port, 0.5A, SOT-23-6"
@@ -2330,7 +2330,7 @@ def TPD4E02B04DQA():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -500, 400, 1000
             line: -200, -400, 100, -400
             line: -200, -200, 100, -200
@@ -2340,7 +2340,7 @@ def TPD4E02B04DQA():
             path: "M", -50, -200, "L", 0, -175, "L", 0, -225, "L", -50, -200
             path: "M", -50, 100, "L", 0, 125, "L", 0, 75, "L", -50, 100
             path: "M", -50, 300, "L", 0, 325, "L", 0, 275, "L", -50, 300
-            lineWidth: 6
+            line_width: 6
             line: 100, -400, 100, 500
             circle: 100, -200, 10
             circle: 100, 100, 10
@@ -2353,16 +2353,16 @@ def TPD4E02B04DQA():
             path: "M", -50, -200, "L", -100, -175, "L", -100, -225, "L", -50, -200
             path: "M", -50, 100, "L", -100, 125, "L", -100, 75, "L", -50, 100
             path: "M", -50, 300, "L", -100, 325, "L", -100, 275, "L", -50, 300
-            pin: 1, "IO1", -300, -400, -200, -400
-            pin: 2, "IO2", -300, -200, -200, -200
-            pin: 3, "G", 100, 600, 100, 500
-            pin: 4, "IO3", -300, 100, -200, 100
-            pin: 5, "IO4", -300, 300, -200, 300
-            pin: 6, "NC", -300, 400, -200, 400
-            pin: 7, "NC", -300, 200, -200, 200
-            pin: 9, "NC", -300, -100, -200, -100
-            pin: 10, "NC", -300, -300, -200, -300
-            label: params.refdes, 100, 450, anchor="center", vanchor="center"
+            pin: 1, "IO1", "passive", -300, -400, -200, -400, display_name=false
+            pin: 2, "IO2", "passive", -300, -200, -200, -200, display_name=false
+            pin: 3, "G", "passive", 100, 600, 100, 500, display_name=false
+            pin: 4, "IO3", "passive", -300, 100, -200, 100, display_name=false
+            pin: 5, "IO4", "passive", -300, 300, -200, 300, display_name=false
+            pin: 6, "NC", "any", -300, 400, -200, 400, display_name=false
+            pin: 7, "NC", "any", -300, 200, -200, 200, display_name=false
+            pin: 9, "NC", "any", -300, -100, -200, -100, display_name=false
+            pin: 10, "NC", "any", -300, -300, -200, -300, display_name=false
+            label: params.refdes, 100, 450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:USON-10_2.5x1.0mm_P0.5mm"
             description: "4-Channel ESD Protection Diode for USB Type-C and HDMI 2.0, USON-10"
@@ -2379,7 +2379,7 @@ def TPD4EUSB30():
             line: -125, 260, -125, -255
             line: 0, -255, 0, 260
             line: 125, -255, 125, 260
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             line: -305, -100, -125, -100
             line: -300, 100, -225, 100
@@ -2416,16 +2416,16 @@ def TPD4EUSB30():
             circle: 125, 100, 11
             circle: 125, 260, 11
             circle: 225, -100, 11
-            pin: 1, "D1+", -500, -100, -300, -100
-            pin: 2, "D1-", -500, 100, -300, 100
-            pin: 3, power, "GND", 0, 500, 0, 300
-            pin: 4, "D2+", 500, -100, 300, -100
-            pin: 5, "D2-", 500, 100, 300, 100
-            pin: 6, "NC", 500, 300, 300, 300
-            pin: 7, "NC", 500, -300, 300, -300
-            pin: 9, "NC", -500, 300, -300, 300
-            pin: 10, "NC", -500, -300, -300, -300
-            label: params.refdes, -25, -350, anchor="center", vanchor="center"
+            pin: 1, "D1+", "passive", -500, -100, -300, -100
+            pin: 2, "D1-", "passive", -500, 100, -300, 100
+            pin: 3, "GND", "power_reference", 0, 500, 0, 300
+            pin: 4, "D2+", "passive", 500, -100, 300, -100
+            pin: 5, "D2-", "passive", 500, 100, 300, 100
+            pin: 6, "NC", "any", 500, 300, 300, 300
+            pin: 7, "NC", "any", 500, -300, 300, -300
+            pin: 9, "NC", "any", -500, 300, -300, 300
+            pin: 10, "NC", "any", -500, -300, -300, -300
+            label: params.refdes, -25, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:USON-10_2.5x1.0mm_P0.5mm"
             description: "4-Channel ESD Protection for Super-Speed USB 3.0 Interface, USON-10"
@@ -2438,18 +2438,18 @@ def TPD4S014():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, power, "VBUSOUT", 500, -300, 400, -300
-            pin: 3, input, "~{EN}", -500, -100, -400, -100
-            pin: 4, output, "~{ACK}", 500, -100, 400, -100
-            pin: 5, "ID", -500, 100, -400, 100
-            pin: 6, "D-", -500, 200, -400, 200
-            pin: 7, "D+", -500, 300, -400, 300
-            pin: 8, power, "GND", 0, 500, 0, 400
-            pin: 9, power, "VBUS", -500, -300, -400, -300
-            pin: 11, power, "PAD", 100, 500, 100, 400
-            label: params.refdes, 0, -600, anchor="center", vanchor="center"
+            pin: 1, "VBUSOUT", "power_output", 500, -300, 400, -300
+            pin: 3, "~{EN}", "input", -500, -100, -400, -100
+            pin: 4, "~{ACK}", "open_collector", 500, -100, 400, -100
+            pin: 5, "ID", "passive", -500, 100, -400, 100
+            pin: 6, "D-", "passive", -500, 200, -400, 200
+            pin: 7, "D+", "passive", -500, 300, -400, 300
+            pin: 8, "GND", "power_reference", 0, 500, 0, 400
+            pin: 9, "VBUS", "power_input", -500, -300, -400, -300
+            pin: 11, "PAD", "power_input", 100, 500, 100, 400
+            label: params.refdes, 0, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Texas_S-PWSON-N10"
             description: "USB Charger Port Protection Including ESD Protection for All Lines and Overvoltage Protection on VBUS"
@@ -2462,17 +2462,17 @@ def TPD4S1394():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, power, "VCC", 100, -500, 100, -400
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 3, "VCLMP", -100, -500, -100, -400
-            pin: 4, "FWPWR_EN", 500, 0, 400, 0
-            pin: 5, "D2+", -500, 200, -400, 200
-            pin: 6, "D2-", -500, 300, -400, 300
-            pin: 7, "D1+", -500, -200, -400, -200
-            pin: 8, "D1-", -500, -100, -400, -100
-            label: params.refdes, 200, -450, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 100, -500, 100, -400
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 3, "VCLMP", "passive", -100, -500, -100, -400
+            pin: 4, "FWPWR_EN", "passive", 500, 0, 400, 0
+            pin: 5, "D2+", "passive", -500, 200, -400, 200
+            pin: 6, "D2-", "passive", -500, 300, -400, 300
+            pin: 7, "D1+", "passive", -500, -200, -400, -200
+            pin: 8, "D1-", "passive", -500, -100, -400, -100
+            label: params.refdes, 200, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:X2SON-8_1.4x1mm_P0.35mm"
             description: "Firewire ESD Clamp With Live-Insertion Detection Circuit, X2SON-8"
@@ -2485,7 +2485,7 @@ def TPD6E05U06RVZ():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -200, 1300, 400
             path: "M", -500, -200, "L", -500, 0, "L", -450, 0
             path: "M", -480, -90, "L", -480, -100, "L", -425, -100, "L", -420, -100
@@ -2588,20 +2588,20 @@ def TPD6E05U06RVZ():
             circle: 550, 0, 10
             circle: 550, 150, 10
             circle: 650, 0, 10
-            pin: 1, "NC", -500, 400, -500, 200
-            pin: 2, "NC", -300, 400, -300, 200
-            pin: 3, "NC", -100, 400, -100, 200
-            pin: 4, "NC", 100, 400, 100, 200
-            pin: 5, power, "GND", 900, 0, 700, 0
-            pin: 6, "NC", 300, 400, 300, 200
-            pin: 7, "NC", 500, 400, 500, 200
-            pin: 8, "D3-", 500, -400, 500, -200
-            pin: 9, "D3+", 300, -400, 300, -200
-            pin: 11, "D2-", 100, -400, 100, -200
-            pin: 12, "D2+", -100, -400, -100, -200
-            pin: 13, "D1-", -300, -400, -300, -200
-            pin: 14, "D1+", -500, -400, -500, -200
-            label: params.refdes, -700, -250, anchor="center", vanchor="center"
+            pin: 1, "NC", "any", -500, 400, -500, 200
+            pin: 2, "NC", "any", -300, 400, -300, 200
+            pin: 3, "NC", "any", -100, 400, -100, 200
+            pin: 4, "NC", "any", 100, 400, 100, 200
+            pin: 5, "GND", "power_reference", 900, 0, 700, 0
+            pin: 6, "NC", "any", 300, 400, 300, 200
+            pin: 7, "NC", "any", 500, 400, 500, 200
+            pin: 8, "D3-", "passive", 500, -400, 500, -200
+            pin: 9, "D3+", "passive", 300, -400, 300, -200
+            pin: 11, "D2-", "passive", 100, -400, 100, -200
+            pin: 12, "D2+", "passive", -100, -400, -100, -200
+            pin: 13, "D1-", "passive", -300, -400, -300, -200
+            pin: 14, "D1+", "passive", -500, -400, -500, -200
+            label: params.refdes, -700, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Texas_R-PUSON-N14"
             description: "6-Channel ESD Protection for Super-Speed USB 3.0 Interface, USON-14"
@@ -2614,7 +2614,7 @@ def TPD6F003():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -400, 1400, 800
             line: -275, -250, -275, -300
             path: "M", -275, -250, "L", -225, -150, "L", -325, -150, "L", -275, -250
@@ -2637,20 +2637,20 @@ def TPD6F003():
             line: 275, -250, 275, -300
             path: "M", 275, -250, "L", 225, -150, "L", 325, -150, "L", 275, -250
             path: "M", 275, -150, "L", 275, -250, "L", 275, -100
-            pin: 1, "Ch1_In", -800, -300, -700, -300
-            pin: 2, "Ch2_In", -800, -200, -700, -200
-            pin: 3, "Ch3_In", -800, -100, -700, -100
-            pin: 4, "Ch4_In", -800, 0, -700, 0
-            pin: 5, "Ch5_In", -800, 100, -700, 100
-            pin: 6, "Ch6_In", -800, 200, -700, 200
-            pin: 7, "Ch6_Out", 800, 200, 700, 200
-            pin: 8, "Ch5_Out", 800, 100, 700, 100
-            pin: 9, "Ch4_Out", 800, 0, 700, 0
-            pin: 10, "Ch3_Out", 800, -100, 700, -100
-            pin: 11, "Ch2_Out", 800, -200, 700, -200
-            pin: 12, "Ch1_Out", 800, -300, 700, -300
-            pin: 13, power, "GND", 0, 500, 0, 400
-            label: params.refdes, -675, -450, anchor="center", vanchor="center"
+            pin: 1, "Ch1_In", "passive", -800, -300, -700, -300
+            pin: 2, "Ch2_In", "passive", -800, -200, -700, -200
+            pin: 3, "Ch3_In", "passive", -800, -100, -700, -100
+            pin: 4, "Ch4_In", "passive", -800, 0, -700, 0
+            pin: 5, "Ch5_In", "passive", -800, 100, -700, 100
+            pin: 6, "Ch6_In", "passive", -800, 200, -700, 200
+            pin: 7, "Ch6_Out", "passive", 800, 200, 700, 200
+            pin: 8, "Ch5_Out", "passive", 800, 100, 700, 100
+            pin: 9, "Ch4_Out", "passive", 800, 0, 700, 0
+            pin: 10, "Ch3_Out", "passive", 800, -100, 700, -100
+            pin: 11, "Ch2_Out", "passive", 800, -200, 700, -200
+            pin: 12, "Ch1_Out", "passive", 800, -300, 700, -300
+            pin: 13, "GND", "power_reference", 0, 500, 0, 400
+            label: params.refdes, -675, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Texas_R-PWSON-N12_EP0.4x2mm"
             description: "6 channel EMI filters with integrated ESD protection"
@@ -2663,25 +2663,25 @@ def TPD6S300A():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, io, "C_SBU1", -500, 300, -400, 300
-            pin: 2, io, "C_SBU2", -500, 400, -400, 400
-            pin: 3, "VBIAS", 500, 400, 400, 400
-            pin: 4, io, "C_CC1", -500, -400, -400, -400
-            pin: 5, io, "C_CC2", -500, -300, -400, -300
-            pin: 6, io, "RPD_G2", -500, -100, -400, -100
-            pin: 7, io, "RPD_G1", -500, -200, -400, -200
-            pin: 8, power, "GND", 0, 600, 0, 500
-            pin: 9, output, "~{FLT}", 500, -400, 400, -400
-            pin: 10, power, "VPWR", 0, -600, 0, -500
-            pin: 11, io, "CC2", 500, -100, 400, -100
-            pin: 12, io, "CC1", 500, -200, 400, -200
-            pin: 14, io, "SBU2", 500, 200, 400, 200
-            pin: 15, io, "SBU1", 500, 100, 400, 100
-            pin: 19, "D2", -500, 200, -400, 200
-            pin: 20, "D1", -500, 100, -400, 100
-            label: params.refdes, -350, -550, anchor="center", vanchor="center"
+            pin: 1, "C_SBU1", "io", -500, 300, -400, 300
+            pin: 2, "C_SBU2", "io", -500, 400, -400, 400
+            pin: 3, "VBIAS", "passive", 500, 400, 400, 400
+            pin: 4, "C_CC1", "io", -500, -400, -400, -400
+            pin: 5, "C_CC2", "io", -500, -300, -400, -300
+            pin: 6, "RPD_G2", "io", -500, -100, -400, -100
+            pin: 7, "RPD_G1", "io", -500, -200, -400, -200
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            pin: 9, "~{FLT}", "open_collector", 500, -400, 400, -400
+            pin: 10, "VPWR", "power_input", 0, -600, 0, -500
+            pin: 11, "CC2", "io", 500, -100, 400, -100
+            pin: 12, "CC1", "io", 500, -200, 400, -200
+            pin: 14, "SBU2", "io", 500, 200, 400, 200
+            pin: 15, "SBU1", "io", 500, 100, 400, 100
+            pin: 19, "D2", "passive", -500, 200, -400, 200
+            pin: 20, "D1", "passive", -500, 100, -400, 100
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm_ThermalVias"
             description: "USB Type-C Port Protector: Short-to-VBUS Overvoltage and IEC ESD Protection, WQFN-20"
@@ -2702,10 +2702,10 @@ def TPD8F003():
             circle: 120, -400, 10
             circle: 120, -200, 10
             circle: 240, -400, 10
-            label: "8.5pF", -70, -340, anchor="center", vanchor="center"
-            label: "100", 0, -400, anchor="center", vanchor="center"
-            label: "8.5pF", 70, -340, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "8.5pF", -70, -340, anchor="middle", vanchor="middle"
+            label: "100", 0, -400, anchor="middle", vanchor="middle"
+            label: "8.5pF", 70, -340, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -700, -500, 1400, 1000
             path: "M", -240, -340, "L", -200, -260, "L", -280, -260, "L", -240, -340
             path: "M", -200, -340, "L", -285, -340, "L", -285, -320
@@ -2723,24 +2723,24 @@ def TPD8F003():
             line: 160, -290, 80, -290
             path: "M", 200, -320, "L", 200, -340, "L", 280, -340
             path: "M", 240, -340, "L", 200, -260, "L", 280, -260, "L", 240, -340
-            pin: 1, "Ch1_In", -800, -400, -700, -400
-            pin: 2, "Ch2_In", -800, -300, -700, -300
-            pin: 3, "Ch3_In", -800, -200, -700, -200
-            pin: 4, "Ch4_In", -800, -100, -700, -100
-            pin: 5, "Ch5_In", -800, 0, -700, 0
-            pin: 6, "Ch6_In", -800, 100, -700, 100
-            pin: 7, "Ch7_In", -800, 200, -700, 200
-            pin: 8, "Ch8_In", -800, 300, -700, 300
-            pin: 9, "Ch8_Out", 800, 300, 700, 300
-            pin: 10, "Ch7_Out", 800, 200, 700, 200
-            pin: 11, "Ch6_Out", 800, 100, 700, 100
-            pin: 12, "Ch5_Out", 800, 0, 700, 0
-            pin: 13, "Ch4_Out", 800, -100, 700, -100
-            pin: 14, "Ch3_Out", 800, -200, 700, -200
-            pin: 15, "Ch2_Out", 800, -300, 700, -300
-            pin: 16, "Ch1_Out", 800, -400, 700, -400
-            pin: 17, power, "GND", 0, 600, 0, 500
-            label: params.refdes, -25, -550, anchor="center", vanchor="center"
+            pin: 1, "Ch1_In", "passive", -800, -400, -700, -400
+            pin: 2, "Ch2_In", "passive", -800, -300, -700, -300
+            pin: 3, "Ch3_In", "passive", -800, -200, -700, -200
+            pin: 4, "Ch4_In", "passive", -800, -100, -700, -100
+            pin: 5, "Ch5_In", "passive", -800, 0, -700, 0
+            pin: 6, "Ch6_In", "passive", -800, 100, -700, 100
+            pin: 7, "Ch7_In", "passive", -800, 200, -700, 200
+            pin: 8, "Ch8_In", "passive", -800, 300, -700, 300
+            pin: 9, "Ch8_Out", "passive", 800, 300, 700, 300
+            pin: 10, "Ch7_Out", "passive", 800, 200, 700, 200
+            pin: 11, "Ch6_Out", "passive", 800, 100, 700, 100
+            pin: 12, "Ch5_Out", "passive", 800, 0, 700, 0
+            pin: 13, "Ch4_Out", "passive", 800, -100, 700, -100
+            pin: 14, "Ch3_Out", "passive", 800, -200, 700, -200
+            pin: 15, "Ch2_Out", "passive", 800, -300, 700, -300
+            pin: 16, "Ch1_Out", "passive", 800, -400, 700, -400
+            pin: 17, "GND", "power_reference", 0, 600, 0, 500
+            label: params.refdes, -25, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:WSON-16_3.3x1.35_P0.4mm"
             description: "8 channel EMI filters with integrated ESD protection"
@@ -2757,24 +2757,24 @@ def TVS0500DRV():
             path: "M", -325, -100, "L", -325, -150, "L", 0, -150
             path: "M", -325, 100, "L", -325, 150, "L", 0, 150
             line: 0, -50, -70, -50
-            label: "Det &", -325, -25, anchor="center", vanchor="center"
-            label: "Drv", -325, 50, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "Det &", -325, -25, anchor="middle", vanchor="middle"
+            label: "Drv", -325, 50, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -475, -200, 575, 400
             line: -90, -55, -90, 60
             line: -90, 0, -200, 0
-            lineWidth: 10
+            line_width: 10
             line: -70, -70, -70, 70
             path: "M", -5, 50, "L", -45, 65, "L", -45, 35, "L", -5, 50
             line: 0, -200, 0, -100
             line: 0, -100, 0, -50
             line: 0, 100, 0, 200
             path: "M", 0, 100, "L", 0, 50, "L", -70, 50
-            lineWidth: 10
+            line_width: 10
             circle: -35, 0, 110
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 4, "IN", 0, -300, 0, -200
-            label: params.refdes, 100, -50, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200, display_name=false
+            pin: 4, "IN", "passive", 0, -300, 0, -200, display_name=false
+            label: params.refdes, 100, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
             description: "Flat-Clamp Surge Protection Device. 5Vrwm, WSON-6"
@@ -2787,15 +2787,15 @@ def USB6B1():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, "I/O1", -400, -100, -300, -100
-            pin: 3, "I/O2", -400, 100, -300, 100
-            pin: 5, "GND", 0, 300, 0, 200
-            pin: 6, "I/O2", 400, 100, 300, 100
-            pin: 7, "I/O1", 400, -100, 300, -100
-            pin: 8, "VBUS", 0, -300, 0, -200
-            label: params.refdes, 250, -250, anchor="center", vanchor="center"
+            pin: 2, "I/O1", "passive", -400, -100, -300, -100
+            pin: 3, "I/O2", "passive", -400, 100, -300, 100
+            pin: 5, "GND", "passive", 0, 300, 0, 200
+            pin: 6, "I/O2", "passive", 400, 100, 300, 100
+            pin: 7, "I/O1", "passive", 400, -100, 300, -100
+            pin: 8, "VBUS", "passive", 0, -300, 0, -200
+            label: params.refdes, 250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "5V Data line protection"
@@ -2808,7 +2808,7 @@ def USBLC6Negative2P6():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 20
+            line_width: 20
             circle: -60, 0, 0.004
             circle: -20, -80, 0.004
             circle: -20, 180, 0.004
@@ -2828,17 +2828,17 @@ def USBLC6Negative2P6():
             line: 40, 120, 80, 120
             path: "M", 80, -20, "L", 40, -20, "L", 60, -60, "L", 80, -20
             path: "M", 80, 160, "L", 40, 160, "L", 60, 120, "L", 80, 160
-            lineWidth: 10
+            line_width: 10
             rect: -100, -110, 200, 320
             path: "M", -20, -80, "L", -60, -80, "L", -60, 180, "L", -20, 180
             path: "M", 20, 180, "L", 60, 180, "L", 60, -80, "L", 20, -80
-            pin: 1, "I/O1", -200, 0, -100, 0
-            pin: 2, "GND", 0, 300, 0, 200
-            pin: 3, "I/O2", -200, 100, -100, 100
-            pin: 4, "I/O2", 200, 100, 100, 100
-            pin: 5, "VBUS", 0, -200, 0, -100
-            pin: 6, "I/O1", 200, 0, 100, 0
-            label: params.refdes, 25, -225, anchor="center", vanchor="center"
+            pin: 1, "I/O1", "passive", -200, 0, -100, 0, display_name=false
+            pin: 2, "GND", "passive", 0, 300, 0, 200, display_name=false
+            pin: 3, "I/O2", "passive", -200, 100, -100, 100, display_name=false
+            pin: 4, "I/O2", "passive", 200, 100, 100, 100, display_name=false
+            pin: 5, "VBUS", "passive", 0, -200, 0, -100, display_name=false
+            pin: 6, "I/O1", "passive", 200, 0, 100, 0, display_name=false
+            label: params.refdes, 25, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-666"
             description: "Very low capacitance ESD protection diode, 2 data-line, SOT-666"
@@ -2851,7 +2851,7 @@ def USBLC6Negative4SC6():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 20
+            line_width: 20
             circle: -140, -100, 0.004
             circle: -70, -180, 0.004
             circle: -70, 0, 0.004
@@ -2889,19 +2889,19 @@ def USBLC6Negative4SC6():
             line: 90, 220, 50, 220
             path: "M", 110, 30, "L", 110, 15, "L", 150, 15
             path: "M", 150, 60, "L", 110, 60, "L", 130, 20, "L", 150, 60
-            lineWidth: 10
+            line_width: 10
             rect: -200, -210, 400, 520
             path: "M", -70, -180, "L", -140, -180, "L", -140, 280, "L", -70, 280
             path: "M", -20, -180, "L", 70, -180, "L", 70, 280, "L", 20, 280
             path: "M", 0, 300, "L", -20, 280, "L", -70, 280, "L", -70, -180, "L", -20, -180
             path: "M", 20, 280, "L", 0, 260, "L", 0, -160, "L", -20, -180
-            pin: 1, "I/O1", -300, -100, -200, -100
-            pin: 2, "GND", 0, 400, 0, 300
-            pin: 3, "I/O2", -300, 0, -200, 0
-            pin: 4, "I/O3", -300, 100, -200, 100
-            pin: 5, "VBUS", 0, -300, 0, -200
-            pin: 6, "I/O4", -300, 200, -200, 200
-            label: params.refdes, 50, -375, anchor="center", vanchor="center"
+            pin: 1, "I/O1", "passive", -300, -100, -200, -100, display_name=false
+            pin: 2, "GND", "passive", 0, 400, 0, 300, display_name=false
+            pin: 3, "I/O2", "passive", -300, 0, -200, 0, display_name=false
+            pin: 4, "I/O3", "passive", -300, 100, -200, 100, display_name=false
+            pin: 5, "VBUS", "passive", 0, -300, 0, -200, display_name=false
+            pin: 6, "I/O4", "passive", -300, 200, -200, 200, display_name=false
+            label: params.refdes, 50, -375, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Very low capacitance ESD protection diode, 4 data-line, SOT-23-6"
@@ -2938,7 +2938,7 @@ def WENegativeTVSNegative82400102():
             circle: -35, 65, 5
             circle: -35, 100, 5
             circle: 90, 0, 5
-            lineWidth: 10
+            line_width: 10
             rect: -200, -150, 400, 300
             path: "M", -60, -25, "L", -60, 25, "L", -10, 0, "L", -60, -25
             line: 125, -25, 125, 25
@@ -2949,7 +2949,7 @@ def WENegativeTVSNegative82400102():
             pin: 4, 300, 100, 200, 100
             pin: 5, 300, 0, 200, 0
             pin: 6, 300, -100, 200, -100
-            label: params.refdes, 0, -300, anchor="center", vanchor="center"
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Low Capacitance TVS Diode Array, 2 Channels, SOT-23-6"
@@ -2962,12 +2962,12 @@ def ZEN056V130A24LS():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 300
-            pin: 1, "VIN", -300, -100, -200, -100
-            pin: 2, power, "GND", 0, 200, 0, 100
-            pin: 3, "VOUT", 300, -100, 200, -100
-            label: params.refdes, 0, -400, anchor="center", vanchor="center"
+            pin: 1, "VIN", "passive", -300, -100, -200, -100
+            pin: 2, "GND", "power_reference", 0, 200, 0, 100
+            pin: 3, "VOUT", "passive", 300, -100, 200, -100
+            label: params.refdes, 0, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Diode_SMD:Littelfuse_PolyZen-LS"
             description: "Polymer Protected Zener Diode, 5.6V, 1.30A, 24V, LS"

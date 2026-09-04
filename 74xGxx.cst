@@ -5,14 +5,14 @@ def _74AHC1G4210():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 1, input, "X1", -400, -100, -200, -100
-            pin: 2, input, "X2", -400, 100, -200, 100
-            pin: 3, power, "GND", 0, 400, 0, 200
-            pin: 4, output, "Q", 400, 0, 200, 0
-            pin: 5, power, "VCC", 0, -400, 0, -200
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            pin: 1, "X1", "input", -400, -100, -200, -100
+            pin: 2, "X2", "input", -400, 100, -200, 100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 200
+            pin: 4, "Q", "output", 400, 0, 200, 0
+            pin: 5, "VCC", "power_input", 0, -400, 0, -200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "10-stage divider and oscillator, SOT353-1"
@@ -25,17 +25,17 @@ def _74AUC1G74():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "C", -500, 200, -300, 200
-            pin: 2, input, "D", -500, -200, -300, -200
-            pin: 3, output, "~{Q}", 500, 200, 300, 200
-            pin: 4, power, "GND", 100, 500, 100, 300
-            pin: 5, output, "Q", 500, -200, 300, -200
-            pin: 6, input, "~{CLR}", -100, 500, -100, 300
-            pin: 7, input, "~{PRE}", -100, -500, -100, -300
-            pin: 8, power, "VCC", 100, -500, 100, -300
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "C", "input", -500, 200, -300, 200
+            pin: 2, "D", "input", -500, -200, -300, -200
+            pin: 3, "~{Q}", "output", 500, 200, 300, 200
+            pin: 4, "GND", "power_reference", 100, 500, 100, 300
+            pin: 5, "Q", "output", 500, -200, 300, -200
+            pin: 6, "~{CLR}", "input", -100, 500, -100, 300
+            pin: 7, "~{PRE}", "input", -100, -500, -100, -300
+            pin: 8, "VCC", "power_input", 100, -500, 100, -300
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single D Flip-Flop, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -47,14 +47,14 @@ def _74CBT1G125():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "~{OE}", -500, 200, -300, 200
-            pin: 2, input, "A", -500, -200, -300, -200
-            pin: 3, power, "GND", 0, 500, 0, 300
-            pin: 4, io, "B", 500, -200, 300, -200
-            pin: 5, power, "VCC", 0, -500, 0, -300
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "~{OE}", "input", -500, 200, -300, 200
+            pin: 2, "A", "input", -500, -200, -300, -200
+            pin: 3, "GND", "power_reference", 0, 500, 0, 300
+            pin: 4, "B", "io", 500, -200, 300, -200
+            pin: 5, "VCC", "power_input", 0, -500, 0, -300
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single FET Bus Switch"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -66,14 +66,14 @@ def _74CBT1G384():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "A", -500, -200, -300, -200
-            pin: 2, io, "B", 500, -200, 300, -200
-            pin: 3, power, "GND", 0, 500, 0, 300
-            pin: 4, input, "~{OE}", -500, 200, -300, 200
-            pin: 5, power, "VCC", 0, -500, 0, -300
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "A", "input", -500, -200, -300, -200
+            pin: 2, "B", "io", 500, -200, 300, -200
+            pin: 3, "GND", "power_reference", 0, 500, 0, 300
+            pin: 4, "~{OE}", "input", -500, 200, -300, 200
+            pin: 5, "VCC", "power_input", 0, -500, 0, -300
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single FET Bus Switch"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -85,15 +85,15 @@ def _74LVC1G00():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 0, 200, "L", -300, 200, "L", -300, -200, "L", 0, -200
             arc: -0.872, 0, 200.002, 270.25, 89.75
-            pin: 1, input, -600, -100, -300, -100
-            pin: 2, input, -600, 100, -300, 100
-            pin: 3, power, "GND", 0, 400, 0, 200
-            pin: 4, output, 500, 0, 200, 0
-            pin: 5, power, "VCC", 0, -400, 0, -200
-            label: params.refdes, -200, -300, anchor="center", vanchor="center"
+            pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+            pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+            pin: 3, "GND", "power_reference", 0, 400, 0, 200
+            pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -200
+            label: params.refdes, -200, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single NAND Gate, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/ds/symlink/sn74lvc1g00.pdf"
@@ -105,7 +105,7 @@ def _74LVC1G02():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -300, -100, -250, -100
             line: -300, 100, -250, 100
             line: 0, -200, -300, -200
@@ -113,12 +113,12 @@ def _74LVC1G02():
             arc: -549.994, 0, 320.152, 321.34, 38.66
             arc: -78.811, -78.811, 289.736, 15.784, 74.216
             arc: -71.309, 71.309, 280.524, 284.726, 345.274
-            pin: 1, input, -600, -100, -300, -100
-            pin: 2, input, -600, 100, -300, 100
-            pin: 3, power, "GND", 0, 400, 0, 200
-            pin: 4, output, 500, 0, 200, 0
-            pin: 5, power, "VCC", 0, -400, 0, -200
-            label: params.refdes, -200, -300, anchor="center", vanchor="center"
+            pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+            pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+            pin: 3, "GND", "power_reference", 0, 400, 0, 200
+            pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -200
+            label: params.refdes, -200, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single NOR Gate, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/ds/symlink/sn74lvc1g02.pdf"
@@ -130,13 +130,13 @@ def _74LVC1G04():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-            pin: 2, input, -600, 0, -300, 0
-            pin: 3, power, "GND", -200, 400, -200, 200
-            pin: 4, output, 500, 0, 200, 0
-            pin: 5, power, "VCC", -200, -400, -200, -200
-            label: params.refdes, 0, -300, anchor="center", vanchor="center"
+            pin: 2, "", "input", -600, 0, -300, 0, display_name=false
+            pin: 3, "GND", "power_reference", -200, 400, -200, 200
+            pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", -200, -400, -200, -200
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single NOT Gate, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf"
@@ -148,15 +148,15 @@ def _74LVC1G06():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
             line: -150, 50, -50, 50
             path: "M", -100, -50, "L", -150, 0, "L", -100, 50, "L", -50, 0, "L", -100, -50
-            pin: 2, input, -600, 0, -300, 0
-            pin: 3, power, "GND", -200, 400, -200, 200
-            pin: 4, output, 500, 0, 200, 0
-            pin: 5, power, "VCC", -200, -400, -200, -200
-            label: params.refdes, 0, -300, anchor="center", vanchor="center"
+            pin: 2, "", "input", -600, 0, -300, 0, display_name=false
+            pin: 3, "GND", "power_reference", -200, 400, -200, 200
+            pin: 4, "", "open_collector", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", -200, -400, -200, -200
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single NOT Gate, Open Drain, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -168,16 +168,16 @@ def _74LVC1G07():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
             line: -150, 50, -50, 50
             path: "M", -100, -50, "L", -150, 0, "L", -100, 50, "L", -50, 0, "L", -100, -50
-            pin: 1, "NC", -100, 400, -100, 150
-            pin: 2, input, -600, 0, -300, 0
-            pin: 3, power, "GND", -200, 400, -200, 200
-            pin: 4, output, 500, 0, 200, 0
-            pin: 5, power, "VCC", -200, -400, -200, -200
-            label: params.refdes, 0, -300, anchor="center", vanchor="center"
+            pin: 1, "NC", "any", -100, 400, -100, 150
+            pin: 2, "", "input", -600, 0, -300, 0, display_name=false
+            pin: 3, "GND", "power_reference", -200, 400, -200, 200
+            pin: 4, "", "open_collector", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", -200, -400, -200, -200
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single Buffer Gate, Open Drain, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf"
@@ -189,15 +189,15 @@ def _74LVC1G08():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 0, 200, "L", -300, 200, "L", -300, -200, "L", 0, -200
             arc: -0.872, 0, 200.002, 270.25, 89.75
-            pin: 1, input, -600, -100, -300, -100
-            pin: 2, input, -600, 100, -300, 100
-            pin: 3, power, "GND", 0, 400, 0, 200
-            pin: 4, output, 500, 0, 200, 0
-            pin: 5, power, "VCC", 0, -400, 0, -200
-            label: params.refdes, -200, -300, anchor="center", vanchor="center"
+            pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+            pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+            pin: 3, "GND", "power_reference", 0, 400, 0, 200
+            pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -200
+            label: params.refdes, -200, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single AND Gate, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
@@ -209,7 +209,7 @@ def _74LVC1G0832():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -400, -200, -350, -200
             line: -400, 0, -350, 0
             line: -350, -250, -150, -250
@@ -223,13 +223,13 @@ def _74LVC1G0832():
             arc: -150.655, -100, 150.001, 270.25, 89.75
             arc: 221.189, -78.811, 289.736, 15.784, 74.216
             arc: 228.691, 71.309, 280.524, 284.726, 345.274
-            pin: 1, input, -700, -200, -400, -200
-            pin: 2, power, "GND", 200, 400, 200, 200
-            pin: 3, input, -700, 0, -400, 0
-            pin: 4, output, 800, 0, 500, 0
-            pin: 5, power, "VCC", 200, -400, 200, -200
-            pin: 6, input, -700, 200, -400, 200
-            label: params.refdes, -300, -400, anchor="center", vanchor="center"
+            pin: 1, "", "input", -700, -200, -400, -200, display_name=false
+            pin: 2, "GND", "power_reference", 200, 400, 200, 200
+            pin: 3, "", "input", -700, 0, -400, 0, display_name=false
+            pin: 4, "", "output", 800, 0, 500, 0, display_name=false
+            pin: 5, "VCC", "power_input", 200, -400, 200, -200
+            pin: 6, "", "input", -700, 200, -400, 200, display_name=false
+            label: params.refdes, -300, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single AND-OR Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -241,16 +241,16 @@ def _74LVC1G10():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 0, 250, "L", -300, 250, "L", -300, -250, "L", 0, -250
             arc: -1.089, 0, 250.002, 270.25, 89.75
-            pin: 1, input, -600, 0, -300, 0
-            pin: 2, power, "GND", 0, 400, 0, 250
-            pin: 3, input, -600, 200, -300, 200
-            pin: 4, output, 500, 0, 250, 0
-            pin: 5, power, "VCC", 0, -400, 0, -250
-            pin: 6, input, -600, -200, -300, -200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+            pin: 2, "GND", "power_reference", 0, 400, 0, 250
+            pin: 3, "", "input", -600, 200, -300, 200, display_name=false
+            pin: 4, "", "output", 500, 0, 250, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -250
+            pin: 6, "", "input", -600, -200, -300, -200, display_name=false
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single NAND 3-Input Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -262,16 +262,16 @@ def _74LVC1G11():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 0, 250, "L", -300, 250, "L", -300, -250, "L", 0, -250
             arc: -1.089, 0, 250.002, 270.25, 89.75
-            pin: 1, input, -600, 0, -300, 0
-            pin: 2, power, "GND", 0, 400, 0, 250
-            pin: 3, input, -600, 200, -300, 200
-            pin: 4, output, 500, 0, 250, 0
-            pin: 5, power, "VCC", 0, -400, 0, -250
-            pin: 6, input, -600, -200, -300, -200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+            pin: 2, "GND", "power_reference", 0, 400, 0, 250
+            pin: 3, "", "input", -600, 200, -300, 200, display_name=false
+            pin: 4, "", "output", 500, 0, 250, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -250
+            pin: 6, "", "input", -600, -200, -300, -200, display_name=false
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single AND 3-Input Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -284,23 +284,23 @@ def _74LVC1G123():
         unit:
             pins: 6
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -300, -300, 600, 600
-                pin: 1, input, "~{A}", -500, 100, -300, 100
-                pin: 2, input, "B", -500, 200, -300, 200
-                pin: 3, input, "~{CLR}", 0, 500, 0, 300
-                pin: 5, output, "Q", 500, -200, 300, -200
-                pin: 6, input, "Cext", -500, -100, -300, -100
-                pin: 7, input, "RCext", -500, -200, -300, -200
-                label: params.refdes, 0, -250, anchor="center", vanchor="center"
+                pin: 1, "~{A}", "input", -500, 100, -300, 100
+                pin: 2, "B", "input", -500, 200, -300, 200
+                pin: 3, "~{CLR}", "input", 0, 500, 0, 300
+                pin: 5, "Q", "output", 500, -200, 300, -200
+                pin: 6, "Cext", "input", -500, -100, -300, -100
+                pin: 7, "RCext", "input", -500, -200, -300, -200
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -300, 400, 600
-                pin: 4, power, "GND", 0, 500, 0, 300
-                pin: 8, power, "VCC", 0, -500, 0, -300
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 500, 0, 300
+                pin: 8, "VCC", "power_input", 0, -500, 0, -300
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         params:
             description: "Single Retriggerable Monostable Multivibrator, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/ds/symlink/sn74lvc1g123.pdf"
@@ -312,14 +312,14 @@ def _74LVC1G125():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-            pin: 1, input, 0, -400, 0, -100
-            pin: 2, input, -600, 0, -300, 0
-            pin: 3, power, "GND", -200, 400, -200, 200
-            pin: 4, io, 500, 0, 200, 0
-            pin: 5, power, "VCC", -200, -400, -200, -200
-            label: params.refdes, -400, -300, anchor="center", vanchor="center"
+            pin: 1, "", "input", 0, -400, 0, -100, display_name=false
+            pin: 2, "", "input", -600, 0, -300, 0, display_name=false
+            pin: 3, "GND", "power_reference", -200, 400, -200, 200
+            pin: 4, "", "io", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", -200, -400, -200, -200
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single Buffer Gate Tri-State, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf"
@@ -331,14 +331,14 @@ def _74LVC1G126():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-            pin: 1, input, 0, -400, 0, -100
-            pin: 2, input, -600, 0, -300, 0
-            pin: 3, power, "GND", -200, 400, -200, 200
-            pin: 4, io, 500, 0, 200, 0
-            pin: 5, power, "VCC", -200, -400, -200, -200
-            label: params.refdes, 100, -300, anchor="center", vanchor="center"
+            pin: 1, "", "input", 0, -400, 0, -100, display_name=false
+            pin: 2, "", "input", -600, 0, -300, 0, display_name=false
+            pin: 3, "GND", "power_reference", -200, 400, -200, 200
+            pin: 4, "", "io", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", -200, -400, -200, -200
+            label: params.refdes, 100, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single Buffer Gate Tri-State, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -350,17 +350,17 @@ def _74LVC1G139():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -150, -250, 300, 500
-            pin: 1, input, "A", -400, -100, -150, -100
-            pin: 2, input, "B", -400, 100, -150, 100
-            pin: 3, output, "Y3", 400, 200, 150, 200
-            pin: 4, power, "GND", 0, 500, 0, 250
-            pin: 5, output, "Y2", 400, 100, 150, 100
-            pin: 6, output, "Y1", 400, -100, 150, -100
-            pin: 7, output, "Y0", 400, -200, 150, -200
-            pin: 8, power, "VCC", 0, -500, 0, -250
-            label: params.refdes, 300, -400, anchor="center", vanchor="center"
+            pin: 1, "A", "input", -400, -100, -150, -100
+            pin: 2, "B", "input", -400, 100, -150, 100
+            pin: 3, "Y3", "output", 400, 200, 150, 200
+            pin: 4, "GND", "power_reference", 0, 500, 0, 250
+            pin: 5, "Y2", "output", 400, 100, 150, 100
+            pin: 6, "Y1", "output", 400, -100, 150, -100
+            pin: 7, "Y0", "output", 400, -200, 150, -200
+            pin: 8, "VCC", "power_input", 0, -500, 0, -250
+            label: params.refdes, 300, -400, anchor="middle", vanchor="middle"
         params:
             description: "2 to 4 Decoder, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -372,15 +372,15 @@ def _74LVC1G14():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
             path: "M", -150, 50, "L", -50, 50, "L", -50, -50
             path: "M", -100, 50, "L", -100, -50, "L", 0, -50
-            pin: 2, input, -600, 0, -300, 0
-            pin: 3, power, "GND", -200, 400, -200, 200
-            pin: 4, output, 500, 0, 200, 0
-            pin: 5, power, "VCC", -200, -400, -200, -200
-            label: params.refdes, 0, -150, anchor="center", vanchor="center"
+            pin: 2, "", "input", -600, 0, -300, 0, display_name=false
+            pin: 3, "GND", "power_reference", -200, 400, -200, 200
+            pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", -200, -400, -200, -200
+            label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         params:
             description: "Single Schmitt NOT Gate, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -392,15 +392,15 @@ def _74LVC1G17():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
             path: "M", -150, 50, "L", -100, 50, "L", -100, -50, "L", -50, -50
             path: "M", -100, 50, "L", -50, 50, "L", -50, -50, "L", 0, -50
-            pin: 2, input, -500, 0, -300, 0
-            pin: 3, power, "GND", -200, 400, -200, 200
-            pin: 4, output, 400, 0, 200, 0
-            pin: 5, power, "VCC", -200, -400, -200, -200
-            label: params.refdes, 0, -150, anchor="center", vanchor="center"
+            pin: 2, "", "input", -500, 0, -300, 0, display_name=false
+            pin: 3, "GND", "power_reference", -200, 400, -200, 200
+            pin: 4, "", "output", 400, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", -200, -400, -200, -200
+            label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         params:
             description: "Single Schmitt Buffer Gate, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
@@ -412,15 +412,15 @@ def _74LVC1G175():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "C", -500, 0, -300, 0
-            pin: 2, power, "GND", 0, 500, 0, 300
-            pin: 3, input, "D", -500, -200, -300, -200
-            pin: 4, output, "Q", 500, -200, 300, -200
-            pin: 5, power, "VCC", 0, -500, 0, -300
-            pin: 6, input, "~{CLR}", -500, 200, -300, 200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "C", "input", -500, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 500, 0, 300
+            pin: 3, "D", "input", -500, -200, -300, -200
+            pin: 4, "Q", "output", 500, -200, 300, -200
+            pin: 5, "VCC", "power_input", 0, -500, 0, -300
+            pin: 6, "~{CLR}", "input", -500, 200, -300, 200
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single D Flip-Flop, Asynchronous Clear, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -433,22 +433,22 @@ def _74LVC1G18():
         unit:
             pins: 4
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -100, -100, "L", -100, 100, "L", 100, 200, "L", 100, 50, "L", 100, 0, "L", 100, -50, "L", 100, -200, "L", -100, -100
                 path: "M", -100, 300, "L", 0, 300, "L", 0, 150
-                pin: 1, input, -400, 300, -100, 300
-                pin: 3, input, -400, 0, -100, 0
-                pin: 4, io, 400, 100, 100, 100
-                pin: 6, io, 400, -100, 100, -100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "", "input", -400, 300, -100, 300, display_name=false
+                pin: 3, "", "input", -400, 0, -100, 0, display_name=false
+                pin: 4, "", "io", 400, 100, 100, 100, display_name=false
+                pin: 6, "", "io", 400, -100, 100, -100, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 2, power, "GND", 0, 500, 0, 200
-                pin: 5, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 2, "GND", "power_reference", 0, 500, 0, 200
+                pin: 5, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Single Demultiplexer, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -460,15 +460,15 @@ def _74LVC1G19():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "A", -500, -200, -300, -200
-            pin: 2, power, "GND", 0, 500, 0, 300
-            pin: 3, input, "~{E}", -500, 200, -300, 200
-            pin: 4, output, "Y1", 500, 200, 300, 200
-            pin: 5, power, "VCC", 0, -500, 0, -300
-            pin: 6, output, "Y0", 500, -200, 300, -200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "A", "input", -500, -200, -300, -200
+            pin: 2, "GND", "power_reference", 0, 500, 0, 300
+            pin: 3, "~{E}", "input", -500, 200, -300, 200
+            pin: 4, "Y1", "output", 500, 200, 300, 200
+            pin: 5, "VCC", "power_input", 0, -500, 0, -300
+            pin: 6, "Y0", "output", 500, -200, 300, -200
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "1 of 2 Decoder, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -480,14 +480,14 @@ def _74LVC1G240():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-            pin: 1, input, 0, -400, 0, -100
-            pin: 2, input, -600, 0, -300, 0
-            pin: 3, power, "GND", -200, 400, -200, 200
-            pin: 4, io, 500, 0, 200, 0
-            pin: 5, power, "VCC", -200, -400, -200, -200
-            label: params.refdes, 100, -300, anchor="center", vanchor="center"
+            pin: 1, "", "input", 0, -400, 0, -100, display_name=false
+            pin: 2, "", "input", -600, 0, -300, 0, display_name=false
+            pin: 3, "GND", "power_reference", -200, 400, -200, 200
+            pin: 4, "", "io", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", -200, -400, -200, -200
+            label: params.refdes, 100, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single Buffer/Driver Gate Tri-State, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -501,19 +501,19 @@ def _74LVC1G27():
         display: create graphic (params):
             path: "M", -300, -200, "L", -260, -200, "L", -275, -200, "L", -260, -200
             path: "M", -300, 200, "L", -260, 200, "L", -275, 200, "L", -260, 200
-            lineWidth: 10
+            line_width: 10
             line: 0, -250, -300, -250
             line: 0, 250, -300, 250
             arc: -549.994, 0, 353.549, 314.999, 45.001
             arc: -99.977, -99.977, 363.977, 15.943, 74.057
             arc: -99.977, 99.977, 363.977, 285.943, 344.057
-            pin: 1, input, -500, 0, -200, 0
-            pin: 2, power, "GND", 0, 400, 0, 250
-            pin: 3, input, -500, 200, -300, 200
-            pin: 4, output, 500, 0, 250, 0
-            pin: 5, power, "VCC", 0, -400, 0, -250
-            pin: 6, input, -500, -200, -300, -200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "", "input", -500, 0, -200, 0, display_name=false
+            pin: 2, "GND", "power_reference", 0, 400, 0, 250
+            pin: 3, "", "input", -500, 200, -300, 200, display_name=false
+            pin: 4, "", "output", 500, 0, 250, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -250
+            pin: 6, "", "input", -500, -200, -300, -200, display_name=false
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single NOR 3-Input Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -525,17 +525,17 @@ def _74LVC1G29():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "~{G}", -500, 200, -300, 200
-            pin: 2, output, "Y1", 500, 0, 300, 0
-            pin: 3, input, "A2", -500, 0, -300, 0
-            pin: 4, power, "GND", 0, 500, 0, 300
-            pin: 5, output, "Y2", 500, 200, 300, 200
-            pin: 6, input, "A1", -500, -200, -300, -200
-            pin: 7, output, "Y0", 500, -200, 300, -200
-            pin: 8, power, "VCC", 0, -500, 0, -300
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "~{G}", "input", -500, 200, -300, 200
+            pin: 2, "Y1", "output", 500, 0, 300, 0
+            pin: 3, "A2", "input", -500, 0, -300, 0
+            pin: 4, "GND", "power_reference", 0, 500, 0, 300
+            pin: 5, "Y2", "output", 500, 200, 300, 200
+            pin: 6, "A1", "input", -500, -200, -300, -200
+            pin: 7, "Y0", "output", 500, -200, 300, -200
+            pin: 8, "VCC", "power_input", 0, -500, 0, -300
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "2 of 3 Decoder, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -548,7 +548,7 @@ def _74LVC1G3157():
         unit:
             pins: 4
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 line: -300, 0, -200, 0
                 line: -300, 400, -200, 400
                 path: "M", -100, -300, "L", 0, -250, "L", -100, -200, "L", -100, -300
@@ -565,19 +565,19 @@ def _74LVC1G3157():
                 line: 200, -200, 100, -200
                 line: 200, 200, 100, 200
                 circle: 0, -110, 30
-                pin: 1, io, 400, -200, 200, -200
-                pin: 3, io, 400, 200, 200, 200
-                pin: 4, io, -400, 0, -200, 0
-                pin: 6, input, -400, 400, -200, 400
-                label: params.refdes, 0, -250, anchor="center", vanchor="center"
+                pin: 1, "", "io", 400, -200, 200, -200, display_name=false
+                pin: 3, "", "io", 400, 200, 200, 200, display_name=false
+                pin: 4, "", "io", -400, 0, -200, 0, display_name=false
+                pin: 6, "", "input", -400, 400, -200, 400, display_name=false
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -100, -200, 200, 400
-                pin: 2, power, "GND", 0, 400, 0, 200
-                pin: 5, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 2, "GND", "power_reference", 0, 400, 0, 200
+                pin: 5, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "SPDT Analog Switch, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -589,7 +589,7 @@ def _74LVC1G32():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -300, -100, -250, -100
             line: -300, 100, -250, 100
             line: 0, -200, -300, -200
@@ -597,12 +597,12 @@ def _74LVC1G32():
             arc: -549.994, 0, 320.152, 321.34, 38.66
             arc: -78.811, -78.811, 289.736, 15.784, 74.216
             arc: -71.309, 71.309, 280.524, 284.726, 345.274
-            pin: 1, input, -600, -100, -300, -100
-            pin: 2, input, -600, 100, -300, 100
-            pin: 3, power, "GND", 0, 400, 0, 200
-            pin: 4, output, 500, 0, 200, 0
-            pin: 5, power, "VCC", 0, -400, 0, -200
-            label: params.refdes, -200, -300, anchor="center", vanchor="center"
+            pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+            pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+            pin: 3, "GND", "power_reference", 0, 400, 0, 200
+            pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -200
+            label: params.refdes, -200, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single OR Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -614,7 +614,7 @@ def _74LVC1G3208():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -400, -200, -350, -200
             line: -400, 0, -350, 0
             line: -200, -250, -350, -250
@@ -627,13 +627,13 @@ def _74LVC1G3208():
             arc: -188.525, -56.966, 193.375, 266.598, 347.142
             arc: -184.468, -137.624, 188.266, 11.528, 94.732
             arc: 299.128, 0, 200.002, 270.25, 89.75
-            pin: 1, input, -700, -200, -400, -200
-            pin: 2, power, "GND", 200, 400, 200, 200
-            pin: 3, input, -700, 0, -400, 0
-            pin: 4, output, 800, 0, 500, 0
-            pin: 5, power, "VCC", 200, -400, 200, -200
-            pin: 6, input, -700, 200, -400, 200
-            label: params.refdes, -300, -400, anchor="center", vanchor="center"
+            pin: 1, "", "input", -700, -200, -400, -200, display_name=false
+            pin: 2, "GND", "power_reference", 200, 400, 200, 200
+            pin: 3, "", "input", -700, 0, -400, 0, display_name=false
+            pin: 4, "", "output", 800, 0, 500, 0, display_name=false
+            pin: 5, "VCC", "power_input", 200, -400, 200, -200
+            pin: 6, "", "input", -700, 200, -400, 200, display_name=false
+            label: params.refdes, -300, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single OR-AND Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -648,19 +648,19 @@ def _74LVC1G332():
             line: -300, -200, -270, -200
             line: -300, 200, -270, 200
             line: -250, 0, -210, 0
-            lineWidth: 10
+            line_width: 10
             line: 0, -250, -300, -250
             line: 0, 250, -300, 250
             arc: -600.003, 0, 390.515, 320.195, 39.805
             arc: -99.977, -99.977, 363.977, 15.943, 74.057
             arc: -99.977, 99.977, 363.977, 285.943, 344.057
-            pin: 1, input, -500, 0, -250, 0
-            pin: 2, power, "GND", 0, 400, 0, 250
-            pin: 3, input, -500, 200, -300, 200
-            pin: 4, output, 500, 0, 250, 0
-            pin: 5, power, "VCC", 0, -400, 0, -250
-            pin: 6, input, -500, -200, -300, -200
-            label: params.refdes, -280, -290, anchor="center", vanchor="center"
+            pin: 1, "", "input", -500, 0, -250, 0, display_name=false
+            pin: 2, "GND", "power_reference", 0, 400, 0, 250
+            pin: 3, "", "input", -500, 200, -300, 200, display_name=false
+            pin: 4, "", "output", 500, 0, 250, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -250
+            pin: 6, "", "input", -500, -200, -300, -200, display_name=false
+            label: params.refdes, -280, -290, anchor="middle", vanchor="middle"
         params:
             description: "Single OR 3-Input Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -672,14 +672,14 @@ def _74LVC1G34():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-            pin: 1, "NC", -100, 400, -100, 150
-            pin: 2, input, -600, 0, -300, 0
-            pin: 3, power, "GND", -200, 400, -200, 200
-            pin: 4, output, 500, 0, 200, 0
-            pin: 5, power, "VCC", -200, -400, -200, -200
-            label: params.refdes, 0, -300, anchor="center", vanchor="center"
+            pin: 1, "NC", "any", -100, 400, -100, 150
+            pin: 2, "", "input", -600, 0, -300, 0, display_name=false
+            pin: 3, "GND", "power_reference", -200, 400, -200, 200
+            pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", -200, -400, -200, -200
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single Buffer Gate, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf"
@@ -691,15 +691,15 @@ def _74LVC1G373():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "LE", -500, 200, -300, 200
-            pin: 2, power, "GND", 0, 500, 0, 300
-            pin: 3, input, "D", -500, -200, -300, -200
-            pin: 4, io, "Q", 500, -200, 300, -200
-            pin: 5, power, "VCC", 0, -500, 0, -300
-            pin: 6, input, "~{OE}", 500, 200, 300, 200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "LE", "input", -500, 200, -300, 200
+            pin: 2, "GND", "power_reference", 0, 500, 0, 300
+            pin: 3, "D", "input", -500, -200, -300, -200
+            pin: 4, "Q", "io", 500, -200, 300, -200
+            pin: 5, "VCC", "power_input", 0, -500, 0, -300
+            pin: 6, "~{OE}", "input", 500, 200, 300, 200
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single D Latch, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -711,15 +711,15 @@ def _74LVC1G374():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "CLK", -500, 200, -300, 200
-            pin: 2, power, "GND", 0, 500, 0, 300
-            pin: 3, input, "D", -500, -200, -300, -200
-            pin: 4, io, "Q", 500, -200, 300, -200
-            pin: 5, power, "VCC", 0, -500, 0, -300
-            pin: 6, input, "~{OE}", 500, 200, 300, 200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "CLK", "input", -500, 200, -300, 200
+            pin: 2, "GND", "power_reference", 0, 500, 0, 300
+            pin: 3, "D", "input", -500, -200, -300, -200
+            pin: 4, "Q", "io", 500, -200, 300, -200
+            pin: 5, "VCC", "power_input", 0, -500, 0, -300
+            pin: 6, "~{OE}", "input", 500, 200, 300, 200
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single D Flip-Flop Tri-State Output, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -731,17 +731,17 @@ def _74LVC1G38():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -200, 50, -100, 50
             path: "M", -150, -50, "L", -200, 0, "L", -150, 50, "L", -100, 0, "L", -150, -50
             path: "M", 0, 200, "L", -300, 200, "L", -300, -200, "L", 0, -200
             arc: -0.872, 0, 200.002, 270.25, 89.75
-            pin: 1, input, -600, -100, -300, -100
-            pin: 2, input, -600, 100, -300, 100
-            pin: 3, power, "GND", 0, 400, 0, 200
-            pin: 4, output, 500, 0, 200, 0
-            pin: 5, power, "VCC", 0, -400, 0, -200
-            label: params.refdes, -200, -300, anchor="center", vanchor="center"
+            pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+            pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+            pin: 3, "GND", "power_reference", 0, 400, 0, 200
+            pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -200
+            label: params.refdes, -200, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single NAND Gate Open Drain, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -755,20 +755,20 @@ def _74LVC1G386():
         display: create graphic (params):
             line: -350, -200, -310, -200
             line: -350, 200, -310, 200
-            lineWidth: 10
+            line_width: 10
             line: 0, -250, -300, -250
             line: 0, 250, -300, 250
             arc: -600.008, 0, 353.559, 315.001, 44.999
             arc: -600.003, 0, 390.515, 320.195, 39.805
             arc: -99.977, -99.977, 363.977, 15.943, 74.057
             arc: -99.977, 99.977, 363.977, 285.943, 344.057
-            pin: 1, input, -500, 0, -250, 0
-            pin: 2, power, "GND", 0, 400, 0, 250
-            pin: 3, input, -500, 200, -350, 200
-            pin: 4, output, 500, 0, 250, 0
-            pin: 5, power, "VCC", 0, -400, 0, -250
-            pin: 6, input, -500, -200, -350, -200
-            label: params.refdes, -330, -290, anchor="center", vanchor="center"
+            pin: 1, "", "input", -500, 0, -250, 0, display_name=false
+            pin: 2, "GND", "power_reference", 0, 400, 0, 250
+            pin: 3, "", "input", -500, 200, -350, 200, display_name=false
+            pin: 4, "", "output", 500, 0, 250, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -250
+            pin: 6, "", "input", -500, -200, -350, -200, display_name=false
+            label: params.refdes, -330, -290, anchor="middle", vanchor="middle"
         params:
             description: "Single XOR 3-Input Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -780,15 +780,15 @@ def _74LVC1G57():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "IN1", -500, 0, -300, 0
-            pin: 2, power, "GND", 0, 500, 0, 300
-            pin: 3, input, "IN0", -500, -200, -300, -200
-            pin: 4, output, "Y", 500, 0, 300, 0
-            pin: 5, power, "VCC", 0, -500, 0, -300
-            pin: 6, input, "IN2", -500, 200, -300, 200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "IN1", "input", -500, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 500, 0, 300
+            pin: 3, "IN0", "input", -500, -200, -300, -200
+            pin: 4, "Y", "output", 500, 0, 300, 0
+            pin: 5, "VCC", "power_input", 0, -500, 0, -300
+            pin: 6, "IN2", "input", -500, 200, -300, 200
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Configurable Multi-Function Single Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -800,15 +800,15 @@ def _74LVC1G58():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "IN1", -500, 0, -300, 0
-            pin: 2, power, "GND", 0, 500, 0, 300
-            pin: 3, input, "IN0", -500, -200, -300, -200
-            pin: 4, output, "~{Y}", 500, 0, 300, 0
-            pin: 5, power, "VCC", 0, -500, 0, -300
-            pin: 6, input, "IN2", -500, 200, -300, 200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "IN1", "input", -500, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 500, 0, 300
+            pin: 3, "IN0", "input", -500, -200, -300, -200
+            pin: 4, "~{Y}", "output", 500, 0, 300, 0
+            pin: 5, "VCC", "power_input", 0, -500, 0, -300
+            pin: 6, "IN2", "input", -500, 200, -300, 200
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Configurable Multi-Function Single Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -821,25 +821,25 @@ def _74LVC1G66():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 6
+                line_width: 6
                 line: -300, 0, -150, 0
                 path: "M", -300, 300, "L", 0, 300, "L", 0, 75
                 path: "M", -300, 300, "L", -300, -225, "L", 0, -225, "L", 0, -125
                 path: "M", -150, -150, "L", -150, 150, "L", 150, 0, "L", -150, -150
                 path: "M", -150, 0, "L", 150, -150, "L", 150, 150, "L", -150, 0
                 circle: 0, -100, 25
-                pin: 1, io, -500, 0, -300, 0
-                pin: 2, io, 400, 0, 150, 0
-                pin: 4, input, -500, 300, -300, 300
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "io", -500, 0, -300, 0, display_name=false
+                pin: 2, "", "io", 400, 0, 150, 0, display_name=false
+                pin: 4, "", "input", -500, 300, -300, 300, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 3, power, "GND", 0, 400, 0, 200
-                pin: 5, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 3, "GND", "power_reference", 0, 400, 0, 200
+                pin: 5, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Single Bilateral Analog Switch, SOT-23-5/SC-70-5"
             datasheet: "http://www.ti.com/lit/ds/symlink/sn74lvc1g66.pdf"
@@ -851,14 +851,14 @@ def _74LVC1G79():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "D", -500, -200, -300, -200
-            pin: 2, input, "C", -500, 200, -300, 200
-            pin: 3, power, "GND", 0, 500, 0, 300
-            pin: 4, output, "Q", 500, -200, 300, -200
-            pin: 5, power, "VCC", 0, -500, 0, -300
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "D", "input", -500, -200, -300, -200
+            pin: 2, "C", "input", -500, 200, -300, 200
+            pin: 3, "GND", "power_reference", 0, 500, 0, 300
+            pin: 4, "Q", "output", 500, -200, 300, -200
+            pin: 5, "VCC", "power_input", 0, -500, 0, -300
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single D Flip-Flop, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -870,14 +870,14 @@ def _74LVC1G80():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "D", -500, -200, -300, -200
-            pin: 2, input, "C", -500, 200, -300, 200
-            pin: 3, power, "GND", 0, 500, 0, 300
-            pin: 4, output, "~{Q}", 500, -200, 300, -200
-            pin: 5, power, "VCC", 0, -500, 0, -300
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "D", "input", -500, -200, -300, -200
+            pin: 2, "C", "input", -500, 200, -300, 200
+            pin: 3, "GND", "power_reference", 0, 500, 0, 300
+            pin: 4, "~{Q}", "output", 500, -200, 300, -200
+            pin: 5, "VCC", "power_input", 0, -500, 0, -300
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single D Flip-Flop, Inverted Output, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -889,7 +889,7 @@ def _74LVC1G86():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -300, -100, -250, -100
             line: -300, 100, -250, 100
             line: 0, -200, -300, -200
@@ -898,12 +898,12 @@ def _74LVC1G86():
             arc: -549.994, 0, 320.152, 321.34, 38.66
             arc: -78.811, -78.811, 289.736, 15.784, 74.216
             arc: -71.309, 71.309, 280.524, 284.726, 345.274
-            pin: 1, input, -600, -100, -300, -100
-            pin: 2, input, -600, 100, -300, 100
-            pin: 3, power, "GND", 0, 400, 0, 200
-            pin: 4, output, 500, 0, 200, 0
-            pin: 5, power, "VCC", 0, -400, 0, -200
-            label: params.refdes, -200, -300, anchor="center", vanchor="center"
+            pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+            pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+            pin: 3, "GND", "power_reference", 0, 400, 0, 200
+            pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -200
+            label: params.refdes, -200, -300, anchor="middle", vanchor="middle"
         params:
             description: "Single XOR Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -915,17 +915,17 @@ def _74LVC1G99():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, input, "~{OE}", -400, -200, -200, -200
-            pin: 2, input, "A", -400, -100, -200, -100
-            pin: 3, input, "B", -400, 0, -200, 0
-            pin: 4, power, "GND", 0, 500, 0, 300
-            pin: 5, input, "C", -400, 100, -200, 100
-            pin: 6, input, "D", -400, 200, -200, 200
-            pin: 7, output, "Y", 400, 0, 200, 0
-            pin: 8, power, "VCC", 0, -500, 0, -300
-            label: params.refdes, -150, -300, anchor="center", vanchor="center"
+            pin: 1, "~{OE}", "input", -400, -200, -200, -200
+            pin: 2, "A", "input", -400, -100, -200, -100
+            pin: 3, "B", "input", -400, 0, -200, 0
+            pin: 4, "GND", "power_reference", 0, 500, 0, 300
+            pin: 5, "C", "input", -400, 100, -200, 100
+            pin: 6, "D", "input", -400, 200, -200, 200
+            pin: 7, "Y", "output", 400, 0, 200, 0
+            pin: 8, "VCC", "power_input", 0, -500, 0, -300
+            label: params.refdes, -150, -300, anchor="middle", vanchor="middle"
         params:
             description: "Configurable Multi-Function Single Gate, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/gpn/sn74lvc1g99"
@@ -937,15 +937,15 @@ def _74LVC1GU04DRL():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 0, 600
             path: "M", -200, 300, "L", 400, 0, "L", -200, -300
             circle: 450, 0, 50
-            pin: 2, input, -400, 0, -200, 0
-            pin: 3, power, "GND", 0, 400, 0, 200
-            pin: 4, output, 700, 0, 500, 0
-            pin: 5, power, "VCC", 0, -400, 0, -200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 2, "", "input", -400, 0, -200, 0, display_name=false
+            pin: 3, "GND", "power_reference", 0, 400, 0, 200
+            pin: 4, "", "output", 700, 0, 500, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -200
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-553"
             description: "Single Inverter Gate, SOT-553"
@@ -959,31 +959,31 @@ def _74LVC2G00():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", 0, 200, "L", -300, 200, "L", -300, -200, "L", 0, -200
                 arc: -0.872, 0, 200.002, 270.25, 89.75
-                pin: 1, input, -600, -100, -300, -100
-                pin: 2, input, -600, 100, -300, 100
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+                pin: 7, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", 0, 200, "L", -300, 200, "L", -300, -200, "L", 0, -200
                 arc: -0.872, 0, 200.002, 270.25, 89.75
-                pin: 3, output, 500, 0, 200, 0
-                pin: 5, input, -600, -100, -300, -100
-                pin: 6, input, -600, 100, -300, 100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 3, "", "output", 500, 0, 200, 0, display_name=false
+                pin: 5, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 6, "", "input", -600, 100, -300, 100, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual NAND Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -996,7 +996,7 @@ def _74LVC2G02():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 line: -300, -100, -250, -100
                 line: -300, 100, -250, 100
                 line: 0, -200, -300, -200
@@ -1004,14 +1004,14 @@ def _74LVC2G02():
                 arc: -549.994, 0, 320.152, 321.34, 38.66
                 arc: -78.811, -78.811, 289.736, 15.784, 74.216
                 arc: -71.309, 71.309, 280.524, 284.726, 345.274
-                pin: 1, input, -600, -100, -300, -100
-                pin: 2, input, -600, 100, -300, 100
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+                pin: 7, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 line: -300, -100, -250, -100
                 line: -300, 100, -250, 100
                 line: 0, -200, -300, -200
@@ -1019,18 +1019,18 @@ def _74LVC2G02():
                 arc: -549.994, 0, 320.152, 321.34, 38.66
                 arc: -78.811, -78.811, 289.736, 15.784, 74.216
                 arc: -71.309, 71.309, 280.524, 284.726, 345.274
-                pin: 3, output, 500, 0, 200, 0
-                pin: 5, input, -600, -100, -300, -100
-                pin: 6, input, -600, 100, -300, 100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 3, "", "output", 500, 0, 200, 0, display_name=false
+                pin: 5, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 6, "", "input", -600, 100, -300, 100, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual NOR Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1043,27 +1043,27 @@ def _74LVC2G04():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 1, input, -600, 0, -300, 0
-                pin: 6, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 6, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 3, input, -600, 0, -300, 0
-                pin: 4, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 2, power, "GND", 0, 400, 0, 200
-                pin: 5, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 2, "GND", "power_reference", 0, 400, 0, 200
+                pin: 5, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual NOT Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1076,31 +1076,31 @@ def _74LVC2G06():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 line: -150, 50, -50, 50
                 path: "M", -100, -50, "L", -150, 0, "L", -100, 50, "L", -50, 0, "L", -100, -50
-                pin: 1, input, -600, 0, -300, 0
-                pin: 6, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 6, "", "open_collector", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 line: -150, 50, -50, 50
                 path: "M", -100, -50, "L", -150, 0, "L", -100, 50, "L", -50, 0, "L", -100, -50
-                pin: 3, input, -600, 0, -300, 0
-                pin: 4, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 4, "", "open_collector", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 2, power, "GND", 0, 400, 0, 200
-                pin: 5, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 2, "GND", "power_reference", 0, 400, 0, 200
+                pin: 5, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual NOT Gate, Open Drain, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1113,31 +1113,31 @@ def _74LVC2G07():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 line: -100, 50, 0, 50
                 path: "M", -50, -50, "L", -100, 0, "L", -50, 50, "L", 0, 0, "L", -50, -50
-                pin: 1, input, -600, 0, -300, 0
-                pin: 6, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 6, "", "open_collector", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 line: -100, 50, 0, 50
                 path: "M", -50, -50, "L", -100, 0, "L", -50, 50, "L", 0, 0, "L", -50, -50
-                pin: 3, input, -600, 0, -300, 0
-                pin: 4, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 4, "", "open_collector", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 2, power, "GND", 0, 400, 0, 200
-                pin: 5, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 2, "GND", "power_reference", 0, 400, 0, 200
+                pin: 5, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual Buffer, Open Drain, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1150,31 +1150,31 @@ def _74LVC2G08():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", 0, 200, "L", -300, 200, "L", -300, -200, "L", 0, -200
                 arc: -0.872, 0, 200.002, 270.25, 89.75
-                pin: 1, input, -600, -100, -300, -100
-                pin: 2, input, -600, 100, -300, 100
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+                pin: 7, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", 0, 200, "L", -300, 200, "L", -300, -200, "L", 0, -200
                 arc: -0.872, 0, 200.002, 270.25, 89.75
-                pin: 3, output, 500, 0, 200, 0
-                pin: 5, input, -600, -100, -300, -100
-                pin: 6, input, -600, 100, -300, 100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 3, "", "output", 500, 0, 200, 0, display_name=false
+                pin: 5, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 6, "", "input", -600, 100, -300, 100, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual AND Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1187,29 +1187,29 @@ def _74LVC2G125():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 1, input, 0, -400, 0, -100
-                pin: 2, input, -600, 0, -300, 0
-                pin: 6, io, 500, 0, 200, 0
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 1, "", "input", 0, -400, 0, -100, display_name=false
+                pin: 2, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 6, "", "io", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 3, io, 500, 0, 200, 0
-                pin: 5, input, -600, 0, -300, 0
-                pin: 7, input, 0, -400, 0, -100
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 3, "", "io", 500, 0, 200, 0, display_name=false
+                pin: 5, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 7, "", "input", 0, -400, 0, -100, display_name=false
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual Buffer Tri-State, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1222,29 +1222,29 @@ def _74LVC2G126():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 1, input, 0, -300, 0, -100
-                pin: 2, input, -600, 0, -300, 0
-                pin: 6, io, 500, 0, 200, 0
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 1, "", "input", 0, -300, 0, -100, display_name=false
+                pin: 2, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 6, "", "io", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 3, io, 500, 0, 200, 0
-                pin: 5, input, -600, 0, -300, 0
-                pin: 7, input, 0, -300, 0, -100
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 3, "", "io", 500, 0, 200, 0, display_name=false
+                pin: 5, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 7, "", "input", 0, -300, 0, -100, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual Buffer Tri-State, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1257,31 +1257,31 @@ def _74LVC2G14():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 path: "M", -150, 50, "L", -100, 50, "L", -100, -50, "L", 0, -50
                 path: "M", -100, 50, "L", -50, 50, "L", -50, -50
-                pin: 1, input, -600, 0, -300, 0
-                pin: 6, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 6, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 path: "M", -150, 50, "L", -100, 50, "L", -100, -50, "L", 0, -50
                 path: "M", -100, 50, "L", -50, 50, "L", -50, -50
-                pin: 3, input, -600, 0, -300, 0
-                pin: 4, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 2, power, "GND", 0, 400, 0, 200
-                pin: 5, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 2, "GND", "power_reference", 0, 400, 0, 200
+                pin: 5, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual NOT Gate, Schmitt Triggered, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf"
@@ -1293,17 +1293,17 @@ def _74LVC2G157():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -150, -300, 300, 600
-            pin: 1, input, "A", -400, -200, -150, -200
-            pin: 2, input, "B", -400, -100, -150, -100
-            pin: 3, output, "~{Y}", 400, 100, 150, 100
-            pin: 4, power, "GND", 0, 500, 0, 300
-            pin: 5, output, "Y", 400, -100, 150, -100
-            pin: 6, input, "~{A}/B", -400, 100, -150, 100
-            pin: 7, input, "~{G}", -400, 200, -150, 200
-            pin: 8, power, "VCC", 0, -500, 0, -300
-            label: params.refdes, 100, -400, anchor="center", vanchor="center"
+            pin: 1, "A", "input", -400, -200, -150, -200
+            pin: 2, "B", "input", -400, -100, -150, -100
+            pin: 3, "~{Y}", "output", 400, 100, 150, 100
+            pin: 4, "GND", "power_reference", 0, 500, 0, 300
+            pin: 5, "Y", "output", 400, -100, 150, -100
+            pin: 6, "~{A}/B", "input", -400, 100, -150, 100
+            pin: 7, "~{G}", "input", -400, 200, -150, 200
+            pin: 8, "VCC", "power_input", 0, -500, 0, -300
+            label: params.refdes, 100, -400, anchor="middle", vanchor="middle"
         params:
             description: "Single 2 to 1 Multiplexer, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1316,31 +1316,31 @@ def _74LVC2G17():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 path: "M", -150, -50, "L", -100, -50, "L", -100, 50, "L", 0, 50
                 path: "M", -100, -50, "L", -50, -50, "L", -50, 50
-                pin: 1, input, -600, 0, -300, 0
-                pin: 6, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 6, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 path: "M", -150, -50, "L", -100, -50, "L", -100, 50, "L", 0, 50
                 path: "M", -100, -50, "L", -50, -50, "L", -50, 50
-                pin: 3, input, -600, 0, -300, 0
-                pin: 4, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 2, power, "GND", 0, 400, 0, 200
-                pin: 5, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 2, "GND", "power_reference", 0, 400, 0, 200
+                pin: 5, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual Buffer, Schmitt Triggered, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1353,29 +1353,29 @@ def _74LVC2G240():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 1, input, 0, -400, 0, -100
-                pin: 2, input, -600, 0, -300, 0
-                pin: 6, io, 500, 0, 200, 0
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 1, "", "input", 0, -400, 0, -100, display_name=false
+                pin: 2, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 6, "", "io", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 3, io, 500, 0, 200, 0
-                pin: 5, input, -600, 0, -300, 0
-                pin: 7, input, 0, -400, 0, -100
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 3, "", "io", 500, 0, 200, 0, display_name=false
+                pin: 5, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 7, "", "input", 0, -400, 0, -100, display_name=false
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual Inverter Buffer Tri-State, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1388,29 +1388,29 @@ def _74LVC2G241():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 1, input, 0, -300, 0, -100
-                pin: 2, input, -500, 0, -300, 0
-                pin: 6, io, 400, 0, 200, 0
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 1, "", "input", 0, -300, 0, -100, display_name=false
+                pin: 2, "", "input", -500, 0, -300, 0, display_name=false
+                pin: 6, "", "io", 400, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 3, io, 400, 0, 200, 0
-                pin: 5, input, -500, 0, -300, 0
-                pin: 7, input, 0, -300, 0, -100
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 3, "", "io", 400, 0, 200, 0, display_name=false
+                pin: 5, "", "input", -500, 0, -300, 0, display_name=false
+                pin: 7, "", "input", 0, -300, 0, -100, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual Buffer Tri-State, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1423,7 +1423,7 @@ def _74LVC2G32():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 line: -300, -100, -250, -100
                 line: -300, 100, -250, 100
                 line: 0, -200, -300, -200
@@ -1431,14 +1431,14 @@ def _74LVC2G32():
                 arc: -549.994, 0, 320.152, 321.34, 38.66
                 arc: -78.811, -78.811, 289.736, 15.784, 74.216
                 arc: -71.309, 71.309, 280.524, 284.726, 345.274
-                pin: 1, input, -600, -100, -300, -100
-                pin: 2, input, -600, 100, -300, 100
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+                pin: 7, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 line: -300, -100, -250, -100
                 line: -300, 100, -250, 100
                 line: 0, -200, -300, -200
@@ -1446,18 +1446,18 @@ def _74LVC2G32():
                 arc: -549.994, 0, 320.152, 321.34, 38.66
                 arc: -78.811, -78.811, 289.736, 15.784, 74.216
                 arc: -71.309, 71.309, 280.524, 284.726, 345.274
-                pin: 3, output, 500, 0, 200, 0
-                pin: 5, input, -600, -100, -300, -100
-                pin: 6, input, -600, 100, -300, 100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 3, "", "output", 500, 0, 200, 0, display_name=false
+                pin: 5, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 6, "", "input", -600, 100, -300, 100, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual OR Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1470,27 +1470,27 @@ def _74LVC2G34():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 1, input, -600, 0, -300, 0
-                pin: 6, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 6, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 3, input, -600, 0, -300, 0
-                pin: 4, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 4, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 2, power, "GND", 0, 400, 0, 200
-                pin: 5, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 2, "GND", "power_reference", 0, 400, 0, 200
+                pin: 5, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual Buffer, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1503,35 +1503,35 @@ def _74LVC2G38():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 line: -150, 50, -50, 50
                 path: "M", -100, -50, "L", -150, 0, "L", -100, 50, "L", -50, 0, "L", -100, -50
                 path: "M", 0, 200, "L", -300, 200, "L", -300, -200, "L", 0, -200
                 arc: -0.872, 0, 200.002, 270.25, 89.75
-                pin: 1, input, -600, -100, -300, -100
-                pin: 2, input, -600, 100, -300, 100
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+                pin: 7, "", "open_collector", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 line: -150, 50, -50, 50
                 path: "M", -100, -50, "L", -150, 0, "L", -100, 50, "L", -50, 0, "L", -100, -50
                 path: "M", 0, 200, "L", -300, 200, "L", -300, -200, "L", 0, -200
                 arc: -0.872, 0, 200.002, 270.25, 89.75
-                pin: 3, output, 500, 0, 200, 0
-                pin: 5, input, -600, -100, -300, -100
-                pin: 6, input, -600, 100, -300, 100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 3, "", "open_collector", 500, 0, 200, 0, display_name=false
+                pin: 5, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 6, "", "input", -600, 100, -300, 100, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual NAND Gate, Open Drain, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1545,7 +1545,7 @@ def _74LVC2G53():
             pins: 5
             display: create graphic (params):
                 line: -150, 0, -100, 0
-                lineWidth: 10
+                line_width: 10
                 line: -150, 200, -100, 200
                 path: "M", -50, -150, "L", 0, -125, "L", -50, -100, "L", -50, -150
                 path: "M", -50, -100, "L", 0, -75, "L", -50, -50, "L", -50, -100
@@ -1564,25 +1564,25 @@ def _74LVC2G53():
                 line: 100, 100, 50, 100
                 circle: -100, 0, 5
                 circle: 0, -140, 10
-                lineWidth: 10
+                line_width: 10
                 circle: 0, -55, 15
                 circle: 0, 15, 5
                 circle: 0, 140, 10
                 circle: 75, 200, 5
-                pin: 1, io, -400, 0, -150, 0
-                pin: 2, input, 300, 200, 100, 200
-                pin: 5, input, -400, 200, -150, 200
-                pin: 6, io, 300, 100, 100, 100
-                pin: 7, io, 300, -100, 100, -100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "", "io", -400, 0, -150, 0, display_name=false
+                pin: 2, "", "input", 300, 200, 100, 200, display_name=false
+                pin: 5, "", "input", -400, 200, -150, 200, display_name=false
+                pin: 6, "", "io", 300, 100, 100, 100, display_name=false
+                pin: 7, "", "io", 300, -100, 100, -100, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 3, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 3, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "1 to 2 Analog Switch Mux/Demux, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1595,7 +1595,7 @@ def _74LVC2G66():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 line: -300, 0, -200, 0
                 path: "M", -300, 300, "L", 0, 300, "L", 0, 100
                 line: -200, -200, -200, 200
@@ -1605,16 +1605,16 @@ def _74LVC2G66():
                 path: "M", 200, -200, "L", -200, 0, "L", 200, 200
                 line: 200, 0, 300, 0
                 circle: -280, 300, 10
-                lineWidth: 10
+                line_width: 10
                 circle: 0, -140, 30
-                pin: 1, input, -500, 0, -300, 0
-                pin: 2, io, 500, 0, 300, 0
-                pin: 7, input, -500, 300, -300, 300
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -500, 0, -300, 0, display_name=false
+                pin: 2, "", "io", 500, 0, 300, 0, display_name=false
+                pin: 7, "", "input", -500, 300, -300, 300, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 line: -300, 0, -200, 0
                 path: "M", -300, 300, "L", 0, 300, "L", 0, 100
                 line: -200, -200, -200, 200
@@ -1624,20 +1624,20 @@ def _74LVC2G66():
                 path: "M", 200, -200, "L", -200, 0, "L", 200, 200
                 line: 200, 0, 300, 0
                 circle: -280, 300, 10
-                lineWidth: 10
+                line_width: 10
                 circle: 0, -140, 30
-                pin: 3, input, -500, 300, -300, 300
-                pin: 5, input, -500, 0, -300, 0
-                pin: 6, io, 500, 0, 300, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -500, 300, -300, 300, display_name=false
+                pin: 5, "", "input", -500, 0, -300, 0, display_name=false
+                pin: 6, "", "io", 500, 0, 300, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual Analog Switch"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1649,17 +1649,17 @@ def _74LVC2G74():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "C", -500, 100, -300, 100
-            pin: 2, input, "D", -500, -100, -300, -100
-            pin: 3, output, "~{Q}", 500, 200, 300, 200
-            pin: 4, power, "GND", 0, 500, 0, 300
-            pin: 5, output, "Q", 500, -200, 300, -200
-            pin: 6, input, "~{CLR}", -500, 200, -300, 200
-            pin: 7, input, "~{PRE}", -500, -200, -300, -200
-            pin: 8, power, "VCC", 0, -500, 0, -300
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "C", "input", -500, 100, -300, 100
+            pin: 2, "D", "input", -500, -100, -300, -100
+            pin: 3, "~{Q}", "output", 500, 200, 300, 200
+            pin: 4, "GND", "power_reference", 0, 500, 0, 300
+            pin: 5, "Q", "output", 500, -200, 300, -200
+            pin: 6, "~{CLR}", "input", -500, 200, -300, 200
+            pin: 7, "~{PRE}", "input", -500, -200, -300, -200
+            pin: 8, "VCC", "power_input", 0, -500, 0, -300
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "74AUC1G74, Single D Flip-Flop, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1672,29 +1672,29 @@ def _74LVC2G79():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -300, -300, 600, 600
-                pin: 1, input, "C", -500, 200, -300, 200
-                pin: 2, input, "D", -500, -200, -300, -200
-                pin: 7, output, "Q", 500, -200, 300, -200
-                label: params.refdes, 0, -250, anchor="center", vanchor="center"
+                pin: 1, "C", "input", -500, 200, -300, 200
+                pin: 2, "D", "input", -500, -200, -300, -200
+                pin: 7, "Q", "output", 500, -200, 300, -200
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -300, -300, 600, 600
-                pin: 3, output, "Q", 500, -200, 300, -200
-                pin: 5, input, "C", -500, 200, -300, 200
-                pin: 6, input, "D", -500, -200, -300, -200
-                label: params.refdes, 0, -250, anchor="center", vanchor="center"
+                pin: 3, "Q", "output", 500, -200, 300, -200
+                pin: 5, "C", "input", -500, 200, -300, 200
+                pin: 6, "D", "input", -500, -200, -300, -200
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -300, 400, 600
-                pin: 4, power, "GND", 0, 500, 0, 300
-                pin: 8, power, "VCC", 0, -500, 0, -300
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 500, 0, 300
+                pin: 8, "VCC", "power_input", 0, -500, 0, -300
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         params:
             description: "Dual D Flip-Flop, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1707,29 +1707,29 @@ def _74LVC2G80():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -300, -300, 600, 600
-                pin: 1, input, "C", -500, 200, -300, 200
-                pin: 2, input, "D", -500, -200, -300, -200
-                pin: 7, output, "~{Q}", 500, -200, 300, -200
-                label: params.refdes, 0, -250, anchor="center", vanchor="center"
+                pin: 1, "C", "input", -500, 200, -300, 200
+                pin: 2, "D", "input", -500, -200, -300, -200
+                pin: 7, "~{Q}", "output", 500, -200, 300, -200
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -300, -300, 600, 600
-                pin: 3, output, "~{Q}", 500, -200, 300, -200
-                pin: 5, input, "C", -500, 200, -300, 200
-                pin: 6, input, "D", -500, -200, -300, -200
-                label: params.refdes, 0, -250, anchor="center", vanchor="center"
+                pin: 3, "~{Q}", "output", 500, -200, 300, -200
+                pin: 5, "C", "input", -500, 200, -300, 200
+                pin: 6, "D", "input", -500, -200, -300, -200
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -300, 400, 600
-                pin: 4, power, "GND", 0, 500, 0, 300
-                pin: 8, power, "VCC", 0, -500, 0, -300
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 500, 0, 300
+                pin: 8, "VCC", "power_input", 0, -500, 0, -300
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         params:
             description: "Dual D Flip-Flop, Negative Output, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1742,7 +1742,7 @@ def _74LVC2G86():
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 line: -300, -100, -250, -100
                 line: -300, 100, -250, 100
                 line: 0, -200, -300, -200
@@ -1751,14 +1751,14 @@ def _74LVC2G86():
                 arc: -549.994, 0, 320.152, 321.34, 38.66
                 arc: -78.811, -78.811, 289.736, 15.784, 74.216
                 arc: -71.309, 71.309, 280.524, 284.726, 345.274
-                pin: 1, input, -600, -100, -300, -100
-                pin: 2, input, -600, 100, -300, 100
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 2, "", "input", -600, 100, -300, 100, display_name=false
+                pin: 7, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 line: -300, -100, -250, -100
                 line: -300, 100, -250, 100
                 line: 0, -200, -300, -200
@@ -1767,18 +1767,18 @@ def _74LVC2G86():
                 arc: -549.994, 0, 320.152, 321.34, 38.66
                 arc: -78.811, -78.811, 289.736, 15.784, 74.216
                 arc: -71.309, 71.309, 280.524, 284.726, 345.274
-                pin: 3, output, 500, 0, 200, 0
-                pin: 5, input, -600, -100, -300, -100
-                pin: 6, input, -600, 100, -300, 100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 3, "", "output", 500, 0, 200, 0, display_name=false
+                pin: 5, "", "input", -600, -100, -300, -100, display_name=false
+                pin: 6, "", "input", -600, 100, -300, 100, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Dual XOR Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1791,35 +1791,35 @@ def _74LVC3G04():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 1, input, -600, 0, -300, 0
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 7, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 2, output, 500, 0, 200, 0
-                pin: 6, input, -600, 0, -300, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "", "output", 500, 0, 200, 0, display_name=false
+                pin: 6, "", "input", -600, 0, -300, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 3, input, -600, 0, -300, 0
-                pin: 5, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 5, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Triple NOT Gate, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1832,41 +1832,41 @@ def _74LVC3G06():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 line: -100, 50, 0, 50
                 path: "M", -50, -50, "L", -100, 0, "L", -50, 50, "L", 0, 0, "L", -50, -50
-                pin: 1, input, -600, 0, -300, 0
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 7, "", "open_collector", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 line: -100, 50, 0, 50
                 path: "M", -50, -50, "L", -100, 0, "L", -50, 50, "L", 0, 0, "L", -50, -50
-                pin: 2, output, 500, 0, 200, 0
-                pin: 6, input, -600, 0, -300, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "", "open_collector", 500, 0, 200, 0, display_name=false
+                pin: 6, "", "input", -600, 0, -300, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 line: -100, 50, 0, 50
                 path: "M", -50, -50, "L", -100, 0, "L", -50, 50, "L", 0, 0, "L", -50, -50
-                pin: 3, input, -600, 0, -300, 0
-                pin: 5, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 5, "", "open_collector", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Triple NOT Gate, Open Drain, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1879,41 +1879,41 @@ def _74LVC3G07():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 line: -100, 50, 0, 50
                 path: "M", -50, -50, "L", -100, 0, "L", -50, 50, "L", 0, 0, "L", -50, -50
-                pin: 1, input, -600, 0, -300, 0
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 7, "", "open_collector", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 line: -100, 50, 0, 50
                 path: "M", -50, -50, "L", -100, 0, "L", -50, 50, "L", 0, 0, "L", -50, -50
-                pin: 2, output, 500, 0, 200, 0
-                pin: 6, input, -600, 0, -300, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "", "open_collector", 500, 0, 200, 0, display_name=false
+                pin: 6, "", "input", -600, 0, -300, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 line: -100, 50, 0, 50
                 path: "M", -50, -50, "L", -100, 0, "L", -50, 50, "L", 0, 0, "L", -50, -50
-                pin: 3, input, -600, 0, -300, 0
-                pin: 5, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 5, "", "open_collector", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Triple Buffer, Open Drain, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -1926,41 +1926,41 @@ def _74LVC3G14():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 path: "M", -150, 50, "L", -100, 50, "L", -100, -50, "L", 0, -50
                 path: "M", -100, 50, "L", -50, 50, "L", -50, -50
-                pin: 1, input, -600, 0, -300, 0
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 7, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 path: "M", -150, 50, "L", -100, 50, "L", -100, -50, "L", 0, -50
                 path: "M", -100, 50, "L", -50, 50, "L", -50, -50
-                pin: 2, output, 500, 0, 200, 0
-                pin: 6, input, -600, 0, -300, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "", "output", 500, 0, 200, 0, display_name=false
+                pin: 6, "", "input", -600, 0, -300, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 path: "M", -150, 50, "L", -100, 50, "L", -100, -50, "L", 0, -50
                 path: "M", -100, 50, "L", -50, 50, "L", -50, -50
-                pin: 3, input, -600, 0, -300, 0
-                pin: 5, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 5, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Triple NOT Gate Schmitt, Low-Voltage CMOS"
             datasheet: "https://www.ti.com/lit/ds/symlink/sn74lvc3g14.pdf"
@@ -1973,41 +1973,41 @@ def _74LVC3G17():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 path: "M", -150, -50, "L", -100, -50, "L", -100, 50, "L", 0, 50
                 path: "M", -100, -50, "L", -50, -50, "L", -50, 50
-                pin: 1, input, -600, 0, -300, 0
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 7, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 path: "M", -150, -50, "L", -100, -50, "L", -100, 50, "L", 0, 50
                 path: "M", -100, -50, "L", -50, -50, "L", -50, 50
-                pin: 2, output, 500, 0, 200, 0
-                pin: 6, input, -600, 0, -300, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "", "output", 500, 0, 200, 0, display_name=false
+                pin: 6, "", "input", -600, 0, -300, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
                 path: "M", -150, -50, "L", -100, -50, "L", -100, 50, "L", 0, 50
                 path: "M", -100, -50, "L", -50, -50, "L", -50, 50
-                pin: 3, input, -600, 0, -300, 0
-                pin: 5, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 5, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Triple Buffer Schmitt, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -2020,35 +2020,35 @@ def _74LVC3G34():
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 1, input, -600, 0, -300, 0
-                pin: 7, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 7, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 2, output, 500, 0, 200, 0
-                pin: 6, input, -600, 0, -300, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "", "output", 500, 0, 200, 0, display_name=false
+                pin: 6, "", "input", -600, 0, -300, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 path: "M", -300, -250, "L", -300, 250, "L", 200, 0, "L", -300, -250
-                pin: 3, input, -600, 0, -300, 0
-                pin: 5, output, 500, 0, 200, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "", "input", -600, 0, -300, 0, display_name=false
+                pin: 5, "", "output", 500, 0, 200, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -200, -200, 400, 400
-                pin: 4, power, "GND", 0, 400, 0, 200
-                pin: 8, power, "VCC", 0, -400, 0, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 4, "GND", "power_reference", 0, 400, 0, 200
+                pin: 8, "VCC", "power_input", 0, -400, 0, -200
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             description: "Triple Buffer, Low-Voltage CMOS"
             datasheet: "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
@@ -2060,7 +2060,7 @@ def Inverter_Schmitt_Dual():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             path: "M", -60, -130, "L", 20, -80, "L", -60, -30, "L", -60, -130
             line: -60, -80, -150, -80
@@ -2074,13 +2074,13 @@ def Inverter_Schmitt_Dual():
             line: 50, 80, 150, 80
             circle: 35, -80, 15
             circle: 35, 80, 15
-            pin: 1, input, "1A", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, input, "2A", -400, 100, -300, 100
-            pin: 4, output, "2Y", 400, 100, 300, 100
-            pin: 5, power, "V_{CC}", 0, -400, 0, -300
-            pin: 6, output, "1Y", 400, -100, 300, -100
-            label: params.refdes, 100, -500, anchor="center", vanchor="center"
+            pin: 1, "1A", "input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "2A", "input", -400, 100, -300, 100
+            pin: 4, "2Y", "output", 400, 100, 300, 100
+            pin: 5, "V_{CC}", "power_input", 0, -400, 0, -300
+            pin: 6, "1Y", "output", 400, -100, 300, -100
+            label: params.refdes, 100, -500, anchor="middle", vanchor="middle"
         params:
             description: "Dual schmitt inverter"
             value: "Inverter_Schmitt_Dual"
@@ -2091,14 +2091,14 @@ def NC7SVU04P5X():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -200, -300, "L", -200, 300, "L", 400, 0, "L", -200, -300
             circle: 450, 0, 50
-            pin: 2, input, -400, 0, -200, 0
-            pin: 3, power, "GND", 0, 400, 0, 200
-            pin: 4, output, 700, 0, 500, 0
-            pin: 5, power, "VCC", 0, -400, 0, -200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 2, "", "input", -400, 0, -200, 0, display_name=false
+            pin: 3, "GND", "power_reference", 0, 400, 0, 200
+            pin: 4, "", "output", 700, 0, 500, 0, display_name=false
+            pin: 5, "VCC", "power_input", 0, -400, 0, -200
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "High-Speed Logic Inverter, SOT-353"
@@ -2111,14 +2111,14 @@ def NC7SZ125M5X():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 1, input, "~{OE}", -400, 100, -200, 100
-            pin: 2, input, "A", -400, -100, -200, -100
-            pin: 3, power, "GND", 0, 400, 0, 200
-            pin: 4, output, "Y", 400, -100, 200, -100
-            pin: 5, power, "VCC", 0, -400, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "~{OE}", "input", -400, 100, -200, 100
+            pin: 2, "A", "input", -400, -100, -200, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 200
+            pin: 4, "Y", "output", 400, -100, 200, -100
+            pin: 5, "VCC", "power_input", 0, -400, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "TinyLogic UHS Buffer, Tri-State Output, SOT-23-5"

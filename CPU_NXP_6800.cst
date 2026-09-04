@@ -5,47 +5,47 @@ def MC6800():
     return create component:
         pins: 38
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1300, 800, 2600
-            pin: 1, power, "VSS", -100, 1400, -100, 1300
-            pin: 2, input, "~{HALT}", -500, 100, -400, 100
-            pin: 3, input, "Phi1", -500, -300, -400, -300
-            pin: 4, input, "~{IRQ}", -500, 200, -400, 200
-            pin: 5, output, "VMA", 500, 600, 400, 600
-            pin: 6, input, "~{NMI}", -500, 0, -400, 0
-            pin: 7, output, "BA", 500, 500, 400, 500
-            pin: 8, power, "VCC", 0, -1400, 0, -1300
-            pin: 9, output, "A0", 500, -1200, 400, -1200
-            pin: 10, output, "A1", 500, -1100, 400, -1100
-            pin: 11, output, "A2", 500, -1000, 400, -1000
-            pin: 12, output, "A3", 500, -900, 400, -900
-            pin: 13, output, "A4", 500, -800, 400, -800
-            pin: 14, output, "A5", 500, -700, 400, -700
-            pin: 15, output, "A6", 500, -600, 400, -600
-            pin: 16, output, "A7", 500, -500, 400, -500
-            pin: 17, output, "A8", 500, -400, 400, -400
-            pin: 18, output, "A9", 500, -300, 400, -300
-            pin: 19, output, "A10", 500, -200, 400, -200
-            pin: 20, output, "A11", 500, -100, 400, -100
-            pin: 21, power, "VSS", 100, 1400, 100, 1300
-            pin: 22, output, "A12", 500, 0, 400, 0
-            pin: 23, output, "A13", 500, 100, 400, 100
-            pin: 24, output, "A14", 500, 200, 400, 200
-            pin: 25, output, "A15", 500, 300, 400, 300
-            pin: 26, io, "D7", -500, -500, -400, -500
-            pin: 27, io, "D6", -500, -600, -400, -600
-            pin: 28, io, "D5", -500, -700, -400, -700
-            pin: 29, io, "D4", -500, -800, -400, -800
-            pin: 30, io, "D3", -500, -900, -400, -900
-            pin: 31, io, "D2", -500, -1000, -400, -1000
-            pin: 32, io, "D1", -500, -1100, -400, -1100
-            pin: 33, io, "D0", -500, -1200, -400, -1200
-            pin: 34, output, "R/~{W}", 500, 700, 400, 700
-            pin: 36, input, "DBE", -500, 400, -400, 400
-            pin: 37, input, "Phi2", -500, -200, -400, -200
-            pin: 39, input, "TSC", -500, 300, -400, 300
-            pin: 40, input, "~{RESET}", -500, -100, -400, -100
-            label: params.refdes, -350, -1350, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", -100, 1400, -100, 1300
+            pin: 2, "~{HALT}", "input", -500, 100, -400, 100
+            pin: 3, "Phi1", "input", -500, -300, -400, -300
+            pin: 4, "~{IRQ}", "input", -500, 200, -400, 200
+            pin: 5, "VMA", "output", 500, 600, 400, 600
+            pin: 6, "~{NMI}", "input", -500, 0, -400, 0
+            pin: 7, "BA", "output", 500, 500, 400, 500
+            pin: 8, "VCC", "power_input", 0, -1400, 0, -1300
+            pin: 9, "A0", "output", 500, -1200, 400, -1200
+            pin: 10, "A1", "output", 500, -1100, 400, -1100
+            pin: 11, "A2", "output", 500, -1000, 400, -1000
+            pin: 12, "A3", "output", 500, -900, 400, -900
+            pin: 13, "A4", "output", 500, -800, 400, -800
+            pin: 14, "A5", "output", 500, -700, 400, -700
+            pin: 15, "A6", "output", 500, -600, 400, -600
+            pin: 16, "A7", "output", 500, -500, 400, -500
+            pin: 17, "A8", "output", 500, -400, 400, -400
+            pin: 18, "A9", "output", 500, -300, 400, -300
+            pin: 19, "A10", "output", 500, -200, 400, -200
+            pin: 20, "A11", "output", 500, -100, 400, -100
+            pin: 21, "VSS", "power_reference", 100, 1400, 100, 1300
+            pin: 22, "A12", "output", 500, 0, 400, 0
+            pin: 23, "A13", "output", 500, 100, 400, 100
+            pin: 24, "A14", "output", 500, 200, 400, 200
+            pin: 25, "A15", "output", 500, 300, 400, 300
+            pin: 26, "D7", "io", -500, -500, -400, -500
+            pin: 27, "D6", "io", -500, -600, -400, -600
+            pin: 28, "D5", "io", -500, -700, -400, -700
+            pin: 29, "D4", "io", -500, -800, -400, -800
+            pin: 30, "D3", "io", -500, -900, -400, -900
+            pin: 31, "D2", "io", -500, -1000, -400, -1000
+            pin: 32, "D1", "io", -500, -1100, -400, -1100
+            pin: 33, "D0", "io", -500, -1200, -400, -1200
+            pin: 34, "R/~{W}", "output", 500, 700, 400, 700
+            pin: 36, "DBE", "input", -500, 400, -400, 400
+            pin: 37, "Phi2", "input", -500, -200, -400, -200
+            pin: 39, "TSC", "input", -500, 300, -400, 300
+            pin: 40, "~{RESET}", "input", -500, -100, -400, -100
+            label: params.refdes, -350, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "8-Bit Microprocessing unit 1.0MHz, DIP-40"
@@ -58,48 +58,48 @@ def MC6802():
     return create component:
         pins: 39
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1300, 800, 2600
-            pin: 2, input, "~{HALT}", -500, 100, -400, 100
-            pin: 3, input, "MR", -500, -300, -400, -300
-            pin: 4, input, "~{IRQ}", -500, 200, -400, 200
-            pin: 5, output, "VMA", 500, 600, 400, 600
-            pin: 6, input, "~{NMI}", -500, 0, -400, 0
-            pin: 7, output, "BA", 500, 500, 400, 500
-            pin: 8, power, "VCC", 100, -1400, 100, -1300
-            pin: 9, output, "A0", 500, -1200, 400, -1200
-            pin: 10, output, "A1", 500, -1100, 400, -1100
-            pin: 11, output, "A2", 500, -1000, 400, -1000
-            pin: 12, output, "A3", 500, -900, 400, -900
-            pin: 13, output, "A4", 500, -800, 400, -800
-            pin: 14, output, "A5", 500, -700, 400, -700
-            pin: 15, output, "A6", 500, -600, 400, -600
-            pin: 16, output, "A7", 500, -500, 400, -500
-            pin: 17, output, "A8", 500, -400, 400, -400
-            pin: 18, output, "A9", 500, -300, 400, -300
-            pin: 19, output, "A10", 500, -200, 400, -200
-            pin: 20, output, "A11", 500, -100, 400, -100
-            pin: 21, power, "VSS", 0, 1400, 0, 1300
-            pin: 22, output, "A12", 500, 0, 400, 0
-            pin: 23, output, "A13", 500, 100, 400, 100
-            pin: 24, output, "A14", 500, 200, 400, 200
-            pin: 25, output, "A15", 500, 300, 400, 300
-            pin: 26, io, "D7", -500, -500, -400, -500
-            pin: 27, io, "D6", -500, -600, -400, -600
-            pin: 28, io, "D5", -500, -700, -400, -700
-            pin: 29, io, "D4", -500, -800, -400, -800
-            pin: 30, io, "D3", -500, -900, -400, -900
-            pin: 31, io, "D2", -500, -1000, -400, -1000
-            pin: 32, io, "D1", -500, -1100, -400, -1100
-            pin: 33, io, "D0", -500, -1200, -400, -1200
-            pin: 34, output, "R/~{W}", 500, 700, 400, 700
-            pin: 35, power, "VCC_STANDBY", -100, -1400, -100, -1300
-            pin: 36, input, "RE", -500, -200, -400, -200
-            pin: 37, output, "E", 500, 900, 400, 900
-            pin: 38, "XTAL", -500, 900, -400, 900
-            pin: 39, "EXTAL", -500, 1000, -400, 1000
-            pin: 40, input, "~{RESET}", -500, -100, -400, -100
-            label: params.refdes, -350, -1350, anchor="center", vanchor="center"
+            pin: 2, "~{HALT}", "input", -500, 100, -400, 100
+            pin: 3, "MR", "input", -500, -300, -400, -300
+            pin: 4, "~{IRQ}", "input", -500, 200, -400, 200
+            pin: 5, "VMA", "output", 500, 600, 400, 600
+            pin: 6, "~{NMI}", "input", -500, 0, -400, 0
+            pin: 7, "BA", "output", 500, 500, 400, 500
+            pin: 8, "VCC", "power_input", 100, -1400, 100, -1300
+            pin: 9, "A0", "output", 500, -1200, 400, -1200
+            pin: 10, "A1", "output", 500, -1100, 400, -1100
+            pin: 11, "A2", "output", 500, -1000, 400, -1000
+            pin: 12, "A3", "output", 500, -900, 400, -900
+            pin: 13, "A4", "output", 500, -800, 400, -800
+            pin: 14, "A5", "output", 500, -700, 400, -700
+            pin: 15, "A6", "output", 500, -600, 400, -600
+            pin: 16, "A7", "output", 500, -500, 400, -500
+            pin: 17, "A8", "output", 500, -400, 400, -400
+            pin: 18, "A9", "output", 500, -300, 400, -300
+            pin: 19, "A10", "output", 500, -200, 400, -200
+            pin: 20, "A11", "output", 500, -100, 400, -100
+            pin: 21, "VSS", "power_reference", 0, 1400, 0, 1300
+            pin: 22, "A12", "output", 500, 0, 400, 0
+            pin: 23, "A13", "output", 500, 100, 400, 100
+            pin: 24, "A14", "output", 500, 200, 400, 200
+            pin: 25, "A15", "output", 500, 300, 400, 300
+            pin: 26, "D7", "io", -500, -500, -400, -500
+            pin: 27, "D6", "io", -500, -600, -400, -600
+            pin: 28, "D5", "io", -500, -700, -400, -700
+            pin: 29, "D4", "io", -500, -800, -400, -800
+            pin: 30, "D3", "io", -500, -900, -400, -900
+            pin: 31, "D2", "io", -500, -1000, -400, -1000
+            pin: 32, "D1", "io", -500, -1100, -400, -1100
+            pin: 33, "D0", "io", -500, -1200, -400, -1200
+            pin: 34, "R/~{W}", "output", 500, 700, 400, 700
+            pin: 35, "VCC_STANDBY", "power_input", -100, -1400, -100, -1300
+            pin: 36, "RE", "input", -500, -200, -400, -200
+            pin: 37, "E", "output", 500, 900, 400, 900
+            pin: 38, "XTAL", "passive", -500, 900, -400, 900
+            pin: 39, "EXTAL", "passive", -500, 1000, -400, 1000
+            pin: 40, "~{RESET}", "input", -500, -100, -400, -100
+            label: params.refdes, -350, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "8-Bit Microprocessing unit 1.0MHz, DIP-40"
@@ -112,49 +112,49 @@ def MC6809():
     return create component:
         pins: 40
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1300, 800, 2600
-            pin: 1, power, "VSS", 0, 1400, 0, 1300
-            pin: 2, input, "~{NMI}", -500, -200, -400, -200
-            pin: 3, input, "~{IRQ}", -500, -100, -400, -100
-            pin: 4, input, "~{FIRQ}", -500, 0, -400, 0
-            pin: 5, output, "BS", 500, 600, 400, 600
-            pin: 6, output, "BA", 500, 700, 400, 700
-            pin: 7, power, "VCC", 0, -1400, 0, -1300
-            pin: 8, output, "A0", 500, -1200, 400, -1200
-            pin: 9, output, "A1", 500, -1100, 400, -1100
-            pin: 10, output, "A2", 500, -1000, 400, -1000
-            pin: 11, output, "A3", 500, -900, 400, -900
-            pin: 12, output, "A4", 500, -800, 400, -800
-            pin: 13, output, "A5", 500, -700, 400, -700
-            pin: 14, output, "A6", 500, -600, 400, -600
-            pin: 15, output, "A7", 500, -500, 400, -500
-            pin: 16, output, "A8", 500, -400, 400, -400
-            pin: 17, output, "A9", 500, -300, 400, -300
-            pin: 18, output, "A10", 500, -200, 400, -200
-            pin: 19, output, "A11", 500, -100, 400, -100
-            pin: 20, output, "A12", 500, 0, 400, 0
-            pin: 21, output, "A13", 500, 100, 400, 100
-            pin: 22, output, "A14", 500, 200, 400, 200
-            pin: 23, output, "A15", 500, 300, 400, 300
-            pin: 24, io, "D7", -500, -500, -400, -500
-            pin: 25, io, "D6", -500, -600, -400, -600
-            pin: 26, io, "D5", -500, -700, -400, -700
-            pin: 27, io, "D4", -500, -800, -400, -800
-            pin: 28, io, "D3", -500, -900, -400, -900
-            pin: 29, io, "D2", -500, -1000, -400, -1000
-            pin: 30, io, "D1", -500, -1100, -400, -1100
-            pin: 31, io, "D0", -500, -1200, -400, -1200
-            pin: 32, output, "R/~{W}", 500, 500, 400, 500
-            pin: 33, input, "~{DMA/BREQ}", -500, 500, -400, 500
-            pin: 34, output, "E", 500, 900, 400, 900
-            pin: 35, output, "Q", 500, 1000, 400, 1000
-            pin: 36, input, "MRDY", -500, 900, -400, 900
-            pin: 37, input, "~{RESET}", -500, -300, -400, -300
-            pin: 38, input, "EXTAL", -500, 1100, -400, 1100
-            pin: 39, input, "XTAL", -500, 1000, -400, 1000
-            pin: 40, input, "~{HALT}", -500, 600, -400, 600
-            label: params.refdes, -300, -1350, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 0, 1400, 0, 1300
+            pin: 2, "~{NMI}", "input", -500, -200, -400, -200
+            pin: 3, "~{IRQ}", "input", -500, -100, -400, -100
+            pin: 4, "~{FIRQ}", "input", -500, 0, -400, 0
+            pin: 5, "BS", "output", 500, 600, 400, 600
+            pin: 6, "BA", "output", 500, 700, 400, 700
+            pin: 7, "VCC", "power_input", 0, -1400, 0, -1300
+            pin: 8, "A0", "output", 500, -1200, 400, -1200
+            pin: 9, "A1", "output", 500, -1100, 400, -1100
+            pin: 10, "A2", "output", 500, -1000, 400, -1000
+            pin: 11, "A3", "output", 500, -900, 400, -900
+            pin: 12, "A4", "output", 500, -800, 400, -800
+            pin: 13, "A5", "output", 500, -700, 400, -700
+            pin: 14, "A6", "output", 500, -600, 400, -600
+            pin: 15, "A7", "output", 500, -500, 400, -500
+            pin: 16, "A8", "output", 500, -400, 400, -400
+            pin: 17, "A9", "output", 500, -300, 400, -300
+            pin: 18, "A10", "output", 500, -200, 400, -200
+            pin: 19, "A11", "output", 500, -100, 400, -100
+            pin: 20, "A12", "output", 500, 0, 400, 0
+            pin: 21, "A13", "output", 500, 100, 400, 100
+            pin: 22, "A14", "output", 500, 200, 400, 200
+            pin: 23, "A15", "output", 500, 300, 400, 300
+            pin: 24, "D7", "io", -500, -500, -400, -500
+            pin: 25, "D6", "io", -500, -600, -400, -600
+            pin: 26, "D5", "io", -500, -700, -400, -700
+            pin: 27, "D4", "io", -500, -800, -400, -800
+            pin: 28, "D3", "io", -500, -900, -400, -900
+            pin: 29, "D2", "io", -500, -1000, -400, -1000
+            pin: 30, "D1", "io", -500, -1100, -400, -1100
+            pin: 31, "D0", "io", -500, -1200, -400, -1200
+            pin: 32, "R/~{W}", "output", 500, 500, 400, 500
+            pin: 33, "~{DMA/BREQ}", "input", -500, 500, -400, 500
+            pin: 34, "E", "output", 500, 900, 400, 900
+            pin: 35, "Q", "output", 500, 1000, 400, 1000
+            pin: 36, "MRDY", "input", -500, 900, -400, 900
+            pin: 37, "~{RESET}", "input", -500, -300, -400, -300
+            pin: 38, "EXTAL", "input", -500, 1100, -400, 1100
+            pin: 39, "XTAL", "input", -500, 1000, -400, 1000
+            pin: 40, "~{HALT}", "input", -500, 600, -400, 600
+            label: params.refdes, -300, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "8-Bit Microprocessing unit 1.0MHz, DIP-40"
@@ -167,49 +167,49 @@ def MC6809E():
     return create component:
         pins: 40
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1300, 800, 2600
-            pin: 1, power, "VSS", 0, 1400, 0, 1300
-            pin: 2, input, "~{NMI}", -500, -200, -400, -200
-            pin: 3, input, "~{IRQ}", -500, -100, -400, -100
-            pin: 4, input, "~{FIRQ}", -500, 0, -400, 0
-            pin: 5, output, "BS", 500, 1000, 400, 1000
-            pin: 6, output, "BA", 500, 900, 400, 900
-            pin: 7, power, "VCC", 0, -1400, 0, -1300
-            pin: 8, output, "A0", 500, -1200, 400, -1200
-            pin: 9, output, "A1", 500, -1100, 400, -1100
-            pin: 10, output, "A2", 500, -1000, 400, -1000
-            pin: 11, output, "A3", 500, -900, 400, -900
-            pin: 12, output, "A4", 500, -800, 400, -800
-            pin: 13, output, "A5", 500, -700, 400, -700
-            pin: 14, output, "A6", 500, -600, 400, -600
-            pin: 15, output, "A7", 500, -500, 400, -500
-            pin: 16, output, "A8", 500, -400, 400, -400
-            pin: 17, output, "A9", 500, -300, 400, -300
-            pin: 18, output, "A10", 500, -200, 400, -200
-            pin: 19, output, "A11", 500, -100, 400, -100
-            pin: 20, output, "A12", 500, 0, 400, 0
-            pin: 21, output, "A13", 500, 100, 400, 100
-            pin: 22, output, "A14", 500, 200, 400, 200
-            pin: 23, output, "A15", 500, 300, 400, 300
-            pin: 24, io, "D7", -500, -500, -400, -500
-            pin: 25, io, "D6", -500, -600, -400, -600
-            pin: 26, io, "D5", -500, -700, -400, -700
-            pin: 27, io, "D4", -500, -800, -400, -800
-            pin: 28, io, "D3", -500, -900, -400, -900
-            pin: 29, io, "D2", -500, -1000, -400, -1000
-            pin: 30, io, "D1", -500, -1100, -400, -1100
-            pin: 31, io, "D0", -500, -1200, -400, -1200
-            pin: 32, output, "R/~{W}", 500, 700, 400, 700
-            pin: 33, output, "BUSY", 500, 1100, 400, 1100
-            pin: 34, input, "E", -500, 1000, -400, 1000
-            pin: 35, input, "Q", -500, 1100, -400, 1100
-            pin: 36, output, "AVMA", 500, 600, 400, 600
-            pin: 37, input, "~{RESET}", -500, -300, -400, -300
-            pin: 38, output, "LIC", 500, 500, 400, 500
-            pin: 39, input, "TSC", 500, 800, 400, 800
-            pin: 40, input, "~{HALT}", -500, 500, -400, 500
-            label: params.refdes, -300, -1360, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 0, 1400, 0, 1300
+            pin: 2, "~{NMI}", "input", -500, -200, -400, -200
+            pin: 3, "~{IRQ}", "input", -500, -100, -400, -100
+            pin: 4, "~{FIRQ}", "input", -500, 0, -400, 0
+            pin: 5, "BS", "output", 500, 1000, 400, 1000
+            pin: 6, "BA", "output", 500, 900, 400, 900
+            pin: 7, "VCC", "power_input", 0, -1400, 0, -1300
+            pin: 8, "A0", "output", 500, -1200, 400, -1200
+            pin: 9, "A1", "output", 500, -1100, 400, -1100
+            pin: 10, "A2", "output", 500, -1000, 400, -1000
+            pin: 11, "A3", "output", 500, -900, 400, -900
+            pin: 12, "A4", "output", 500, -800, 400, -800
+            pin: 13, "A5", "output", 500, -700, 400, -700
+            pin: 14, "A6", "output", 500, -600, 400, -600
+            pin: 15, "A7", "output", 500, -500, 400, -500
+            pin: 16, "A8", "output", 500, -400, 400, -400
+            pin: 17, "A9", "output", 500, -300, 400, -300
+            pin: 18, "A10", "output", 500, -200, 400, -200
+            pin: 19, "A11", "output", 500, -100, 400, -100
+            pin: 20, "A12", "output", 500, 0, 400, 0
+            pin: 21, "A13", "output", 500, 100, 400, 100
+            pin: 22, "A14", "output", 500, 200, 400, 200
+            pin: 23, "A15", "output", 500, 300, 400, 300
+            pin: 24, "D7", "io", -500, -500, -400, -500
+            pin: 25, "D6", "io", -500, -600, -400, -600
+            pin: 26, "D5", "io", -500, -700, -400, -700
+            pin: 27, "D4", "io", -500, -800, -400, -800
+            pin: 28, "D3", "io", -500, -900, -400, -900
+            pin: 29, "D2", "io", -500, -1000, -400, -1000
+            pin: 30, "D1", "io", -500, -1100, -400, -1100
+            pin: 31, "D0", "io", -500, -1200, -400, -1200
+            pin: 32, "R/~{W}", "output", 500, 700, 400, 700
+            pin: 33, "BUSY", "output", 500, 1100, 400, 1100
+            pin: 34, "E", "input", -500, 1000, -400, 1000
+            pin: 35, "Q", "input", -500, 1100, -400, 1100
+            pin: 36, "AVMA", "output", 500, 600, 400, 600
+            pin: 37, "~{RESET}", "input", -500, -300, -400, -300
+            pin: 38, "LIC", "output", 500, 500, 400, 500
+            pin: 39, "TSC", "input", 500, 800, 400, 800
+            pin: 40, "~{HALT}", "input", -500, 500, -400, 500
+            label: params.refdes, -300, -1360, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "8-Bit Microprocessing unit 1.0MHz, DIP-40"

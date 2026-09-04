@@ -5,17 +5,17 @@ def TMF8820():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, power, "VDD", 0, -600, 0, -500
-            pin: 2, power, "GND", 0, 600, 0, 500
-            pin: 3, io, "GPIO0", -400, -300, -300, -300
-            pin: 4, output, "INT", -400, 200, -300, 200
-            pin: 5, input, "SCL", -400, 100, -300, 100
-            pin: 6, io, "SDA", -400, 0, -300, 0
-            pin: 9, input, "EN", -400, 300, -300, 300
-            pin: 10, io, "GPIO1", -400, -200, -300, -200
-            label: params.refdes, -250, -550, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -600, 0, -500
+            pin: 2, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "GPIO0", "io", -400, -300, -300, -300
+            pin: 4, "INT", "open_collector", -400, 200, -300, 200
+            pin: 5, "SCL", "input", -400, 100, -300, 100
+            pin: 6, "SDA", "io", -400, 0, -300, 0
+            pin: 9, "EN", "input", -400, 300, -300, 300
+            pin: 10, "GPIO1", "io", -400, -200, -300, -200
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor_Distance:AMS_OLGA12"
             description: "5m distance ranging ToF sensor, 3x3 zones, LGA-12"
@@ -28,17 +28,17 @@ def VL53L1CXV0FY1():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, power, "AVDDVCSEL", 100, -600, 100, -500
-            pin: 2, power, "AVSSVCSEL", 100, 600, 100, 500
-            pin: 3, power, "GND", 0, 600, 0, 500
-            pin: 5, input, "XSHUT", -400, 300, -300, 300
-            pin: 7, output, "GPIO1", -400, -200, -300, -200
-            pin: 9, io, "SDA", -400, 0, -300, 0
-            pin: 10, input, "SCL", -400, 100, -300, 100
-            pin: 11, power, "AVDD", 0, -600, 0, -500
-            label: params.refdes, -250, -550, anchor="center", vanchor="center"
+            pin: 1, "AVDDVCSEL", "power_input", 100, -600, 100, -500
+            pin: 2, "AVSSVCSEL", "power_input", 100, 600, 100, 500
+            pin: 3, "GND", "power_reference", 0, 600, 0, 500
+            pin: 5, "XSHUT", "input", -400, 300, -300, 300
+            pin: 7, "GPIO1", "open_collector", -400, -200, -300, -200
+            pin: 9, "SDA", "io", -400, 0, -300, 0
+            pin: 10, "SCL", "input", -400, 100, -300, 100
+            pin: 11, "AVDD", "power_input", 0, -600, 0, -500
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor_Distance:ST_VL53L1x"
             description: "4m distance ranging ToF sensor, Optical LGA12"

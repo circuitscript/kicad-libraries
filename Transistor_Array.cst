@@ -5,11 +5,11 @@ def A2982():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 900
             rect: -20, 130, 40, 10
             path: "M", -130, 0, "L", -100, 0, "L", -100, -40, "L", -30, 0, "L", -100, 40, "L", -100, 0
-            lineWidth: 10
+            line_width: 10
             line: -70, -110, -70, -110
             line: -70, -80, -70, -80
             line: -70, -50, -70, -50
@@ -18,29 +18,29 @@ def A2982():
             line: -70, 110, -70, 110
             line: -30, 0, 70, 0
             line: -20, 50, 20, 50
-            lineWidth: 20
+            line_width: 20
             line: 0, 0, 0, 0
             line: 0, 0, 0, 130
             path: "M", 0, 50, "L", -20, 90, "L", 20, 90, "L", 0, 50
-            pin: 1, input, "IN1", -400, -300, -300, -300
-            pin: 2, input, "IN2", -400, -200, -300, -200
-            pin: 3, input, "IN3", -400, -100, -300, -100
-            pin: 4, input, "IN4", -400, 0, -300, 0
-            pin: 5, input, "IN5", -400, 100, -300, 100
-            pin: 6, input, "IN6", -400, 200, -300, 200
-            pin: 7, input, "IN7", -400, 300, -300, 300
-            pin: 8, input, "IN8", -400, 400, -300, 400
-            pin: 9, power, "+VS", 0, -500, 0, -400
-            pin: 12, power, "GND", 0, 600, 0, 500
-            pin: 13, output, "OUT8", 400, 400, 300, 400
-            pin: 14, output, "OUT7", 400, 300, 300, 300
-            pin: 15, output, "OUT6", 400, 200, 300, 200
-            pin: 16, output, "OUT5", 400, 100, 300, 100
-            pin: 17, output, "OUT4", 400, 0, 300, 0
-            pin: 18, output, "OUT3", 400, -100, 300, -100
-            pin: 19, output, "OUT2", 400, -200, 300, -200
-            pin: 20, output, "OUT1", 400, -300, 300, -300
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "IN1", "input", -400, -300, -300, -300
+            pin: 2, "IN2", "input", -400, -200, -300, -200
+            pin: 3, "IN3", "input", -400, -100, -300, -100
+            pin: 4, "IN4", "input", -400, 0, -300, 0
+            pin: 5, "IN5", "input", -400, 100, -300, 100
+            pin: 6, "IN6", "input", -400, 200, -300, 200
+            pin: 7, "IN7", "input", -400, 300, -300, 300
+            pin: 8, "IN8", "input", -400, 400, -300, 400
+            pin: 9, "+VS", "power_input", 0, -500, 0, -400
+            pin: 12, "GND", "power_reference", 0, 600, 0, 500
+            pin: 13, "OUT8", "open_emitter", 400, 400, 300, 400
+            pin: 14, "OUT7", "open_emitter", 400, 300, 300, 300
+            pin: 15, "OUT6", "open_emitter", 400, 200, 300, 200
+            pin: 16, "OUT5", "open_emitter", 400, 100, 300, 100
+            pin: 17, "OUT4", "open_emitter", 400, 0, 300, 0
+            pin: 18, "OUT3", "open_emitter", 400, -100, 300, -100
+            pin: 19, "OUT2", "open_emitter", 400, -200, 300, -200
+            pin: 20, "OUT1", "open_emitter", 400, -300, 300, -300
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "8-Channel Source Driver, TTL DTL, PMOS or CMOS compatible, 500mA 50V output, SOIC-20W"
@@ -53,7 +53,7 @@ def MC1413D():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
             line: -180, -200, -140, -200
             path: "M", -140, -240, "L", -140, -160, "L", -80, -200, "L", -140, -240
@@ -66,23 +66,23 @@ def MC1413D():
             circle: -50, 0, 10
             circle: -50, 90, 10
             circle: -20, -200, 10
-            pin: 1, input, "I1", -400, -200, -300, -200
-            pin: 2, input, "I2", -400, -100, -300, -100
-            pin: 3, input, "I3", -400, 0, -300, 0
-            pin: 4, input, "I4", -400, 100, -300, 100
-            pin: 5, input, "I5", -400, 200, -300, 200
-            pin: 6, input, "I6", -400, 300, -300, 300
-            pin: 7, input, "I7", -400, 400, -300, 400
-            pin: 8, power, "GND", 0, 600, 0, 500
-            pin: 9, "COM", 400, -400, 300, -400
-            pin: 10, output, "O7", 400, 400, 300, 400
-            pin: 11, output, "O6", 400, 300, 300, 300
-            pin: 12, output, "O5", 400, 200, 300, 200
-            pin: 13, output, "O4", 400, 100, 300, 100
-            pin: 14, output, "O3", 400, 0, 300, 0
-            pin: 15, output, "O2", 400, -100, 300, -100
-            pin: 16, output, "O1", 400, -200, 300, -200
-            label: params.refdes, 0, -625, anchor="center", vanchor="center"
+            pin: 1, "I1", "input", -400, -200, -300, -200
+            pin: 2, "I2", "input", -400, -100, -300, -100
+            pin: 3, "I3", "input", -400, 0, -300, 0
+            pin: 4, "I4", "input", -400, 100, -300, 100
+            pin: 5, "I5", "input", -400, 200, -300, 200
+            pin: 6, "I6", "input", -400, 300, -300, 300
+            pin: 7, "I7", "input", -400, 400, -300, 400
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            pin: 9, "COM", "passive", 400, -400, 300, -400
+            pin: 10, "O7", "open_collector", 400, 400, 300, 400
+            pin: 11, "O6", "open_collector", 400, 300, 300, 300
+            pin: 12, "O5", "open_collector", 400, 200, 300, 200
+            pin: 13, "O4", "open_collector", 400, 100, 300, 100
+            pin: 14, "O3", "open_collector", 400, 0, 300, 0
+            pin: 15, "O2", "open_collector", 400, -100, 300, -100
+            pin: 16, "O1", "open_collector", 400, -200, 300, -200
+            label: params.refdes, 0, -625, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "High Voltage, High Current Darlington Transistor Arrays, SOIC-16"
@@ -95,7 +95,7 @@ def SN75468():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
             line: -180, -200, -140, -200
             path: "M", -140, -240, "L", -140, -160, "L", -80, -200, "L", -140, -240
@@ -108,23 +108,23 @@ def SN75468():
             circle: -50, 0, 10
             circle: -50, 90, 10
             circle: -20, -200, 10
-            pin: 1, input, "I1", -400, -200, -300, -200
-            pin: 2, input, "I2", -400, -100, -300, -100
-            pin: 3, input, "I3", -400, 0, -300, 0
-            pin: 4, input, "I4", -400, 100, -300, 100
-            pin: 5, input, "I5", -400, 200, -300, 200
-            pin: 6, input, "I6", -400, 300, -300, 300
-            pin: 7, input, "I7", -400, 400, -300, 400
-            pin: 8, power, "GND", 0, 600, 0, 500
-            pin: 9, "COM", 400, -400, 300, -400
-            pin: 10, output, "O7", 400, 400, 300, 400
-            pin: 11, output, "O6", 400, 300, 300, 300
-            pin: 12, output, "O5", 400, 200, 300, 200
-            pin: 13, output, "O4", 400, 100, 300, 100
-            pin: 14, output, "O3", 400, 0, 300, 0
-            pin: 15, output, "O2", 400, -100, 300, -100
-            pin: 16, output, "O1", 400, -200, 300, -200
-            label: params.refdes, 0, -625, anchor="center", vanchor="center"
+            pin: 1, "I1", "input", -400, -200, -300, -200
+            pin: 2, "I2", "input", -400, -100, -300, -100
+            pin: 3, "I3", "input", -400, 0, -300, 0
+            pin: 4, "I4", "input", -400, 100, -300, 100
+            pin: 5, "I5", "input", -400, 200, -300, 200
+            pin: 6, "I6", "input", -400, 300, -300, 300
+            pin: 7, "I7", "input", -400, 400, -300, 400
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            pin: 9, "COM", "passive", 400, -400, 300, -400
+            pin: 10, "O7", "open_collector", 400, 400, 300, 400
+            pin: 11, "O6", "open_collector", 400, 300, 300, 300
+            pin: 12, "O5", "open_collector", 400, 200, 300, 200
+            pin: 13, "O4", "open_collector", 400, 100, 300, 100
+            pin: 14, "O3", "open_collector", 400, 0, 300, 0
+            pin: 15, "O2", "open_collector", 400, -100, 300, -100
+            pin: 16, "O1", "open_collector", 400, -200, 300, -200
+            label: params.refdes, 0, -625, anchor="middle", vanchor="middle"
         params:
             description: "Higher Voltage, High Current Darlington Transistor Arrays, 5V CMOS/TTL-compatible input, SOIC16/SOIC16W/DIP16"
             datasheet: "http://www.ti.com/lit/ds/slrs023e/slrs023e.pdf"
@@ -136,11 +136,11 @@ def TBD62783A():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 900
             rect: -20, 130, 40, 10
             path: "M", -130, 0, "L", -100, 0, "L", -100, -40, "L", -30, 0, "L", -100, 40, "L", -100, 0
-            lineWidth: 10
+            line_width: 10
             line: -70, -110, -70, -110
             line: -70, -80, -70, -80
             line: -70, -50, -70, -50
@@ -149,29 +149,29 @@ def TBD62783A():
             line: -70, 110, -70, 110
             line: -30, 0, 70, 0
             line: -20, 50, 20, 50
-            lineWidth: 20
+            line_width: 20
             line: 0, 0, 0, 0
             line: 0, 0, 0, 130
             path: "M", 0, 50, "L", -20, 90, "L", 20, 90, "L", 0, 50
-            pin: 1, input, "I1", -400, -300, -300, -300
-            pin: 2, input, "I2", -400, -200, -300, -200
-            pin: 3, input, "I3", -400, -100, -300, -100
-            pin: 4, input, "I4", -400, 0, -300, 0
-            pin: 5, input, "I5", -400, 100, -300, 100
-            pin: 6, input, "I6", -400, 200, -300, 200
-            pin: 7, input, "I7", -400, 300, -300, 300
-            pin: 8, input, "I8", -400, 400, -300, 400
-            pin: 9, power, "VCC", 0, -500, 0, -400
-            pin: 10, power, "GND", 0, 600, 0, 500
-            pin: 11, output, "O8", 400, 400, 300, 400
-            pin: 12, output, "O7", 400, 300, 300, 300
-            pin: 13, output, "O6", 400, 200, 300, 200
-            pin: 14, output, "O5", 400, 100, 300, 100
-            pin: 15, output, "O4", 400, 0, 300, 0
-            pin: 16, output, "O3", 400, -100, 300, -100
-            pin: 17, output, "O2", 400, -200, 300, -200
-            pin: 18, output, "O1", 400, -300, 300, -300
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "I1", "input", -400, -300, -300, -300
+            pin: 2, "I2", "input", -400, -200, -300, -200
+            pin: 3, "I3", "input", -400, -100, -300, -100
+            pin: 4, "I4", "input", -400, 0, -300, 0
+            pin: 5, "I5", "input", -400, 100, -300, 100
+            pin: 6, "I6", "input", -400, 200, -300, 200
+            pin: 7, "I7", "input", -400, 300, -300, 300
+            pin: 8, "I8", "input", -400, 400, -300, 400
+            pin: 9, "VCC", "power_input", 0, -500, 0, -400
+            pin: 10, "GND", "power_reference", 0, 600, 0, 500
+            pin: 11, "O8", "open_emitter", 400, 400, 300, 400
+            pin: 12, "O7", "open_emitter", 400, 300, 300, 300
+            pin: 13, "O6", "open_emitter", 400, 200, 300, 200
+            pin: 14, "O5", "open_emitter", 400, 100, 300, 100
+            pin: 15, "O4", "open_emitter", 400, 0, 300, 0
+            pin: 16, "O3", "open_emitter", 400, -100, 300, -100
+            pin: 17, "O2", "open_emitter", 400, -200, 300, -200
+            pin: 18, "O1", "open_emitter", 400, -300, 300, -300
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             description: "8-Channel Source Type Transistor Array, TTL and CMOS compatible, 500mA, 50V, DIP-18/SOP-18/SSOP-18/SOIC-18W"
             datasheet: "http://toshiba.semicon-storage.com/info/docget.jsp?did=30523&prodName=TBD62783APG"
@@ -183,12 +183,12 @@ def TBD62785APG():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 900
             rect: -20, 130, 40, 10
             line: -160, 0, -120, 0
             path: "M", -100, 0, "L", -100, 0, "L", -100, -40, "L", -30, 0, "L", -100, 40, "L", -100, 0
-            lineWidth: 10
+            line_width: 10
             line: -70, -110, -70, -110
             line: -70, -80, -70, -80
             line: -70, -50, -70, -50
@@ -197,30 +197,30 @@ def TBD62785APG():
             line: -70, 110, -70, 110
             line: -30, 0, 160, 0
             line: -20, 50, 20, 50
-            lineWidth: 20
+            line_width: 20
             line: 0, 0, 0, 0
             line: 0, 0, 0, 130
             path: "M", 0, 50, "L", -20, 90, "L", 20, 90, "L", 0, 50
             circle: -110, 0, 10
-            pin: 1, input, "I1", -400, -300, -300, -300
-            pin: 2, input, "I2", -400, -200, -300, -200
-            pin: 3, input, "I3", -400, -100, -300, -100
-            pin: 4, input, "I4", -400, 0, -300, 0
-            pin: 5, input, "I5", -400, 100, -300, 100
-            pin: 6, input, "I6", -400, 200, -300, 200
-            pin: 7, input, "I7", -400, 300, -300, 300
-            pin: 8, input, "I8", -400, 400, -300, 400
-            pin: 9, power, "VCC", 0, -500, 0, -400
-            pin: 10, power, "GND", 0, 600, 0, 500
-            pin: 11, output, "O8", 400, 400, 300, 400
-            pin: 12, output, "O7", 400, 300, 300, 300
-            pin: 13, output, "O6", 400, 200, 300, 200
-            pin: 14, output, "O5", 400, 100, 300, 100
-            pin: 15, output, "O4", 400, 0, 300, 0
-            pin: 16, output, "O3", 400, -100, 300, -100
-            pin: 17, output, "O2", 400, -200, 300, -200
-            pin: 18, output, "O1", 400, -300, 300, -300
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "I1", "input", -400, -300, -300, -300
+            pin: 2, "I2", "input", -400, -200, -300, -200
+            pin: 3, "I3", "input", -400, -100, -300, -100
+            pin: 4, "I4", "input", -400, 0, -300, 0
+            pin: 5, "I5", "input", -400, 100, -300, 100
+            pin: 6, "I6", "input", -400, 200, -300, 200
+            pin: 7, "I7", "input", -400, 300, -300, 300
+            pin: 8, "I8", "input", -400, 400, -300, 400
+            pin: 9, "VCC", "power_input", 0, -500, 0, -400
+            pin: 10, "GND", "power_reference", 0, 600, 0, 500
+            pin: 11, "O8", "open_emitter", 400, 400, 300, 400
+            pin: 12, "O7", "open_emitter", 400, 300, 300, 300
+            pin: 13, "O6", "open_emitter", 400, 200, 300, 200
+            pin: 14, "O5", "open_emitter", 400, 100, 300, 100
+            pin: 15, "O4", "open_emitter", 400, 0, 300, 0
+            pin: 16, "O3", "open_emitter", 400, -100, 300, -100
+            pin: 17, "O2", "open_emitter", 400, -200, 300, -200
+            pin: 18, "O1", "open_emitter", 400, -300, 300, -300
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-18_W7.62mm"
             description: "8-Channel Source Type Transistor Array, TTL and CMOS compatible, 500mA, 50V, DIP-18-18W"
@@ -233,7 +233,7 @@ def TPL7407LAPW():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
             line: -140, -200, -100, -200
             path: "M", -100, -240, "L", -100, -160, "L", -40, -200, "L", -100, -240
@@ -246,23 +246,23 @@ def TPL7407LAPW():
             circle: -50, 90, 10
             circle: -50, 180, 10
             circle: -30, -200, 10
-            pin: 1, input, "IN1", -400, -200, -300, -200
-            pin: 2, input, "IN2", -400, -100, -300, -100
-            pin: 3, input, "IN3", -400, 0, -300, 0
-            pin: 4, input, "IN4", -400, 100, -300, 100
-            pin: 5, input, "IN5", -400, 200, -300, 200
-            pin: 6, input, "IN6", -400, 300, -300, 300
-            pin: 7, input, "IN7", -400, 400, -300, 400
-            pin: 8, power, "GND", 0, 600, 0, 500
-            pin: 9, power, "COM", 0, -600, 0, -500
-            pin: 10, output, "OUT7", 400, 400, 300, 400
-            pin: 11, output, "OUT6", 400, 300, 300, 300
-            pin: 12, output, "OUT5", 400, 200, 300, 200
-            pin: 13, output, "OUT4", 400, 100, 300, 100
-            pin: 14, output, "OUT3", 400, 0, 300, 0
-            pin: 15, output, "OUT2", 400, -100, 300, -100
-            pin: 16, output, "OUT1", 400, -200, 300, -200
-            label: params.refdes, -320, -540, anchor="center", vanchor="center"
+            pin: 1, "IN1", "input", -400, -200, -300, -200
+            pin: 2, "IN2", "input", -400, -100, -300, -100
+            pin: 3, "IN3", "input", -400, 0, -300, 0
+            pin: 4, "IN4", "input", -400, 100, -300, 100
+            pin: 5, "IN5", "input", -400, 200, -300, 200
+            pin: 6, "IN6", "input", -400, 300, -300, 300
+            pin: 7, "IN7", "input", -400, 400, -300, 400
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            pin: 9, "COM", "power_input", 0, -600, 0, -500
+            pin: 10, "OUT7", "open_collector", 400, 400, 300, 400
+            pin: 11, "OUT6", "open_collector", 400, 300, 300, 300
+            pin: 12, "OUT5", "open_collector", 400, 200, 300, 200
+            pin: 13, "OUT4", "open_collector", 400, 100, 300, 100
+            pin: 14, "OUT3", "open_collector", 400, 0, 300, 0
+            pin: 15, "OUT2", "open_collector", 400, -100, 300, -100
+            pin: 16, "OUT1", "open_collector", 400, -200, 300, -200
+            label: params.refdes, -320, -540, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "7-Channel Low Side Driver, CMOS Improvement of Darlington Array, 30V, TSSOP-16"
@@ -275,7 +275,7 @@ def ULN2003():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
             line: -180, -200, -140, -200
             path: "M", -140, -240, "L", -140, -160, "L", -80, -200, "L", -140, -240
@@ -288,23 +288,23 @@ def ULN2003():
             circle: -50, 0, 10
             circle: -50, 90, 10
             circle: -20, -200, 10
-            pin: 1, input, "I1", -400, -200, -300, -200
-            pin: 2, input, "I2", -400, -100, -300, -100
-            pin: 3, input, "I3", -400, 0, -300, 0
-            pin: 4, input, "I4", -400, 100, -300, 100
-            pin: 5, input, "I5", -400, 200, -300, 200
-            pin: 6, input, "I6", -400, 300, -300, 300
-            pin: 7, input, "I7", -400, 400, -300, 400
-            pin: 8, power, "GND", 0, 600, 0, 500
-            pin: 9, "COM", 400, -400, 300, -400
-            pin: 10, output, "O7", 400, 400, 300, 400
-            pin: 11, output, "O6", 400, 300, 300, 300
-            pin: 12, output, "O5", 400, 200, 300, 200
-            pin: 13, output, "O4", 400, 100, 300, 100
-            pin: 14, output, "O3", 400, 0, 300, 0
-            pin: 15, output, "O2", 400, -100, 300, -100
-            pin: 16, output, "O1", 400, -200, 300, -200
-            label: params.refdes, 0, -625, anchor="center", vanchor="center"
+            pin: 1, "I1", "input", -400, -200, -300, -200
+            pin: 2, "I2", "input", -400, -100, -300, -100
+            pin: 3, "I3", "input", -400, 0, -300, 0
+            pin: 4, "I4", "input", -400, 100, -300, 100
+            pin: 5, "I5", "input", -400, 200, -300, 200
+            pin: 6, "I6", "input", -400, 300, -300, 300
+            pin: 7, "I7", "input", -400, 400, -300, 400
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            pin: 9, "COM", "passive", 400, -400, 300, -400
+            pin: 10, "O7", "open_collector", 400, 400, 300, 400
+            pin: 11, "O6", "open_collector", 400, 300, 300, 300
+            pin: 12, "O5", "open_collector", 400, 200, 300, 200
+            pin: 13, "O4", "open_collector", 400, 100, 300, 100
+            pin: 14, "O3", "open_collector", 400, 0, 300, 0
+            pin: 15, "O2", "open_collector", 400, -100, 300, -100
+            pin: 16, "O1", "open_collector", 400, -200, 300, -200
+            label: params.refdes, 0, -625, anchor="middle", vanchor="middle"
         params:
             description: "High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16"
             datasheet: "http://www.ti.com/lit/ds/symlink/uln2003a.pdf"
@@ -316,7 +316,7 @@ def ULN2803A():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 1000
             line: -180, -200, -140, -200
             path: "M", -140, -240, "L", -140, -160, "L", -80, -200, "L", -140, -240
@@ -329,25 +329,25 @@ def ULN2803A():
             circle: -50, 0, 10
             circle: -50, 90, 10
             circle: -20, -200, 10
-            pin: 1, input, "I1", -400, -200, -300, -200
-            pin: 2, input, "I2", -400, -100, -300, -100
-            pin: 3, input, "I3", -400, 0, -300, 0
-            pin: 4, input, "I4", -400, 100, -300, 100
-            pin: 5, input, "I5", -400, 200, -300, 200
-            pin: 6, input, "I6", -400, 300, -300, 300
-            pin: 7, input, "I7", -400, 400, -300, 400
-            pin: 8, input, "I8", -400, 500, -300, 500
-            pin: 9, power, "GND", 0, 700, 0, 600
-            pin: 10, "COM", 400, -300, 300, -300
-            pin: 11, output, "O8", 400, 500, 300, 500
-            pin: 12, output, "O7", 400, 400, 300, 400
-            pin: 13, output, "O6", 400, 300, 300, 300
-            pin: 14, output, "O5", 400, 200, 300, 200
-            pin: 15, output, "O4", 400, 100, 300, 100
-            pin: 16, output, "O3", 400, 0, 300, 0
-            pin: 17, output, "O2", 400, -100, 300, -100
-            pin: 18, output, "O1", 400, -200, 300, -200
-            label: params.refdes, 0, -525, anchor="center", vanchor="center"
+            pin: 1, "I1", "input", -400, -200, -300, -200
+            pin: 2, "I2", "input", -400, -100, -300, -100
+            pin: 3, "I3", "input", -400, 0, -300, 0
+            pin: 4, "I4", "input", -400, 100, -300, 100
+            pin: 5, "I5", "input", -400, 200, -300, 200
+            pin: 6, "I6", "input", -400, 300, -300, 300
+            pin: 7, "I7", "input", -400, 400, -300, 400
+            pin: 8, "I8", "input", -400, 500, -300, 500
+            pin: 9, "GND", "power_reference", 0, 700, 0, 600
+            pin: 10, "COM", "passive", 400, -300, 300, -300
+            pin: 11, "O8", "open_collector", 400, 500, 300, 500
+            pin: 12, "O7", "open_collector", 400, 400, 300, 400
+            pin: 13, "O6", "open_collector", 400, 300, 300, 300
+            pin: 14, "O5", "open_collector", 400, 200, 300, 200
+            pin: 15, "O4", "open_collector", 400, 100, 300, 100
+            pin: 16, "O3", "open_collector", 400, 0, 300, 0
+            pin: 17, "O2", "open_collector", 400, -100, 300, -100
+            pin: 18, "O1", "open_collector", 400, -200, 300, -200
+            label: params.refdes, 0, -525, anchor="middle", vanchor="middle"
         params:
             description: "Darlington Transistor Arrays, SOIC18/DIP18"
             datasheet: "http://www.ti.com/lit/ds/symlink/uln2803a.pdf"
@@ -359,7 +359,7 @@ def ULQ2003A():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
             line: -180, -200, -140, -200
             path: "M", -140, -240, "L", -140, -160, "L", -80, -200, "L", -140, -240
@@ -372,23 +372,23 @@ def ULQ2003A():
             circle: -50, 0, 10
             circle: -50, 90, 10
             circle: -20, -200, 10
-            pin: 1, input, "I1", -400, -200, -300, -200
-            pin: 2, input, "I2", -400, -100, -300, -100
-            pin: 3, input, "I3", -400, 0, -300, 0
-            pin: 4, input, "I4", -400, 100, -300, 100
-            pin: 5, input, "I5", -400, 200, -300, 200
-            pin: 6, input, "I6", -400, 300, -300, 300
-            pin: 7, input, "I7", -400, 400, -300, 400
-            pin: 8, power, "GND", 0, 600, 0, 500
-            pin: 9, "COM", 400, -400, 300, -400
-            pin: 10, output, "O7", 400, 400, 300, 400
-            pin: 11, output, "O6", 400, 300, 300, 300
-            pin: 12, output, "O5", 400, 200, 300, 200
-            pin: 13, output, "O4", 400, 100, 300, 100
-            pin: 14, output, "O3", 400, 0, 300, 0
-            pin: 15, output, "O2", 400, -100, 300, -100
-            pin: 16, output, "O1", 400, -200, 300, -200
-            label: params.refdes, 0, -625, anchor="center", vanchor="center"
+            pin: 1, "I1", "input", -400, -200, -300, -200
+            pin: 2, "I2", "input", -400, -100, -300, -100
+            pin: 3, "I3", "input", -400, 0, -300, 0
+            pin: 4, "I4", "input", -400, 100, -300, 100
+            pin: 5, "I5", "input", -400, 200, -300, 200
+            pin: 6, "I6", "input", -400, 300, -300, 300
+            pin: 7, "I7", "input", -400, 400, -300, 400
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            pin: 9, "COM", "passive", 400, -400, 300, -400
+            pin: 10, "O7", "open_collector", 400, 400, 300, 400
+            pin: 11, "O6", "open_collector", 400, 300, 300, 300
+            pin: 12, "O5", "open_collector", 400, 200, 300, 200
+            pin: 13, "O4", "open_collector", 400, 100, 300, 100
+            pin: 14, "O3", "open_collector", 400, 0, 300, 0
+            pin: 15, "O2", "open_collector", 400, -100, 300, -100
+            pin: 16, "O1", "open_collector", 400, -200, 300, -200
+            label: params.refdes, 0, -625, anchor="middle", vanchor="middle"
         params:
             description: "High Voltage, High Current Darlington Transistor Arrays, SOIC16W/TSSOP16"
             datasheet: "http://www.ti.com/lit/ds/symlink/uln2003a.pdf"

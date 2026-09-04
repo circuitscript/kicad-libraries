@@ -5,7 +5,7 @@ def A1050():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -40, -100, 80, 200
             line: -60, 30, -160, -70
             line: -60, 30, -90, 30
@@ -13,9 +13,9 @@ def A1050():
             line: -60, 90, -160, -10
             line: -60, 90, -90, 90
             line: -60, 90, -60, 60
-            pin: 1, 0, -150, 0, -100
-            pin: 2, 0, 150, 0, 100
-            label: params.refdes, -200, 0, anchor="center", vanchor="center"
+            pin: 1, 0, -150, 0, -100, display_id=false
+            pin: 2, 0, 150, 0, 100, display_id=false
+            label: params.refdes, -200, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:R_LDR_D6.4mm_P3.4mm_Vertical"
             description: "light dependent resistor"
@@ -28,7 +28,7 @@ def A9050():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -40, -100, 80, 200
             line: -60, 30, -160, -70
             line: -60, 30, -90, 30
@@ -36,9 +36,9 @@ def A9050():
             line: -60, 90, -160, -10
             line: -60, 90, -90, 90
             line: -60, 90, -60, 60
-            pin: 1, 0, -150, 0, -100
-            pin: 2, 0, 150, 0, 100
-            label: params.refdes, -200, 0, anchor="center", vanchor="center"
+            pin: 1, 0, -150, 0, -100, display_id=false
+            pin: 2, 0, 150, 0, 100, display_id=false
+            label: params.refdes, -200, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:R_LDR_5.0x4.1mm_P3mm_Vertical"
             description: "light dependent resistor"
@@ -52,8 +52,8 @@ def APDSNegative9251Negative001():
         pins: 5
         display: create graphic (params):
             path: "M", -150, -50, "L", -100, -100, "L", 25, -100, "L", 25, 0, "L", -100, 0, "L", -150, -50
-            label: "ADC", -50, -50, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "ADC", -50, -50, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -200, 60, "L", -200, -50, "L", -150, -50
             line: -245, 30, -280, 65
@@ -65,12 +65,12 @@ def APDSNegative9251Negative001():
             line: -230, -25, -165, -25
             path: "M", -230, 40, "L", -165, 40, "L", -200, -25, "L", -230, 40
             line: -190, 60, -210, 60
-            pin: 2, power, "VDD", 100, -300, 100, -200
-            pin: 3, power, "GND", 100, 300, 100, 200
-            pin: 5, input, "SCL", 400, 0, 300, 0
-            pin: 6, io, "SDA", 400, -100, 300, -100
-            pin: 7, output, "INT", 400, 100, 300, 100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 2, "VDD", "power_input", 100, -300, 100, -200
+            pin: 3, "GND", "power_reference", 100, 300, 100, 200
+            pin: 5, "SCL", "input", 400, 0, 300, 0
+            pin: 6, "SDA", "io", 400, -100, 300, -100
+            pin: 7, "INT", "open_collector", 400, 100, 300, 100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Broadcom_LGA-8_2x2mm_P0.5mm"
             description: "Digital RGB, IR, and Ambient Light Sensor, 1.7-3.6V, LGA-8"
@@ -83,15 +83,15 @@ def APDSNegative9301():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "VDD", 0, -400, 0, -300
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, input, "ADR_SEL", -400, 0, -300, 0
-            pin: 4, input, "SCL", 400, 0, 300, 0
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, output, "INT", 400, 100, 300, 100
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -400, 0, -300
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "ADR_SEL", "input", -400, 0, -300, 0
+            pin: 4, "SCL", "input", 400, 0, 300, 0
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "INT", "open_collector", 400, 100, 300, 100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Broadcom_APDS-9301"
             description: "ambient light sensor, i2c interface, 2.7-3.6V"
@@ -105,8 +105,8 @@ def APDSNegative9306():
         pins: 5
         display: create graphic (params):
             path: "M", -150, -50, "L", -100, -100, "L", 25, -100, "L", 25, 0, "L", -100, 0, "L", -150, -50
-            label: "ADC", -50, -50, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "ADC", -50, -50, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -200, 60, "L", -200, -50, "L", -150, -50
             line: -245, 30, -280, 65
@@ -118,12 +118,12 @@ def APDSNegative9306():
             line: -230, -25, -165, -25
             path: "M", -230, 40, "L", -165, 40, "L", -200, -25, "L", -230, 40
             line: -190, 60, -210, 60
-            pin: 1, power, "GND", 100, 300, 100, 200
-            pin: 4, power, "VDD", 100, -300, 100, -200
-            pin: 5, input, "SCL", 400, 0, 300, 0
-            pin: 6, io, "SDA", 400, -100, 300, -100
-            pin: 7, output, "INT", 400, 100, 300, 100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 100, 300, 100, 200
+            pin: 4, "VDD", "power_input", 100, -300, 100, -200
+            pin: 5, "SCL", "input", 400, 0, 300, 0
+            pin: 6, "SDA", "io", 400, -100, 300, -100
+            pin: 7, "INT", "open_collector", 400, 100, 300, 100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Broadcom_LGA-8_2x2mm_P0.53mm"
             description: "Ambient Light Sensor, I2C interface, 1.7-3.6V, LGA-8"
@@ -137,8 +137,8 @@ def APDSNegative9306Negative065():
         pins: 5
         display: create graphic (params):
             path: "M", -150, -50, "L", -100, -100, "L", 25, -100, "L", 25, 0, "L", -100, 0, "L", -150, -50
-            label: "ADC", -50, -50, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "ADC", -50, -50, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -200, 60, "L", -200, -50, "L", -150, -50
             line: -245, 30, -280, 65
@@ -150,12 +150,12 @@ def APDSNegative9306Negative065():
             line: -230, -25, -165, -25
             path: "M", -230, 40, "L", -165, 40, "L", -200, -25, "L", -230, 40
             line: -190, 60, -210, 60
-            pin: 1, input, "SCL", 400, 0, 300, 0
-            pin: 2, io, "SDA", 400, -100, 300, -100
-            pin: 3, power, "VDD", 100, -300, 100, -200
-            pin: 4, output, "INT", 400, 100, 300, 100
-            pin: 6, power, "GND", 100, 300, 100, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", 400, 0, 300, 0
+            pin: 2, "SDA", "io", 400, -100, 300, -100
+            pin: 3, "VDD", "power_input", 100, -300, 100, -200
+            pin: 4, "INT", "open_collector", 400, 100, 300, 100
+            pin: 6, "GND", "power_reference", 100, 300, 100, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Broadcom_DFN-6_2x2mm_P0.65mm"
             description: "Ambient Light Sensor, I2C interface, 1.7-3.6V, DFN-6"
@@ -168,24 +168,24 @@ def AS7261():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 2, input, "~{RES}", -500, -400, -400, -400
-            pin: 3, input, "SCK", 500, -100, 400, -100
-            pin: 4, io, "MOSI", 500, -200, 400, -200
-            pin: 5, io, "MISO", 500, -300, 400, -300
-            pin: 6, input, "CSN_EE", -500, -100, -400, -100
-            pin: 7, input, "CSN_SD", -500, 0, -400, 0
-            pin: 8, input, "I2C_ENB", 500, 300, 400, 300
-            pin: 11, input, "RX/SCL_S", 500, 200, 400, 200
-            pin: 12, io, "TX/SDA_S", 500, 100, 400, 100
-            pin: 13, input, "INT", -500, -300, -400, -300
-            pin: 14, power, "VDD", 0, -600, 0, -500
-            pin: 15, output, "LED_DRV", -500, 200, -400, 200
-            pin: 16, power, "GND", 0, 600, 0, 500
-            pin: 17, power, "VDD", 100, -600, 100, -500
-            pin: 18, output, "LED_IND", -500, 300, -400, 300
-            label: params.refdes, -400, -700, anchor="center", vanchor="center"
+            pin: 2, "~{RES}", "input", -500, -400, -400, -400
+            pin: 3, "SCK", "input", 500, -100, 400, -100
+            pin: 4, "MOSI", "io", 500, -200, 400, -200
+            pin: 5, "MISO", "io", 500, -300, 400, -300
+            pin: 6, "CSN_EE", "input", -500, -100, -400, -100
+            pin: 7, "CSN_SD", "input", -500, 0, -400, 0
+            pin: 8, "I2C_ENB", "input", 500, 300, 400, 300
+            pin: 11, "RX/SCL_S", "input", 500, 200, 400, 200
+            pin: 12, "TX/SDA_S", "io", 500, 100, 400, 100
+            pin: 13, "INT", "input", -500, -300, -400, -300
+            pin: 14, "VDD", "power_input", 0, -600, 0, -500
+            pin: 15, "LED_DRV", "output", -500, 200, -400, 200
+            pin: 16, "GND", "power_reference", 0, 600, 0, 500
+            pin: 17, "VDD", "power_input", 100, -600, 100, -500
+            pin: 18, "LED_IND", "output", -500, 300, -400, 300
+            label: params.refdes, -400, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:AMS_LGA-20_4.7x4.5mm_P0.65mm"
             description: "Spectral Sensing Engine, 6-Channel XYZ Spectral_ID"
@@ -198,27 +198,27 @@ def AS72651():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -700, 800, 1400
-            pin: 1, output, "~{SLV1_RES}", -500, 200, -400, 200
-            pin: 2, input, "~{RES}", -500, 500, -400, 500
-            pin: 3, output, "SCK", 500, 200, 400, 200
-            pin: 4, output, "MOSI", 500, 0, 400, 0
-            pin: 5, input, "MISO", 500, 100, 400, 100
-            pin: 6, output, "~{CS}", 500, 300, 400, 300
-            pin: 8, input, "I2C_ENB", -500, -200, -400, -200
-            pin: 9, output, "SCL_M", -500, 0, -400, 0
-            pin: 10, io, "SDA_M", -500, 100, -400, 100
-            pin: 11, input, "RX/SCL_S", -500, -400, -400, -400
-            pin: 12, io, "TX/SDA_S", -500, -300, -400, -300
-            pin: 13, output, "INT", -500, -500, -400, -500
-            pin: 14, power, "VDD2", 100, -800, 100, -700
-            pin: 15, output, "LED_DRV", 500, -300, 400, -300
-            pin: 16, power, "GND", 0, 800, 0, 700
-            pin: 17, power, "VDD1", -100, -800, -100, -700
-            pin: 18, output, "LED_IND", 500, -400, 400, -400
-            pin: 20, output, "~{SLV2_RES}", -500, 300, -400, 300
-            label: params.refdes, -300, -800, anchor="center", vanchor="center"
+            pin: 1, "~{SLV1_RES}", "output", -500, 200, -400, 200
+            pin: 2, "~{RES}", "input", -500, 500, -400, 500
+            pin: 3, "SCK", "output", 500, 200, 400, 200
+            pin: 4, "MOSI", "output", 500, 0, 400, 0
+            pin: 5, "MISO", "input", 500, 100, 400, 100
+            pin: 6, "~{CS}", "output", 500, 300, 400, 300
+            pin: 8, "I2C_ENB", "input", -500, -200, -400, -200
+            pin: 9, "SCL_M", "output", -500, 0, -400, 0
+            pin: 10, "SDA_M", "io", -500, 100, -400, 100
+            pin: 11, "RX/SCL_S", "input", -500, -400, -400, -400
+            pin: 12, "TX/SDA_S", "io", -500, -300, -400, -300
+            pin: 13, "INT", "output", -500, -500, -400, -500
+            pin: 14, "VDD2", "power_input", 100, -800, 100, -700
+            pin: 15, "LED_DRV", "output", 500, -300, 400, -300
+            pin: 16, "GND", "power_reference", 0, 800, 0, 700
+            pin: 17, "VDD1", "power_input", -100, -800, -100, -700
+            pin: 18, "LED_IND", "output", 500, -400, 400, -400
+            pin: 20, "~{SLV2_RES}", "output", -500, 300, -400, 300
+            label: params.refdes, -300, -800, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:AMS_LGA-20_4.7x4.5mm_P0.65mm"
             description: "Smart 18-Channel VIS+NIR Spectral_ID Sensor with Electronic Shutter, LGA-20"
@@ -231,17 +231,17 @@ def AS7341DLG():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, input, "SCL", -400, 0, -300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, "LDR", 400, -100, 300, -100
-            pin: 5, power, "PGND", 100, 300, 100, 200
-            pin: 6, input, "GPIO", -400, 100, -300, 100
-            pin: 7, output, "INT", 400, 0, 300, 0
-            pin: 8, io, "SDA", -400, -100, -300, -100
-            label: params.refdes, -100, -325, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "SCL", "input", -400, 0, -300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "LDR", "passive", 400, -100, 300, -100
+            pin: 5, "PGND", "power_input", 100, 300, 100, 200
+            pin: 6, "GPIO", "input", -400, 100, -300, 100
+            pin: 7, "INT", "open_collector", 400, 0, 300, 0
+            pin: 8, "SDA", "io", -400, -100, -300, -100
+            label: params.refdes, -100, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:AMS_OLGA-8_2x3.1mm_P0.8mm"
             description: "11-Channel Multi-Spectral Digital Sensor, OLGA-8"
@@ -259,17 +259,17 @@ def BP103():
             path: "M", -125, -175, "L", -50, -100, "L", -50, -125
             line: -75, -50, -100, -50
             line: -50, -100, -75, -100
-            lineWidth: 20
+            line_width: 20
             line: 25, -75, 25, 75
             line: 25, -25, 100, -100
             line: 25, 25, 100, 100
             path: "M", 50, 70, "L", 70, 50, "L", 90, 90, "L", 50, 70
-            lineWidth: 10
+            line_width: 10
             circle: 50, 0, 111
-            pin: 1, "E", 100, 200, 100, 100
-            pin: 2, input, "B", -200, 0, 0, 0
-            pin: 3, "C", 100, -200, 100, -100
-            label: params.refdes, 200, -50, anchor="center", vanchor="center"
+            pin: 1, "E", "passive", 100, 200, 100, 100, display_name=false
+            pin: 2, "B", "input", -200, 0, 0, 0, display_name=false
+            pin: 3, "C", "passive", 100, -200, 100, -100, display_name=false
+            label: params.refdes, 200, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-18-3_Lens"
             description: "NPN Phototransistor"
@@ -282,7 +282,7 @@ def BP104NegativeSMD():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -80, -70, -60, -70
             path: "M", -20, -130, "L", -80, -70, "L", -80, -90
@@ -290,9 +290,9 @@ def BP104NegativeSMD():
             line: 0, 0, -100, 0
             line: 0, 50, 0, -50
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Osram_BP104-SMD"
             description: "Silicon PIN Photodiode,  Area 2.2x2.2mm"
@@ -305,7 +305,7 @@ def BPW21():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -80, -70, -60, -70
             path: "M", -20, -130, "L", -80, -70, "L", -80, -90
@@ -313,9 +313,9 @@ def BPW21():
             path: "M", 0, -50, "L", -100, 0, "L", 0, 50
             line: 0, 0, -100, 0
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "A", 100, 0, 0, 0
-            pin: 2, "K", -200, 0, -100, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            pin: 2, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-5-2_Window"
             description: "Silicon Photodiode for the visible spectral range, TO-5 package"
@@ -328,7 +328,7 @@ def BPW34():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -80, -70, -60, -70
             path: "M", -20, -130, "L", -80, -70, "L", -80, -90
@@ -336,9 +336,9 @@ def BPW34():
             line: 0, 0, -100, 0
             line: 0, 50, 0, -50
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Osram_DIL2_4.3x4.65mm_P5.08mm"
             description: "Silicon PIN Photodiode"
@@ -355,16 +355,16 @@ def BPW40():
             path: "M", -125, -175, "L", -50, -100, "L", -50, -125
             line: -75, -50, -100, -50
             line: -50, -100, -75, -100
-            lineWidth: 20
+            line_width: 20
             line: 25, -75, 25, 75
             line: 25, -25, 100, -100
             line: 25, 25, 100, 100
             path: "M", 50, 70, "L", 70, 50, "L", 90, 90, "L", 50, 70
-            lineWidth: 10
+            line_width: 10
             circle: 50, 0, 111
-            pin: 1, "C", 100, -200, 100, -100
-            pin: 2, "E", 100, 200, 100, 100
-            label: params.refdes, 200, -50, anchor="center", vanchor="center"
+            pin: 1, "C", "passive", 100, -200, 100, -100, display_name=false
+            pin: 2, "E", "passive", 100, 200, 100, 100, display_name=false
+            label: params.refdes, 200, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_THT:LED_D5.0mm_Clear"
             description: "Phototransistor NPN"
@@ -377,7 +377,7 @@ def BPW82():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -80, -70, -60, -70
             path: "M", -20, -130, "L", -80, -70, "L", -80, -90
@@ -385,9 +385,9 @@ def BPW82():
             path: "M", 0, -50, "L", -100, 0, "L", 0, 50
             line: 0, 0, -100, 0
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Osram_BPW82"
             description: "Silicon PIN Photodiode with Daylight Blocking Filter"
@@ -400,7 +400,7 @@ def BPX65():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -80, -70, -60, -70
             path: "M", -20, -130, "L", -80, -70, "L", -80, -90
@@ -408,9 +408,9 @@ def BPX65():
             line: 0, 0, -100, 0
             line: 0, 50, 0, -50
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-18-2_Lens"
             description: "Silicon PIN Photodiode, TO-18 package"
@@ -423,18 +423,18 @@ def C12880MA():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, power, "VCC", -200, -500, -200, -400
-            pin: 2, power, "GND", -100, 500, -100, 400
-            pin: 3, power, "VCC", -100, -500, -100, -400
-            pin: 4, input, "CLK", -400, -100, -300, -100
-            pin: 5, "CASE", 100, 500, 100, 400
-            pin: 6, input, "ST", -400, 0, -300, 0
-            pin: 7, output, "TRG", 400, -100, 300, -100
-            pin: 9, output, "EOS", 400, 0, 300, 0
-            pin: 10, output, "VIDEO", 400, 100, 300, 100
-            label: params.refdes, 0, -550, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", -200, -500, -200, -400
+            pin: 2, "GND", "power_reference", -100, 500, -100, 400
+            pin: 3, "VCC", "power_input", -100, -500, -100, -400
+            pin: 4, "CLK", "input", -400, -100, -300, -100
+            pin: 5, "CASE", "passive", 100, 500, 100, 400
+            pin: 6, "ST", "input", -400, 0, -300, 0
+            pin: 7, "TRG", "output", 400, -100, 300, -100
+            pin: 9, "EOS", "output", 400, 0, 300, 0
+            pin: 10, "VIDEO", "output", 400, 100, 300, 100
+            label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Hamamatsu_C12880"
             description: "Micro spectrometer 340 to 850nm resolution 15nm"
@@ -450,17 +450,17 @@ def D_SiPM_OnSemi_MicroFJNegative300xx():
             path: "M", -150, -150, "L", -90, -90, "L", -110, -90, "L", -90, -90, "L", -90, -110
             path: "M", -150, -100, "L", -90, -40, "L", -110, -40
             line: -90, -40, -90, -60
-            lineWidth: 10
+            line_width: 10
             line: -50, -50, 50, -50
             path: "M", -50, -50, "L", 0, 50, "L", 50, -50
             line: -50, 50, 50, 50
             line: 50, 0, 30, 0
             line: 50, 20, 50, -20
             line: 60, 20, 60, -20
-            pin: 1, "A", 0, -100, 0, -50
-            pin: 2, "C", 0, 100, 0, 50
-            pin: 3, "F", 100, 0, 60, 0
-            label: params.refdes, 100, -150, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", 0, -100, 0, -50, display_name=false, display_id=false
+            pin: 2, "C", "passive", 0, 100, 0, 50, display_name=false, display_id=false
+            pin: 3, "F", "passive", 100, 0, 60, 0, display_name=false, display_id=false
+            label: params.refdes, 100, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:OnSemi_ODCSP8_BGA-8_3.16x3.16mm_Layout3x3_P1.26mm"
             description: "SiPM, OnSemi J-Series 3x3mm with fast output, 20/35um microcell size, 24.2..24.7Vbr, ODCSP-8"
@@ -476,17 +476,17 @@ def D_SiPM_OnSemi_MicroFJNegative60035():
             path: "M", -150, -150, "L", -90, -90, "L", -110, -90, "L", -90, -90, "L", -90, -110
             path: "M", -150, -100, "L", -90, -40, "L", -110, -40
             line: -90, -40, -90, -60
-            lineWidth: 10
+            line_width: 10
             line: -50, -50, 50, -50
             path: "M", -50, -50, "L", 0, 50, "L", 50, -50
             line: -50, 50, 50, 50
             line: 50, 0, 30, 0
             line: 50, 20, 50, -20
             line: 60, 20, 60, -20
-            pin: 1, "A", 0, -100, 0, -50
-            pin: 2, "C", 0, 100, 0, 50
-            pin: 3, "F", 100, 0, 60, 0
-            label: params.refdes, 100, -150, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", 0, -100, 0, -50, display_name=false, display_id=false
+            pin: 2, "C", "passive", 0, 100, 0, 50, display_name=false, display_id=false
+            pin: 3, "F", "passive", 100, 0, 60, 0, display_name=false, display_id=false
+            label: params.refdes, 100, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:OnSemi_ODCSP36_BGA-36_6.13x6.13mm_Layout6x6_P1.0mm"
             description: "SiPM, OnSemi J-Series 6x6mm with fast output, 35um microcell size, 24.1..24.7Vbr, ODCSP36"
@@ -499,40 +499,40 @@ def Flir_LEPTON():
     return create component:
         pins: 31
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -700, 1200, 1400
-            pin: 1, power, "GND", -500, 800, -500, 700
-            pin: 2, io, "GPIO3", 700, 300, 600, 300
-            pin: 3, io, "GPIO2", 700, 200, 600, 200
-            pin: 4, io, "GPIO1", 700, 100, 600, 100
-            pin: 5, io, "GPIO0", 700, 0, 600, 0
-            pin: 6, power, "GND", -400, 800, -400, 700
-            pin: 7, power, "VDDC", -100, -800, -100, -700
-            pin: 8, power, "GND", -300, 800, -300, 700
-            pin: 9, power, "GND", -200, 800, -200, 700
-            pin: 10, power, "GND", -100, 800, -100, 700
-            pin: 11, input, "SPI_MOSI", -700, -200, -600, -200
-            pin: 12, output, "SPI_MISO", -700, -100, -600, -100
-            pin: 13, input, "SPI_CLK", -700, -300, -600, -300
-            pin: 14, input, "SPI_CS_L", -700, -400, -600, -400
-            pin: 15, power, "GND", 0, 800, 0, 700
-            pin: 16, power, "VDDIO", 0, -800, 0, -700
-            pin: 18, power, "GND", 100, 800, 100, 700
-            pin: 19, power, "VDD", 100, -800, 100, -700
-            pin: 20, power, "GND", 200, 800, 200, 700
-            pin: 21, input, "SCL", -700, 0, -600, 0
-            pin: 22, io, "SDA", -700, 100, -600, 100
-            pin: 23, input, "PWR_DWN_L", -700, 200, -600, 200
-            pin: 24, input, "RESET_L", -700, 300, -600, 300
-            pin: 25, power, "GND", 300, 800, 300, 700
-            pin: 26, input, "MASTER_CLK", -700, 400, -600, 400
-            pin: 27, power, "GND", 400, 800, 400, 700
-            pin: 28, output, "MIPI_CLK_N", 700, -400, 600, -400
-            pin: 29, output, "MIPI_CLK_P", 700, -300, 600, -300
-            pin: 30, power, "GND", 500, 800, 500, 700
-            pin: 31, output, "MIPI_DATA_N", 700, -200, 600, -200
-            pin: 32, output, "MIPI_DATA_P", 700, -100, 600, -100
-            label: params.refdes, -600, -850, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -500, 800, -500, 700
+            pin: 2, "GPIO3", "io", 700, 300, 600, 300
+            pin: 3, "GPIO2", "io", 700, 200, 600, 200
+            pin: 4, "GPIO1", "io", 700, 100, 600, 100
+            pin: 5, "GPIO0", "io", 700, 0, 600, 0
+            pin: 6, "GND", "power_reference", -400, 800, -400, 700
+            pin: 7, "VDDC", "power_input", -100, -800, -100, -700
+            pin: 8, "GND", "power_reference", -300, 800, -300, 700
+            pin: 9, "GND", "power_reference", -200, 800, -200, 700
+            pin: 10, "GND", "power_reference", -100, 800, -100, 700
+            pin: 11, "SPI_MOSI", "input", -700, -200, -600, -200
+            pin: 12, "SPI_MISO", "output", -700, -100, -600, -100
+            pin: 13, "SPI_CLK", "input", -700, -300, -600, -300
+            pin: 14, "SPI_CS_L", "input", -700, -400, -600, -400
+            pin: 15, "GND", "power_reference", 0, 800, 0, 700
+            pin: 16, "VDDIO", "power_input", 0, -800, 0, -700
+            pin: 18, "GND", "power_reference", 100, 800, 100, 700
+            pin: 19, "VDD", "power_input", 100, -800, 100, -700
+            pin: 20, "GND", "power_reference", 200, 800, 200, 700
+            pin: 21, "SCL", "input", -700, 0, -600, 0
+            pin: 22, "SDA", "io", -700, 100, -600, 100
+            pin: 23, "PWR_DWN_L", "input", -700, 200, -600, 200
+            pin: 24, "RESET_L", "input", -700, 300, -600, 300
+            pin: 25, "GND", "power_reference", 300, 800, 300, 700
+            pin: 26, "MASTER_CLK", "input", -700, 400, -600, 400
+            pin: 27, "GND", "power_reference", 400, 800, 400, 700
+            pin: 28, "MIPI_CLK_N", "output", 700, -400, 600, -400
+            pin: 29, "MIPI_CLK_P", "output", 700, -300, 600, -300
+            pin: 30, "GND", "power_reference", 500, 800, 500, 700
+            pin: 31, "MIPI_DATA_N", "output", 700, -200, 600, -200
+            pin: 32, "MIPI_DATA_P", "output", 700, -100, 600, -100
+            label: params.refdes, -600, -850, anchor="middle", vanchor="middle"
         params:
             description: "LWIR camera 8 to 14um 80x60 pixel"
             datasheet: "https://cdn.sparkfun.com/datasheets/Sensors/Infrared/FLIR_Lepton_Data_Brief.pdf"
@@ -544,14 +544,14 @@ def ISL29035():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "~INT", 400, 100, 300, 100
-            pin: 5, input, "SCL", 400, 0, 300, 0
-            pin: 6, io, "SDA", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "~INT", "open_collector", 400, 100, 300, 100
+            pin: 5, "SCL", "input", 400, 0, 300, 0
+            pin: 6, "SDA", "io", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Renesas_DFN-6_1.5x1.6mm_P0.5mm"
             description: "ambient light sensor, i2c interface, 2.25-3.63V, DFN-6"
@@ -568,16 +568,16 @@ def KPSNegative3227():
             path: "M", -225, -175, "L", -150, -100, "L", -150, -125
             line: -175, -50, -200, -50
             line: -150, -100, -175, -100
-            lineWidth: 20
+            line_width: 20
             line: -75, -75, -75, 75
             line: -75, -25, 0, -100
             line: -75, 25, 0, 100
             path: "M", -50, 70, "L", -30, 50, "L", -10, 90, "L", -50, 70
-            lineWidth: 10
+            line_width: 10
             circle: -50, 0, 111
-            pin: 1, 0, -200, 0, -100
-            pin: 2, 0, 200, 0, 100
-            label: params.refdes, 150, -50, anchor="center", vanchor="center"
+            pin: 1, 0, -200, 0, -100, display_id=false
+            pin: 2, 0, 200, 0, 100, display_id=false
+            label: params.refdes, 150, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Kingbright_KPS-3227"
             description: "Ambient light NPN phototransistor, KPS-3227"
@@ -590,10 +590,10 @@ def KPSNegative5130():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "R", 80, -245, anchor="center", vanchor="center"
-            label: "G", 85, -50, anchor="center", vanchor="center"
-            label: "B", 90, 150, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "R", 80, -245, anchor="middle", vanchor="middle"
+            label: "G", 85, -50, anchor="middle", vanchor="middle"
+            label: "B", 90, 150, anchor="middle", vanchor="middle"
+            line_width: 10
             path: "M", -200, -200, "L", 150, -200, "L", 150, 200, "L", -200, 200
             path: "M", -85, -315, "L", -40, -270, "L", -50, -290, "L", -60, -280, "L", -40, -270
             path: "M", -85, -115, "L", -40, -70, "L", -50, -90, "L", -60, -80, "L", -40, -70
@@ -607,11 +607,11 @@ def KPSNegative5130():
             line: 200, 0, -200, 0
             circle: 150, 0, 20
             rect: -200, -350, 400, 650
-            pin: 1, "AR", -300, -200, -200, -200
-            pin: 2, "AG", -300, 0, -200, 0
-            pin: 3, "AB", -300, 200, -200, 200
-            pin: 4, "C", 300, 0, 200, 0
-            label: params.refdes, -160, -400, anchor="center", vanchor="center"
+            pin: 1, "AR", "passive", -300, -200, -200, -200, display_name=false
+            pin: 2, "AG", "passive", -300, 0, -200, 0, display_name=false
+            pin: 3, "AB", "passive", -300, 200, -200, 200, display_name=false
+            pin: 4, "C", "passive", 300, 0, 200, 0, display_name=false
+            label: params.refdes, -160, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Kingbright_KPS-5130"
             description: "RGB Colour Sensor, KPS-5130"
@@ -624,7 +624,7 @@ def LDR03():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -40, -100, 80, 200
             line: -60, 30, -160, -70
             line: -60, 30, -90, 30
@@ -632,9 +632,9 @@ def LDR03():
             line: -60, 90, -160, -10
             line: -60, 90, -90, 90
             line: -60, 90, -60, 60
-            pin: 1, 0, -150, 0, -100
-            pin: 2, 0, 150, 0, 100
-            label: params.refdes, -200, 0, anchor="center", vanchor="center"
+            pin: 1, 0, -150, 0, -100, display_id=false
+            pin: 2, 0, 150, 0, 100, display_id=false
+            label: params.refdes, -200, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:R_LDR_10x8.5mm_P7.6mm_Vertical"
             description: "light dependent resistor"
@@ -647,7 +647,7 @@ def LDR07():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -40, -100, 80, 200
             line: -60, 30, -160, -70
             line: -60, 30, -90, 30
@@ -655,9 +655,9 @@ def LDR07():
             line: -60, 90, -160, -10
             line: -60, 90, -90, 90
             line: -60, 90, -60, 60
-            pin: 1, 0, -150, 0, -100
-            pin: 2, 0, 150, 0, 100
-            label: params.refdes, -200, 0, anchor="center", vanchor="center"
+            pin: 1, 0, -150, 0, -100, display_id=false
+            pin: 2, 0, 150, 0, 100, display_id=false
+            label: params.refdes, -200, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:R_LDR_5.1x4.3mm_P3.4mm_Vertical"
             description: "light dependent resistor"
@@ -674,16 +674,16 @@ def LPT80A():
             path: "M", -225, -175, "L", -150, -100, "L", -150, -125
             line: -175, -50, -200, -50
             line: -150, -100, -175, -100
-            lineWidth: 20
+            line_width: 20
             line: -75, -75, -75, 75
             line: -75, -25, 0, -100
             line: -75, 25, 0, 100
             path: "M", -50, 70, "L", -30, 50, "L", -10, 90, "L", -50, 70
-            lineWidth: 10
+            line_width: 10
             circle: -50, 0, 111
-            pin: 1, "C", 0, -200, 0, -100
-            pin: 2, "E", 0, 200, 0, 100
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "C", "passive", 0, -200, 0, -100, display_name=false
+            pin: 2, "E", "passive", 0, 200, 0, 100, display_name=false
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Osram_LPT80A"
             description: "NPN phototransistor"
@@ -696,14 +696,14 @@ def LTRNegative303ALSNegative01():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "VDD", 0, -400, 0, -300
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, input, "SCL", -400, 100, -300, 100
-            pin: 5, output, "INT", 400, 0, 300, 0
-            pin: 6, io, "SDA", -400, -100, -300, -100
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -400, 0, -300
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "SCL", "input", -400, 100, -300, 100
+            pin: 5, "INT", "open_collector", 400, 0, 300, 0
+            pin: 6, "SDA", "io", -400, -100, -300, -100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Lite-On_LTR-303ALS-01"
             description: "ambient light sensor, i2c interface, 0.01 to 64k lux, 2.4-3.6V"
@@ -716,7 +716,7 @@ def M9960():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -40, -100, 80, 200
             line: -60, 30, -160, -70
             line: -60, 30, -90, 30
@@ -724,9 +724,9 @@ def M9960():
             line: -60, 90, -160, -10
             line: -60, 90, -90, 90
             line: -60, 90, -60, 60
-            pin: 1, 0, -150, 0, -100
-            pin: 2, 0, 150, 0, 100
-            label: params.refdes, -200, 0, anchor="center", vanchor="center"
+            pin: 1, 0, -150, 0, -100, display_id=false
+            pin: 2, 0, 150, 0, 100, display_id=false
+            label: params.refdes, -200, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:R_LDR_5.2x5.2mm_P3.5mm_Horizontal"
             description: "light dependent resistor"
@@ -745,9 +745,9 @@ def NOA1305():
             path: "M", -170, -15, "L", -115, -70, "L", 45, -70, "L", 45, -15
             path: "M", -170, -15, "L", -115, 40, "L", 45, 40, "L", 45, -15
             line: 45, -15, 60, -15
-            label: "ADC", -45, -15, anchor="center", vanchor="center"
-            label: "CTRL", 110, -10, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "ADC", -45, -15, anchor="middle", vanchor="middle"
+            label: "CTRL", 110, -10, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -400, -300, 800, 600
             line: -295, -105, -330, -140
             line: -295, -105, -315, -105
@@ -765,13 +765,13 @@ def NOA1305():
             line: -280, -50, -215, -50
             line: -280, 25, -215, 25
             path: "M", -280, 90, "L", -215, 90, "L", -250, 25, "L", -280, 90
-            pin: 1, power, "VSS", 0, 400, 0, 300
-            pin: 3, input, "SCL", 500, 0, 400, 0
-            pin: 4, io, "SDA", 500, -100, 400, -100
-            pin: 5, output, "INT", 500, 100, 400, 100
-            pin: 6, power, "VDD", 0, -400, 0, -300
-            pin: 7, "EP", -100, 400, -100, 300
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "SCL", "input", 500, 0, 400, 0
+            pin: 4, "SDA", "io", 500, -100, 400, -100
+            pin: 5, "INT", "open_collector", 500, 100, 400, 100
+            pin: 6, "VDD", "power_input", 0, -400, 0, -300
+            pin: 7, "EP", "passive", -100, 400, -100, 300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
             description: "Ambient Light Sensor with I2C Interface and Dark Current Compensation"
@@ -784,13 +784,13 @@ def PMTx08Dyn():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -1000, 900, 2000
-            lineWidth: 5
+            line_width: 5
             line: 0, -1000, 0, -950
             line: 0, 1000, 0, 950
             line: 400, 900, -400, 900
-            lineWidth: 5
+            line_width: 5
             line: 450, -300, 400, -300
             line: 450, -100, 400, -100
             line: 450, 100, 400, 100
@@ -800,7 +800,7 @@ def PMTx08Dyn():
             line: 500, -700, 450, -700
             line: 500, -500, 450, -500
             arc: 0, -50, 850, 241.928, 298.072
-            lineWidth: 5
+            line_width: 5
             arc: 349.763, -700, 50.001, 270.271, 89.729
             arc: 349.763, -500, 50.001, 270.271, 89.729
             arc: 349.763, -300, 50.001, 270.271, 89.729
@@ -809,17 +809,17 @@ def PMTx08Dyn():
             arc: 349.763, 300, 50.001, 270.271, 89.729
             arc: 349.763, 500, 50.001, 270.271, 89.729
             arc: 349.763, 700, 50.001, 270.271, 89.729
-            pin: 1, "Photocathode", 0, -1200, 0, -900
-            pin: 2, "Anode", 0, 1200, 0, 900
-            pin: 3, "Dynode", 700, -700, 400, -700
-            pin: 4, "Dynode", 700, -500, 400, -500
-            pin: 5, "Dynode", 700, -300, 400, -300
-            pin: 6, "Dynode", 700, -100, 400, -100
-            pin: 7, "Dynode", 700, 100, 400, 100
-            pin: 8, "Dynode", 700, 300, 400, 300
-            pin: 9, "Dynode", 700, 500, 400, 500
-            pin: 10, "Dynode", 700, 700, 400, 700
-            label: params.refdes, -350, -1050, anchor="center", vanchor="center"
+            pin: 1, "Photocathode", "passive", 0, -1200, 0, -900
+            pin: 2, "Anode", "passive", 0, 1200, 0, 900
+            pin: 3, "Dynode", "passive", 700, -700, 400, -700
+            pin: 4, "Dynode", "passive", 700, -500, 400, -500
+            pin: 5, "Dynode", "passive", 700, -300, 400, -300
+            pin: 6, "Dynode", "passive", 700, -100, 400, -100
+            pin: 7, "Dynode", "passive", 700, 100, 400, 100
+            pin: 8, "Dynode", "passive", 700, 300, 400, 300
+            pin: 9, "Dynode", "passive", 700, 500, 400, 500
+            pin: 10, "Dynode", "passive", 700, 700, 400, 700
+            label: params.refdes, -350, -1050, anchor="middle", vanchor="middle"
         params:
             description: "8-stage photomultiplier tube"
             value: "PMTx08Dyn"
@@ -830,14 +830,14 @@ def PMTx08Dyn_Shld():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -1000, 900, 2000
             line: -400, -700, -400, 850
-            lineWidth: 5
+            line_width: 5
             line: 0, -1000, 0, -950
             line: 0, 1000, 0, 950
             line: 400, 900, -400, 900
-            lineWidth: 5
+            line_width: 5
             line: 450, -300, 400, -300
             line: 450, -100, 400, -100
             line: 450, 100, 400, 100
@@ -847,7 +847,7 @@ def PMTx08Dyn_Shld():
             line: 500, -700, 450, -700
             line: 500, -500, 450, -500
             arc: 0, -50, 850, 241.928, 298.072
-            lineWidth: 5
+            line_width: 5
             arc: 349.763, -700, 50.001, 270.271, 89.729
             arc: 349.763, -500, 50.001, 270.271, 89.729
             arc: 349.763, -300, 50.001, 270.271, 89.729
@@ -856,19 +856,19 @@ def PMTx08Dyn_Shld():
             arc: 349.763, 300, 50.001, 270.271, 89.729
             arc: 349.763, 500, 50.001, 270.271, 89.729
             arc: 349.763, 700, 50.001, 270.271, 89.729
-            pin: 1, "Magnetic", -600, 0, -400, 0
-            pin: 2, "Electrostatic", -600, 100, -450, 100
-            pin: 3, "Photocathode", 0, -1200, 0, -900
-            pin: 4, "Anode", 0, 1200, 0, 900
-            pin: 5, "Dynode", 700, -700, 400, -700
-            pin: 6, "Dynode", 700, -500, 400, -500
-            pin: 7, "Dynode", 700, -300, 400, -300
-            pin: 8, "Dynode", 700, -100, 400, -100
-            pin: 9, "Dynode", 700, 100, 400, 100
-            pin: 10, "Dynode", 700, 300, 400, 300
-            pin: 11, "Dynode", 700, 500, 400, 500
-            pin: 12, "Dynode", 700, 700, 400, 700
-            label: params.refdes, -350, -1050, anchor="center", vanchor="center"
+            pin: 1, "Magnetic", "passive", -600, 0, -400, 0
+            pin: 2, "Electrostatic", "passive", -600, 100, -450, 100
+            pin: 3, "Photocathode", "passive", 0, -1200, 0, -900
+            pin: 4, "Anode", "passive", 0, 1200, 0, 900
+            pin: 5, "Dynode", "passive", 700, -700, 400, -700
+            pin: 6, "Dynode", "passive", 700, -500, 400, -500
+            pin: 7, "Dynode", "passive", 700, -300, 400, -300
+            pin: 8, "Dynode", "passive", 700, -100, 400, -100
+            pin: 9, "Dynode", "passive", 700, 100, 400, 100
+            pin: 10, "Dynode", "passive", 700, 300, 400, 300
+            pin: 11, "Dynode", "passive", 700, 500, 400, 500
+            pin: 12, "Dynode", "passive", 700, 700, 400, 700
+            label: params.refdes, -350, -1050, anchor="middle", vanchor="middle"
         params:
             description: "8-stage photomultiplier tube with electrostatic and magnetic shield"
             value: "PMTx08Dyn_Shld"
@@ -879,18 +879,18 @@ def S13360Negative3025CS():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -50, -50, -50, 50
             line: -50, 0, 50, 0
             line: -30, -70, -10, -70
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90
-            lineWidth: 10
+            line_width: 10
             line: 50, -50, 50, 50
             path: "M", 50, -50, "L", -50, 0, "L", 50, 50
             path: "M", 80, -130, "L", 20, -70, "L", 20, -90, "L", 20, -70, "L", 40, -70
-            pin: 1, "A", 150, 0, 50, 0
-            pin: 2, "K", -150, 0, -50, 0
-            label: params.refdes, 70, -70, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", 150, 0, 50, 0, display_name=false, display_id=false
+            pin: 2, "K", "passive", -150, 0, -50, 0, display_name=false, display_id=false
+            label: params.refdes, 70, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Hamamatsu_S13360-30CS"
             description: "Multi-Pixel Photon Counter with 25µm pixel pitch"
@@ -903,7 +903,7 @@ def S5971():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -50, -50, -50, 50
             line: -50, 0, -150, 0
             path: "M", -50, 0, "L", 50, -50, "L", 50, 50, "L", -50, 0
@@ -912,10 +912,10 @@ def S5971():
             path: "M", 80, -130, "L", 20, -70, "L", 20, -90, "L", 20, -70, "L", 40, -70
             line: 150, 0, 50, 0
             circle: 0, 0, 150
-            pin: 1, "K", -300, 0, -150, 0
-            pin: 2, "C", 0, 300, 0, 150
-            pin: 3, "A", 300, 0, 150, 0
-            label: params.refdes, 100, 200, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -300, 0, -150, 0, display_name=false
+            pin: 2, "C", "passive", 0, 300, 0, 150, display_name=false
+            pin: 3, "A", "passive", 300, 0, 150, 0, display_name=false
+            label: params.refdes, 100, 200, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-18-3"
             description: "Si PIN Photodiode, 0.1 GHz, TO-18-3"
@@ -928,7 +928,7 @@ def SFH203():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -100, 0, 0, 0
             line: -80, -70, -60, -70
@@ -936,9 +936,9 @@ def SFH203():
             path: "M", 0, -50, "L", -100, 0, "L", 0, 50
             line: 0, 50, 0, -50
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_THT:LED_D5.0mm_IRGrey"
             description: "Silicon PIN Photodiode"
@@ -951,7 +951,7 @@ def SFH205F():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -80, -70, -60, -70
             path: "M", -20, -130, "L", -80, -70, "L", -80, -90
@@ -959,9 +959,9 @@ def SFH205F():
             path: "M", 0, -50, "L", -100, 0, "L", 0, 50
             line: 0, 0, -100, 0
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Osram_SFH205"
             description: "Silicon PIN Photodiode with Daylight Blocking Filter"
@@ -974,7 +974,7 @@ def SFH206K():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -80, -70, -60, -70
             path: "M", -20, -130, "L", -80, -70, "L", -80, -90
@@ -982,9 +982,9 @@ def SFH206K():
             line: 0, 0, -100, 0
             line: 0, 50, 0, -50
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Osram_SFH205"
             description: "Silicon PIN Photodiode"
@@ -997,7 +997,7 @@ def SFH216():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -80, -70, -60, -70
             path: "M", -20, -130, "L", -80, -70, "L", -80, -90
@@ -1005,9 +1005,9 @@ def SFH216():
             line: 0, 0, -100, 0
             line: 0, 50, 0, -50
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-18-2_Window"
             description: "Silicon PIN Photodiode With Very Short Switching Time, TO-18 package"
@@ -1020,7 +1020,7 @@ def SFH225FA():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -80, -70, -60, -70
             path: "M", -20, -130, "L", -80, -70, "L", -80, -90
@@ -1028,9 +1028,9 @@ def SFH225FA():
             line: 0, 0, -100, 0
             line: 0, 50, 0, -50
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Osram_SFH225"
             description: "Silicon PIN Photodiode with Daylight Blocking Filter"
@@ -1043,7 +1043,7 @@ def SFH2400():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -80, -70, -60, -70
             path: "M", -20, -130, "L", -80, -70, "L", -80, -90
@@ -1051,9 +1051,9 @@ def SFH2400():
             path: "M", 0, -50, "L", -100, 0, "L", 0, 50
             line: 0, 0, -100, 0
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Osram_SMD-SmartDIL"
             description: "Silicon PIN Photodiode, SMD package"
@@ -1066,7 +1066,7 @@ def SFH2701():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 6
+            line_width: 6
             line: -100, -50, -100, 50
             line: -80, -70, -60, -70
             path: "M", -20, -130, "L", -80, -70, "L", -80, -90
@@ -1074,9 +1074,9 @@ def SFH2701():
             path: "M", 0, -50, "L", -100, 0, "L", 0, 50
             line: 0, 0, -100, 0
             path: "M", 30, -130, "L", -30, -70, "L", -30, -90, "L", -30, -70, "L", -10, -70
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_1206_3216Metric_Castellated"
             description: "High Speed PIN Photodiode, SMD package"
@@ -1093,16 +1093,16 @@ def SFH309():
             path: "M", -125, -175, "L", -50, -100, "L", -50, -125
             line: -75, -50, -100, -50
             line: -50, -100, -75, -100
-            lineWidth: 20
+            line_width: 20
             line: 25, -75, 25, 75
             line: 25, -25, 100, -100
             line: 25, 25, 100, 100
             path: "M", 50, 70, "L", 70, 50, "L", 90, 90, "L", 50, 70
-            lineWidth: 10
+            line_width: 10
             circle: 50, 0, 111
-            pin: 1, "C", 100, -200, 100, -100
-            pin: 2, "E", 100, 200, 100, 100
-            label: params.refdes, 200, -50, anchor="center", vanchor="center"
+            pin: 1, "C", "passive", 100, -200, 100, -100, display_name=false
+            pin: 2, "E", "passive", 100, 200, 100, 100, display_name=false
+            label: params.refdes, 200, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_THT:LED_D3.0mm_Clear"
             description: "Phototransistor NPN"
@@ -1119,16 +1119,16 @@ def SFH3201():
             path: "M", -225, -175, "L", -150, -100, "L", -150, -125
             line: -175, -50, -200, -50
             line: -150, -100, -175, -100
-            lineWidth: 20
+            line_width: 20
             line: -75, -75, -75, 75
             line: -75, -25, 0, -100
             line: -75, 25, 0, 100
             path: "M", -50, 70, "L", -30, 50, "L", -10, 90, "L", -50, 70
-            lineWidth: 10
+            line_width: 10
             circle: -50, 0, 111
-            pin: 3, "E", 0, 200, 0, 100
-            pin: 4, "C", 0, -200, 0, -100
-            label: params.refdes, 100, -50, anchor="center", vanchor="center"
+            pin: 3, "E", "passive", 0, 200, 0, 100, display_name=false
+            pin: 4, "C", "passive", 0, -200, 0, -100, display_name=false
+            label: params.refdes, 100, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Osram_SFH9x0x"
             description: "Silicon NPN phototransistor, SMD-6"
@@ -1147,9 +1147,9 @@ def TSL2550D():
             path: "M", -120, 35, "L", -65, -20, "L", 95, -20, "L", 95, 35
             path: "M", -120, 35, "L", -65, 90, "L", 95, 90, "L", 95, 35
             line: 95, 35, 110, 35
-            label: "ADC", 5, 35, anchor="center", vanchor="center"
-            label: "CTRL", 160, 40, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "ADC", 5, 35, anchor="middle", vanchor="middle"
+            label: "CTRL", 160, 40, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -300, -200, 700, 500
             line: -245, -55, -280, -90
             line: -245, -55, -265, -55
@@ -1167,11 +1167,11 @@ def TSL2550D():
             line: -230, 0, -165, 0
             line: -230, 75, -165, 75
             path: "M", -230, 140, "L", -165, 140, "L", -200, 75, "L", -230, 140
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, input, "CLK", 500, 100, 400, 100
-            pin: 8, io, "DAT", 500, 0, 400, 0
-            label: params.refdes, -275, -250, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "CLK", "input", 500, 100, 400, 100
+            pin: 8, "DAT", "io", 500, 0, 400, 0
+            label: params.refdes, -275, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Ambient Light Sensor with SMbus Interface, SO-8 interface"
@@ -1190,9 +1190,9 @@ def TSL2550T():
             path: "M", -120, 35, "L", -65, -20, "L", 95, -20, "L", 95, 35
             path: "M", -120, 35, "L", -65, 90, "L", 95, 90, "L", 95, 35
             line: 95, 35, 110, 35
-            label: "ADC", 5, 35, anchor="center", vanchor="center"
-            label: "CTRL", 160, 40, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "ADC", 5, 35, anchor="middle", vanchor="middle"
+            label: "CTRL", 160, 40, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -300, -200, 700, 500
             line: -245, -55, -280, -90
             line: -245, -55, -265, -55
@@ -1210,11 +1210,11 @@ def TSL2550T():
             line: -230, 0, -165, 0
             line: -230, 75, -165, 75
             path: "M", -230, 140, "L", -165, 140, "L", -200, 75, "L", -230, 140
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, input, "CLK", 500, 100, 400, 100
-            pin: 4, io, "DAT", 500, 0, 400, 0
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "CLK", "input", 500, 100, 400, 100
+            pin: 4, "DAT", "io", 500, 0, 400, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:AMS_TSL2550_SMD"
             description: "Ambient Light Sensor with SMbus Interface, T-4 interface SMD"
@@ -1227,7 +1227,7 @@ def TSL25911FN():
     return create component:
         pins: 5
         display: create graphic (params):
-            label: "ADC", -25, 0, anchor="center", vanchor="center"
+            label: "ADC", -25, 0, anchor="middle", vanchor="middle"
             line: -250, 40, -285, 75
             line: -250, 40, -270, 40
             line: -250, 40, -250, 60
@@ -1246,18 +1246,18 @@ def TSL25911FN():
             path: "M", -115, 150, "L", -175, 150, "L", -145, 85, "L", -115, 150
             path: "M", -150, 0, "L", -95, -55, "L", 65, -55, "L", 65, 0
             path: "M", -150, 0, "L", -95, 55, "L", 65, 55, "L", 65, 0
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -200, 60, "L", -200, -40, "L", -110, -40
             line: -190, 65, -210, 65
             path: "M", -145, 160, "L", -145, 40, "L", -110, 40
             line: -135, 165, -155, 165
-            pin: 1, input, "SCL", 400, 0, 300, 0
-            pin: 2, output, "INT", 400, 100, 300, 100
-            pin: 3, power, "GND", 100, 300, 100, 200
-            pin: 5, power, "VDD", 100, -300, 100, -200
-            pin: 6, io, "SDA", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", 400, 0, 300, 0
+            pin: 2, "INT", "open_collector", 400, 100, 300, 100
+            pin: 3, "GND", "power_reference", 100, 300, 100, 200
+            pin: 5, "VDD", "power_input", 100, -300, 100, -200
+            pin: 6, "SDA", "io", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:AMS_TSL25911FN"
             description: "Light to digital converter, 2.7 to 3.6V Vdd, DFN-6"
@@ -1270,7 +1270,7 @@ def VT93xx():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -40, -100, 80, 200
             line: -60, 30, -160, -70
             line: -60, 30, -90, 30
@@ -1278,9 +1278,9 @@ def VT93xx():
             line: -60, 90, -160, -10
             line: -60, 90, -90, 90
             line: -60, 90, -60, 60
-            pin: 1, 0, -150, 0, -100
-            pin: 2, 0, 150, 0, 100
-            label: params.refdes, -200, 0, anchor="center", vanchor="center"
+            pin: 1, 0, -150, 0, -100, display_id=false
+            pin: 2, 0, 150, 0, 100, display_id=false
+            label: params.refdes, -200, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:R_LDR_4.9x4.2mm_P2.54mm_Vertical"
             description: "light dependent resistor"

@@ -5,23 +5,23 @@ def DRV2510NegativeQ1():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, power, "GND", 0, 600, 0, 500
-            pin: 2, input, "EN", -500, -300, -400, -300
-            pin: 3, "REG", 500, 300, 400, 300
-            pin: 4, io, "SDA", -500, 0, -400, 0
-            pin: 5, input, "SCL", -500, 100, -400, 100
-            pin: 6, input, "IN+", -500, 300, -400, 300
-            pin: 7, input, "IN-", -500, 400, -400, 400
-            pin: 8, input, "STDBY", -500, -200, -400, -200
-            pin: 10, "BSTN", 500, 100, 400, 100
-            pin: 11, power, "OUT-", 500, -100, 400, -100
-            pin: 12, power, "OUT+", 500, -200, 400, -200
-            pin: 13, "BSTP", 500, -400, 400, -400
-            pin: 14, output, "INTZ", -500, -400, -400, -400
-            pin: 15, power, "VDD", 0, -600, 0, -500
-            label: params.refdes, 50, 550, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 600, 0, 500
+            pin: 2, "EN", "input", -500, -300, -400, -300
+            pin: 3, "REG", "passive", 500, 300, 400, 300
+            pin: 4, "SDA", "io", -500, 0, -400, 0
+            pin: 5, "SCL", "input", -500, 100, -400, 100
+            pin: 6, "IN+", "input", -500, 300, -400, 300
+            pin: 7, "IN-", "input", -500, 400, -400, 400
+            pin: 8, "STDBY", "input", -500, -200, -400, -200
+            pin: 10, "BSTN", "passive", 500, 100, 400, 100
+            pin: 11, "OUT-", "power_output", 500, -100, 400, -100
+            pin: 12, "OUT+", "power_output", 500, -200, 400, -200
+            pin: 13, "BSTP", "passive", 500, -400, 400, -400
+            pin: 14, "INTZ", "open_collector", -500, -400, -400, -400
+            pin: 15, "VDD", "power_input", 0, -600, 0, -500
+            label: params.refdes, 50, 550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias"
             description: "Haptic driver for solenoids and voice coils, up to 3A output, TSSOP-16"
@@ -34,19 +34,19 @@ def DRV2605LDGS():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, "REG", 500, 200, 400, 200
-            pin: 2, input, "SCL", -500, -100, -400, -100
-            pin: 3, io, "SDA", -500, -200, -400, -200
-            pin: 4, input, "IN/TRIG", -500, 100, -400, 100
-            pin: 5, input, "EN", -500, 200, -400, 200
-            pin: 6, power, "VDD/NC", -100, -400, -100, -300
-            pin: 7, output, "OUT+", 500, -200, 400, -200
-            pin: 8, power, "GND", 0, 400, 0, 300
-            pin: 9, output, "OUT-", 500, -100, 400, -100
-            pin: 10, power, "VDD", 0, -400, 0, -300
-            label: params.refdes, -400, -325, anchor="center", vanchor="center"
+            pin: 1, "REG", "passive", 500, 200, 400, 200
+            pin: 2, "SCL", "input", -500, -100, -400, -100
+            pin: 3, "SDA", "io", -500, -200, -400, -200
+            pin: 4, "IN/TRIG", "input", -500, 100, -400, 100
+            pin: 5, "EN", "input", -500, 200, -400, 200
+            pin: 6, "VDD/NC", "power_input", -100, -400, -100, -300
+            pin: 7, "OUT+", "output", 500, -200, 400, -200
+            pin: 8, "GND", "power_reference", 0, 400, 0, 300
+            pin: 9, "OUT-", "output", 500, -100, 400, -100
+            pin: 10, "VDD", "power_input", 0, -400, 0, -300
+            label: params.refdes, -400, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
             description: "Haptic driver for LRAs and ERMs with effect library, 2-5.2V, TSSOP-10 (Texas DGS0010A / VSSOP)"
@@ -59,25 +59,25 @@ def DRV8860():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1100
-            pin: 1, power, "VM", 0, -700, 0, -600
-            pin: 2, input, "DIN", -500, 0, -400, 0
-            pin: 3, input, "SCLK", -500, -100, -400, -100
-            pin: 4, input, "Latch", -500, -200, -400, -200
-            pin: 5, power, "GND", 0, 600, 0, 500
-            pin: 6, output, "DOUT", -500, 100, -400, 100
-            pin: 7, output, "FAULT", -500, 300, -400, 300
-            pin: 8, input, "ENABLE", -500, -400, -400, -400
-            pin: 9, output, "OUT8", 500, 300, 400, 300
-            pin: 10, output, "OUT7", 500, 200, 400, 200
-            pin: 11, output, "OUT6", 500, 100, 400, 100
-            pin: 12, output, "OUT5", 500, 0, 400, 0
-            pin: 13, output, "OUT4", 500, -100, 400, -100
-            pin: 14, output, "OUT3", 500, -200, 400, -200
-            pin: 15, output, "OUT2", 500, -300, 400, -300
-            pin: 16, output, "OUT1", 500, -400, 400, -400
-            label: params.refdes, 400, -700, anchor="center", vanchor="center"
+            pin: 1, "VM", "power_input", 0, -700, 0, -600
+            pin: 2, "DIN", "input", -500, 0, -400, 0
+            pin: 3, "SCLK", "input", -500, -100, -400, -100
+            pin: 4, "Latch", "input", -500, -200, -400, -200
+            pin: 5, "GND", "power_reference", 0, 600, 0, 500
+            pin: 6, "DOUT", "output", -500, 100, -400, 100
+            pin: 7, "FAULT", "open_collector", -500, 300, -400, 300
+            pin: 8, "ENABLE", "input", -500, -400, -400, -400
+            pin: 9, "OUT8", "output", 500, 300, 400, 300
+            pin: 10, "OUT7", "output", 500, 200, 400, 200
+            pin: 11, "OUT6", "output", 500, 100, 400, 100
+            pin: 12, "OUT5", "output", 500, 0, 400, 0
+            pin: 13, "OUT4", "output", 500, -100, 400, -100
+            pin: 14, "OUT3", "output", 500, -200, 400, -200
+            pin: 15, "OUT2", "output", 500, -300, 400, -300
+            pin: 16, "OUT1", "output", 500, -400, 400, -400
+            label: params.refdes, 400, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "8-Channel Serial Interface Low-Side Driver"
@@ -90,26 +90,26 @@ def DRV8860_PWPR():
     return create component:
         pins: 17
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1100
-            pin: 1, power, "VM", 0, -700, 0, -600
-            pin: 2, input, "DIN", -500, 0, -400, 0
-            pin: 3, input, "SCLK", -500, -100, -400, -100
-            pin: 4, input, "Latch", -500, -200, -400, -200
-            pin: 5, power, "GND", 0, 600, 0, 500
-            pin: 6, output, "DOUT", -500, 100, -400, 100
-            pin: 7, output, "FAULT", -500, 300, -400, 300
-            pin: 8, input, "ENABLE", -500, -400, -400, -400
-            pin: 9, output, "OUT8", 500, 300, 400, 300
-            pin: 10, output, "OUT7", 500, 200, 400, 200
-            pin: 11, output, "OUT6", 500, 100, 400, 100
-            pin: 12, output, "OUT5", 500, 0, 400, 0
-            pin: 13, output, "OUT4", 500, -100, 400, -100
-            pin: 14, output, "OUT3", 500, -200, 400, -200
-            pin: 15, output, "OUT2", 500, -300, 400, -300
-            pin: 16, output, "OUT1", 500, -400, 400, -400
-            pin: 17, power, "PAD", 100, 600, 100, 500
-            label: params.refdes, 400, -700, anchor="center", vanchor="center"
+            pin: 1, "VM", "power_input", 0, -700, 0, -600
+            pin: 2, "DIN", "input", -500, 0, -400, 0
+            pin: 3, "SCLK", "input", -500, -100, -400, -100
+            pin: 4, "Latch", "input", -500, -200, -400, -200
+            pin: 5, "GND", "power_reference", 0, 600, 0, 500
+            pin: 6, "DOUT", "output", -500, 100, -400, 100
+            pin: 7, "FAULT", "open_collector", -500, 300, -400, 300
+            pin: 8, "ENABLE", "input", -500, -400, -400, -400
+            pin: 9, "OUT8", "output", 500, 300, 400, 300
+            pin: 10, "OUT7", "output", 500, 200, 400, 200
+            pin: 11, "OUT6", "output", 500, 100, 400, 100
+            pin: 12, "OUT5", "output", 500, 0, 400, 0
+            pin: 13, "OUT4", "output", 500, -100, 400, -100
+            pin: 14, "OUT3", "output", 500, -200, 400, -200
+            pin: 15, "OUT2", "output", 500, -300, 400, -300
+            pin: 16, "OUT1", "output", 500, -400, 400, -400
+            pin: 17, "PAD", "power_input", 100, 600, 100, 500
+            label: params.refdes, 400, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16-1EP_4.4x5mm_P0.65mm"
             description: "8-Channel Serial Interface Low-Side Driver"
@@ -122,28 +122,28 @@ def MAX1968xUI():
     return create component:
         pins: 19
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
-            pin: 1, power, "VDD", 0, -700, 0, -600
-            pin: 2, power, "GND", 0, 700, 0, 600
-            pin: 3, input, "CTLI", -400, -400, -300, -400
-            pin: 4, output, "REF", -400, -100, -300, -100
-            pin: 5, power, "PGND", 100, 700, 100, 600
-            pin: 6, power, "LX2", 400, 300, 300, 300
-            pin: 9, power, "PVDD2", 200, -700, 200, -600
-            pin: 12, input, "FREQ", -400, -300, -300, -300
-            pin: 13, output, "ITEC", -400, 500, -300, 500
-            pin: 14, input, "OS2", 400, 200, 300, 200
-            pin: 15, input, "OS1", 400, -100, 300, -100
-            pin: 16, input, "CS", 400, 0, 300, 0
-            pin: 17, input, "~{SHDN}", -400, -500, -300, -500
-            pin: 18, power, "PVDD1", 100, -700, 100, -600
-            pin: 19, power, "LX1", 400, -200, 300, -200
-            pin: 25, "COMP", -400, 400, -300, 400
-            pin: 26, input, "MAXIN", -400, 0, -300, 0
-            pin: 27, input, "MAXIP", -400, 100, -300, 100
-            pin: 28, input, "MAXV", -400, 200, -300, 200
-            label: params.refdes, -300, -650, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -700, 0, -600
+            pin: 2, "GND", "power_reference", 0, 700, 0, 600
+            pin: 3, "CTLI", "input", -400, -400, -300, -400
+            pin: 4, "REF", "output", -400, -100, -300, -100
+            pin: 5, "PGND", "power_input", 100, 700, 100, 600
+            pin: 6, "LX2", "power_output", 400, 300, 300, 300
+            pin: 9, "PVDD2", "power_input", 200, -700, 200, -600
+            pin: 12, "FREQ", "input", -400, -300, -300, -300
+            pin: 13, "ITEC", "output", -400, 500, -300, 500
+            pin: 14, "OS2", "input", 400, 200, 300, 200
+            pin: 15, "OS1", "input", 400, -100, 300, -100
+            pin: 16, "CS", "input", 400, 0, 300, 0
+            pin: 17, "~{SHDN}", "input", -400, -500, -300, -500
+            pin: 18, "PVDD1", "power_input", 100, -700, 100, -600
+            pin: 19, "LX1", "power_output", 400, -200, 300, -200
+            pin: 25, "COMP", "passive", -400, 400, -300, 400
+            pin: 26, "MAXIN", "input", -400, 0, -300, 0
+            pin: 27, "MAXIP", "input", -400, 100, -300, 100
+            pin: 28, "MAXV", "input", -400, 200, -300, 200
+            label: params.refdes, -300, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm"
             description: "Power Driver for Peltier TEC Modules, ±3A, HTSSOP-28"
@@ -156,26 +156,26 @@ def MAX4820xUP():
     return create component:
         pins: 17
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, power, "VCC", 0, -600, 0, -500
-            pin: 2, input, "~{SET}", -500, -200, -400, -200
-            pin: 3, input, "~{RESET}", -500, -300, -400, -300
-            pin: 4, input, "~{CS}", -500, 200, -400, 200
-            pin: 5, input, "DIN", -500, 300, -400, 300
-            pin: 6, input, "SCLK", -500, -100, -400, -100
-            pin: 7, output, "DOUT", -500, 0, -400, 0
-            pin: 9, power, "GND", 0, 600, 0, 500
-            pin: 10, output, "OUT8", 500, 400, 400, 400
-            pin: 11, output, "OUT7", 500, 300, 400, 300
-            pin: 13, output, "OUT6", 500, 200, 400, 200
-            pin: 14, output, "OUT5", 500, 100, 400, 100
-            pin: 15, "COM", 500, -400, 400, -400
-            pin: 16, output, "OUT4", 500, 0, 400, 0
-            pin: 17, output, "OUT3", 500, -100, 400, -100
-            pin: 19, output, "OUT2", 500, -200, 400, -200
-            pin: 20, output, "OUT1", 500, -300, 400, -300
-            label: params.refdes, 400, -700, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -600, 0, -500
+            pin: 2, "~{SET}", "input", -500, -200, -400, -200
+            pin: 3, "~{RESET}", "input", -500, -300, -400, -300
+            pin: 4, "~{CS}", "input", -500, 200, -400, 200
+            pin: 5, "DIN", "input", -500, 300, -400, 300
+            pin: 6, "SCLK", "input", -500, -100, -400, -100
+            pin: 7, "DOUT", "output", -500, 0, -400, 0
+            pin: 9, "GND", "power_reference", 0, 600, 0, 500
+            pin: 10, "OUT8", "open_collector", 500, 400, 400, 400
+            pin: 11, "OUT7", "open_collector", 500, 300, 400, 300
+            pin: 13, "OUT6", "open_collector", 500, 200, 400, 200
+            pin: 14, "OUT5", "open_collector", 500, 100, 400, 100
+            pin: 15, "COM", "passive", 500, -400, 400, -400
+            pin: 16, "OUT4", "open_collector", 500, 0, 400, 0
+            pin: 17, "OUT3", "open_collector", 500, -100, 400, -100
+            pin: 19, "OUT2", "open_collector", 500, -200, 400, -200
+            pin: 20, "OUT1", "open_collector", 500, -300, 400, -300
+            label: params.refdes, 400, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:HTSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP2.85x4mm"
             description: "8-Channel Serial Interface Low-Side Driver, TSSOP-20"
@@ -188,27 +188,27 @@ def MAX4821xUP():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, power, "VCC", 0, -600, 0, -500
-            pin: 2, input, "~{SET}", -500, -200, -400, -200
-            pin: 3, input, "~{RESET}", -500, -300, -400, -300
-            pin: 4, input, "~{CS}", -500, 200, -400, 200
-            pin: 5, input, "LVL", -500, 300, -400, 300
-            pin: 6, input, "A0", -500, -100, -400, -100
-            pin: 7, input, "A1", -500, 0, -400, 0
-            pin: 8, input, "A2", -500, 100, -400, 100
-            pin: 9, power, "GND", 0, 600, 0, 500
-            pin: 10, output, "OUT8", 500, 400, 400, 400
-            pin: 11, output, "OUT7", 500, 300, 400, 300
-            pin: 13, output, "OUT6", 500, 200, 400, 200
-            pin: 14, output, "OUT5", 500, 100, 400, 100
-            pin: 15, "COM", 500, -400, 400, -400
-            pin: 16, output, "OUT4", 500, 0, 400, 0
-            pin: 17, output, "OUT3", 500, -100, 400, -100
-            pin: 19, output, "OUT2", 500, -200, 400, -200
-            pin: 20, output, "OUT1", 500, -300, 400, -300
-            label: params.refdes, 400, -700, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -600, 0, -500
+            pin: 2, "~{SET}", "input", -500, -200, -400, -200
+            pin: 3, "~{RESET}", "input", -500, -300, -400, -300
+            pin: 4, "~{CS}", "input", -500, 200, -400, 200
+            pin: 5, "LVL", "input", -500, 300, -400, 300
+            pin: 6, "A0", "input", -500, -100, -400, -100
+            pin: 7, "A1", "input", -500, 0, -400, 0
+            pin: 8, "A2", "input", -500, 100, -400, 100
+            pin: 9, "GND", "power_reference", 0, 600, 0, 500
+            pin: 10, "OUT8", "open_collector", 500, 400, 400, 400
+            pin: 11, "OUT7", "open_collector", 500, 300, 400, 300
+            pin: 13, "OUT6", "open_collector", 500, 200, 400, 200
+            pin: 14, "OUT5", "open_collector", 500, 100, 400, 100
+            pin: 15, "COM", "passive", 500, -400, 400, -400
+            pin: 16, "OUT4", "open_collector", 500, 0, 400, 0
+            pin: 17, "OUT3", "open_collector", 500, -100, 400, -100
+            pin: 19, "OUT2", "open_collector", 500, -200, 400, -200
+            pin: 20, "OUT1", "open_collector", 500, -300, 400, -300
+            label: params.refdes, 400, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:HTSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP2.85x4mm"
             description: "8-Channel Parallel Interface Low-Side Driver, TSSOP-20"
@@ -221,30 +221,30 @@ def TPL9201_TSSOP():
     return create component:
         pins: 21
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1800
-            pin: 1, output, "ZVS", 500, 900, 300, 900
-            pin: 2, output, "OUT1", 500, -400, 300, -400
-            pin: 3, output, "OUT2", 500, -300, 300, -300
-            pin: 4, output, "OUT3", 500, -200, 300, -200
-            pin: 5, output, "OUT4", 500, -100, 300, -100
-            pin: 6, output, "OUT5", 500, 0, 300, 0
-            pin: 7, output, "OUT6", 500, 100, 300, 100
-            pin: 8, output, "OUT7", 500, 200, 300, 200
-            pin: 9, output, "OUT8", 500, 300, 300, 300
-            pin: 10, power, "GND", -100, 1400, -100, 1200
-            pin: 11, power, "GND", 0, 1400, 0, 1200
-            pin: 12, input, "EN1", -500, -400, -300, -400
-            pin: 13, output, "Rdelay", 500, 800, 300, 800
-            pin: 14, io, "RST", 500, 600, 300, 600
-            pin: 15, input, "MOSI", -500, 300, -300, 300
-            pin: 16, input, "CS", -500, 100, -300, 100
-            pin: 17, input, "SCLK", -500, 200, -300, 200
-            pin: 18, power, "5Vout", 500, 500, 300, 500
-            pin: 19, power, "Vin", 0, -800, 0, -600
-            pin: 20, input, "SYN", -500, 900, -300, 900
-            pin: 21, power, "PAD", 100, 1400, 100, 1200
-            label: params.refdes, 400, -700, anchor="center", vanchor="center"
+            pin: 1, "ZVS", "output", 500, 900, 300, 900
+            pin: 2, "OUT1", "output", 500, -400, 300, -400
+            pin: 3, "OUT2", "output", 500, -300, 300, -300
+            pin: 4, "OUT3", "output", 500, -200, 300, -200
+            pin: 5, "OUT4", "output", 500, -100, 300, -100
+            pin: 6, "OUT5", "output", 500, 0, 300, 0
+            pin: 7, "OUT6", "output", 500, 100, 300, 100
+            pin: 8, "OUT7", "output", 500, 200, 300, 200
+            pin: 9, "OUT8", "output", 500, 300, 300, 300
+            pin: 10, "GND", "power_reference", -100, 1400, -100, 1200
+            pin: 11, "GND", "power_reference", 0, 1400, 0, 1200
+            pin: 12, "EN1", "input", -500, -400, -300, -400
+            pin: 13, "Rdelay", "output", 500, 800, 300, 800
+            pin: 14, "RST", "io", 500, 600, 300, 600
+            pin: 15, "MOSI", "input", -500, 300, -300, 300
+            pin: 16, "CS", "input", -500, 100, -300, 100
+            pin: 17, "SCLK", "input", -500, 200, -300, 200
+            pin: 18, "5Vout", "power_output", 500, 500, 300, 500
+            pin: 19, "Vin", "power_input", 0, -800, 0, -600
+            pin: 20, "SYN", "input", -500, 900, -300, 900
+            pin: 21, "PAD", "power_input", 100, 1400, 100, 1200
+            label: params.refdes, 400, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:HTSSOP-20-1EP_4.4x6.5mm_P0.65mm_EP3.4x6.5mm_ThermalVias"
             description: "8-CHANNEL RELAY DRIVER WITH INTEGRATED 5-V LDO AND ZERO-VOLT DETECTION TSSOP-20"
@@ -257,30 +257,30 @@ def TUSS4470():
     return create component:
         pins: 21
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -700, 800, 1400
-            pin: 1, output, "OUT3", -500, -200, -400, -200
-            pin: 2, power, "DGND", -100, 800, -100, 700
-            pin: 3, input, "~{CS}", -500, 500, -400, 500
-            pin: 4, input, "SCLK", -500, 200, -400, 200
-            pin: 5, input, "SDI", -500, 300, -400, 300
-            pin: 6, io, "SDO", -500, 400, -400, 400
-            pin: 7, input, "IO1", -500, -500, -400, -500
-            pin: 8, input, "IO2", -500, -400, -400, -400
-            pin: 9, output, "VOUT", -500, 0, -400, 0
-            pin: 10, power, "VDD", -100, -800, -100, -700
-            pin: 11, input, "INN", 500, 300, 400, 300
-            pin: 12, input, "INP", 500, 200, 400, 200
-            pin: 13, power, "SGND", 100, 800, 100, 700
-            pin: 14, power, "GND", 0, 800, 0, 700
-            pin: 15, io, "OUTA", 500, -500, 400, -500
-            pin: 16, io, "OUTB", 500, -400, 400, -400
-            pin: 17, power, "VDRV", 100, -800, 100, -700
-            pin: 18, io, "FLT", 500, 500, 400, 500
-            pin: 19, output, "OUT4", -500, -100, -400, -100
-            pin: 20, power, "VPWR", 0, -800, 0, -700
-            pin: 21, "EPAD", -200, 800, -200, 700
-            label: params.refdes, 350, -900, anchor="center", vanchor="center"
+            pin: 1, "OUT3", "output", -500, -200, -400, -200
+            pin: 2, "DGND", "power_reference", -100, 800, -100, 700
+            pin: 3, "~{CS}", "input", -500, 500, -400, 500
+            pin: 4, "SCLK", "input", -500, 200, -400, 200
+            pin: 5, "SDI", "input", -500, 300, -400, 300
+            pin: 6, "SDO", "io", -500, 400, -400, 400
+            pin: 7, "IO1", "input", -500, -500, -400, -500
+            pin: 8, "IO2", "input", -500, -400, -400, -400
+            pin: 9, "VOUT", "output", -500, 0, -400, 0
+            pin: 10, "VDD", "power_input", -100, -800, -100, -700
+            pin: 11, "INN", "input", 500, 300, 400, 300
+            pin: 12, "INP", "input", 500, 200, 400, 200
+            pin: 13, "SGND", "power_input", 100, 800, 100, 700
+            pin: 14, "GND", "power_reference", 0, 800, 0, 700
+            pin: 15, "OUTA", "io", 500, -500, 400, -500
+            pin: 16, "OUTB", "io", 500, -400, 400, -400
+            pin: 17, "VDRV", "power_input", 100, -800, 100, -700
+            pin: 18, "FLT", "io", 500, 500, 400, 500
+            pin: 19, "OUT4", "output", -500, -100, -400, -100
+            pin: 20, "VPWR", "power_input", 0, -800, 0, -700
+            pin: 21, "EPAD", "passive", -200, 800, -200, 700
+            label: params.refdes, 350, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:TQFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias"
             description: "Direct Drive Ultrasonic Sensor IC with Logarithmic Amplifier, WQFN-20"

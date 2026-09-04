@@ -5,17 +5,17 @@ def AD8313xRM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, power, "VPOS", -100, -500, -100, -400
-            pin: 2, input, "INHI", -500, -100, -400, -100
-            pin: 3, input, "INLO", -500, 0, -400, 0
-            pin: 4, power, "VPOS", 100, -500, 100, -400
-            pin: 5, input, "PWDN", -500, 200, -400, 200
-            pin: 6, power, "COMM", 0, 500, 0, 400
-            pin: 7, input, "VSET", 500, 100, 400, 100
-            pin: 8, output, "VOUT", 500, -100, 400, -100
-            label: params.refdes, 200, -700, anchor="center", vanchor="center"
+            pin: 1, "VPOS", "power_input", -100, -500, -100, -400
+            pin: 2, "INHI", "input", -500, -100, -400, -100
+            pin: 3, "INLO", "input", -500, 0, -400, 0
+            pin: 4, "VPOS", "power_input", 100, -500, 100, -400
+            pin: 5, "PWDN", "input", -500, 200, -400, 200
+            pin: 6, "COMM", "power_input", 0, 500, 0, 400
+            pin: 7, "VSET", "input", 500, 100, 400, 100
+            pin: 8, "VOUT", "output", 500, -100, 400, -100
+            label: params.refdes, 200, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "100 MHz to 2.5 GHz, 80 dB Logarithmic Detector / Controller, MSOP-8"
@@ -28,14 +28,14 @@ def ADL5542():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, input, -300, 0, -200, 0
-            pin: 2, power, "G", -100, 300, -100, 150
-            pin: 4, "CB", 0, 300, 0, 100
-            pin: 5, power, "V+", -100, -300, -100, -150
-            pin: 8, output, 300, 0, 200, 0
-            label: params.refdes, 100, -250, anchor="center", vanchor="center"
+            pin: 1, "", "input", -300, 0, -200, 0, display_name=false
+            pin: 2, "G", "power_input", -100, 300, -100, 150
+            pin: 4, "CB", "passive", 0, 300, 0, 100
+            pin: 5, "V+", "power_input", -100, -300, -100, -150
+            pin: 8, "", "output", 300, 0, 200, 0, display_name=false
+            label: params.refdes, 100, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:Analog_LFCSP-8-1EP_3x3mm_P0.5mm_EP1.53x1.85mm"
             description: "20-6000MHz RF/IF +20dB gain block, LFCSP-8"
@@ -48,13 +48,13 @@ def BGA2866():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, power, "Vcc", -100, -300, -100, -150
-            pin: 2, power, "G", -100, 300, -100, 150
-            pin: 3, output, 300, 0, 200, 0
-            pin: 6, input, -300, 0, -200, 0
-            label: params.refdes, 100, -250, anchor="center", vanchor="center"
+            pin: 1, "Vcc", "power_input", -100, -300, -100, -150
+            pin: 2, "G", "power_input", -100, 300, -100, 150
+            pin: 3, "", "output", 300, 0, 200, 0, display_name=false
+            pin: 6, "", "input", -300, 0, -200, 0, display_name=false
+            label: params.refdes, 100, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "MMIC wideband amplifier, DC-2.2GHz, +24.3dB @ 2150MHz, 5V, SOT-363"
@@ -67,7 +67,7 @@ def CMX901():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -300, 900, 600
             line: -300, 0, -250, 0
             path: "M", -250, 0, "L", -250, -50, "L", -170, 0, "L", -250, 50, "L", -250, 0
@@ -87,16 +87,16 @@ def CMX901():
             line: 1000, 1350, 1000, 1350
             line: 1000, 1350, 1000, 1350
             line: 1000, 1350, 1000, 1350
-            pin: 1, power, "VDD1", -200, -400, -200, -300
-            pin: 2, power, "GND", 100, 400, 100, 300
-            pin: 3, input, "RFIN", -600, 0, -500, 0
-            pin: 8, input, "VGS1", -300, 400, -300, 300
-            pin: 14, power, "VA", 0, -400, 0, -300
-            pin: 16, output, "RFOUT", 500, 0, 400, 0
-            pin: 24, input, "VGS3", -100, 400, -100, 300
-            pin: 26, power, "VDD2", -100, -400, -100, -300
-            pin: 28, input, "VGS2", -200, 400, -200, 300
-            label: params.refdes, 100, -400, anchor="center", vanchor="center"
+            pin: 1, "VDD1", "power_input", -200, -400, -200, -300
+            pin: 2, "GND", "power_reference", 100, 400, 100, 300
+            pin: 3, "RFIN", "input", -600, 0, -500, 0
+            pin: 8, "VGS1", "input", -300, 400, -300, 300
+            pin: 14, "VA", "power_input", 0, -400, 0, -300
+            pin: 16, "RFOUT", "output", 500, 0, 400, 0
+            pin: 24, "VGS3", "input", -100, 400, -100, 300
+            pin: 26, "VDD2", "power_input", -100, -400, -100, -300
+            pin: 28, "VGS2", "input", -200, 400, -200, 300
+            label: params.refdes, 100, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm_ThermalVias"
             description: "Broadband Efficient RF Power Amplifier"
@@ -109,12 +109,12 @@ def HMC1099PM5E():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, power, "GND", -100, 300, -100, 150
-            pin: 4, input, -300, 0, -200, 0
-            pin: 20, output, 300, 0, 200, 0
-            label: params.refdes, 0, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 300, -100, 150
+            pin: 4, "", "input", -300, 0, -200, 0, display_name=false
+            pin: 20, "", "output", 300, 0, 200, 0, display_name=false
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "10 W (40 dBm), 0.01 GHz to 1.1 GHz, GaN Power Amplifier, LFCSP-32"
@@ -127,13 +127,13 @@ def MAX2679():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, input, -300, 0, -200, 0
-            pin: 2, power, "Vcc", -100, -300, -100, -150
-            pin: 3, power, "G", -100, 300, -100, 150
-            pin: 4, output, 300, 0, 200, 0
-            label: params.refdes, 100, -250, anchor="center", vanchor="center"
+            pin: 1, "", "input", -300, 0, -200, 0, display_name=false
+            pin: 2, "Vcc", "power_input", -100, -300, -100, -150
+            pin: 3, "G", "power_input", -100, 300, -100, 150
+            pin: 4, "", "output", 300, 0, 200, 0, display_name=false
+            label: params.refdes, 100, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:WLP-4_0.83x0.83mm_P0.4mm"
             description: "GPS/GNSS Ultra-Low Current Low-Noise Amplifier, +19dB @ 1.57GHz, WLP-4"
@@ -146,20 +146,20 @@ def MMZ09332BT1():
     return create component:
         pins: 11
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, input, "VBA1", -600, -200, -500, -200
-            pin: 2, power, "VBIAS", -100, -600, -100, -500
-            pin: 3, input, "RF_IN", -600, 0, -500, 0
-            pin: 6, output, "PDET", 600, 300, 500, 300
-            pin: 7, input, "VCC2/RFOUT", 600, 100, 500, 100
-            pin: 8, input, "VCC2/RFOUT", 600, 0, 500, 0
-            pin: 9, input, "VCC2/RFOUT", 600, -100, 500, -100
-            pin: 10, input, "POWER_DOWN", -600, 200, -500, 200
-            pin: 11, power, "VCC1", 100, -600, 100, -500
-            pin: 12, input, "VBA2", -600, -300, -500, -300
-            pin: 13, power, "GND", 0, 600, 0, 500
-            label: params.refdes, 450, -550, anchor="center", vanchor="center"
+            pin: 1, "VBA1", "input", -600, -200, -500, -200
+            pin: 2, "VBIAS", "power_input", -100, -600, -100, -500
+            pin: 3, "RF_IN", "input", -600, 0, -500, 0
+            pin: 6, "PDET", "output", 600, 300, 500, 300
+            pin: 7, "VCC2/RFOUT", "input", 600, 100, 500, 100
+            pin: 8, "VCC2/RFOUT", "input", 600, 0, 500, 0
+            pin: 9, "VCC2/RFOUT", "input", 600, -100, 500, -100
+            pin: 10, "POWER_DOWN", "input", -600, 200, -500, 200
+            pin: 11, "VCC1", "power_input", 100, -600, 100, -500
+            pin: 12, "VBA2", "input", -600, -300, -500, -300
+            pin: 13, "GND", "power_reference", 0, 600, 0, 500
+            label: params.refdes, 450, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-12-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias"
             description: "High Efficiency/Linearity Amplifier high linearity broadband amplifier, QFN-12"
@@ -172,14 +172,14 @@ def QPL9547():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, power, "Vb", -100, -300, -100, -150
-            pin: 2, input, -300, 0, -200, 0
-            pin: 3, power, "GND", -100, 300, -100, 150
-            pin: 6, "~{EN}", 0, 300, 0, 100
-            pin: 7, output, 300, 0, 200, 0
-            label: params.refdes, 50, -400, anchor="center", vanchor="center"
+            pin: 1, "Vb", "power_input", -100, -300, -100, -150
+            pin: 2, "", "input", -300, 0, -200, 0, display_name=false
+            pin: 3, "GND", "power_reference", -100, 300, -100, 150
+            pin: 6, "~{EN}", "passive", 0, 300, 0, 100
+            pin: 7, "", "output", 300, 0, 200, 0, display_name=false
+            label: params.refdes, 50, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.6mm"
             description: "100-6000MHz RF/IF +19.5dB gain block, DFN-8"
@@ -192,12 +192,12 @@ def SGL0622Z():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, output, 300, 0, 200, 0
-            pin: 2, power, "GND", -100, 300, -100, 150
-            pin: 4, input, -300, 0, -200, 0
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "", "output", 300, 0, 200, 0, display_name=false
+            pin: 2, "GND", "power_reference", -100, 300, -100, 150
+            pin: 4, "", "input", -300, 0, -200, 0, display_name=false
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.6x1.2mm"
             description: "5 MHz to 4000 MHz, Low-Noise SiGe HBT MMIC Amplifier, DFN-8"
@@ -210,15 +210,15 @@ def SKY65404():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -100, -200, "L", -100, 100, "L", -100, 200, "L", 300, 0, "L", -100, -200
-            pin: 1, input, "VENABLE", 0, -300, 0, -150
-            pin: 2, power, "GND", 100, 200, 100, 100
-            pin: 3, input, "RFIN", -200, 0, -100, 0
-            pin: 4, output, "RFOUT", 400, 0, 300, 0
-            pin: 6, power, "VCC", 100, -300, 100, -100
-            pin: 7, "EP", 0, 200, 0, 150
-            label: params.refdes, 250, -100, anchor="center", vanchor="center"
+            pin: 1, "VENABLE", "input", 0, -300, 0, -150
+            pin: 2, "GND", "power_reference", 100, 200, 100, 100
+            pin: 3, "RFIN", "input", -200, 0, -100, 0
+            pin: 4, "RFOUT", "output", 400, 0, 300, 0
+            pin: 6, "VCC", "power_input", 100, -300, 100, -100
+            pin: 7, "EP", "passive", 0, 200, 0, 150
+            label: params.refdes, 250, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "RF:Skyworks_SKY65404-31"
             description: "4.9-5.9GHz, 13dB Low-Noise Amplifier, QFN-6"
@@ -231,12 +231,12 @@ def SPF5189Z():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, input, -300, 0, -200, 0
-            pin: 2, power, "GND", -100, 300, -100, 150
-            pin: 3, output, 300, 0, 200, 0
-            label: params.refdes, -50, -300, anchor="center", vanchor="center"
+            pin: 1, "", "input", -300, 0, -200, 0, display_name=false
+            pin: 2, "GND", "power_reference", -100, 300, -100, 150
+            pin: 3, "", "output", 300, 0, 200, 0, display_name=false
+            label: params.refdes, -50, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-89-3"
             description: "50MHz to 4000MHz, GaAs pHEMT low noise MMIC amplifier, SOT-89"
@@ -249,18 +249,18 @@ def TRF37A73():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -200, -250, "L", -200, 0, "L", -200, 250, "L", 300, 0, "L", -200, -250
-            pin: 1, power, "VCC", 100, -300, 100, -100
-            pin: 2, input, "RFIN", -300, 0, -200, 0
-            pin: 3, "NC", -300, 100, -200, 100
-            pin: 4, "NC", -300, -100, -200, -100
-            pin: 5, "PWDN", 0, -300, 0, -150
-            pin: 6, "NC", -300, -200, -200, -200
-            pin: 7, output, "RFOUT", 400, 0, 300, 0
-            pin: 8, "NC", -300, 200, -200, 200
-            pin: 9, power, "GND", 0, 300, 0, 150
-            label: params.refdes, 300, -100, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 100, -300, 100, -100
+            pin: 2, "RFIN", "input", -300, 0, -200, 0
+            pin: 3, "NC", "no_connect", -300, 100, -200, 100
+            pin: 4, "NC", "no_connect", -300, -100, -200, -100
+            pin: 5, "PWDN", "passive", 0, -300, 0, -150
+            pin: 6, "NC", "no_connect", -300, -200, -200, -200
+            pin: 7, "RFOUT", "output", 400, 0, 300, 0
+            pin: 8, "NC", "no_connect", -300, 200, -200, 200
+            pin: 9, "GND", "power_reference", 0, 300, 0, 150
+            label: params.refdes, 300, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
             description: "6GHz, 12dB RF Gain Block, WSON-8"

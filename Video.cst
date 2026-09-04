@@ -5,25 +5,25 @@ def AD725():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -500, 1200, 1050
-            pin: 1, input, "NTSC/PAL", -900, -300, -600, -300
-            pin: 2, power, "AGND", -100, 700, -100, 550
-            pin: 3, input, "4FSC_CLK", -900, 0, -600, 0
-            pin: 4, power, "AVCC", -100, -650, -100, -500
-            pin: 5, power, "CE", -900, -400, -600, -400
-            pin: 6, input, "RED", -900, 200, -600, 200
-            pin: 7, input, "GREEN", -900, 300, -600, 300
-            pin: 8, input, "BLUE", -900, 400, -600, 400
-            pin: 9, output, "CHROM_OUT", 900, -100, 600, -100
-            pin: 10, output, "CVBS_OUT", 900, 100, 600, 100
-            pin: 11, output, "LUM_OUT", 900, -300, 600, -300
-            pin: 12, input, "TRAP", 900, 300, 600, 300
-            pin: 13, power, "DGND", 100, 700, 100, 550
-            pin: 14, power, "DVCC", 50, -650, 50, -500
-            pin: 15, input, "VSYNC", -900, -100, -600, -100
-            pin: 16, input, "HSYNC", -900, -200, -600, -200
-            label: params.refdes, -550, -550, anchor="center", vanchor="center"
+            pin: 1, "NTSC/PAL", "input", -900, -300, -600, -300
+            pin: 2, "AGND", "power_reference", -100, 700, -100, 550
+            pin: 3, "4FSC_CLK", "input", -900, 0, -600, 0
+            pin: 4, "AVCC", "power_input", -100, -650, -100, -500
+            pin: 5, "CE", "power_input", -900, -400, -600, -400
+            pin: 6, "RED", "input", -900, 200, -600, 200
+            pin: 7, "GREEN", "input", -900, 300, -600, 300
+            pin: 8, "BLUE", "input", -900, 400, -600, 400
+            pin: 9, "CHROM_OUT", "output", 900, -100, 600, -100
+            pin: 10, "CVBS_OUT", "output", 900, 100, 600, 100
+            pin: 11, "LUM_OUT", "output", 900, -300, 600, -300
+            pin: 12, "TRAP", "input", 900, 300, 600, 300
+            pin: 13, "DGND", "power_reference", 100, 700, 100, 550
+            pin: 14, "DVCC", "power_input", 50, -650, 50, -500
+            pin: 15, "VSYNC", "input", -900, -100, -600, -100
+            pin: 16, "HSYNC", "input", -900, -200, -600, -200
+            label: params.refdes, -550, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Low Cost RGB to NTSC/PAL Encoder with Luma Trap Port"
@@ -36,30 +36,30 @@ def AD9708AR():
     return create component:
         pins: 21
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -750, 1100, 1500
-            pin: 1, input, "DB7", -700, 100, -550, 100
-            pin: 2, input, "DB6", -700, 0, -550, 0
-            pin: 3, input, "DB5", -700, -100, -550, -100
-            pin: 4, input, "DB4", -700, -200, -550, -200
-            pin: 5, input, "DB3", -700, -300, -550, -300
-            pin: 6, input, "DB2", -700, -400, -550, -400
-            pin: 7, input, "DB1", -700, -500, -550, -500
-            pin: 8, input, "DB0", -700, -600, -550, -600
-            pin: 15, input, "SLEEP", -700, 600, -550, 600
-            pin: 16, power, "REFLO", 700, -400, 550, -400
-            pin: 17, io, "REFIO", 700, -600, 550, -600
-            pin: 18, output, "FS_ADJ", 700, -200, 550, -200
-            pin: 19, io, "COMP1", 700, 500, 550, 500
-            pin: 20, power, "ACOM", 100, 900, 100, 750
-            pin: 21, output, "IOUTB", 700, 300, 550, 300
-            pin: 22, output, "IOUTA", 700, 100, 550, 100
-            pin: 23, io, "COMP2", 700, 600, 550, 600
-            pin: 24, power, "AVDD", 200, -900, 200, -750
-            pin: 26, power, "DCOM", -100, 900, -100, 750
-            pin: 27, power, "DVDD", -200, -900, -200, -750
-            pin: 28, input, "Clock", -700, 400, -550, 400
-            label: params.refdes, -550, -800, anchor="center", vanchor="center"
+            pin: 1, "DB7", "input", -700, 100, -550, 100
+            pin: 2, "DB6", "input", -700, 0, -550, 0
+            pin: 3, "DB5", "input", -700, -100, -550, -100
+            pin: 4, "DB4", "input", -700, -200, -550, -200
+            pin: 5, "DB3", "input", -700, -300, -550, -300
+            pin: 6, "DB2", "input", -700, -400, -550, -400
+            pin: 7, "DB1", "input", -700, -500, -550, -500
+            pin: 8, "DB0", "input", -700, -600, -550, -600
+            pin: 15, "SLEEP", "input", -700, 600, -550, 600
+            pin: 16, "REFLO", "power_input", 700, -400, 550, -400
+            pin: 17, "REFIO", "io", 700, -600, 550, -600
+            pin: 18, "FS_ADJ", "output", 700, -200, 550, -200
+            pin: 19, "COMP1", "io", 700, 500, 550, 500
+            pin: 20, "ACOM", "power_input", 100, 900, 100, 750
+            pin: 21, "IOUTB", "output", 700, 300, 550, 300
+            pin: 22, "IOUTA", "output", 700, 100, 550, 100
+            pin: 23, "COMP2", "io", 700, 600, 550, 600
+            pin: 24, "AVDD", "power_input", 200, -900, 200, -750
+            pin: 26, "DCOM", "power_input", -100, 900, -100, 750
+            pin: 27, "DVDD", "power_input", -200, -900, -200, -750
+            pin: 28, "Clock", "input", -700, 400, -550, 400
+            label: params.refdes, -550, -800, anchor="middle", vanchor="middle"
         params:
             description: "Video DAC (32 MHz), SOIC/TSSOP-28"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD9708.pdf"
@@ -71,71 +71,71 @@ def AD9891():
     return create component:
         pins: 62
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -2200, 1100, 4400
-            pin: 1, input, "SL", -700, -1900, -550, -1900
-            pin: 2, input, "SDI", -700, -1800, -550, -1800
-            pin: 3, input, "SCK", -700, -1700, -550, -1700
-            pin: 4, io, "VD", -700, -1300, -550, -1300
-            pin: 5, io, "HD", -700, -1200, -550, -1200
-            pin: 6, input, "SYNC", -700, -1100, -550, -1100
-            pin: 7, input, "CLI", -700, -800, -550, -800
-            pin: 8, output, "CLO", -700, -700, -550, -700
-            pin: 9, power, "DRVDD", -700, -400, -550, -400
-            pin: 10, power, "DRVSS", -700, -300, -550, -300
-            pin: 11, input, "CDD-IN", -700, -100, -550, -100
-            pin: 12, power, "RGVDD", -700, 200, -550, 200
-            pin: 13, power, "RGVSS", -700, 300, -550, 300
-            pin: 14, power, "HVDD", -700, 500, -550, 500
-            pin: 15, power, "HVSS", -700, 600, -550, 600
-            pin: 16, power, "TCVDD", -700, 800, -550, 800
-            pin: 17, power, "TCVSS", -700, 900, -550, 900
-            pin: 18, power, "AVDD1", -700, 1100, -550, 1100
-            pin: 19, power, "AVDD2", -700, 1200, -550, 1200
-            pin: 20, power, "AVSS1", -700, 1400, -550, 1400
-            pin: 21, power, "AVSS2", -700, 1500, -550, 1500
-            pin: 22, power, "DVDD", -700, 1700, -550, 1700
-            pin: 23, power, "DVSS", -700, 1800, -550, 1800
-            pin: 24, output, "REFB", -700, 2000, -550, 2000
-            pin: 25, output, "REFT", -700, 2100, -550, 2100
-            pin: 26, output, "D0/SD0", 700, -2100, 550, -2100
-            pin: 27, output, "D1", 700, -2000, 550, -2000
-            pin: 28, output, "D2", 700, -1900, 550, -1900
-            pin: 29, output, "D3", 700, -1800, 550, -1800
-            pin: 30, output, "D4", 700, -1700, 550, -1700
-            pin: 31, output, "D5", 700, -1600, 550, -1600
-            pin: 32, output, "D6", 700, -1500, 550, -1500
-            pin: 33, output, "D7", 700, -1400, 550, -1400
-            pin: 34, output, "D8", 700, -1300, 550, -1300
-            pin: 35, input, "D9", 700, -1200, 550, -1200
-            pin: 36, output, "LD/FD", 700, -800, 550, -800
-            pin: 37, output, "DCLK", 700, -700, 550, -700
-            pin: 38, output, "PBLK/CLPOB", 700, -600, 550, -600
-            pin: 39, output, "MSHUT", 700, -500, 550, -500
-            pin: 40, output, "STROBE", 700, -400, 550, -400
-            pin: 41, output, "RG", 700, -200, 550, -200
-            pin: 42, output, "H1", 700, -100, 550, -100
-            pin: 43, output, "H2", 700, 0, 550, 0
-            pin: 44, output, "H3", 700, 100, 550, 100
-            pin: 45, output, "H4", 700, 200, 550, 200
-            pin: 46, output, "V1", 700, 300, 550, 300
-            pin: 47, output, "V2", 700, 400, 550, 400
-            pin: 48, output, "V3", 700, 500, 550, 500
-            pin: 49, output, "V4", 700, 600, 550, 600
-            pin: 50, output, "VSG1/V5", 700, 700, 550, 700
-            pin: 51, output, "VSG2/V6", 700, 800, 550, 800
-            pin: 52, output, "VSG3/V7", 700, 900, 550, 900
-            pin: 53, output, "VSG4/V8", 700, 1000, 550, 1000
-            pin: 54, output, "VSG5", 700, 1100, 550, 1100
-            pin: 55, output, "VSG6", 700, 1200, 550, 1200
-            pin: 56, output, "VSG7", 700, 1300, 550, 1300
-            pin: 57, output, "VSG8", 700, 1400, 550, 1400
-            pin: 58, output, "VSUB", 700, 1600, 550, 1600
-            pin: 59, output, "SUBCK", 700, 1700, 550, 1700
-            pin: 60, output, "BYP1", 700, 1900, 550, 1900
-            pin: 61, output, "BYP2", 700, 2000, 550, 2000
-            pin: 62, output, "BYP3", 700, 2100, 550, 2100
-            label: params.refdes, -550, -2350, anchor="center", vanchor="center"
+            pin: 1, "SL", "input", -700, -1900, -550, -1900
+            pin: 2, "SDI", "input", -700, -1800, -550, -1800
+            pin: 3, "SCK", "input", -700, -1700, -550, -1700
+            pin: 4, "VD", "io", -700, -1300, -550, -1300
+            pin: 5, "HD", "io", -700, -1200, -550, -1200
+            pin: 6, "SYNC", "input", -700, -1100, -550, -1100
+            pin: 7, "CLI", "input", -700, -800, -550, -800
+            pin: 8, "CLO", "output", -700, -700, -550, -700
+            pin: 9, "DRVDD", "power_output", -700, -400, -550, -400
+            pin: 10, "DRVSS", "power_output", -700, -300, -550, -300
+            pin: 11, "CDD-IN", "input", -700, -100, -550, -100
+            pin: 12, "RGVDD", "power_input", -700, 200, -550, 200
+            pin: 13, "RGVSS", "power_input", -700, 300, -550, 300
+            pin: 14, "HVDD", "power_input", -700, 500, -550, 500
+            pin: 15, "HVSS", "power_input", -700, 600, -550, 600
+            pin: 16, "TCVDD", "power_input", -700, 800, -550, 800
+            pin: 17, "TCVSS", "power_input", -700, 900, -550, 900
+            pin: 18, "AVDD1", "power_input", -700, 1100, -550, 1100
+            pin: 19, "AVDD2", "power_input", -700, 1200, -550, 1200
+            pin: 20, "AVSS1", "power_input", -700, 1400, -550, 1400
+            pin: 21, "AVSS2", "power_input", -700, 1500, -550, 1500
+            pin: 22, "DVDD", "power_input", -700, 1700, -550, 1700
+            pin: 23, "DVSS", "power_input", -700, 1800, -550, 1800
+            pin: 24, "REFB", "output", -700, 2000, -550, 2000
+            pin: 25, "REFT", "output", -700, 2100, -550, 2100
+            pin: 26, "D0/SD0", "output", 700, -2100, 550, -2100
+            pin: 27, "D1", "output", 700, -2000, 550, -2000
+            pin: 28, "D2", "output", 700, -1900, 550, -1900
+            pin: 29, "D3", "output", 700, -1800, 550, -1800
+            pin: 30, "D4", "output", 700, -1700, 550, -1700
+            pin: 31, "D5", "output", 700, -1600, 550, -1600
+            pin: 32, "D6", "output", 700, -1500, 550, -1500
+            pin: 33, "D7", "output", 700, -1400, 550, -1400
+            pin: 34, "D8", "output", 700, -1300, 550, -1300
+            pin: 35, "D9", "input", 700, -1200, 550, -1200
+            pin: 36, "LD/FD", "output", 700, -800, 550, -800
+            pin: 37, "DCLK", "output", 700, -700, 550, -700
+            pin: 38, "PBLK/CLPOB", "output", 700, -600, 550, -600
+            pin: 39, "MSHUT", "output", 700, -500, 550, -500
+            pin: 40, "STROBE", "output", 700, -400, 550, -400
+            pin: 41, "RG", "output", 700, -200, 550, -200
+            pin: 42, "H1", "output", 700, -100, 550, -100
+            pin: 43, "H2", "output", 700, 0, 550, 0
+            pin: 44, "H3", "output", 700, 100, 550, 100
+            pin: 45, "H4", "output", 700, 200, 550, 200
+            pin: 46, "V1", "output", 700, 300, 550, 300
+            pin: 47, "V2", "output", 700, 400, 550, 400
+            pin: 48, "V3", "output", 700, 500, 550, 500
+            pin: 49, "V4", "output", 700, 600, 550, 600
+            pin: 50, "VSG1/V5", "output", 700, 700, 550, 700
+            pin: 51, "VSG2/V6", "output", 700, 800, 550, 800
+            pin: 52, "VSG3/V7", "output", 700, 900, 550, 900
+            pin: 53, "VSG4/V8", "output", 700, 1000, 550, 1000
+            pin: 54, "VSG5", "output", 700, 1100, 550, 1100
+            pin: 55, "VSG6", "output", 700, 1200, 550, 1200
+            pin: 56, "VSG7", "output", 700, 1300, 550, 1300
+            pin: 57, "VSG8", "output", 700, 1400, 550, 1400
+            pin: 58, "VSUB", "output", 700, 1600, 550, 1600
+            pin: 59, "SUBCK", "output", 700, 1700, 550, 1700
+            pin: 60, "BYP1", "output", 700, 1900, 550, 1900
+            pin: 61, "BYP2", "output", 700, 2000, 550, 2000
+            pin: 62, "BYP3", "output", 700, 2100, 550, 2100
+            label: params.refdes, -550, -2350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:BGA-64_9.0x9.0mm_Layout10x10_P0.8mm"
             description: "CCD Signal Processor, 20MHz 10bits, CSPBGA-64"
@@ -148,73 +148,73 @@ def AD9895():
     return create component:
         pins: 64
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -2200, 1100, 4400
-            pin: 1, input, "SL", -700, -1900, -550, -1900
-            pin: 2, input, "SDI", -700, -1800, -550, -1800
-            pin: 3, input, "SCK", -700, -1700, -550, -1700
-            pin: 4, io, "VD", -700, -1300, -550, -1300
-            pin: 5, io, "HD", -700, -1200, -550, -1200
-            pin: 6, input, "SYNC", -700, -1100, -550, -1100
-            pin: 7, input, "CLI", -700, -800, -550, -800
-            pin: 8, output, "CLO", -700, -700, -550, -700
-            pin: 9, power, "DRVDD", -700, -400, -550, -400
-            pin: 10, power, "DRVSS", -700, -300, -550, -300
-            pin: 11, input, "CDD-IN", -700, -100, -550, -100
-            pin: 12, power, "RGVDD", -700, 200, -550, 200
-            pin: 13, power, "RGVSS", -700, 300, -550, 300
-            pin: 14, power, "HVDD", -700, 500, -550, 500
-            pin: 15, power, "HVSS", -700, 600, -550, 600
-            pin: 16, power, "TCVDD", -700, 800, -550, 800
-            pin: 17, power, "TCVSS", -700, 900, -550, 900
-            pin: 18, power, "AVDD1", -700, 1100, -550, 1100
-            pin: 19, power, "AVDD2", -700, 1200, -550, 1200
-            pin: 20, power, "AVSS1", -700, 1400, -550, 1400
-            pin: 21, power, "AVSS2", -700, 1500, -550, 1500
-            pin: 22, power, "DVDD", -700, 1700, -550, 1700
-            pin: 23, power, "DVSS", -700, 1800, -550, 1800
-            pin: 24, output, "REFB", -700, 2000, -550, 2000
-            pin: 25, output, "REFT", -700, 2100, -550, 2100
-            pin: 26, output, "D0", 700, -2100, 550, -2100
-            pin: 27, output, "D1", 700, -2000, 550, -2000
-            pin: 28, output, "D2/SD0", 700, -1900, 550, -1900
-            pin: 29, output, "D3", 700, -1800, 550, -1800
-            pin: 30, output, "D4", 700, -1700, 550, -1700
-            pin: 31, output, "D5", 700, -1600, 550, -1600
-            pin: 32, output, "D6", 700, -1500, 550, -1500
-            pin: 33, output, "D7", 700, -1400, 550, -1400
-            pin: 34, output, "D8", 700, -1300, 550, -1300
-            pin: 35, output, "D9", 700, -1200, 550, -1200
-            pin: 36, output, "D10", 700, -1100, 550, -1100
-            pin: 37, input, "D11", 700, -1000, 550, -1000
-            pin: 38, output, "LD/FD", 700, -800, 550, -800
-            pin: 39, output, "DCLK", 700, -700, 550, -700
-            pin: 40, output, "PBLK/CLPOB", 700, -600, 550, -600
-            pin: 41, output, "MSHUT", 700, -500, 550, -500
-            pin: 42, output, "STROBE", 700, -400, 550, -400
-            pin: 43, output, "RG", 700, -200, 550, -200
-            pin: 44, output, "H1", 700, -100, 550, -100
-            pin: 45, output, "H2", 700, 0, 550, 0
-            pin: 46, output, "H3", 700, 100, 550, 100
-            pin: 47, output, "H4", 700, 200, 550, 200
-            pin: 48, output, "V1", 700, 300, 550, 300
-            pin: 49, output, "V2", 700, 400, 550, 400
-            pin: 50, output, "V3", 700, 500, 550, 500
-            pin: 51, output, "V4", 700, 600, 550, 600
-            pin: 52, output, "VSG1/V5", 700, 700, 550, 700
-            pin: 53, output, "VSG2/V6", 700, 800, 550, 800
-            pin: 54, output, "VSG3/V7", 700, 900, 550, 900
-            pin: 55, output, "VSG4/V8", 700, 1000, 550, 1000
-            pin: 56, output, "VSG5", 700, 1100, 550, 1100
-            pin: 57, output, "VSG6", 700, 1200, 550, 1200
-            pin: 58, output, "VSG7", 700, 1300, 550, 1300
-            pin: 59, output, "VSG8", 700, 1400, 550, 1400
-            pin: 60, output, "VSUB", 700, 1600, 550, 1600
-            pin: 61, output, "SUBCK", 700, 1700, 550, 1700
-            pin: 62, output, "BYP1", 700, 1900, 550, 1900
-            pin: 63, output, "BYP2", 700, 2000, 550, 2000
-            pin: 64, output, "BYP3", 700, 2100, 550, 2100
-            label: params.refdes, -550, -2350, anchor="center", vanchor="center"
+            pin: 1, "SL", "input", -700, -1900, -550, -1900
+            pin: 2, "SDI", "input", -700, -1800, -550, -1800
+            pin: 3, "SCK", "input", -700, -1700, -550, -1700
+            pin: 4, "VD", "io", -700, -1300, -550, -1300
+            pin: 5, "HD", "io", -700, -1200, -550, -1200
+            pin: 6, "SYNC", "input", -700, -1100, -550, -1100
+            pin: 7, "CLI", "input", -700, -800, -550, -800
+            pin: 8, "CLO", "output", -700, -700, -550, -700
+            pin: 9, "DRVDD", "power_output", -700, -400, -550, -400
+            pin: 10, "DRVSS", "power_output", -700, -300, -550, -300
+            pin: 11, "CDD-IN", "input", -700, -100, -550, -100
+            pin: 12, "RGVDD", "power_input", -700, 200, -550, 200
+            pin: 13, "RGVSS", "power_input", -700, 300, -550, 300
+            pin: 14, "HVDD", "power_input", -700, 500, -550, 500
+            pin: 15, "HVSS", "power_input", -700, 600, -550, 600
+            pin: 16, "TCVDD", "power_input", -700, 800, -550, 800
+            pin: 17, "TCVSS", "power_input", -700, 900, -550, 900
+            pin: 18, "AVDD1", "power_input", -700, 1100, -550, 1100
+            pin: 19, "AVDD2", "power_input", -700, 1200, -550, 1200
+            pin: 20, "AVSS1", "power_input", -700, 1400, -550, 1400
+            pin: 21, "AVSS2", "power_input", -700, 1500, -550, 1500
+            pin: 22, "DVDD", "power_input", -700, 1700, -550, 1700
+            pin: 23, "DVSS", "power_input", -700, 1800, -550, 1800
+            pin: 24, "REFB", "output", -700, 2000, -550, 2000
+            pin: 25, "REFT", "output", -700, 2100, -550, 2100
+            pin: 26, "D0", "output", 700, -2100, 550, -2100
+            pin: 27, "D1", "output", 700, -2000, 550, -2000
+            pin: 28, "D2/SD0", "output", 700, -1900, 550, -1900
+            pin: 29, "D3", "output", 700, -1800, 550, -1800
+            pin: 30, "D4", "output", 700, -1700, 550, -1700
+            pin: 31, "D5", "output", 700, -1600, 550, -1600
+            pin: 32, "D6", "output", 700, -1500, 550, -1500
+            pin: 33, "D7", "output", 700, -1400, 550, -1400
+            pin: 34, "D8", "output", 700, -1300, 550, -1300
+            pin: 35, "D9", "output", 700, -1200, 550, -1200
+            pin: 36, "D10", "output", 700, -1100, 550, -1100
+            pin: 37, "D11", "input", 700, -1000, 550, -1000
+            pin: 38, "LD/FD", "output", 700, -800, 550, -800
+            pin: 39, "DCLK", "output", 700, -700, 550, -700
+            pin: 40, "PBLK/CLPOB", "output", 700, -600, 550, -600
+            pin: 41, "MSHUT", "output", 700, -500, 550, -500
+            pin: 42, "STROBE", "output", 700, -400, 550, -400
+            pin: 43, "RG", "output", 700, -200, 550, -200
+            pin: 44, "H1", "output", 700, -100, 550, -100
+            pin: 45, "H2", "output", 700, 0, 550, 0
+            pin: 46, "H3", "output", 700, 100, 550, 100
+            pin: 47, "H4", "output", 700, 200, 550, 200
+            pin: 48, "V1", "output", 700, 300, 550, 300
+            pin: 49, "V2", "output", 700, 400, 550, 400
+            pin: 50, "V3", "output", 700, 500, 550, 500
+            pin: 51, "V4", "output", 700, 600, 550, 600
+            pin: 52, "VSG1/V5", "output", 700, 700, 550, 700
+            pin: 53, "VSG2/V6", "output", 700, 800, 550, 800
+            pin: 54, "VSG3/V7", "output", 700, 900, 550, 900
+            pin: 55, "VSG4/V8", "output", 700, 1000, 550, 1000
+            pin: 56, "VSG5", "output", 700, 1100, 550, 1100
+            pin: 57, "VSG6", "output", 700, 1200, 550, 1200
+            pin: 58, "VSG7", "output", 700, 1300, 550, 1300
+            pin: 59, "VSG8", "output", 700, 1400, 550, 1400
+            pin: 60, "VSUB", "output", 700, 1600, 550, 1600
+            pin: 61, "SUBCK", "output", 700, 1700, 550, 1700
+            pin: 62, "BYP1", "output", 700, 1900, 550, 1900
+            pin: 63, "BYP2", "output", 700, 2000, 550, 2000
+            pin: 64, "BYP3", "output", 700, 2100, 550, 2100
+            label: params.refdes, -550, -2350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:BGA-64_9.0x9.0mm_Layout10x10_P0.8mm"
             description: "CCD Signal Processor, 30MHz 12bits, CSPBGA-64"
@@ -227,69 +227,69 @@ def AD9984AKST():
     return create component:
         pins: 60
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -2000, 1100, 4000
-            pin: 1, power, "VD", 100, -2200, 100, -2000
-            pin: 2, input, "B_AIN0", -800, -400, -600, -400
-            pin: 3, power, "GND", -100, 2200, -100, 2000
-            pin: 4, input, "B_AIN1", -800, -300, -600, -300
-            pin: 6, input, "G_AIN0", -800, -700, -600, -700
-            pin: 8, input, "SOGIN0", -800, 500, -600, 500
-            pin: 10, input, "G_AIN1", -800, -600, -600, -600
-            pin: 12, input, "SOGIN1", -800, 600, -600, 600
-            pin: 14, input, "R_AIN0", -800, -1000, -600, -1000
-            pin: 16, input, "R_AIN1", -800, -900, -600, -900
-            pin: 17, input, "PWR_DN", -800, 1000, -600, 1000
-            pin: 18, input, "REF_LO", -800, 1500, -600, 1500
-            pin: 20, input, "REF_HI", -800, 1600, -600, 1600
-            pin: 21, output, "O/E_FIELD", 700, 1700, 500, 1700
-            pin: 22, io, "VSOUT/A0", -800, -1400, -600, -1400
-            pin: 23, output, "HSOUT", 700, 1500, 500, 1500
-            pin: 24, output, "SOGOUT", 700, 1600, 500, 1600
-            pin: 25, output, "DATACK", 700, 1400, 500, 1400
-            pin: 26, power, "VDD", 0, -2200, 0, -2000
-            pin: 28, output, "RED_9", 700, -1000, 500, -1000
-            pin: 29, output, "RED_8", 700, -1100, 500, -1100
-            pin: 30, output, "RED_7", 700, -1200, 500, -1200
-            pin: 31, output, "RED_6", 700, -1300, 500, -1300
-            pin: 32, output, "RED_5", 700, -1400, 500, -1400
-            pin: 33, output, "RED_4", 700, -1500, 500, -1500
-            pin: 34, output, "RED_3", 700, -1600, 500, -1600
-            pin: 35, output, "RED_2", 700, -1700, 500, -1700
-            pin: 36, output, "RED_1", 700, -1800, 500, -1800
-            pin: 37, output, "RED_0", 700, -1900, 500, -1900
-            pin: 41, power, "DAV_DD", -200, -2200, -200, -2000
-            pin: 42, output, "GREEN_9", 700, 100, 500, 100
-            pin: 43, output, "GREEN_8", 700, 0, 500, 0
-            pin: 44, output, "GREEN_7", 700, -100, 500, -100
-            pin: 45, output, "GREEN_6", 700, -200, 500, -200
-            pin: 46, output, "GREEN_5", 700, -300, 500, -300
-            pin: 47, output, "GREEN_4", 700, -400, 500, -400
-            pin: 48, output, "GREEN_3", 700, -500, 500, -500
-            pin: 49, output, "GREEN_2", 700, -600, 500, -600
-            pin: 50, output, "GREEN_1", 700, -700, 500, -700
-            pin: 51, output, "GREEN_0", 700, -800, 500, -800
-            pin: 54, output, "BLUE_9", 700, 1200, 500, 1200
-            pin: 55, output, "BLUE_8", 700, 1100, 500, 1100
-            pin: 56, output, "BLUE_7", 700, 1000, 500, 1000
-            pin: 57, output, "BLUE_6", 700, 900, 500, 900
-            pin: 58, output, "BLUE_5", 700, 800, 500, 800
-            pin: 59, output, "BLUE_4", 700, 700, 500, 700
-            pin: 60, output, "BLUE_3", 700, 600, 500, 600
-            pin: 61, output, "BLUE_2", 700, 500, 500, 500
-            pin: 62, output, "BLUE_1", 700, 400, 500, 400
-            pin: 63, output, "BLUE_0", 700, 300, 500, 300
-            pin: 66, io, "SDA", -800, -1600, -600, -1600
-            pin: 67, input, "SCL", -800, -1500, -600, -1500
-            pin: 68, input, "HSYNC1", -800, 0, -600, 0
-            pin: 69, input, "VSYNC1", -800, 300, -600, 300
-            pin: 70, input, "HSYNC0", -800, -100, -600, -100
-            pin: 71, input, "VSYNC0", -800, 200, -600, 200
-            pin: 72, input, "EXTCK/COAST", -800, 800, -600, 800
-            pin: 73, input, "CLAMP", -800, 900, -600, 900
-            pin: 74, power, "PV_D", -100, -2200, -100, -2000
-            pin: 78, input, "FILT", -800, 1400, -600, 1400
-            label: params.refdes, 400, -2200, anchor="center", vanchor="center"
+            pin: 1, "VD", "power_input", 100, -2200, 100, -2000
+            pin: 2, "B_AIN0", "input", -800, -400, -600, -400
+            pin: 3, "GND", "power_reference", -100, 2200, -100, 2000
+            pin: 4, "B_AIN1", "input", -800, -300, -600, -300
+            pin: 6, "G_AIN0", "input", -800, -700, -600, -700
+            pin: 8, "SOGIN0", "input", -800, 500, -600, 500
+            pin: 10, "G_AIN1", "input", -800, -600, -600, -600
+            pin: 12, "SOGIN1", "input", -800, 600, -600, 600
+            pin: 14, "R_AIN0", "input", -800, -1000, -600, -1000
+            pin: 16, "R_AIN1", "input", -800, -900, -600, -900
+            pin: 17, "PWR_DN", "input", -800, 1000, -600, 1000
+            pin: 18, "REF_LO", "input", -800, 1500, -600, 1500
+            pin: 20, "REF_HI", "input", -800, 1600, -600, 1600
+            pin: 21, "O/E_FIELD", "output", 700, 1700, 500, 1700
+            pin: 22, "VSOUT/A0", "io", -800, -1400, -600, -1400
+            pin: 23, "HSOUT", "output", 700, 1500, 500, 1500
+            pin: 24, "SOGOUT", "output", 700, 1600, 500, 1600
+            pin: 25, "DATACK", "output", 700, 1400, 500, 1400
+            pin: 26, "VDD", "power_input", 0, -2200, 0, -2000
+            pin: 28, "RED_9", "output", 700, -1000, 500, -1000
+            pin: 29, "RED_8", "output", 700, -1100, 500, -1100
+            pin: 30, "RED_7", "output", 700, -1200, 500, -1200
+            pin: 31, "RED_6", "output", 700, -1300, 500, -1300
+            pin: 32, "RED_5", "output", 700, -1400, 500, -1400
+            pin: 33, "RED_4", "output", 700, -1500, 500, -1500
+            pin: 34, "RED_3", "output", 700, -1600, 500, -1600
+            pin: 35, "RED_2", "output", 700, -1700, 500, -1700
+            pin: 36, "RED_1", "output", 700, -1800, 500, -1800
+            pin: 37, "RED_0", "output", 700, -1900, 500, -1900
+            pin: 41, "DAV_DD", "power_input", -200, -2200, -200, -2000
+            pin: 42, "GREEN_9", "output", 700, 100, 500, 100
+            pin: 43, "GREEN_8", "output", 700, 0, 500, 0
+            pin: 44, "GREEN_7", "output", 700, -100, 500, -100
+            pin: 45, "GREEN_6", "output", 700, -200, 500, -200
+            pin: 46, "GREEN_5", "output", 700, -300, 500, -300
+            pin: 47, "GREEN_4", "output", 700, -400, 500, -400
+            pin: 48, "GREEN_3", "output", 700, -500, 500, -500
+            pin: 49, "GREEN_2", "output", 700, -600, 500, -600
+            pin: 50, "GREEN_1", "output", 700, -700, 500, -700
+            pin: 51, "GREEN_0", "output", 700, -800, 500, -800
+            pin: 54, "BLUE_9", "output", 700, 1200, 500, 1200
+            pin: 55, "BLUE_8", "output", 700, 1100, 500, 1100
+            pin: 56, "BLUE_7", "output", 700, 1000, 500, 1000
+            pin: 57, "BLUE_6", "output", 700, 900, 500, 900
+            pin: 58, "BLUE_5", "output", 700, 800, 500, 800
+            pin: 59, "BLUE_4", "output", 700, 700, 500, 700
+            pin: 60, "BLUE_3", "output", 700, 600, 500, 600
+            pin: 61, "BLUE_2", "output", 700, 500, 500, 500
+            pin: 62, "BLUE_1", "output", 700, 400, 500, 400
+            pin: 63, "BLUE_0", "output", 700, 300, 500, 300
+            pin: 66, "SDA", "io", -800, -1600, -600, -1600
+            pin: 67, "SCL", "input", -800, -1500, -600, -1500
+            pin: 68, "HSYNC1", "input", -800, 0, -600, 0
+            pin: 69, "VSYNC1", "input", -800, 300, -600, 300
+            pin: 70, "HSYNC0", "input", -800, -100, -600, -100
+            pin: 71, "VSYNC0", "input", -800, 200, -600, 200
+            pin: 72, "EXTCK/COAST", "input", -800, 800, -600, 800
+            pin: 73, "CLAMP", "input", -800, 900, -600, 900
+            pin: 74, "PV_D", "power_input", -100, -2200, -100, -2000
+            pin: 78, "FILT", "input", -800, 1400, -600, 1400
+            label: params.refdes, 400, -2200, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:LQFP-80_14x14mm_P0.65mm"
             description: "High Performance 10-Bit Display Interface 140/170MSPS, LQFP-80"
@@ -302,15 +302,15 @@ def ADA4430Negative1YKSZ():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, input, "V_{IN}", -300, -100, -200, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, input, "SAG", 300, 100, 200, 100
-            pin: 4, output, "V_{OUT}", 300, -100, 200, -100
-            pin: 5, input, "~{DIS}", -300, 100, -200, 100
-            pin: 6, power, "V_{S}", 0, -400, 0, -300
-            label: params.refdes, -150, -350, anchor="center", vanchor="center"
+            pin: 1, "V_{IN}", "input", -300, -100, -200, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "SAG", "input", 300, 100, 200, 100
+            pin: 4, "V_{OUT}", "output", 300, -100, 200, -100
+            pin: 5, "~{DIS}", "input", -300, 100, -200, 100
+            pin: 6, "V_{S}", "power_input", 0, -400, 0, -300
+            label: params.refdes, -150, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "Ultralow Power, Video Filter, Power-Down, SOT-363"
@@ -323,40 +323,40 @@ def ADV7280xCP():
     return create component:
         pins: 31
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -900, 1200, 1800
-            pin: 1, power, "DGND", 0, 1000, 0, 900
-            pin: 2, power, "DVDDIO", -300, -1000, -300, -900
-            pin: 3, power, "DVDD", -100, -1000, -100, -900
-            pin: 5, output, "P7", 700, -100, 600, -100
-            pin: 6, output, "P6", 700, -200, 600, -200
-            pin: 7, output, "P5", 700, -300, 600, -300
-            pin: 8, output, "P4", 700, -400, 600, -400
-            pin: 9, output, "P3", 700, -500, 600, -500
-            pin: 10, output, "P2", 700, -600, 600, -600
-            pin: 11, output, "P1", 700, -700, 600, -700
-            pin: 12, output, "P0", 700, -800, 600, -800
-            pin: 13, power, "DVDD", 0, -1000, 0, -900
-            pin: 14, output, "XTALP", -700, 100, -600, 100
-            pin: 15, input, "XTALN", -700, 200, -600, 200
-            pin: 16, power, "PVDD", 200, -1000, 200, -900
-            pin: 17, input, "AIN1", -700, -700, -600, -700
-            pin: 18, input, "AIN2", -700, -600, -600, -600
-            pin: 19, output, "VREFP", -700, -200, -600, -200
-            pin: 20, output, "VREFN", -700, -100, -600, -100
-            pin: 21, power, "AVDD", 400, -1000, 400, -900
-            pin: 22, input, "AIN2", -700, -500, -600, -500
-            pin: 23, input, "AIN3", -700, -400, -600, -400
-            pin: 24, output, "~INTRQ", 700, 500, 600, 500
-            pin: 25, input, "~RESET", 700, 200, 600, 200
-            pin: 26, input, "ALSB", -700, 700, -600, 700
-            pin: 27, io, "SDATA", -700, 400, -600, 400
-            pin: 28, input, "SCLK", -700, 500, -600, 500
-            pin: 29, output, "VS/FIELD/SFL", 700, 600, 600, 600
-            pin: 30, output, "HS", 700, 700, 600, 700
-            pin: 31, input, "~PWRDWN", 700, 100, 600, 100
-            pin: 32, output, "LLC", 700, 400, 600, 400
-            label: params.refdes, -600, -950, anchor="center", vanchor="center"
+            pin: 1, "DGND", "power_reference", 0, 1000, 0, 900
+            pin: 2, "DVDDIO", "power_input", -300, -1000, -300, -900
+            pin: 3, "DVDD", "power_input", -100, -1000, -100, -900
+            pin: 5, "P7", "output", 700, -100, 600, -100
+            pin: 6, "P6", "output", 700, -200, 600, -200
+            pin: 7, "P5", "output", 700, -300, 600, -300
+            pin: 8, "P4", "output", 700, -400, 600, -400
+            pin: 9, "P3", "output", 700, -500, 600, -500
+            pin: 10, "P2", "output", 700, -600, 600, -600
+            pin: 11, "P1", "output", 700, -700, 600, -700
+            pin: 12, "P0", "output", 700, -800, 600, -800
+            pin: 13, "DVDD", "power_input", 0, -1000, 0, -900
+            pin: 14, "XTALP", "output", -700, 100, -600, 100
+            pin: 15, "XTALN", "input", -700, 200, -600, 200
+            pin: 16, "PVDD", "power_input", 200, -1000, 200, -900
+            pin: 17, "AIN1", "input", -700, -700, -600, -700
+            pin: 18, "AIN2", "input", -700, -600, -600, -600
+            pin: 19, "VREFP", "output", -700, -200, -600, -200
+            pin: 20, "VREFN", "output", -700, -100, -600, -100
+            pin: 21, "AVDD", "power_input", 400, -1000, 400, -900
+            pin: 22, "AIN2", "input", -700, -500, -600, -500
+            pin: 23, "AIN3", "input", -700, -400, -600, -400
+            pin: 24, "~INTRQ", "output", 700, 500, 600, 500
+            pin: 25, "~RESET", "input", 700, 200, 600, 200
+            pin: 26, "ALSB", "input", -700, 700, -600, 700
+            pin: 27, "SDATA", "io", -700, 400, -600, 400
+            pin: 28, "SCLK", "input", -700, 500, -600, 500
+            pin: 29, "VS/FIELD/SFL", "output", 700, 600, 600, 600
+            pin: 30, "HS", "output", 700, 700, 600, 700
+            pin: 31, "~PWRDWN", "input", 700, 100, 600, 100
+            pin: 32, "LLC", "output", 700, 400, 600, 400
+            label: params.refdes, -600, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm"
             description: "10-Bit, 4x Oversampled SDTV Video Decoder with Deinterlacer, LFCSP-32"
@@ -369,39 +369,39 @@ def ADV7390BCPZ():
     return create component:
         pins: 30
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1000, 800, 2000
-            pin: 1, power, "V_{DD_IO}", -100, -1100, -100, -1000
-            pin: 2, input, "P2", -500, -700, -400, -700
-            pin: 3, input, "P3", -500, -600, -400, -600
-            pin: 4, input, "P4", -500, -500, -400, -500
-            pin: 5, power, "V_{DD}", -200, -1100, -200, -1000
-            pin: 6, power, "DGND", -200, 1100, -200, 1000
-            pin: 7, input, "P5", -500, -400, -400, -400
-            pin: 8, input, "P6", -500, -300, -400, -300
-            pin: 9, input, "P7", -500, -200, -400, -200
-            pin: 10, input, "ALSB", -500, 700, -400, 700
-            pin: 11, io, "SDA", -500, 600, -400, 600
-            pin: 12, input, "SCL", -500, 500, -400, 500
-            pin: 13, input, "CLKIN", -500, -100, -400, -100
-            pin: 14, input, "~{RESET}", -500, 300, -400, 300
-            pin: 15, power, "PGND", 100, 1100, 100, 1000
-            pin: 16, "EXT_LF", 500, -500, 400, -500
-            pin: 17, power, "P_{VDD}", 100, -1100, 100, -1000
-            pin: 18, power, "AGND", 200, 1100, 200, 1000
-            pin: 19, power, "V_{AA}", 200, -1100, 200, -1000
-            pin: 20, output, "DAC3", 500, -100, 400, -100
-            pin: 21, output, "DAC2", 500, -200, 400, -200
-            pin: 22, output, "DAC1", 500, -300, 400, -300
-            pin: 23, output, "COMP", 500, -700, 400, -700
-            pin: 24, input, "R_{SET}", 500, 600, 400, 600
-            pin: 25, input, "SFL", -500, 900, -400, 900
-            pin: 26, io, "~{VSYNC}", -500, 100, -400, 100
-            pin: 27, io, "~{HSYNC}", -500, 0, -400, 0
-            pin: 30, input, "P0", -500, -900, -400, -900
-            pin: 31, input, "P1", -500, -800, -400, -800
-            pin: 32, power, "GND_IO", -100, 1100, -100, 1000
-            label: params.refdes, -400, -1050, anchor="center", vanchor="center"
+            pin: 1, "V_{DD_IO}", "power_input", -100, -1100, -100, -1000
+            pin: 2, "P2", "input", -500, -700, -400, -700
+            pin: 3, "P3", "input", -500, -600, -400, -600
+            pin: 4, "P4", "input", -500, -500, -400, -500
+            pin: 5, "V_{DD}", "power_input", -200, -1100, -200, -1000
+            pin: 6, "DGND", "power_reference", -200, 1100, -200, 1000
+            pin: 7, "P5", "input", -500, -400, -400, -400
+            pin: 8, "P6", "input", -500, -300, -400, -300
+            pin: 9, "P7", "input", -500, -200, -400, -200
+            pin: 10, "ALSB", "input", -500, 700, -400, 700
+            pin: 11, "SDA", "io", -500, 600, -400, 600
+            pin: 12, "SCL", "input", -500, 500, -400, 500
+            pin: 13, "CLKIN", "input", -500, -100, -400, -100
+            pin: 14, "~{RESET}", "input", -500, 300, -400, 300
+            pin: 15, "PGND", "power_input", 100, 1100, 100, 1000
+            pin: 16, "EXT_LF", "passive", 500, -500, 400, -500
+            pin: 17, "P_{VDD}", "power_input", 100, -1100, 100, -1000
+            pin: 18, "AGND", "power_reference", 200, 1100, 200, 1000
+            pin: 19, "V_{AA}", "power_input", 200, -1100, 200, -1000
+            pin: 20, "DAC3", "output", 500, -100, 400, -100
+            pin: 21, "DAC2", "output", 500, -200, 400, -200
+            pin: 22, "DAC1", "output", 500, -300, 400, -300
+            pin: 23, "COMP", "output", 500, -700, 400, -700
+            pin: 24, "R_{SET}", "input", 500, 600, 400, 600
+            pin: 25, "SFL", "input", -500, 900, -400, 900
+            pin: 26, "~{VSYNC}", "io", -500, 100, -400, 100
+            pin: 27, "~{HSYNC}", "io", -500, 0, -400, 0
+            pin: 30, "P0", "input", -500, -900, -400, -900
+            pin: 31, "P1", "input", -500, -800, -400, -800
+            pin: 32, "GND_IO", "power_reference", -100, 1100, -100, 1000
+            label: params.refdes, -400, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "10-Bit SD/HD Video Encoder, Macrovision Antitaping, LFCSP-32"
@@ -414,17 +414,17 @@ def AV9173():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -350, 800, 700
-            pin: 1, input, "FSIGIN", -500, -100, -400, -100
-            pin: 2, input, "FREFIN", -500, -200, -400, -200
-            pin: 3, input, "GND", 0, 500, 0, 350
-            pin: 4, input, "FS0", -500, 100, -400, 100
-            pin: 5, input, "OE", -500, 200, -400, 200
-            pin: 6, io, "CKKOUT", 500, -100, 400, -100
-            pin: 7, input, "VCC", 0, -500, 0, -350
-            pin: 8, io, "CLK/2", 500, 100, 400, 100
-            label: params.refdes, -350, -400, anchor="center", vanchor="center"
+            pin: 1, "FSIGIN", "input", -500, -100, -400, -100
+            pin: 2, "FREFIN", "input", -500, -200, -400, -200
+            pin: 3, "GND", "input", 0, 500, 0, 350
+            pin: 4, "FS0", "input", -500, 100, -400, 100
+            pin: 5, "OE", "input", -500, 200, -400, 200
+            pin: 6, "CKKOUT", "io", 500, -100, 400, -100
+            pin: 7, "VCC", "input", 0, -500, 0, -350
+            pin: 8, "CLK/2", "io", 500, 100, 400, 100
+            label: params.refdes, -350, -400, anchor="middle", vanchor="middle"
         params:
             description: "Video Genlock PLL"
             datasheet: "http://www.ibselectronics.com/ibsstore/datasheet/Others/AV9173-01CN08.pdf"
@@ -435,33 +435,33 @@ def CX7930():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -750, 1000, 1500
-            pin: 1, input, "VRI", -800, 650, -500, 650
-            pin: 2, output, "OFLD1", 800, -150, 500, -150
-            pin: 3, output, "OBF", 800, 150, 500, 150
-            pin: 4, output, "OSYNC", 800, 350, 500, 350
-            pin: 5, output, "OFLD", 800, -50, 500, -50
-            pin: 6, output, "OBLK", 800, 250, 500, 250
-            pin: 7, output, "OLALT", 800, 50, 500, 50
-            pin: 8, output, "OHD", 800, 550, 500, 550
-            pin: 9, output, "4FSCO", -800, -450, -500, -450
-            pin: 10, input, "4FSCI", -800, -550, -500, -550
-            pin: 12, output, "OVD", 800, 450, 500, 450
-            pin: 14, input, "VSS", -800, -250, -500, -250
-            pin: 15, input, "LALTRI", -800, 450, -500, 450
-            pin: 16, input, "TEST", -800, -150, -500, -150
-            pin: 19, output, "OSC", 800, -550, 500, -550
-            pin: 20, input, "EXT", -800, 350, -500, 350
-            pin: 21, input, "MODE1", -800, 150, -500, 150
-            pin: 22, input, "MODE2", -800, 250, -500, 250
-            pin: 23, input, "HRI", -800, 550, -500, 550
-            pin: 24, output, "HCOMO", 800, -350, 500, -350
-            pin: 25, output, "CLOUT", -800, 50, -500, 50
-            pin: 26, input, "CLIN", -800, -50, -500, -50
-            pin: 27, output, "OFH", 800, 650, 500, 650
-            pin: 28, input, "VDD", -800, -350, -500, -350
-            label: params.refdes, -450, -800, anchor="center", vanchor="center"
+            pin: 1, "VRI", "input", -800, 650, -500, 650
+            pin: 2, "OFLD1", "output", 800, -150, 500, -150
+            pin: 3, "OBF", "output", 800, 150, 500, 150
+            pin: 4, "OSYNC", "output", 800, 350, 500, 350
+            pin: 5, "OFLD", "output", 800, -50, 500, -50
+            pin: 6, "OBLK", "output", 800, 250, 500, 250
+            pin: 7, "OLALT", "output", 800, 50, 500, 50
+            pin: 8, "OHD", "output", 800, 550, 500, 550
+            pin: 9, "4FSCO", "output", -800, -450, -500, -450
+            pin: 10, "4FSCI", "input", -800, -550, -500, -550
+            pin: 12, "OVD", "output", 800, 450, 500, 450
+            pin: 14, "VSS", "input", -800, -250, -500, -250
+            pin: 15, "LALTRI", "input", -800, 450, -500, 450
+            pin: 16, "TEST", "input", -800, -150, -500, -150
+            pin: 19, "OSC", "output", 800, -550, 500, -550
+            pin: 20, "EXT", "input", -800, 350, -500, 350
+            pin: 21, "MODE1", "input", -800, 150, -500, 150
+            pin: 22, "MODE2", "input", -800, 250, -500, 250
+            pin: 23, "HRI", "input", -800, 550, -500, 550
+            pin: 24, "HCOMO", "output", 800, -350, 500, -350
+            pin: 25, "CLOUT", "output", -800, 50, -500, 50
+            pin: 26, "CLIN", "input", -800, -50, -500, -50
+            pin: 27, "OFH", "output", 800, 650, 500, 650
+            pin: 28, "VDD", "input", -800, -350, -500, -350
+            label: params.refdes, -450, -800, anchor="middle", vanchor="middle"
         params:
             value: "CX7930"
             refdes_prefix: "U"
@@ -471,29 +471,29 @@ def CXD3400N():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -800, 900, 1550
-            pin: 1, power, "VDD", 0, -950, 0, -800
-            pin: 2, input, "XSHT", -600, -700, -450, -700
-            pin: 3, input, "XV3", -600, -500, -450, -500
-            pin: 4, input, "XSG3B", -600, -400, -450, -400
-            pin: 5, input, "XSG3A", -600, -300, -450, -300
-            pin: 6, input, "XV1", -600, -200, -450, -200
-            pin: 7, input, "XSG1B", -600, -100, -450, -100
-            pin: 8, input, "XSG1A", -600, 0, -450, 0
-            pin: 9, input, "XV4", -600, 100, -450, 100
-            pin: 10, input, "XV2", -600, 200, -450, 200
-            pin: 11, power, "GND", 0, 900, 0, 750
-            pin: 12, output, "V2", 600, 200, 450, 200
-            pin: 13, output, "V4", 600, 100, 450, 100
-            pin: 14, output, "V1A", 600, -100, 450, -100
-            pin: 15, power, "VH", -600, 650, -450, 650
-            pin: 16, output, "V1B", 600, -200, 450, -200
-            pin: 17, output, "V3A", 600, -400, 450, -400
-            pin: 18, power, "VL", -600, 500, -450, 500
-            pin: 19, output, "V3B", 600, -500, 450, -500
-            pin: 20, output, "SHT", 600, -700, 450, -700
-            label: params.refdes, -450, -850, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -950, 0, -800
+            pin: 2, "XSHT", "input", -600, -700, -450, -700
+            pin: 3, "XV3", "input", -600, -500, -450, -500
+            pin: 4, "XSG3B", "input", -600, -400, -450, -400
+            pin: 5, "XSG3A", "input", -600, -300, -450, -300
+            pin: 6, "XV1", "input", -600, -200, -450, -200
+            pin: 7, "XSG1B", "input", -600, -100, -450, -100
+            pin: 8, "XSG1A", "input", -600, 0, -450, 0
+            pin: 9, "XV4", "input", -600, 100, -450, 100
+            pin: 10, "XV2", "input", -600, 200, -450, 200
+            pin: 11, "GND", "power_reference", 0, 900, 0, 750
+            pin: 12, "V2", "output", 600, 200, 450, 200
+            pin: 13, "V4", "output", 600, 100, 450, 100
+            pin: 14, "V1A", "output", 600, -100, 450, -100
+            pin: 15, "VH", "power_input", -600, 650, -450, 650
+            pin: 16, "V1B", "output", 600, -200, 450, -200
+            pin: 17, "V3A", "output", 600, -400, 450, -400
+            pin: 18, "VL", "power_input", -600, 500, -450, 500
+            pin: 19, "V3B", "output", 600, -500, 450, -500
+            pin: 20, "SHT", "output", 600, -700, 450, -700
+            label: params.refdes, -450, -850, anchor="middle", vanchor="middle"
         params:
             description: "6-channel Vertical Clock Driver for CCD Image Sensor, SSOP-20"
             datasheet: "video\cxd3400n.pdf"
@@ -505,71 +505,71 @@ def HD63484P():
     return create component:
         pins: 62
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -2100, 1200, 4300
-            pin: 1, output, "~{CUD1}", 700, 1700, 600, 1700
-            pin: 2, output, "~{CUD2}", 700, 1800, 600, 1800
-            pin: 3, input, "R/~{W}", -700, 400, -600, 400
-            pin: 4, input, "~{CS}", -700, 500, -600, 500
-            pin: 5, input, "RS", -700, 600, -600, 600
-            pin: 6, input, "~{RES}", -700, 1100, -600, 1100
-            pin: 7, io, "~{DONE}", -700, 100, -600, 100
-            pin: 8, output, "~{DREQ}", -700, -100, -600, -100
-            pin: 9, input, "~{DACK}", -700, 0, -600, 0
-            pin: 10, io, "~{DTACK}", -700, 700, -600, 700
-            pin: 11, output, "~{IRQ}", -700, 900, -600, 900
-            pin: 12, output, "~{HSYNC}", 700, 1100, 600, 1100
-            pin: 13, output, "~{VSYNC}", 700, 1200, 600, 1200
-            pin: 14, power, "VCC", 0, -2200, 0, -2100
-            pin: 15, io, "~{EXTSYNC}", 700, 1300, 600, 1300
-            pin: 16, power, "VSS", 0, 2300, 0, 2200
-            pin: 17, io, "D0", -700, -2000, -600, -2000
-            pin: 18, io, "D1", -700, -1900, -600, -1900
-            pin: 19, io, "D2", -700, -1800, -600, -1800
-            pin: 20, io, "D3", -700, -1700, -600, -1700
-            pin: 21, io, "D4", -700, -1600, -600, -1600
-            pin: 22, io, "D5", -700, -1500, -600, -1500
-            pin: 23, io, "D6", -700, -1400, -600, -1400
-            pin: 24, io, "D7", -700, -1300, -600, -1300
-            pin: 25, io, "D8", -700, -1100, -600, -1100
-            pin: 26, io, "D9", -700, -1000, -600, -1000
-            pin: 27, io, "D10", -700, -900, -600, -900
-            pin: 28, io, "D11", -700, -800, -600, -800
-            pin: 29, io, "D12", -700, -700, -600, -700
-            pin: 30, io, "D13", -700, -600, -600, -600
-            pin: 31, io, "D14", -700, -500, -600, -500
-            pin: 32, io, "D15", -700, -400, -600, -400
-            pin: 33, output, "RA4", 700, 200, 600, 200
-            pin: 34, output, "MA19/RA3", 700, 100, 600, 100
-            pin: 35, output, "MA18/RA2", 700, 0, 600, 0
-            pin: 36, output, "MA17/RA1", 700, -100, 600, -100
-            pin: 37, output, "MA16/RA0", 700, -200, 600, -200
-            pin: 38, io, "MAD15", 700, -400, 600, -400
-            pin: 39, io, "MAD14", 700, -500, 600, -500
-            pin: 40, io, "MAD13", 700, -600, 600, -600
-            pin: 41, io, "MAD12", 700, -700, 600, -700
-            pin: 42, io, "MAD11", 700, -800, 600, -800
-            pin: 43, io, "MAD10", 700, -900, 600, -900
-            pin: 44, io, "MAD9", 700, -1000, 600, -1000
-            pin: 45, io, "MAD8", 700, -1100, 600, -1100
-            pin: 46, io, "MAD7", 700, -1300, 600, -1300
-            pin: 47, io, "MAD6", 700, -1400, 600, -1400
-            pin: 48, io, "MAD5", 700, -1500, 600, -1500
-            pin: 50, input, "2CLK", -700, 2100, -600, 2100
-            pin: 52, output, "MCYC", 700, 500, 600, 500
-            pin: 53, output, "~{AS}", 700, 400, 600, 400
-            pin: 54, output, "~{DRAW}", 700, 800, 600, 800
-            pin: 55, output, "MRD", 700, 700, 600, 700
-            pin: 56, output, "CHR", 700, 900, 600, 900
-            pin: 57, io, "MAD4", 700, -1600, 600, -1600
-            pin: 58, io, "MAD3", 700, -1700, 600, -1700
-            pin: 59, io, "MAD2", 700, -1800, 600, -1800
-            pin: 60, io, "MAD1", 700, -1900, 600, -1900
-            pin: 61, io, "MAD0", 700, -2000, 600, -2000
-            pin: 62, output, "~{DISP2}", 700, 2100, 600, 2100
-            pin: 63, output, "~{DISP1}", 700, 2000, 600, 2000
-            pin: 64, input, "LPSTB", 700, 1500, 600, 1500
-            label: params.refdes, -540, -2170, anchor="center", vanchor="center"
+            pin: 1, "~{CUD1}", "output", 700, 1700, 600, 1700
+            pin: 2, "~{CUD2}", "output", 700, 1800, 600, 1800
+            pin: 3, "R/~{W}", "input", -700, 400, -600, 400
+            pin: 4, "~{CS}", "input", -700, 500, -600, 500
+            pin: 5, "RS", "input", -700, 600, -600, 600
+            pin: 6, "~{RES}", "input", -700, 1100, -600, 1100
+            pin: 7, "~{DONE}", "io", -700, 100, -600, 100
+            pin: 8, "~{DREQ}", "output", -700, -100, -600, -100
+            pin: 9, "~{DACK}", "input", -700, 0, -600, 0
+            pin: 10, "~{DTACK}", "io", -700, 700, -600, 700
+            pin: 11, "~{IRQ}", "open_collector", -700, 900, -600, 900
+            pin: 12, "~{HSYNC}", "output", 700, 1100, 600, 1100
+            pin: 13, "~{VSYNC}", "output", 700, 1200, 600, 1200
+            pin: 14, "VCC", "power_input", 0, -2200, 0, -2100
+            pin: 15, "~{EXTSYNC}", "io", 700, 1300, 600, 1300
+            pin: 16, "VSS", "power_reference", 0, 2300, 0, 2200
+            pin: 17, "D0", "io", -700, -2000, -600, -2000
+            pin: 18, "D1", "io", -700, -1900, -600, -1900
+            pin: 19, "D2", "io", -700, -1800, -600, -1800
+            pin: 20, "D3", "io", -700, -1700, -600, -1700
+            pin: 21, "D4", "io", -700, -1600, -600, -1600
+            pin: 22, "D5", "io", -700, -1500, -600, -1500
+            pin: 23, "D6", "io", -700, -1400, -600, -1400
+            pin: 24, "D7", "io", -700, -1300, -600, -1300
+            pin: 25, "D8", "io", -700, -1100, -600, -1100
+            pin: 26, "D9", "io", -700, -1000, -600, -1000
+            pin: 27, "D10", "io", -700, -900, -600, -900
+            pin: 28, "D11", "io", -700, -800, -600, -800
+            pin: 29, "D12", "io", -700, -700, -600, -700
+            pin: 30, "D13", "io", -700, -600, -600, -600
+            pin: 31, "D14", "io", -700, -500, -600, -500
+            pin: 32, "D15", "io", -700, -400, -600, -400
+            pin: 33, "RA4", "output", 700, 200, 600, 200
+            pin: 34, "MA19/RA3", "output", 700, 100, 600, 100
+            pin: 35, "MA18/RA2", "output", 700, 0, 600, 0
+            pin: 36, "MA17/RA1", "output", 700, -100, 600, -100
+            pin: 37, "MA16/RA0", "output", 700, -200, 600, -200
+            pin: 38, "MAD15", "io", 700, -400, 600, -400
+            pin: 39, "MAD14", "io", 700, -500, 600, -500
+            pin: 40, "MAD13", "io", 700, -600, 600, -600
+            pin: 41, "MAD12", "io", 700, -700, 600, -700
+            pin: 42, "MAD11", "io", 700, -800, 600, -800
+            pin: 43, "MAD10", "io", 700, -900, 600, -900
+            pin: 44, "MAD9", "io", 700, -1000, 600, -1000
+            pin: 45, "MAD8", "io", 700, -1100, 600, -1100
+            pin: 46, "MAD7", "io", 700, -1300, 600, -1300
+            pin: 47, "MAD6", "io", 700, -1400, 600, -1400
+            pin: 48, "MAD5", "io", 700, -1500, 600, -1500
+            pin: 50, "2CLK", "input", -700, 2100, -600, 2100
+            pin: 52, "MCYC", "output", 700, 500, 600, 500
+            pin: 53, "~{AS}", "output", 700, 400, 600, 400
+            pin: 54, "~{DRAW}", "output", 700, 800, 600, 800
+            pin: 55, "MRD", "output", 700, 700, 600, 700
+            pin: 56, "CHR", "output", 700, 900, 600, 900
+            pin: 57, "MAD4", "io", 700, -1600, 600, -1600
+            pin: 58, "MAD3", "io", 700, -1700, 600, -1700
+            pin: 59, "MAD2", "io", 700, -1800, 600, -1800
+            pin: 60, "MAD1", "io", 700, -1900, 600, -1900
+            pin: 61, "MAD0", "io", 700, -2000, 600, -2000
+            pin: 62, "~{DISP2}", "output", 700, 2100, 600, 2100
+            pin: 63, "~{DISP1}", "output", 700, 2000, 600, 2000
+            pin: 64, "LPSTB", "input", 700, 1500, 600, 1500
+            label: params.refdes, -540, -2170, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-64_W22.86mm"
             description: "Advanced CRT Controller (ACRTC), DIP-64"
@@ -581,77 +581,77 @@ def HD63484_PLCC():
     return create component:
         pins: 68
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -2000, 1600, 4000
-            pin: 1, input, "VCC", -200, -2300, -200, -2000
-            pin: 2, output, "CUD1", 1100, 700, 800, 700
-            pin: 3, output, "CUD2", 1100, 800, 800, 800
-            pin: 4, input, "R/W", -1100, 800, -800, 800
-            pin: 5, input, "CS", -1100, 400, -800, 400
-            pin: 6, input, "RS", -1100, 600, -800, 600
-            pin: 7, input, "RESET", -1100, 1500, -800, 1500
-            pin: 8, input, "DONE", -1100, -1700, -800, -1700
-            pin: 9, output, "DREQ", -1100, -1900, -800, -1900
-            pin: 10, input, "DACK", -1100, -1800, -800, -1800
-            pin: 11, output, "DTACK", -1100, 1000, -800, 1000
-            pin: 12, output, "IRQ", -1100, -1500, -800, -1500
-            pin: 13, output, "HSYNC", 1100, 1000, 800, 1000
-            pin: 14, output, "VSYNC", 1100, 1100, 800, 1100
-            pin: 15, input, "VCC", -100, -2300, -100, -2000
-            pin: 16, input, "EXTSYNC", 1100, 1200, 800, 1200
-            pin: 17, input, "GND", -200, 2300, -200, 2000
-            pin: 18, input, "GND", -100, 2300, -100, 2000
-            pin: 19, io, "D0", -1100, -1300, -800, -1300
-            pin: 20, io, "D1", -1100, -1200, -800, -1200
-            pin: 21, io, "D2", -1100, -1100, -800, -1100
-            pin: 22, io, "D3", -1100, -1000, -800, -1000
-            pin: 23, io, "D4", -1100, -900, -800, -900
-            pin: 24, io, "D5", -1100, -800, -800, -800
-            pin: 25, io, "D6", -1100, -700, -800, -700
-            pin: 26, io, "D7", -1100, -600, -800, -600
-            pin: 27, io, "D8", -1100, -500, -800, -500
-            pin: 28, io, "D9", -1100, -400, -800, -400
-            pin: 29, io, "D10", -1100, -300, -800, -300
-            pin: 30, io, "D11", -1100, -200, -800, -200
-            pin: 31, io, "D12", -1100, -100, -800, -100
-            pin: 32, io, "D13", -1100, 0, -800, 0
-            pin: 33, io, "D14", -1100, 100, -800, 100
-            pin: 34, io, "D15", -1100, 200, -800, 200
-            pin: 35, input, "GND", 0, 2300, 0, 2000
-            pin: 36, output, "RA4", 1100, 400, 800, 400
-            pin: 37, output, "MA19/RA3", 1100, 300, 800, 300
-            pin: 38, output, "MA18/RA2", 1100, 200, 800, 200
-            pin: 39, output, "MA17/RA1", 1100, 100, 800, 100
-            pin: 40, output, "MA16/RA0", 1100, 0, 800, 0
-            pin: 41, io, "MAD15", 1100, -100, 800, -100
-            pin: 42, io, "MAD14", 1100, -200, 800, -200
-            pin: 43, io, "MAD13", 1100, -300, 800, -300
-            pin: 44, io, "MAD12", 1100, -400, 800, -400
-            pin: 45, io, "MAD11", 1100, -500, 800, -500
-            pin: 46, io, "MAD10", 1100, -600, 800, -600
-            pin: 47, io, "MAD9", 1100, -700, 800, -700
-            pin: 48, io, "MAD8", 1100, -800, 800, -800
-            pin: 49, io, "MAD7", 1100, -900, 800, -900
-            pin: 50, io, "MAD6", 1100, -1000, 800, -1000
-            pin: 51, io, "MAD5", 1100, -1100, 800, -1100
-            pin: 52, input, "VCC", 0, -2300, 0, -2000
-            pin: 53, input, "2CLK", 1100, 1900, 800, 1900
-            pin: 54, input, "GND", 100, 2300, 100, 2000
-            pin: 55, input, "GND", 200, 2300, 200, 2000
-            pin: 56, output, "MCYC", 1100, 1700, 800, 1700
-            pin: 57, output, "AS", 1100, 1800, 800, 1800
-            pin: 58, output, "DRAW", 1100, -1900, 800, -1900
-            pin: 59, output, "MRD", 1100, -1800, 800, -1800
-            pin: 60, output, "CHR", 1100, 600, 800, 600
-            pin: 61, io, "MAD4", 1100, -1200, 800, -1200
-            pin: 62, io, "MAD3", 1100, -1300, 800, -1300
-            pin: 63, io, "MAD2", 1100, -1400, 800, -1400
-            pin: 64, io, "MAD1", 1100, -1500, 800, -1500
-            pin: 65, io, "MAD0", 1100, -1600, 800, -1600
-            pin: 66, output, "DISP2", 1100, 1500, 800, 1500
-            pin: 67, output, "DISP1", 1100, 1400, 800, 1400
-            pin: 68, input, "LPSTB", -1100, 1200, -800, 1200
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "VCC", "input", -200, -2300, -200, -2000
+            pin: 2, "CUD1", "output", 1100, 700, 800, 700
+            pin: 3, "CUD2", "output", 1100, 800, 800, 800
+            pin: 4, "R/W", "input", -1100, 800, -800, 800
+            pin: 5, "CS", "input", -1100, 400, -800, 400
+            pin: 6, "RS", "input", -1100, 600, -800, 600
+            pin: 7, "RESET", "input", -1100, 1500, -800, 1500
+            pin: 8, "DONE", "input", -1100, -1700, -800, -1700
+            pin: 9, "DREQ", "output", -1100, -1900, -800, -1900
+            pin: 10, "DACK", "input", -1100, -1800, -800, -1800
+            pin: 11, "DTACK", "output", -1100, 1000, -800, 1000
+            pin: 12, "IRQ", "output", -1100, -1500, -800, -1500
+            pin: 13, "HSYNC", "output", 1100, 1000, 800, 1000
+            pin: 14, "VSYNC", "output", 1100, 1100, 800, 1100
+            pin: 15, "VCC", "input", -100, -2300, -100, -2000
+            pin: 16, "EXTSYNC", "input", 1100, 1200, 800, 1200
+            pin: 17, "GND", "input", -200, 2300, -200, 2000
+            pin: 18, "GND", "input", -100, 2300, -100, 2000
+            pin: 19, "D0", "io", -1100, -1300, -800, -1300
+            pin: 20, "D1", "io", -1100, -1200, -800, -1200
+            pin: 21, "D2", "io", -1100, -1100, -800, -1100
+            pin: 22, "D3", "io", -1100, -1000, -800, -1000
+            pin: 23, "D4", "io", -1100, -900, -800, -900
+            pin: 24, "D5", "io", -1100, -800, -800, -800
+            pin: 25, "D6", "io", -1100, -700, -800, -700
+            pin: 26, "D7", "io", -1100, -600, -800, -600
+            pin: 27, "D8", "io", -1100, -500, -800, -500
+            pin: 28, "D9", "io", -1100, -400, -800, -400
+            pin: 29, "D10", "io", -1100, -300, -800, -300
+            pin: 30, "D11", "io", -1100, -200, -800, -200
+            pin: 31, "D12", "io", -1100, -100, -800, -100
+            pin: 32, "D13", "io", -1100, 0, -800, 0
+            pin: 33, "D14", "io", -1100, 100, -800, 100
+            pin: 34, "D15", "io", -1100, 200, -800, 200
+            pin: 35, "GND", "input", 0, 2300, 0, 2000
+            pin: 36, "RA4", "output", 1100, 400, 800, 400
+            pin: 37, "MA19/RA3", "output", 1100, 300, 800, 300
+            pin: 38, "MA18/RA2", "output", 1100, 200, 800, 200
+            pin: 39, "MA17/RA1", "output", 1100, 100, 800, 100
+            pin: 40, "MA16/RA0", "output", 1100, 0, 800, 0
+            pin: 41, "MAD15", "io", 1100, -100, 800, -100
+            pin: 42, "MAD14", "io", 1100, -200, 800, -200
+            pin: 43, "MAD13", "io", 1100, -300, 800, -300
+            pin: 44, "MAD12", "io", 1100, -400, 800, -400
+            pin: 45, "MAD11", "io", 1100, -500, 800, -500
+            pin: 46, "MAD10", "io", 1100, -600, 800, -600
+            pin: 47, "MAD9", "io", 1100, -700, 800, -700
+            pin: 48, "MAD8", "io", 1100, -800, 800, -800
+            pin: 49, "MAD7", "io", 1100, -900, 800, -900
+            pin: 50, "MAD6", "io", 1100, -1000, 800, -1000
+            pin: 51, "MAD5", "io", 1100, -1100, 800, -1100
+            pin: 52, "VCC", "input", 0, -2300, 0, -2000
+            pin: 53, "2CLK", "input", 1100, 1900, 800, 1900
+            pin: 54, "GND", "input", 100, 2300, 100, 2000
+            pin: 55, "GND", "input", 200, 2300, 200, 2000
+            pin: 56, "MCYC", "output", 1100, 1700, 800, 1700
+            pin: 57, "AS", "output", 1100, 1800, 800, 1800
+            pin: 58, "DRAW", "output", 1100, -1900, 800, -1900
+            pin: 59, "MRD", "output", 1100, -1800, 800, -1800
+            pin: 60, "CHR", "output", 1100, 600, 800, 600
+            pin: 61, "MAD4", "io", 1100, -1200, 800, -1200
+            pin: 62, "MAD3", "io", 1100, -1300, 800, -1300
+            pin: 63, "MAD2", "io", 1100, -1400, 800, -1400
+            pin: 64, "MAD1", "io", 1100, -1500, 800, -1500
+            pin: 65, "MAD0", "io", 1100, -1600, 800, -1600
+            pin: 66, "DISP2", "output", 1100, 1500, 800, 1500
+            pin: 67, "DISP1", "output", 1100, 1400, 800, 1400
+            pin: 68, "LPSTB", "input", -1100, 1200, -800, 1200
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             value: "HD63484_PLCC"
             refdes_prefix: "U"
@@ -661,23 +661,23 @@ def ICX415AQ():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -750, 1100, 1500
-            pin: 3, input, "V3", -700, -400, -550, -400
-            pin: 4, input, "V2", -700, -500, -550, -500
-            pin: 5, input, "V1", -700, -600, -550, -600
-            pin: 7, power, "GND", 0, 900, 0, 750
-            pin: 9, output, "VOUT", 700, -500, 550, -500
-            pin: 10, input, "CGG", 700, 400, 550, 400
-            pin: 12, power, "VDD", 0, -900, 0, -750
-            pin: 13, input, "RG", -700, 300, -550, 300
-            pin: 14, power, "VL", -700, 600, -550, 600
-            pin: 15, input, "SUB", -700, -200, -550, -200
-            pin: 16, input, "H1", -700, 0, -550, 0
-            pin: 17, input, "H2", -700, 100, -550, 100
-            pin: 20, input, "CSUB", 700, 600, 550, 600
-            pin: 21, power, "SUBCIR", 700, 200, 550, 200
-            label: params.refdes, -550, -800, anchor="center", vanchor="center"
+            pin: 3, "V3", "input", -700, -400, -550, -400
+            pin: 4, "V2", "input", -700, -500, -550, -500
+            pin: 5, "V1", "input", -700, -600, -550, -600
+            pin: 7, "GND", "power_reference", 0, 900, 0, 750
+            pin: 9, "VOUT", "output", 700, -500, 550, -500
+            pin: 10, "CGG", "input", 700, 400, 550, 400
+            pin: 12, "VDD", "power_input", 0, -900, 0, -750
+            pin: 13, "RG", "input", -700, 300, -550, 300
+            pin: 14, "VL", "power_input", -700, 600, -550, 600
+            pin: 15, "SUB", "input", -700, -200, -550, -200
+            pin: 16, "H1", "input", -700, 0, -550, 0
+            pin: 17, "H2", "input", -700, 100, -550, 100
+            pin: 20, "CSUB", "input", 700, 600, 550, 600
+            pin: 21, "SUBCIR", "power_input", 700, 200, 550, 200
+            label: params.refdes, -550, -800, anchor="middle", vanchor="middle"
         params:
             description: "Diagonal 8mm B/W Progressive Scan CCD Image Sensor with Square Pixel, CERDIP-22"
             value: "ICX415AQ"
@@ -688,17 +688,17 @@ def ISL59885():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, output, "CSYNC", 500, -200, 400, -200
-            pin: 2, input, "CVBS", -500, -200, -400, -200
-            pin: 3, output, "VSYNC", 500, -100, 400, -100
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, output, "~{HD}", 500, 200, 400, 200
-            pin: 6, "CSET", -500, 200, -400, 200
-            pin: 7, output, "HSYNC", 500, 0, 400, 0
-            pin: 8, power, "VDD", 0, -400, 0, -300
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "CSYNC", "output", 500, -200, 400, -200
+            pin: 2, "CVBS", "input", -500, -200, -400, -200
+            pin: 3, "VSYNC", "output", 500, -100, 400, -100
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "~{HD}", "output", 500, 200, 400, 200
+            pin: 6, "CSET", "passive", -500, 200, -400, 200
+            pin: 7, "HSYNC", "output", 500, 0, 400, 0
+            pin: 8, "VDD", "power_input", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Sync Separator for HD and SD Video, SOIC-8"
@@ -711,17 +711,17 @@ def LM1881():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 500
-            pin: 1, output, "CSOUT", 500, -200, 400, -200
-            pin: 2, input, "CVIN", -500, -100, -400, -100
-            pin: 3, output, "VSOUT", 500, -100, 400, -100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, output, "BPOUT", 500, 0, 400, 0
-            pin: 6, input, "RSET", -500, 100, -400, 100
-            pin: 7, output, "OEOUT", 500, 100, 400, 100
-            pin: 8, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "CSOUT", "output", 500, -200, 400, -200
+            pin: 2, "CVIN", "input", -500, -100, -400, -100
+            pin: 3, "VSOUT", "output", 500, -100, 400, -100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "BPOUT", "output", 500, 0, 400, 0
+            pin: 6, "RSET", "input", -500, 100, -400, 100
+            pin: 7, "OEOUT", "output", 500, 100, 400, 100
+            pin: 8, "VCC", "power_input", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             description: "Video Sync Separator, composite sync and vertical sync outputs, DIP-8 / SOIC-8"
             datasheet: "https://www.ti.com/lit/ds/symlink/lm1881.pdf"
@@ -733,25 +733,25 @@ def MAX310():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -550, 900, 1100
-            pin: 1, input, "S1", -750, -350, -450, -350
-            pin: 2, input, "S2", -750, -250, -450, -250
-            pin: 3, input, "S3", -750, -150, -450, -150
-            pin: 4, input, "S4", -750, -50, -450, -50
-            pin: 5, input, "S5", -750, 50, -450, 50
-            pin: 6, input, "S6", -750, 150, -450, 150
-            pin: 7, input, "S7", -750, 250, -450, 250
-            pin: 8, input, "S8", -750, 350, -450, 350
-            pin: 9, input, "V-", 750, 350, 450, 350
-            pin: 10, input, "OUT", 750, 250, 450, 250
-            pin: 11, input, "V+", 750, 150, 450, 150
-            pin: 12, input, "EN", 750, 50, 450, 50
-            pin: 13, input, "A0", 750, -50, 450, -50
-            pin: 14, input, "A1", 750, -150, 450, -150
-            pin: 15, input, "A2", 750, -250, 450, -250
-            pin: 16, input, "GND", 750, -350, 450, -350
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "S1", "input", -750, -350, -450, -350
+            pin: 2, "S2", "input", -750, -250, -450, -250
+            pin: 3, "S3", "input", -750, -150, -450, -150
+            pin: 4, "S4", "input", -750, -50, -450, -50
+            pin: 5, "S5", "input", -750, 50, -450, 50
+            pin: 6, "S6", "input", -750, 150, -450, 150
+            pin: 7, "S7", "input", -750, 250, -450, 250
+            pin: 8, "S8", "input", -750, 350, -450, 350
+            pin: 9, "V-", "input", 750, 350, 450, 350
+            pin: 10, "OUT", "input", 750, 250, 450, 250
+            pin: 11, "V+", "input", 750, 150, 450, 150
+            pin: 12, "EN", "input", 750, 50, 450, 50
+            pin: 13, "A0", "input", 750, -50, 450, -50
+            pin: 14, "A1", "input", 750, -150, 450, -150
+            pin: 15, "A2", "input", 750, -250, 450, -250
+            pin: 16, "GND", "input", 750, -350, 450, -350
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             description: "8-Channel CMOS RF Video Multiplexer"
             datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX310-MAX311.pdf"
@@ -763,25 +763,25 @@ def MAX311():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -550, 900, 1100
-            pin: 1, input, "S1A", -750, -350, -450, -350
-            pin: 2, input, "S2A", -750, -250, -450, -250
-            pin: 3, input, "S3A", -750, -150, -450, -150
-            pin: 4, input, "S4A", -750, -50, -450, -50
-            pin: 5, input, "S1B", -750, 50, -450, 50
-            pin: 6, input, "S2B", -750, 150, -450, 150
-            pin: 7, input, "S3B", -750, 250, -450, 250
-            pin: 8, input, "S4B", -750, 350, -450, 350
-            pin: 9, input, "V-", 750, 350, 450, 350
-            pin: 10, input, "OUTB", 750, 250, 450, 250
-            pin: 11, input, "V+", 750, 150, 450, 150
-            pin: 12, input, "EN", 750, 50, 450, 50
-            pin: 13, input, "A0", 750, -50, 450, -50
-            pin: 14, input, "A1", 750, -150, 450, -150
-            pin: 15, input, "GND", 750, -250, 450, -250
-            pin: 16, output, "OUTA", 750, -350, 450, -350
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "S1A", "input", -750, -350, -450, -350
+            pin: 2, "S2A", "input", -750, -250, -450, -250
+            pin: 3, "S3A", "input", -750, -150, -450, -150
+            pin: 4, "S4A", "input", -750, -50, -450, -50
+            pin: 5, "S1B", "input", -750, 50, -450, 50
+            pin: 6, "S2B", "input", -750, 150, -450, 150
+            pin: 7, "S3B", "input", -750, 250, -450, 250
+            pin: 8, "S4B", "input", -750, 350, -450, 350
+            pin: 9, "V-", "input", 750, 350, 450, 350
+            pin: 10, "OUTB", "input", 750, 250, 450, 250
+            pin: 11, "V+", "input", 750, 150, 450, 150
+            pin: 12, "EN", "input", 750, 50, 450, 50
+            pin: 13, "A0", "input", 750, -50, 450, -50
+            pin: 14, "A1", "input", 750, -150, 450, -150
+            pin: 15, "GND", "input", 750, -250, 450, -250
+            pin: 16, "OUTA", "output", 750, -350, 450, -350
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             description: "8-Channel CMOS RF Video Multiplexer"
             datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX310-MAX311.pdf"
@@ -792,28 +792,28 @@ def MB88303P():
     return create component:
         pins: 19
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -750, 1000, 1500
-            pin: 1, input, "RESET", -800, 650, -500, 650
-            pin: 5, output, "VOW", 800, -150, 500, -150
-            pin: 6, output, "VOB", 800, 50, 500, 50
-            pin: 7, input, "VSYNC", 800, 450, 500, 450
-            pin: 8, input, "HSYNC", 800, 650, 500, 650
-            pin: 9, input, "EX/RC", 800, -650, 500, -650
-            pin: 10, output, "X/R", 800, -450, 500, -450
-            pin: 11, power, "GND", 0, 850, 0, 750
-            pin: 12, input, "LDI", -800, 450, -500, 450
-            pin: 13, input, "ADM", -800, 250, -500, 250
-            pin: 14, input, "DA0", -800, -650, -500, -650
-            pin: 15, input, "DA1", -800, -550, -500, -550
-            pin: 16, input, "DA2", -800, -450, -500, -450
-            pin: 17, input, "DA3", -800, -350, -500, -350
-            pin: 18, input, "DA4", -800, -250, -500, -250
-            pin: 19, input, "DA5", -800, -150, -500, -150
-            pin: 20, input, "DA6", -800, -50, -500, -50
-            pin: 21, input, "DA7", -800, 50, -500, 50
-            pin: 22, power, "VCC", 0, -850, 0, -750
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "RESET", "input", -800, 650, -500, 650
+            pin: 5, "VOW", "output", 800, -150, 500, -150
+            pin: 6, "VOB", "output", 800, 50, 500, 50
+            pin: 7, "VSYNC", "input", 800, 450, 500, 450
+            pin: 8, "HSYNC", "input", 800, 650, 500, 650
+            pin: 9, "EX/RC", "input", 800, -650, 500, -650
+            pin: 10, "X/R", "output", 800, -450, 500, -450
+            pin: 11, "GND", "power_reference", 0, 850, 0, 750
+            pin: 12, "LDI", "input", -800, 450, -500, 450
+            pin: 13, "ADM", "input", -800, 250, -500, 250
+            pin: 14, "DA0", "input", -800, -650, -500, -650
+            pin: 15, "DA1", "input", -800, -550, -500, -550
+            pin: 16, "DA2", "input", -800, -450, -500, -450
+            pin: 17, "DA3", "input", -800, -350, -500, -350
+            pin: 18, "DA4", "input", -800, -250, -500, -250
+            pin: 19, "DA5", "input", -800, -150, -500, -150
+            pin: 20, "DA6", "input", -800, -50, -500, -50
+            pin: 21, "DA7", "input", -800, 50, -500, 50
+            pin: 22, "VCC", "power_input", 0, -850, 0, -750
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             value: "MB88303P"
             refdes_prefix: "U"
@@ -822,36 +822,36 @@ def S178():
     return create component:
         pins: 27
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, input, "+VCC", -200, -1300, -200, -1000
-            pin: 2, input, "2.9", -800, -600, -500, -600
-            pin: 3, input, "2.8", -800, -500, -500, -500
-            pin: 4, input, "2.7", -800, -400, -500, -400
-            pin: 5, input, "2.6", -800, -300, -500, -300
-            pin: 6, input, "2.5", -800, -200, -500, -200
-            pin: 7, input, "2.4", -800, -100, -500, -100
-            pin: 8, input, "2.3", -800, 0, -500, 0
-            pin: 9, input, "2.2", -800, 100, -500, 100
-            pin: 10, input, "2.1", -800, 200, -500, 200
-            pin: 11, input, "2.0", -800, 300, -500, 300
-            pin: 12, input, "VR", 100, 1300, 100, 1000
-            pin: 13, input, "SV", 300, 1300, 300, 1000
-            pin: 15, input, "-VCC", 200, -1300, 200, -1000
-            pin: 16, output, "H2", 800, 600, 500, 600
-            pin: 17, input, "CP", 0, -1300, 0, -1000
-            pin: 18, input, "V", -100, 1300, -100, 1000
-            pin: 19, input, "SH", -300, 1300, -300, 1000
-            pin: 20, output, "HD", 800, 400, 500, 400
-            pin: 21, output, "CS", 800, 200, 500, 200
-            pin: 22, output, "CLAMP", 800, 0, 500, 0
-            pin: 23, input, "N.C", -800, 600, -500, 600
-            pin: 24, input, "N.B", -800, 500, -500, 500
-            pin: 25, input, "N.A", -800, 400, -500, 400
-            pin: 26, output, "SUP", 800, -200, 500, -200
-            pin: 27, output, "VD", 800, -400, 500, -400
-            pin: 28, output, "SUP", 800, -600, 500, -600
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "+VCC", "input", -200, -1300, -200, -1000
+            pin: 2, "2.9", "input", -800, -600, -500, -600
+            pin: 3, "2.8", "input", -800, -500, -500, -500
+            pin: 4, "2.7", "input", -800, -400, -500, -400
+            pin: 5, "2.6", "input", -800, -300, -500, -300
+            pin: 6, "2.5", "input", -800, -200, -500, -200
+            pin: 7, "2.4", "input", -800, -100, -500, -100
+            pin: 8, "2.3", "input", -800, 0, -500, 0
+            pin: 9, "2.2", "input", -800, 100, -500, 100
+            pin: 10, "2.1", "input", -800, 200, -500, 200
+            pin: 11, "2.0", "input", -800, 300, -500, 300
+            pin: 12, "VR", "input", 100, 1300, 100, 1000
+            pin: 13, "SV", "input", 300, 1300, 300, 1000
+            pin: 15, "-VCC", "input", 200, -1300, 200, -1000
+            pin: 16, "H2", "output", 800, 600, 500, 600
+            pin: 17, "CP", "input", 0, -1300, 0, -1000
+            pin: 18, "V", "input", -100, 1300, -100, 1000
+            pin: 19, "SH", "input", -300, 1300, -300, 1000
+            pin: 20, "HD", "output", 800, 400, 500, 400
+            pin: 21, "CS", "output", 800, 200, 500, 200
+            pin: 22, "CLAMP", "output", 800, 0, 500, 0
+            pin: 23, "N.C", "input", -800, 600, -500, 600
+            pin: 24, "N.B", "input", -800, 500, -500, 500
+            pin: 25, "N.A", "input", -800, 400, -500, 400
+            pin: 26, "SUP", "output", 800, -200, 500, -200
+            pin: 27, "VD", "output", 800, -400, 500, -400
+            pin: 28, "SUP", "output", 800, -600, 500, -600
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             value: "S178"
             refdes_prefix: "U"
@@ -861,82 +861,82 @@ def SAA7182():
     return create component:
         pins: 73
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -1050, -1850, 2100, 3700
-            pin: 1, input, "~RESN~", -1200, -1700, -1050, -1700
-            pin: 3, power, "VSS", -600, 2000, -600, 1850
-            pin: 4, input, "SA", -1200, -1600, -1050, -1600
-            pin: 5, power, "VDD", -800, -2000, -800, -1850
-            pin: 6, input, "OVL2", -1200, -100, -1050, -100
-            pin: 7, input, "OVL1", -1200, 0, -1050, 0
-            pin: 8, input, "OVL0", -1200, 100, -1050, 100
-            pin: 9, input, "KEY", -1200, -200, -1050, -200
-            pin: 10, input, "DP0", -1200, 200, -1050, 200
-            pin: 11, input, "DP1", -1200, 300, -1050, 300
-            pin: 12, input, "DP2", -1200, 400, -1050, 400
-            pin: 13, input, "DP3", -1200, 500, -1050, 500
-            pin: 14, power, "VDD", -700, -2000, -700, -1850
-            pin: 15, power, "VSS", -500, 2000, -500, 1850
-            pin: 16, input, "DP4", -1200, 600, -1050, 600
-            pin: 17, input, "DP5", -1200, 700, -1050, 700
-            pin: 18, input, "DP6", -1200, 800, -1050, 800
-            pin: 19, input, "DP7", -1200, 900, -1050, 900
-            pin: 20, output, "TTXRQ", -1200, -800, -1050, -800
-            pin: 21, input, "TTX", -1200, -300, -1050, -300
-            pin: 22, power, "VDD", -600, -2000, -600, -1850
-            pin: 24, power, "VSS", -400, 2000, -400, 1850
-            pin: 25, input, "MP7", -1200, 1000, -1050, 1000
-            pin: 26, input, "MP6", -1200, 1100, -1050, 1100
-            pin: 27, input, "MP5", -1200, 1200, -1050, 1200
-            pin: 28, input, "MP4", -1200, 1300, -1050, 1300
-            pin: 29, power, "VDD", -500, -2000, -500, -1850
-            pin: 30, power, "VSS", -300, 2000, -300, 1850
-            pin: 31, input, "MP3", -1200, 1400, -1050, 1400
-            pin: 32, input, "MP2", -1200, 1500, -1050, 1500
-            pin: 33, input, "MP1", -1200, 1600, -1050, 1600
-            pin: 34, input, "MP0", -1200, 1700, -1050, 1700
-            pin: 35, io, "RCV1", -1200, -600, -1050, -600
-            pin: 36, io, "RCV2", -1200, -700, -1050, -700
-            pin: 38, power, "VDD", -400, -2000, -400, -1850
-            pin: 39, power, "VSS", -200, 2000, -200, 1850
-            pin: 41, power, "VDD", -300, -2000, -300, -1850
-            pin: 42, power, "VSS", -100, 2000, -100, 1850
-            pin: 44, input, "XTALI", -1200, -1100, -1050, -1100
-            pin: 45, output, "XTAL", -1200, -1000, -1050, -1000
-            pin: 47, io, "CREF", -1200, -900, -1050, -900
-            pin: 48, io, "LCC", -1200, -1200, -1050, -1200
-            pin: 49, power, "VDD", -200, -2000, -200, -1850
-            pin: 50, input, "CDIR", -1200, -500, -1050, -500
-            pin: 51, power, "VSS", 0, 2000, 0, 1850
-            pin: 52, "VREFL", 1200, 600, 1050, 600
-            pin: 53, "VREFH", 1200, 500, 1050, 500
-            pin: 54, power, "VDDA", 200, -2000, 200, -1850
-            pin: 55, output, "B", 1200, 200, 1050, 200
-            pin: 57, power, "VDDA", 300, -2000, 300, -1850
-            pin: 58, output, "G", 1200, 0, 1050, 0
-            pin: 60, power, "VDDA", 400, -2000, 400, -1850
-            pin: 61, output, "R", 1200, -200, 1050, -200
-            pin: 63, input, "CUR", 1200, 1700, 1050, 1700
-            pin: 64, power, "VDDA", 500, -2000, 500, -1850
-            pin: 67, power, "VSSA", 500, 2000, 500, 1850
-            pin: 68, input, "CUR", 1200, 1600, 1050, 1600
-            pin: 69, output, "C", 1200, -400, 1050, -400
-            pin: 70, power, "VDDA", 600, -2000, 600, -1850
-            pin: 71, output, "Y", 1200, -600, 1050, -600
-            pin: 72, power, "VDDA", 700, -2000, 700, -1850
-            pin: 73, output, "CVBS", 1200, -800, 1050, -800
-            pin: 74, power, "VDDA", 800, -2000, 800, -1850
-            pin: 75, "VREFH", 1200, -1200, 1050, -1200
-            pin: 76, "VREFL", 1200, -1300, 1050, -1300
-            pin: 77, input, "AP", 1200, -1500, 1050, -1500
-            pin: 78, input, "SP", 1200, -1600, 1050, -1600
-            pin: 79, power, "VSS", 100, 2000, 100, 1850
-            pin: 80, power, "VDD", -100, -2000, -100, -1850
-            pin: 81, power, "VSS", 200, 2000, 200, 1850
-            pin: 82, power, "VDD", 0, -2000, 0, -1850
-            pin: 83, input, "SCL", -1200, -1500, -1050, -1500
-            pin: 84, io, "SDA", -1200, -1400, -1050, -1400
-            label: params.refdes, -1050, -1900, anchor="center", vanchor="center"
+            pin: 1, "~RESN~", "input", -1200, -1700, -1050, -1700
+            pin: 3, "VSS", "power_reference", -600, 2000, -600, 1850
+            pin: 4, "SA", "input", -1200, -1600, -1050, -1600
+            pin: 5, "VDD", "power_input", -800, -2000, -800, -1850
+            pin: 6, "OVL2", "input", -1200, -100, -1050, -100
+            pin: 7, "OVL1", "input", -1200, 0, -1050, 0
+            pin: 8, "OVL0", "input", -1200, 100, -1050, 100
+            pin: 9, "KEY", "input", -1200, -200, -1050, -200
+            pin: 10, "DP0", "input", -1200, 200, -1050, 200
+            pin: 11, "DP1", "input", -1200, 300, -1050, 300
+            pin: 12, "DP2", "input", -1200, 400, -1050, 400
+            pin: 13, "DP3", "input", -1200, 500, -1050, 500
+            pin: 14, "VDD", "power_input", -700, -2000, -700, -1850
+            pin: 15, "VSS", "power_reference", -500, 2000, -500, 1850
+            pin: 16, "DP4", "input", -1200, 600, -1050, 600
+            pin: 17, "DP5", "input", -1200, 700, -1050, 700
+            pin: 18, "DP6", "input", -1200, 800, -1050, 800
+            pin: 19, "DP7", "input", -1200, 900, -1050, 900
+            pin: 20, "TTXRQ", "output", -1200, -800, -1050, -800
+            pin: 21, "TTX", "input", -1200, -300, -1050, -300
+            pin: 22, "VDD", "power_input", -600, -2000, -600, -1850
+            pin: 24, "VSS", "power_reference", -400, 2000, -400, 1850
+            pin: 25, "MP7", "input", -1200, 1000, -1050, 1000
+            pin: 26, "MP6", "input", -1200, 1100, -1050, 1100
+            pin: 27, "MP5", "input", -1200, 1200, -1050, 1200
+            pin: 28, "MP4", "input", -1200, 1300, -1050, 1300
+            pin: 29, "VDD", "power_input", -500, -2000, -500, -1850
+            pin: 30, "VSS", "power_reference", -300, 2000, -300, 1850
+            pin: 31, "MP3", "input", -1200, 1400, -1050, 1400
+            pin: 32, "MP2", "input", -1200, 1500, -1050, 1500
+            pin: 33, "MP1", "input", -1200, 1600, -1050, 1600
+            pin: 34, "MP0", "input", -1200, 1700, -1050, 1700
+            pin: 35, "RCV1", "io", -1200, -600, -1050, -600
+            pin: 36, "RCV2", "io", -1200, -700, -1050, -700
+            pin: 38, "VDD", "power_input", -400, -2000, -400, -1850
+            pin: 39, "VSS", "power_reference", -200, 2000, -200, 1850
+            pin: 41, "VDD", "power_input", -300, -2000, -300, -1850
+            pin: 42, "VSS", "power_reference", -100, 2000, -100, 1850
+            pin: 44, "XTALI", "input", -1200, -1100, -1050, -1100
+            pin: 45, "XTAL", "output", -1200, -1000, -1050, -1000
+            pin: 47, "CREF", "io", -1200, -900, -1050, -900
+            pin: 48, "LCC", "io", -1200, -1200, -1050, -1200
+            pin: 49, "VDD", "power_input", -200, -2000, -200, -1850
+            pin: 50, "CDIR", "input", -1200, -500, -1050, -500
+            pin: 51, "VSS", "power_reference", 0, 2000, 0, 1850
+            pin: 52, "VREFL", "passive", 1200, 600, 1050, 600
+            pin: 53, "VREFH", "passive", 1200, 500, 1050, 500
+            pin: 54, "VDDA", "power_input", 200, -2000, 200, -1850
+            pin: 55, "B", "output", 1200, 200, 1050, 200
+            pin: 57, "VDDA", "power_input", 300, -2000, 300, -1850
+            pin: 58, "G", "output", 1200, 0, 1050, 0
+            pin: 60, "VDDA", "power_input", 400, -2000, 400, -1850
+            pin: 61, "R", "output", 1200, -200, 1050, -200
+            pin: 63, "CUR", "input", 1200, 1700, 1050, 1700
+            pin: 64, "VDDA", "power_input", 500, -2000, 500, -1850
+            pin: 67, "VSSA", "power_reference", 500, 2000, 500, 1850
+            pin: 68, "CUR", "input", 1200, 1600, 1050, 1600
+            pin: 69, "C", "output", 1200, -400, 1050, -400
+            pin: 70, "VDDA", "power_input", 600, -2000, 600, -1850
+            pin: 71, "Y", "output", 1200, -600, 1050, -600
+            pin: 72, "VDDA", "power_input", 700, -2000, 700, -1850
+            pin: 73, "CVBS", "output", 1200, -800, 1050, -800
+            pin: 74, "VDDA", "power_input", 800, -2000, 800, -1850
+            pin: 75, "VREFH", "passive", 1200, -1200, 1050, -1200
+            pin: 76, "VREFL", "passive", 1200, -1300, 1050, -1300
+            pin: 77, "AP", "input", 1200, -1500, 1050, -1500
+            pin: 78, "SP", "input", 1200, -1600, 1050, -1600
+            pin: 79, "VSS", "power_reference", 100, 2000, 100, 1850
+            pin: 80, "VDD", "power_input", -100, -2000, -100, -1850
+            pin: 81, "VSS", "power_reference", 200, 2000, 200, 1850
+            pin: 82, "VDD", "power_input", 0, -2000, 0, -1850
+            pin: 83, "SCL", "input", -1200, -1500, -1050, -1500
+            pin: 84, "SDA", "io", -1200, -1400, -1050, -1400
+            label: params.refdes, -1050, -1900, anchor="middle", vanchor="middle"
         params:
             description: "Digital Video Encoder, Obsolete"
             datasheet: "http://rcl-radio.ru/wp-content/uploads/2014/11/SAA7182.pdf"
@@ -947,16 +947,16 @@ def SI582():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "OFS", -700, -200, -400, -200
-            pin: 2, input, "IN-", -700, 100, -400, 100
-            pin: 3, input, "IN+", -700, -100, -400, -100
-            pin: 4, power, "V-", 0, 400, 0, 300
-            pin: 6, input, "OUT", 700, 0, 400, 0
-            pin: 7, power, "V+", 0, -400, 0, -300
-            pin: 8, input, "DIS", 700, -200, 400, -200
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "OFS", "input", -700, -200, -400, -200
+            pin: 2, "IN-", "input", -700, 100, -400, 100
+            pin: 3, "IN+", "input", -700, -100, -400, -100
+            pin: 4, "V-", "power_input", 0, 400, 0, 300
+            pin: 6, "OUT", "input", 700, 0, 400, 0
+            pin: 7, "V+", "power_input", 0, -400, 0, -300
+            pin: 8, "DIS", "input", 700, -200, 400, -200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             value: "SI582"
             refdes_prefix: "U"
@@ -965,26 +965,26 @@ def TDA1950():
     return create component:
         pins: 17
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -900, -650, 1800, 1300
-            pin: 1, input, "GND", 1200, 550, 900, 550
-            pin: 2, output, "HD", 1200, 150, 900, 150
-            pin: 3, input, "FLYH", -100, 950, -100, 650
-            pin: 4, output, "SANDCASTLE", 1200, -50, 900, -50
-            pin: 5, input, "VR", -300, 950, -300, 650
-            pin: 6, output, "SW", -100, -950, -100, -650
-            pin: 7, output, "MUTE", -500, -950, -500, -650
-            pin: 8, input, "NIVSEP", -1200, -350, -900, -350
-            pin: 9, output, "CS", -700, -950, -700, -650
-            pin: 10, output, "NIVV", -1200, -50, -900, -50
-            pin: 11, input, "VIDEO", -1200, 350, -900, 350
-            pin: 12, output, "NIVH", -1200, 150, -900, 150
-            pin: 13, output, "PHCMP", 100, -950, 100, -650
-            pin: 14, output, "C", 500, -950, 500, -650
-            pin: 16, output, "R", 300, -950, 300, -650
-            pin: 17, input, "PHASE", 100, 950, 100, 650
-            pin: 18, input, "FLYV", 1200, -250, 900, -250
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "GND", "input", 1200, 550, 900, 550
+            pin: 2, "HD", "output", 1200, 150, 900, 150
+            pin: 3, "FLYH", "input", -100, 950, -100, 650
+            pin: 4, "SANDCASTLE", "output", 1200, -50, 900, -50
+            pin: 5, "VR", "input", -300, 950, -300, 650
+            pin: 6, "SW", "output", -100, -950, -100, -650
+            pin: 7, "MUTE", "output", -500, -950, -500, -650
+            pin: 8, "NIVSEP", "input", -1200, -350, -900, -350
+            pin: 9, "CS", "output", -700, -950, -700, -650
+            pin: 10, "NIVV", "output", -1200, -50, -900, -50
+            pin: 11, "VIDEO", "input", -1200, 350, -900, 350
+            pin: 12, "NIVH", "output", -1200, 150, -900, 150
+            pin: 13, "PHCMP", "output", 100, -950, 100, -650
+            pin: 14, "C", "output", 500, -950, 500, -650
+            pin: 16, "R", "output", 300, -950, 300, -650
+            pin: 17, "PHASE", "input", 100, 950, 100, 650
+            pin: 18, "FLYV", "input", 1200, -250, 900, -250
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             value: "TDA1950"
             refdes_prefix: "U"
@@ -993,25 +993,25 @@ def TDA2593():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -500, 1600, 1000
-            pin: 1, input, "VCC", 300, -800, 300, -500
-            pin: 2, input, "V0", 100, -800, 100, -500
-            pin: 3, output, "HD", 1100, 0, 800, 0
-            pin: 4, input, "PD", -100, -800, -100, -500
-            pin: 5, input, -300, -800, -300, -500
-            pin: 6, input, "FW", -500, -800, -500, -500
-            pin: 7, output, "SANDC", 1100, -200, 800, -200
-            pin: 8, output, "VD", 1100, 200, 800, 200
-            pin: 9, input, "VIDEO", -1100, -100, -800, -100
-            pin: 10, input, "NS", -1100, 100, -800, 100
-            pin: 11, input, "VCR", -500, 800, -500, 500
-            pin: 12, input, "F", -300, 800, -300, 500
-            pin: 13, input, "F", -100, 800, -100, 500
-            pin: 14, input, "C", 100, 800, 100, 500
-            pin: 15, input, "R", 300, 800, 300, 500
-            pin: 16, input, "GND", 500, 800, 500, 500
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "VCC", "input", 300, -800, 300, -500
+            pin: 2, "V0", "input", 100, -800, 100, -500
+            pin: 3, "HD", "output", 1100, 0, 800, 0
+            pin: 4, "PD", "input", -100, -800, -100, -500
+            pin: 5, "", "input", -300, -800, -300, -500, display_name=false
+            pin: 6, "FW", "input", -500, -800, -500, -500
+            pin: 7, "SANDC", "output", 1100, -200, 800, -200
+            pin: 8, "VD", "output", 1100, 200, 800, 200
+            pin: 9, "VIDEO", "input", -1100, -100, -800, -100
+            pin: 10, "NS", "input", -1100, 100, -800, 100
+            pin: 11, "VCR", "input", -500, 800, -500, 500
+            pin: 12, "F", "input", -300, 800, -300, 500
+            pin: 13, "F", "input", -100, 800, -100, 500
+            pin: 14, "C", "input", 100, 800, 100, 500
+            pin: 15, "R", "input", 300, 800, 300, 500
+            pin: 16, "GND", "input", 500, 800, 500, 500
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             value: "TDA2593"
             refdes_prefix: "U"
@@ -1020,29 +1020,29 @@ def TDA7260():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -1000, -750, 2000, 1500
-            pin: 1, output, "SI", 0, -1050, 0, -750
-            pin: 2, input, "I-", -300, -1050, -300, -750
-            pin: 3, input, "I+", -500, -1050, -500, -750
-            pin: 4, output, "S0", -700, -1050, -700, -750
-            pin: 5, input, "E-", -1300, -150, -1000, -150
-            pin: 6, input, "E+", -1300, 50, -1000, 50
-            pin: 7, output, "LIM", -1300, 350, -1000, 350
-            pin: 8, power, "GNDA", -500, 1050, -500, 750
-            pin: 9, output, "+10", -200, 1050, -200, 750
-            pin: 10, input, "CD", 100, 1050, 100, 750
-            pin: 11, power, "GND", 600, 1050, 600, 750
-            pin: 12, output, "G4", 1300, 650, 1000, 650
-            pin: 13, input, "POMPE2", 1300, 450, 1000, 450
-            pin: 14, output, "G3", 1300, 250, 1000, 250
-            pin: 15, output, "G2", 1300, -50, 1000, -50
-            pin: 16, input, "POMPE1", 1300, -250, 1000, -250
-            pin: 17, output, "G1", 1300, -450, 1000, -450
-            pin: 18, input, "CL", 1300, -650, 1000, -650
-            pin: 19, input, "VP+", 500, -1050, 500, -750
-            pin: 20, input, "MUTE", 200, -1050, 200, -750
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "SI", "output", 0, -1050, 0, -750
+            pin: 2, "I-", "input", -300, -1050, -300, -750
+            pin: 3, "I+", "input", -500, -1050, -500, -750
+            pin: 4, "S0", "output", -700, -1050, -700, -750
+            pin: 5, "E-", "input", -1300, -150, -1000, -150
+            pin: 6, "E+", "input", -1300, 50, -1000, 50
+            pin: 7, "LIM", "output", -1300, 350, -1000, 350
+            pin: 8, "GNDA", "power_reference", -500, 1050, -500, 750
+            pin: 9, "+10", "output", -200, 1050, -200, 750
+            pin: 10, "CD", "input", 100, 1050, 100, 750
+            pin: 11, "GND", "power_reference", 600, 1050, 600, 750
+            pin: 12, "G4", "output", 1300, 650, 1000, 650
+            pin: 13, "POMPE2", "input", 1300, 450, 1000, 450
+            pin: 14, "G3", "output", 1300, 250, 1000, 250
+            pin: 15, "G2", "output", 1300, -50, 1000, -50
+            pin: 16, "POMPE1", "input", 1300, -250, 1000, -250
+            pin: 17, "G1", "output", 1300, -450, 1000, -450
+            pin: 18, "CL", "input", 1300, -650, 1000, -650
+            pin: 19, "VP+", "input", 500, -1050, 500, -750
+            pin: 20, "MUTE", "input", 200, -1050, 200, -750
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             value: "TDA7260"
             refdes_prefix: "U"
@@ -1052,33 +1052,33 @@ def TDA8501():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -950, 1100, 1900
-            pin: 1, input, "-R.Y", -700, -600, -550, -600
-            pin: 2, input, "MCTR", -700, -100, -550, -100
-            pin: 3, input, "-B.Y", -700, -500, -550, -500
-            pin: 4, io, "H/2", -700, -400, -550, -400
-            pin: 5, input, "Y", -700, -300, -550, -300
-            pin: 6, output, "UOFF", -700, -200, -550, -200
-            pin: 7, input, "R", -700, 100, -550, 100
-            pin: 8, power, "VCC", 0, -1100, 0, -950
-            pin: 9, input, "G", -700, 200, -550, 200
-            pin: 10, power, "VSS", 0, 1100, 0, 950
-            pin: 11, input, "B", -700, 300, -550, 300
-            pin: 12, output, "VOFF", -700, 500, -550, 500
-            pin: 13, "VREF", 700, -400, 550, -400
-            pin: 14, output, "C/OUT", 700, 0, 550, 0
-            pin: 15, "FLT", 700, 500, 550, 500
-            pin: 16, output, "CVBS", 700, -100, 550, -100
-            pin: 17, input, "NTSC/PAL", 700, 400, 550, 400
-            pin: 18, input, "NOTCH", 700, 300, 550, 300
-            pin: 19, output, "Y/OUT", 700, -200, 550, -200
-            pin: 20, input, "Y+SIN", 700, -700, 550, -700
-            pin: 21, "B/ADJ", 700, 200, 550, 200
-            pin: 22, output, "Y+SOUT", 700, -800, 550, -800
-            pin: 23, output, "OSC", -700, 700, -550, 700
-            pin: 24, input, "CS", -700, -800, -550, -800
-            label: params.refdes, -550, -1000, anchor="center", vanchor="center"
+            pin: 1, "-R.Y", "input", -700, -600, -550, -600
+            pin: 2, "MCTR", "input", -700, -100, -550, -100
+            pin: 3, "-B.Y", "input", -700, -500, -550, -500
+            pin: 4, "H/2", "io", -700, -400, -550, -400
+            pin: 5, "Y", "input", -700, -300, -550, -300
+            pin: 6, "UOFF", "output", -700, -200, -550, -200
+            pin: 7, "R", "input", -700, 100, -550, 100
+            pin: 8, "VCC", "power_input", 0, -1100, 0, -950
+            pin: 9, "G", "input", -700, 200, -550, 200
+            pin: 10, "VSS", "power_reference", 0, 1100, 0, 950
+            pin: 11, "B", "input", -700, 300, -550, 300
+            pin: 12, "VOFF", "output", -700, 500, -550, 500
+            pin: 13, "VREF", "passive", 700, -400, 550, -400
+            pin: 14, "C/OUT", "output", 700, 0, 550, 0
+            pin: 15, "FLT", "passive", 700, 500, 550, 500
+            pin: 16, "CVBS", "output", 700, -100, 550, -100
+            pin: 17, "NTSC/PAL", "input", 700, 400, 550, 400
+            pin: 18, "NOTCH", "input", 700, 300, 550, 300
+            pin: 19, "Y/OUT", "output", 700, -200, 550, -200
+            pin: 20, "Y+SIN", "input", 700, -700, 550, -700
+            pin: 21, "B/ADJ", "passive", 700, 200, 550, 200
+            pin: 22, "Y+SOUT", "output", 700, -800, 550, -800
+            pin: 23, "OSC", "output", -700, 700, -550, 700
+            pin: 24, "CS", "input", -700, -800, -550, -800
+            label: params.refdes, -550, -1000, anchor="middle", vanchor="middle"
         params:
             description: "PAL/NTSC Encoder, RGB or Y/Y-R/Y-B Inputs, DIP/SOIC-20"
             datasheet: "https://assets.nexperia.com/documents/data-sheet/TDA8501.pdf"
@@ -1090,25 +1090,25 @@ def TDA8702():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -650, 900, 1300
-            pin: 1, io, "VREF", 600, 500, 450, 500
-            pin: 2, power, "AGND", 100, 800, 100, 650
-            pin: 3, input, "DB2", -600, -300, -450, -300
-            pin: 4, input, "DB3", -600, -200, -450, -200
-            pin: 5, input, "CLK", -600, 500, -450, 500
-            pin: 6, power, "DGND", -100, 800, -100, 650
-            pin: 7, input, "DB7", -600, 200, -450, 200
-            pin: 8, input, "DB6", -600, 100, -450, 100
-            pin: 9, input, "DB5", -600, 0, -450, 0
-            pin: 10, input, "DB4", -600, -100, -450, -100
-            pin: 11, input, "DB1", -600, -400, -450, -400
-            pin: 12, input, "DB0", -600, -500, -450, -500
-            pin: 13, power, "VCCD", -100, -800, -100, -650
-            pin: 14, output, "VOUT", 600, 0, 450, 0
-            pin: 15, output, "~VOUT~", 600, -300, 450, -300
-            pin: 16, power, "VCCA", 100, -800, 100, -650
-            label: params.refdes, -450, -700, anchor="center", vanchor="center"
+            pin: 1, "VREF", "io", 600, 500, 450, 500
+            pin: 2, "AGND", "power_reference", 100, 800, 100, 650
+            pin: 3, "DB2", "input", -600, -300, -450, -300
+            pin: 4, "DB3", "input", -600, -200, -450, -200
+            pin: 5, "CLK", "input", -600, 500, -450, 500
+            pin: 6, "DGND", "power_reference", -100, 800, -100, 650
+            pin: 7, "DB7", "input", -600, 200, -450, 200
+            pin: 8, "DB6", "input", -600, 100, -450, 100
+            pin: 9, "DB5", "input", -600, 0, -450, 0
+            pin: 10, "DB4", "input", -600, -100, -450, -100
+            pin: 11, "DB1", "input", -600, -400, -450, -400
+            pin: 12, "DB0", "input", -600, -500, -450, -500
+            pin: 13, "VCCD", "power_input", -100, -800, -100, -650
+            pin: 14, "VOUT", "output", 600, 0, 450, 0
+            pin: 15, "~VOUT~", "output", 600, -300, 450, -300
+            pin: 16, "VCCA", "power_input", 100, -800, 100, -650
+            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
         params:
             description: "8bit Video DAC (32 MHz), DIP-16"
             datasheet: "philips/tda8702.pdf"
@@ -1120,53 +1120,53 @@ def TDA8772():
     return create component:
         pins: 44
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -650, -1450, 1300, 2900
-            pin: 1, input, "R7", -800, -600, -650, -600
-            pin: 2, input, "R6", -800, -700, -650, -700
-            pin: 3, input, "R5", -800, -800, -650, -800
-            pin: 4, input, "R4", -800, -900, -650, -900
-            pin: 5, input, "R3", -800, -1000, -650, -1000
-            pin: 6, input, "R2", -800, -1100, -650, -1100
-            pin: 7, input, "R1", -800, -1200, -650, -1200
-            pin: 8, input, "R0", -800, -1300, -650, -1300
-            pin: 9, power, "GND", -300, 1600, -300, 1450
-            pin: 10, power, "VCC", -300, -1600, -300, -1450
-            pin: 11, input, "SYNC", 800, 500, 650, 500
-            pin: 12, input, "BLANK", 800, 300, 650, 300
-            pin: 13, input, "G7", -800, 300, -650, 300
-            pin: 14, input, "G6", -800, 200, -650, 200
-            pin: 15, input, "G5", -800, 100, -650, 100
-            pin: 16, input, "G4", -800, 0, -650, 0
-            pin: 17, input, "G3", -800, -100, -650, -100
-            pin: 18, input, "G2", -800, -200, -650, -200
-            pin: 19, input, "G1", -800, -300, -650, -300
-            pin: 20, input, "G0", -800, -400, -650, -400
-            pin: 21, input, "CLKR", 800, 1200, 650, 1200
-            pin: 22, input, "CLKG", 800, 1000, 650, 1000
-            pin: 23, input, "CLKB", 800, 800, 650, 800
-            pin: 24, input, "B7", -800, 1200, -650, 1200
-            pin: 25, input, "B6", -800, 1100, -650, 1100
-            pin: 26, input, "B5", -800, 1000, -650, 1000
-            pin: 27, input, "B4", -800, 900, -650, 900
-            pin: 28, input, "B3", -800, 800, -650, 800
-            pin: 29, input, "B2", -800, 700, -650, 700
-            pin: 30, input, "B1", -800, 600, -650, 600
-            pin: 31, input, "B0", -800, 500, -650, 500
-            pin: 32, power, "VCC", -200, -1600, -200, -1450
-            pin: 33, power, "GND", -200, 1600, -200, 1450
-            pin: 34, input, "VRD", 800, 0, 650, 0
-            pin: 35, power, "VCCA", 0, -1600, 0, -1450
-            pin: 36, output, "BLU", 800, -700, 650, -700
-            pin: 37, power, "GNDA", 0, 1600, 0, 1450
-            pin: 38, "IRFA", 800, -200, 650, -200
-            pin: 39, power, "VCCA", 100, -1600, 100, -1450
-            pin: 40, output, "GRE", 800, -900, 650, -900
-            pin: 41, "IRFB", 800, -400, 650, -400
-            pin: 42, power, "GNDA", 100, 1600, 100, 1450
-            pin: 43, power, "VCCA", 200, -1600, 200, -1450
-            pin: 44, output, "RED", 800, -1100, 650, -1100
-            label: params.refdes, -650, -1500, anchor="center", vanchor="center"
+            pin: 1, "R7", "input", -800, -600, -650, -600
+            pin: 2, "R6", "input", -800, -700, -650, -700
+            pin: 3, "R5", "input", -800, -800, -650, -800
+            pin: 4, "R4", "input", -800, -900, -650, -900
+            pin: 5, "R3", "input", -800, -1000, -650, -1000
+            pin: 6, "R2", "input", -800, -1100, -650, -1100
+            pin: 7, "R1", "input", -800, -1200, -650, -1200
+            pin: 8, "R0", "input", -800, -1300, -650, -1300
+            pin: 9, "GND", "power_reference", -300, 1600, -300, 1450
+            pin: 10, "VCC", "power_input", -300, -1600, -300, -1450
+            pin: 11, "SYNC", "input", 800, 500, 650, 500
+            pin: 12, "BLANK", "input", 800, 300, 650, 300
+            pin: 13, "G7", "input", -800, 300, -650, 300
+            pin: 14, "G6", "input", -800, 200, -650, 200
+            pin: 15, "G5", "input", -800, 100, -650, 100
+            pin: 16, "G4", "input", -800, 0, -650, 0
+            pin: 17, "G3", "input", -800, -100, -650, -100
+            pin: 18, "G2", "input", -800, -200, -650, -200
+            pin: 19, "G1", "input", -800, -300, -650, -300
+            pin: 20, "G0", "input", -800, -400, -650, -400
+            pin: 21, "CLKR", "input", 800, 1200, 650, 1200
+            pin: 22, "CLKG", "input", 800, 1000, 650, 1000
+            pin: 23, "CLKB", "input", 800, 800, 650, 800
+            pin: 24, "B7", "input", -800, 1200, -650, 1200
+            pin: 25, "B6", "input", -800, 1100, -650, 1100
+            pin: 26, "B5", "input", -800, 1000, -650, 1000
+            pin: 27, "B4", "input", -800, 900, -650, 900
+            pin: 28, "B3", "input", -800, 800, -650, 800
+            pin: 29, "B2", "input", -800, 700, -650, 700
+            pin: 30, "B1", "input", -800, 600, -650, 600
+            pin: 31, "B0", "input", -800, 500, -650, 500
+            pin: 32, "VCC", "power_input", -200, -1600, -200, -1450
+            pin: 33, "GND", "power_reference", -200, 1600, -200, 1450
+            pin: 34, "VRD", "input", 800, 0, 650, 0
+            pin: 35, "VCCA", "power_input", 0, -1600, 0, -1450
+            pin: 36, "BLU", "output", 800, -700, 650, -700
+            pin: 37, "GNDA", "power_reference", 0, 1600, 0, 1450
+            pin: 38, "IRFA", "passive", 800, -200, 650, -200
+            pin: 39, "VCCA", "power_input", 100, -1600, 100, -1450
+            pin: 40, "GRE", "output", 800, -900, 650, -900
+            pin: 41, "IRFB", "passive", 800, -400, 650, -400
+            pin: 42, "GNDA", "power_reference", 100, 1600, 100, 1450
+            pin: 43, "VCCA", "power_input", 200, -1600, 200, -1450
+            pin: 44, "RED", "output", 800, -1100, 650, -1100
+            label: params.refdes, -650, -1500, anchor="middle", vanchor="middle"
         params:
             description: "Triple 8bit Video DAC, QFP-44"
             datasheet: "http://www.pa0qy.nl/pdf/TDA8772.PDF"
@@ -1177,24 +1177,24 @@ def TDA9500():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -400, 1600, 800
-            pin: 1, power, "GND", 600, 700, 600, 400
-            pin: 3, output, "SH", 1100, 0, 800, 0
-            pin: 4, power, "VCC", 600, -700, 600, -400
-            pin: 5, output, "SANDC", 400, -700, 400, -400
-            pin: 6, power, "VIN", -1100, 0, -800, 0
-            pin: 7, output, "CS", -600, -700, -600, -400
-            pin: 8, output, "TOPV", -400, -700, -400, -400
+            pin: 1, "GND", "power_reference", 600, 700, 600, 400
+            pin: 3, "SH", "output", 1100, 0, 800, 0
+            pin: 4, "VCC", "power_input", 600, -700, 600, -400
+            pin: 5, "SANDC", "output", 400, -700, 400, -400
+            pin: 6, "VIN", "power_input", -1100, 0, -800, 0
+            pin: 7, "CS", "output", -600, -700, -600, -400
+            pin: 8, "TOPV", "output", -400, -700, -400, -400
             pin: 9, -200, -700, -200, -400
             pin: 10, 0, -700, 0, -400
-            pin: 11, input, "FW", 200, 700, 200, 400
+            pin: 11, "FW", "input", 200, 700, 200, 400
             pin: 12, 200, -700, 200, -400
             pin: 13, 0, 700, 0, 400
-            pin: 14, "COM", -200, 700, -200, 400
-            pin: 15, input, "C", -400, 700, -400, 400
-            pin: 16, input, "R", -600, 700, -600, 400
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 14, "COM", "passive", -200, 700, -200, 400
+            pin: 15, "C", "input", -400, 700, -400, 400
+            pin: 16, "R", "input", -600, 700, -600, 400
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             value: "TDA9500"
             refdes_prefix: "U"
@@ -1204,16 +1204,16 @@ def TEA2014():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, output, "VO", 400, -100, 300, -100
-            pin: 3, input, "IVI", -400, 0, -300, 0
-            pin: 5, input, "2/1", -400, 100, -300, 100
-            pin: 6, output, "SVO", 400, 100, 300, 100
-            pin: 7, power, "VCC", 0, -300, 0, -200
-            pin: 8, input, "EVI", -400, -100, -300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "VO", "output", 400, -100, 300, -100
+            pin: 3, "IVI", "input", -400, 0, -300, 0
+            pin: 5, "2/1", "input", -400, 100, -300, 100
+            pin: 6, "SVO", "output", 400, 100, 300, 100
+            pin: 7, "VCC", "power_input", 0, -300, 0, -200
+            pin: 8, "EVI", "input", -400, -100, -300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Video switching circuite for TV, DIP-8"
@@ -1225,27 +1225,27 @@ def TEA5115():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -800, 1300, 1700
-            pin: 1, input, "ES2", -1000, 600, -700, 600
-            pin: 2, input, "EV2", -1000, -300, -700, -300
-            pin: 3, input, "SEL1/2", -1000, 800, -700, 800
-            pin: 4, output, "VOUT", 900, -400, 600, -400
-            pin: 5, power, "GND", 0, 1200, 0, 900
-            pin: 6, output, "BOUT", 900, -100, 600, -100
-            pin: 7, input, "VSP", 0, -1100, 0, -800
-            pin: 8, input, "EB2", -1000, 0, -700, 0
-            pin: 9, input, "EFB2", -1000, 300, -700, 300
-            pin: 10, input, "EB1", -1000, -100, -700, -100
-            pin: 11, input, "EFB1", -1000, 200, -700, 200
-            pin: 12, input, "ER1", -1000, -700, -700, -700
-            pin: 13, output, "FBOUT", 900, 200, 600, 200
-            pin: 14, output, "ROUT", 900, -700, 600, -700
-            pin: 15, output, "SYOUT", 900, 500, 600, 500
-            pin: 16, input, "ER2", -1000, -600, -700, -600
-            pin: 17, input, "ES1", -1000, 500, -700, 500
-            pin: 18, input, "EV1", -1000, -400, -700, -400
-            label: params.refdes, -650, -900, anchor="center", vanchor="center"
+            pin: 1, "ES2", "input", -1000, 600, -700, 600
+            pin: 2, "EV2", "input", -1000, -300, -700, -300
+            pin: 3, "SEL1/2", "input", -1000, 800, -700, 800
+            pin: 4, "VOUT", "output", 900, -400, 600, -400
+            pin: 5, "GND", "power_reference", 0, 1200, 0, 900
+            pin: 6, "BOUT", "output", 900, -100, 600, -100
+            pin: 7, "VSP", "input", 0, -1100, 0, -800
+            pin: 8, "EB2", "input", -1000, 0, -700, 0
+            pin: 9, "EFB2", "input", -1000, 300, -700, 300
+            pin: 10, "EB1", "input", -1000, -100, -700, -100
+            pin: 11, "EFB1", "input", -1000, 200, -700, 200
+            pin: 12, "ER1", "input", -1000, -700, -700, -700
+            pin: 13, "FBOUT", "output", 900, 200, 600, 200
+            pin: 14, "ROUT", "output", 900, -700, 600, -700
+            pin: 15, "SYOUT", "output", 900, 500, 600, 500
+            pin: 16, "ER2", "input", -1000, -600, -700, -600
+            pin: 17, "ES1", "input", -1000, 500, -700, 500
+            pin: 18, "EV1", "input", -1000, -400, -700, -400
+            label: params.refdes, -650, -900, anchor="middle", vanchor="middle"
         params:
             value: "TEA5115"
             refdes_prefix: "U"
@@ -1255,66 +1255,66 @@ def TFP410PAP():
     return create component:
         pins: 57
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -2200, 1200, 4500
-            pin: 1, power, "DVDD", 0, -2300, 0, -2200
-            pin: 2, input, "DE", -700, 700, -600, 700
-            pin: 3, input, "VREF", 700, -2100, 600, -2100
-            pin: 4, input, "HSYNC", -700, 900, -600, 900
-            pin: 5, input, "VSYNC", -700, 800, -600, 800
-            pin: 6, input, "CTL3/A3/DK3", -700, 1900, -600, 1900
-            pin: 7, input, "CTL2/A2/DK2", -700, 1800, -600, 1800
-            pin: 8, input, "CTL1/A1/DK1", -700, 1700, -600, 1700
-            pin: 9, input, "EDGE/HTPLG", -700, 1100, -600, 1100
-            pin: 10, input, "~PD", -700, 1500, -600, 1500
-            pin: 11, output, "MSEN/PO1", -700, 1400, -600, 1400
-            pin: 13, input, "ISEL/~RST", -700, 1600, -600, 1600
-            pin: 14, io, "DSEL/SDA", -700, 2200, -600, 2200
-            pin: 15, input, "BSEL/SCL", -700, 2100, -600, 2100
-            pin: 16, power, "DGND", 0, 2400, 0, 2300
-            pin: 17, power, "PGND", 100, 2400, 100, 2300
-            pin: 18, power, "PVDD", 100, -2300, 100, -2200
-            pin: 19, input, "TFADJ", 700, -1900, 600, -1900
-            pin: 20, power, "TGND", -100, 2400, -100, 2300
-            pin: 21, output, "TXC-", 700, -500, 600, -500
-            pin: 22, output, "TXC+", 700, -600, 600, -600
-            pin: 23, power, "TVDD", -100, -2300, -100, -2200
-            pin: 24, output, "TX0-", 700, -1100, 600, -1100
-            pin: 25, output, "TX0+", 700, -1200, 600, -1200
-            pin: 27, output, "TX1-", 700, -900, 600, -900
-            pin: 28, output, "TX1+", 700, -1000, 600, -1000
-            pin: 30, output, "TX2-", 700, -700, 600, -700
-            pin: 31, output, "TX2+", 700, -800, 600, -800
-            pin: 34, input, "RESERVED", 700, 1400, 600, 1400
-            pin: 35, input, "DKEN", -700, 1200, -600, 1200
-            pin: 36, input, "DATA23", -700, 500, -600, 500
-            pin: 37, input, "DATA22", -700, 400, -600, 400
-            pin: 38, input, "DATA21", -700, 300, -600, 300
-            pin: 39, input, "DATA20", -700, 200, -600, 200
-            pin: 40, input, "DATA19", -700, 100, -600, 100
-            pin: 41, input, "DATA18", -700, 0, -600, 0
-            pin: 42, input, "DATA17", -700, -100, -600, -100
-            pin: 43, input, "DATA16", -700, -200, -600, -200
-            pin: 44, input, "DATA15", -700, -300, -600, -300
-            pin: 45, input, "DATA14", -700, -400, -600, -400
-            pin: 46, input, "DATA13", -700, -500, -600, -500
-            pin: 47, input, "DATA12", -700, -600, -600, -600
-            pin: 50, input, "DATA11", -700, -700, -600, -700
-            pin: 51, input, "DATA10", -700, -800, -600, -800
-            pin: 52, input, "DATA9", -700, -900, -600, -900
-            pin: 53, input, "DATA8", -700, -1000, -600, -1000
-            pin: 54, input, "DATA7", -700, -1100, -600, -1100
-            pin: 55, input, "DATA6", -700, -1200, -600, -1200
-            pin: 56, input, "IDCK-", -700, -2100, -600, -2100
-            pin: 57, input, "IDCK+", -700, -2000, -600, -2000
-            pin: 58, input, "DATA5", -700, -1300, -600, -1300
-            pin: 59, input, "DATA4", -700, -1400, -600, -1400
-            pin: 60, input, "DATA3", -700, -1500, -600, -1500
-            pin: 61, input, "DATA2", -700, -1600, -600, -1600
-            pin: 62, input, "DATA1", -700, -1700, -600, -1700
-            pin: 63, input, "DATA0", -700, -1800, -600, -1800
-            pin: 65, power, "EP", 200, 2400, 200, 2300
-            label: params.refdes, -550, -2250, anchor="center", vanchor="center"
+            pin: 1, "DVDD", "power_input", 0, -2300, 0, -2200
+            pin: 2, "DE", "input", -700, 700, -600, 700
+            pin: 3, "VREF", "input", 700, -2100, 600, -2100
+            pin: 4, "HSYNC", "input", -700, 900, -600, 900
+            pin: 5, "VSYNC", "input", -700, 800, -600, 800
+            pin: 6, "CTL3/A3/DK3", "input", -700, 1900, -600, 1900
+            pin: 7, "CTL2/A2/DK2", "input", -700, 1800, -600, 1800
+            pin: 8, "CTL1/A1/DK1", "input", -700, 1700, -600, 1700
+            pin: 9, "EDGE/HTPLG", "input", -700, 1100, -600, 1100
+            pin: 10, "~PD", "input", -700, 1500, -600, 1500
+            pin: 11, "MSEN/PO1", "output", -700, 1400, -600, 1400
+            pin: 13, "ISEL/~RST", "input", -700, 1600, -600, 1600
+            pin: 14, "DSEL/SDA", "io", -700, 2200, -600, 2200
+            pin: 15, "BSEL/SCL", "input", -700, 2100, -600, 2100
+            pin: 16, "DGND", "power_reference", 0, 2400, 0, 2300
+            pin: 17, "PGND", "power_input", 100, 2400, 100, 2300
+            pin: 18, "PVDD", "power_input", 100, -2300, 100, -2200
+            pin: 19, "TFADJ", "input", 700, -1900, 600, -1900
+            pin: 20, "TGND", "power_input", -100, 2400, -100, 2300
+            pin: 21, "TXC-", "output", 700, -500, 600, -500
+            pin: 22, "TXC+", "output", 700, -600, 600, -600
+            pin: 23, "TVDD", "power_input", -100, -2300, -100, -2200
+            pin: 24, "TX0-", "output", 700, -1100, 600, -1100
+            pin: 25, "TX0+", "output", 700, -1200, 600, -1200
+            pin: 27, "TX1-", "output", 700, -900, 600, -900
+            pin: 28, "TX1+", "output", 700, -1000, 600, -1000
+            pin: 30, "TX2-", "output", 700, -700, 600, -700
+            pin: 31, "TX2+", "output", 700, -800, 600, -800
+            pin: 34, "RESERVED", "input", 700, 1400, 600, 1400
+            pin: 35, "DKEN", "input", -700, 1200, -600, 1200
+            pin: 36, "DATA23", "input", -700, 500, -600, 500
+            pin: 37, "DATA22", "input", -700, 400, -600, 400
+            pin: 38, "DATA21", "input", -700, 300, -600, 300
+            pin: 39, "DATA20", "input", -700, 200, -600, 200
+            pin: 40, "DATA19", "input", -700, 100, -600, 100
+            pin: 41, "DATA18", "input", -700, 0, -600, 0
+            pin: 42, "DATA17", "input", -700, -100, -600, -100
+            pin: 43, "DATA16", "input", -700, -200, -600, -200
+            pin: 44, "DATA15", "input", -700, -300, -600, -300
+            pin: 45, "DATA14", "input", -700, -400, -600, -400
+            pin: 46, "DATA13", "input", -700, -500, -600, -500
+            pin: 47, "DATA12", "input", -700, -600, -600, -600
+            pin: 50, "DATA11", "input", -700, -700, -600, -700
+            pin: 51, "DATA10", "input", -700, -800, -600, -800
+            pin: 52, "DATA9", "input", -700, -900, -600, -900
+            pin: 53, "DATA8", "input", -700, -1000, -600, -1000
+            pin: 54, "DATA7", "input", -700, -1100, -600, -1100
+            pin: 55, "DATA6", "input", -700, -1200, -600, -1200
+            pin: 56, "IDCK-", "input", -700, -2100, -600, -2100
+            pin: 57, "IDCK+", "input", -700, -2000, -600, -2000
+            pin: 58, "DATA5", "input", -700, -1300, -600, -1300
+            pin: 59, "DATA4", "input", -700, -1400, -600, -1400
+            pin: 60, "DATA3", "input", -700, -1500, -600, -1500
+            pin: 61, "DATA2", "input", -700, -1600, -600, -1600
+            pin: 62, "DATA1", "input", -700, -1700, -600, -1700
+            pin: 63, "DATA0", "input", -700, -1800, -600, -1800
+            pin: 65, "EP", "power_input", 200, 2400, 200, 2300
+            label: params.refdes, -550, -2250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:Texas_TQFP-64-1EP_10x10mm_P0.5mm_EP8x8mm_Mask5x5mm_ThermalVias"
             description: "Digital Visual Interface Compliant PanelBus Digital Transmitter, TQFP-64"

@@ -7,52 +7,52 @@ def T32CZ20B20GQ40():
         display: create graphic (params):
             path: "M", -250, 400, "L", -250, 300, "L", -800, 300
             path: "M", -250, 700, "L", -250, 790, "L", -800, 790
-            label: "DEBUG", -250, 560, anchor="center", vanchor="center"
-            label: "MCU & SubGHz Radio", 20, -460, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "DEBUG", -250, 560, anchor="middle", vanchor="middle"
+            label: "MCU & SubGHz Radio", 20, -460, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -800, -1200, 1600, 2400
-            pin: 1, power, "DVSS", -200, 1300, -200, 1200
-            pin: 2, "DCDC_FB", -900, -800, -800, -800
-            pin: 3, "LDO1OUT", -900, 1100, -800, 1100
-            pin: 4, power, "VDD_PA", 400, -1300, 400, -1200
-            pin: 5, power, "VSS_RFA", -100, 1300, -100, 1200
-            pin: 6, io, "RFO", 900, -1100, 800, -1100
-            pin: 7, io, "RFIP", 900, -900, 800, -900
-            pin: 8, io, "RFIN", 900, -800, 800, -800
-            pin: 9, power, "VSS_RFB", 0, 1300, 0, 1200
-            pin: 10, power, "VDD_ANA", 100, -1300, 100, -1200
-            pin: 11, power, "VDD_PLL", 200, -1300, 200, -1200
-            pin: 12, input, "XI32M", 900, 1000, 800, 1000
-            pin: 13, output, "XO32M", 900, 1100, 800, 1100
-            pin: 14, io, "GP31", 900, 800, 800, 800
-            pin: 15, io, "GP30", 900, 700, 800, 700
-            pin: 16, io, "GP29", 900, 600, 800, 600
-            pin: 17, io, "GP28", 900, 500, 800, 500
-            pin: 18, io, "GP23", 900, 300, 800, 300
-            pin: 19, io, "GP22", 900, 200, 800, 200
-            pin: 20, io, "GP21", 900, 100, 800, 100
-            pin: 21, io, "GP20", 900, 0, 800, 0
-            pin: 22, io, "GP17_U0TX", -900, 700, -800, 700
-            pin: 23, io, "GP16_U0RX", -900, 600, -800, 600
-            pin: 24, io, "GP15", 900, -200, 800, -200
-            pin: 25, io, "GP14", 900, -300, 800, -300
-            pin: 26, io, "GP11_SWDIO", -900, 500, -800, 500
-            pin: 27, io, "GP10_SWCLK", -900, 400, -800, 400
-            pin: 28, io, "GP09", 900, -400, 800, -400
-            pin: 29, io, "GP08", 900, -500, 800, -500
-            pin: 30, io, "GP07", -900, 100, -800, 100
-            pin: 31, io, "GP06", -900, 0, -800, 0
-            pin: 32, io, "GP05", -900, -100, -800, -100
-            pin: 33, io, "GP04", -900, -200, -800, -200
-            pin: 34, io, "GP01", -900, -400, -800, -400
-            pin: 35, io, "GP00", -900, -500, -800, -500
-            pin: 36, input, "RST_N", -900, 900, -800, 900
-            pin: 37, power, "VDD_IO", -200, -1300, -200, -1200
-            pin: 38, power, "VDD_DIG", -100, -1300, -100, -1200
-            pin: 39, power, "VBAT", -300, -1300, -300, -1200
-            pin: 40, "DCDC_LX", -900, -900, -800, -900
-            pin: 41, power, "PAD", 200, 1300, 200, 1200
-            label: params.refdes, -780, -1250, anchor="center", vanchor="center"
+            pin: 1, "DVSS", "power_input", -200, 1300, -200, 1200
+            pin: 2, "DCDC_FB", "passive", -900, -800, -800, -800
+            pin: 3, "LDO1OUT", "passive", -900, 1100, -800, 1100
+            pin: 4, "VDD_PA", "power_input", 400, -1300, 400, -1200
+            pin: 5, "VSS_RFA", "power_reference", -100, 1300, -100, 1200
+            pin: 6, "RFO", "io", 900, -1100, 800, -1100
+            pin: 7, "RFIP", "io", 900, -900, 800, -900
+            pin: 8, "RFIN", "io", 900, -800, 800, -800
+            pin: 9, "VSS_RFB", "power_reference", 0, 1300, 0, 1200
+            pin: 10, "VDD_ANA", "power_input", 100, -1300, 100, -1200
+            pin: 11, "VDD_PLL", "power_input", 200, -1300, 200, -1200
+            pin: 12, "XI32M", "input", 900, 1000, 800, 1000
+            pin: 13, "XO32M", "output", 900, 1100, 800, 1100
+            pin: 14, "GP31", "io", 900, 800, 800, 800
+            pin: 15, "GP30", "io", 900, 700, 800, 700
+            pin: 16, "GP29", "io", 900, 600, 800, 600
+            pin: 17, "GP28", "io", 900, 500, 800, 500
+            pin: 18, "GP23", "io", 900, 300, 800, 300
+            pin: 19, "GP22", "io", 900, 200, 800, 200
+            pin: 20, "GP21", "io", 900, 100, 800, 100
+            pin: 21, "GP20", "io", 900, 0, 800, 0
+            pin: 22, "GP17_U0TX", "io", -900, 700, -800, 700
+            pin: 23, "GP16_U0RX", "io", -900, 600, -800, 600
+            pin: 24, "GP15", "io", 900, -200, 800, -200
+            pin: 25, "GP14", "io", 900, -300, 800, -300
+            pin: 26, "GP11_SWDIO", "io", -900, 500, -800, 500
+            pin: 27, "GP10_SWCLK", "io", -900, 400, -800, 400
+            pin: 28, "GP09", "io", 900, -400, 800, -400
+            pin: 29, "GP08", "io", 900, -500, 800, -500
+            pin: 30, "GP07", "io", -900, 100, -800, 100
+            pin: 31, "GP06", "io", -900, 0, -800, 0
+            pin: 32, "GP05", "io", -900, -100, -800, -100
+            pin: 33, "GP04", "io", -900, -200, -800, -200
+            pin: 34, "GP01", "io", -900, -400, -800, -400
+            pin: 35, "GP00", "io", -900, -500, -800, -500
+            pin: 36, "RST_N", "input", -900, 900, -800, 900
+            pin: 37, "VDD_IO", "power_input", -200, -1300, -200, -1200
+            pin: 38, "VDD_DIG", "power_input", -100, -1300, -100, -1200
+            pin: 39, "VBAT", "power_input", -300, -1300, -300, -1200
+            pin: 40, "DCDC_LX", "passive", -900, -900, -800, -900
+            pin: 41, "PAD", "power_input", 200, 1300, 200, 1200
+            label: params.refdes, -780, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-40-1EP_5x5mm_P0.4mm_EP3.3x3.3mm"
             description: "ARM,M33,SubGHz Radio,+20dBm,1MB,Flash,288KRAM,Z-Wave,QFN-40"

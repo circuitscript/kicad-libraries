@@ -5,17 +5,17 @@ def ATtiny102NegativeM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, power, "VCC", 0, -600, 0, -500
-            pin: 2, io, "PA0", 600, -300, 500, -300
-            pin: 3, io, "PA1", 600, -200, 500, -200
-            pin: 4, io, "~{RESET}/PA2", 600, -100, 500, -100
-            pin: 5, io, "PB1", -600, -200, -500, -200
-            pin: 6, io, "PB2", -600, -100, -500, -100
-            pin: 7, io, "PB3", -600, 0, -500, 0
-            pin: 8, power, "GND", 0, 600, 0, 500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -600, 0, -500
+            pin: 2, "PA0", "io", 600, -300, 500, -300
+            pin: 3, "PA1", "io", 600, -200, 500, -200
+            pin: 4, "~{RESET}/PA2", "io", 600, -100, 500, -100
+            pin: 5, "PB1", "io", -600, -200, -500, -200
+            pin: 6, "PB2", "io", -600, -100, -500, -100
+            pin: 7, "PB3", "io", -600, 0, -500, 0
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm"
             description: "12MHz, 1kB Flash, 32B SRAM, No EEPROM, DFN-8"
@@ -28,17 +28,17 @@ def ATtiny102NegativeSS():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, power, "VCC", 0, -600, 0, -500
-            pin: 2, io, "PA0", 600, -300, 500, -300
-            pin: 3, io, "PA1", 600, -200, 500, -200
-            pin: 4, io, "~{RESET}/PA2", 600, -100, 500, -100
-            pin: 5, io, "PB1", -600, -200, -500, -200
-            pin: 6, io, "PB2", -600, -100, -500, -100
-            pin: 7, io, "PB3", -600, 0, -500, 0
-            pin: 8, power, "GND", 0, 600, 0, 500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -600, 0, -500
+            pin: 2, "PA0", "io", 600, -300, 500, -300
+            pin: 3, "PA1", "io", 600, -200, 500, -200
+            pin: 4, "~{RESET}/PA2", "io", 600, -100, 500, -100
+            pin: 5, "PB1", "io", -600, -200, -500, -200
+            pin: 6, "PB2", "io", -600, -100, -500, -100
+            pin: 7, "PB3", "io", -600, 0, -500, 0
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "12MHz, 1kB Flash, 32B SRAM, No EEPROM, SOIC-8"
@@ -51,23 +51,23 @@ def ATtiny104NegativeSS():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1200
-            pin: 1, power, "VCC", 0, -700, 0, -600
-            pin: 2, io, "PA0", 600, -400, 500, -400
-            pin: 3, io, "PA1", 600, -300, 500, -300
-            pin: 4, io, "~{RESET}/PA2", 600, -200, 500, -200
-            pin: 5, io, "PA3", 600, -100, 500, -100
-            pin: 6, io, "PA4", 600, 0, 500, 0
-            pin: 7, io, "PA5", 600, 100, 500, 100
-            pin: 8, io, "PA6", 600, 200, 500, 200
-            pin: 9, io, "PA7", 600, 300, 500, 300
-            pin: 10, io, "PB0", -600, -400, -500, -400
-            pin: 11, io, "PB1", -600, -300, -500, -300
-            pin: 12, io, "PB2", -600, -200, -500, -200
-            pin: 13, io, "PB3", -600, -100, -500, -100
-            pin: 14, power, "GND", 0, 700, 0, 600
-            label: params.refdes, -500, -650, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -700, 0, -600
+            pin: 2, "PA0", "io", 600, -400, 500, -400
+            pin: 3, "PA1", "io", 600, -300, 500, -300
+            pin: 4, "~{RESET}/PA2", "io", 600, -200, 500, -200
+            pin: 5, "PA3", "io", 600, -100, 500, -100
+            pin: 6, "PA4", "io", 600, 0, 500, 0
+            pin: 7, "PA5", "io", 600, 100, 500, 100
+            pin: 8, "PA6", "io", 600, 200, 500, 200
+            pin: 9, "PA7", "io", 600, 300, 500, 300
+            pin: 10, "PB0", "io", -600, -400, -500, -400
+            pin: 11, "PB1", "io", -600, -300, -500, -300
+            pin: 12, "PB2", "io", -600, -200, -500, -200
+            pin: 13, "PB3", "io", -600, -100, -500, -100
+            pin: 14, "GND", "power_reference", 0, 700, 0, 600
+            label: params.refdes, -500, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "12MHz, 1kB Flash, 32B SRAM, No EEPROM, SOIC-14"
@@ -80,17 +80,17 @@ def ATtiny13VNegative10M():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "~{RESET}/PB5", 600, 200, 500, 200
-            pin: 2, io, "PB3", 600, 0, 500, 0
-            pin: 5, io, "PB4", 600, 100, 500, 100
-            pin: 8, power, "GND", 0, 600, 0, 500
-            pin: 11, io, "PB0", 600, -300, 500, -300
-            pin: 12, io, "PB1", 600, -200, 500, -200
-            pin: 14, io, "PB2", 600, -100, 500, -100
-            pin: 15, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}/PB5", "io", 600, 200, 500, 200
+            pin: 2, "PB3", "io", 600, 0, 500, 0
+            pin: 5, "PB4", "io", 600, 100, 500, 100
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            pin: 11, "PB0", "io", 600, -300, 500, -300
+            pin: 12, "PB1", "io", 600, -200, 500, -200
+            pin: 14, "PB2", "io", 600, -100, 500, -100
+            pin: 15, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
             description: "10MHz, 1kB Flash, 64B SRAM, 64B EEPROM, debugWIRE, QFN-20"
@@ -103,17 +103,17 @@ def ATtiny13VNegative10MM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "~{RESET}/PB5", 600, 200, 500, 200
-            pin: 2, io, "PB3", 600, 0, 500, 0
-            pin: 4, io, "PB4", 600, 100, 500, 100
-            pin: 5, power, "GND", 0, 600, 0, 500
-            pin: 6, io, "PB0", 600, -300, 500, -300
-            pin: 7, io, "PB1", 600, -200, 500, -200
-            pin: 9, io, "PB2", 600, -100, 500, -100
-            pin: 10, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}/PB5", "io", 600, 200, 500, 200
+            pin: 2, "PB3", "io", 600, 0, 500, 0
+            pin: 4, "PB4", "io", 600, 100, 500, 100
+            pin: 5, "GND", "power_reference", 0, 600, 0, 500
+            pin: 6, "PB0", "io", 600, -300, 500, -300
+            pin: 7, "PB1", "io", 600, -200, 500, -200
+            pin: 9, "PB2", "io", 600, -100, 500, -100
+            pin: 10, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.75x2.7mm"
             description: "10MHz, 1kB Flash, 64B SRAM, 64B EEPROM, debugWIRE, DFN-10"
@@ -126,17 +126,17 @@ def ATtiny13VNegative10P():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "~{RESET}/PB5", 600, 200, 500, 200
-            pin: 2, io, "PB3", 600, 0, 500, 0
-            pin: 3, io, "PB4", 600, 100, 500, 100
-            pin: 4, power, "GND", 0, 600, 0, 500
-            pin: 5, io, "PB0", 600, -300, 500, -300
-            pin: 6, io, "PB1", 600, -200, 500, -200
-            pin: 7, io, "PB2", 600, -100, 500, -100
-            pin: 8, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}/PB5", "io", 600, 200, 500, 200
+            pin: 2, "PB3", "io", 600, 0, 500, 0
+            pin: 3, "PB4", "io", 600, 100, 500, 100
+            pin: 4, "GND", "power_reference", 0, 600, 0, 500
+            pin: 5, "PB0", "io", 600, -300, 500, -300
+            pin: 6, "PB1", "io", 600, -200, 500, -200
+            pin: 7, "PB2", "io", 600, -100, 500, -100
+            pin: 8, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "10MHz, 1kB Flash, 64B SRAM, 64B EEPROM, debugWIRE, DIP-8"
@@ -149,17 +149,17 @@ def ATtiny13VNegative10S():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "~{RESET}/PB5", 600, 200, 500, 200
-            pin: 2, io, "PB3", 600, 0, 500, 0
-            pin: 3, io, "PB4", 600, 100, 500, 100
-            pin: 4, power, "GND", 0, 600, 0, 500
-            pin: 5, io, "PB0", 600, -300, 500, -300
-            pin: 6, io, "PB1", 600, -200, 500, -200
-            pin: 7, io, "PB2", 600, -100, 500, -100
-            pin: 8, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}/PB5", "io", 600, 200, 500, 200
+            pin: 2, "PB3", "io", 600, 0, 500, 0
+            pin: 3, "PB4", "io", 600, 100, 500, 100
+            pin: 4, "GND", "power_reference", 0, 600, 0, 500
+            pin: 5, "PB0", "io", 600, -300, 500, -300
+            pin: 6, "PB1", "io", 600, -200, 500, -200
+            pin: 7, "PB2", "io", 600, -100, 500, -100
+            pin: 8, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
             description: "10MHz, 1kB Flash, 64B SRAM, 64B EEPROM, debugWIRE, SOIC-8 (208 mil)"
@@ -172,17 +172,17 @@ def ATtiny13VNegative10SS():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "~{RESET}/PB5", 600, 200, 500, 200
-            pin: 2, io, "PB3", 600, 0, 500, 0
-            pin: 3, io, "PB4", 600, 100, 500, 100
-            pin: 4, power, "GND", 0, 600, 0, 500
-            pin: 5, io, "PB0", 600, -300, 500, -300
-            pin: 6, io, "PB1", 600, -200, 500, -200
-            pin: 7, io, "PB2", 600, -100, 500, -100
-            pin: 8, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}/PB5", "io", 600, 200, 500, 200
+            pin: 2, "PB3", "io", 600, 0, 500, 0
+            pin: 3, "PB4", "io", 600, 100, 500, 100
+            pin: 4, "GND", "power_reference", 0, 600, 0, 500
+            pin: 5, "PB0", "io", 600, -300, 500, -300
+            pin: 6, "PB1", "io", 600, -200, 500, -200
+            pin: 7, "PB2", "io", 600, -100, 500, -100
+            pin: 8, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "10MHz, 1kB Flash, 64B SRAM, 64B EEPROM, debugWIRE, SOIC-8 (150 mil)"
@@ -195,29 +195,29 @@ def ATtiny1634NegativeM():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1200, 1000, 2400
-            pin: 1, io, "PA6", 600, -400, 500, -400
-            pin: 2, io, "PA5", 600, -500, 500, -500
-            pin: 3, io, "PA4", 600, -600, 500, -600
-            pin: 4, io, "PA3", 600, -700, 500, -700
-            pin: 5, io, "PA2", 600, -800, 500, -800
-            pin: 6, io, "PA1", 600, -900, 500, -900
-            pin: 7, io, "AREF/PA0", 600, -1000, 500, -1000
-            pin: 8, power, "GND", 0, 1300, 0, 1200
-            pin: 9, power, "VCC", 0, -1300, 0, -1200
-            pin: 10, io, "XTAL1/PC5", 600, 900, 500, 900
-            pin: 11, io, "XTAL2/PC4", 600, 800, 500, 800
-            pin: 12, io, "~{RESET}/PC3", 600, 700, 500, 700
-            pin: 13, io, "PC2", 600, 600, 500, 600
-            pin: 14, io, "PC1", 600, 500, 500, 500
-            pin: 15, io, "PC0", 600, 400, 500, 400
-            pin: 16, io, "PB3", 600, 200, 500, 200
-            pin: 17, io, "PB2", 600, 100, 500, 100
-            pin: 18, io, "PB1", 600, 0, 500, 0
-            pin: 19, io, "PB0", 600, -100, 500, -100
-            pin: 20, io, "PA7", 600, -300, 500, -300
-            label: params.refdes, -500, -1250, anchor="center", vanchor="center"
+            pin: 1, "PA6", "io", 600, -400, 500, -400
+            pin: 2, "PA5", "io", 600, -500, 500, -500
+            pin: 3, "PA4", "io", 600, -600, 500, -600
+            pin: 4, "PA3", "io", 600, -700, 500, -700
+            pin: 5, "PA2", "io", 600, -800, 500, -800
+            pin: 6, "PA1", "io", 600, -900, 500, -900
+            pin: 7, "AREF/PA0", "io", 600, -1000, 500, -1000
+            pin: 8, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 9, "VCC", "power_input", 0, -1300, 0, -1200
+            pin: 10, "XTAL1/PC5", "io", 600, 900, 500, 900
+            pin: 11, "XTAL2/PC4", "io", 600, 800, 500, 800
+            pin: 12, "~{RESET}/PC3", "io", 600, 700, 500, 700
+            pin: 13, "PC2", "io", 600, 600, 500, 600
+            pin: 14, "PC1", "io", 600, 500, 500, 500
+            pin: 15, "PC0", "io", 600, 400, 500, 400
+            pin: 16, "PB3", "io", 600, 200, 500, 200
+            pin: 17, "PB2", "io", 600, 100, 500, 100
+            pin: 18, "PB1", "io", 600, 0, 500, 0
+            pin: 19, "PB0", "io", 600, -100, 500, -100
+            pin: 20, "PA7", "io", 600, -300, 500, -300
+            label: params.refdes, -500, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
             description: "12MHz, 16kB Flash, 1kB SRAM, 256B EEPROM, ADC, ACI, debugWIRE, QFN-20"
@@ -230,29 +230,29 @@ def ATtiny1634NegativeS():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1200, 1000, 2400
-            pin: 1, io, "PB0", 600, -100, 500, -100
-            pin: 2, io, "PA7", 600, -300, 500, -300
-            pin: 3, io, "PA6", 600, -400, 500, -400
-            pin: 4, io, "PA5", 600, -500, 500, -500
-            pin: 5, io, "PA4", 600, -600, 500, -600
-            pin: 6, io, "PA3", 600, -700, 500, -700
-            pin: 7, io, "PA2", 600, -800, 500, -800
-            pin: 8, io, "PA1", 600, -900, 500, -900
-            pin: 9, io, "AREF/PA0", 600, -1000, 500, -1000
-            pin: 10, power, "GND", 0, 1300, 0, 1200
-            pin: 11, power, "VCC", 0, -1300, 0, -1200
-            pin: 12, io, "XTAL1/PC5", 600, 900, 500, 900
-            pin: 13, io, "XTAL2/PC4", 600, 800, 500, 800
-            pin: 14, io, "~{RESET}/PC3", 600, 700, 500, 700
-            pin: 15, io, "PC2", 600, 600, 500, 600
-            pin: 16, io, "PC1", 600, 500, 500, 500
-            pin: 17, io, "PC0", 600, 400, 500, 400
-            pin: 18, io, "PB3", 600, 200, 500, 200
-            pin: 19, io, "PB2", 600, 100, 500, 100
-            pin: 20, io, "PB1", 600, 0, 500, 0
-            label: params.refdes, -500, -1250, anchor="center", vanchor="center"
+            pin: 1, "PB0", "io", 600, -100, 500, -100
+            pin: 2, "PA7", "io", 600, -300, 500, -300
+            pin: 3, "PA6", "io", 600, -400, 500, -400
+            pin: 4, "PA5", "io", 600, -500, 500, -500
+            pin: 5, "PA4", "io", 600, -600, 500, -600
+            pin: 6, "PA3", "io", 600, -700, 500, -700
+            pin: 7, "PA2", "io", 600, -800, 500, -800
+            pin: 8, "PA1", "io", 600, -900, 500, -900
+            pin: 9, "AREF/PA0", "io", 600, -1000, 500, -1000
+            pin: 10, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 11, "VCC", "power_input", 0, -1300, 0, -1200
+            pin: 12, "XTAL1/PC5", "io", 600, 900, 500, 900
+            pin: 13, "XTAL2/PC4", "io", 600, 800, 500, 800
+            pin: 14, "~{RESET}/PC3", "io", 600, 700, 500, 700
+            pin: 15, "PC2", "io", 600, 600, 500, 600
+            pin: 16, "PC1", "io", 600, 500, 500, 500
+            pin: 17, "PC0", "io", 600, 400, 500, 400
+            pin: 18, "PB3", "io", 600, 200, 500, 200
+            pin: 19, "PB2", "io", 600, 100, 500, 100
+            pin: 20, "PB1", "io", 600, 0, 500, 0
+            label: params.refdes, -500, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "12MHz, 16kB Flash, 1kB SRAM, 256B EEPROM, ADC, ACI, debugWIRE, SOIC-20"
@@ -265,23 +265,23 @@ def ATtiny20NegativeCC():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "VCC", 0, -900, 0, -800
-            pin: 2, power, "GND", 0, 900, 0, 800
-            pin: 3, io, "PA0", 600, -600, 500, -600
-            pin: 4, io, "PA1", 600, -500, 500, -500
-            pin: 5, io, "PA2", 600, -400, 500, -400
-            pin: 6, io, "PA3", 600, -300, 500, -300
-            pin: 7, io, "PA4", 600, -200, 500, -200
-            pin: 8, io, "PA5", 600, -100, 500, -100
-            pin: 9, io, "PA6", 600, 0, 500, 0
-            pin: 10, io, "PA7", 600, 100, 500, 100
-            pin: 11, io, "PB0", 600, 300, 500, 300
-            pin: 12, io, "PB1", 600, 400, 500, 400
-            pin: 13, io, "PB2", 600, 500, 500, 500
-            pin: 14, io, "~{RESET}/PB3", 600, 600, 500, 600
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -900, 0, -800
+            pin: 2, "GND", "power_reference", 0, 900, 0, 800
+            pin: 3, "PA0", "io", 600, -600, 500, -600
+            pin: 4, "PA1", "io", 600, -500, 500, -500
+            pin: 5, "PA2", "io", 600, -400, 500, -400
+            pin: 6, "PA3", "io", 600, -300, 500, -300
+            pin: 7, "PA4", "io", 600, -200, 500, -200
+            pin: 8, "PA5", "io", 600, -100, 500, -100
+            pin: 9, "PA6", "io", 600, 0, 500, 0
+            pin: 10, "PA7", "io", 600, 100, 500, 100
+            pin: 11, "PB0", "io", 600, 300, 500, 300
+            pin: 12, "PB1", "io", 600, 400, 500, 400
+            pin: 13, "PB2", "io", 600, 500, 500, 500
+            pin: 14, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:UFBGA-15_3.0x3.0mm_Layout4x4_P0.65mm"
             description: "12MHz, 2kB Flash, 128B SRAM, No EEPROM, UFBGA-15"
@@ -294,23 +294,23 @@ def ATtiny20NegativeMM():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, io, "PA4", 600, -200, 500, -200
-            pin: 2, io, "PA3", 600, -300, 500, -300
-            pin: 3, io, "PA2", 600, -400, 500, -400
-            pin: 4, io, "PA1", 600, -500, 500, -500
-            pin: 5, io, "PA0", 600, -600, 500, -600
-            pin: 8, power, "GND", 0, 900, 0, 800
-            pin: 9, power, "VCC", 0, -900, 0, -800
-            pin: 11, io, "PB0", 600, 300, 500, 300
-            pin: 12, io, "PB1", 600, 400, 500, 400
-            pin: 13, io, "~{RESET}/PB3", 600, 600, 500, 600
-            pin: 14, io, "PB2", 600, 500, 500, 500
-            pin: 15, io, "PA7", 600, 100, 500, 100
-            pin: 16, io, "PA6", 600, 0, 500, 0
-            pin: 17, io, "PA5", 600, -100, 500, -100
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "PA4", "io", 600, -200, 500, -200
+            pin: 2, "PA3", "io", 600, -300, 500, -300
+            pin: 3, "PA2", "io", 600, -400, 500, -400
+            pin: 4, "PA1", "io", 600, -500, 500, -500
+            pin: 5, "PA0", "io", 600, -600, 500, -600
+            pin: 8, "GND", "power_reference", 0, 900, 0, 800
+            pin: 9, "VCC", "power_input", 0, -900, 0, -800
+            pin: 11, "PB0", "io", 600, 300, 500, 300
+            pin: 12, "PB1", "io", 600, 400, 500, 400
+            pin: 13, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            pin: 14, "PB2", "io", 600, 500, 500, 500
+            pin: 15, "PA7", "io", 600, 100, 500, 100
+            pin: 16, "PA6", "io", 600, 0, 500, 0
+            pin: 17, "PA5", "io", 600, -100, 500, -100
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.45mm_EP1.6x1.6mm"
             description: "12MHz, 2kB Flash, 128B SRAM, No EEPROM, QFN-20"
@@ -323,23 +323,23 @@ def ATtiny20NegativeSS():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "VCC", 0, -900, 0, -800
-            pin: 2, io, "PB0", 600, 300, 500, 300
-            pin: 3, io, "PB1", 600, 400, 500, 400
-            pin: 4, io, "~{RESET}/PB3", 600, 600, 500, 600
-            pin: 5, io, "PB2", 600, 500, 500, 500
-            pin: 6, io, "PA7", 600, 100, 500, 100
-            pin: 7, io, "PA6", 600, 0, 500, 0
-            pin: 8, io, "PA5", 600, -100, 500, -100
-            pin: 9, io, "PA4", 600, -200, 500, -200
-            pin: 10, io, "PA3", 600, -300, 500, -300
-            pin: 11, io, "PA2", 600, -400, 500, -400
-            pin: 12, io, "PA1", 600, -500, 500, -500
-            pin: 13, io, "PA0", 600, -600, 500, -600
-            pin: 14, power, "GND", 0, 900, 0, 800
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -900, 0, -800
+            pin: 2, "PB0", "io", 600, 300, 500, 300
+            pin: 3, "PB1", "io", 600, 400, 500, 400
+            pin: 4, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            pin: 5, "PB2", "io", 600, 500, 500, 500
+            pin: 6, "PA7", "io", 600, 100, 500, 100
+            pin: 7, "PA6", "io", 600, 0, 500, 0
+            pin: 8, "PA5", "io", 600, -100, 500, -100
+            pin: 9, "PA4", "io", 600, -200, 500, -200
+            pin: 10, "PA3", "io", 600, -300, 500, -300
+            pin: 11, "PA2", "io", 600, -400, 500, -400
+            pin: 12, "PA1", "io", 600, -500, 500, -500
+            pin: 13, "PA0", "io", 600, -600, 500, -600
+            pin: 14, "GND", "power_reference", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "12MHz, 2kB Flash, 128B SRAM, No EEPROM, SOIC-14"
@@ -352,21 +352,21 @@ def ATtiny20NegativeU():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "VCC", 0, -900, 0, -800
-            pin: 2, power, "GND", 0, 900, 0, 800
-            pin: 3, io, "PA1", 600, -500, 500, -500
-            pin: 4, io, "PA2", 600, -400, 500, -400
-            pin: 5, io, "PA4", 600, -200, 500, -200
-            pin: 6, io, "PA5", 600, -100, 500, -100
-            pin: 7, io, "PA6", 600, 0, 500, 0
-            pin: 8, io, "PA7", 600, 100, 500, 100
-            pin: 9, io, "PB0", 600, 300, 500, 300
-            pin: 10, io, "PB1", 600, 400, 500, 400
-            pin: 11, io, "PB2", 600, 500, 500, 500
-            pin: 12, io, "~{RESET}/PB3", 600, 600, 500, 600
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -900, 0, -800
+            pin: 2, "GND", "power_reference", 0, 900, 0, 800
+            pin: 3, "PA1", "io", 600, -500, 500, -500
+            pin: 4, "PA2", "io", 600, -400, 500, -400
+            pin: 5, "PA4", "io", 600, -200, 500, -200
+            pin: 6, "PA5", "io", 600, -100, 500, -100
+            pin: 7, "PA6", "io", 600, 0, 500, 0
+            pin: 8, "PA7", "io", 600, 100, 500, 100
+            pin: 9, "PB0", "io", 600, 300, 500, 300
+            pin: 10, "PB1", "io", 600, 400, 500, 400
+            pin: 11, "PB2", "io", 600, 500, 500, 500
+            pin: 12, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-12_1.403x1.555mm_Layout6x4_P0.4mm_Stagger"
             description: "12MHz, 2kB Flash, 128B SRAM, No EEPROM, WLCSP-12"
@@ -379,23 +379,23 @@ def ATtiny20NegativeX():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "VCC", 0, -900, 0, -800
-            pin: 2, io, "PB0", 600, 300, 500, 300
-            pin: 3, io, "PB1", 600, 400, 500, 400
-            pin: 4, io, "~{RESET}/PB3", 600, 600, 500, 600
-            pin: 5, io, "PB2", 600, 500, 500, 500
-            pin: 6, io, "PA7", 600, 100, 500, 100
-            pin: 7, io, "PA6", 600, 0, 500, 0
-            pin: 8, io, "PA5", 600, -100, 500, -100
-            pin: 9, io, "PA4", 600, -200, 500, -200
-            pin: 10, io, "PA3", 600, -300, 500, -300
-            pin: 11, io, "PA2", 600, -400, 500, -400
-            pin: 12, io, "PA1", 600, -500, 500, -500
-            pin: 13, io, "PA0", 600, -600, 500, -600
-            pin: 14, power, "GND", 0, 900, 0, 800
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -900, 0, -800
+            pin: 2, "PB0", "io", 600, 300, 500, 300
+            pin: 3, "PB1", "io", 600, 400, 500, 400
+            pin: 4, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            pin: 5, "PB2", "io", 600, 500, 500, 500
+            pin: 6, "PA7", "io", 600, 100, 500, 100
+            pin: 7, "PA6", "io", 600, 0, 500, 0
+            pin: 8, "PA5", "io", 600, -100, 500, -100
+            pin: 9, "PA4", "io", 600, -200, 500, -200
+            pin: 10, "PA3", "io", 600, -300, 500, -300
+            pin: 11, "PA2", "io", 600, -400, 500, -400
+            pin: 12, "PA1", "io", 600, -500, 500, -500
+            pin: 13, "PA0", "io", 600, -600, 500, -600
+            pin: 14, "GND", "power_reference", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
             description: "12MHz, 2kB Flash, 128B SRAM, No EEPROM, TSSOP-14"
@@ -408,17 +408,17 @@ def ATtiny202NegativeSS():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, power, "VCC", 0, -600, 0, -500
-            pin: 2, io, "PA6", 600, 100, 500, 100
-            pin: 3, io, "PA7", 600, 200, 500, 200
-            pin: 4, io, "PA1", 600, -200, 500, -200
-            pin: 5, io, "PA2", 600, -100, 500, -100
-            pin: 6, io, "~{RESET}/PA0", 600, -300, 500, -300
-            pin: 7, io, "PA3", 600, 0, 500, 0
-            pin: 8, power, "GND", 0, 600, 0, 500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -600, 0, -500
+            pin: 2, "PA6", "io", 600, 100, 500, 100
+            pin: 3, "PA7", "io", 600, 200, 500, 200
+            pin: 4, "PA1", "io", 600, -200, 500, -200
+            pin: 5, "PA2", "io", 600, -100, 500, -100
+            pin: 6, "~{RESET}/PA0", "io", 600, -300, 500, -300
+            pin: 7, "PA3", "io", 600, 0, 500, 0
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "20MHz, 2kB Flash, 128B SRAM, 64B EEPROM, SOIC-8"
@@ -431,23 +431,23 @@ def ATtiny204NegativeSS():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1200
-            pin: 1, power, "VCC", 0, -700, 0, -600
-            pin: 2, io, "PA4", 600, 0, 500, 0
-            pin: 3, io, "PA5", 600, 100, 500, 100
-            pin: 4, io, "PA6", 600, 200, 500, 200
-            pin: 5, io, "PA7", 600, 300, 500, 300
-            pin: 6, io, "PB3", -600, -100, -500, -100
-            pin: 7, io, "PB2", -600, -200, -500, -200
-            pin: 8, io, "PB1", -600, -300, -500, -300
-            pin: 9, io, "PB0", -600, -400, -500, -400
-            pin: 10, io, "~{RESET}/PA0", 600, -400, 500, -400
-            pin: 11, io, "PA1", 600, -300, 500, -300
-            pin: 12, io, "PA2", 600, -200, 500, -200
-            pin: 13, io, "PA3", 600, -100, 500, -100
-            pin: 14, power, "GND", 0, 700, 0, 600
-            label: params.refdes, -500, -650, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -700, 0, -600
+            pin: 2, "PA4", "io", 600, 0, 500, 0
+            pin: 3, "PA5", "io", 600, 100, 500, 100
+            pin: 4, "PA6", "io", 600, 200, 500, 200
+            pin: 5, "PA7", "io", 600, 300, 500, 300
+            pin: 6, "PB3", "io", -600, -100, -500, -100
+            pin: 7, "PB2", "io", -600, -200, -500, -200
+            pin: 8, "PB1", "io", -600, -300, -500, -300
+            pin: 9, "PB0", "io", -600, -400, -500, -400
+            pin: 10, "~{RESET}/PA0", "io", 600, -400, 500, -400
+            pin: 11, "PA1", "io", 600, -300, 500, -300
+            pin: 12, "PA2", "io", 600, -200, 500, -200
+            pin: 13, "PA3", "io", 600, -100, 500, -100
+            pin: 14, "GND", "power_reference", 0, 700, 0, 600
+            label: params.refdes, -500, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "20MHz, 2kB Flash, 128B SRAM, 64B EEPROM, SOIC-14"
@@ -460,29 +460,29 @@ def ATtiny2313ANegativeMM():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, io, "PD1", 600, 200, 500, 200
-            pin: 2, io, "PA1/XTAL2", -600, -400, -500, -400
-            pin: 3, io, "PA0/XTAL1", -600, -600, -500, -600
-            pin: 4, io, "PD2", 600, 300, 500, 300
-            pin: 5, io, "PD3", 600, 400, 500, 400
-            pin: 6, io, "PD4", 600, 500, 500, 500
-            pin: 7, io, "PD5", 600, 600, 500, 600
-            pin: 8, power, "GND", 0, 1100, 0, 1000
-            pin: 9, io, "PD6", 600, 700, 500, 700
-            pin: 10, io, "PB0", 600, -800, 500, -800
-            pin: 11, io, "PB1", 600, -700, 500, -700
-            pin: 12, io, "PB2", 600, -600, 500, -600
-            pin: 13, io, "PB3", 600, -500, 500, -500
-            pin: 14, io, "PB4", 600, -400, 500, -400
-            pin: 15, io, "PB5", 600, -300, 500, -300
-            pin: 16, io, "PB6", 600, -200, 500, -200
-            pin: 17, io, "PB7", 600, -100, 500, -100
-            pin: 18, power, "VCC", 0, -1100, 0, -1000
-            pin: 19, io, "PA2/~{RESET}", -600, -800, -500, -800
-            pin: 20, io, "PD0", 600, 100, 500, 100
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "PD1", "io", 600, 200, 500, 200
+            pin: 2, "PA1/XTAL2", "io", -600, -400, -500, -400
+            pin: 3, "PA0/XTAL1", "io", -600, -600, -500, -600
+            pin: 4, "PD2", "io", 600, 300, 500, 300
+            pin: 5, "PD3", "io", 600, 400, 500, 400
+            pin: 6, "PD4", "io", 600, 500, 500, 500
+            pin: 7, "PD5", "io", 600, 600, 500, 600
+            pin: 8, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 9, "PD6", "io", 600, 700, 500, 700
+            pin: 10, "PB0", "io", 600, -800, 500, -800
+            pin: 11, "PB1", "io", 600, -700, 500, -700
+            pin: 12, "PB2", "io", 600, -600, 500, -600
+            pin: 13, "PB3", "io", 600, -500, 500, -500
+            pin: 14, "PB4", "io", 600, -400, 500, -400
+            pin: 15, "PB5", "io", 600, -300, 500, -300
+            pin: 16, "PB6", "io", 600, -200, 500, -200
+            pin: 17, "PB7", "io", 600, -100, 500, -100
+            pin: 18, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 19, "PA2/~{RESET}", "io", -600, -800, -500, -800
+            pin: 20, "PD0", "io", 600, 100, 500, 100
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.45mm_EP1.55x1.55mm"
             description: "20MHz, 2kB Flash, 128B SRAM, 128B EEPROM, QFN-20"
@@ -495,29 +495,29 @@ def ATtiny2313VNegative10M():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, io, "PD1", 600, 200, 500, 200
-            pin: 2, io, "PA1/XTAL2", -600, -400, -500, -400
-            pin: 3, io, "PA0/XTAL1", -600, -600, -500, -600
-            pin: 4, io, "PD2", 600, 300, 500, 300
-            pin: 5, io, "PD3", 600, 400, 500, 400
-            pin: 6, io, "PD4", 600, 500, 500, 500
-            pin: 7, io, "PD5", 600, 600, 500, 600
-            pin: 8, power, "GND", 0, 1100, 0, 1000
-            pin: 9, io, "PD6", 600, 700, 500, 700
-            pin: 10, io, "PB0", 600, -800, 500, -800
-            pin: 11, io, "PB1", 600, -700, 500, -700
-            pin: 12, io, "PB2", 600, -600, 500, -600
-            pin: 13, io, "PB3", 600, -500, 500, -500
-            pin: 14, io, "PB4", 600, -400, 500, -400
-            pin: 15, io, "PB5", 600, -300, 500, -300
-            pin: 16, io, "PB6", 600, -200, 500, -200
-            pin: 17, io, "PB7", 600, -100, 500, -100
-            pin: 18, power, "VCC", 0, -1100, 0, -1000
-            pin: 19, io, "PA2/~{RESET}", -600, -800, -500, -800
-            pin: 20, io, "PD0", 600, 100, 500, 100
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "PD1", "io", 600, 200, 500, 200
+            pin: 2, "PA1/XTAL2", "io", -600, -400, -500, -400
+            pin: 3, "PA0/XTAL1", "io", -600, -600, -500, -600
+            pin: 4, "PD2", "io", 600, 300, 500, 300
+            pin: 5, "PD3", "io", 600, 400, 500, 400
+            pin: 6, "PD4", "io", 600, 500, 500, 500
+            pin: 7, "PD5", "io", 600, 600, 500, 600
+            pin: 8, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 9, "PD6", "io", 600, 700, 500, 700
+            pin: 10, "PB0", "io", 600, -800, 500, -800
+            pin: 11, "PB1", "io", 600, -700, 500, -700
+            pin: 12, "PB2", "io", 600, -600, 500, -600
+            pin: 13, "PB3", "io", 600, -500, 500, -500
+            pin: 14, "PB4", "io", 600, -400, 500, -400
+            pin: 15, "PB5", "io", 600, -300, 500, -300
+            pin: 16, "PB6", "io", 600, -200, 500, -200
+            pin: 17, "PB7", "io", 600, -100, 500, -100
+            pin: 18, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 19, "PA2/~{RESET}", "io", -600, -800, -500, -800
+            pin: 20, "PD0", "io", 600, 100, 500, 100
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:MLF-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
             description: "10MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, QFN-20"
@@ -530,29 +530,29 @@ def ATtiny2313VNegative10P():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, io, "PA2/~{RESET}", -600, -800, -500, -800
-            pin: 2, io, "PD0", 600, 100, 500, 100
-            pin: 3, io, "PD1", 600, 200, 500, 200
-            pin: 4, io, "PA1/XTAL2", -600, -400, -500, -400
-            pin: 5, io, "PA0/XTAL1", -600, -600, -500, -600
-            pin: 6, io, "PD2", 600, 300, 500, 300
-            pin: 7, io, "PD3", 600, 400, 500, 400
-            pin: 8, io, "PD4", 600, 500, 500, 500
-            pin: 9, io, "PD5", 600, 600, 500, 600
-            pin: 10, power, "GND", 0, 1100, 0, 1000
-            pin: 11, io, "PD6", 600, 700, 500, 700
-            pin: 12, io, "PB0", 600, -800, 500, -800
-            pin: 13, io, "PB1", 600, -700, 500, -700
-            pin: 14, io, "PB2", 600, -600, 500, -600
-            pin: 15, io, "PB3", 600, -500, 500, -500
-            pin: 16, io, "PB4", 600, -400, 500, -400
-            pin: 17, io, "PB5", 600, -300, 500, -300
-            pin: 18, io, "PB6", 600, -200, 500, -200
-            pin: 19, io, "PB7", 600, -100, 500, -100
-            pin: 20, power, "VCC", 0, -1100, 0, -1000
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "PA2/~{RESET}", "io", -600, -800, -500, -800
+            pin: 2, "PD0", "io", 600, 100, 500, 100
+            pin: 3, "PD1", "io", 600, 200, 500, 200
+            pin: 4, "PA1/XTAL2", "io", -600, -400, -500, -400
+            pin: 5, "PA0/XTAL1", "io", -600, -600, -500, -600
+            pin: 6, "PD2", "io", 600, 300, 500, 300
+            pin: 7, "PD3", "io", 600, 400, 500, 400
+            pin: 8, "PD4", "io", 600, 500, 500, 500
+            pin: 9, "PD5", "io", 600, 600, 500, 600
+            pin: 10, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 11, "PD6", "io", 600, 700, 500, 700
+            pin: 12, "PB0", "io", 600, -800, 500, -800
+            pin: 13, "PB1", "io", 600, -700, 500, -700
+            pin: 14, "PB2", "io", 600, -600, 500, -600
+            pin: 15, "PB3", "io", 600, -500, 500, -500
+            pin: 16, "PB4", "io", 600, -400, 500, -400
+            pin: 17, "PB5", "io", 600, -300, 500, -300
+            pin: 18, "PB6", "io", 600, -200, 500, -200
+            pin: 19, "PB7", "io", 600, -100, 500, -100
+            pin: 20, "VCC", "power_input", 0, -1100, 0, -1000
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-20_W7.62mm"
             description: "10MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, DIP-20"
@@ -565,29 +565,29 @@ def ATtiny2313VNegative10S():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, io, "PA2/~{RESET}", -600, -800, -500, -800
-            pin: 2, io, "PD0", 600, 100, 500, 100
-            pin: 3, io, "PD1", 600, 200, 500, 200
-            pin: 4, io, "PA1/XTAL2", -600, -400, -500, -400
-            pin: 5, io, "PA0/XTAL1", -600, -600, -500, -600
-            pin: 6, io, "PD2", 600, 300, 500, 300
-            pin: 7, io, "PD3", 600, 400, 500, 400
-            pin: 8, io, "PD4", 600, 500, 500, 500
-            pin: 9, io, "PD5", 600, 600, 500, 600
-            pin: 10, power, "GND", 0, 1100, 0, 1000
-            pin: 11, io, "PD6", 600, 700, 500, 700
-            pin: 12, io, "PB0", 600, -800, 500, -800
-            pin: 13, io, "PB1", 600, -700, 500, -700
-            pin: 14, io, "PB2", 600, -600, 500, -600
-            pin: 15, io, "PB3", 600, -500, 500, -500
-            pin: 16, io, "PB4", 600, -400, 500, -400
-            pin: 17, io, "PB5", 600, -300, 500, -300
-            pin: 18, io, "PB6", 600, -200, 500, -200
-            pin: 19, io, "PB7", 600, -100, 500, -100
-            pin: 20, power, "VCC", 0, -1100, 0, -1000
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "PA2/~{RESET}", "io", -600, -800, -500, -800
+            pin: 2, "PD0", "io", 600, 100, 500, 100
+            pin: 3, "PD1", "io", 600, 200, 500, 200
+            pin: 4, "PA1/XTAL2", "io", -600, -400, -500, -400
+            pin: 5, "PA0/XTAL1", "io", -600, -600, -500, -600
+            pin: 6, "PD2", "io", 600, 300, 500, 300
+            pin: 7, "PD3", "io", 600, 400, 500, 400
+            pin: 8, "PD4", "io", 600, 500, 500, 500
+            pin: 9, "PD5", "io", 600, 600, 500, 600
+            pin: 10, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 11, "PD6", "io", 600, 700, 500, 700
+            pin: 12, "PB0", "io", 600, -800, 500, -800
+            pin: 13, "PB1", "io", 600, -700, 500, -700
+            pin: 14, "PB2", "io", 600, -600, 500, -600
+            pin: 15, "PB3", "io", 600, -500, 500, -500
+            pin: 16, "PB4", "io", 600, -400, 500, -400
+            pin: 17, "PB5", "io", 600, -300, 500, -300
+            pin: 18, "PB6", "io", 600, -200, 500, -200
+            pin: 19, "PB7", "io", 600, -100, 500, -100
+            pin: 20, "VCC", "power_input", 0, -1100, 0, -1000
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "10MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, SOIC-20"
@@ -600,23 +600,23 @@ def ATtiny24ANegativeCC():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "VCC", 0, -900, 0, -800
-            pin: 2, power, "GND", 0, 900, 0, 800
-            pin: 3, io, "AREF/PA0", 600, -600, 500, -600
-            pin: 4, io, "PA1", 600, -500, 500, -500
-            pin: 5, io, "PA2", 600, -400, 500, -400
-            pin: 6, io, "PA3", 600, -300, 500, -300
-            pin: 7, io, "PA4", 600, -200, 500, -200
-            pin: 8, io, "PA5", 600, -100, 500, -100
-            pin: 9, io, "PA6", 600, 0, 500, 0
-            pin: 10, io, "PA7", 600, 100, 500, 100
-            pin: 11, io, "XTAL1/PB0", 600, 300, 500, 300
-            pin: 12, io, "XTAL2/PB1", 600, 400, 500, 400
-            pin: 13, io, "PB2", 600, 500, 500, 500
-            pin: 14, io, "~{RESET}/PB3", 600, 600, 500, 600
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -900, 0, -800
+            pin: 2, "GND", "power_reference", 0, 900, 0, 800
+            pin: 3, "AREF/PA0", "io", 600, -600, 500, -600
+            pin: 4, "PA1", "io", 600, -500, 500, -500
+            pin: 5, "PA2", "io", 600, -400, 500, -400
+            pin: 6, "PA3", "io", 600, -300, 500, -300
+            pin: 7, "PA4", "io", 600, -200, 500, -200
+            pin: 8, "PA5", "io", 600, -100, 500, -100
+            pin: 9, "PA6", "io", 600, 0, 500, 0
+            pin: 10, "PA7", "io", 600, 100, 500, 100
+            pin: 11, "XTAL1/PB0", "io", 600, 300, 500, 300
+            pin: 12, "XTAL2/PB1", "io", 600, 400, 500, 400
+            pin: 13, "PB2", "io", 600, 500, 500, 500
+            pin: 14, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:UFBGA-15_3.0x3.0mm_Layout4x4_P0.65mm"
             description: "20MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, UFBGA-15"
@@ -629,23 +629,23 @@ def ATtiny24ANegativeMM():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, io, "PA4", 600, -200, 500, -200
-            pin: 2, io, "PA3", 600, -300, 500, -300
-            pin: 3, io, "PA2", 600, -400, 500, -400
-            pin: 4, io, "PA1", 600, -500, 500, -500
-            pin: 5, io, "AREF/PA0", 600, -600, 500, -600
-            pin: 8, power, "GND", 0, 900, 0, 800
-            pin: 9, power, "VCC", 0, -900, 0, -800
-            pin: 11, io, "XTAL1/PB0", 600, 300, 500, 300
-            pin: 12, io, "XTAL2/PB1", 600, 400, 500, 400
-            pin: 13, io, "~{RESET}/PB3", 600, 600, 500, 600
-            pin: 14, io, "PB2", 600, 500, 500, 500
-            pin: 15, io, "PA7", 600, 100, 500, 100
-            pin: 16, io, "PA6", 600, 0, 500, 0
-            pin: 20, io, "PA5", 600, -100, 500, -100
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "PA4", "io", 600, -200, 500, -200
+            pin: 2, "PA3", "io", 600, -300, 500, -300
+            pin: 3, "PA2", "io", 600, -400, 500, -400
+            pin: 4, "PA1", "io", 600, -500, 500, -500
+            pin: 5, "AREF/PA0", "io", 600, -600, 500, -600
+            pin: 8, "GND", "power_reference", 0, 900, 0, 800
+            pin: 9, "VCC", "power_input", 0, -900, 0, -800
+            pin: 11, "XTAL1/PB0", "io", 600, 300, 500, 300
+            pin: 12, "XTAL2/PB1", "io", 600, 400, 500, 400
+            pin: 13, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            pin: 14, "PB2", "io", 600, 500, 500, 500
+            pin: 15, "PA7", "io", 600, 100, 500, 100
+            pin: 16, "PA6", "io", 600, 0, 500, 0
+            pin: 20, "PA5", "io", 600, -100, 500, -100
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.45mm_EP1.6x1.6mm"
             description: "20MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, QFN-20"
@@ -658,23 +658,23 @@ def ATtiny24VNegative10M():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, io, "PA4", 600, -200, 500, -200
-            pin: 2, io, "PA3", 600, -300, 500, -300
-            pin: 3, io, "PA2", 600, -400, 500, -400
-            pin: 4, io, "PA1", 600, -500, 500, -500
-            pin: 5, io, "AREF/PA0", 600, -600, 500, -600
-            pin: 8, power, "GND", 0, 900, 0, 800
-            pin: 9, power, "VCC", 0, -900, 0, -800
-            pin: 11, io, "XTAL1/PB0", 600, 300, 500, 300
-            pin: 12, io, "XTAL2/PB1", 600, 400, 500, 400
-            pin: 13, io, "~{RESET}/PB3", 600, 600, 500, 600
-            pin: 14, io, "PB2", 600, 500, 500, 500
-            pin: 15, io, "PA7", 600, 100, 500, 100
-            pin: 16, io, "PA6", 600, 0, 500, 0
-            pin: 20, io, "PA5", 600, -100, 500, -100
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "PA4", "io", 600, -200, 500, -200
+            pin: 2, "PA3", "io", 600, -300, 500, -300
+            pin: 3, "PA2", "io", 600, -400, 500, -400
+            pin: 4, "PA1", "io", 600, -500, 500, -500
+            pin: 5, "AREF/PA0", "io", 600, -600, 500, -600
+            pin: 8, "GND", "power_reference", 0, 900, 0, 800
+            pin: 9, "VCC", "power_input", 0, -900, 0, -800
+            pin: 11, "XTAL1/PB0", "io", 600, 300, 500, 300
+            pin: 12, "XTAL2/PB1", "io", 600, 400, 500, 400
+            pin: 13, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            pin: 14, "PB2", "io", 600, 500, 500, 500
+            pin: 15, "PA7", "io", 600, 100, 500, 100
+            pin: 16, "PA6", "io", 600, 0, 500, 0
+            pin: 20, "PA5", "io", 600, -100, 500, -100
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
             description: "10MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, QFN-20"
@@ -687,23 +687,23 @@ def ATtiny24VNegative10P():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "VCC", 0, -900, 0, -800
-            pin: 2, io, "XTAL1/PB0", 600, 300, 500, 300
-            pin: 3, io, "XTAL2/PB1", 600, 400, 500, 400
-            pin: 4, io, "~{RESET}/PB3", 600, 600, 500, 600
-            pin: 5, io, "PB2", 600, 500, 500, 500
-            pin: 6, io, "PA7", 600, 100, 500, 100
-            pin: 7, io, "PA6", 600, 0, 500, 0
-            pin: 8, io, "PA5", 600, -100, 500, -100
-            pin: 9, io, "PA4", 600, -200, 500, -200
-            pin: 10, io, "PA3", 600, -300, 500, -300
-            pin: 11, io, "PA2", 600, -400, 500, -400
-            pin: 12, io, "PA1", 600, -500, 500, -500
-            pin: 13, io, "AREF/PA0", 600, -600, 500, -600
-            pin: 14, power, "GND", 0, 900, 0, 800
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -900, 0, -800
+            pin: 2, "XTAL1/PB0", "io", 600, 300, 500, 300
+            pin: 3, "XTAL2/PB1", "io", 600, 400, 500, 400
+            pin: 4, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            pin: 5, "PB2", "io", 600, 500, 500, 500
+            pin: 6, "PA7", "io", 600, 100, 500, 100
+            pin: 7, "PA6", "io", 600, 0, 500, 0
+            pin: 8, "PA5", "io", 600, -100, 500, -100
+            pin: 9, "PA4", "io", 600, -200, 500, -200
+            pin: 10, "PA3", "io", 600, -300, 500, -300
+            pin: 11, "PA2", "io", 600, -400, 500, -400
+            pin: 12, "PA1", "io", 600, -500, 500, -500
+            pin: 13, "AREF/PA0", "io", 600, -600, 500, -600
+            pin: 14, "GND", "power_reference", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "10MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, DIP-14"
@@ -716,23 +716,23 @@ def ATtiny24VNegative10SS():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "VCC", 0, -900, 0, -800
-            pin: 2, io, "XTAL1/PB0", 600, 300, 500, 300
-            pin: 3, io, "XTAL2/PB1", 600, 400, 500, 400
-            pin: 4, io, "~{RESET}/PB3", 600, 600, 500, 600
-            pin: 5, io, "PB2", 600, 500, 500, 500
-            pin: 6, io, "PA7", 600, 100, 500, 100
-            pin: 7, io, "PA6", 600, 0, 500, 0
-            pin: 8, io, "PA5", 600, -100, 500, -100
-            pin: 9, io, "PA4", 600, -200, 500, -200
-            pin: 10, io, "PA3", 600, -300, 500, -300
-            pin: 11, io, "PA2", 600, -400, 500, -400
-            pin: 12, io, "PA1", 600, -500, 500, -500
-            pin: 13, io, "AREF/PA0", 600, -600, 500, -600
-            pin: 14, power, "GND", 0, 900, 0, 800
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -900, 0, -800
+            pin: 2, "XTAL1/PB0", "io", 600, 300, 500, 300
+            pin: 3, "XTAL2/PB1", "io", 600, 400, 500, 400
+            pin: 4, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            pin: 5, "PB2", "io", 600, 500, 500, 500
+            pin: 6, "PA7", "io", 600, 100, 500, 100
+            pin: 7, "PA6", "io", 600, 0, 500, 0
+            pin: 8, "PA5", "io", 600, -100, 500, -100
+            pin: 9, "PA4", "io", 600, -200, 500, -200
+            pin: 10, "PA3", "io", 600, -300, 500, -300
+            pin: 11, "PA2", "io", 600, -400, 500, -400
+            pin: 12, "PA1", "io", 600, -500, 500, -500
+            pin: 13, "AREF/PA0", "io", 600, -600, 500, -600
+            pin: 14, "GND", "power_reference", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "10MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, SOIC-14"
@@ -745,17 +745,17 @@ def ATtiny25VNegative10M():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "~{RESET}/PB5", 600, 200, 500, 200
-            pin: 2, io, "XTAL1/PB3", 600, 0, 500, 0
-            pin: 5, io, "XTAL2/PB4", 600, 100, 500, 100
-            pin: 8, power, "GND", 0, 600, 0, 500
-            pin: 11, io, "AREF/PB0", 600, -300, 500, -300
-            pin: 12, io, "PB1", 600, -200, 500, -200
-            pin: 14, io, "PB2", 600, -100, 500, -100
-            pin: 15, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}/PB5", "io", 600, 200, 500, 200
+            pin: 2, "XTAL1/PB3", "io", 600, 0, 500, 0
+            pin: 5, "XTAL2/PB4", "io", 600, 100, 500, 100
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            pin: 11, "AREF/PB0", "io", 600, -300, 500, -300
+            pin: 12, "PB1", "io", 600, -200, 500, -200
+            pin: 14, "PB2", "io", 600, -100, 500, -100
+            pin: 15, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
             description: "10MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, QFN-20"
@@ -768,17 +768,17 @@ def ATtiny25VNegative10P():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "~{RESET}/PB5", 600, 200, 500, 200
-            pin: 2, io, "XTAL1/PB3", 600, 0, 500, 0
-            pin: 3, io, "XTAL2/PB4", 600, 100, 500, 100
-            pin: 4, power, "GND", 0, 600, 0, 500
-            pin: 5, io, "AREF/PB0", 600, -300, 500, -300
-            pin: 6, io, "PB1", 600, -200, 500, -200
-            pin: 7, io, "PB2", 600, -100, 500, -100
-            pin: 8, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}/PB5", "io", 600, 200, 500, 200
+            pin: 2, "XTAL1/PB3", "io", 600, 0, 500, 0
+            pin: 3, "XTAL2/PB4", "io", 600, 100, 500, 100
+            pin: 4, "GND", "power_reference", 0, 600, 0, 500
+            pin: 5, "AREF/PB0", "io", 600, -300, 500, -300
+            pin: 6, "PB1", "io", 600, -200, 500, -200
+            pin: 7, "PB2", "io", 600, -100, 500, -100
+            pin: 8, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "10MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, DIP-8"
@@ -791,17 +791,17 @@ def ATtiny25VNegative10S():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "~{RESET}/PB5", 600, 200, 500, 200
-            pin: 2, io, "XTAL1/PB3", 600, 0, 500, 0
-            pin: 3, io, "XTAL2/PB4", 600, 100, 500, 100
-            pin: 4, power, "GND", 0, 600, 0, 500
-            pin: 5, io, "AREF/PB0", 600, -300, 500, -300
-            pin: 6, io, "PB1", 600, -200, 500, -200
-            pin: 7, io, "PB2", 600, -100, 500, -100
-            pin: 8, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}/PB5", "io", 600, 200, 500, 200
+            pin: 2, "XTAL1/PB3", "io", 600, 0, 500, 0
+            pin: 3, "XTAL2/PB4", "io", 600, 100, 500, 100
+            pin: 4, "GND", "power_reference", 0, 600, 0, 500
+            pin: 5, "AREF/PB0", "io", 600, -300, 500, -300
+            pin: 6, "PB1", "io", 600, -200, 500, -200
+            pin: 7, "PB2", "io", 600, -100, 500, -100
+            pin: 8, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
             description: "10MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, SOIC-8 (208 mil)"
@@ -814,17 +814,17 @@ def ATtiny25VNegative10SS():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "~{RESET}/PB5", 600, 200, 500, 200
-            pin: 2, io, "XTAL1/PB3", 600, 0, 500, 0
-            pin: 3, io, "XTAL2/PB4", 600, 100, 500, 100
-            pin: 4, power, "GND", 0, 600, 0, 500
-            pin: 5, io, "AREF/PB0", 600, -300, 500, -300
-            pin: 6, io, "PB1", 600, -200, 500, -200
-            pin: 7, io, "PB2", 600, -100, 500, -100
-            pin: 8, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}/PB5", "io", 600, 200, 500, 200
+            pin: 2, "XTAL1/PB3", "io", 600, 0, 500, 0
+            pin: 3, "XTAL2/PB4", "io", 600, 100, 500, 100
+            pin: 4, "GND", "power_reference", 0, 600, 0, 500
+            pin: 5, "AREF/PB0", "io", 600, -300, 500, -300
+            pin: 6, "PB1", "io", 600, -200, 500, -200
+            pin: 7, "PB2", "io", 600, -100, 500, -100
+            pin: 8, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "10MHz, 2kB Flash, 128B SRAM, 128B EEPROM, debugWIRE, SOIC-8 (150 mil)"
@@ -837,29 +837,29 @@ def ATtiny261ANegativeX():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1000, 1200, 2000
-            pin: 1, io, "PB0", 700, 100, 600, 100
-            pin: 2, io, "PB1", 700, 200, 600, 200
-            pin: 3, io, "PB2", 700, 300, 600, 300
-            pin: 4, io, "PB3", 700, 400, 600, 400
-            pin: 5, power, "VCC", 0, -1100, 0, -1000
-            pin: 6, power, "GND", 0, 1100, 0, 1000
-            pin: 7, io, "XTAL1/PB4", 700, 500, 600, 500
-            pin: 8, io, "XTAL2/PB5", 700, 600, 600, 600
-            pin: 9, io, "PB6", 700, 700, 600, 700
-            pin: 10, io, "~{RESET}/PB7", 700, 800, 600, 800
-            pin: 11, io, "PA7", 700, -100, 600, -100
-            pin: 12, io, "PA6", 700, -200, 600, -200
-            pin: 13, io, "PA5", 700, -300, 600, -300
-            pin: 14, io, "PA4", 700, -400, 600, -400
-            pin: 15, power, "AVCC", 100, -1100, 100, -1000
-            pin: 16, power, "AGND", 100, 1100, 100, 1000
-            pin: 17, io, "AREF/PA3", 700, -500, 600, -500
-            pin: 18, io, "PA2", 700, -600, 600, -600
-            pin: 19, io, "PA1", 700, -700, 600, -700
-            pin: 20, io, "PA0", 700, -800, 600, -800
-            label: params.refdes, -600, -1050, anchor="center", vanchor="center"
+            pin: 1, "PB0", "io", 700, 100, 600, 100
+            pin: 2, "PB1", "io", 700, 200, 600, 200
+            pin: 3, "PB2", "io", 700, 300, 600, 300
+            pin: 4, "PB3", "io", 700, 400, 600, 400
+            pin: 5, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 6, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 7, "XTAL1/PB4", "io", 700, 500, 600, 500
+            pin: 8, "XTAL2/PB5", "io", 700, 600, 600, 600
+            pin: 9, "PB6", "io", 700, 700, 600, 700
+            pin: 10, "~{RESET}/PB7", "io", 700, 800, 600, 800
+            pin: 11, "PA7", "io", 700, -100, 600, -100
+            pin: 12, "PA6", "io", 700, -200, 600, -200
+            pin: 13, "PA5", "io", 700, -300, 600, -300
+            pin: 14, "PA4", "io", 700, -400, 600, -400
+            pin: 15, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 16, "AGND", "power_reference", 100, 1100, 100, 1000
+            pin: 17, "AREF/PA3", "io", 700, -500, 600, -500
+            pin: 18, "PA2", "io", 700, -600, 600, -600
+            pin: 19, "PA1", "io", 700, -700, 600, -700
+            pin: 20, "PA0", "io", 700, -800, 600, -800
+            label: params.refdes, -600, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "20MHz, 2kB Flash, 128B SRAM, 128B EEPROM, TSSOP-20"
@@ -872,28 +872,28 @@ def ATtiny26LNegative8M():
     return create component:
         pins: 19
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 2, io, "PB3", 600, 400, 500, 400
-            pin: 4, power, "VCC", 0, -1100, 0, -1000
-            pin: 5, power, "GND", 0, 1100, 0, 1000
-            pin: 7, io, "XTAL1/PB4", 600, 500, 500, 500
-            pin: 8, io, "XTAL2/PB5", 600, 600, 500, 600
-            pin: 10, io, "PB6", 600, 700, 500, 700
-            pin: 11, io, "~{RESET}/PB7", 600, 800, 500, 800
-            pin: 13, io, "PA7", 600, -100, 500, -100
-            pin: 14, io, "PA6", 600, -200, 500, -200
-            pin: 15, io, "PA5", 600, -300, 500, -300
-            pin: 17, io, "PA4", 600, -400, 500, -400
-            pin: 18, power, "AVCC", 100, -1100, 100, -1000
-            pin: 22, io, "AREF/PA3", 600, -500, 500, -500
-            pin: 23, io, "PA2", 600, -600, 500, -600
-            pin: 25, io, "PA1", 600, -700, 500, -700
-            pin: 26, io, "PA0", 600, -800, 500, -800
-            pin: 30, io, "PB0", 600, 100, 500, 100
-            pin: 31, io, "PB1", 600, 200, 500, 200
-            pin: 32, io, "PB2", 600, 300, 500, 300
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 2, "PB3", "io", 600, 400, 500, 400
+            pin: 4, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 5, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 7, "XTAL1/PB4", "io", 600, 500, 500, 500
+            pin: 8, "XTAL2/PB5", "io", 600, 600, 500, 600
+            pin: 10, "PB6", "io", 600, 700, 500, 700
+            pin: 11, "~{RESET}/PB7", "io", 600, 800, 500, 800
+            pin: 13, "PA7", "io", 600, -100, 500, -100
+            pin: 14, "PA6", "io", 600, -200, 500, -200
+            pin: 15, "PA5", "io", 600, -300, 500, -300
+            pin: 17, "PA4", "io", 600, -400, 500, -400
+            pin: 18, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 22, "AREF/PA3", "io", 600, -500, 500, -500
+            pin: 23, "PA2", "io", 600, -600, 500, -600
+            pin: 25, "PA1", "io", 600, -700, 500, -700
+            pin: 26, "PA0", "io", 600, -800, 500, -800
+            pin: 30, "PB0", "io", 600, 100, 500, 100
+            pin: 31, "PB1", "io", 600, 200, 500, 200
+            pin: 32, "PB2", "io", 600, 300, 500, 300
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "8MHz, 2kB Flash, 128B SRAM, 128B EEPROM, QFN-32"
@@ -906,28 +906,28 @@ def ATtiny26LNegative8P():
     return create component:
         pins: 19
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, io, "PB0", 600, 100, 500, 100
-            pin: 2, io, "PB1", 600, 200, 500, 200
-            pin: 3, io, "PB2", 600, 300, 500, 300
-            pin: 4, io, "PB3", 600, 400, 500, 400
-            pin: 5, power, "VCC", 0, -1100, 0, -1000
-            pin: 6, power, "GND", 0, 1100, 0, 1000
-            pin: 7, io, "XTAL1/PB4", 600, 500, 500, 500
-            pin: 8, io, "XTAL2/PB5", 600, 600, 500, 600
-            pin: 9, io, "PB6", 600, 700, 500, 700
-            pin: 10, io, "~{RESET}/PB7", 600, 800, 500, 800
-            pin: 11, io, "PA7", 600, -100, 500, -100
-            pin: 12, io, "PA6", 600, -200, 500, -200
-            pin: 13, io, "PA5", 600, -300, 500, -300
-            pin: 14, io, "PA4", 600, -400, 500, -400
-            pin: 15, power, "AVCC", 100, -1100, 100, -1000
-            pin: 17, io, "AREF/PA3", 600, -500, 500, -500
-            pin: 18, io, "PA2", 600, -600, 500, -600
-            pin: 19, io, "PA1", 600, -700, 500, -700
-            pin: 20, io, "PA0", 600, -800, 500, -800
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "PB0", "io", 600, 100, 500, 100
+            pin: 2, "PB1", "io", 600, 200, 500, 200
+            pin: 3, "PB2", "io", 600, 300, 500, 300
+            pin: 4, "PB3", "io", 600, 400, 500, 400
+            pin: 5, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 6, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 7, "XTAL1/PB4", "io", 600, 500, 500, 500
+            pin: 8, "XTAL2/PB5", "io", 600, 600, 500, 600
+            pin: 9, "PB6", "io", 600, 700, 500, 700
+            pin: 10, "~{RESET}/PB7", "io", 600, 800, 500, 800
+            pin: 11, "PA7", "io", 600, -100, 500, -100
+            pin: 12, "PA6", "io", 600, -200, 500, -200
+            pin: 13, "PA5", "io", 600, -300, 500, -300
+            pin: 14, "PA4", "io", 600, -400, 500, -400
+            pin: 15, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 17, "AREF/PA3", "io", 600, -500, 500, -500
+            pin: 18, "PA2", "io", 600, -600, 500, -600
+            pin: 19, "PA1", "io", 600, -700, 500, -700
+            pin: 20, "PA0", "io", 600, -800, 500, -800
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-20_W7.62mm"
             description: "8MHz, 2kB Flash, 128B SRAM, 128B EEPROM, DIP-20"
@@ -940,28 +940,28 @@ def ATtiny26LNegative8S():
     return create component:
         pins: 19
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, io, "PB0", 600, 100, 500, 100
-            pin: 2, io, "PB1", 600, 200, 500, 200
-            pin: 3, io, "PB2", 600, 300, 500, 300
-            pin: 4, io, "PB3", 600, 400, 500, 400
-            pin: 5, power, "VCC", 0, -1100, 0, -1000
-            pin: 6, power, "GND", 0, 1100, 0, 1000
-            pin: 7, io, "XTAL1/PB4", 600, 500, 500, 500
-            pin: 8, io, "XTAL2/PB5", 600, 600, 500, 600
-            pin: 9, io, "PB6", 600, 700, 500, 700
-            pin: 10, io, "~{RESET}/PB7", 600, 800, 500, 800
-            pin: 11, io, "PA7", 600, -100, 500, -100
-            pin: 12, io, "PA6", 600, -200, 500, -200
-            pin: 13, io, "PA5", 600, -300, 500, -300
-            pin: 14, io, "PA4", 600, -400, 500, -400
-            pin: 15, power, "AVCC", 100, -1100, 100, -1000
-            pin: 17, io, "AREF/PA3", 600, -500, 500, -500
-            pin: 18, io, "PA2", 600, -600, 500, -600
-            pin: 19, io, "PA1", 600, -700, 500, -700
-            pin: 20, io, "PA0", 600, -800, 500, -800
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "PB0", "io", 600, 100, 500, 100
+            pin: 2, "PB1", "io", 600, 200, 500, 200
+            pin: 3, "PB2", "io", 600, 300, 500, 300
+            pin: 4, "PB3", "io", 600, 400, 500, 400
+            pin: 5, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 6, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 7, "XTAL1/PB4", "io", 600, 500, 500, 500
+            pin: 8, "XTAL2/PB5", "io", 600, 600, 500, 600
+            pin: 9, "PB6", "io", 600, 700, 500, 700
+            pin: 10, "~{RESET}/PB7", "io", 600, 800, 500, 800
+            pin: 11, "PA7", "io", 600, -100, 500, -100
+            pin: 12, "PA6", "io", 600, -200, 500, -200
+            pin: 13, "PA5", "io", 600, -300, 500, -300
+            pin: 14, "PA4", "io", 600, -400, 500, -400
+            pin: 15, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 17, "AREF/PA3", "io", 600, -500, 500, -500
+            pin: 18, "PA2", "io", 600, -600, 500, -600
+            pin: 19, "PA1", "io", 600, -700, 500, -700
+            pin: 20, "PA0", "io", 600, -800, 500, -800
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "8MHz, 2kB Flash, 128B SRAM, 128B EEPROM, SOIC-20"
@@ -974,34 +974,34 @@ def ATtiny28VNegative1A():
     return create component:
         pins: 25
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1300, 1000, 2600
-            pin: 1, io, "PD3", 600, 600, 500, 600
-            pin: 2, io, "PD4", 600, 700, 500, 700
-            pin: 4, power, "VCC", 0, -1400, 0, -1300
-            pin: 5, power, "GND", 0, 1400, 0, 1300
-            pin: 7, input, "XTAL1", -600, -900, -500, -900
-            pin: 8, output, "XTAL2", -600, -700, -500, -700
-            pin: 9, io, "PD5", 600, 800, 500, 800
-            pin: 10, io, "PD6", 600, 900, 500, 900
-            pin: 11, io, "PD7", 600, 1000, 500, 1000
-            pin: 12, io, "PB0", 600, -600, 500, -600
-            pin: 13, io, "PB1", 600, -500, 500, -500
-            pin: 14, io, "PB2", 600, -400, 500, -400
-            pin: 15, io, "PB3", 600, -300, 500, -300
-            pin: 16, io, "PB4", 600, -200, 500, -200
-            pin: 17, io, "PB5", 600, -100, 500, -100
-            pin: 23, io, "PB6", 600, 0, 500, 0
-            pin: 24, io, "PB7", 600, 100, 500, 100
-            pin: 25, io, "PA2", 600, -900, 500, -900
-            pin: 26, io, "PA3", 600, -800, 500, -800
-            pin: 27, io, "PA1", 600, -1000, 500, -1000
-            pin: 28, io, "PA0", 600, -1100, 500, -1100
-            pin: 29, input, "~{RESET}", -600, -1100, -500, -1100
-            pin: 30, io, "PD0", 600, 300, 500, 300
-            pin: 31, io, "PD1", 600, 400, 500, 400
-            pin: 32, io, "PD2", 600, 500, 500, 500
-            label: params.refdes, -500, -1350, anchor="center", vanchor="center"
+            pin: 1, "PD3", "io", 600, 600, 500, 600
+            pin: 2, "PD4", "io", 600, 700, 500, 700
+            pin: 4, "VCC", "power_input", 0, -1400, 0, -1300
+            pin: 5, "GND", "power_reference", 0, 1400, 0, 1300
+            pin: 7, "XTAL1", "input", -600, -900, -500, -900
+            pin: 8, "XTAL2", "output", -600, -700, -500, -700
+            pin: 9, "PD5", "io", 600, 800, 500, 800
+            pin: 10, "PD6", "io", 600, 900, 500, 900
+            pin: 11, "PD7", "io", 600, 1000, 500, 1000
+            pin: 12, "PB0", "io", 600, -600, 500, -600
+            pin: 13, "PB1", "io", 600, -500, 500, -500
+            pin: 14, "PB2", "io", 600, -400, 500, -400
+            pin: 15, "PB3", "io", 600, -300, 500, -300
+            pin: 16, "PB4", "io", 600, -200, 500, -200
+            pin: 17, "PB5", "io", 600, -100, 500, -100
+            pin: 23, "PB6", "io", 600, 0, 500, 0
+            pin: 24, "PB7", "io", 600, 100, 500, 100
+            pin: 25, "PA2", "io", 600, -900, 500, -900
+            pin: 26, "PA3", "io", 600, -800, 500, -800
+            pin: 27, "PA1", "io", 600, -1000, 500, -1000
+            pin: 28, "PA0", "io", 600, -1100, 500, -1100
+            pin: 29, "~{RESET}", "input", -600, -1100, -500, -1100
+            pin: 30, "PD0", "io", 600, 300, 500, 300
+            pin: 31, "PD1", "io", 600, 400, 500, 400
+            pin: 32, "PD2", "io", 600, 500, 500, 500
+            label: params.refdes, -500, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:TQFP-32_7x7mm_P0.8mm"
             description: "1.2MHz, 2kB Flash, No SRAM, No EEPROM, TQFP-32"
@@ -1014,34 +1014,34 @@ def ATtiny28VNegative1M():
     return create component:
         pins: 25
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1300, 1000, 2600
-            pin: 1, io, "PD3", 600, 600, 500, 600
-            pin: 2, io, "PD4", 600, 700, 500, 700
-            pin: 4, power, "VCC", 0, -1400, 0, -1300
-            pin: 5, power, "GND", 0, 1400, 0, 1300
-            pin: 7, input, "XTAL1", -600, -900, -500, -900
-            pin: 8, output, "XTAL2", -600, -700, -500, -700
-            pin: 9, io, "PD5", 600, 800, 500, 800
-            pin: 10, io, "PD6", 600, 900, 500, 900
-            pin: 11, io, "PD7", 600, 1000, 500, 1000
-            pin: 12, io, "PB0", 600, -600, 500, -600
-            pin: 13, io, "PB1", 600, -500, 500, -500
-            pin: 14, io, "PB2", 600, -400, 500, -400
-            pin: 15, io, "PB3", 600, -300, 500, -300
-            pin: 16, io, "PB4", 600, -200, 500, -200
-            pin: 17, io, "PB5", 600, -100, 500, -100
-            pin: 23, io, "PB6", 600, 0, 500, 0
-            pin: 24, io, "PB7", 600, 100, 500, 100
-            pin: 25, io, "PA2", 600, -900, 500, -900
-            pin: 26, io, "PA3", 600, -800, 500, -800
-            pin: 27, io, "PA1", 600, -1000, 500, -1000
-            pin: 28, io, "PA0", 600, -1100, 500, -1100
-            pin: 29, input, "~{RESET}", -600, -1100, -500, -1100
-            pin: 30, io, "PD0", 600, 300, 500, 300
-            pin: 31, io, "PD1", 600, 400, 500, 400
-            pin: 32, io, "PD2", 600, 500, 500, 500
-            label: params.refdes, -500, -1350, anchor="center", vanchor="center"
+            pin: 1, "PD3", "io", 600, 600, 500, 600
+            pin: 2, "PD4", "io", 600, 700, 500, 700
+            pin: 4, "VCC", "power_input", 0, -1400, 0, -1300
+            pin: 5, "GND", "power_reference", 0, 1400, 0, 1300
+            pin: 7, "XTAL1", "input", -600, -900, -500, -900
+            pin: 8, "XTAL2", "output", -600, -700, -500, -700
+            pin: 9, "PD5", "io", 600, 800, 500, 800
+            pin: 10, "PD6", "io", 600, 900, 500, 900
+            pin: 11, "PD7", "io", 600, 1000, 500, 1000
+            pin: 12, "PB0", "io", 600, -600, 500, -600
+            pin: 13, "PB1", "io", 600, -500, 500, -500
+            pin: 14, "PB2", "io", 600, -400, 500, -400
+            pin: 15, "PB3", "io", 600, -300, 500, -300
+            pin: 16, "PB4", "io", 600, -200, 500, -200
+            pin: 17, "PB5", "io", 600, -100, 500, -100
+            pin: 23, "PB6", "io", 600, 0, 500, 0
+            pin: 24, "PB7", "io", 600, 100, 500, 100
+            pin: 25, "PA2", "io", 600, -900, 500, -900
+            pin: 26, "PA3", "io", 600, -800, 500, -800
+            pin: 27, "PA1", "io", 600, -1000, 500, -1000
+            pin: 28, "PA0", "io", 600, -1100, 500, -1100
+            pin: 29, "~{RESET}", "input", -600, -1100, -500, -1100
+            pin: 30, "PD0", "io", 600, 300, 500, 300
+            pin: 31, "PD1", "io", 600, 400, 500, 400
+            pin: 32, "PD2", "io", 600, 500, 500, 500
+            label: params.refdes, -500, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "1.2MHz, 2kB Flash, No SRAM, No EEPROM, QFN-32"
@@ -1054,34 +1054,34 @@ def ATtiny28VNegative1P():
     return create component:
         pins: 25
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1300, 1000, 2600
-            pin: 1, input, "~{RESET}", -600, -1100, -500, -1100
-            pin: 2, io, "PD0", 600, 300, 500, 300
-            pin: 3, io, "PD1", 600, 400, 500, 400
-            pin: 4, io, "PD2", 600, 500, 500, 500
-            pin: 5, io, "PD3", 600, 600, 500, 600
-            pin: 6, io, "PD4", 600, 700, 500, 700
-            pin: 7, power, "VCC", 0, -1400, 0, -1300
-            pin: 8, power, "GND", 0, 1400, 0, 1300
-            pin: 9, input, "XTAL1", -600, -900, -500, -900
-            pin: 10, output, "XTAL2", -600, -700, -500, -700
-            pin: 11, io, "PD5", 600, 800, 500, 800
-            pin: 12, io, "PD6", 600, 900, 500, 900
-            pin: 13, io, "PD7", 600, 1000, 500, 1000
-            pin: 14, io, "PB0", 600, -600, 500, -600
-            pin: 15, io, "PB1", 600, -500, 500, -500
-            pin: 16, io, "PB2", 600, -400, 500, -400
-            pin: 17, io, "PB3", 600, -300, 500, -300
-            pin: 18, io, "PB4", 600, -200, 500, -200
-            pin: 19, io, "PB5", 600, -100, 500, -100
-            pin: 23, io, "PB6", 600, 0, 500, 0
-            pin: 24, io, "PB7", 600, 100, 500, 100
-            pin: 25, io, "PA2", 600, -900, 500, -900
-            pin: 26, io, "PA3", 600, -800, 500, -800
-            pin: 27, io, "PA1", 600, -1000, 500, -1000
-            pin: 28, io, "PA0", 600, -1100, 500, -1100
-            label: params.refdes, -500, -1350, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}", "input", -600, -1100, -500, -1100
+            pin: 2, "PD0", "io", 600, 300, 500, 300
+            pin: 3, "PD1", "io", 600, 400, 500, 400
+            pin: 4, "PD2", "io", 600, 500, 500, 500
+            pin: 5, "PD3", "io", 600, 600, 500, 600
+            pin: 6, "PD4", "io", 600, 700, 500, 700
+            pin: 7, "VCC", "power_input", 0, -1400, 0, -1300
+            pin: 8, "GND", "power_reference", 0, 1400, 0, 1300
+            pin: 9, "XTAL1", "input", -600, -900, -500, -900
+            pin: 10, "XTAL2", "output", -600, -700, -500, -700
+            pin: 11, "PD5", "io", 600, 800, 500, 800
+            pin: 12, "PD6", "io", 600, 900, 500, 900
+            pin: 13, "PD7", "io", 600, 1000, 500, 1000
+            pin: 14, "PB0", "io", 600, -600, 500, -600
+            pin: 15, "PB1", "io", 600, -500, 500, -500
+            pin: 16, "PB2", "io", 600, -400, 500, -400
+            pin: 17, "PB3", "io", 600, -300, 500, -300
+            pin: 18, "PB4", "io", 600, -200, 500, -200
+            pin: 19, "PB5", "io", 600, -100, 500, -100
+            pin: 23, "PB6", "io", 600, 0, 500, 0
+            pin: 24, "PB7", "io", 600, 100, 500, 100
+            pin: 25, "PA2", "io", 600, -900, 500, -900
+            pin: 26, "PA3", "io", 600, -800, 500, -800
+            pin: 27, "PA1", "io", 600, -1000, 500, -1000
+            pin: 28, "PA0", "io", 600, -1100, 500, -1100
+            label: params.refdes, -500, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-28_W7.62mm"
             description: "1.2MHz, 2kB Flash, No SRAM, No EEPROM, DIP-28"
@@ -1094,15 +1094,15 @@ def ATtiny4NegativeMA():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "PB1", 600, -200, 500, -200
-            pin: 4, power, "GND", 0, 600, 0, 500
-            pin: 5, io, "PB0", 600, -300, 500, -300
-            pin: 6, io, "~{RESET}/PB3", 600, 0, 500, 0
-            pin: 7, power, "VCC", 0, -600, 0, -500
-            pin: 8, io, "PB2", 600, -100, 500, -100
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "PB1", "io", 600, -200, 500, -200
+            pin: 4, "GND", "power_reference", 0, 600, 0, 500
+            pin: 5, "PB0", "io", 600, -300, 500, -300
+            pin: 6, "~{RESET}/PB3", "io", 600, 0, 500, 0
+            pin: 7, "VCC", "power_input", 0, -600, 0, -500
+            pin: 8, "PB2", "io", 600, -100, 500, -100
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.9x1.5mm"
             description: "12MHz, 512B Flash, 32B SRAM, No EEPROM, DFN-8"
@@ -1115,15 +1115,15 @@ def ATtiny4NegativeTS():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "PB0", 600, -300, 500, -300
-            pin: 2, power, "GND", 0, 600, 0, 500
-            pin: 3, io, "PB1", 600, -200, 500, -200
-            pin: 4, io, "PB2", 600, -100, 500, -100
-            pin: 5, power, "VCC", 0, -600, 0, -500
-            pin: 6, io, "~{RESET}/PB3", 600, 0, 500, 0
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "PB0", "io", 600, -300, 500, -300
+            pin: 2, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "PB1", "io", 600, -200, 500, -200
+            pin: 4, "PB2", "io", 600, -100, 500, -100
+            pin: 5, "VCC", "power_input", 0, -600, 0, -500
+            pin: 6, "~{RESET}/PB3", "io", 600, 0, 500, 0
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "12MHz, 512B Flash, 32B SRAM, No EEPROM, SOT-23-6"
@@ -1136,29 +1136,29 @@ def ATtiny40NegativeMM():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1200, 1000, 2400
-            pin: 1, io, "PA6", 600, -400, 500, -400
-            pin: 2, io, "PA5", 600, -500, 500, -500
-            pin: 3, io, "PA4", 600, -600, 500, -600
-            pin: 4, io, "PA3", 600, -700, 500, -700
-            pin: 5, io, "PA2", 600, -800, 500, -800
-            pin: 6, io, "PA1", 600, -900, 500, -900
-            pin: 7, io, "PA0", 600, -1000, 500, -1000
-            pin: 8, power, "GND", 0, 1300, 0, 1200
-            pin: 9, power, "VCC", 0, -1300, 0, -1200
-            pin: 10, io, "PC5", 600, 900, 500, 900
-            pin: 11, io, "PC4", 600, 800, 500, 800
-            pin: 12, io, "~{RESET}/PC3", 600, 700, 500, 700
-            pin: 13, io, "PC2", 600, 600, 500, 600
-            pin: 14, io, "PC1", 600, 500, 500, 500
-            pin: 15, io, "PC0", 600, 400, 500, 400
-            pin: 16, io, "PB3", 600, 200, 500, 200
-            pin: 17, io, "PB2", 600, 100, 500, 100
-            pin: 18, io, "PB1", 600, 0, 500, 0
-            pin: 19, io, "PB0", 600, -100, 500, -100
-            pin: 20, io, "PA7", 600, -300, 500, -300
-            label: params.refdes, -500, -1250, anchor="center", vanchor="center"
+            pin: 1, "PA6", "io", 600, -400, 500, -400
+            pin: 2, "PA5", "io", 600, -500, 500, -500
+            pin: 3, "PA4", "io", 600, -600, 500, -600
+            pin: 4, "PA3", "io", 600, -700, 500, -700
+            pin: 5, "PA2", "io", 600, -800, 500, -800
+            pin: 6, "PA1", "io", 600, -900, 500, -900
+            pin: 7, "PA0", "io", 600, -1000, 500, -1000
+            pin: 8, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 9, "VCC", "power_input", 0, -1300, 0, -1200
+            pin: 10, "PC5", "io", 600, 900, 500, 900
+            pin: 11, "PC4", "io", 600, 800, 500, 800
+            pin: 12, "~{RESET}/PC3", "io", 600, 700, 500, 700
+            pin: 13, "PC2", "io", 600, 600, 500, 600
+            pin: 14, "PC1", "io", 600, 500, 500, 500
+            pin: 15, "PC0", "io", 600, 400, 500, 400
+            pin: 16, "PB3", "io", 600, 200, 500, 200
+            pin: 17, "PB2", "io", 600, 100, 500, 100
+            pin: 18, "PB1", "io", 600, 0, 500, 0
+            pin: 19, "PB0", "io", 600, -100, 500, -100
+            pin: 20, "PA7", "io", 600, -300, 500, -300
+            label: params.refdes, -500, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.45mm_EP1.6x1.6mm"
             description: "12MHz, 4kB Flash, 256B SRAM, No EEPROM, QFN-20"
@@ -1171,29 +1171,29 @@ def ATtiny40NegativeS():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1200, 1000, 2400
-            pin: 1, io, "PB0", 600, -100, 500, -100
-            pin: 2, io, "PA7", 600, -300, 500, -300
-            pin: 3, io, "PA6", 600, -400, 500, -400
-            pin: 4, io, "PA5", 600, -500, 500, -500
-            pin: 5, io, "PA4", 600, -600, 500, -600
-            pin: 6, io, "PA3", 600, -700, 500, -700
-            pin: 7, io, "PA2", 600, -800, 500, -800
-            pin: 8, io, "PA1", 600, -900, 500, -900
-            pin: 9, io, "PA0", 600, -1000, 500, -1000
-            pin: 10, power, "GND", 0, 1300, 0, 1200
-            pin: 11, power, "VCC", 0, -1300, 0, -1200
-            pin: 12, io, "PC5", 600, 900, 500, 900
-            pin: 13, io, "PC4", 600, 800, 500, 800
-            pin: 14, io, "~{RESET}/PC3", 600, 700, 500, 700
-            pin: 15, io, "PC2", 600, 600, 500, 600
-            pin: 16, io, "PC1", 600, 500, 500, 500
-            pin: 17, io, "PC0", 600, 400, 500, 400
-            pin: 18, io, "PB3", 600, 200, 500, 200
-            pin: 19, io, "PB2", 600, 100, 500, 100
-            pin: 20, io, "PB1", 600, 0, 500, 0
-            label: params.refdes, -500, -1250, anchor="center", vanchor="center"
+            pin: 1, "PB0", "io", 600, -100, 500, -100
+            pin: 2, "PA7", "io", 600, -300, 500, -300
+            pin: 3, "PA6", "io", 600, -400, 500, -400
+            pin: 4, "PA5", "io", 600, -500, 500, -500
+            pin: 5, "PA4", "io", 600, -600, 500, -600
+            pin: 6, "PA3", "io", 600, -700, 500, -700
+            pin: 7, "PA2", "io", 600, -800, 500, -800
+            pin: 8, "PA1", "io", 600, -900, 500, -900
+            pin: 9, "PA0", "io", 600, -1000, 500, -1000
+            pin: 10, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 11, "VCC", "power_input", 0, -1300, 0, -1200
+            pin: 12, "PC5", "io", 600, 900, 500, 900
+            pin: 13, "PC4", "io", 600, 800, 500, 800
+            pin: 14, "~{RESET}/PC3", "io", 600, 700, 500, 700
+            pin: 15, "PC2", "io", 600, 600, 500, 600
+            pin: 16, "PC1", "io", 600, 500, 500, 500
+            pin: 17, "PC0", "io", 600, 400, 500, 400
+            pin: 18, "PB3", "io", 600, 200, 500, 200
+            pin: 19, "PB2", "io", 600, 100, 500, 100
+            pin: 20, "PB1", "io", 600, 0, 500, 0
+            label: params.refdes, -500, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "12MHz, 4kB Flash, 256B SRAM, No EEPROM, SOIC-20"
@@ -1206,29 +1206,29 @@ def ATtiny40NegativeX():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1200, 1000, 2400
-            pin: 1, io, "PB0", 600, -100, 500, -100
-            pin: 2, io, "PA7", 600, -300, 500, -300
-            pin: 3, io, "PA6", 600, -400, 500, -400
-            pin: 4, io, "PA5", 600, -500, 500, -500
-            pin: 5, io, "PA4", 600, -600, 500, -600
-            pin: 6, io, "PA3", 600, -700, 500, -700
-            pin: 7, io, "PA2", 600, -800, 500, -800
-            pin: 8, io, "PA1", 600, -900, 500, -900
-            pin: 9, io, "PA0", 600, -1000, 500, -1000
-            pin: 10, power, "GND", 0, 1300, 0, 1200
-            pin: 11, power, "VCC", 0, -1300, 0, -1200
-            pin: 12, io, "PC5", 600, 900, 500, 900
-            pin: 13, io, "PC4", 600, 800, 500, 800
-            pin: 14, io, "~{RESET}/PC3", 600, 700, 500, 700
-            pin: 15, io, "PC2", 600, 600, 500, 600
-            pin: 16, io, "PC1", 600, 500, 500, 500
-            pin: 17, io, "PC0", 600, 400, 500, 400
-            pin: 18, io, "PB3", 600, 200, 500, 200
-            pin: 19, io, "PB2", 600, 100, 500, 100
-            pin: 20, io, "PB1", 600, 0, 500, 0
-            label: params.refdes, -500, -1250, anchor="center", vanchor="center"
+            pin: 1, "PB0", "io", 600, -100, 500, -100
+            pin: 2, "PA7", "io", 600, -300, 500, -300
+            pin: 3, "PA6", "io", 600, -400, 500, -400
+            pin: 4, "PA5", "io", 600, -500, 500, -500
+            pin: 5, "PA4", "io", 600, -600, 500, -600
+            pin: 6, "PA3", "io", 600, -700, 500, -700
+            pin: 7, "PA2", "io", 600, -800, 500, -800
+            pin: 8, "PA1", "io", 600, -900, 500, -900
+            pin: 9, "PA0", "io", 600, -1000, 500, -1000
+            pin: 10, "GND", "power_reference", 0, 1300, 0, 1200
+            pin: 11, "VCC", "power_input", 0, -1300, 0, -1200
+            pin: 12, "PC5", "io", 600, 900, 500, 900
+            pin: 13, "PC4", "io", 600, 800, 500, 800
+            pin: 14, "~{RESET}/PC3", "io", 600, 700, 500, 700
+            pin: 15, "PC2", "io", 600, 600, 500, 600
+            pin: 16, "PC1", "io", 600, 500, 500, 500
+            pin: 17, "PC0", "io", 600, 400, 500, 400
+            pin: 18, "PB3", "io", 600, 200, 500, 200
+            pin: 19, "PB2", "io", 600, 100, 500, 100
+            pin: 20, "PB1", "io", 600, 0, 500, 0
+            label: params.refdes, -500, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "12MHz, 4kB Flash, 256B SRAM, No EEPROM, TSSOP-20"
@@ -1241,29 +1241,29 @@ def ATtiny406NegativeM():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, io, "PA2", 600, -500, 500, -500
-            pin: 2, io, "PA3", 600, -400, 500, -400
-            pin: 3, power, "GND", 0, 900, 0, 800
-            pin: 4, power, "VCC", 0, -900, 0, -800
-            pin: 5, io, "PA4", 600, -300, 500, -300
-            pin: 6, io, "PA5", 600, -200, 500, -200
-            pin: 7, io, "PA6", 600, -100, 500, -100
-            pin: 8, io, "PA7", 600, 0, 500, 0
-            pin: 9, io, "PB5", 600, 700, 500, 700
-            pin: 10, io, "PB4", 600, 600, 500, 600
-            pin: 11, io, "PB3", 600, 500, 500, 500
-            pin: 12, io, "PB2", 600, 400, 500, 400
-            pin: 13, io, "PB1", 600, 300, 500, 300
-            pin: 14, io, "PB0", 600, 200, 500, 200
-            pin: 15, io, "PC0", -600, 200, -500, 200
-            pin: 16, io, "PC1", -600, 300, -500, 300
-            pin: 17, io, "PC2", -600, 400, -500, 400
-            pin: 18, io, "PC3", -600, 500, -500, 500
-            pin: 19, io, "~{RESET}/PA0", 600, -700, 500, -700
-            pin: 20, io, "PA1", 600, -600, 500, -600
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "PA2", "io", 600, -500, 500, -500
+            pin: 2, "PA3", "io", 600, -400, 500, -400
+            pin: 3, "GND", "power_reference", 0, 900, 0, 800
+            pin: 4, "VCC", "power_input", 0, -900, 0, -800
+            pin: 5, "PA4", "io", 600, -300, 500, -300
+            pin: 6, "PA5", "io", 600, -200, 500, -200
+            pin: 7, "PA6", "io", 600, -100, 500, -100
+            pin: 8, "PA7", "io", 600, 0, 500, 0
+            pin: 9, "PB5", "io", 600, 700, 500, 700
+            pin: 10, "PB4", "io", 600, 600, 500, 600
+            pin: 11, "PB3", "io", 600, 500, 500, 500
+            pin: 12, "PB2", "io", 600, 400, 500, 400
+            pin: 13, "PB1", "io", 600, 300, 500, 300
+            pin: 14, "PB0", "io", 600, 200, 500, 200
+            pin: 15, "PC0", "io", -600, 200, -500, 200
+            pin: 16, "PC1", "io", -600, 300, -500, 300
+            pin: 17, "PC2", "io", -600, 400, -500, 400
+            pin: 18, "PC3", "io", -600, 500, -500, 500
+            pin: 19, "~{RESET}/PA0", "io", 600, -700, 500, -700
+            pin: 20, "PA1", "io", 600, -600, 500, -600
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm"
             description: "20MHz, 4kB Flash, 256B SRAM, 128B EEPROM, VQFN-20"
@@ -1276,29 +1276,29 @@ def ATtiny406NegativeS():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "VCC", 0, -900, 0, -800
-            pin: 2, io, "PA4", 600, -300, 500, -300
-            pin: 3, io, "PA5", 600, -200, 500, -200
-            pin: 4, io, "PA6", 600, -100, 500, -100
-            pin: 5, io, "PA7", 600, 0, 500, 0
-            pin: 6, io, "PB5", 600, 700, 500, 700
-            pin: 7, io, "PB4", 600, 600, 500, 600
-            pin: 8, io, "PB3", 600, 500, 500, 500
-            pin: 9, io, "PB2", 600, 400, 500, 400
-            pin: 10, io, "PB1", 600, 300, 500, 300
-            pin: 11, io, "PB0", 600, 200, 500, 200
-            pin: 12, io, "PC0", -600, 200, -500, 200
-            pin: 13, io, "PC1", -600, 300, -500, 300
-            pin: 14, io, "PC2", -600, 400, -500, 400
-            pin: 15, io, "PC3", -600, 500, -500, 500
-            pin: 16, io, "~{RESET}/PA0", 600, -700, 500, -700
-            pin: 17, io, "PA1", 600, -600, 500, -600
-            pin: 18, io, "PA2", 600, -500, 500, -500
-            pin: 19, io, "PA3", 600, -400, 500, -400
-            pin: 20, power, "GND", 0, 900, 0, 800
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -900, 0, -800
+            pin: 2, "PA4", "io", 600, -300, 500, -300
+            pin: 3, "PA5", "io", 600, -200, 500, -200
+            pin: 4, "PA6", "io", 600, -100, 500, -100
+            pin: 5, "PA7", "io", 600, 0, 500, 0
+            pin: 6, "PB5", "io", 600, 700, 500, 700
+            pin: 7, "PB4", "io", 600, 600, 500, 600
+            pin: 8, "PB3", "io", 600, 500, 500, 500
+            pin: 9, "PB2", "io", 600, 400, 500, 400
+            pin: 10, "PB1", "io", 600, 300, 500, 300
+            pin: 11, "PB0", "io", 600, 200, 500, 200
+            pin: 12, "PC0", "io", -600, 200, -500, 200
+            pin: 13, "PC1", "io", -600, 300, -500, 300
+            pin: 14, "PC2", "io", -600, 400, -500, 400
+            pin: 15, "PC3", "io", -600, 500, -500, 500
+            pin: 16, "~{RESET}/PA0", "io", 600, -700, 500, -700
+            pin: 17, "PA1", "io", 600, -600, 500, -600
+            pin: 18, "PA2", "io", 600, -500, 500, -500
+            pin: 19, "PA3", "io", 600, -400, 500, -400
+            pin: 20, "GND", "power_reference", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "20MHz, 4kB Flash, 256B SRAM, 128B EEPROM, SOIC-20"
@@ -1311,29 +1311,29 @@ def ATtiny43UNegativeM():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, io, "PB2", 600, 300, 500, 300
-            pin: 2, io, "PB3", 600, 400, 500, 400
-            pin: 3, io, "PB4", 600, 500, 500, 500
-            pin: 4, io, "PB5", 600, 600, 500, 600
-            pin: 5, io, "PB6", 600, 700, 500, 700
-            pin: 6, io, "PB7", 600, 800, 500, 800
-            pin: 7, power, "VCC", 0, -1100, 0, -1000
-            pin: 8, power, "GND", 0, 1100, 0, 1000
-            pin: 9, "LSW", -600, -800, -500, -800
-            pin: 10, power, "VBAT", -100, -1100, -100, -1000
-            pin: 11, io, "PA0", 600, -800, 500, -800
-            pin: 12, io, "PA1", 600, -700, 500, -700
-            pin: 13, io, "PA2", 600, -600, 500, -600
-            pin: 14, io, "PA3", 600, -500, 500, -500
-            pin: 15, io, "PA4", 600, -400, 500, -400
-            pin: 16, io, "PA5", 600, -300, 500, -300
-            pin: 17, io, "PA6", 600, -200, 500, -200
-            pin: 18, io, "~{RESET}/PA7", 600, -100, 500, -100
-            pin: 19, io, "PB0", 600, 100, 500, 100
-            pin: 20, io, "PB1", 600, 200, 500, 200
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "PB2", "io", 600, 300, 500, 300
+            pin: 2, "PB3", "io", 600, 400, 500, 400
+            pin: 3, "PB4", "io", 600, 500, 500, 500
+            pin: 4, "PB5", "io", 600, 600, 500, 600
+            pin: 5, "PB6", "io", 600, 700, 500, 700
+            pin: 6, "PB7", "io", 600, 800, 500, 800
+            pin: 7, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 8, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 9, "LSW", "passive", -600, -800, -500, -800
+            pin: 10, "VBAT", "power_input", -100, -1100, -100, -1000
+            pin: 11, "PA0", "io", 600, -800, 500, -800
+            pin: 12, "PA1", "io", 600, -700, 500, -700
+            pin: 13, "PA2", "io", 600, -600, 500, -600
+            pin: 14, "PA3", "io", 600, -500, 500, -500
+            pin: 15, "PA4", "io", 600, -400, 500, -400
+            pin: 16, "PA5", "io", 600, -300, 500, -300
+            pin: 17, "PA6", "io", 600, -200, 500, -200
+            pin: 18, "~{RESET}/PA7", "io", 600, -100, 500, -100
+            pin: 19, "PB0", "io", 600, 100, 500, 100
+            pin: 20, "PB1", "io", 600, 200, 500, 200
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
             description: "8MHz, 4kB Flash, 256B SRAM, 64B EEPROM, QFN-20"
@@ -1346,29 +1346,29 @@ def ATtiny43UNegativeS():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, io, "PB0", 600, 100, 500, 100
-            pin: 2, io, "PB1", 600, 200, 500, 200
-            pin: 3, io, "PB2", 600, 300, 500, 300
-            pin: 4, io, "PB3", 600, 400, 500, 400
-            pin: 5, io, "PB4", 600, 500, 500, 500
-            pin: 6, io, "PB5", 600, 600, 500, 600
-            pin: 7, io, "PB6", 600, 700, 500, 700
-            pin: 8, io, "PB7", 600, 800, 500, 800
-            pin: 9, power, "VCC", 0, -1100, 0, -1000
-            pin: 10, power, "GND", 0, 1100, 0, 1000
-            pin: 11, "LSW", -600, -800, -500, -800
-            pin: 12, power, "VBAT", -100, -1100, -100, -1000
-            pin: 13, io, "PA0", 600, -800, 500, -800
-            pin: 14, io, "PA1", 600, -700, 500, -700
-            pin: 15, io, "PA2", 600, -600, 500, -600
-            pin: 16, io, "PA3", 600, -500, 500, -500
-            pin: 17, io, "PA4", 600, -400, 500, -400
-            pin: 18, io, "PA5", 600, -300, 500, -300
-            pin: 19, io, "PA6", 600, -200, 500, -200
-            pin: 20, io, "~{RESET}/PA7", 600, -100, 500, -100
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "PB0", "io", 600, 100, 500, 100
+            pin: 2, "PB1", "io", 600, 200, 500, 200
+            pin: 3, "PB2", "io", 600, 300, 500, 300
+            pin: 4, "PB3", "io", 600, 400, 500, 400
+            pin: 5, "PB4", "io", 600, 500, 500, 500
+            pin: 6, "PB5", "io", 600, 600, 500, 600
+            pin: 7, "PB6", "io", 600, 700, 500, 700
+            pin: 8, "PB7", "io", 600, 800, 500, 800
+            pin: 9, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 10, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 11, "LSW", "passive", -600, -800, -500, -800
+            pin: 12, "VBAT", "power_input", -100, -1100, -100, -1000
+            pin: 13, "PA0", "io", 600, -800, 500, -800
+            pin: 14, "PA1", "io", 600, -700, 500, -700
+            pin: 15, "PA2", "io", 600, -600, 500, -600
+            pin: 16, "PA3", "io", 600, -500, 500, -500
+            pin: 17, "PA4", "io", 600, -400, 500, -400
+            pin: 18, "PA5", "io", 600, -300, 500, -300
+            pin: 19, "PA6", "io", 600, -200, 500, -200
+            pin: 20, "~{RESET}/PA7", "io", 600, -100, 500, -100
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "8MHz, 4kB Flash, 256B SRAM, 64B EEPROM, SOIC-20"
@@ -1381,23 +1381,23 @@ def ATtiny441NegativeM():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, io, "PA4", 600, -200, 500, -200
-            pin: 2, io, "PA3", 600, -300, 500, -300
-            pin: 3, io, "PA2", 600, -400, 500, -400
-            pin: 4, io, "PA1", 600, -500, 500, -500
-            pin: 5, io, "AREF/PA0", 600, -600, 500, -600
-            pin: 8, power, "GND", 0, 900, 0, 800
-            pin: 9, power, "VCC", 0, -900, 0, -800
-            pin: 11, io, "XTAL1/PB0", 600, 300, 500, 300
-            pin: 12, io, "XTAL2/PB1", 600, 400, 500, 400
-            pin: 13, io, "~{RESET}/PB3", 600, 600, 500, 600
-            pin: 14, io, "PB2", 600, 500, 500, 500
-            pin: 15, io, "PA7", 600, 100, 500, 100
-            pin: 16, io, "PA6", 600, 0, 500, 0
-            pin: 20, io, "PA5", 600, -100, 500, -100
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "PA4", "io", 600, -200, 500, -200
+            pin: 2, "PA3", "io", 600, -300, 500, -300
+            pin: 3, "PA2", "io", 600, -400, 500, -400
+            pin: 4, "PA1", "io", 600, -500, 500, -500
+            pin: 5, "AREF/PA0", "io", 600, -600, 500, -600
+            pin: 8, "GND", "power_reference", 0, 900, 0, 800
+            pin: 9, "VCC", "power_input", 0, -900, 0, -800
+            pin: 11, "XTAL1/PB0", "io", 600, 300, 500, 300
+            pin: 12, "XTAL2/PB1", "io", 600, 400, 500, 400
+            pin: 13, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            pin: 14, "PB2", "io", 600, 500, 500, 500
+            pin: 15, "PA7", "io", 600, 100, 500, 100
+            pin: 16, "PA6", "io", 600, 0, 500, 0
+            pin: 20, "PA5", "io", 600, -100, 500, -100
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
             description: "16MHz, 4kB Flash, 256B SRAM, 256B EEPROM, ADC, ACI, debugWIRE, QFN-20"
@@ -1410,23 +1410,23 @@ def ATtiny441NegativeMM():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, io, "PA4", 600, -200, 500, -200
-            pin: 2, io, "PA3", 600, -300, 500, -300
-            pin: 3, io, "PA2", 600, -400, 500, -400
-            pin: 4, io, "PA1", 600, -500, 500, -500
-            pin: 5, io, "AREF/PA0", 600, -600, 500, -600
-            pin: 8, power, "GND", 0, 900, 0, 800
-            pin: 9, power, "VCC", 0, -900, 0, -800
-            pin: 11, io, "XTAL1/PB0", 600, 300, 500, 300
-            pin: 12, io, "XTAL2/PB1", 600, 400, 500, 400
-            pin: 13, io, "~{RESET}/PB3", 600, 600, 500, 600
-            pin: 14, io, "PB2", 600, 500, 500, 500
-            pin: 15, io, "PA7", 600, 100, 500, 100
-            pin: 16, io, "PA6", 600, 0, 500, 0
-            pin: 20, io, "PA5", 600, -100, 500, -100
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "PA4", "io", 600, -200, 500, -200
+            pin: 2, "PA3", "io", 600, -300, 500, -300
+            pin: 3, "PA2", "io", 600, -400, 500, -400
+            pin: 4, "PA1", "io", 600, -500, 500, -500
+            pin: 5, "AREF/PA0", "io", 600, -600, 500, -600
+            pin: 8, "GND", "power_reference", 0, 900, 0, 800
+            pin: 9, "VCC", "power_input", 0, -900, 0, -800
+            pin: 11, "XTAL1/PB0", "io", 600, 300, 500, 300
+            pin: 12, "XTAL2/PB1", "io", 600, 400, 500, 400
+            pin: 13, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            pin: 14, "PB2", "io", 600, 500, 500, 500
+            pin: 15, "PA7", "io", 600, 100, 500, 100
+            pin: 16, "PA6", "io", 600, 0, 500, 0
+            pin: 20, "PA5", "io", 600, -100, 500, -100
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.45mm_EP1.6x1.6mm"
             description: "16MHz, 4kB Flash, 256B SRAM, 256B EEPROM, ADC, ACI, debugWIRE, QFN-20"
@@ -1439,23 +1439,23 @@ def ATtiny441NegativeSS():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "VCC", 0, -900, 0, -800
-            pin: 2, io, "XTAL1/PB0", 600, 300, 500, 300
-            pin: 3, io, "XTAL2/PB1", 600, 400, 500, 400
-            pin: 4, io, "~{RESET}/PB3", 600, 600, 500, 600
-            pin: 5, io, "PB2", 600, 500, 500, 500
-            pin: 6, io, "PA7", 600, 100, 500, 100
-            pin: 7, io, "PA6", 600, 0, 500, 0
-            pin: 8, io, "PA5", 600, -100, 500, -100
-            pin: 9, io, "PA4", 600, -200, 500, -200
-            pin: 10, io, "PA3", 600, -300, 500, -300
-            pin: 11, io, "PA2", 600, -400, 500, -400
-            pin: 12, io, "PA1", 600, -500, 500, -500
-            pin: 13, io, "AREF/PA0", 600, -600, 500, -600
-            pin: 14, power, "GND", 0, 900, 0, 800
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -900, 0, -800
+            pin: 2, "XTAL1/PB0", "io", 600, 300, 500, 300
+            pin: 3, "XTAL2/PB1", "io", 600, 400, 500, 400
+            pin: 4, "~{RESET}/PB3", "io", 600, 600, 500, 600
+            pin: 5, "PB2", "io", 600, 500, 500, 500
+            pin: 6, "PA7", "io", 600, 100, 500, 100
+            pin: 7, "PA6", "io", 600, 0, 500, 0
+            pin: 8, "PA5", "io", 600, -100, 500, -100
+            pin: 9, "PA4", "io", 600, -200, 500, -200
+            pin: 10, "PA3", "io", 600, -300, 500, -300
+            pin: 11, "PA2", "io", 600, -400, 500, -400
+            pin: 12, "PA1", "io", 600, -500, 500, -500
+            pin: 13, "AREF/PA0", "io", 600, -600, 500, -600
+            pin: 14, "GND", "power_reference", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "16MHz, 4kB Flash, 256B SRAM, 256B EEPROM, ADC, ACI, debugWIRE, SOIC-14"
@@ -1468,17 +1468,17 @@ def ATtiny45VNegative10X():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, io, "~{RESET}/PB5", 600, 200, 500, 200
-            pin: 2, io, "XTAL1/PB3", 600, 0, 500, 0
-            pin: 3, io, "XTAL2/PB4", 600, 100, 500, 100
-            pin: 4, power, "GND", 0, 600, 0, 500
-            pin: 5, io, "AREF/PB0", 600, -300, 500, -300
-            pin: 6, io, "PB1", 600, -200, 500, -200
-            pin: 7, io, "PB2", 600, -100, 500, -100
-            pin: 8, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -500, -550, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}/PB5", "io", 600, 200, 500, 200
+            pin: 2, "XTAL1/PB3", "io", 600, 0, 500, 0
+            pin: 3, "XTAL2/PB4", "io", 600, 100, 500, 100
+            pin: 4, "GND", "power_reference", 0, 600, 0, 500
+            pin: 5, "AREF/PB0", "io", 600, -300, 500, -300
+            pin: 6, "PB1", "io", 600, -200, 500, -200
+            pin: 7, "PB2", "io", 600, -100, 500, -100
+            pin: 8, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -500, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
             description: "10MHz, 4kB Flash, 256B SRAM, 256B EEPROM, debugWIRE, TSSOP-8"
@@ -1491,29 +1491,29 @@ def ATtiny461VNegative10M():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1000, 1200, 2000
-            pin: 2, io, "PB3", 700, 400, 600, 400
-            pin: 4, power, "VCC", 0, -1100, 0, -1000
-            pin: 5, power, "GND", 0, 1100, 0, 1000
-            pin: 7, io, "XTAL1/PB4", 700, 500, 600, 500
-            pin: 8, io, "XTAL2/PB5", 700, 600, 600, 600
-            pin: 10, io, "PB6", 700, 700, 600, 700
-            pin: 11, io, "~{RESET}/PB7", 700, 800, 600, 800
-            pin: 13, io, "PA7", 700, -100, 600, -100
-            pin: 14, io, "PA6", 700, -200, 600, -200
-            pin: 15, io, "PA5", 700, -300, 600, -300
-            pin: 17, io, "PA4", 700, -400, 600, -400
-            pin: 18, power, "AVCC", 100, -1100, 100, -1000
-            pin: 21, power, "AGND", 100, 1100, 100, 1000
-            pin: 22, io, "AREF/PA3", 700, -500, 600, -500
-            pin: 23, io, "PA2", 700, -600, 600, -600
-            pin: 25, io, "PA1", 700, -700, 600, -700
-            pin: 26, io, "PA0", 700, -800, 600, -800
-            pin: 30, io, "PB0", 700, 100, 600, 100
-            pin: 31, io, "PB1", 700, 200, 600, 200
-            pin: 32, io, "PB2", 700, 300, 600, 300
-            label: params.refdes, -600, -1050, anchor="center", vanchor="center"
+            pin: 2, "PB3", "io", 700, 400, 600, 400
+            pin: 4, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 5, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 7, "XTAL1/PB4", "io", 700, 500, 600, 500
+            pin: 8, "XTAL2/PB5", "io", 700, 600, 600, 600
+            pin: 10, "PB6", "io", 700, 700, 600, 700
+            pin: 11, "~{RESET}/PB7", "io", 700, 800, 600, 800
+            pin: 13, "PA7", "io", 700, -100, 600, -100
+            pin: 14, "PA6", "io", 700, -200, 600, -200
+            pin: 15, "PA5", "io", 700, -300, 600, -300
+            pin: 17, "PA4", "io", 700, -400, 600, -400
+            pin: 18, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 21, "AGND", "power_reference", 100, 1100, 100, 1000
+            pin: 22, "AREF/PA3", "io", 700, -500, 600, -500
+            pin: 23, "PA2", "io", 700, -600, 600, -600
+            pin: 25, "PA1", "io", 700, -700, 600, -700
+            pin: 26, "PA0", "io", 700, -800, 600, -800
+            pin: 30, "PB0", "io", 700, 100, 600, 100
+            pin: 31, "PB1", "io", 700, 200, 600, 200
+            pin: 32, "PB2", "io", 700, 300, 600, 300
+            label: params.refdes, -600, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "10MHz, 4kB Flash, 256B SRAM, 256B EEPROM, QFN-32"
@@ -1526,29 +1526,29 @@ def ATtiny461VNegative10P():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1000, 1200, 2000
-            pin: 1, io, "PB0", 700, 100, 600, 100
-            pin: 2, io, "PB1", 700, 200, 600, 200
-            pin: 3, io, "PB2", 700, 300, 600, 300
-            pin: 4, io, "PB3", 700, 400, 600, 400
-            pin: 5, power, "VCC", 0, -1100, 0, -1000
-            pin: 6, power, "GND", 0, 1100, 0, 1000
-            pin: 7, io, "XTAL1/PB4", 700, 500, 600, 500
-            pin: 8, io, "XTAL2/PB5", 700, 600, 600, 600
-            pin: 9, io, "PB6", 700, 700, 600, 700
-            pin: 10, io, "~{RESET}/PB7", 700, 800, 600, 800
-            pin: 11, io, "PA7", 700, -100, 600, -100
-            pin: 12, io, "PA6", 700, -200, 600, -200
-            pin: 13, io, "PA5", 700, -300, 600, -300
-            pin: 14, io, "PA4", 700, -400, 600, -400
-            pin: 15, power, "AVCC", 100, -1100, 100, -1000
-            pin: 16, power, "AGND", 100, 1100, 100, 1000
-            pin: 17, io, "AREF/PA3", 700, -500, 600, -500
-            pin: 18, io, "PA2", 700, -600, 600, -600
-            pin: 19, io, "PA1", 700, -700, 600, -700
-            pin: 20, io, "PA0", 700, -800, 600, -800
-            label: params.refdes, -600, -1050, anchor="center", vanchor="center"
+            pin: 1, "PB0", "io", 700, 100, 600, 100
+            pin: 2, "PB1", "io", 700, 200, 600, 200
+            pin: 3, "PB2", "io", 700, 300, 600, 300
+            pin: 4, "PB3", "io", 700, 400, 600, 400
+            pin: 5, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 6, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 7, "XTAL1/PB4", "io", 700, 500, 600, 500
+            pin: 8, "XTAL2/PB5", "io", 700, 600, 600, 600
+            pin: 9, "PB6", "io", 700, 700, 600, 700
+            pin: 10, "~{RESET}/PB7", "io", 700, 800, 600, 800
+            pin: 11, "PA7", "io", 700, -100, 600, -100
+            pin: 12, "PA6", "io", 700, -200, 600, -200
+            pin: 13, "PA5", "io", 700, -300, 600, -300
+            pin: 14, "PA4", "io", 700, -400, 600, -400
+            pin: 15, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 16, "AGND", "power_reference", 100, 1100, 100, 1000
+            pin: 17, "AREF/PA3", "io", 700, -500, 600, -500
+            pin: 18, "PA2", "io", 700, -600, 600, -600
+            pin: 19, "PA1", "io", 700, -700, 600, -700
+            pin: 20, "PA0", "io", 700, -800, 600, -800
+            label: params.refdes, -600, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-20_W7.62mm"
             description: "10MHz, 4kB Flash, 256B SRAM, 256B EEPROM, DIP-20"
@@ -1561,29 +1561,29 @@ def ATtiny461VNegative10S():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1000, 1200, 2000
-            pin: 1, io, "PB0", 700, 100, 600, 100
-            pin: 2, io, "PB1", 700, 200, 600, 200
-            pin: 3, io, "PB2", 700, 300, 600, 300
-            pin: 4, io, "PB3", 700, 400, 600, 400
-            pin: 5, power, "VCC", 0, -1100, 0, -1000
-            pin: 6, power, "GND", 0, 1100, 0, 1000
-            pin: 7, io, "XTAL1/PB4", 700, 500, 600, 500
-            pin: 8, io, "XTAL2/PB5", 700, 600, 600, 600
-            pin: 9, io, "PB6", 700, 700, 600, 700
-            pin: 10, io, "~{RESET}/PB7", 700, 800, 600, 800
-            pin: 11, io, "PA7", 700, -100, 600, -100
-            pin: 12, io, "PA6", 700, -200, 600, -200
-            pin: 13, io, "PA5", 700, -300, 600, -300
-            pin: 14, io, "PA4", 700, -400, 600, -400
-            pin: 15, power, "AVCC", 100, -1100, 100, -1000
-            pin: 16, power, "AGND", 100, 1100, 100, 1000
-            pin: 17, io, "AREF/PA3", 700, -500, 600, -500
-            pin: 18, io, "PA2", 700, -600, 600, -600
-            pin: 19, io, "PA1", 700, -700, 600, -700
-            pin: 20, io, "PA0", 700, -800, 600, -800
-            label: params.refdes, -600, -1050, anchor="center", vanchor="center"
+            pin: 1, "PB0", "io", 700, 100, 600, 100
+            pin: 2, "PB1", "io", 700, 200, 600, 200
+            pin: 3, "PB2", "io", 700, 300, 600, 300
+            pin: 4, "PB3", "io", 700, 400, 600, 400
+            pin: 5, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 6, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 7, "XTAL1/PB4", "io", 700, 500, 600, 500
+            pin: 8, "XTAL2/PB5", "io", 700, 600, 600, 600
+            pin: 9, "PB6", "io", 700, 700, 600, 700
+            pin: 10, "~{RESET}/PB7", "io", 700, 800, 600, 800
+            pin: 11, "PA7", "io", 700, -100, 600, -100
+            pin: 12, "PA6", "io", 700, -200, 600, -200
+            pin: 13, "PA5", "io", 700, -300, 600, -300
+            pin: 14, "PA4", "io", 700, -400, 600, -400
+            pin: 15, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 16, "AGND", "power_reference", 100, 1100, 100, 1000
+            pin: 17, "AREF/PA3", "io", 700, -500, 600, -500
+            pin: 18, "PA2", "io", 700, -600, 600, -600
+            pin: 19, "PA1", "io", 700, -700, 600, -700
+            pin: 20, "PA0", "io", 700, -800, 600, -800
+            label: params.refdes, -600, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "10MHz, 4kB Flash, 256B SRAM, 256B EEPROM, SOIC-20"
@@ -1596,40 +1596,40 @@ def ATtiny48NegativeA():
     return create component:
         pins: 31
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1700, 1000, 3400
-            pin: 1, io, "PD3", 600, 1100, 500, 1100
-            pin: 2, io, "PD4", 600, 1200, 500, 1200
-            pin: 3, io, "PA2", 600, -1300, 500, -1300
-            pin: 4, power, "VCC", 0, -1800, 0, -1700
-            pin: 5, power, "GND", 0, 1800, 0, 1700
-            pin: 6, io, "PA3", 600, -1200, 500, -1200
-            pin: 7, io, "PB6", 600, -400, 500, -400
-            pin: 8, io, "PB7", 600, -300, 500, -300
-            pin: 9, io, "PD5", 600, 1300, 500, 1300
-            pin: 10, io, "PD6", 600, 1400, 500, 1400
-            pin: 11, io, "PD7", 600, 1500, 500, 1500
-            pin: 12, io, "PB0", 600, -1000, 500, -1000
-            pin: 13, io, "PB1", 600, -900, 500, -900
-            pin: 14, io, "PB2", 600, -800, 500, -800
-            pin: 15, io, "PB3", 600, -700, 500, -700
-            pin: 16, io, "PB4", 600, -600, 500, -600
-            pin: 17, io, "PB5", 600, -500, 500, -500
-            pin: 18, power, "AVCC", 100, -1800, 100, -1700
-            pin: 19, io, "PA0", 600, -1500, 500, -1500
-            pin: 20, io, "PC7", 600, 600, 500, 600
-            pin: 22, io, "PA1", 600, -1400, 500, -1400
-            pin: 23, io, "PC0", 600, -100, 500, -100
-            pin: 24, io, "PC1", 600, 0, 500, 0
-            pin: 25, io, "PC2", 600, 100, 500, 100
-            pin: 26, io, "PC3", 600, 200, 500, 200
-            pin: 27, io, "PC4", 600, 300, 500, 300
-            pin: 28, io, "PC5", 600, 400, 500, 400
-            pin: 29, io, "~{RESET}/PC6", 600, 500, 500, 500
-            pin: 30, io, "PD0", 600, 800, 500, 800
-            pin: 31, io, "PD1", 600, 900, 500, 900
-            pin: 32, io, "PD2", 600, 1000, 500, 1000
-            label: params.refdes, -500, -1750, anchor="center", vanchor="center"
+            pin: 1, "PD3", "io", 600, 1100, 500, 1100
+            pin: 2, "PD4", "io", 600, 1200, 500, 1200
+            pin: 3, "PA2", "io", 600, -1300, 500, -1300
+            pin: 4, "VCC", "power_input", 0, -1800, 0, -1700
+            pin: 5, "GND", "power_reference", 0, 1800, 0, 1700
+            pin: 6, "PA3", "io", 600, -1200, 500, -1200
+            pin: 7, "PB6", "io", 600, -400, 500, -400
+            pin: 8, "PB7", "io", 600, -300, 500, -300
+            pin: 9, "PD5", "io", 600, 1300, 500, 1300
+            pin: 10, "PD6", "io", 600, 1400, 500, 1400
+            pin: 11, "PD7", "io", 600, 1500, 500, 1500
+            pin: 12, "PB0", "io", 600, -1000, 500, -1000
+            pin: 13, "PB1", "io", 600, -900, 500, -900
+            pin: 14, "PB2", "io", 600, -800, 500, -800
+            pin: 15, "PB3", "io", 600, -700, 500, -700
+            pin: 16, "PB4", "io", 600, -600, 500, -600
+            pin: 17, "PB5", "io", 600, -500, 500, -500
+            pin: 18, "AVCC", "power_input", 100, -1800, 100, -1700
+            pin: 19, "PA0", "io", 600, -1500, 500, -1500
+            pin: 20, "PC7", "io", 600, 600, 500, 600
+            pin: 22, "PA1", "io", 600, -1400, 500, -1400
+            pin: 23, "PC0", "io", 600, -100, 500, -100
+            pin: 24, "PC1", "io", 600, 0, 500, 0
+            pin: 25, "PC2", "io", 600, 100, 500, 100
+            pin: 26, "PC3", "io", 600, 200, 500, 200
+            pin: 27, "PC4", "io", 600, 300, 500, 300
+            pin: 28, "PC5", "io", 600, 400, 500, 400
+            pin: 29, "~{RESET}/PC6", "io", 600, 500, 500, 500
+            pin: 30, "PD0", "io", 600, 800, 500, 800
+            pin: 31, "PD1", "io", 600, 900, 500, 900
+            pin: 32, "PD2", "io", 600, 1000, 500, 1000
+            label: params.refdes, -500, -1750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:TQFP-32_7x7mm_P0.8mm"
             description: "12MHz, 4kB Flash, 256B SRAM, 64B EEPROM, TQFP-32"
@@ -1642,40 +1642,40 @@ def ATtiny48NegativeCC():
     return create component:
         pins: 31
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1700, 1000, 3400
-            pin: 1, power, "VCC", 0, -1800, 0, -1700
-            pin: 2, power, "GND", 0, 1800, 0, 1700
-            pin: 3, power, "AVCC", 100, -1800, 100, -1700
-            pin: 4, io, "PA0", 600, -1500, 500, -1500
-            pin: 5, io, "PA1", 600, -1400, 500, -1400
-            pin: 6, io, "PA2", 600, -1300, 500, -1300
-            pin: 7, io, "PA3", 600, -1200, 500, -1200
-            pin: 8, io, "PB0", 600, -1000, 500, -1000
-            pin: 9, io, "PB1", 600, -900, 500, -900
-            pin: 10, io, "PB2", 600, -800, 500, -800
-            pin: 11, io, "PB3", 600, -700, 500, -700
-            pin: 12, io, "PB4", 600, -600, 500, -600
-            pin: 13, io, "PB5", 600, -500, 500, -500
-            pin: 14, io, "PB6", 600, -400, 500, -400
-            pin: 15, io, "PB7", 600, -300, 500, -300
-            pin: 16, io, "PC0", 600, -100, 500, -100
-            pin: 17, io, "PC1", 600, 0, 500, 0
-            pin: 18, io, "PC2", 600, 100, 500, 100
-            pin: 19, io, "PC3", 600, 200, 500, 200
-            pin: 20, io, "PC4", 600, 300, 500, 300
-            pin: 21, io, "PC5", 600, 400, 500, 400
-            pin: 22, io, "~{RESET}/PC6", 600, 500, 500, 500
-            pin: 23, io, "PC7", 600, 600, 500, 600
-            pin: 24, io, "PD0", 600, 800, 500, 800
-            pin: 25, io, "PD1", 600, 900, 500, 900
-            pin: 26, io, "PD2", 600, 1000, 500, 1000
-            pin: 27, io, "PD3", 600, 1100, 500, 1100
-            pin: 28, io, "PD4", 600, 1200, 500, 1200
-            pin: 29, io, "PD5", 600, 1300, 500, 1300
-            pin: 30, io, "PD6", 600, 1400, 500, 1400
-            pin: 31, io, "PD7", 600, 1500, 500, 1500
-            label: params.refdes, -500, -1750, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -1800, 0, -1700
+            pin: 2, "GND", "power_reference", 0, 1800, 0, 1700
+            pin: 3, "AVCC", "power_input", 100, -1800, 100, -1700
+            pin: 4, "PA0", "io", 600, -1500, 500, -1500
+            pin: 5, "PA1", "io", 600, -1400, 500, -1400
+            pin: 6, "PA2", "io", 600, -1300, 500, -1300
+            pin: 7, "PA3", "io", 600, -1200, 500, -1200
+            pin: 8, "PB0", "io", 600, -1000, 500, -1000
+            pin: 9, "PB1", "io", 600, -900, 500, -900
+            pin: 10, "PB2", "io", 600, -800, 500, -800
+            pin: 11, "PB3", "io", 600, -700, 500, -700
+            pin: 12, "PB4", "io", 600, -600, 500, -600
+            pin: 13, "PB5", "io", 600, -500, 500, -500
+            pin: 14, "PB6", "io", 600, -400, 500, -400
+            pin: 15, "PB7", "io", 600, -300, 500, -300
+            pin: 16, "PC0", "io", 600, -100, 500, -100
+            pin: 17, "PC1", "io", 600, 0, 500, 0
+            pin: 18, "PC2", "io", 600, 100, 500, 100
+            pin: 19, "PC3", "io", 600, 200, 500, 200
+            pin: 20, "PC4", "io", 600, 300, 500, 300
+            pin: 21, "PC5", "io", 600, 400, 500, 400
+            pin: 22, "~{RESET}/PC6", "io", 600, 500, 500, 500
+            pin: 23, "PC7", "io", 600, 600, 500, 600
+            pin: 24, "PD0", "io", 600, 800, 500, 800
+            pin: 25, "PD1", "io", 600, 900, 500, 900
+            pin: 26, "PD2", "io", 600, 1000, 500, 1000
+            pin: 27, "PD3", "io", 600, 1100, 500, 1100
+            pin: 28, "PD4", "io", 600, 1200, 500, 1200
+            pin: 29, "PD5", "io", 600, 1300, 500, 1300
+            pin: 30, "PD6", "io", 600, 1400, 500, 1400
+            pin: 31, "PD7", "io", 600, 1500, 500, 1500
+            label: params.refdes, -500, -1750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:UFBGA-32_4.0x4.0mm_Layout6x6_P0.5mm"
             description: "12MHz, 4kB Flash, 256B SRAM, 64B EEPROM, UFBGA-32"
@@ -1688,40 +1688,40 @@ def ATtiny48NegativeM():
     return create component:
         pins: 31
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1700, 1000, 3400
-            pin: 1, io, "PD3", 600, 1100, 500, 1100
-            pin: 2, io, "PD4", 600, 1200, 500, 1200
-            pin: 3, io, "PA2", 600, -1300, 500, -1300
-            pin: 4, power, "VCC", 0, -1800, 0, -1700
-            pin: 5, power, "GND", 0, 1800, 0, 1700
-            pin: 6, io, "PA3", 600, -1200, 500, -1200
-            pin: 7, io, "PB6", 600, -400, 500, -400
-            pin: 8, io, "PB7", 600, -300, 500, -300
-            pin: 9, io, "PD5", 600, 1300, 500, 1300
-            pin: 10, io, "PD6", 600, 1400, 500, 1400
-            pin: 11, io, "PD7", 600, 1500, 500, 1500
-            pin: 12, io, "PB0", 600, -1000, 500, -1000
-            pin: 13, io, "PB1", 600, -900, 500, -900
-            pin: 14, io, "PB2", 600, -800, 500, -800
-            pin: 15, io, "PB3", 600, -700, 500, -700
-            pin: 16, io, "PB4", 600, -600, 500, -600
-            pin: 17, io, "PB5", 600, -500, 500, -500
-            pin: 18, power, "AVCC", 100, -1800, 100, -1700
-            pin: 19, io, "PA0", 600, -1500, 500, -1500
-            pin: 20, io, "PC7", 600, 600, 500, 600
-            pin: 22, io, "PA1", 600, -1400, 500, -1400
-            pin: 23, io, "PC0", 600, -100, 500, -100
-            pin: 24, io, "PC1", 600, 0, 500, 0
-            pin: 25, io, "PC2", 600, 100, 500, 100
-            pin: 26, io, "PC3", 600, 200, 500, 200
-            pin: 27, io, "PC4", 600, 300, 500, 300
-            pin: 28, io, "PC5", 600, 400, 500, 400
-            pin: 29, io, "~{RESET}/PC6", 600, 500, 500, 500
-            pin: 30, io, "PD0", 600, 800, 500, 800
-            pin: 31, io, "PD1", 600, 900, 500, 900
-            pin: 32, io, "PD2", 600, 1000, 500, 1000
-            label: params.refdes, -500, -1750, anchor="center", vanchor="center"
+            pin: 1, "PD3", "io", 600, 1100, 500, 1100
+            pin: 2, "PD4", "io", 600, 1200, 500, 1200
+            pin: 3, "PA2", "io", 600, -1300, 500, -1300
+            pin: 4, "VCC", "power_input", 0, -1800, 0, -1700
+            pin: 5, "GND", "power_reference", 0, 1800, 0, 1700
+            pin: 6, "PA3", "io", 600, -1200, 500, -1200
+            pin: 7, "PB6", "io", 600, -400, 500, -400
+            pin: 8, "PB7", "io", 600, -300, 500, -300
+            pin: 9, "PD5", "io", 600, 1300, 500, 1300
+            pin: 10, "PD6", "io", 600, 1400, 500, 1400
+            pin: 11, "PD7", "io", 600, 1500, 500, 1500
+            pin: 12, "PB0", "io", 600, -1000, 500, -1000
+            pin: 13, "PB1", "io", 600, -900, 500, -900
+            pin: 14, "PB2", "io", 600, -800, 500, -800
+            pin: 15, "PB3", "io", 600, -700, 500, -700
+            pin: 16, "PB4", "io", 600, -600, 500, -600
+            pin: 17, "PB5", "io", 600, -500, 500, -500
+            pin: 18, "AVCC", "power_input", 100, -1800, 100, -1700
+            pin: 19, "PA0", "io", 600, -1500, 500, -1500
+            pin: 20, "PC7", "io", 600, 600, 500, 600
+            pin: 22, "PA1", "io", 600, -1400, 500, -1400
+            pin: 23, "PC0", "io", 600, -100, 500, -100
+            pin: 24, "PC1", "io", 600, 0, 500, 0
+            pin: 25, "PC2", "io", 600, 100, 500, 100
+            pin: 26, "PC3", "io", 600, 200, 500, 200
+            pin: 27, "PC4", "io", 600, 300, 500, 300
+            pin: 28, "PC5", "io", 600, 400, 500, 400
+            pin: 29, "~{RESET}/PC6", "io", 600, 500, 500, 500
+            pin: 30, "PD0", "io", 600, 800, 500, 800
+            pin: 31, "PD1", "io", 600, 900, 500, 900
+            pin: 32, "PD2", "io", 600, 1000, 500, 1000
+            label: params.refdes, -500, -1750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "12MHz, 4kB Flash, 256B SRAM, 64B EEPROM, QFN-32"
@@ -1734,36 +1734,36 @@ def ATtiny48NegativeMM():
     return create component:
         pins: 27
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1500, 1000, 3000
-            pin: 1, io, "PD3", 600, 800, 500, 800
-            pin: 2, io, "PD4", 600, 900, 500, 900
-            pin: 3, power, "VCC", 0, -1600, 0, -1500
-            pin: 4, power, "GND", 0, 1600, 0, 1500
-            pin: 5, io, "PB6", 600, -700, 500, -700
-            pin: 6, io, "PB7", 600, -600, 500, -600
-            pin: 7, io, "PD5", 600, 1000, 500, 1000
-            pin: 8, io, "PD6", 600, 1100, 500, 1100
-            pin: 9, io, "PD7", 600, 1200, 500, 1200
-            pin: 10, io, "PB0", 600, -1300, 500, -1300
-            pin: 11, io, "PB1", 600, -1200, 500, -1200
-            pin: 12, io, "PB2", 600, -1100, 500, -1100
-            pin: 13, io, "PB3", 600, -1000, 500, -1000
-            pin: 14, io, "PB4", 600, -900, 500, -900
-            pin: 15, io, "PB5", 600, -800, 500, -800
-            pin: 16, power, "AVCC", 100, -1600, 100, -1500
-            pin: 17, io, "PC7", 600, 300, 500, 300
-            pin: 19, io, "PC0", 600, -400, 500, -400
-            pin: 20, io, "PC1", 600, -300, 500, -300
-            pin: 21, io, "PC2", 600, -200, 500, -200
-            pin: 22, io, "PC3", 600, -100, 500, -100
-            pin: 23, io, "PC4", 600, 0, 500, 0
-            pin: 24, io, "PC5", 600, 100, 500, 100
-            pin: 25, io, "~{RESET}/PC6", 600, 200, 500, 200
-            pin: 26, io, "PD0", 600, 500, 500, 500
-            pin: 27, io, "PD1", 600, 600, 500, 600
-            pin: 28, io, "PD2", 600, 700, 500, 700
-            label: params.refdes, -500, -1550, anchor="center", vanchor="center"
+            pin: 1, "PD3", "io", 600, 800, 500, 800
+            pin: 2, "PD4", "io", 600, 900, 500, 900
+            pin: 3, "VCC", "power_input", 0, -1600, 0, -1500
+            pin: 4, "GND", "power_reference", 0, 1600, 0, 1500
+            pin: 5, "PB6", "io", 600, -700, 500, -700
+            pin: 6, "PB7", "io", 600, -600, 500, -600
+            pin: 7, "PD5", "io", 600, 1000, 500, 1000
+            pin: 8, "PD6", "io", 600, 1100, 500, 1100
+            pin: 9, "PD7", "io", 600, 1200, 500, 1200
+            pin: 10, "PB0", "io", 600, -1300, 500, -1300
+            pin: 11, "PB1", "io", 600, -1200, 500, -1200
+            pin: 12, "PB2", "io", 600, -1100, 500, -1100
+            pin: 13, "PB3", "io", 600, -1000, 500, -1000
+            pin: 14, "PB4", "io", 600, -900, 500, -900
+            pin: 15, "PB5", "io", 600, -800, 500, -800
+            pin: 16, "AVCC", "power_input", 100, -1600, 100, -1500
+            pin: 17, "PC7", "io", 600, 300, 500, 300
+            pin: 19, "PC0", "io", 600, -400, 500, -400
+            pin: 20, "PC1", "io", 600, -300, 500, -300
+            pin: 21, "PC2", "io", 600, -200, 500, -200
+            pin: 22, "PC3", "io", 600, -100, 500, -100
+            pin: 23, "PC4", "io", 600, 0, 500, 0
+            pin: 24, "PC5", "io", 600, 100, 500, 100
+            pin: 25, "~{RESET}/PC6", "io", 600, 200, 500, 200
+            pin: 26, "PD0", "io", 600, 500, 500, 500
+            pin: 27, "PD1", "io", 600, 600, 500, 600
+            pin: 28, "PD2", "io", 600, 700, 500, 700
+            label: params.refdes, -500, -1550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-28-1EP_4x4mm_P0.45mm_EP2.4x2.4mm"
             description: "12MHz, 4kB Flash, 256B SRAM, 64B EEPROM, QFN-28"
@@ -1776,36 +1776,36 @@ def ATtiny48NegativeP():
     return create component:
         pins: 27
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1500, 1000, 3000
-            pin: 1, io, "~{RESET}/PC6", 600, 200, 500, 200
-            pin: 2, io, "PD0", 600, 500, 500, 500
-            pin: 3, io, "PD1", 600, 600, 500, 600
-            pin: 4, io, "PD2", 600, 700, 500, 700
-            pin: 5, io, "PD3", 600, 800, 500, 800
-            pin: 6, io, "PD4", 600, 900, 500, 900
-            pin: 7, power, "VCC", 0, -1600, 0, -1500
-            pin: 8, power, "GND", 0, 1600, 0, 1500
-            pin: 9, io, "PB6", 600, -700, 500, -700
-            pin: 10, io, "PB7", 600, -600, 500, -600
-            pin: 11, io, "PD5", 600, 1000, 500, 1000
-            pin: 12, io, "PD6", 600, 1100, 500, 1100
-            pin: 13, io, "PD7", 600, 1200, 500, 1200
-            pin: 14, io, "PB0", 600, -1300, 500, -1300
-            pin: 15, io, "PB1", 600, -1200, 500, -1200
-            pin: 16, io, "PB2", 600, -1100, 500, -1100
-            pin: 17, io, "PB3", 600, -1000, 500, -1000
-            pin: 18, io, "PB4", 600, -900, 500, -900
-            pin: 19, io, "PB5", 600, -800, 500, -800
-            pin: 20, power, "AVCC", 100, -1600, 100, -1500
-            pin: 21, io, "PC7", 600, 300, 500, 300
-            pin: 23, io, "PC0", 600, -400, 500, -400
-            pin: 24, io, "PC1", 600, -300, 500, -300
-            pin: 25, io, "PC2", 600, -200, 500, -200
-            pin: 26, io, "PC3", 600, -100, 500, -100
-            pin: 27, io, "PC4", 600, 0, 500, 0
-            pin: 28, io, "PC5", 600, 100, 500, 100
-            label: params.refdes, -500, -1550, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}/PC6", "io", 600, 200, 500, 200
+            pin: 2, "PD0", "io", 600, 500, 500, 500
+            pin: 3, "PD1", "io", 600, 600, 500, 600
+            pin: 4, "PD2", "io", 600, 700, 500, 700
+            pin: 5, "PD3", "io", 600, 800, 500, 800
+            pin: 6, "PD4", "io", 600, 900, 500, 900
+            pin: 7, "VCC", "power_input", 0, -1600, 0, -1500
+            pin: 8, "GND", "power_reference", 0, 1600, 0, 1500
+            pin: 9, "PB6", "io", 600, -700, 500, -700
+            pin: 10, "PB7", "io", 600, -600, 500, -600
+            pin: 11, "PD5", "io", 600, 1000, 500, 1000
+            pin: 12, "PD6", "io", 600, 1100, 500, 1100
+            pin: 13, "PD7", "io", 600, 1200, 500, 1200
+            pin: 14, "PB0", "io", 600, -1300, 500, -1300
+            pin: 15, "PB1", "io", 600, -1200, 500, -1200
+            pin: 16, "PB2", "io", 600, -1100, 500, -1100
+            pin: 17, "PB3", "io", 600, -1000, 500, -1000
+            pin: 18, "PB4", "io", 600, -900, 500, -900
+            pin: 19, "PB5", "io", 600, -800, 500, -800
+            pin: 20, "AVCC", "power_input", 100, -1600, 100, -1500
+            pin: 21, "PC7", "io", 600, 300, 500, 300
+            pin: 23, "PC0", "io", 600, -400, 500, -400
+            pin: 24, "PC1", "io", 600, -300, 500, -300
+            pin: 25, "PC2", "io", 600, -200, 500, -200
+            pin: 26, "PC3", "io", 600, -100, 500, -100
+            pin: 27, "PC4", "io", 600, 0, 500, 0
+            pin: 28, "PC5", "io", 600, 100, 500, 100
+            label: params.refdes, -500, -1550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-28_W7.62mm"
             description: "12MHz, 4kB Flash, 256B SRAM, 64B EEPROM, DIP-28"
@@ -1818,33 +1818,33 @@ def ATtiny807NegativeM():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, io, "PA2", 600, -600, 500, -600
-            pin: 2, io, "PA3", 600, -500, 500, -500
-            pin: 3, power, "GND", 0, 1100, 0, 1000
-            pin: 4, power, "VCC", 0, -1100, 0, -1000
-            pin: 5, io, "PA4", 600, -400, 500, -400
-            pin: 6, io, "PA5", 600, -300, 500, -300
-            pin: 7, io, "PA6", 600, -200, 500, -200
-            pin: 8, io, "PA7", 600, -100, 500, -100
-            pin: 9, io, "PB7", 600, 800, 500, 800
-            pin: 10, io, "PB6", 600, 700, 500, 700
-            pin: 11, io, "PB5", 600, 600, 500, 600
-            pin: 12, io, "PB4", 600, 500, 500, 500
-            pin: 13, io, "PB3", 600, 400, 500, 400
-            pin: 14, io, "PB2", 600, 300, 500, 300
-            pin: 15, io, "PB1", 600, 200, 500, 200
-            pin: 16, io, "PB0", 600, 100, 500, 100
-            pin: 17, io, "PC0", -600, 100, -500, 100
-            pin: 18, io, "PC1", -600, 200, -500, 200
-            pin: 19, io, "PC2", -600, 300, -500, 300
-            pin: 20, io, "PC3", -600, 400, -500, 400
-            pin: 21, io, "PC4", -600, 500, -500, 500
-            pin: 22, io, "PC5", -600, 600, -500, 600
-            pin: 23, io, "~{RESET}/PA0", 600, -800, 500, -800
-            pin: 24, io, "PA1", 600, -700, 500, -700
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "PA2", "io", 600, -600, 500, -600
+            pin: 2, "PA3", "io", 600, -500, 500, -500
+            pin: 3, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 4, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 5, "PA4", "io", 600, -400, 500, -400
+            pin: 6, "PA5", "io", 600, -300, 500, -300
+            pin: 7, "PA6", "io", 600, -200, 500, -200
+            pin: 8, "PA7", "io", 600, -100, 500, -100
+            pin: 9, "PB7", "io", 600, 800, 500, 800
+            pin: 10, "PB6", "io", 600, 700, 500, 700
+            pin: 11, "PB5", "io", 600, 600, 500, 600
+            pin: 12, "PB4", "io", 600, 500, 500, 500
+            pin: 13, "PB3", "io", 600, 400, 500, 400
+            pin: 14, "PB2", "io", 600, 300, 500, 300
+            pin: 15, "PB1", "io", 600, 200, 500, 200
+            pin: 16, "PB0", "io", 600, 100, 500, 100
+            pin: 17, "PC0", "io", -600, 100, -500, 100
+            pin: 18, "PC1", "io", -600, 200, -500, 200
+            pin: 19, "PC2", "io", -600, 300, -500, 300
+            pin: 20, "PC3", "io", -600, 400, -500, 400
+            pin: 21, "PC4", "io", -600, 500, -500, 500
+            pin: 22, "PC5", "io", -600, 600, -500, 600
+            pin: 23, "~{RESET}/PA0", "io", 600, -800, 500, -800
+            pin: 24, "PA1", "io", 600, -700, 500, -700
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
             description: "20MHz, 8kB Flash, 512B SRAM, 128B EEPROM, VQFN-24"
@@ -1857,40 +1857,40 @@ def ATtiny828NegativeA():
     return create component:
         pins: 31
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, io, "PC2", -600, 300, -500, 300
-            pin: 2, io, "PC3", -600, 400, -500, 400
-            pin: 3, io, "PC4", -600, 500, -500, 500
-            pin: 4, power, "VCC", 0, -1100, 0, -1000
-            pin: 5, power, "GND", 0, 1100, 0, 1000
-            pin: 6, io, "PC5", -600, 600, -500, 600
-            pin: 7, io, "PC6", -600, 700, -500, 700
-            pin: 8, io, "PC7", -600, 800, -500, 800
-            pin: 9, io, "PA0", 600, -800, 500, -800
-            pin: 10, io, "PA1", 600, -700, 500, -700
-            pin: 11, io, "PA2", 600, -600, 500, -600
-            pin: 12, io, "PA3", 600, -500, 500, -500
-            pin: 13, io, "PA4", 600, -400, 500, -400
-            pin: 14, io, "PA5", 600, -300, 500, -300
-            pin: 15, io, "PA6", 600, -200, 500, -200
-            pin: 16, io, "PA7", 600, -100, 500, -100
-            pin: 17, io, "PB0", 600, 100, 500, 100
-            pin: 18, power, "AVCC", 100, -1100, 100, -1000
-            pin: 19, io, "PB1", 600, 200, 500, 200
-            pin: 20, io, "PB2", 600, 300, 500, 300
-            pin: 22, io, "PB3", 600, 400, 500, 400
-            pin: 23, io, "PB4", 600, 500, 500, 500
-            pin: 24, io, "PB5", 600, 600, 500, 600
-            pin: 25, io, "PB6", 600, 700, 500, 700
-            pin: 26, io, "PB7", 600, 800, 500, 800
-            pin: 27, io, "PD0", -600, -800, -500, -800
-            pin: 28, io, "PD1", -600, -700, -500, -700
-            pin: 29, io, "PD2/~{RESET}", -600, -600, -500, -600
-            pin: 30, io, "PD3", -600, -500, -500, -500
-            pin: 31, io, "PC0", -600, 100, -500, 100
-            pin: 32, io, "PC1", -600, 200, -500, 200
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "PC2", "io", -600, 300, -500, 300
+            pin: 2, "PC3", "io", -600, 400, -500, 400
+            pin: 3, "PC4", "io", -600, 500, -500, 500
+            pin: 4, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 5, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 6, "PC5", "io", -600, 600, -500, 600
+            pin: 7, "PC6", "io", -600, 700, -500, 700
+            pin: 8, "PC7", "io", -600, 800, -500, 800
+            pin: 9, "PA0", "io", 600, -800, 500, -800
+            pin: 10, "PA1", "io", 600, -700, 500, -700
+            pin: 11, "PA2", "io", 600, -600, 500, -600
+            pin: 12, "PA3", "io", 600, -500, 500, -500
+            pin: 13, "PA4", "io", 600, -400, 500, -400
+            pin: 14, "PA5", "io", 600, -300, 500, -300
+            pin: 15, "PA6", "io", 600, -200, 500, -200
+            pin: 16, "PA7", "io", 600, -100, 500, -100
+            pin: 17, "PB0", "io", 600, 100, 500, 100
+            pin: 18, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 19, "PB1", "io", 600, 200, 500, 200
+            pin: 20, "PB2", "io", 600, 300, 500, 300
+            pin: 22, "PB3", "io", 600, 400, 500, 400
+            pin: 23, "PB4", "io", 600, 500, 500, 500
+            pin: 24, "PB5", "io", 600, 600, 500, 600
+            pin: 25, "PB6", "io", 600, 700, 500, 700
+            pin: 26, "PB7", "io", 600, 800, 500, 800
+            pin: 27, "PD0", "io", -600, -800, -500, -800
+            pin: 28, "PD1", "io", -600, -700, -500, -700
+            pin: 29, "PD2/~{RESET}", "io", -600, -600, -500, -600
+            pin: 30, "PD3", "io", -600, -500, -500, -500
+            pin: 31, "PC0", "io", -600, 100, -500, 100
+            pin: 32, "PC1", "io", -600, 200, -500, 200
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:TQFP-32_7x7mm_P0.8mm"
             description: "20MHz, 8kB Flash, 512B SRAM, 256B EEPROM, debugWIRE, TQFP-32"
@@ -1903,40 +1903,40 @@ def ATtiny828NegativeM():
     return create component:
         pins: 31
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, io, "PC2", -600, 300, -500, 300
-            pin: 2, io, "PC3", -600, 400, -500, 400
-            pin: 3, io, "PC4", -600, 500, -500, 500
-            pin: 4, power, "VCC", 0, -1100, 0, -1000
-            pin: 5, power, "GND", 0, 1100, 0, 1000
-            pin: 6, io, "PC5", -600, 600, -500, 600
-            pin: 7, io, "PC6", -600, 700, -500, 700
-            pin: 8, io, "PC7", -600, 800, -500, 800
-            pin: 9, io, "PA0", 600, -800, 500, -800
-            pin: 10, io, "PA1", 600, -700, 500, -700
-            pin: 11, io, "PA2", 600, -600, 500, -600
-            pin: 12, io, "PA3", 600, -500, 500, -500
-            pin: 13, io, "PA4", 600, -400, 500, -400
-            pin: 14, io, "PA5", 600, -300, 500, -300
-            pin: 15, io, "PA6", 600, -200, 500, -200
-            pin: 16, io, "PA7", 600, -100, 500, -100
-            pin: 17, io, "PB0", 600, 100, 500, 100
-            pin: 18, power, "AVCC", 100, -1100, 100, -1000
-            pin: 19, io, "PB1", 600, 200, 500, 200
-            pin: 20, io, "PB2", 600, 300, 500, 300
-            pin: 22, io, "PB3", 600, 400, 500, 400
-            pin: 23, io, "PB4", 600, 500, 500, 500
-            pin: 24, io, "PB5", 600, 600, 500, 600
-            pin: 25, io, "PB6", 600, 700, 500, 700
-            pin: 26, io, "PB7", 600, 800, 500, 800
-            pin: 27, io, "PD0", -600, -800, -500, -800
-            pin: 28, io, "PD1", -600, -700, -500, -700
-            pin: 29, io, "PD2/~{RESET}", -600, -600, -500, -600
-            pin: 30, io, "PD3", -600, -500, -500, -500
-            pin: 31, io, "PC0", -600, 100, -500, 100
-            pin: 32, io, "PC1", -600, 200, -500, 200
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "PC2", "io", -600, 300, -500, 300
+            pin: 2, "PC3", "io", -600, 400, -500, 400
+            pin: 3, "PC4", "io", -600, 500, -500, 500
+            pin: 4, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 5, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 6, "PC5", "io", -600, 600, -500, 600
+            pin: 7, "PC6", "io", -600, 700, -500, 700
+            pin: 8, "PC7", "io", -600, 800, -500, 800
+            pin: 9, "PA0", "io", 600, -800, 500, -800
+            pin: 10, "PA1", "io", 600, -700, 500, -700
+            pin: 11, "PA2", "io", 600, -600, 500, -600
+            pin: 12, "PA3", "io", 600, -500, 500, -500
+            pin: 13, "PA4", "io", 600, -400, 500, -400
+            pin: 14, "PA5", "io", 600, -300, 500, -300
+            pin: 15, "PA6", "io", 600, -200, 500, -200
+            pin: 16, "PA7", "io", 600, -100, 500, -100
+            pin: 17, "PB0", "io", 600, 100, 500, 100
+            pin: 18, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 19, "PB1", "io", 600, 200, 500, 200
+            pin: 20, "PB2", "io", 600, 300, 500, 300
+            pin: 22, "PB3", "io", 600, 400, 500, 400
+            pin: 23, "PB4", "io", 600, 500, 500, 500
+            pin: 24, "PB5", "io", 600, 600, 500, 600
+            pin: 25, "PB6", "io", 600, 700, 500, 700
+            pin: 26, "PB7", "io", 600, 800, 500, 800
+            pin: 27, "PD0", "io", -600, -800, -500, -800
+            pin: 28, "PD1", "io", -600, -700, -500, -700
+            pin: 29, "PD2/~{RESET}", "io", -600, -600, -500, -600
+            pin: 30, "PD3", "io", -600, -500, -500, -500
+            pin: 31, "PC0", "io", -600, 100, -500, 100
+            pin: 32, "PC1", "io", -600, 200, -500, 200
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "20MHz, 8kB Flash, 512B SRAM, 256B EEPROM, debugWIRE, QFN-32"
@@ -1949,29 +1949,29 @@ def ATtiny87NegativeM():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1000, 1200, 2000
-            pin: 3, io, "PA3", 700, -500, 600, -500
-            pin: 4, power, "AVCC", 100, -1100, 100, -1000
-            pin: 5, power, "AGND", 100, 1100, 100, 1000
-            pin: 9, io, "PA4", 700, -400, 600, -400
-            pin: 10, io, "PA5", 700, -300, 600, -300
-            pin: 11, io, "PA6", 700, -200, 600, -200
-            pin: 12, io, "AREF/PA7", 700, -100, 600, -100
-            pin: 14, io, "~{RESET}/PB7", 700, 800, 600, 800
-            pin: 15, io, "PB6", 700, 700, 600, 700
-            pin: 18, io, "XTAL2/PB5", 700, 600, 600, 600
-            pin: 19, io, "XTAL1/PB4", 700, 500, 600, 500
-            pin: 20, power, "VCC", 0, -1100, 0, -1000
-            pin: 21, power, "GND", 0, 1100, 0, 1000
-            pin: 25, io, "PB3", 700, 400, 600, 400
-            pin: 26, io, "PB2", 700, 300, 600, 300
-            pin: 27, io, "PB1", 700, 200, 600, 200
-            pin: 28, io, "PB0", 700, 100, 600, 100
-            pin: 29, io, "PA0", 700, -800, 600, -800
-            pin: 30, io, "PA1", 700, -700, 600, -700
-            pin: 31, io, "PA2", 700, -600, 600, -600
-            label: params.refdes, -600, -1050, anchor="center", vanchor="center"
+            pin: 3, "PA3", "io", 700, -500, 600, -500
+            pin: 4, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 5, "AGND", "power_reference", 100, 1100, 100, 1000
+            pin: 9, "PA4", "io", 700, -400, 600, -400
+            pin: 10, "PA5", "io", 700, -300, 600, -300
+            pin: 11, "PA6", "io", 700, -200, 600, -200
+            pin: 12, "AREF/PA7", "io", 700, -100, 600, -100
+            pin: 14, "~{RESET}/PB7", "io", 700, 800, 600, 800
+            pin: 15, "PB6", "io", 700, 700, 600, 700
+            pin: 18, "XTAL2/PB5", "io", 700, 600, 600, 600
+            pin: 19, "XTAL1/PB4", "io", 700, 500, 600, 500
+            pin: 20, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 21, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 25, "PB3", "io", 700, 400, 600, 400
+            pin: 26, "PB2", "io", 700, 300, 600, 300
+            pin: 27, "PB1", "io", 700, 200, 600, 200
+            pin: 28, "PB0", "io", 700, 100, 600, 100
+            pin: 29, "PA0", "io", 700, -800, 600, -800
+            pin: 30, "PA1", "io", 700, -700, 600, -700
+            pin: 31, "PA2", "io", 700, -600, 600, -600
+            label: params.refdes, -600, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "16MHz, 8kB Flash, 512B SRAM, 512B EEPROM, debugWIRE, QFN-32"
@@ -1984,29 +1984,29 @@ def ATtiny87NegativeS():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1000, 1200, 2000
-            pin: 1, io, "PA0", 700, -800, 600, -800
-            pin: 2, io, "PA1", 700, -700, 600, -700
-            pin: 3, io, "PA2", 700, -600, 600, -600
-            pin: 4, io, "PA3", 700, -500, 600, -500
-            pin: 5, power, "AVCC", 100, -1100, 100, -1000
-            pin: 6, power, "AGND", 100, 1100, 100, 1000
-            pin: 7, io, "PA4", 700, -400, 600, -400
-            pin: 8, io, "PA5", 700, -300, 600, -300
-            pin: 9, io, "PA6", 700, -200, 600, -200
-            pin: 10, io, "AREF/PA7", 700, -100, 600, -100
-            pin: 11, io, "~{RESET}/PB7", 700, 800, 600, 800
-            pin: 12, io, "PB6", 700, 700, 600, 700
-            pin: 13, io, "XTAL2/PB5", 700, 600, 600, 600
-            pin: 14, io, "XTAL1/PB4", 700, 500, 600, 500
-            pin: 15, power, "VCC", 0, -1100, 0, -1000
-            pin: 16, power, "GND", 0, 1100, 0, 1000
-            pin: 17, io, "PB3", 700, 400, 600, 400
-            pin: 18, io, "PB2", 700, 300, 600, 300
-            pin: 19, io, "PB1", 700, 200, 600, 200
-            pin: 20, io, "PB0", 700, 100, 600, 100
-            label: params.refdes, -600, -1050, anchor="center", vanchor="center"
+            pin: 1, "PA0", "io", 700, -800, 600, -800
+            pin: 2, "PA1", "io", 700, -700, 600, -700
+            pin: 3, "PA2", "io", 700, -600, 600, -600
+            pin: 4, "PA3", "io", 700, -500, 600, -500
+            pin: 5, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 6, "AGND", "power_reference", 100, 1100, 100, 1000
+            pin: 7, "PA4", "io", 700, -400, 600, -400
+            pin: 8, "PA5", "io", 700, -300, 600, -300
+            pin: 9, "PA6", "io", 700, -200, 600, -200
+            pin: 10, "AREF/PA7", "io", 700, -100, 600, -100
+            pin: 11, "~{RESET}/PB7", "io", 700, 800, 600, 800
+            pin: 12, "PB6", "io", 700, 700, 600, 700
+            pin: 13, "XTAL2/PB5", "io", 700, 600, 600, 600
+            pin: 14, "XTAL1/PB4", "io", 700, 500, 600, 500
+            pin: 15, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 16, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 17, "PB3", "io", 700, 400, 600, 400
+            pin: 18, "PB2", "io", 700, 300, 600, 300
+            pin: 19, "PB1", "io", 700, 200, 600, 200
+            pin: 20, "PB0", "io", 700, 100, 600, 100
+            label: params.refdes, -600, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "16MHz, 8kB Flash, 512B SRAM, 512B EEPROM, debugWIRE, SOIC-20"
@@ -2019,29 +2019,29 @@ def ATtiny87NegativeX():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1000, 1200, 2000
-            pin: 1, io, "PA0", 700, -800, 600, -800
-            pin: 2, io, "PA1", 700, -700, 600, -700
-            pin: 3, io, "PA2", 700, -600, 600, -600
-            pin: 4, io, "PA3", 700, -500, 600, -500
-            pin: 5, power, "AVCC", 100, -1100, 100, -1000
-            pin: 6, power, "AGND", 100, 1100, 100, 1000
-            pin: 7, io, "PA4", 700, -400, 600, -400
-            pin: 8, io, "PA5", 700, -300, 600, -300
-            pin: 9, io, "PA6", 700, -200, 600, -200
-            pin: 10, io, "AREF/PA7", 700, -100, 600, -100
-            pin: 11, io, "~{RESET}/PB7", 700, 800, 600, 800
-            pin: 12, io, "PB6", 700, 700, 600, 700
-            pin: 13, io, "XTAL2/PB5", 700, 600, 600, 600
-            pin: 14, io, "XTAL1/PB4", 700, 500, 600, 500
-            pin: 15, power, "VCC", 0, -1100, 0, -1000
-            pin: 16, power, "GND", 0, 1100, 0, 1000
-            pin: 17, io, "PB3", 700, 400, 600, 400
-            pin: 18, io, "PB2", 700, 300, 600, 300
-            pin: 19, io, "PB1", 700, 200, 600, 200
-            pin: 20, io, "PB0", 700, 100, 600, 100
-            label: params.refdes, -600, -1050, anchor="center", vanchor="center"
+            pin: 1, "PA0", "io", 700, -800, 600, -800
+            pin: 2, "PA1", "io", 700, -700, 600, -700
+            pin: 3, "PA2", "io", 700, -600, 600, -600
+            pin: 4, "PA3", "io", 700, -500, 600, -500
+            pin: 5, "AVCC", "power_input", 100, -1100, 100, -1000
+            pin: 6, "AGND", "power_reference", 100, 1100, 100, 1000
+            pin: 7, "PA4", "io", 700, -400, 600, -400
+            pin: 8, "PA5", "io", 700, -300, 600, -300
+            pin: 9, "PA6", "io", 700, -200, 600, -200
+            pin: 10, "AREF/PA7", "io", 700, -100, 600, -100
+            pin: 11, "~{RESET}/PB7", "io", 700, 800, 600, 800
+            pin: 12, "PB6", "io", 700, 700, 600, 700
+            pin: 13, "XTAL2/PB5", "io", 700, 600, 600, 600
+            pin: 14, "XTAL1/PB4", "io", 700, 500, 600, 500
+            pin: 15, "VCC", "power_input", 0, -1100, 0, -1000
+            pin: 16, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 17, "PB3", "io", 700, 400, 600, 400
+            pin: 18, "PB2", "io", 700, 300, 600, 300
+            pin: 19, "PB1", "io", 700, 200, 600, 200
+            pin: 20, "PB0", "io", 700, 100, 600, 100
+            label: params.refdes, -600, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "16MHz, 8kB Flash, 512B SRAM, 512B EEPROM, debugWIRE, TSSOP-20"

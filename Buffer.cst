@@ -5,17 +5,17 @@ def CDCV304():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 500
-            pin: 1, input, "CLKIN", -400, 0, -300, 0
-            pin: 2, input, "OE", -400, -200, -300, -200
-            pin: 3, output, "1Y0", 400, -200, 300, -200
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, output, "1Y1", 400, -100, 300, -100
-            pin: 6, power, "V_{DD}", 0, -400, 0, -300
-            pin: 7, output, "1Y2", 400, 0, 300, 0
-            pin: 8, output, "1Y3", 400, 100, 300, 100
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "CLKIN", "input", -400, 0, -300, 0
+            pin: 2, "OE", "input", -400, -200, -300, -200
+            pin: 3, "1Y0", "output", 400, -200, 300, -200
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "1Y1", "output", 400, -100, 300, -100
+            pin: 6, "V_{DD}", "power_input", 0, -400, 0, -300
+            pin: 7, "1Y2", "output", 400, 0, 300, 0
+            pin: 8, "1Y3", "output", 400, 100, 300, 100
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
             description: "0-200 MHz 1:4 Clock Buffer, PCI-X Compliant, TSSOP-8"
@@ -28,20 +28,20 @@ def PI6C5946002ZH():
     return create component:
         pins: 11
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, output, "Q0+", 500, -200, 400, -200
-            pin: 2, output, "Q0-", 500, -100, 400, -100
-            pin: 3, output, "Q1+", 500, 100, 400, 100
-            pin: 4, output, "Q1-", 500, 200, 400, 200
-            pin: 7, power, "VDD", 0, -500, 0, -400
-            pin: 8, input, "EN", -500, 300, -400, 300
-            pin: 9, input, "REF_IN-", -500, 100, -400, 100
-            pin: 10, output, "VREF-AC", -500, -300, -400, -300
-            pin: 11, input, "VTH", -500, 0, -400, 0
-            pin: 12, input, "REF_IN+", -500, -100, -400, -100
-            pin: 13, power, "GND", 0, 500, 0, 400
-            label: params.refdes, 350, -450, anchor="center", vanchor="center"
+            pin: 1, "Q0+", "output", 500, -200, 400, -200
+            pin: 2, "Q0-", "output", 500, -100, 400, -100
+            pin: 3, "Q1+", "output", 500, 100, 400, 100
+            pin: 4, "Q1-", "output", 500, 200, 400, 200
+            pin: 7, "VDD", "power_input", 0, -500, 0, -400
+            pin: 8, "EN", "input", -500, 300, -400, 300
+            pin: 9, "REF_IN-", "input", -500, 100, -400, 100
+            pin: 10, "VREF-AC", "output", -500, -300, -400, -300
+            pin: 11, "VTH", "input", -500, 0, -400, 0
+            pin: 12, "REF_IN+", "input", -500, -100, -400, -100
+            pin: 13, "GND", "power_reference", 0, 500, 0, 400
+            label: params.refdes, 350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm"
             description: "6 GHz / 12 Gbps Clock / Data 1:2 Fanout Buffer with Internal Termination, TQFN-16"

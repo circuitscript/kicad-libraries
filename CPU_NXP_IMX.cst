@@ -4,635 +4,635 @@
 def MCIMX6QP5EYM():
     return create component:
         unit:
+            pins: 15
+            display: create graphic (params):
+                label: "Power Management", -50, 200, anchor="middle", vanchor="middle"
+                line_width: 10
+                rect: -800, -500, 1600, 1000
+                pin: 1, "VDD_ARM_IN", "power_input", -1000, -400, -800, -400
+                pin: 2, "VDD_ARM23_IN", "power_input", -1000, -300, -800, -300
+                pin: 3, "VDD_SOC_IN", "power_input", -1000, -200, -800, -200
+                pin: 4, "VDD_HIGH_IN", "power_input", -1000, 0, -800, 0
+                pin: 5, "VDD_SNVS_IN", "power_input", -1000, 100, -800, 100
+                pin: 6, "GND", "power_reference", 0, 700, 0, 500
+                pin: 7, "VDD_ARM_CAP", "power_output", 1000, -400, 800, -400
+                pin: 8, "VDD_ARM23_CAP", "power_output", 1000, -300, 800, -300
+                pin: 9, "VDD_SOC_CAP", "power_output", 1000, -200, 800, -200
+                pin: 10, "VDD_CACHE_CAP", "power_input", 1000, -100, 800, -100
+                pin: 11, "VDD_HIGH_CAP", "power_output", 1000, 0, 800, 0
+                pin: 12, "VDD_SNVS_CAP", "power_output", 1000, 100, 800, 100
+                pin: 13, "VDD_PU_CAP", "power_output", 1000, 200, 800, 200
+                pin: 14, "VDD_USB_CAP", "power_output", 1000, 300, 800, 300
+                pin: 15, "NVCC_PLL_OUT", "power_output", 1000, 400, 800, 400
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+        unit:
             pins: 4
             display: create graphic (params):
-                label: "Factory (NXP only)", -400, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Factory (NXP only)", -400, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -200, 1600, 400
-                pin: 1, "VDD_FA", 0, -400, 0, -200
-                pin: 2, "FA_ANA", 1000, -100, 800, -100
-                pin: 3, "GPANAIO", 1000, 0, 800, 0
-                pin: 4, "TEST_MODE", 1000, 100, 800, 100
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 1, "VDD_FA", "passive", 0, -400, 0, -200
+                pin: 2, "FA_ANA", "passive", 1000, -100, 800, -100
+                pin: 3, "GPANAIO", "passive", 1000, 0, 800, 0
+                pin: 4, "TEST_MODE", "passive", 1000, 100, 800, 100
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "Boot/Power Management", 50, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Boot/Power Management", 50, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -300, 1600, 600
-                label: "VDD_SNVS_IN", 0, 0, anchor="center", vanchor="center"
-                pin: 1, input, "BOOT_MODE0", -1000, -200, -800, -200
-                pin: 2, input, "BOOT_MODE1", -1000, -100, -800, -100
-                pin: 3, input, "ONOFF", -1000, 100, -800, 100
-                pin: 4, input, "POR_B", -1000, 200, -800, 200
-                pin: 5, output, "PMIC_ON_REQ", 1000, -200, 800, -200
-                pin: 6, output, "PMIC_STBY_REQ", 1000, -100, 800, -100
-                pin: 7, input, "TAMPER", 1000, 100, 800, 100
-                label: params.refdes, 0, -250, anchor="center", vanchor="center"
+                label: "VDD_SNVS_IN", 0, 0, anchor="middle", vanchor="middle"
+                pin: 1, "BOOT_MODE0", "input", -1000, -200, -800, -200
+                pin: 2, "BOOT_MODE1", "input", -1000, -100, -800, -100
+                pin: 3, "ONOFF", "input", -1000, 100, -800, 100
+                pin: 4, "POR_B", "input", -1000, 200, -800, 200
+                pin: 5, "PMIC_ON_REQ", "output", 1000, -200, 800, -200
+                pin: 6, "PMIC_STBY_REQ", "output", 1000, -100, 800, -100
+                pin: 7, "TAMPER", "input", 1000, 100, 800, 100
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         unit:
             pins: 10
             display: create graphic (params):
-                label: "Clock", -650, -450, anchor="center", vanchor="center"
-                label: "MediaLB", 600, -450, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Clock", -650, -450, anchor="middle", vanchor="middle"
+                label: "MediaLB", 600, -450, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -500, 1600, 1000
-                label: "VDD_HIGH_CAP", 0, 0, anchor="center", vanchor="center"
-                pin: 1, io, "CLK1_N", -1000, -200, -800, -200
-                pin: 2, io, "CLK1_P", -1000, -100, -800, -100
-                pin: 3, io, "CLK2_N", -1000, 100, -800, 100
-                pin: 4, io, "CLK2_P", -1000, 200, -800, 200
-                pin: 5, input, "MLB_CN", 1000, -300, 800, -300
-                pin: 6, input, "MLB_CP", 1000, -200, 800, -200
-                pin: 7, io, "MLB_DN", 1000, 0, 800, 0
-                pin: 8, io, "MLB_DP", 1000, 100, 800, 100
-                pin: 9, io, "MLB_SN", 1000, 300, 800, 300
-                pin: 10, io, "MLB_SP", 1000, 400, 800, 400
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                label: "VDD_HIGH_CAP", 0, 0, anchor="middle", vanchor="middle"
+                pin: 1, "CLK1_N", "io", -1000, -200, -800, -200
+                pin: 2, "CLK1_P", "io", -1000, -100, -800, -100
+                pin: 3, "CLK2_N", "io", -1000, 100, -800, 100
+                pin: 4, "CLK2_P", "io", -1000, 200, -800, 200
+                pin: 5, "MLB_CN", "input", 1000, -300, 800, -300
+                pin: 6, "MLB_CP", "input", 1000, -200, 800, -200
+                pin: 7, "MLB_DN", "io", 1000, 0, 800, 0
+                pin: 8, "MLB_DP", "io", 1000, 100, 800, 100
+                pin: 9, "MLB_SN", "io", 1000, 300, 800, 300
+                pin: 10, "MLB_SP", "io", 1000, 400, 800, 400
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 19
             display: create graphic (params):
-                label: "MIPI Camera", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "MIPI Camera", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -600, 1600, 1200
-                pin: 1, input, "CSI_CLK0M", -1000, -500, -800, -500
-                pin: 2, input, "CSI_CLK0P", -1000, -400, -800, -400
-                pin: 3, input, "CSI_D0M", -1000, -300, -800, -300
-                pin: 4, input, "CSI_D0P", -1000, -200, -800, -200
-                pin: 5, input, "CSI_D1M", -1000, -100, -800, -100
-                pin: 6, input, "CSI_D1P", -1000, 0, -800, 0
-                pin: 7, input, "CSI_D2M", -1000, 100, -800, 100
-                pin: 8, input, "CSI_D2P", -1000, 200, -800, 200
-                pin: 9, input, "CSI_D3M", -1000, 300, -800, 300
-                pin: 10, input, "CSI_D3P", -1000, 400, -800, 400
-                pin: 11, "CSI_REXT", -1000, 500, -800, 500
-                pin: 12, power, "NVCC_MIPI", 0, -800, 0, -600
-                pin: 13, output, "DSI_CLK0M", 1000, -500, 800, -500
-                pin: 14, output, "DSI_CLK0P", 1000, -400, 800, -400
-                pin: 15, output, "DSI_D0M", 1000, -300, 800, -300
-                pin: 16, output, "DSI_D0P", 1000, -200, 800, -200
-                pin: 17, output, "DSI_D1M", 1000, -100, 800, -100
-                pin: 18, output, "DSI_D1P", 1000, 0, 800, 0
-                pin: 19, "DSI_REXT", 1000, 100, 800, 100
-                label: params.refdes, 0, -850, anchor="center", vanchor="center"
+                pin: 1, "CSI_CLK0M", "input", -1000, -500, -800, -500
+                pin: 2, "CSI_CLK0P", "input", -1000, -400, -800, -400
+                pin: 3, "CSI_D0M", "input", -1000, -300, -800, -300
+                pin: 4, "CSI_D0P", "input", -1000, -200, -800, -200
+                pin: 5, "CSI_D1M", "input", -1000, -100, -800, -100
+                pin: 6, "CSI_D1P", "input", -1000, 0, -800, 0
+                pin: 7, "CSI_D2M", "input", -1000, 100, -800, 100
+                pin: 8, "CSI_D2P", "input", -1000, 200, -800, 200
+                pin: 9, "CSI_D3M", "input", -1000, 300, -800, 300
+                pin: 10, "CSI_D3P", "input", -1000, 400, -800, 400
+                pin: 11, "CSI_REXT", "passive", -1000, 500, -800, 500
+                pin: 12, "NVCC_MIPI", "power_input", 0, -800, 0, -600
+                pin: 13, "DSI_CLK0M", "output", 1000, -500, 800, -500
+                pin: 14, "DSI_CLK0P", "output", 1000, -400, 800, -400
+                pin: 15, "DSI_D0M", "output", 1000, -300, 800, -300
+                pin: 16, "DSI_D0P", "output", 1000, -200, 800, -200
+                pin: 17, "DSI_D1M", "output", 1000, -100, 800, -100
+                pin: 18, "DSI_D1P", "output", 1000, 0, 800, 0
+                pin: 19, "DSI_REXT", "passive", 1000, 100, 800, 100
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
         unit:
             pins: 21
             display: create graphic (params):
-                label: "Camera", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Camera", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -600, 1600, 1200
-                pin: 1, io, "CSI0_MCLK", -1000, -500, -800, -500
-                pin: 2, io, "CSI0_PIXCLK", -1000, -400, -800, -400
-                pin: 3, io, "CSI0_DATA_EN", -1000, -300, -800, -300
-                pin: 4, io, "CSI0_VSYNC", -1000, -200, -800, -200
-                pin: 5, io, "CSI0_DAT4", -1000, 0, -800, 0
-                pin: 6, io, "CSI0_DAT5", -1000, 100, -800, 100
-                pin: 7, io, "CSI0_DAT6", -1000, 200, -800, 200
-                pin: 8, io, "CSI0_DAT7", -1000, 300, -800, 300
-                pin: 9, io, "CSI0_DAT8", -1000, 400, -800, 400
-                pin: 10, io, "CSI0_DAT9", -1000, 500, -800, 500
-                pin: 11, power, "NVCC_CSI", 0, -800, 0, -600
-                pin: 12, io, "CSI0_DAT10", 1000, -400, 800, -400
-                pin: 13, io, "CSI0_DAT11", 1000, -300, 800, -300
-                pin: 14, io, "CSI0_DAT12", 1000, -200, 800, -200
-                pin: 15, io, "CSI0_DAT13", 1000, -100, 800, -100
-                pin: 16, io, "CSI0_DAT14", 1000, 0, 800, 0
-                pin: 17, io, "CSI0_DAT15", 1000, 100, 800, 100
-                pin: 18, io, "CSI0_DAT16", 1000, 200, 800, 200
-                pin: 19, io, "CSI0_DAT17", 1000, 300, 800, 300
-                pin: 20, io, "CSI0_DAT18", 1000, 400, 800, 400
-                pin: 21, io, "CSI0_DAT19", 1000, 500, 800, 500
-                label: params.refdes, 0, -850, anchor="center", vanchor="center"
+                pin: 1, "CSI0_MCLK", "io", -1000, -500, -800, -500
+                pin: 2, "CSI0_PIXCLK", "io", -1000, -400, -800, -400
+                pin: 3, "CSI0_DATA_EN", "io", -1000, -300, -800, -300
+                pin: 4, "CSI0_VSYNC", "io", -1000, -200, -800, -200
+                pin: 5, "CSI0_DAT4", "io", -1000, 0, -800, 0
+                pin: 6, "CSI0_DAT5", "io", -1000, 100, -800, 100
+                pin: 7, "CSI0_DAT6", "io", -1000, 200, -800, 200
+                pin: 8, "CSI0_DAT7", "io", -1000, 300, -800, 300
+                pin: 9, "CSI0_DAT8", "io", -1000, 400, -800, 400
+                pin: 10, "CSI0_DAT9", "io", -1000, 500, -800, 500
+                pin: 11, "NVCC_CSI", "power_input", 0, -800, 0, -600
+                pin: 12, "CSI0_DAT10", "io", 1000, -400, 800, -400
+                pin: 13, "CSI0_DAT11", "io", 1000, -300, 800, -300
+                pin: 14, "CSI0_DAT12", "io", 1000, -200, 800, -200
+                pin: 15, "CSI0_DAT13", "io", 1000, -100, 800, -100
+                pin: 16, "CSI0_DAT14", "io", 1000, 0, 800, 0
+                pin: 17, "CSI0_DAT15", "io", 1000, 100, 800, 100
+                pin: 18, "CSI0_DAT16", "io", 1000, 200, 800, 200
+                pin: 19, "CSI0_DAT17", "io", 1000, 300, 800, 300
+                pin: 20, "CSI0_DAT18", "io", 1000, 400, 800, 400
+                pin: 21, "CSI0_DAT19", "io", 1000, 500, 800, 500
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
         unit:
             pins: 30
             display: create graphic (params):
-                label: "LCD Display", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "LCD Display", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -800, 1600, 1600
-                pin: 1, io, "DI0_DISP_CLK", -1000, -700, -800, -700
-                pin: 2, io, "DI0_PIN15", -1000, -600, -800, -600
-                pin: 3, io, "DI0_PIN2", -1000, -500, -800, -500
-                pin: 4, io, "DI0_PIN3", -1000, -400, -800, -400
-                pin: 5, io, "DI0_PIN4", -1000, -300, -800, -300
-                pin: 6, io, "DISP0_DAT0", -1000, -200, -800, -200
-                pin: 7, io, "DISP0_DAT1", -1000, -100, -800, -100
-                pin: 8, io, "DISP0_DAT2", -1000, 0, -800, 0
-                pin: 9, io, "DISP0_DAT3", -1000, 100, -800, 100
-                pin: 10, io, "DISP0_DAT4", -1000, 200, -800, 200
-                pin: 11, io, "DISP0_DAT5", -1000, 300, -800, 300
-                pin: 12, io, "DISP0_DAT6", -1000, 400, -800, 400
-                pin: 13, io, "DISP0_DAT7", -1000, 500, -800, 500
-                pin: 14, io, "DISP0_DAT8", -1000, 600, -800, 600
-                pin: 15, io, "DISP0_DAT9", -1000, 700, -800, 700
-                pin: 16, power, "NVCC_LCD", 0, -1000, 0, -800
-                pin: 17, io, "DISP0_DAT10", 1000, -700, 800, -700
-                pin: 18, io, "DISP0_DAT11", 1000, -600, 800, -600
-                pin: 19, io, "DISP0_DAT12", 1000, -500, 800, -500
-                pin: 20, io, "DISP0_DAT13", 1000, -400, 800, -400
-                pin: 21, io, "DISP0_DAT14", 1000, -300, 800, -300
-                pin: 22, io, "DISP0_DAT15", 1000, -200, 800, -200
-                pin: 23, io, "DISP0_DAT16", 1000, -100, 800, -100
-                pin: 24, io, "DISP0_DAT17", 1000, 0, 800, 0
-                pin: 25, io, "DISP0_DAT18", 1000, 100, 800, 100
-                pin: 26, io, "DISP0_DAT19", 1000, 200, 800, 200
-                pin: 27, io, "DISP0_DAT20", 1000, 300, 800, 300
-                pin: 28, io, "DISP0_DAT21", 1000, 400, 800, 400
-                pin: 29, io, "DISP0_DAT22", 1000, 500, 800, 500
-                pin: 30, io, "DISP0_DAT23", 1000, 600, 800, 600
-                label: params.refdes, 0, -1050, anchor="center", vanchor="center"
+                pin: 1, "DI0_DISP_CLK", "io", -1000, -700, -800, -700
+                pin: 2, "DI0_PIN15", "io", -1000, -600, -800, -600
+                pin: 3, "DI0_PIN2", "io", -1000, -500, -800, -500
+                pin: 4, "DI0_PIN3", "io", -1000, -400, -800, -400
+                pin: 5, "DI0_PIN4", "io", -1000, -300, -800, -300
+                pin: 6, "DISP0_DAT0", "io", -1000, -200, -800, -200
+                pin: 7, "DISP0_DAT1", "io", -1000, -100, -800, -100
+                pin: 8, "DISP0_DAT2", "io", -1000, 0, -800, 0
+                pin: 9, "DISP0_DAT3", "io", -1000, 100, -800, 100
+                pin: 10, "DISP0_DAT4", "io", -1000, 200, -800, 200
+                pin: 11, "DISP0_DAT5", "io", -1000, 300, -800, 300
+                pin: 12, "DISP0_DAT6", "io", -1000, 400, -800, 400
+                pin: 13, "DISP0_DAT7", "io", -1000, 500, -800, 500
+                pin: 14, "DISP0_DAT8", "io", -1000, 600, -800, 600
+                pin: 15, "DISP0_DAT9", "io", -1000, 700, -800, 700
+                pin: 16, "NVCC_LCD", "power_input", 0, -1000, 0, -800
+                pin: 17, "DISP0_DAT10", "io", 1000, -700, 800, -700
+                pin: 18, "DISP0_DAT11", "io", 1000, -600, 800, -600
+                pin: 19, "DISP0_DAT12", "io", 1000, -500, 800, -500
+                pin: 20, "DISP0_DAT13", "io", 1000, -400, 800, -400
+                pin: 21, "DISP0_DAT14", "io", 1000, -300, 800, -300
+                pin: 22, "DISP0_DAT15", "io", 1000, -200, 800, -200
+                pin: 23, "DISP0_DAT16", "io", 1000, -100, 800, -100
+                pin: 24, "DISP0_DAT17", "io", 1000, 0, 800, 0
+                pin: 25, "DISP0_DAT18", "io", 1000, 100, 800, 100
+                pin: 26, "DISP0_DAT19", "io", 1000, 200, 800, 200
+                pin: 27, "DISP0_DAT20", "io", 1000, 300, 800, 300
+                pin: 28, "DISP0_DAT21", "io", 1000, 400, 800, 400
+                pin: 29, "DISP0_DAT22", "io", 1000, 500, 800, 500
+                pin: 30, "DISP0_DAT23", "io", 1000, 600, 800, 600
+                label: params.refdes, 0, -1050, anchor="middle", vanchor="middle"
         unit:
             pins: 56
             display: create graphic (params):
-                label: "External memory", 50, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "External memory", 50, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -1700, 1600, 3400
-                pin: 1, io, "EIM_A16", -1000, -1600, -800, -1600
-                pin: 2, io, "EIM_A17", -1000, -1500, -800, -1500
-                pin: 3, io, "EIM_A18", -1000, -1400, -800, -1400
-                pin: 4, io, "EIM_A19", -1000, -1300, -800, -1300
-                pin: 5, io, "EIM_A20", -1000, -1200, -800, -1200
-                pin: 6, io, "EIM_A21", -1000, -1100, -800, -1100
-                pin: 7, io, "EIM_A22", -1000, -1000, -800, -1000
-                pin: 8, io, "EIM_A23", -1000, -900, -800, -900
-                pin: 9, io, "EIM_A24", -1000, -800, -800, -800
-                pin: 10, io, "EIM_A25", -1000, -700, -800, -700
-                pin: 11, io, "EIM_EB0", -1000, -500, -800, -500
-                pin: 12, io, "EIM_EB1", -1000, -400, -800, -400
-                pin: 13, io, "EIM_EB2", -1000, -300, -800, -300
-                pin: 14, io, "EIM_EB3", -1000, -200, -800, -200
-                pin: 15, io, "EIM_BCLK", -1000, 0, -800, 0
-                pin: 16, io, "EIM_LBA", -1000, 100, -800, 100
-                pin: 17, io, "EIM_OE", -1000, 200, -800, 200
-                pin: 18, io, "EIM_RW", -1000, 300, -800, 300
-                pin: 19, io, "EIM_WAIT", -1000, 400, -800, 400
-                pin: 20, io, "EIM_CS0", -1000, 500, -800, 500
-                pin: 21, io, "EIM_CS1", -1000, 600, -800, 600
-                pin: 22, power, "NVCC_EIM0", -100, -1900, -100, -1700
-                pin: 23, power, "NVCC_EIM1", 0, -1900, 0, -1700
-                pin: 24, power, "NVCC_EIM2", 100, -1900, 100, -1700
-                pin: 25, io, "EIM_DA0", 1000, -1600, 800, -1600
-                pin: 26, io, "EIM_DA1", 1000, -1500, 800, -1500
-                pin: 27, io, "EIM_DA2", 1000, -1400, 800, -1400
-                pin: 28, io, "EIM_DA3", 1000, -1300, 800, -1300
-                pin: 29, io, "EIM_DA4", 1000, -1200, 800, -1200
-                pin: 30, io, "EIM_DA5", 1000, -1100, 800, -1100
-                pin: 31, io, "EIM_DA6", 1000, -1000, 800, -1000
-                pin: 32, io, "EIM_DA7", 1000, -900, 800, -900
-                pin: 33, io, "EIM_DA8", 1000, -800, 800, -800
-                pin: 34, io, "EIM_DA9", 1000, -700, 800, -700
-                pin: 35, io, "EIM_DA10", 1000, -600, 800, -600
-                pin: 36, io, "EIM_DA11", 1000, -500, 800, -500
-                pin: 37, io, "EIM_DA12", 1000, -400, 800, -400
-                pin: 38, io, "EIM_DA13", 1000, -300, 800, -300
-                pin: 39, io, "EIM_DA14", 1000, -200, 800, -200
-                pin: 40, io, "EIM_DA15", 1000, -100, 800, -100
-                pin: 41, io, "EIM_D16", 1000, 100, 800, 100
-                pin: 42, io, "EIM_D17", 1000, 200, 800, 200
-                pin: 43, io, "EIM_D18", 1000, 300, 800, 300
-                pin: 44, io, "EIM_D19", 1000, 400, 800, 400
-                pin: 45, io, "EIM_D20", 1000, 500, 800, 500
-                pin: 46, io, "EIM_D21", 1000, 600, 800, 600
-                pin: 47, io, "EIM_D22", 1000, 700, 800, 700
-                pin: 48, io, "EIM_D23", 1000, 800, 800, 800
-                pin: 49, io, "EIM_D24", 1000, 900, 800, 900
-                pin: 50, io, "EIM_D25", 1000, 1000, 800, 1000
-                pin: 51, io, "EIM_D26", 1000, 1100, 800, 1100
-                pin: 52, io, "EIM_D27", 1000, 1200, 800, 1200
-                pin: 53, io, "EIM_D28", 1000, 1300, 800, 1300
-                pin: 54, io, "EIM_D29", 1000, 1400, 800, 1400
-                pin: 55, io, "EIM_D30", 1000, 1500, 800, 1500
-                pin: 56, io, "EIM_D31", 1000, 1600, 800, 1600
-                label: params.refdes, 0, -1950, anchor="center", vanchor="center"
+                pin: 1, "EIM_A16", "io", -1000, -1600, -800, -1600
+                pin: 2, "EIM_A17", "io", -1000, -1500, -800, -1500
+                pin: 3, "EIM_A18", "io", -1000, -1400, -800, -1400
+                pin: 4, "EIM_A19", "io", -1000, -1300, -800, -1300
+                pin: 5, "EIM_A20", "io", -1000, -1200, -800, -1200
+                pin: 6, "EIM_A21", "io", -1000, -1100, -800, -1100
+                pin: 7, "EIM_A22", "io", -1000, -1000, -800, -1000
+                pin: 8, "EIM_A23", "io", -1000, -900, -800, -900
+                pin: 9, "EIM_A24", "io", -1000, -800, -800, -800
+                pin: 10, "EIM_A25", "io", -1000, -700, -800, -700
+                pin: 11, "EIM_EB0", "io", -1000, -500, -800, -500
+                pin: 12, "EIM_EB1", "io", -1000, -400, -800, -400
+                pin: 13, "EIM_EB2", "io", -1000, -300, -800, -300
+                pin: 14, "EIM_EB3", "io", -1000, -200, -800, -200
+                pin: 15, "EIM_BCLK", "io", -1000, 0, -800, 0
+                pin: 16, "EIM_LBA", "io", -1000, 100, -800, 100
+                pin: 17, "EIM_OE", "io", -1000, 200, -800, 200
+                pin: 18, "EIM_RW", "io", -1000, 300, -800, 300
+                pin: 19, "EIM_WAIT", "io", -1000, 400, -800, 400
+                pin: 20, "EIM_CS0", "io", -1000, 500, -800, 500
+                pin: 21, "EIM_CS1", "io", -1000, 600, -800, 600
+                pin: 22, "NVCC_EIM0", "power_input", -100, -1900, -100, -1700
+                pin: 23, "NVCC_EIM1", "power_input", 0, -1900, 0, -1700
+                pin: 24, "NVCC_EIM2", "power_input", 100, -1900, 100, -1700
+                pin: 25, "EIM_DA0", "io", 1000, -1600, 800, -1600
+                pin: 26, "EIM_DA1", "io", 1000, -1500, 800, -1500
+                pin: 27, "EIM_DA2", "io", 1000, -1400, 800, -1400
+                pin: 28, "EIM_DA3", "io", 1000, -1300, 800, -1300
+                pin: 29, "EIM_DA4", "io", 1000, -1200, 800, -1200
+                pin: 30, "EIM_DA5", "io", 1000, -1100, 800, -1100
+                pin: 31, "EIM_DA6", "io", 1000, -1000, 800, -1000
+                pin: 32, "EIM_DA7", "io", 1000, -900, 800, -900
+                pin: 33, "EIM_DA8", "io", 1000, -800, 800, -800
+                pin: 34, "EIM_DA9", "io", 1000, -700, 800, -700
+                pin: 35, "EIM_DA10", "io", 1000, -600, 800, -600
+                pin: 36, "EIM_DA11", "io", 1000, -500, 800, -500
+                pin: 37, "EIM_DA12", "io", 1000, -400, 800, -400
+                pin: 38, "EIM_DA13", "io", 1000, -300, 800, -300
+                pin: 39, "EIM_DA14", "io", 1000, -200, 800, -200
+                pin: 40, "EIM_DA15", "io", 1000, -100, 800, -100
+                pin: 41, "EIM_D16", "io", 1000, 100, 800, 100
+                pin: 42, "EIM_D17", "io", 1000, 200, 800, 200
+                pin: 43, "EIM_D18", "io", 1000, 300, 800, 300
+                pin: 44, "EIM_D19", "io", 1000, 400, 800, 400
+                pin: 45, "EIM_D20", "io", 1000, 500, 800, 500
+                pin: 46, "EIM_D21", "io", 1000, 600, 800, 600
+                pin: 47, "EIM_D22", "io", 1000, 700, 800, 700
+                pin: 48, "EIM_D23", "io", 1000, 800, 800, 800
+                pin: 49, "EIM_D24", "io", 1000, 900, 800, 900
+                pin: 50, "EIM_D25", "io", 1000, 1000, 800, 1000
+                pin: 51, "EIM_D26", "io", 1000, 1100, 800, 1100
+                pin: 52, "EIM_D27", "io", 1000, 1200, 800, 1200
+                pin: 53, "EIM_D28", "io", 1000, 1300, 800, 1300
+                pin: 54, "EIM_D29", "io", 1000, 1400, 800, 1400
+                pin: 55, "EIM_D30", "io", 1000, 1500, 800, 1500
+                pin: 56, "EIM_D31", "io", 1000, 1600, 800, 1600
+                label: params.refdes, 0, -1950, anchor="middle", vanchor="middle"
         unit:
             pins: 11
             display: create graphic (params):
-                label: "10/100-Mbit Ethernet", -100, 300, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "10/100-Mbit Ethernet", -100, 300, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -400, 1600, 800
-                pin: 1, io, "ENET_RXD0", -1000, -300, -800, -300
-                pin: 2, io, "ENET_RXD1", -1000, -200, -800, -200
-                pin: 3, io, "ENET_CRS_DV", -1000, -100, -800, -100
-                pin: 4, io, "ENET_RX_ER", -1000, 0, -800, 0
-                pin: 5, io, "ENET_REF_CLK", -1000, 200, -800, 200
-                pin: 6, power, "NVCC_ENET", 0, -600, 0, -400
-                pin: 7, io, "ENET_TXD0", 1000, -300, 800, -300
-                pin: 8, io, "ENET_TXD1", 1000, -200, 800, -200
-                pin: 9, io, "ENET_TX_EN", 1000, -100, 800, -100
-                pin: 10, io, "ENET_MDC", 1000, 200, 800, 200
-                pin: 11, io, "ENET_MDIO", 1000, 300, 800, 300
-                label: params.refdes, 0, -650, anchor="center", vanchor="center"
+                pin: 1, "ENET_RXD0", "io", -1000, -300, -800, -300
+                pin: 2, "ENET_RXD1", "io", -1000, -200, -800, -200
+                pin: 3, "ENET_CRS_DV", "io", -1000, -100, -800, -100
+                pin: 4, "ENET_RX_ER", "io", -1000, 0, -800, 0
+                pin: 5, "ENET_REF_CLK", "io", -1000, 200, -800, 200
+                pin: 6, "NVCC_ENET", "power_input", 0, -600, 0, -400
+                pin: 7, "ENET_TXD0", "io", 1000, -300, 800, -300
+                pin: 8, "ENET_TXD1", "io", 1000, -200, 800, -200
+                pin: 9, "ENET_TX_EN", "io", 1000, -100, 800, -100
+                pin: 10, "ENET_MDC", "io", 1000, 200, 800, 200
+                pin: 11, "ENET_MDIO", "io", 1000, 300, 800, 300
+                label: params.refdes, 0, -650, anchor="middle", vanchor="middle"
         unit:
             pins: 25
             display: create graphic (params):
-                label: "GPIO", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "GPIO", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -800, 1600, 1600
-                pin: 1, io, "GPIO_0", -1000, -700, -800, -700
-                pin: 2, io, "GPIO_1", -1000, -600, -800, -600
-                pin: 3, io, "GPIO_2", -1000, -500, -800, -500
-                pin: 4, io, "GPIO_3", -1000, -400, -800, -400
-                pin: 5, io, "GPIO_4", -1000, -300, -800, -300
-                pin: 6, io, "GPIO_5", -1000, -200, -800, -200
-                pin: 7, io, "GPIO_6", -1000, -100, -800, -100
-                pin: 8, io, "GPIO_7", -1000, 0, -800, 0
-                pin: 9, io, "GPIO_8", -1000, 100, -800, 100
-                pin: 10, io, "GPIO_9", -1000, 200, -800, 200
-                pin: 11, io, "GPIO_16", -1000, 400, -800, 400
-                pin: 12, io, "GPIO_17", -1000, 500, -800, 500
-                pin: 13, io, "GPIO_18", -1000, 600, -800, 600
-                pin: 14, io, "GPIO_19", -1000, 700, -800, 700
-                pin: 15, power, "NVCC_GPIO", 0, -1000, 0, -800
-                pin: 16, io, "KEY_COL0", 1000, -700, 800, -700
-                pin: 17, io, "KEY_COL1", 1000, -600, 800, -600
-                pin: 18, io, "KEY_COL2", 1000, -500, 800, -500
-                pin: 19, io, "KEY_COL3", 1000, -400, 800, -400
-                pin: 20, io, "KEY_COL4", 1000, -300, 800, -300
-                pin: 21, io, "KEY_ROW0", 1000, -100, 800, -100
-                pin: 22, io, "KEY_ROW1", 1000, 0, 800, 0
-                pin: 23, io, "KEY_ROW2", 1000, 100, 800, 100
-                pin: 24, io, "KEY_ROW3", 1000, 200, 800, 200
-                pin: 25, io, "KEY_ROW4", 1000, 300, 800, 300
-                label: params.refdes, 0, -1050, anchor="center", vanchor="center"
+                pin: 1, "GPIO_0", "io", -1000, -700, -800, -700
+                pin: 2, "GPIO_1", "io", -1000, -600, -800, -600
+                pin: 3, "GPIO_2", "io", -1000, -500, -800, -500
+                pin: 4, "GPIO_3", "io", -1000, -400, -800, -400
+                pin: 5, "GPIO_4", "io", -1000, -300, -800, -300
+                pin: 6, "GPIO_5", "io", -1000, -200, -800, -200
+                pin: 7, "GPIO_6", "io", -1000, -100, -800, -100
+                pin: 8, "GPIO_7", "io", -1000, 0, -800, 0
+                pin: 9, "GPIO_8", "io", -1000, 100, -800, 100
+                pin: 10, "GPIO_9", "io", -1000, 200, -800, 200
+                pin: 11, "GPIO_16", "io", -1000, 400, -800, 400
+                pin: 12, "GPIO_17", "io", -1000, 500, -800, 500
+                pin: 13, "GPIO_18", "io", -1000, 600, -800, 600
+                pin: 14, "GPIO_19", "io", -1000, 700, -800, 700
+                pin: 15, "NVCC_GPIO", "power_input", 0, -1000, 0, -800
+                pin: 16, "KEY_COL0", "io", 1000, -700, 800, -700
+                pin: 17, "KEY_COL1", "io", 1000, -600, 800, -600
+                pin: 18, "KEY_COL2", "io", 1000, -500, 800, -500
+                pin: 19, "KEY_COL3", "io", 1000, -400, 800, -400
+                pin: 20, "KEY_COL4", "io", 1000, -300, 800, -300
+                pin: 21, "KEY_ROW0", "io", 1000, -100, 800, -100
+                pin: 22, "KEY_ROW1", "io", 1000, 0, 800, 0
+                pin: 23, "KEY_ROW2", "io", 1000, 100, 800, 100
+                pin: 24, "KEY_ROW3", "io", 1000, 200, 800, 200
+                pin: 25, "KEY_ROW4", "io", 1000, 300, 800, 300
+                label: params.refdes, 0, -1050, anchor="middle", vanchor="middle"
         unit:
             pins: 13
             display: create graphic (params):
-                label: "HDMI Display", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "HDMI Display", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -600, 1600, 1200
-                pin: 1, input, "HDMI_HPD", -1000, 100, -800, 100
-                pin: 2, "HDMI_DDCCEC", -1000, 200, -800, 200
-                pin: 3, "HDMI_REF", -1000, 500, -800, 500
-                pin: 4, power, "HDMI_VP", -100, -800, -100, -600
-                pin: 5, power, "HDMI_VPH", 100, -800, 100, -600
-                pin: 6, output, "HDMI_CLKM", 1000, -500, 800, -500
-                pin: 7, output, "HDMI_CLKP", 1000, -400, 800, -400
-                pin: 8, output, "HDMI_D0M", 1000, -200, 800, -200
-                pin: 9, output, "HDMI_D0P", 1000, -100, 800, -100
-                pin: 10, output, "HDMI_D1M", 1000, 100, 800, 100
-                pin: 11, output, "HDMI_D1P", 1000, 200, 800, 200
-                pin: 12, output, "HDMI_D2M", 1000, 400, 800, 400
-                pin: 13, output, "HDMI_D2P", 1000, 500, 800, 500
-                label: params.refdes, 0, -850, anchor="center", vanchor="center"
+                pin: 1, "HDMI_HPD", "input", -1000, 100, -800, 100
+                pin: 2, "HDMI_DDCCEC", "passive", -1000, 200, -800, 200
+                pin: 3, "HDMI_REF", "passive", -1000, 500, -800, 500
+                pin: 4, "HDMI_VP", "power_input", -100, -800, -100, -600
+                pin: 5, "HDMI_VPH", "power_input", 100, -800, 100, -600
+                pin: 6, "HDMI_CLKM", "output", 1000, -500, 800, -500
+                pin: 7, "HDMI_CLKP", "output", 1000, -400, 800, -400
+                pin: 8, "HDMI_D0M", "output", 1000, -200, 800, -200
+                pin: 9, "HDMI_D0P", "output", 1000, -100, 800, -100
+                pin: 10, "HDMI_D1M", "output", 1000, 100, 800, 100
+                pin: 11, "HDMI_D1P", "output", 1000, 200, 800, 200
+                pin: 12, "HDMI_D2M", "output", 1000, 400, 800, 400
+                pin: 13, "HDMI_D2P", "output", 1000, 500, 800, 500
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "JTAG Debug", 0, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "JTAG Debug", 0, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -400, 1600, 800
-                pin: 1, power, "NVCC_JTAG", 0, -600, 0, -400
-                pin: 2, io, "JTAG_TMS", 1000, -300, 800, -300
-                pin: 3, io, "JTAG_TCK", 1000, -200, 800, -200
-                pin: 4, io, "JTAG_TDO", 1000, -100, 800, -100
-                pin: 5, io, "JTAG_TDI", 1000, 0, 800, 0
-                pin: 6, io, "JTAG_TRSTB", 1000, 100, 800, 100
-                pin: 7, input, "JTAG_MOD", 1000, 300, 800, 300
-                label: params.refdes, 0, -650, anchor="center", vanchor="center"
+                pin: 1, "NVCC_JTAG", "power_input", 0, -600, 0, -400
+                pin: 2, "JTAG_TMS", "io", 1000, -300, 800, -300
+                pin: 3, "JTAG_TCK", "io", 1000, -200, 800, -200
+                pin: 4, "JTAG_TDO", "io", 1000, -100, 800, -100
+                pin: 5, "JTAG_TDI", "io", 1000, 0, 800, 0
+                pin: 6, "JTAG_TRSTB", "io", 1000, 100, 800, 100
+                pin: 7, "JTAG_MOD", "input", 1000, 300, 800, 300
+                label: params.refdes, 0, -650, anchor="middle", vanchor="middle"
         unit:
             pins: 21
             display: create graphic (params):
-                label: "LVDS Display", 0, -100, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "LVDS Display", 0, -100, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -800, 1600, 1600
-                pin: 1, output, "LVDS0_CLK_N", -1000, -700, -800, -700
-                pin: 2, output, "LVDS0_CLK_P", -1000, -600, -800, -600
-                pin: 3, output, "LVDS0_TX0_N", -1000, -300, -800, -300
-                pin: 4, output, "LVDS0_TX0_P", -1000, -200, -800, -200
-                pin: 5, output, "LVDS0_TX1_N", -1000, 0, -800, 0
-                pin: 6, output, "LVDS0_TX1_P", -1000, 100, -800, 100
-                pin: 7, output, "LVDS0_TX2_N", -1000, 300, -800, 300
-                pin: 8, output, "LVDS0_TX2_P", -1000, 400, -800, 400
-                pin: 9, output, "LVDS0_TX3_N", -1000, 600, -800, 600
-                pin: 10, output, "LVDS0_TX3_P", -1000, 700, -800, 700
-                pin: 11, power, "NVCC_LVDS2P5", 0, -1000, 0, -800
-                pin: 12, output, "LVDS1_CLK_N", 1000, -700, 800, -700
-                pin: 13, output, "LVDS1_CLK_P", 1000, -600, 800, -600
-                pin: 14, output, "LVDS1_TX0_N", 1000, -300, 800, -300
-                pin: 15, output, "LVDS1_TX0_P", 1000, -200, 800, -200
-                pin: 16, output, "LVDS1_TX1_N", 1000, 0, 800, 0
-                pin: 17, output, "LVDS1_TX1_P", 1000, 100, 800, 100
-                pin: 18, output, "LVDS1_TX2_N", 1000, 300, 800, 300
-                pin: 19, output, "LVDS1_TX2_P", 1000, 400, 800, 400
-                pin: 20, output, "LVDS1_TX3_N", 1000, 600, 800, 600
-                pin: 21, output, "LVDS1_TX3_P", 1000, 700, 800, 700
-                label: params.refdes, 0, -1050, anchor="center", vanchor="center"
+                pin: 1, "LVDS0_CLK_N", "output", -1000, -700, -800, -700
+                pin: 2, "LVDS0_CLK_P", "output", -1000, -600, -800, -600
+                pin: 3, "LVDS0_TX0_N", "output", -1000, -300, -800, -300
+                pin: 4, "LVDS0_TX0_P", "output", -1000, -200, -800, -200
+                pin: 5, "LVDS0_TX1_N", "output", -1000, 0, -800, 0
+                pin: 6, "LVDS0_TX1_P", "output", -1000, 100, -800, 100
+                pin: 7, "LVDS0_TX2_N", "output", -1000, 300, -800, 300
+                pin: 8, "LVDS0_TX2_P", "output", -1000, 400, -800, 400
+                pin: 9, "LVDS0_TX3_N", "output", -1000, 600, -800, 600
+                pin: 10, "LVDS0_TX3_P", "output", -1000, 700, -800, 700
+                pin: 11, "NVCC_LVDS2P5", "power_input", 0, -1000, 0, -800
+                pin: 12, "LVDS1_CLK_N", "output", 1000, -700, 800, -700
+                pin: 13, "LVDS1_CLK_P", "output", 1000, -600, 800, -600
+                pin: 14, "LVDS1_TX0_N", "output", 1000, -300, 800, -300
+                pin: 15, "LVDS1_TX0_P", "output", 1000, -200, 800, -200
+                pin: 16, "LVDS1_TX1_N", "output", 1000, 0, 800, 0
+                pin: 17, "LVDS1_TX1_P", "output", 1000, 100, 800, 100
+                pin: 18, "LVDS1_TX2_N", "output", 1000, 300, 800, 300
+                pin: 19, "LVDS1_TX2_P", "output", 1000, 400, 800, 400
+                pin: 20, "LVDS1_TX3_N", "output", 1000, 600, 800, 600
+                pin: 21, "LVDS1_TX3_P", "output", 1000, 700, 800, 700
+                label: params.refdes, 0, -1050, anchor="middle", vanchor="middle"
         unit:
             pins: 27
             display: create graphic (params):
-                label: "NAND Flash", -550, -950, anchor="center", vanchor="center"
-                label: "SD/MMC", 600, -950, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "NAND Flash", -550, -950, anchor="middle", vanchor="middle"
+                label: "SD/MMC", 600, -950, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -1000, 1600, 2000
-                pin: 1, io, "NANDF_ALE", -1000, -800, -800, -800
-                pin: 2, io, "NANDF_CLE", -1000, -700, -800, -700
-                pin: 3, io, "NANDF_WP_B", -1000, -600, -800, -600
-                pin: 4, io, "NANDF_RB0", -1000, -500, -800, -500
-                pin: 5, io, "NANDF_CS0", -1000, -300, -800, -300
-                pin: 6, io, "NANDF_CS1", -1000, -200, -800, -200
-                pin: 7, io, "NANDF_CS2", -1000, -100, -800, -100
-                pin: 8, io, "NANDF_CS3", -1000, 0, -800, 0
-                pin: 9, io, "NANDF_D0", -1000, 200, -800, 200
-                pin: 10, io, "NANDF_D1", -1000, 300, -800, 300
-                pin: 11, io, "NANDF_D2", -1000, 400, -800, 400
-                pin: 12, io, "NANDF_D3", -1000, 500, -800, 500
-                pin: 13, io, "NANDF_D4", -1000, 600, -800, 600
-                pin: 14, io, "NANDF_D5", -1000, 700, -800, 700
-                pin: 15, io, "NANDF_D6", -1000, 800, -800, 800
-                pin: 16, io, "NANDF_D7", -1000, 900, -800, 900
-                pin: 17, power, "NVCC_NANDF", 0, -1200, 0, -1000
-                pin: 18, io, "SD4_CLK", 1000, -800, 800, -800
-                pin: 19, io, "SD4_CMD", 1000, -600, 800, -600
-                pin: 20, io, "SD4_DAT0", 1000, -500, 800, -500
-                pin: 21, io, "SD4_DAT1", 1000, -400, 800, -400
-                pin: 22, io, "SD4_DAT2", 1000, -300, 800, -300
-                pin: 23, io, "SD4_DAT3", 1000, -200, 800, -200
-                pin: 24, io, "SD4_DAT4", 1000, -100, 800, -100
-                pin: 25, io, "SD4_DAT5", 1000, 0, 800, 0
-                pin: 26, io, "SD4_DAT6", 1000, 100, 800, 100
-                pin: 27, io, "SD4_DAT7", 1000, 200, 800, 200
-                label: params.refdes, 0, -1250, anchor="center", vanchor="center"
+                pin: 1, "NANDF_ALE", "io", -1000, -800, -800, -800
+                pin: 2, "NANDF_CLE", "io", -1000, -700, -800, -700
+                pin: 3, "NANDF_WP_B", "io", -1000, -600, -800, -600
+                pin: 4, "NANDF_RB0", "io", -1000, -500, -800, -500
+                pin: 5, "NANDF_CS0", "io", -1000, -300, -800, -300
+                pin: 6, "NANDF_CS1", "io", -1000, -200, -800, -200
+                pin: 7, "NANDF_CS2", "io", -1000, -100, -800, -100
+                pin: 8, "NANDF_CS3", "io", -1000, 0, -800, 0
+                pin: 9, "NANDF_D0", "io", -1000, 200, -800, 200
+                pin: 10, "NANDF_D1", "io", -1000, 300, -800, 300
+                pin: 11, "NANDF_D2", "io", -1000, 400, -800, 400
+                pin: 12, "NANDF_D3", "io", -1000, 500, -800, 500
+                pin: 13, "NANDF_D4", "io", -1000, 600, -800, 600
+                pin: 14, "NANDF_D5", "io", -1000, 700, -800, 700
+                pin: 15, "NANDF_D6", "io", -1000, 800, -800, 800
+                pin: 16, "NANDF_D7", "io", -1000, 900, -800, 900
+                pin: 17, "NVCC_NANDF", "power_input", 0, -1200, 0, -1000
+                pin: 18, "SD4_CLK", "io", 1000, -800, 800, -800
+                pin: 19, "SD4_CMD", "io", 1000, -600, 800, -600
+                pin: 20, "SD4_DAT0", "io", 1000, -500, 800, -500
+                pin: 21, "SD4_DAT1", "io", 1000, -400, 800, -400
+                pin: 22, "SD4_DAT2", "io", 1000, -300, 800, -300
+                pin: 23, "SD4_DAT3", "io", 1000, -200, 800, -200
+                pin: 24, "SD4_DAT4", "io", 1000, -100, 800, -100
+                pin: 25, "SD4_DAT5", "io", 1000, 0, 800, 0
+                pin: 26, "SD4_DAT6", "io", 1000, 100, 800, 100
+                pin: 27, "SD4_DAT7", "io", 1000, 200, 800, 200
+                label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
         unit:
             pins: 8
             display: create graphic (params):
-                label: "PCIe 2.0", 0, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "PCIe 2.0", 0, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -300, 1600, 600
-                pin: 1, "PCIE_REXT", -1000, 200, -800, 200
-                pin: 2, power, "PCIE_VPTX", -100, -500, -100, -300
-                pin: 3, power, "PCIE_VP", 0, -500, 0, -300
-                pin: 4, power, "PCIE_VPH", 100, -500, 100, -300
-                pin: 5, input, "PCIE_RXM", 1000, -200, 800, -200
-                pin: 6, input, "PCIE_RXP", 1000, -100, 800, -100
-                pin: 7, output, "PCIE_TXM", 1000, 100, 800, 100
-                pin: 8, output, "PCIE_TXP", 1000, 200, 800, 200
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
+                pin: 1, "PCIE_REXT", "passive", -1000, 200, -800, 200
+                pin: 2, "PCIE_VPTX", "power_input", -100, -500, -100, -300
+                pin: 3, "PCIE_VP", "power_input", 0, -500, 0, -300
+                pin: 4, "PCIE_VPH", "power_input", 100, -500, 100, -300
+                pin: 5, "PCIE_RXM", "input", 1000, -200, 800, -200
+                pin: 6, "PCIE_RXP", "input", 1000, -100, 800, -100
+                pin: 7, "PCIE_TXM", "output", 1000, 100, 800, 100
+                pin: 8, "PCIE_TXP", "output", 1000, 200, 800, 200
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "HS USB2.0 Host", -450, -250, anchor="center", vanchor="center"
-                label: "HS USB2.0 OTG", 500, -250, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "HS USB2.0 Host", -450, -250, anchor="middle", vanchor="middle"
+                label: "HS USB2.0 OTG", 500, -250, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -300, 1600, 600
-                pin: 1, io, "USB_H1_DP", -1000, -100, -800, -100
-                pin: 2, io, "USB_H1_DN", -1000, 0, -800, 0
-                pin: 3, power, "USB_H1_VBUS", -100, -500, -100, -300
-                pin: 4, power, "USB_OTG_VBUS", 100, -500, 100, -300
-                pin: 5, io, "USB_OTG_DP", 1000, -100, 800, -100
-                pin: 6, io, "USB_OTG_DN", 1000, 0, 800, 0
-                pin: 7, io, "USB_OTG_CHD_B", 1000, 200, 800, 200
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
+                pin: 1, "USB_H1_DP", "io", -1000, -100, -800, -100
+                pin: 2, "USB_H1_DN", "io", -1000, 0, -800, 0
+                pin: 3, "USB_H1_VBUS", "power_input", -100, -500, -100, -300
+                pin: 4, "USB_OTG_VBUS", "power_input", 100, -500, 100, -300
+                pin: 5, "USB_OTG_DP", "io", 1000, -100, 800, -100
+                pin: 6, "USB_OTG_DN", "io", 1000, 0, 800, 0
+                pin: 7, "USB_OTG_CHD_B", "io", 1000, 200, 800, 200
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         unit:
             pins: 13
             display: create graphic (params):
-                label: "Gigabit Ethernet", 0, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Gigabit Ethernet", 0, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -400, 1600, 800
-                pin: 1, io, "RGMII_RXC", -1000, -300, -800, -300
-                pin: 2, io, "RGMII_RX_CTL", -1000, -200, -800, -200
-                pin: 3, io, "RGMII_RD0", -1000, 0, -800, 0
-                pin: 4, io, "RGMII_RD1", -1000, 100, -800, 100
-                pin: 5, io, "RGMII_RD2", -1000, 200, -800, 200
-                pin: 6, io, "RGMII_RD3", -1000, 300, -800, 300
-                pin: 7, power, "NVCC_RGMII", 0, -600, 0, -400
-                pin: 8, io, "RGMII_TXC", 1000, -300, 800, -300
-                pin: 9, io, "RGMII_TX_CTL", 1000, -200, 800, -200
-                pin: 10, io, "RGMII_TD0", 1000, 0, 800, 0
-                pin: 11, io, "RGMII_TD1", 1000, 100, 800, 100
-                pin: 12, io, "RGMII_TD2", 1000, 200, 800, 200
-                pin: 13, io, "RGMII_TD3", 1000, 300, 800, 300
-                label: params.refdes, 0, -650, anchor="center", vanchor="center"
+                pin: 1, "RGMII_RXC", "io", -1000, -300, -800, -300
+                pin: 2, "RGMII_RX_CTL", "io", -1000, -200, -800, -200
+                pin: 3, "RGMII_RD0", "io", -1000, 0, -800, 0
+                pin: 4, "RGMII_RD1", "io", -1000, 100, -800, 100
+                pin: 5, "RGMII_RD2", "io", -1000, 200, -800, 200
+                pin: 6, "RGMII_RD3", "io", -1000, 300, -800, 300
+                pin: 7, "NVCC_RGMII", "power_input", 0, -600, 0, -400
+                pin: 8, "RGMII_TXC", "io", 1000, -300, 800, -300
+                pin: 9, "RGMII_TX_CTL", "io", 1000, -200, 800, -200
+                pin: 10, "RGMII_TD0", "io", 1000, 0, 800, 0
+                pin: 11, "RGMII_TD1", "io", 1000, 100, 800, 100
+                pin: 12, "RGMII_TD2", "io", 1000, 200, 800, 200
+                pin: 13, "RGMII_TD3", "io", 1000, 300, 800, 300
+                label: params.refdes, 0, -650, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "SD/MMC", 0, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "SD/MMC", 0, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -400, 1600, 800
-                pin: 1, power, "NVCC_SD1", 0, -600, 0, -400
-                pin: 2, io, "SD1_CLK", 1000, -300, 800, -300
-                pin: 3, io, "SD1_CMD", 1000, -100, 800, -100
-                pin: 4, io, "SD1_DAT0", 1000, 0, 800, 0
-                pin: 5, io, "SD1_DAT1", 1000, 100, 800, 100
-                pin: 6, io, "SD1_DAT2", 1000, 200, 800, 200
-                pin: 7, io, "SD1_DAT3", 1000, 300, 800, 300
-                label: params.refdes, 0, -650, anchor="center", vanchor="center"
+                pin: 1, "NVCC_SD1", "power_input", 0, -600, 0, -400
+                pin: 2, "SD1_CLK", "io", 1000, -300, 800, -300
+                pin: 3, "SD1_CMD", "io", 1000, -100, 800, -100
+                pin: 4, "SD1_DAT0", "io", 1000, 0, 800, 0
+                pin: 5, "SD1_DAT1", "io", 1000, 100, 800, 100
+                pin: 6, "SD1_DAT2", "io", 1000, 200, 800, 200
+                pin: 7, "SD1_DAT3", "io", 1000, 300, 800, 300
+                label: params.refdes, 0, -650, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "SD/MMC", 0, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "SD/MMC", 0, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -400, 1600, 800
-                pin: 1, power, "NVCC_SD2", 0, -600, 0, -400
-                pin: 2, io, "SD2_CLK", 1000, -300, 800, -300
-                pin: 3, io, "SD2_CMD", 1000, -100, 800, -100
-                pin: 4, io, "SD2_DAT0", 1000, 0, 800, 0
-                pin: 5, io, "SD2_DAT1", 1000, 100, 800, 100
-                pin: 6, io, "SD2_DAT2", 1000, 200, 800, 200
-                pin: 7, io, "SD2_DAT3", 1000, 300, 800, 300
-                label: params.refdes, 0, -650, anchor="center", vanchor="center"
+                pin: 1, "NVCC_SD2", "power_input", 0, -600, 0, -400
+                pin: 2, "SD2_CLK", "io", 1000, -300, 800, -300
+                pin: 3, "SD2_CMD", "io", 1000, -100, 800, -100
+                pin: 4, "SD2_DAT0", "io", 1000, 0, 800, 0
+                pin: 5, "SD2_DAT1", "io", 1000, 100, 800, 100
+                pin: 6, "SD2_DAT2", "io", 1000, 200, 800, 200
+                pin: 7, "SD2_DAT3", "io", 1000, 300, 800, 300
+                label: params.refdes, 0, -650, anchor="middle", vanchor="middle"
         unit:
             pins: 12
             display: create graphic (params):
-                label: "SD/MMC", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "SD/MMC", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -700, 1600, 1400
-                pin: 1, power, "NVCC_SD3", 0, -900, 0, -700
-                pin: 2, io, "SD3_CLK", 1000, -600, 800, -600
-                pin: 3, io, "SD3_CMD", 1000, -400, 800, -400
-                pin: 4, io, "SD3_DAT0", 1000, -300, 800, -300
-                pin: 5, io, "SD3_DAT1", 1000, -200, 800, -200
-                pin: 6, io, "SD3_DAT2", 1000, -100, 800, -100
-                pin: 7, io, "SD3_DAT3", 1000, 0, 800, 0
-                pin: 8, io, "SD3_DAT4", 1000, 100, 800, 100
-                pin: 9, io, "SD3_DAT5", 1000, 200, 800, 200
-                pin: 10, io, "SD3_DAT6", 1000, 300, 800, 300
-                pin: 11, io, "SD3_DAT7", 1000, 400, 800, 400
-                pin: 12, io, "SD3_RST", 1000, 600, 800, 600
-                label: params.refdes, 0, -950, anchor="center", vanchor="center"
+                pin: 1, "NVCC_SD3", "power_input", 0, -900, 0, -700
+                pin: 2, "SD3_CLK", "io", 1000, -600, 800, -600
+                pin: 3, "SD3_CMD", "io", 1000, -400, 800, -400
+                pin: 4, "SD3_DAT0", "io", 1000, -300, 800, -300
+                pin: 5, "SD3_DAT1", "io", 1000, -200, 800, -200
+                pin: 6, "SD3_DAT2", "io", 1000, -100, 800, -100
+                pin: 7, "SD3_DAT3", "io", 1000, 0, 800, 0
+                pin: 8, "SD3_DAT4", "io", 1000, 100, 800, 100
+                pin: 9, "SD3_DAT5", "io", 1000, 200, 800, 200
+                pin: 10, "SD3_DAT6", "io", 1000, 300, 800, 300
+                pin: 11, "SD3_DAT7", "io", 1000, 400, 800, 400
+                pin: 12, "SD3_RST", "io", 1000, 600, 800, 600
+                label: params.refdes, 0, -950, anchor="middle", vanchor="middle"
         unit:
             pins: 124
             display: create graphic (params):
-                label: "DDR3/DDR3L/LPDDR2", 0, 100, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "DDR3/DDR3L/LPDDR2", 0, 100, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -3500, 1600, 7300
-                pin: 1, io, "DRAM_D0", -1000, -3400, -800, -3400
-                pin: 2, io, "DRAM_D1", -1000, -3300, -800, -3300
-                pin: 3, io, "DRAM_D2", -1000, -3200, -800, -3200
-                pin: 4, io, "DRAM_D3", -1000, -3100, -800, -3100
-                pin: 5, io, "DRAM_D4", -1000, -3000, -800, -3000
-                pin: 6, io, "DRAM_D5", -1000, -2900, -800, -2900
-                pin: 7, io, "DRAM_D6", -1000, -2800, -800, -2800
-                pin: 8, io, "DRAM_D7", -1000, -2700, -800, -2700
-                pin: 9, io, "DRAM_SDQS0", -1000, -2600, -800, -2600
-                pin: 10, io, "DRAM_SDQS0_B", -1000, -2500, -800, -2500
-                pin: 11, output, "DRAM_DQM0", -1000, -2400, -800, -2400
-                pin: 12, io, "DRAM_D8", -1000, -2200, -800, -2200
-                pin: 13, io, "DRAM_D9", -1000, -2100, -800, -2100
-                pin: 14, io, "DRAM_D10", -1000, -2000, -800, -2000
-                pin: 15, io, "DRAM_D11", -1000, -1900, -800, -1900
-                pin: 16, io, "DRAM_D12", -1000, -1800, -800, -1800
-                pin: 17, io, "DRAM_D13", -1000, -1700, -800, -1700
-                pin: 18, io, "DRAM_D14", -1000, -1600, -800, -1600
-                pin: 19, io, "DRAM_D15", -1000, -1500, -800, -1500
-                pin: 20, io, "DRAM_SDQS1", -1000, -1400, -800, -1400
-                pin: 21, io, "DRAM_SDQS1_B", -1000, -1300, -800, -1300
-                pin: 22, output, "DRAM_DQM1", -1000, -1200, -800, -1200
-                pin: 23, io, "DRAM_D16", -1000, -1000, -800, -1000
-                pin: 24, io, "DRAM_D17", -1000, -900, -800, -900
-                pin: 25, io, "DRAM_D18", -1000, -800, -800, -800
-                pin: 26, io, "DRAM_D19", -1000, -700, -800, -700
-                pin: 27, io, "DRAM_D20", -1000, -600, -800, -600
-                pin: 28, io, "DRAM_D21", -1000, -500, -800, -500
-                pin: 29, io, "DRAM_D22", -1000, -400, -800, -400
-                pin: 30, io, "DRAM_D23", -1000, -300, -800, -300
-                pin: 31, io, "DRAM_SDQS2", -1000, -200, -800, -200
-                pin: 32, io, "DRAM_SDQS2_B", -1000, -100, -800, -100
-                pin: 33, output, "DRAM_DQM2", -1000, 0, -800, 0
-                pin: 34, io, "DRAM_D24", -1000, 200, -800, 200
-                pin: 35, io, "DRAM_D25", -1000, 300, -800, 300
-                pin: 36, io, "DRAM_D26", -1000, 400, -800, 400
-                pin: 37, io, "DRAM_D27", -1000, 500, -800, 500
-                pin: 38, io, "DRAM_D28", -1000, 600, -800, 600
-                pin: 39, io, "DRAM_D29", -1000, 700, -800, 700
-                pin: 40, io, "DRAM_D30", -1000, 800, -800, 800
-                pin: 41, io, "DRAM_D31", -1000, 900, -800, 900
-                pin: 42, io, "DRAM_SDQS3", -1000, 1000, -800, 1000
-                pin: 43, io, "DRAM_SDQS3_B", -1000, 1100, -800, 1100
-                pin: 44, output, "DRAM_DQM3", -1000, 1200, -800, 1200
-                pin: 45, output, "DRAM_RAS", -1000, 1500, -800, 1500
-                pin: 46, output, "DRAM_CAS", -1000, 1600, -800, 1600
-                pin: 47, output, "DRAM_SDWE", -1000, 1700, -800, 1700
-                pin: 48, output, "DRAM_SDCKE0", -1000, 1900, -800, 1900
-                pin: 49, output, "DRAM_SDCKE1", -1000, 2000, -800, 2000
-                pin: 50, output, "DRAM_SDODT0", -1000, 2200, -800, 2200
-                pin: 51, output, "DRAM_SDODT1", -1000, 2300, -800, 2300
-                pin: 52, output, "DRAM_SDCLK_0", -1000, 2500, -800, 2500
-                pin: 53, output, "DRAM_SDCLK_0_B", -1000, 2600, -800, 2600
-                pin: 54, output, "DRAM_SDCLK_1", -1000, 2800, -800, 2800
-                pin: 55, output, "DRAM_SDCLK_1_B", -1000, 2900, -800, 2900
-                pin: 56, output, "DRAM_RESET", -1000, 3100, -800, 3100
-                pin: 57, power, "DRAM_VREF", -1000, 3300, -800, 3300
-                pin: 58, "ZQPAD", -1000, 3500, -800, 3500
-                pin: 59, power, "NVCC_DRAM", 0, -3700, 0, -3500
-                pin: 60, io, "DRAM_D32", 1000, -3400, 800, -3400
-                pin: 61, io, "DRAM_D33", 1000, -3300, 800, -3300
-                pin: 62, io, "DRAM_D34", 1000, -3200, 800, -3200
-                pin: 63, io, "DRAM_D35", 1000, -3100, 800, -3100
-                pin: 64, io, "DRAM_D36", 1000, -3000, 800, -3000
-                pin: 65, io, "DRAM_D37", 1000, -2900, 800, -2900
-                pin: 66, io, "DRAM_D38", 1000, -2800, 800, -2800
-                pin: 67, io, "DRAM_D39", 1000, -2700, 800, -2700
-                pin: 68, io, "DRAM_SDQS4", 1000, -2600, 800, -2600
-                pin: 69, io, "DRAM_SDQS4_B", 1000, -2500, 800, -2500
-                pin: 70, output, "DRAM_DQM4", 1000, -2400, 800, -2400
-                pin: 71, io, "DRAM_D40", 1000, -2200, 800, -2200
-                pin: 72, io, "DRAM_D41", 1000, -2100, 800, -2100
-                pin: 73, io, "DRAM_D42", 1000, -2000, 800, -2000
-                pin: 74, io, "DRAM_D43", 1000, -1900, 800, -1900
-                pin: 75, io, "DRAM_D44", 1000, -1800, 800, -1800
-                pin: 76, io, "DRAM_D45", 1000, -1700, 800, -1700
-                pin: 77, io, "DRAM_D46", 1000, -1600, 800, -1600
-                pin: 78, io, "DRAM_D47", 1000, -1500, 800, -1500
-                pin: 79, io, "DRAM_SDQS5", 1000, -1400, 800, -1400
-                pin: 80, io, "DRAM_SDQS5_B", 1000, -1300, 800, -1300
-                pin: 81, output, "DRAM_DQM5", 1000, -1200, 800, -1200
-                pin: 82, io, "DRAM_D48", 1000, -1000, 800, -1000
-                pin: 83, io, "DRAM_D49", 1000, -900, 800, -900
-                pin: 84, io, "DRAM_D50", 1000, -800, 800, -800
-                pin: 85, io, "DRAM_D51", 1000, -700, 800, -700
-                pin: 86, io, "DRAM_D52", 1000, -600, 800, -600
-                pin: 87, io, "DRAM_D53", 1000, -500, 800, -500
-                pin: 88, io, "DRAM_D54", 1000, -400, 800, -400
-                pin: 89, io, "DRAM_D55", 1000, -300, 800, -300
-                pin: 90, io, "DRAM_SDQS6", 1000, -200, 800, -200
-                pin: 91, io, "DRAM_SDQS6_B", 1000, -100, 800, -100
-                pin: 92, output, "DRAM_DQM6", 1000, 0, 800, 0
-                pin: 93, io, "DRAM_D56", 1000, 200, 800, 200
-                pin: 94, io, "DRAM_D57", 1000, 300, 800, 300
-                pin: 95, io, "DRAM_D58", 1000, 400, 800, 400
-                pin: 96, io, "DRAM_D59", 1000, 500, 800, 500
-                pin: 97, io, "DRAM_D60", 1000, 600, 800, 600
-                pin: 98, io, "DRAM_D61", 1000, 700, 800, 700
-                pin: 99, io, "DRAM_D62", 1000, 800, 800, 800
-                pin: 100, io, "DRAM_D63", 1000, 900, 800, 900
-                pin: 101, io, "DRAM_SDQS7", 1000, 1000, 800, 1000
-                pin: 102, io, "DRAM_SDQS7_B", 1000, 1100, 800, 1100
-                pin: 103, output, "DRAM_DQM7", 1000, 1200, 800, 1200
-                pin: 104, output, "DRAM_A0", 1000, 1500, 800, 1500
-                pin: 105, output, "DRAM_A1", 1000, 1600, 800, 1600
-                pin: 106, output, "DRAM_A2", 1000, 1700, 800, 1700
-                pin: 107, output, "DRAM_A3", 1000, 1800, 800, 1800
-                pin: 108, output, "DRAM_A4", 1000, 1900, 800, 1900
-                pin: 109, output, "DRAM_A5", 1000, 2000, 800, 2000
-                pin: 110, output, "DRAM_A6", 1000, 2100, 800, 2100
-                pin: 111, output, "DRAM_A7", 1000, 2200, 800, 2200
-                pin: 112, output, "DRAM_A8", 1000, 2300, 800, 2300
-                pin: 113, output, "DRAM_A9", 1000, 2400, 800, 2400
-                pin: 114, output, "DRAM_A10", 1000, 2500, 800, 2500
-                pin: 115, output, "DRAM_A11", 1000, 2600, 800, 2600
-                pin: 116, output, "DRAM_A12", 1000, 2700, 800, 2700
-                pin: 117, output, "DRAM_A13", 1000, 2800, 800, 2800
-                pin: 118, output, "DRAM_A14", 1000, 2900, 800, 2900
-                pin: 119, output, "DRAM_A15", 1000, 3000, 800, 3000
-                pin: 120, output, "DRAM_SDBA0", 1000, 3200, 800, 3200
-                pin: 121, output, "DRAM_SDBA1", 1000, 3300, 800, 3300
-                pin: 122, output, "DRAM_SDBA2", 1000, 3400, 800, 3400
-                pin: 123, output, "DRAM_CS0", 1000, 3600, 800, 3600
-                pin: 124, output, "DRAM_CS1", 1000, 3700, 800, 3700
-                label: params.refdes, 0, -3750, anchor="center", vanchor="center"
+                pin: 1, "DRAM_D0", "io", -1000, -3400, -800, -3400
+                pin: 2, "DRAM_D1", "io", -1000, -3300, -800, -3300
+                pin: 3, "DRAM_D2", "io", -1000, -3200, -800, -3200
+                pin: 4, "DRAM_D3", "io", -1000, -3100, -800, -3100
+                pin: 5, "DRAM_D4", "io", -1000, -3000, -800, -3000
+                pin: 6, "DRAM_D5", "io", -1000, -2900, -800, -2900
+                pin: 7, "DRAM_D6", "io", -1000, -2800, -800, -2800
+                pin: 8, "DRAM_D7", "io", -1000, -2700, -800, -2700
+                pin: 9, "DRAM_SDQS0", "io", -1000, -2600, -800, -2600
+                pin: 10, "DRAM_SDQS0_B", "io", -1000, -2500, -800, -2500
+                pin: 11, "DRAM_DQM0", "output", -1000, -2400, -800, -2400
+                pin: 12, "DRAM_D8", "io", -1000, -2200, -800, -2200
+                pin: 13, "DRAM_D9", "io", -1000, -2100, -800, -2100
+                pin: 14, "DRAM_D10", "io", -1000, -2000, -800, -2000
+                pin: 15, "DRAM_D11", "io", -1000, -1900, -800, -1900
+                pin: 16, "DRAM_D12", "io", -1000, -1800, -800, -1800
+                pin: 17, "DRAM_D13", "io", -1000, -1700, -800, -1700
+                pin: 18, "DRAM_D14", "io", -1000, -1600, -800, -1600
+                pin: 19, "DRAM_D15", "io", -1000, -1500, -800, -1500
+                pin: 20, "DRAM_SDQS1", "io", -1000, -1400, -800, -1400
+                pin: 21, "DRAM_SDQS1_B", "io", -1000, -1300, -800, -1300
+                pin: 22, "DRAM_DQM1", "output", -1000, -1200, -800, -1200
+                pin: 23, "DRAM_D16", "io", -1000, -1000, -800, -1000
+                pin: 24, "DRAM_D17", "io", -1000, -900, -800, -900
+                pin: 25, "DRAM_D18", "io", -1000, -800, -800, -800
+                pin: 26, "DRAM_D19", "io", -1000, -700, -800, -700
+                pin: 27, "DRAM_D20", "io", -1000, -600, -800, -600
+                pin: 28, "DRAM_D21", "io", -1000, -500, -800, -500
+                pin: 29, "DRAM_D22", "io", -1000, -400, -800, -400
+                pin: 30, "DRAM_D23", "io", -1000, -300, -800, -300
+                pin: 31, "DRAM_SDQS2", "io", -1000, -200, -800, -200
+                pin: 32, "DRAM_SDQS2_B", "io", -1000, -100, -800, -100
+                pin: 33, "DRAM_DQM2", "output", -1000, 0, -800, 0
+                pin: 34, "DRAM_D24", "io", -1000, 200, -800, 200
+                pin: 35, "DRAM_D25", "io", -1000, 300, -800, 300
+                pin: 36, "DRAM_D26", "io", -1000, 400, -800, 400
+                pin: 37, "DRAM_D27", "io", -1000, 500, -800, 500
+                pin: 38, "DRAM_D28", "io", -1000, 600, -800, 600
+                pin: 39, "DRAM_D29", "io", -1000, 700, -800, 700
+                pin: 40, "DRAM_D30", "io", -1000, 800, -800, 800
+                pin: 41, "DRAM_D31", "io", -1000, 900, -800, 900
+                pin: 42, "DRAM_SDQS3", "io", -1000, 1000, -800, 1000
+                pin: 43, "DRAM_SDQS3_B", "io", -1000, 1100, -800, 1100
+                pin: 44, "DRAM_DQM3", "output", -1000, 1200, -800, 1200
+                pin: 45, "DRAM_RAS", "output", -1000, 1500, -800, 1500
+                pin: 46, "DRAM_CAS", "output", -1000, 1600, -800, 1600
+                pin: 47, "DRAM_SDWE", "output", -1000, 1700, -800, 1700
+                pin: 48, "DRAM_SDCKE0", "output", -1000, 1900, -800, 1900
+                pin: 49, "DRAM_SDCKE1", "output", -1000, 2000, -800, 2000
+                pin: 50, "DRAM_SDODT0", "output", -1000, 2200, -800, 2200
+                pin: 51, "DRAM_SDODT1", "output", -1000, 2300, -800, 2300
+                pin: 52, "DRAM_SDCLK_0", "output", -1000, 2500, -800, 2500
+                pin: 53, "DRAM_SDCLK_0_B", "output", -1000, 2600, -800, 2600
+                pin: 54, "DRAM_SDCLK_1", "output", -1000, 2800, -800, 2800
+                pin: 55, "DRAM_SDCLK_1_B", "output", -1000, 2900, -800, 2900
+                pin: 56, "DRAM_RESET", "output", -1000, 3100, -800, 3100
+                pin: 57, "DRAM_VREF", "power_input", -1000, 3300, -800, 3300
+                pin: 58, "ZQPAD", "passive", -1000, 3500, -800, 3500
+                pin: 59, "NVCC_DRAM", "power_input", 0, -3700, 0, -3500
+                pin: 60, "DRAM_D32", "io", 1000, -3400, 800, -3400
+                pin: 61, "DRAM_D33", "io", 1000, -3300, 800, -3300
+                pin: 62, "DRAM_D34", "io", 1000, -3200, 800, -3200
+                pin: 63, "DRAM_D35", "io", 1000, -3100, 800, -3100
+                pin: 64, "DRAM_D36", "io", 1000, -3000, 800, -3000
+                pin: 65, "DRAM_D37", "io", 1000, -2900, 800, -2900
+                pin: 66, "DRAM_D38", "io", 1000, -2800, 800, -2800
+                pin: 67, "DRAM_D39", "io", 1000, -2700, 800, -2700
+                pin: 68, "DRAM_SDQS4", "io", 1000, -2600, 800, -2600
+                pin: 69, "DRAM_SDQS4_B", "io", 1000, -2500, 800, -2500
+                pin: 70, "DRAM_DQM4", "output", 1000, -2400, 800, -2400
+                pin: 71, "DRAM_D40", "io", 1000, -2200, 800, -2200
+                pin: 72, "DRAM_D41", "io", 1000, -2100, 800, -2100
+                pin: 73, "DRAM_D42", "io", 1000, -2000, 800, -2000
+                pin: 74, "DRAM_D43", "io", 1000, -1900, 800, -1900
+                pin: 75, "DRAM_D44", "io", 1000, -1800, 800, -1800
+                pin: 76, "DRAM_D45", "io", 1000, -1700, 800, -1700
+                pin: 77, "DRAM_D46", "io", 1000, -1600, 800, -1600
+                pin: 78, "DRAM_D47", "io", 1000, -1500, 800, -1500
+                pin: 79, "DRAM_SDQS5", "io", 1000, -1400, 800, -1400
+                pin: 80, "DRAM_SDQS5_B", "io", 1000, -1300, 800, -1300
+                pin: 81, "DRAM_DQM5", "output", 1000, -1200, 800, -1200
+                pin: 82, "DRAM_D48", "io", 1000, -1000, 800, -1000
+                pin: 83, "DRAM_D49", "io", 1000, -900, 800, -900
+                pin: 84, "DRAM_D50", "io", 1000, -800, 800, -800
+                pin: 85, "DRAM_D51", "io", 1000, -700, 800, -700
+                pin: 86, "DRAM_D52", "io", 1000, -600, 800, -600
+                pin: 87, "DRAM_D53", "io", 1000, -500, 800, -500
+                pin: 88, "DRAM_D54", "io", 1000, -400, 800, -400
+                pin: 89, "DRAM_D55", "io", 1000, -300, 800, -300
+                pin: 90, "DRAM_SDQS6", "io", 1000, -200, 800, -200
+                pin: 91, "DRAM_SDQS6_B", "io", 1000, -100, 800, -100
+                pin: 92, "DRAM_DQM6", "output", 1000, 0, 800, 0
+                pin: 93, "DRAM_D56", "io", 1000, 200, 800, 200
+                pin: 94, "DRAM_D57", "io", 1000, 300, 800, 300
+                pin: 95, "DRAM_D58", "io", 1000, 400, 800, 400
+                pin: 96, "DRAM_D59", "io", 1000, 500, 800, 500
+                pin: 97, "DRAM_D60", "io", 1000, 600, 800, 600
+                pin: 98, "DRAM_D61", "io", 1000, 700, 800, 700
+                pin: 99, "DRAM_D62", "io", 1000, 800, 800, 800
+                pin: 100, "DRAM_D63", "io", 1000, 900, 800, 900
+                pin: 101, "DRAM_SDQS7", "io", 1000, 1000, 800, 1000
+                pin: 102, "DRAM_SDQS7_B", "io", 1000, 1100, 800, 1100
+                pin: 103, "DRAM_DQM7", "output", 1000, 1200, 800, 1200
+                pin: 104, "DRAM_A0", "output", 1000, 1500, 800, 1500
+                pin: 105, "DRAM_A1", "output", 1000, 1600, 800, 1600
+                pin: 106, "DRAM_A2", "output", 1000, 1700, 800, 1700
+                pin: 107, "DRAM_A3", "output", 1000, 1800, 800, 1800
+                pin: 108, "DRAM_A4", "output", 1000, 1900, 800, 1900
+                pin: 109, "DRAM_A5", "output", 1000, 2000, 800, 2000
+                pin: 110, "DRAM_A6", "output", 1000, 2100, 800, 2100
+                pin: 111, "DRAM_A7", "output", 1000, 2200, 800, 2200
+                pin: 112, "DRAM_A8", "output", 1000, 2300, 800, 2300
+                pin: 113, "DRAM_A9", "output", 1000, 2400, 800, 2400
+                pin: 114, "DRAM_A10", "output", 1000, 2500, 800, 2500
+                pin: 115, "DRAM_A11", "output", 1000, 2600, 800, 2600
+                pin: 116, "DRAM_A12", "output", 1000, 2700, 800, 2700
+                pin: 117, "DRAM_A13", "output", 1000, 2800, 800, 2800
+                pin: 118, "DRAM_A14", "output", 1000, 2900, 800, 2900
+                pin: 119, "DRAM_A15", "output", 1000, 3000, 800, 3000
+                pin: 120, "DRAM_SDBA0", "output", 1000, 3200, 800, 3200
+                pin: 121, "DRAM_SDBA1", "output", 1000, 3300, 800, 3300
+                pin: 122, "DRAM_SDBA2", "output", 1000, 3400, 800, 3400
+                pin: 123, "DRAM_CS0", "output", 1000, 3600, 800, 3600
+                pin: 124, "DRAM_CS1", "output", 1000, 3700, 800, 3700
+                label: params.refdes, 0, -3750, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                label: "Crystal Oscillator", 0, -50, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Crystal Oscillator", 0, -50, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -200, 1600, 400
-                label: "NVCC_PLL_OUT", 0, 100, anchor="center", vanchor="center"
-                pin: 1, input, "XTALI", 1000, -100, 800, -100
-                pin: 2, output, "XTALO", 1000, 100, 800, 100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                label: "NVCC_PLL_OUT", 0, 100, anchor="middle", vanchor="middle"
+                pin: 1, "XTALI", "input", 1000, -100, 800, -100
+                pin: 2, "XTALO", "output", 1000, 100, 800, 100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                label: "RTC", 0, -50, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "RTC", 0, -50, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -200, 1600, 400
-                label: "VDD_SNVS_CAP", 0, 100, anchor="center", vanchor="center"
-                pin: 1, input, "RTC_XTALI", 1000, -100, 800, -100
-                pin: 2, output, "RTC_XTALO", 1000, 100, 800, 100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                label: "VDD_SNVS_CAP", 0, 100, anchor="middle", vanchor="middle"
+                pin: 1, "RTC_XTALI", "input", 1000, -100, 800, -100
+                pin: 2, "RTC_XTALO", "output", 1000, 100, 800, 100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "SATA", 0, 150, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "SATA", 0, 150, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -300, 1600, 600
-                pin: 1, "SATA_REXT", -1000, 200, -800, 200
-                pin: 2, power, "SATA_VP", -100, -500, -100, -300
-                pin: 3, power, "SATA_VPH", 100, -500, 100, -300
-                pin: 4, input, "SATA_RXM", 1000, -200, 800, -200
-                pin: 5, input, "SATA_RXP", 1000, -100, 800, -100
-                pin: 6, output, "SATA_TXM", 1000, 100, 800, 100
-                pin: 7, output, "SATA_TXP", 1000, 200, 800, 200
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
-        unit:
-            pins: 15
-            display: create graphic (params):
-                label: "Power Management", -50, 200, anchor="center", vanchor="center"
-                lineWidth: 10
-                rect: -800, -500, 1600, 1000
-                pin: 1, power, "VDD_ARM_IN", -1000, -400, -800, -400
-                pin: 2, power, "VDD_ARM23_IN", -1000, -300, -800, -300
-                pin: 3, power, "VDD_SOC_IN", -1000, -200, -800, -200
-                pin: 4, power, "VDD_HIGH_IN", -1000, 0, -800, 0
-                pin: 5, power, "VDD_SNVS_IN", -1000, 100, -800, 100
-                pin: 6, power, "GND", 0, 700, 0, 500
-                pin: 7, power, "VDD_ARM_CAP", 1000, -400, 800, -400
-                pin: 8, power, "VDD_ARM23_CAP", 1000, -300, 800, -300
-                pin: 9, power, "VDD_SOC_CAP", 1000, -200, 800, -200
-                pin: 10, power, "VDD_CACHE_CAP", 1000, -100, 800, -100
-                pin: 11, power, "VDD_HIGH_CAP", 1000, 0, 800, 0
-                pin: 12, power, "VDD_SNVS_CAP", 1000, 100, 800, 100
-                pin: 13, power, "VDD_PU_CAP", 1000, 200, 800, 200
-                pin: 14, power, "VDD_USB_CAP", 1000, 300, 800, 300
-                pin: 15, power, "NVCC_PLL_OUT", 1000, 400, 800, 400
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 1, "SATA_REXT", "passive", -1000, 200, -800, 200
+                pin: 2, "SATA_VP", "power_input", -100, -500, -100, -300
+                pin: 3, "SATA_VPH", "power_input", 100, -500, 100, -300
+                pin: 4, "SATA_RXM", "input", 1000, -200, 800, -200
+                pin: 5, "SATA_RXP", "input", 1000, -100, 800, -100
+                pin: 6, "SATA_TXM", "output", 1000, 100, 800, 100
+                pin: 7, "SATA_TXP", "output", 1000, 200, 800, 200
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:BGA-624_21x21mm_Layout25x25_P0.8mm"
             description: "i.MX 6QuadPlus Application Processor for Consumer Products, BGA-624"
@@ -644,628 +644,628 @@ def MCIMX6QP5EYM():
 def MCIMX6QP7CVT():
     return create component:
         unit:
+            pins: 15
+            display: create graphic (params):
+                label: "Power Management", -50, 200, anchor="middle", vanchor="middle"
+                line_width: 10
+                rect: -800, -500, 1600, 1000
+                pin: 1, "VDD_ARM_IN", "power_input", -1000, -400, -800, -400
+                pin: 2, "VDD_ARM23_IN", "power_input", -1000, -300, -800, -300
+                pin: 3, "VDD_SOC_IN", "power_input", -1000, -200, -800, -200
+                pin: 4, "VDD_HIGH_IN", "power_input", -1000, 0, -800, 0
+                pin: 5, "VDD_SNVS_IN", "power_input", -1000, 100, -800, 100
+                pin: 6, "GND", "power_reference", 0, 700, 0, 500
+                pin: 7, "VDD_ARM_CAP", "power_output", 1000, -400, 800, -400
+                pin: 8, "VDD_ARM23_CAP", "power_output", 1000, -300, 800, -300
+                pin: 9, "VDD_SOC_CAP", "power_output", 1000, -200, 800, -200
+                pin: 10, "VDD_CACHE_CAP", "power_input", 1000, -100, 800, -100
+                pin: 11, "VDD_HIGH_CAP", "power_output", 1000, 0, 800, 0
+                pin: 12, "VDD_SNVS_CAP", "power_output", 1000, 100, 800, 100
+                pin: 13, "VDD_PU_CAP", "power_output", 1000, 200, 800, 200
+                pin: 14, "VDD_USB_CAP", "power_output", 1000, 300, 800, 300
+                pin: 15, "NVCC_PLL_OUT", "power_output", 1000, 400, 800, 400
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+        unit:
             pins: 4
             display: create graphic (params):
-                label: "Factory (NXP only)", -400, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Factory (NXP only)", -400, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -200, 1600, 400
-                pin: 1, "VDD_FA", 0, -400, 0, -200
-                pin: 2, "FA_ANA", 1000, -100, 800, -100
-                pin: 3, "GPANAIO", 1000, 0, 800, 0
-                pin: 4, "TEST_MODE", 1000, 100, 800, 100
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 1, "VDD_FA", "passive", 0, -400, 0, -200
+                pin: 2, "FA_ANA", "passive", 1000, -100, 800, -100
+                pin: 3, "GPANAIO", "passive", 1000, 0, 800, 0
+                pin: 4, "TEST_MODE", "passive", 1000, 100, 800, 100
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "Boot/Power Management", 50, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Boot/Power Management", 50, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -300, 1600, 600
-                label: "VDD_SNVS_IN", 0, 0, anchor="center", vanchor="center"
-                pin: 1, input, "BOOT_MODE0", -1000, -200, -800, -200
-                pin: 2, input, "BOOT_MODE1", -1000, -100, -800, -100
-                pin: 3, input, "ONOFF", -1000, 100, -800, 100
-                pin: 4, input, "POR_B", -1000, 200, -800, 200
-                pin: 5, output, "PMIC_ON_REQ", 1000, -200, 800, -200
-                pin: 6, output, "PMIC_STBY_REQ", 1000, -100, 800, -100
-                pin: 7, input, "TAMPER", 1000, 100, 800, 100
-                label: params.refdes, 0, -250, anchor="center", vanchor="center"
+                label: "VDD_SNVS_IN", 0, 0, anchor="middle", vanchor="middle"
+                pin: 1, "BOOT_MODE0", "input", -1000, -200, -800, -200
+                pin: 2, "BOOT_MODE1", "input", -1000, -100, -800, -100
+                pin: 3, "ONOFF", "input", -1000, 100, -800, 100
+                pin: 4, "POR_B", "input", -1000, 200, -800, 200
+                pin: 5, "PMIC_ON_REQ", "output", 1000, -200, 800, -200
+                pin: 6, "PMIC_STBY_REQ", "output", 1000, -100, 800, -100
+                pin: 7, "TAMPER", "input", 1000, 100, 800, 100
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         unit:
             pins: 4
             display: create graphic (params):
-                label: "Clock", -650, -450, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Clock", -650, -450, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -500, 1600, 1000
-                label: "VDD_HIGH_CAP", 0, 0, anchor="center", vanchor="center"
-                pin: 1, io, "CLK1_N", -1000, -200, -800, -200
-                pin: 2, io, "CLK1_P", -1000, -100, -800, -100
-                pin: 3, io, "CLK2_N", -1000, 100, -800, 100
-                pin: 4, io, "CLK2_P", -1000, 200, -800, 200
-                label: params.refdes, 0, -250, anchor="center", vanchor="center"
+                label: "VDD_HIGH_CAP", 0, 0, anchor="middle", vanchor="middle"
+                pin: 1, "CLK1_N", "io", -1000, -200, -800, -200
+                pin: 2, "CLK1_P", "io", -1000, -100, -800, -100
+                pin: 3, "CLK2_N", "io", -1000, 100, -800, 100
+                pin: 4, "CLK2_P", "io", -1000, 200, -800, 200
+                label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         unit:
             pins: 19
             display: create graphic (params):
-                label: "MIPI Camera", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "MIPI Camera", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -600, 1600, 1200
-                pin: 1, input, "CSI_CLK0M", -1000, -500, -800, -500
-                pin: 2, input, "CSI_CLK0P", -1000, -400, -800, -400
-                pin: 3, input, "CSI_D0M", -1000, -300, -800, -300
-                pin: 4, input, "CSI_D0P", -1000, -200, -800, -200
-                pin: 5, input, "CSI_D1M", -1000, -100, -800, -100
-                pin: 6, input, "CSI_D1P", -1000, 0, -800, 0
-                pin: 7, input, "CSI_D2M", -1000, 100, -800, 100
-                pin: 8, input, "CSI_D2P", -1000, 200, -800, 200
-                pin: 9, input, "CSI_D3M", -1000, 300, -800, 300
-                pin: 10, input, "CSI_D3P", -1000, 400, -800, 400
-                pin: 11, "CSI_REXT", -1000, 500, -800, 500
-                pin: 12, power, "NVCC_MIPI", 0, -800, 0, -600
-                pin: 13, output, "DSI_CLK0M", 1000, -500, 800, -500
-                pin: 14, output, "DSI_CLK0P", 1000, -400, 800, -400
-                pin: 15, output, "DSI_D0M", 1000, -300, 800, -300
-                pin: 16, output, "DSI_D0P", 1000, -200, 800, -200
-                pin: 17, output, "DSI_D1M", 1000, -100, 800, -100
-                pin: 18, output, "DSI_D1P", 1000, 0, 800, 0
-                pin: 19, "DSI_REXT", 1000, 100, 800, 100
-                label: params.refdes, 0, -850, anchor="center", vanchor="center"
+                pin: 1, "CSI_CLK0M", "input", -1000, -500, -800, -500
+                pin: 2, "CSI_CLK0P", "input", -1000, -400, -800, -400
+                pin: 3, "CSI_D0M", "input", -1000, -300, -800, -300
+                pin: 4, "CSI_D0P", "input", -1000, -200, -800, -200
+                pin: 5, "CSI_D1M", "input", -1000, -100, -800, -100
+                pin: 6, "CSI_D1P", "input", -1000, 0, -800, 0
+                pin: 7, "CSI_D2M", "input", -1000, 100, -800, 100
+                pin: 8, "CSI_D2P", "input", -1000, 200, -800, 200
+                pin: 9, "CSI_D3M", "input", -1000, 300, -800, 300
+                pin: 10, "CSI_D3P", "input", -1000, 400, -800, 400
+                pin: 11, "CSI_REXT", "passive", -1000, 500, -800, 500
+                pin: 12, "NVCC_MIPI", "power_input", 0, -800, 0, -600
+                pin: 13, "DSI_CLK0M", "output", 1000, -500, 800, -500
+                pin: 14, "DSI_CLK0P", "output", 1000, -400, 800, -400
+                pin: 15, "DSI_D0M", "output", 1000, -300, 800, -300
+                pin: 16, "DSI_D0P", "output", 1000, -200, 800, -200
+                pin: 17, "DSI_D1M", "output", 1000, -100, 800, -100
+                pin: 18, "DSI_D1P", "output", 1000, 0, 800, 0
+                pin: 19, "DSI_REXT", "passive", 1000, 100, 800, 100
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
         unit:
             pins: 21
             display: create graphic (params):
-                label: "Camera", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Camera", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -600, 1600, 1200
-                pin: 1, io, "CSI0_MCLK", -1000, -500, -800, -500
-                pin: 2, io, "CSI0_PIXCLK", -1000, -400, -800, -400
-                pin: 3, io, "CSI0_DATA_EN", -1000, -300, -800, -300
-                pin: 4, io, "CSI0_VSYNC", -1000, -200, -800, -200
-                pin: 5, io, "CSI0_DAT4", -1000, 0, -800, 0
-                pin: 6, io, "CSI0_DAT5", -1000, 100, -800, 100
-                pin: 7, io, "CSI0_DAT6", -1000, 200, -800, 200
-                pin: 8, io, "CSI0_DAT7", -1000, 300, -800, 300
-                pin: 9, io, "CSI0_DAT8", -1000, 400, -800, 400
-                pin: 10, io, "CSI0_DAT9", -1000, 500, -800, 500
-                pin: 11, power, "NVCC_CSI", 0, -800, 0, -600
-                pin: 12, io, "CSI0_DAT10", 1000, -400, 800, -400
-                pin: 13, io, "CSI0_DAT11", 1000, -300, 800, -300
-                pin: 14, io, "CSI0_DAT12", 1000, -200, 800, -200
-                pin: 15, io, "CSI0_DAT13", 1000, -100, 800, -100
-                pin: 16, io, "CSI0_DAT14", 1000, 0, 800, 0
-                pin: 17, io, "CSI0_DAT15", 1000, 100, 800, 100
-                pin: 18, io, "CSI0_DAT16", 1000, 200, 800, 200
-                pin: 19, io, "CSI0_DAT17", 1000, 300, 800, 300
-                pin: 20, io, "CSI0_DAT18", 1000, 400, 800, 400
-                pin: 21, io, "CSI0_DAT19", 1000, 500, 800, 500
-                label: params.refdes, 0, -850, anchor="center", vanchor="center"
+                pin: 1, "CSI0_MCLK", "io", -1000, -500, -800, -500
+                pin: 2, "CSI0_PIXCLK", "io", -1000, -400, -800, -400
+                pin: 3, "CSI0_DATA_EN", "io", -1000, -300, -800, -300
+                pin: 4, "CSI0_VSYNC", "io", -1000, -200, -800, -200
+                pin: 5, "CSI0_DAT4", "io", -1000, 0, -800, 0
+                pin: 6, "CSI0_DAT5", "io", -1000, 100, -800, 100
+                pin: 7, "CSI0_DAT6", "io", -1000, 200, -800, 200
+                pin: 8, "CSI0_DAT7", "io", -1000, 300, -800, 300
+                pin: 9, "CSI0_DAT8", "io", -1000, 400, -800, 400
+                pin: 10, "CSI0_DAT9", "io", -1000, 500, -800, 500
+                pin: 11, "NVCC_CSI", "power_input", 0, -800, 0, -600
+                pin: 12, "CSI0_DAT10", "io", 1000, -400, 800, -400
+                pin: 13, "CSI0_DAT11", "io", 1000, -300, 800, -300
+                pin: 14, "CSI0_DAT12", "io", 1000, -200, 800, -200
+                pin: 15, "CSI0_DAT13", "io", 1000, -100, 800, -100
+                pin: 16, "CSI0_DAT14", "io", 1000, 0, 800, 0
+                pin: 17, "CSI0_DAT15", "io", 1000, 100, 800, 100
+                pin: 18, "CSI0_DAT16", "io", 1000, 200, 800, 200
+                pin: 19, "CSI0_DAT17", "io", 1000, 300, 800, 300
+                pin: 20, "CSI0_DAT18", "io", 1000, 400, 800, 400
+                pin: 21, "CSI0_DAT19", "io", 1000, 500, 800, 500
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
         unit:
             pins: 30
             display: create graphic (params):
-                label: "LCD Display", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "LCD Display", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -800, 1600, 1600
-                pin: 1, io, "DI0_DISP_CLK", -1000, -700, -800, -700
-                pin: 2, io, "DI0_PIN15", -1000, -600, -800, -600
-                pin: 3, io, "DI0_PIN2", -1000, -500, -800, -500
-                pin: 4, io, "DI0_PIN3", -1000, -400, -800, -400
-                pin: 5, io, "DI0_PIN4", -1000, -300, -800, -300
-                pin: 6, io, "DISP0_DAT0", -1000, -200, -800, -200
-                pin: 7, io, "DISP0_DAT1", -1000, -100, -800, -100
-                pin: 8, io, "DISP0_DAT2", -1000, 0, -800, 0
-                pin: 9, io, "DISP0_DAT3", -1000, 100, -800, 100
-                pin: 10, io, "DISP0_DAT4", -1000, 200, -800, 200
-                pin: 11, io, "DISP0_DAT5", -1000, 300, -800, 300
-                pin: 12, io, "DISP0_DAT6", -1000, 400, -800, 400
-                pin: 13, io, "DISP0_DAT7", -1000, 500, -800, 500
-                pin: 14, io, "DISP0_DAT8", -1000, 600, -800, 600
-                pin: 15, io, "DISP0_DAT9", -1000, 700, -800, 700
-                pin: 16, power, "NVCC_LCD", 0, -1000, 0, -800
-                pin: 17, io, "DISP0_DAT10", 1000, -700, 800, -700
-                pin: 18, io, "DISP0_DAT11", 1000, -600, 800, -600
-                pin: 19, io, "DISP0_DAT12", 1000, -500, 800, -500
-                pin: 20, io, "DISP0_DAT13", 1000, -400, 800, -400
-                pin: 21, io, "DISP0_DAT14", 1000, -300, 800, -300
-                pin: 22, io, "DISP0_DAT15", 1000, -200, 800, -200
-                pin: 23, io, "DISP0_DAT16", 1000, -100, 800, -100
-                pin: 24, io, "DISP0_DAT17", 1000, 0, 800, 0
-                pin: 25, io, "DISP0_DAT18", 1000, 100, 800, 100
-                pin: 26, io, "DISP0_DAT19", 1000, 200, 800, 200
-                pin: 27, io, "DISP0_DAT20", 1000, 300, 800, 300
-                pin: 28, io, "DISP0_DAT21", 1000, 400, 800, 400
-                pin: 29, io, "DISP0_DAT22", 1000, 500, 800, 500
-                pin: 30, io, "DISP0_DAT23", 1000, 600, 800, 600
-                label: params.refdes, 0, -1050, anchor="center", vanchor="center"
+                pin: 1, "DI0_DISP_CLK", "io", -1000, -700, -800, -700
+                pin: 2, "DI0_PIN15", "io", -1000, -600, -800, -600
+                pin: 3, "DI0_PIN2", "io", -1000, -500, -800, -500
+                pin: 4, "DI0_PIN3", "io", -1000, -400, -800, -400
+                pin: 5, "DI0_PIN4", "io", -1000, -300, -800, -300
+                pin: 6, "DISP0_DAT0", "io", -1000, -200, -800, -200
+                pin: 7, "DISP0_DAT1", "io", -1000, -100, -800, -100
+                pin: 8, "DISP0_DAT2", "io", -1000, 0, -800, 0
+                pin: 9, "DISP0_DAT3", "io", -1000, 100, -800, 100
+                pin: 10, "DISP0_DAT4", "io", -1000, 200, -800, 200
+                pin: 11, "DISP0_DAT5", "io", -1000, 300, -800, 300
+                pin: 12, "DISP0_DAT6", "io", -1000, 400, -800, 400
+                pin: 13, "DISP0_DAT7", "io", -1000, 500, -800, 500
+                pin: 14, "DISP0_DAT8", "io", -1000, 600, -800, 600
+                pin: 15, "DISP0_DAT9", "io", -1000, 700, -800, 700
+                pin: 16, "NVCC_LCD", "power_input", 0, -1000, 0, -800
+                pin: 17, "DISP0_DAT10", "io", 1000, -700, 800, -700
+                pin: 18, "DISP0_DAT11", "io", 1000, -600, 800, -600
+                pin: 19, "DISP0_DAT12", "io", 1000, -500, 800, -500
+                pin: 20, "DISP0_DAT13", "io", 1000, -400, 800, -400
+                pin: 21, "DISP0_DAT14", "io", 1000, -300, 800, -300
+                pin: 22, "DISP0_DAT15", "io", 1000, -200, 800, -200
+                pin: 23, "DISP0_DAT16", "io", 1000, -100, 800, -100
+                pin: 24, "DISP0_DAT17", "io", 1000, 0, 800, 0
+                pin: 25, "DISP0_DAT18", "io", 1000, 100, 800, 100
+                pin: 26, "DISP0_DAT19", "io", 1000, 200, 800, 200
+                pin: 27, "DISP0_DAT20", "io", 1000, 300, 800, 300
+                pin: 28, "DISP0_DAT21", "io", 1000, 400, 800, 400
+                pin: 29, "DISP0_DAT22", "io", 1000, 500, 800, 500
+                pin: 30, "DISP0_DAT23", "io", 1000, 600, 800, 600
+                label: params.refdes, 0, -1050, anchor="middle", vanchor="middle"
         unit:
             pins: 56
             display: create graphic (params):
-                label: "External memory", 50, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "External memory", 50, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -1700, 1600, 3400
-                pin: 1, io, "EIM_A16", -1000, -1600, -800, -1600
-                pin: 2, io, "EIM_A17", -1000, -1500, -800, -1500
-                pin: 3, io, "EIM_A18", -1000, -1400, -800, -1400
-                pin: 4, io, "EIM_A19", -1000, -1300, -800, -1300
-                pin: 5, io, "EIM_A20", -1000, -1200, -800, -1200
-                pin: 6, io, "EIM_A21", -1000, -1100, -800, -1100
-                pin: 7, io, "EIM_A22", -1000, -1000, -800, -1000
-                pin: 8, io, "EIM_A23", -1000, -900, -800, -900
-                pin: 9, io, "EIM_A24", -1000, -800, -800, -800
-                pin: 10, io, "EIM_A25", -1000, -700, -800, -700
-                pin: 11, io, "EIM_EB0", -1000, -500, -800, -500
-                pin: 12, io, "EIM_EB1", -1000, -400, -800, -400
-                pin: 13, io, "EIM_EB2", -1000, -300, -800, -300
-                pin: 14, io, "EIM_EB3", -1000, -200, -800, -200
-                pin: 15, io, "EIM_BCLK", -1000, 0, -800, 0
-                pin: 16, io, "EIM_LBA", -1000, 100, -800, 100
-                pin: 17, io, "EIM_OE", -1000, 200, -800, 200
-                pin: 18, io, "EIM_RW", -1000, 300, -800, 300
-                pin: 19, io, "EIM_WAIT", -1000, 400, -800, 400
-                pin: 20, io, "EIM_CS0", -1000, 500, -800, 500
-                pin: 21, io, "EIM_CS1", -1000, 600, -800, 600
-                pin: 22, power, "NVCC_EIM0", -100, -1900, -100, -1700
-                pin: 23, power, "NVCC_EIM1", 0, -1900, 0, -1700
-                pin: 24, power, "NVCC_EIM2", 100, -1900, 100, -1700
-                pin: 25, io, "EIM_DA0", 1000, -1600, 800, -1600
-                pin: 26, io, "EIM_DA1", 1000, -1500, 800, -1500
-                pin: 27, io, "EIM_DA2", 1000, -1400, 800, -1400
-                pin: 28, io, "EIM_DA3", 1000, -1300, 800, -1300
-                pin: 29, io, "EIM_DA4", 1000, -1200, 800, -1200
-                pin: 30, io, "EIM_DA5", 1000, -1100, 800, -1100
-                pin: 31, io, "EIM_DA6", 1000, -1000, 800, -1000
-                pin: 32, io, "EIM_DA7", 1000, -900, 800, -900
-                pin: 33, io, "EIM_DA8", 1000, -800, 800, -800
-                pin: 34, io, "EIM_DA9", 1000, -700, 800, -700
-                pin: 35, io, "EIM_DA10", 1000, -600, 800, -600
-                pin: 36, io, "EIM_DA11", 1000, -500, 800, -500
-                pin: 37, io, "EIM_DA12", 1000, -400, 800, -400
-                pin: 38, io, "EIM_DA13", 1000, -300, 800, -300
-                pin: 39, io, "EIM_DA14", 1000, -200, 800, -200
-                pin: 40, io, "EIM_DA15", 1000, -100, 800, -100
-                pin: 41, io, "EIM_D16", 1000, 100, 800, 100
-                pin: 42, io, "EIM_D17", 1000, 200, 800, 200
-                pin: 43, io, "EIM_D18", 1000, 300, 800, 300
-                pin: 44, io, "EIM_D19", 1000, 400, 800, 400
-                pin: 45, io, "EIM_D20", 1000, 500, 800, 500
-                pin: 46, io, "EIM_D21", 1000, 600, 800, 600
-                pin: 47, io, "EIM_D22", 1000, 700, 800, 700
-                pin: 48, io, "EIM_D23", 1000, 800, 800, 800
-                pin: 49, io, "EIM_D24", 1000, 900, 800, 900
-                pin: 50, io, "EIM_D25", 1000, 1000, 800, 1000
-                pin: 51, io, "EIM_D26", 1000, 1100, 800, 1100
-                pin: 52, io, "EIM_D27", 1000, 1200, 800, 1200
-                pin: 53, io, "EIM_D28", 1000, 1300, 800, 1300
-                pin: 54, io, "EIM_D29", 1000, 1400, 800, 1400
-                pin: 55, io, "EIM_D30", 1000, 1500, 800, 1500
-                pin: 56, io, "EIM_D31", 1000, 1600, 800, 1600
-                label: params.refdes, 0, -1950, anchor="center", vanchor="center"
+                pin: 1, "EIM_A16", "io", -1000, -1600, -800, -1600
+                pin: 2, "EIM_A17", "io", -1000, -1500, -800, -1500
+                pin: 3, "EIM_A18", "io", -1000, -1400, -800, -1400
+                pin: 4, "EIM_A19", "io", -1000, -1300, -800, -1300
+                pin: 5, "EIM_A20", "io", -1000, -1200, -800, -1200
+                pin: 6, "EIM_A21", "io", -1000, -1100, -800, -1100
+                pin: 7, "EIM_A22", "io", -1000, -1000, -800, -1000
+                pin: 8, "EIM_A23", "io", -1000, -900, -800, -900
+                pin: 9, "EIM_A24", "io", -1000, -800, -800, -800
+                pin: 10, "EIM_A25", "io", -1000, -700, -800, -700
+                pin: 11, "EIM_EB0", "io", -1000, -500, -800, -500
+                pin: 12, "EIM_EB1", "io", -1000, -400, -800, -400
+                pin: 13, "EIM_EB2", "io", -1000, -300, -800, -300
+                pin: 14, "EIM_EB3", "io", -1000, -200, -800, -200
+                pin: 15, "EIM_BCLK", "io", -1000, 0, -800, 0
+                pin: 16, "EIM_LBA", "io", -1000, 100, -800, 100
+                pin: 17, "EIM_OE", "io", -1000, 200, -800, 200
+                pin: 18, "EIM_RW", "io", -1000, 300, -800, 300
+                pin: 19, "EIM_WAIT", "io", -1000, 400, -800, 400
+                pin: 20, "EIM_CS0", "io", -1000, 500, -800, 500
+                pin: 21, "EIM_CS1", "io", -1000, 600, -800, 600
+                pin: 22, "NVCC_EIM0", "power_input", -100, -1900, -100, -1700
+                pin: 23, "NVCC_EIM1", "power_input", 0, -1900, 0, -1700
+                pin: 24, "NVCC_EIM2", "power_input", 100, -1900, 100, -1700
+                pin: 25, "EIM_DA0", "io", 1000, -1600, 800, -1600
+                pin: 26, "EIM_DA1", "io", 1000, -1500, 800, -1500
+                pin: 27, "EIM_DA2", "io", 1000, -1400, 800, -1400
+                pin: 28, "EIM_DA3", "io", 1000, -1300, 800, -1300
+                pin: 29, "EIM_DA4", "io", 1000, -1200, 800, -1200
+                pin: 30, "EIM_DA5", "io", 1000, -1100, 800, -1100
+                pin: 31, "EIM_DA6", "io", 1000, -1000, 800, -1000
+                pin: 32, "EIM_DA7", "io", 1000, -900, 800, -900
+                pin: 33, "EIM_DA8", "io", 1000, -800, 800, -800
+                pin: 34, "EIM_DA9", "io", 1000, -700, 800, -700
+                pin: 35, "EIM_DA10", "io", 1000, -600, 800, -600
+                pin: 36, "EIM_DA11", "io", 1000, -500, 800, -500
+                pin: 37, "EIM_DA12", "io", 1000, -400, 800, -400
+                pin: 38, "EIM_DA13", "io", 1000, -300, 800, -300
+                pin: 39, "EIM_DA14", "io", 1000, -200, 800, -200
+                pin: 40, "EIM_DA15", "io", 1000, -100, 800, -100
+                pin: 41, "EIM_D16", "io", 1000, 100, 800, 100
+                pin: 42, "EIM_D17", "io", 1000, 200, 800, 200
+                pin: 43, "EIM_D18", "io", 1000, 300, 800, 300
+                pin: 44, "EIM_D19", "io", 1000, 400, 800, 400
+                pin: 45, "EIM_D20", "io", 1000, 500, 800, 500
+                pin: 46, "EIM_D21", "io", 1000, 600, 800, 600
+                pin: 47, "EIM_D22", "io", 1000, 700, 800, 700
+                pin: 48, "EIM_D23", "io", 1000, 800, 800, 800
+                pin: 49, "EIM_D24", "io", 1000, 900, 800, 900
+                pin: 50, "EIM_D25", "io", 1000, 1000, 800, 1000
+                pin: 51, "EIM_D26", "io", 1000, 1100, 800, 1100
+                pin: 52, "EIM_D27", "io", 1000, 1200, 800, 1200
+                pin: 53, "EIM_D28", "io", 1000, 1300, 800, 1300
+                pin: 54, "EIM_D29", "io", 1000, 1400, 800, 1400
+                pin: 55, "EIM_D30", "io", 1000, 1500, 800, 1500
+                pin: 56, "EIM_D31", "io", 1000, 1600, 800, 1600
+                label: params.refdes, 0, -1950, anchor="middle", vanchor="middle"
         unit:
             pins: 11
             display: create graphic (params):
-                label: "10/100-Mbit Ethernet", -100, 300, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "10/100-Mbit Ethernet", -100, 300, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -400, 1600, 800
-                pin: 1, io, "ENET_RXD0", -1000, -300, -800, -300
-                pin: 2, io, "ENET_RXD1", -1000, -200, -800, -200
-                pin: 3, io, "ENET_CRS_DV", -1000, -100, -800, -100
-                pin: 4, io, "ENET_RX_ER", -1000, 0, -800, 0
-                pin: 5, io, "ENET_REF_CLK", -1000, 200, -800, 200
-                pin: 6, power, "NVCC_ENET", 0, -600, 0, -400
-                pin: 7, io, "ENET_TXD0", 1000, -300, 800, -300
-                pin: 8, io, "ENET_TXD1", 1000, -200, 800, -200
-                pin: 9, io, "ENET_TX_EN", 1000, -100, 800, -100
-                pin: 10, io, "ENET_MDC", 1000, 200, 800, 200
-                pin: 11, io, "ENET_MDIO", 1000, 300, 800, 300
-                label: params.refdes, 0, -650, anchor="center", vanchor="center"
+                pin: 1, "ENET_RXD0", "io", -1000, -300, -800, -300
+                pin: 2, "ENET_RXD1", "io", -1000, -200, -800, -200
+                pin: 3, "ENET_CRS_DV", "io", -1000, -100, -800, -100
+                pin: 4, "ENET_RX_ER", "io", -1000, 0, -800, 0
+                pin: 5, "ENET_REF_CLK", "io", -1000, 200, -800, 200
+                pin: 6, "NVCC_ENET", "power_input", 0, -600, 0, -400
+                pin: 7, "ENET_TXD0", "io", 1000, -300, 800, -300
+                pin: 8, "ENET_TXD1", "io", 1000, -200, 800, -200
+                pin: 9, "ENET_TX_EN", "io", 1000, -100, 800, -100
+                pin: 10, "ENET_MDC", "io", 1000, 200, 800, 200
+                pin: 11, "ENET_MDIO", "io", 1000, 300, 800, 300
+                label: params.refdes, 0, -650, anchor="middle", vanchor="middle"
         unit:
             pins: 25
             display: create graphic (params):
-                label: "GPIO", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "GPIO", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -800, 1600, 1600
-                pin: 1, io, "GPIO_0", -1000, -700, -800, -700
-                pin: 2, io, "GPIO_1", -1000, -600, -800, -600
-                pin: 3, io, "GPIO_2", -1000, -500, -800, -500
-                pin: 4, io, "GPIO_3", -1000, -400, -800, -400
-                pin: 5, io, "GPIO_4", -1000, -300, -800, -300
-                pin: 6, io, "GPIO_5", -1000, -200, -800, -200
-                pin: 7, io, "GPIO_6", -1000, -100, -800, -100
-                pin: 8, io, "GPIO_7", -1000, 0, -800, 0
-                pin: 9, io, "GPIO_8", -1000, 100, -800, 100
-                pin: 10, io, "GPIO_9", -1000, 200, -800, 200
-                pin: 11, io, "GPIO_16", -1000, 400, -800, 400
-                pin: 12, io, "GPIO_17", -1000, 500, -800, 500
-                pin: 13, io, "GPIO_18", -1000, 600, -800, 600
-                pin: 14, io, "GPIO_19", -1000, 700, -800, 700
-                pin: 15, power, "NVCC_GPIO", 0, -1000, 0, -800
-                pin: 16, io, "KEY_COL0", 1000, -700, 800, -700
-                pin: 17, io, "KEY_COL1", 1000, -600, 800, -600
-                pin: 18, io, "KEY_COL2", 1000, -500, 800, -500
-                pin: 19, io, "KEY_COL3", 1000, -400, 800, -400
-                pin: 20, io, "KEY_COL4", 1000, -300, 800, -300
-                pin: 21, io, "KEY_ROW0", 1000, -100, 800, -100
-                pin: 22, io, "KEY_ROW1", 1000, 0, 800, 0
-                pin: 23, io, "KEY_ROW2", 1000, 100, 800, 100
-                pin: 24, io, "KEY_ROW3", 1000, 200, 800, 200
-                pin: 25, io, "KEY_ROW4", 1000, 300, 800, 300
-                label: params.refdes, 0, -1050, anchor="center", vanchor="center"
+                pin: 1, "GPIO_0", "io", -1000, -700, -800, -700
+                pin: 2, "GPIO_1", "io", -1000, -600, -800, -600
+                pin: 3, "GPIO_2", "io", -1000, -500, -800, -500
+                pin: 4, "GPIO_3", "io", -1000, -400, -800, -400
+                pin: 5, "GPIO_4", "io", -1000, -300, -800, -300
+                pin: 6, "GPIO_5", "io", -1000, -200, -800, -200
+                pin: 7, "GPIO_6", "io", -1000, -100, -800, -100
+                pin: 8, "GPIO_7", "io", -1000, 0, -800, 0
+                pin: 9, "GPIO_8", "io", -1000, 100, -800, 100
+                pin: 10, "GPIO_9", "io", -1000, 200, -800, 200
+                pin: 11, "GPIO_16", "io", -1000, 400, -800, 400
+                pin: 12, "GPIO_17", "io", -1000, 500, -800, 500
+                pin: 13, "GPIO_18", "io", -1000, 600, -800, 600
+                pin: 14, "GPIO_19", "io", -1000, 700, -800, 700
+                pin: 15, "NVCC_GPIO", "power_input", 0, -1000, 0, -800
+                pin: 16, "KEY_COL0", "io", 1000, -700, 800, -700
+                pin: 17, "KEY_COL1", "io", 1000, -600, 800, -600
+                pin: 18, "KEY_COL2", "io", 1000, -500, 800, -500
+                pin: 19, "KEY_COL3", "io", 1000, -400, 800, -400
+                pin: 20, "KEY_COL4", "io", 1000, -300, 800, -300
+                pin: 21, "KEY_ROW0", "io", 1000, -100, 800, -100
+                pin: 22, "KEY_ROW1", "io", 1000, 0, 800, 0
+                pin: 23, "KEY_ROW2", "io", 1000, 100, 800, 100
+                pin: 24, "KEY_ROW3", "io", 1000, 200, 800, 200
+                pin: 25, "KEY_ROW4", "io", 1000, 300, 800, 300
+                label: params.refdes, 0, -1050, anchor="middle", vanchor="middle"
         unit:
             pins: 13
             display: create graphic (params):
-                label: "HDMI Display", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "HDMI Display", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -600, 1600, 1200
-                pin: 1, input, "HDMI_HPD", -1000, 100, -800, 100
-                pin: 2, "HDMI_DDCCEC", -1000, 200, -800, 200
-                pin: 3, "HDMI_REF", -1000, 500, -800, 500
-                pin: 4, power, "HDMI_VP", -100, -800, -100, -600
-                pin: 5, power, "HDMI_VPH", 100, -800, 100, -600
-                pin: 6, output, "HDMI_CLKM", 1000, -500, 800, -500
-                pin: 7, output, "HDMI_CLKP", 1000, -400, 800, -400
-                pin: 8, output, "HDMI_D0M", 1000, -200, 800, -200
-                pin: 9, output, "HDMI_D0P", 1000, -100, 800, -100
-                pin: 10, output, "HDMI_D1M", 1000, 100, 800, 100
-                pin: 11, output, "HDMI_D1P", 1000, 200, 800, 200
-                pin: 12, output, "HDMI_D2M", 1000, 400, 800, 400
-                pin: 13, output, "HDMI_D2P", 1000, 500, 800, 500
-                label: params.refdes, 0, -850, anchor="center", vanchor="center"
+                pin: 1, "HDMI_HPD", "input", -1000, 100, -800, 100
+                pin: 2, "HDMI_DDCCEC", "passive", -1000, 200, -800, 200
+                pin: 3, "HDMI_REF", "passive", -1000, 500, -800, 500
+                pin: 4, "HDMI_VP", "power_input", -100, -800, -100, -600
+                pin: 5, "HDMI_VPH", "power_input", 100, -800, 100, -600
+                pin: 6, "HDMI_CLKM", "output", 1000, -500, 800, -500
+                pin: 7, "HDMI_CLKP", "output", 1000, -400, 800, -400
+                pin: 8, "HDMI_D0M", "output", 1000, -200, 800, -200
+                pin: 9, "HDMI_D0P", "output", 1000, -100, 800, -100
+                pin: 10, "HDMI_D1M", "output", 1000, 100, 800, 100
+                pin: 11, "HDMI_D1P", "output", 1000, 200, 800, 200
+                pin: 12, "HDMI_D2M", "output", 1000, 400, 800, 400
+                pin: 13, "HDMI_D2P", "output", 1000, 500, 800, 500
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "JTAG Debug", 0, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "JTAG Debug", 0, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -400, 1600, 800
-                pin: 1, power, "NVCC_JTAG", 0, -600, 0, -400
-                pin: 2, io, "JTAG_TMS", 1000, -300, 800, -300
-                pin: 3, io, "JTAG_TCK", 1000, -200, 800, -200
-                pin: 4, io, "JTAG_TDO", 1000, -100, 800, -100
-                pin: 5, io, "JTAG_TDI", 1000, 0, 800, 0
-                pin: 6, io, "JTAG_TRSTB", 1000, 100, 800, 100
-                pin: 7, input, "JTAG_MOD", 1000, 300, 800, 300
-                label: params.refdes, 0, -650, anchor="center", vanchor="center"
+                pin: 1, "NVCC_JTAG", "power_input", 0, -600, 0, -400
+                pin: 2, "JTAG_TMS", "io", 1000, -300, 800, -300
+                pin: 3, "JTAG_TCK", "io", 1000, -200, 800, -200
+                pin: 4, "JTAG_TDO", "io", 1000, -100, 800, -100
+                pin: 5, "JTAG_TDI", "io", 1000, 0, 800, 0
+                pin: 6, "JTAG_TRSTB", "io", 1000, 100, 800, 100
+                pin: 7, "JTAG_MOD", "input", 1000, 300, 800, 300
+                label: params.refdes, 0, -650, anchor="middle", vanchor="middle"
         unit:
             pins: 21
             display: create graphic (params):
-                label: "LVDS Display", 0, -100, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "LVDS Display", 0, -100, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -800, 1600, 1600
-                pin: 1, output, "LVDS0_CLK_N", -1000, -700, -800, -700
-                pin: 2, output, "LVDS0_CLK_P", -1000, -600, -800, -600
-                pin: 3, output, "LVDS0_TX0_N", -1000, -300, -800, -300
-                pin: 4, output, "LVDS0_TX0_P", -1000, -200, -800, -200
-                pin: 5, output, "LVDS0_TX1_N", -1000, 0, -800, 0
-                pin: 6, output, "LVDS0_TX1_P", -1000, 100, -800, 100
-                pin: 7, output, "LVDS0_TX2_N", -1000, 300, -800, 300
-                pin: 8, output, "LVDS0_TX2_P", -1000, 400, -800, 400
-                pin: 9, output, "LVDS0_TX3_N", -1000, 600, -800, 600
-                pin: 10, output, "LVDS0_TX3_P", -1000, 700, -800, 700
-                pin: 11, power, "NVCC_LVDS2P5", 0, -1000, 0, -800
-                pin: 12, output, "LVDS1_CLK_N", 1000, -700, 800, -700
-                pin: 13, output, "LVDS1_CLK_P", 1000, -600, 800, -600
-                pin: 14, output, "LVDS1_TX0_N", 1000, -300, 800, -300
-                pin: 15, output, "LVDS1_TX0_P", 1000, -200, 800, -200
-                pin: 16, output, "LVDS1_TX1_N", 1000, 0, 800, 0
-                pin: 17, output, "LVDS1_TX1_P", 1000, 100, 800, 100
-                pin: 18, output, "LVDS1_TX2_N", 1000, 300, 800, 300
-                pin: 19, output, "LVDS1_TX2_P", 1000, 400, 800, 400
-                pin: 20, output, "LVDS1_TX3_N", 1000, 600, 800, 600
-                pin: 21, output, "LVDS1_TX3_P", 1000, 700, 800, 700
-                label: params.refdes, 0, -1050, anchor="center", vanchor="center"
+                pin: 1, "LVDS0_CLK_N", "output", -1000, -700, -800, -700
+                pin: 2, "LVDS0_CLK_P", "output", -1000, -600, -800, -600
+                pin: 3, "LVDS0_TX0_N", "output", -1000, -300, -800, -300
+                pin: 4, "LVDS0_TX0_P", "output", -1000, -200, -800, -200
+                pin: 5, "LVDS0_TX1_N", "output", -1000, 0, -800, 0
+                pin: 6, "LVDS0_TX1_P", "output", -1000, 100, -800, 100
+                pin: 7, "LVDS0_TX2_N", "output", -1000, 300, -800, 300
+                pin: 8, "LVDS0_TX2_P", "output", -1000, 400, -800, 400
+                pin: 9, "LVDS0_TX3_N", "output", -1000, 600, -800, 600
+                pin: 10, "LVDS0_TX3_P", "output", -1000, 700, -800, 700
+                pin: 11, "NVCC_LVDS2P5", "power_input", 0, -1000, 0, -800
+                pin: 12, "LVDS1_CLK_N", "output", 1000, -700, 800, -700
+                pin: 13, "LVDS1_CLK_P", "output", 1000, -600, 800, -600
+                pin: 14, "LVDS1_TX0_N", "output", 1000, -300, 800, -300
+                pin: 15, "LVDS1_TX0_P", "output", 1000, -200, 800, -200
+                pin: 16, "LVDS1_TX1_N", "output", 1000, 0, 800, 0
+                pin: 17, "LVDS1_TX1_P", "output", 1000, 100, 800, 100
+                pin: 18, "LVDS1_TX2_N", "output", 1000, 300, 800, 300
+                pin: 19, "LVDS1_TX2_P", "output", 1000, 400, 800, 400
+                pin: 20, "LVDS1_TX3_N", "output", 1000, 600, 800, 600
+                pin: 21, "LVDS1_TX3_P", "output", 1000, 700, 800, 700
+                label: params.refdes, 0, -1050, anchor="middle", vanchor="middle"
         unit:
             pins: 27
             display: create graphic (params):
-                label: "NAND Flash", -550, -950, anchor="center", vanchor="center"
-                label: "SD/MMC", 600, -950, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "NAND Flash", -550, -950, anchor="middle", vanchor="middle"
+                label: "SD/MMC", 600, -950, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -1000, 1600, 2000
-                pin: 1, io, "NANDF_ALE", -1000, -800, -800, -800
-                pin: 2, io, "NANDF_CLE", -1000, -700, -800, -700
-                pin: 3, io, "NANDF_WP_B", -1000, -600, -800, -600
-                pin: 4, io, "NANDF_RB0", -1000, -500, -800, -500
-                pin: 5, io, "NANDF_CS0", -1000, -300, -800, -300
-                pin: 6, io, "NANDF_CS1", -1000, -200, -800, -200
-                pin: 7, io, "NANDF_CS2", -1000, -100, -800, -100
-                pin: 8, io, "NANDF_CS3", -1000, 0, -800, 0
-                pin: 9, io, "NANDF_D0", -1000, 200, -800, 200
-                pin: 10, io, "NANDF_D1", -1000, 300, -800, 300
-                pin: 11, io, "NANDF_D2", -1000, 400, -800, 400
-                pin: 12, io, "NANDF_D3", -1000, 500, -800, 500
-                pin: 13, io, "NANDF_D4", -1000, 600, -800, 600
-                pin: 14, io, "NANDF_D5", -1000, 700, -800, 700
-                pin: 15, io, "NANDF_D6", -1000, 800, -800, 800
-                pin: 16, io, "NANDF_D7", -1000, 900, -800, 900
-                pin: 17, power, "NVCC_NANDF", 0, -1200, 0, -1000
-                pin: 18, io, "SD4_CLK", 1000, -800, 800, -800
-                pin: 19, io, "SD4_CMD", 1000, -600, 800, -600
-                pin: 20, io, "SD4_DAT0", 1000, -500, 800, -500
-                pin: 21, io, "SD4_DAT1", 1000, -400, 800, -400
-                pin: 22, io, "SD4_DAT2", 1000, -300, 800, -300
-                pin: 23, io, "SD4_DAT3", 1000, -200, 800, -200
-                pin: 24, io, "SD4_DAT4", 1000, -100, 800, -100
-                pin: 25, io, "SD4_DAT5", 1000, 0, 800, 0
-                pin: 26, io, "SD4_DAT6", 1000, 100, 800, 100
-                pin: 27, io, "SD4_DAT7", 1000, 200, 800, 200
-                label: params.refdes, 0, -1250, anchor="center", vanchor="center"
+                pin: 1, "NANDF_ALE", "io", -1000, -800, -800, -800
+                pin: 2, "NANDF_CLE", "io", -1000, -700, -800, -700
+                pin: 3, "NANDF_WP_B", "io", -1000, -600, -800, -600
+                pin: 4, "NANDF_RB0", "io", -1000, -500, -800, -500
+                pin: 5, "NANDF_CS0", "io", -1000, -300, -800, -300
+                pin: 6, "NANDF_CS1", "io", -1000, -200, -800, -200
+                pin: 7, "NANDF_CS2", "io", -1000, -100, -800, -100
+                pin: 8, "NANDF_CS3", "io", -1000, 0, -800, 0
+                pin: 9, "NANDF_D0", "io", -1000, 200, -800, 200
+                pin: 10, "NANDF_D1", "io", -1000, 300, -800, 300
+                pin: 11, "NANDF_D2", "io", -1000, 400, -800, 400
+                pin: 12, "NANDF_D3", "io", -1000, 500, -800, 500
+                pin: 13, "NANDF_D4", "io", -1000, 600, -800, 600
+                pin: 14, "NANDF_D5", "io", -1000, 700, -800, 700
+                pin: 15, "NANDF_D6", "io", -1000, 800, -800, 800
+                pin: 16, "NANDF_D7", "io", -1000, 900, -800, 900
+                pin: 17, "NVCC_NANDF", "power_input", 0, -1200, 0, -1000
+                pin: 18, "SD4_CLK", "io", 1000, -800, 800, -800
+                pin: 19, "SD4_CMD", "io", 1000, -600, 800, -600
+                pin: 20, "SD4_DAT0", "io", 1000, -500, 800, -500
+                pin: 21, "SD4_DAT1", "io", 1000, -400, 800, -400
+                pin: 22, "SD4_DAT2", "io", 1000, -300, 800, -300
+                pin: 23, "SD4_DAT3", "io", 1000, -200, 800, -200
+                pin: 24, "SD4_DAT4", "io", 1000, -100, 800, -100
+                pin: 25, "SD4_DAT5", "io", 1000, 0, 800, 0
+                pin: 26, "SD4_DAT6", "io", 1000, 100, 800, 100
+                pin: 27, "SD4_DAT7", "io", 1000, 200, 800, 200
+                label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
         unit:
             pins: 8
             display: create graphic (params):
-                label: "PCIe 2.0", 0, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "PCIe 2.0", 0, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -300, 1600, 600
-                pin: 1, "PCIE_REXT", -1000, 200, -800, 200
-                pin: 2, power, "PCIE_VPTX", -100, -500, -100, -300
-                pin: 3, power, "PCIE_VP", 0, -500, 0, -300
-                pin: 4, power, "PCIE_VPH", 100, -500, 100, -300
-                pin: 5, input, "PCIE_RXM", 1000, -200, 800, -200
-                pin: 6, input, "PCIE_RXP", 1000, -100, 800, -100
-                pin: 7, output, "PCIE_TXM", 1000, 100, 800, 100
-                pin: 8, output, "PCIE_TXP", 1000, 200, 800, 200
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
+                pin: 1, "PCIE_REXT", "passive", -1000, 200, -800, 200
+                pin: 2, "PCIE_VPTX", "power_input", -100, -500, -100, -300
+                pin: 3, "PCIE_VP", "power_input", 0, -500, 0, -300
+                pin: 4, "PCIE_VPH", "power_input", 100, -500, 100, -300
+                pin: 5, "PCIE_RXM", "input", 1000, -200, 800, -200
+                pin: 6, "PCIE_RXP", "input", 1000, -100, 800, -100
+                pin: 7, "PCIE_TXM", "output", 1000, 100, 800, 100
+                pin: 8, "PCIE_TXP", "output", 1000, 200, 800, 200
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "HS USB2.0 Host", -450, -250, anchor="center", vanchor="center"
-                label: "HS USB2.0 OTG", 500, -250, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "HS USB2.0 Host", -450, -250, anchor="middle", vanchor="middle"
+                label: "HS USB2.0 OTG", 500, -250, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -300, 1600, 600
-                pin: 1, io, "USB_H1_DP", -1000, -100, -800, -100
-                pin: 2, io, "USB_H1_DN", -1000, 0, -800, 0
-                pin: 3, power, "USB_H1_VBUS", -100, -500, -100, -300
-                pin: 4, power, "USB_OTG_VBUS", 100, -500, 100, -300
-                pin: 5, io, "USB_OTG_DP", 1000, -100, 800, -100
-                pin: 6, io, "USB_OTG_DN", 1000, 0, 800, 0
-                pin: 7, io, "USB_OTG_CHD_B", 1000, 200, 800, 200
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
+                pin: 1, "USB_H1_DP", "io", -1000, -100, -800, -100
+                pin: 2, "USB_H1_DN", "io", -1000, 0, -800, 0
+                pin: 3, "USB_H1_VBUS", "power_input", -100, -500, -100, -300
+                pin: 4, "USB_OTG_VBUS", "power_input", 100, -500, 100, -300
+                pin: 5, "USB_OTG_DP", "io", 1000, -100, 800, -100
+                pin: 6, "USB_OTG_DN", "io", 1000, 0, 800, 0
+                pin: 7, "USB_OTG_CHD_B", "io", 1000, 200, 800, 200
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         unit:
             pins: 13
             display: create graphic (params):
-                label: "Gigabit Ethernet", 0, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Gigabit Ethernet", 0, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -400, 1600, 800
-                pin: 1, io, "RGMII_RXC", -1000, -300, -800, -300
-                pin: 2, io, "RGMII_RX_CTL", -1000, -200, -800, -200
-                pin: 3, io, "RGMII_RD0", -1000, 0, -800, 0
-                pin: 4, io, "RGMII_RD1", -1000, 100, -800, 100
-                pin: 5, io, "RGMII_RD2", -1000, 200, -800, 200
-                pin: 6, io, "RGMII_RD3", -1000, 300, -800, 300
-                pin: 7, power, "NVCC_RGMII", 0, -600, 0, -400
-                pin: 8, io, "RGMII_TXC", 1000, -300, 800, -300
-                pin: 9, io, "RGMII_TX_CTL", 1000, -200, 800, -200
-                pin: 10, io, "RGMII_TD0", 1000, 0, 800, 0
-                pin: 11, io, "RGMII_TD1", 1000, 100, 800, 100
-                pin: 12, io, "RGMII_TD2", 1000, 200, 800, 200
-                pin: 13, io, "RGMII_TD3", 1000, 300, 800, 300
-                label: params.refdes, 0, -650, anchor="center", vanchor="center"
+                pin: 1, "RGMII_RXC", "io", -1000, -300, -800, -300
+                pin: 2, "RGMII_RX_CTL", "io", -1000, -200, -800, -200
+                pin: 3, "RGMII_RD0", "io", -1000, 0, -800, 0
+                pin: 4, "RGMII_RD1", "io", -1000, 100, -800, 100
+                pin: 5, "RGMII_RD2", "io", -1000, 200, -800, 200
+                pin: 6, "RGMII_RD3", "io", -1000, 300, -800, 300
+                pin: 7, "NVCC_RGMII", "power_input", 0, -600, 0, -400
+                pin: 8, "RGMII_TXC", "io", 1000, -300, 800, -300
+                pin: 9, "RGMII_TX_CTL", "io", 1000, -200, 800, -200
+                pin: 10, "RGMII_TD0", "io", 1000, 0, 800, 0
+                pin: 11, "RGMII_TD1", "io", 1000, 100, 800, 100
+                pin: 12, "RGMII_TD2", "io", 1000, 200, 800, 200
+                pin: 13, "RGMII_TD3", "io", 1000, 300, 800, 300
+                label: params.refdes, 0, -650, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "SD/MMC", 0, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "SD/MMC", 0, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -400, 1600, 800
-                pin: 1, power, "NVCC_SD1", 0, -600, 0, -400
-                pin: 2, io, "SD1_CLK", 1000, -300, 800, -300
-                pin: 3, io, "SD1_CMD", 1000, -100, 800, -100
-                pin: 4, io, "SD1_DAT0", 1000, 0, 800, 0
-                pin: 5, io, "SD1_DAT1", 1000, 100, 800, 100
-                pin: 6, io, "SD1_DAT2", 1000, 200, 800, 200
-                pin: 7, io, "SD1_DAT3", 1000, 300, 800, 300
-                label: params.refdes, 0, -650, anchor="center", vanchor="center"
+                pin: 1, "NVCC_SD1", "power_input", 0, -600, 0, -400
+                pin: 2, "SD1_CLK", "io", 1000, -300, 800, -300
+                pin: 3, "SD1_CMD", "io", 1000, -100, 800, -100
+                pin: 4, "SD1_DAT0", "io", 1000, 0, 800, 0
+                pin: 5, "SD1_DAT1", "io", 1000, 100, 800, 100
+                pin: 6, "SD1_DAT2", "io", 1000, 200, 800, 200
+                pin: 7, "SD1_DAT3", "io", 1000, 300, 800, 300
+                label: params.refdes, 0, -650, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "SD/MMC", 0, 200, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "SD/MMC", 0, 200, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -400, 1600, 800
-                pin: 1, power, "NVCC_SD2", 0, -600, 0, -400
-                pin: 2, io, "SD2_CLK", 1000, -300, 800, -300
-                pin: 3, io, "SD2_CMD", 1000, -100, 800, -100
-                pin: 4, io, "SD2_DAT0", 1000, 0, 800, 0
-                pin: 5, io, "SD2_DAT1", 1000, 100, 800, 100
-                pin: 6, io, "SD2_DAT2", 1000, 200, 800, 200
-                pin: 7, io, "SD2_DAT3", 1000, 300, 800, 300
-                label: params.refdes, 0, -650, anchor="center", vanchor="center"
+                pin: 1, "NVCC_SD2", "power_input", 0, -600, 0, -400
+                pin: 2, "SD2_CLK", "io", 1000, -300, 800, -300
+                pin: 3, "SD2_CMD", "io", 1000, -100, 800, -100
+                pin: 4, "SD2_DAT0", "io", 1000, 0, 800, 0
+                pin: 5, "SD2_DAT1", "io", 1000, 100, 800, 100
+                pin: 6, "SD2_DAT2", "io", 1000, 200, 800, 200
+                pin: 7, "SD2_DAT3", "io", 1000, 300, 800, 300
+                label: params.refdes, 0, -650, anchor="middle", vanchor="middle"
         unit:
             pins: 12
             display: create graphic (params):
-                label: "SD/MMC", 0, 0, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "SD/MMC", 0, 0, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -700, 1600, 1400
-                pin: 1, power, "NVCC_SD3", 0, -900, 0, -700
-                pin: 2, io, "SD3_CLK", 1000, -600, 800, -600
-                pin: 3, io, "SD3_CMD", 1000, -400, 800, -400
-                pin: 4, io, "SD3_DAT0", 1000, -300, 800, -300
-                pin: 5, io, "SD3_DAT1", 1000, -200, 800, -200
-                pin: 6, io, "SD3_DAT2", 1000, -100, 800, -100
-                pin: 7, io, "SD3_DAT3", 1000, 0, 800, 0
-                pin: 8, io, "SD3_DAT4", 1000, 100, 800, 100
-                pin: 9, io, "SD3_DAT5", 1000, 200, 800, 200
-                pin: 10, io, "SD3_DAT6", 1000, 300, 800, 300
-                pin: 11, io, "SD3_DAT7", 1000, 400, 800, 400
-                pin: 12, io, "SD3_RST", 1000, 600, 800, 600
-                label: params.refdes, 0, -950, anchor="center", vanchor="center"
+                pin: 1, "NVCC_SD3", "power_input", 0, -900, 0, -700
+                pin: 2, "SD3_CLK", "io", 1000, -600, 800, -600
+                pin: 3, "SD3_CMD", "io", 1000, -400, 800, -400
+                pin: 4, "SD3_DAT0", "io", 1000, -300, 800, -300
+                pin: 5, "SD3_DAT1", "io", 1000, -200, 800, -200
+                pin: 6, "SD3_DAT2", "io", 1000, -100, 800, -100
+                pin: 7, "SD3_DAT3", "io", 1000, 0, 800, 0
+                pin: 8, "SD3_DAT4", "io", 1000, 100, 800, 100
+                pin: 9, "SD3_DAT5", "io", 1000, 200, 800, 200
+                pin: 10, "SD3_DAT6", "io", 1000, 300, 800, 300
+                pin: 11, "SD3_DAT7", "io", 1000, 400, 800, 400
+                pin: 12, "SD3_RST", "io", 1000, 600, 800, 600
+                label: params.refdes, 0, -950, anchor="middle", vanchor="middle"
         unit:
             pins: 124
             display: create graphic (params):
-                label: "DDR3/DDR3L/LPDDR2", 0, 100, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "DDR3/DDR3L/LPDDR2", 0, 100, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -3500, 1600, 7300
-                pin: 1, io, "DRAM_D0", -1000, -3400, -800, -3400
-                pin: 2, io, "DRAM_D1", -1000, -3300, -800, -3300
-                pin: 3, io, "DRAM_D2", -1000, -3200, -800, -3200
-                pin: 4, io, "DRAM_D3", -1000, -3100, -800, -3100
-                pin: 5, io, "DRAM_D4", -1000, -3000, -800, -3000
-                pin: 6, io, "DRAM_D5", -1000, -2900, -800, -2900
-                pin: 7, io, "DRAM_D6", -1000, -2800, -800, -2800
-                pin: 8, io, "DRAM_D7", -1000, -2700, -800, -2700
-                pin: 9, io, "DRAM_SDQS0", -1000, -2600, -800, -2600
-                pin: 10, io, "DRAM_SDQS0_B", -1000, -2500, -800, -2500
-                pin: 11, output, "DRAM_DQM0", -1000, -2400, -800, -2400
-                pin: 12, io, "DRAM_D8", -1000, -2200, -800, -2200
-                pin: 13, io, "DRAM_D9", -1000, -2100, -800, -2100
-                pin: 14, io, "DRAM_D10", -1000, -2000, -800, -2000
-                pin: 15, io, "DRAM_D11", -1000, -1900, -800, -1900
-                pin: 16, io, "DRAM_D12", -1000, -1800, -800, -1800
-                pin: 17, io, "DRAM_D13", -1000, -1700, -800, -1700
-                pin: 18, io, "DRAM_D14", -1000, -1600, -800, -1600
-                pin: 19, io, "DRAM_D15", -1000, -1500, -800, -1500
-                pin: 20, io, "DRAM_SDQS1", -1000, -1400, -800, -1400
-                pin: 21, io, "DRAM_SDQS1_B", -1000, -1300, -800, -1300
-                pin: 22, output, "DRAM_DQM1", -1000, -1200, -800, -1200
-                pin: 23, io, "DRAM_D16", -1000, -1000, -800, -1000
-                pin: 24, io, "DRAM_D17", -1000, -900, -800, -900
-                pin: 25, io, "DRAM_D18", -1000, -800, -800, -800
-                pin: 26, io, "DRAM_D19", -1000, -700, -800, -700
-                pin: 27, io, "DRAM_D20", -1000, -600, -800, -600
-                pin: 28, io, "DRAM_D21", -1000, -500, -800, -500
-                pin: 29, io, "DRAM_D22", -1000, -400, -800, -400
-                pin: 30, io, "DRAM_D23", -1000, -300, -800, -300
-                pin: 31, io, "DRAM_SDQS2", -1000, -200, -800, -200
-                pin: 32, io, "DRAM_SDQS2_B", -1000, -100, -800, -100
-                pin: 33, output, "DRAM_DQM2", -1000, 0, -800, 0
-                pin: 34, io, "DRAM_D24", -1000, 200, -800, 200
-                pin: 35, io, "DRAM_D25", -1000, 300, -800, 300
-                pin: 36, io, "DRAM_D26", -1000, 400, -800, 400
-                pin: 37, io, "DRAM_D27", -1000, 500, -800, 500
-                pin: 38, io, "DRAM_D28", -1000, 600, -800, 600
-                pin: 39, io, "DRAM_D29", -1000, 700, -800, 700
-                pin: 40, io, "DRAM_D30", -1000, 800, -800, 800
-                pin: 41, io, "DRAM_D31", -1000, 900, -800, 900
-                pin: 42, io, "DRAM_SDQS3", -1000, 1000, -800, 1000
-                pin: 43, io, "DRAM_SDQS3_B", -1000, 1100, -800, 1100
-                pin: 44, output, "DRAM_DQM3", -1000, 1200, -800, 1200
-                pin: 45, output, "DRAM_RAS", -1000, 1500, -800, 1500
-                pin: 46, output, "DRAM_CAS", -1000, 1600, -800, 1600
-                pin: 47, output, "DRAM_SDWE", -1000, 1700, -800, 1700
-                pin: 48, output, "DRAM_SDCKE0", -1000, 1900, -800, 1900
-                pin: 49, output, "DRAM_SDCKE1", -1000, 2000, -800, 2000
-                pin: 50, output, "DRAM_SDODT0", -1000, 2200, -800, 2200
-                pin: 51, output, "DRAM_SDODT1", -1000, 2300, -800, 2300
-                pin: 52, output, "DRAM_SDCLK_0", -1000, 2500, -800, 2500
-                pin: 53, output, "DRAM_SDCLK_0_B", -1000, 2600, -800, 2600
-                pin: 54, output, "DRAM_SDCLK_1", -1000, 2800, -800, 2800
-                pin: 55, output, "DRAM_SDCLK_1_B", -1000, 2900, -800, 2900
-                pin: 56, output, "DRAM_RESET", -1000, 3100, -800, 3100
-                pin: 57, power, "DRAM_VREF", -1000, 3300, -800, 3300
-                pin: 58, "ZQPAD", -1000, 3500, -800, 3500
-                pin: 59, power, "NVCC_DRAM", 0, -3700, 0, -3500
-                pin: 60, io, "DRAM_D32", 1000, -3400, 800, -3400
-                pin: 61, io, "DRAM_D33", 1000, -3300, 800, -3300
-                pin: 62, io, "DRAM_D34", 1000, -3200, 800, -3200
-                pin: 63, io, "DRAM_D35", 1000, -3100, 800, -3100
-                pin: 64, io, "DRAM_D36", 1000, -3000, 800, -3000
-                pin: 65, io, "DRAM_D37", 1000, -2900, 800, -2900
-                pin: 66, io, "DRAM_D38", 1000, -2800, 800, -2800
-                pin: 67, io, "DRAM_D39", 1000, -2700, 800, -2700
-                pin: 68, io, "DRAM_SDQS4", 1000, -2600, 800, -2600
-                pin: 69, io, "DRAM_SDQS4_B", 1000, -2500, 800, -2500
-                pin: 70, output, "DRAM_DQM4", 1000, -2400, 800, -2400
-                pin: 71, io, "DRAM_D40", 1000, -2200, 800, -2200
-                pin: 72, io, "DRAM_D41", 1000, -2100, 800, -2100
-                pin: 73, io, "DRAM_D42", 1000, -2000, 800, -2000
-                pin: 74, io, "DRAM_D43", 1000, -1900, 800, -1900
-                pin: 75, io, "DRAM_D44", 1000, -1800, 800, -1800
-                pin: 76, io, "DRAM_D45", 1000, -1700, 800, -1700
-                pin: 77, io, "DRAM_D46", 1000, -1600, 800, -1600
-                pin: 78, io, "DRAM_D47", 1000, -1500, 800, -1500
-                pin: 79, io, "DRAM_SDQS5", 1000, -1400, 800, -1400
-                pin: 80, io, "DRAM_SDQS5_B", 1000, -1300, 800, -1300
-                pin: 81, output, "DRAM_DQM5", 1000, -1200, 800, -1200
-                pin: 82, io, "DRAM_D48", 1000, -1000, 800, -1000
-                pin: 83, io, "DRAM_D49", 1000, -900, 800, -900
-                pin: 84, io, "DRAM_D50", 1000, -800, 800, -800
-                pin: 85, io, "DRAM_D51", 1000, -700, 800, -700
-                pin: 86, io, "DRAM_D52", 1000, -600, 800, -600
-                pin: 87, io, "DRAM_D53", 1000, -500, 800, -500
-                pin: 88, io, "DRAM_D54", 1000, -400, 800, -400
-                pin: 89, io, "DRAM_D55", 1000, -300, 800, -300
-                pin: 90, io, "DRAM_SDQS6", 1000, -200, 800, -200
-                pin: 91, io, "DRAM_SDQS6_B", 1000, -100, 800, -100
-                pin: 92, output, "DRAM_DQM6", 1000, 0, 800, 0
-                pin: 93, io, "DRAM_D56", 1000, 200, 800, 200
-                pin: 94, io, "DRAM_D57", 1000, 300, 800, 300
-                pin: 95, io, "DRAM_D58", 1000, 400, 800, 400
-                pin: 96, io, "DRAM_D59", 1000, 500, 800, 500
-                pin: 97, io, "DRAM_D60", 1000, 600, 800, 600
-                pin: 98, io, "DRAM_D61", 1000, 700, 800, 700
-                pin: 99, io, "DRAM_D62", 1000, 800, 800, 800
-                pin: 100, io, "DRAM_D63", 1000, 900, 800, 900
-                pin: 101, io, "DRAM_SDQS7", 1000, 1000, 800, 1000
-                pin: 102, io, "DRAM_SDQS7_B", 1000, 1100, 800, 1100
-                pin: 103, output, "DRAM_DQM7", 1000, 1200, 800, 1200
-                pin: 104, output, "DRAM_A0", 1000, 1500, 800, 1500
-                pin: 105, output, "DRAM_A1", 1000, 1600, 800, 1600
-                pin: 106, output, "DRAM_A2", 1000, 1700, 800, 1700
-                pin: 107, output, "DRAM_A3", 1000, 1800, 800, 1800
-                pin: 108, output, "DRAM_A4", 1000, 1900, 800, 1900
-                pin: 109, output, "DRAM_A5", 1000, 2000, 800, 2000
-                pin: 110, output, "DRAM_A6", 1000, 2100, 800, 2100
-                pin: 111, output, "DRAM_A7", 1000, 2200, 800, 2200
-                pin: 112, output, "DRAM_A8", 1000, 2300, 800, 2300
-                pin: 113, output, "DRAM_A9", 1000, 2400, 800, 2400
-                pin: 114, output, "DRAM_A10", 1000, 2500, 800, 2500
-                pin: 115, output, "DRAM_A11", 1000, 2600, 800, 2600
-                pin: 116, output, "DRAM_A12", 1000, 2700, 800, 2700
-                pin: 117, output, "DRAM_A13", 1000, 2800, 800, 2800
-                pin: 118, output, "DRAM_A14", 1000, 2900, 800, 2900
-                pin: 119, output, "DRAM_A15", 1000, 3000, 800, 3000
-                pin: 120, output, "DRAM_SDBA0", 1000, 3200, 800, 3200
-                pin: 121, output, "DRAM_SDBA1", 1000, 3300, 800, 3300
-                pin: 122, output, "DRAM_SDBA2", 1000, 3400, 800, 3400
-                pin: 123, output, "DRAM_CS0", 1000, 3600, 800, 3600
-                pin: 124, output, "DRAM_CS1", 1000, 3700, 800, 3700
-                label: params.refdes, 0, -3750, anchor="center", vanchor="center"
+                pin: 1, "DRAM_D0", "io", -1000, -3400, -800, -3400
+                pin: 2, "DRAM_D1", "io", -1000, -3300, -800, -3300
+                pin: 3, "DRAM_D2", "io", -1000, -3200, -800, -3200
+                pin: 4, "DRAM_D3", "io", -1000, -3100, -800, -3100
+                pin: 5, "DRAM_D4", "io", -1000, -3000, -800, -3000
+                pin: 6, "DRAM_D5", "io", -1000, -2900, -800, -2900
+                pin: 7, "DRAM_D6", "io", -1000, -2800, -800, -2800
+                pin: 8, "DRAM_D7", "io", -1000, -2700, -800, -2700
+                pin: 9, "DRAM_SDQS0", "io", -1000, -2600, -800, -2600
+                pin: 10, "DRAM_SDQS0_B", "io", -1000, -2500, -800, -2500
+                pin: 11, "DRAM_DQM0", "output", -1000, -2400, -800, -2400
+                pin: 12, "DRAM_D8", "io", -1000, -2200, -800, -2200
+                pin: 13, "DRAM_D9", "io", -1000, -2100, -800, -2100
+                pin: 14, "DRAM_D10", "io", -1000, -2000, -800, -2000
+                pin: 15, "DRAM_D11", "io", -1000, -1900, -800, -1900
+                pin: 16, "DRAM_D12", "io", -1000, -1800, -800, -1800
+                pin: 17, "DRAM_D13", "io", -1000, -1700, -800, -1700
+                pin: 18, "DRAM_D14", "io", -1000, -1600, -800, -1600
+                pin: 19, "DRAM_D15", "io", -1000, -1500, -800, -1500
+                pin: 20, "DRAM_SDQS1", "io", -1000, -1400, -800, -1400
+                pin: 21, "DRAM_SDQS1_B", "io", -1000, -1300, -800, -1300
+                pin: 22, "DRAM_DQM1", "output", -1000, -1200, -800, -1200
+                pin: 23, "DRAM_D16", "io", -1000, -1000, -800, -1000
+                pin: 24, "DRAM_D17", "io", -1000, -900, -800, -900
+                pin: 25, "DRAM_D18", "io", -1000, -800, -800, -800
+                pin: 26, "DRAM_D19", "io", -1000, -700, -800, -700
+                pin: 27, "DRAM_D20", "io", -1000, -600, -800, -600
+                pin: 28, "DRAM_D21", "io", -1000, -500, -800, -500
+                pin: 29, "DRAM_D22", "io", -1000, -400, -800, -400
+                pin: 30, "DRAM_D23", "io", -1000, -300, -800, -300
+                pin: 31, "DRAM_SDQS2", "io", -1000, -200, -800, -200
+                pin: 32, "DRAM_SDQS2_B", "io", -1000, -100, -800, -100
+                pin: 33, "DRAM_DQM2", "output", -1000, 0, -800, 0
+                pin: 34, "DRAM_D24", "io", -1000, 200, -800, 200
+                pin: 35, "DRAM_D25", "io", -1000, 300, -800, 300
+                pin: 36, "DRAM_D26", "io", -1000, 400, -800, 400
+                pin: 37, "DRAM_D27", "io", -1000, 500, -800, 500
+                pin: 38, "DRAM_D28", "io", -1000, 600, -800, 600
+                pin: 39, "DRAM_D29", "io", -1000, 700, -800, 700
+                pin: 40, "DRAM_D30", "io", -1000, 800, -800, 800
+                pin: 41, "DRAM_D31", "io", -1000, 900, -800, 900
+                pin: 42, "DRAM_SDQS3", "io", -1000, 1000, -800, 1000
+                pin: 43, "DRAM_SDQS3_B", "io", -1000, 1100, -800, 1100
+                pin: 44, "DRAM_DQM3", "output", -1000, 1200, -800, 1200
+                pin: 45, "DRAM_RAS", "output", -1000, 1500, -800, 1500
+                pin: 46, "DRAM_CAS", "output", -1000, 1600, -800, 1600
+                pin: 47, "DRAM_SDWE", "output", -1000, 1700, -800, 1700
+                pin: 48, "DRAM_SDCKE0", "output", -1000, 1900, -800, 1900
+                pin: 49, "DRAM_SDCKE1", "output", -1000, 2000, -800, 2000
+                pin: 50, "DRAM_SDODT0", "output", -1000, 2200, -800, 2200
+                pin: 51, "DRAM_SDODT1", "output", -1000, 2300, -800, 2300
+                pin: 52, "DRAM_SDCLK_0", "output", -1000, 2500, -800, 2500
+                pin: 53, "DRAM_SDCLK_0_B", "output", -1000, 2600, -800, 2600
+                pin: 54, "DRAM_SDCLK_1", "output", -1000, 2800, -800, 2800
+                pin: 55, "DRAM_SDCLK_1_B", "output", -1000, 2900, -800, 2900
+                pin: 56, "DRAM_RESET", "output", -1000, 3100, -800, 3100
+                pin: 57, "DRAM_VREF", "power_input", -1000, 3300, -800, 3300
+                pin: 58, "ZQPAD", "passive", -1000, 3500, -800, 3500
+                pin: 59, "NVCC_DRAM", "power_input", 0, -3700, 0, -3500
+                pin: 60, "DRAM_D32", "io", 1000, -3400, 800, -3400
+                pin: 61, "DRAM_D33", "io", 1000, -3300, 800, -3300
+                pin: 62, "DRAM_D34", "io", 1000, -3200, 800, -3200
+                pin: 63, "DRAM_D35", "io", 1000, -3100, 800, -3100
+                pin: 64, "DRAM_D36", "io", 1000, -3000, 800, -3000
+                pin: 65, "DRAM_D37", "io", 1000, -2900, 800, -2900
+                pin: 66, "DRAM_D38", "io", 1000, -2800, 800, -2800
+                pin: 67, "DRAM_D39", "io", 1000, -2700, 800, -2700
+                pin: 68, "DRAM_SDQS4", "io", 1000, -2600, 800, -2600
+                pin: 69, "DRAM_SDQS4_B", "io", 1000, -2500, 800, -2500
+                pin: 70, "DRAM_DQM4", "output", 1000, -2400, 800, -2400
+                pin: 71, "DRAM_D40", "io", 1000, -2200, 800, -2200
+                pin: 72, "DRAM_D41", "io", 1000, -2100, 800, -2100
+                pin: 73, "DRAM_D42", "io", 1000, -2000, 800, -2000
+                pin: 74, "DRAM_D43", "io", 1000, -1900, 800, -1900
+                pin: 75, "DRAM_D44", "io", 1000, -1800, 800, -1800
+                pin: 76, "DRAM_D45", "io", 1000, -1700, 800, -1700
+                pin: 77, "DRAM_D46", "io", 1000, -1600, 800, -1600
+                pin: 78, "DRAM_D47", "io", 1000, -1500, 800, -1500
+                pin: 79, "DRAM_SDQS5", "io", 1000, -1400, 800, -1400
+                pin: 80, "DRAM_SDQS5_B", "io", 1000, -1300, 800, -1300
+                pin: 81, "DRAM_DQM5", "output", 1000, -1200, 800, -1200
+                pin: 82, "DRAM_D48", "io", 1000, -1000, 800, -1000
+                pin: 83, "DRAM_D49", "io", 1000, -900, 800, -900
+                pin: 84, "DRAM_D50", "io", 1000, -800, 800, -800
+                pin: 85, "DRAM_D51", "io", 1000, -700, 800, -700
+                pin: 86, "DRAM_D52", "io", 1000, -600, 800, -600
+                pin: 87, "DRAM_D53", "io", 1000, -500, 800, -500
+                pin: 88, "DRAM_D54", "io", 1000, -400, 800, -400
+                pin: 89, "DRAM_D55", "io", 1000, -300, 800, -300
+                pin: 90, "DRAM_SDQS6", "io", 1000, -200, 800, -200
+                pin: 91, "DRAM_SDQS6_B", "io", 1000, -100, 800, -100
+                pin: 92, "DRAM_DQM6", "output", 1000, 0, 800, 0
+                pin: 93, "DRAM_D56", "io", 1000, 200, 800, 200
+                pin: 94, "DRAM_D57", "io", 1000, 300, 800, 300
+                pin: 95, "DRAM_D58", "io", 1000, 400, 800, 400
+                pin: 96, "DRAM_D59", "io", 1000, 500, 800, 500
+                pin: 97, "DRAM_D60", "io", 1000, 600, 800, 600
+                pin: 98, "DRAM_D61", "io", 1000, 700, 800, 700
+                pin: 99, "DRAM_D62", "io", 1000, 800, 800, 800
+                pin: 100, "DRAM_D63", "io", 1000, 900, 800, 900
+                pin: 101, "DRAM_SDQS7", "io", 1000, 1000, 800, 1000
+                pin: 102, "DRAM_SDQS7_B", "io", 1000, 1100, 800, 1100
+                pin: 103, "DRAM_DQM7", "output", 1000, 1200, 800, 1200
+                pin: 104, "DRAM_A0", "output", 1000, 1500, 800, 1500
+                pin: 105, "DRAM_A1", "output", 1000, 1600, 800, 1600
+                pin: 106, "DRAM_A2", "output", 1000, 1700, 800, 1700
+                pin: 107, "DRAM_A3", "output", 1000, 1800, 800, 1800
+                pin: 108, "DRAM_A4", "output", 1000, 1900, 800, 1900
+                pin: 109, "DRAM_A5", "output", 1000, 2000, 800, 2000
+                pin: 110, "DRAM_A6", "output", 1000, 2100, 800, 2100
+                pin: 111, "DRAM_A7", "output", 1000, 2200, 800, 2200
+                pin: 112, "DRAM_A8", "output", 1000, 2300, 800, 2300
+                pin: 113, "DRAM_A9", "output", 1000, 2400, 800, 2400
+                pin: 114, "DRAM_A10", "output", 1000, 2500, 800, 2500
+                pin: 115, "DRAM_A11", "output", 1000, 2600, 800, 2600
+                pin: 116, "DRAM_A12", "output", 1000, 2700, 800, 2700
+                pin: 117, "DRAM_A13", "output", 1000, 2800, 800, 2800
+                pin: 118, "DRAM_A14", "output", 1000, 2900, 800, 2900
+                pin: 119, "DRAM_A15", "output", 1000, 3000, 800, 3000
+                pin: 120, "DRAM_SDBA0", "output", 1000, 3200, 800, 3200
+                pin: 121, "DRAM_SDBA1", "output", 1000, 3300, 800, 3300
+                pin: 122, "DRAM_SDBA2", "output", 1000, 3400, 800, 3400
+                pin: 123, "DRAM_CS0", "output", 1000, 3600, 800, 3600
+                pin: 124, "DRAM_CS1", "output", 1000, 3700, 800, 3700
+                label: params.refdes, 0, -3750, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                label: "Crystal Oscillator", 0, -50, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "Crystal Oscillator", 0, -50, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -200, 1600, 400
-                label: "NVCC_PLL_OUT", 0, 100, anchor="center", vanchor="center"
-                pin: 1, input, "XTALI", 1000, -100, 800, -100
-                pin: 2, output, "XTALO", 1000, 100, 800, 100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                label: "NVCC_PLL_OUT", 0, 100, anchor="middle", vanchor="middle"
+                pin: 1, "XTALI", "input", 1000, -100, 800, -100
+                pin: 2, "XTALO", "output", 1000, 100, 800, 100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                label: "RTC", 0, -50, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "RTC", 0, -50, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -200, 1600, 400
-                label: "VDD_SNVS_CAP", 0, 100, anchor="center", vanchor="center"
-                pin: 1, input, "RTC_XTALI", 1000, -100, 800, -100
-                pin: 2, output, "RTC_XTALO", 1000, 100, 800, 100
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                label: "VDD_SNVS_CAP", 0, 100, anchor="middle", vanchor="middle"
+                pin: 1, "RTC_XTALI", "input", 1000, -100, 800, -100
+                pin: 2, "RTC_XTALO", "output", 1000, 100, 800, 100
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 7
             display: create graphic (params):
-                label: "SATA", 0, 150, anchor="center", vanchor="center"
-                lineWidth: 10
+                label: "SATA", 0, 150, anchor="middle", vanchor="middle"
+                line_width: 10
                 rect: -800, -300, 1600, 600
-                pin: 1, "SATA_REXT", -1000, 200, -800, 200
-                pin: 2, power, "SATA_VP", -100, -500, -100, -300
-                pin: 3, power, "SATA_VPH", 100, -500, 100, -300
-                pin: 4, input, "SATA_RXM", 1000, -200, 800, -200
-                pin: 5, input, "SATA_RXP", 1000, -100, 800, -100
-                pin: 6, output, "SATA_TXM", 1000, 100, 800, 100
-                pin: 7, output, "SATA_TXP", 1000, 200, 800, 200
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
-        unit:
-            pins: 15
-            display: create graphic (params):
-                label: "Power Management", -50, 200, anchor="center", vanchor="center"
-                lineWidth: 10
-                rect: -800, -500, 1600, 1000
-                pin: 1, power, "VDD_ARM_IN", -1000, -400, -800, -400
-                pin: 2, power, "VDD_ARM23_IN", -1000, -300, -800, -300
-                pin: 3, power, "VDD_SOC_IN", -1000, -200, -800, -200
-                pin: 4, power, "VDD_HIGH_IN", -1000, 0, -800, 0
-                pin: 5, power, "VDD_SNVS_IN", -1000, 100, -800, 100
-                pin: 6, power, "GND", 0, 700, 0, 500
-                pin: 7, power, "VDD_ARM_CAP", 1000, -400, 800, -400
-                pin: 8, power, "VDD_ARM23_CAP", 1000, -300, 800, -300
-                pin: 9, power, "VDD_SOC_CAP", 1000, -200, 800, -200
-                pin: 10, power, "VDD_CACHE_CAP", 1000, -100, 800, -100
-                pin: 11, power, "VDD_HIGH_CAP", 1000, 0, 800, 0
-                pin: 12, power, "VDD_SNVS_CAP", 1000, 100, 800, 100
-                pin: 13, power, "VDD_PU_CAP", 1000, 200, 800, 200
-                pin: 14, power, "VDD_USB_CAP", 1000, 300, 800, 300
-                pin: 15, power, "NVCC_PLL_OUT", 1000, 400, 800, 400
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 1, "SATA_REXT", "passive", -1000, 200, -800, 200
+                pin: 2, "SATA_VP", "power_input", -100, -500, -100, -300
+                pin: 3, "SATA_VPH", "power_input", 100, -500, 100, -300
+                pin: 4, "SATA_RXM", "input", 1000, -200, 800, -200
+                pin: 5, "SATA_RXP", "input", 1000, -100, 800, -100
+                pin: 6, "SATA_TXM", "output", 1000, 100, 800, 100
+                pin: 7, "SATA_TXP", "output", 1000, 200, 800, 200
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:BGA-624_21x21mm_Layout25x25_P0.8mm"
             description: "i.MX 6QuadPlus Application Processor for Industrial Products, BGA-624"

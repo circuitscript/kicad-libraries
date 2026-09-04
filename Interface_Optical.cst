@@ -7,12 +7,12 @@ def IRMNegativeH6xxT():
         display: create graphic (params):
             line: 75, -200, 5, -200
             line: 75, 200, 5, 200
-            lineWidth: 10
+            line_width: 10
             arc: -359.017, 7.5, 77.593, 126.343, 233.657
-            label: "DEMOD", -125, -10, anchor="center", vanchor="center"
+            label: "DEMOD", -125, -10, anchor="middle", vanchor="middle"
             rect: -240, -220, 245, 440
             rect: 50, -175, 50, 125
-            lineWidth: 10
+            line_width: 10
             rect: -400, -250, 700, 500
             line: -345, -15, -380, -50
             line: -345, -15, -365, -15
@@ -32,10 +32,10 @@ def IRMNegativeH6xxT():
             line: 65, 140, 65, 130
             path: "M", 75, -175, "L", 75, -200, "L", 100, -200
             line: 75, 0, 75, -50
-            pin: 1, power, "GND", 400, 200, 300, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "Vcc", 400, -200, 300, -200
-            label: params.refdes, -400, -300, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 400, 200, 300, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "Vcc", "power_input", 400, -200, 300, -200
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Everlight_IRM-H6xxT"
             description: "IR Receiver Modules for remote controls"
@@ -55,13 +55,13 @@ def IS471F():
             line: 5, -200, -65, -200
             path: "M", 60, 230, "L", 85, 255, "L", 85, 300
             line: 105, 300, -35, 300
-            lineWidth: 10
+            line_width: 10
             arc: -429.017, 7.5, 77.593, 126.343, 233.657
-            label: "DEMOD", -195, -55, anchor="center", vanchor="center"
-            label: "OSC", -195, 220, anchor="center", vanchor="center"
+            label: "DEMOD", -195, -55, anchor="middle", vanchor="middle"
+            label: "OSC", -195, 220, anchor="middle", vanchor="middle"
             rect: -310, -220, 245, 370
             rect: -20, -175, 50, 125
-            lineWidth: 10
+            line_width: 10
             rect: -475, -250, 775, 600
             line: -415, -15, -450, -50
             line: -415, -15, -435, -15
@@ -86,11 +86,11 @@ def IS471F():
             line: 65, 245, 70, 245
             line: 75, 245, 70, 245
             line: 75, 245, 75, 235
-            pin: 1, power, "Vs", 400, -200, 300, -200
-            pin: 2, output, "OUT", 400, 0, 300, 0
-            pin: 3, power, "GND", 400, 300, 300, 300
-            pin: 4, output, "GLo", 400, 100, 300, 100
-            label: params.refdes, -475, -300, anchor="center", vanchor="center"
+            pin: 1, "Vs", "power_input", 400, -200, 300, -200
+            pin: 2, "OUT", "output", 400, 0, 300, 0
+            pin: 3, "GND", "power_reference", 400, 300, 300, 300
+            pin: 4, "GLo", "open_collector", 400, 100, 300, 100
+            label: params.refdes, -475, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Sharp_IS471F"
             description: "Photo Modules for PCM Remote Control Systems"
@@ -105,10 +105,10 @@ def IS485():
         display: create graphic (params):
             line: 75, -200, 5, -200
             line: 75, 200, 5, 200
-            lineWidth: 10
+            line_width: 10
             arc: -359.017, 7.5, 77.593, 126.343, 233.657
             rect: 50, -175, 50, 125
-            lineWidth: 10
+            line_width: 10
             rect: -400, -250, 700, 500
             line: -345, -15, -380, -50
             line: -345, -15, -365, -15
@@ -134,10 +134,10 @@ def IS485():
             path: "M", 75, -175, "L", 75, -200, "L", 100, -200
             line: 75, 0, 75, -50
             arc: -49.501, 7.5, 37.503, 90.763, 269.237
-            pin: 1, power, "GND", 400, 200, 300, 200
-            pin: 2, output, "OUT", 400, 0, 300, 0
-            pin: 3, power, "Vs", 400, -200, 300, -200
-            label: params.refdes, -400, -300, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 400, 200, 300, 200
+            pin: 2, "OUT", "output", 400, 0, 300, 0
+            pin: 3, "Vs", "power_input", 400, -200, 300, -200
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Sharp_IS485"
             description: "Built-in Amplifier Type OPIC Light Detector"
@@ -152,10 +152,10 @@ def IS486():
         display: create graphic (params):
             line: 75, -200, 5, -200
             line: 75, 200, 5, 200
-            lineWidth: 10
+            line_width: 10
             arc: -359.017, 7.5, 77.593, 126.343, 233.657
             rect: 50, -175, 50, 125
-            lineWidth: 10
+            line_width: 10
             rect: -400, -250, 700, 500
             line: -345, -15, -380, -50
             line: -345, -15, -365, -15
@@ -181,10 +181,10 @@ def IS486():
             path: "M", 75, -175, "L", 75, -200, "L", 100, -200
             line: 75, 0, 75, -50
             arc: -49.501, 7.5, 37.503, 90.763, 269.237
-            pin: 1, power, "GND", 400, 200, 300, 200
-            pin: 2, output, "OUT", 400, 0, 300, 0
-            pin: 3, power, "Vs", 400, -200, 300, -200
-            label: params.refdes, -400, -300, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 400, 200, 300, 200
+            pin: 2, "OUT", "output", 400, 0, 300, 0
+            pin: 3, "Vs", "power_input", 400, -200, 300, -200
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Sharp_IS485"
             description: "Built-in Amplifier Type OPIC Light Detector"
@@ -198,16 +198,16 @@ def QSE159():
         pins: 3
         display: create graphic (params):
             rect: -165, -180, 200, 115
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", 15, 45, "L", 40, 20, "L", 40, 0, "L", 50, 0
             path: "M", 15, 60, "L", -20, 60, "L", -20, -65
             path: "M", 15, 70, "L", 40, 95, "L", 40, 115
             line: 35, -130, 65, -130
             path: "M", 65, 115, "L", -110, 115, "L", -110, -65
-            lineWidth: 10
+            line_width: 10
             arc: -154.017, -2.5, 77.593, 126.343, 233.657
-            label: "TRIG", -65, -120, anchor="center", vanchor="center"
+            label: "TRIG", -65, -120, anchor="middle", vanchor="middle"
             line: -155, -20, -190, -55
             line: -155, -20, -175, -20
             line: -155, -20, -155, -40
@@ -220,10 +220,10 @@ def QSE159():
             line: 20, 85, 25, 85
             line: 30, 85, 25, 85
             line: 30, 85, 30, 75
-            pin: 1, power, "GND", 100, 300, 100, 200
-            pin: 2, output, "Out", 300, 0, 200, 0
-            pin: 3, power, "Vcc", 100, -300, 100, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 100, 300, 100, 200
+            pin: 2, "Out", "output", 300, 0, 200, 0
+            pin: 3, "Vcc", "power_input", 100, -300, 100, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:ONSemi_QSE15x"
             description: "Plastic Silicon Photosensor"
@@ -236,25 +236,25 @@ def SFP():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
-            pin: 1, power, "VeeT", -100, 700, -100, 600
-            pin: 2, output, "TX_FAULT", 500, 400, 400, 400
-            pin: 3, input, "TX_DISABLE", -500, 200, -400, 200
-            pin: 4, io, "MOD_DEF2", -500, -300, -400, -300
-            pin: 5, input, "MOD_DEF1", -500, -200, -400, -200
-            pin: 6, "MOD_DEF0", -500, -100, -400, -100
-            pin: 7, input, "RATE_SELECT", -500, 100, -400, 100
-            pin: 8, output, "RX_LOS", 500, -400, 400, -400
-            pin: 10, power, "VeeR", 0, 700, 0, 600
-            pin: 12, output, "RD-", 500, -100, 400, -100
-            pin: 13, output, "RD+", 500, -200, 400, -200
-            pin: 15, power, "VccR", 0, -700, 0, -600
-            pin: 16, power, "VccT", -100, -700, -100, -600
-            pin: 18, input, "TD+", 500, 100, 400, 100
-            pin: 19, input, "TD-", 500, 200, 400, 200
-            pin: 20, "CAGE", -200, 700, -200, 600
-            label: params.refdes, -350, -650, anchor="center", vanchor="center"
+            pin: 1, "VeeT", "power_input", -100, 700, -100, 600
+            pin: 2, "TX_FAULT", "open_collector", 500, 400, 400, 400
+            pin: 3, "TX_DISABLE", "input", -500, 200, -400, 200
+            pin: 4, "MOD_DEF2", "io", -500, -300, -400, -300
+            pin: 5, "MOD_DEF1", "input", -500, -200, -400, -200
+            pin: 6, "MOD_DEF0", "passive", -500, -100, -400, -100
+            pin: 7, "RATE_SELECT", "input", -500, 100, -400, 100
+            pin: 8, "RX_LOS", "open_collector", 500, -400, 400, -400
+            pin: 10, "VeeR", "power_input", 0, 700, 0, 600
+            pin: 12, "RD-", "output", 500, -100, 400, -100
+            pin: 13, "RD+", "output", 500, -200, 400, -200
+            pin: 15, "VccR", "power_input", 0, -700, 0, -600
+            pin: 16, "VccT", "power_input", -100, -700, -100, -600
+            pin: 18, "TD+", "input", 500, 100, 400, 100
+            pin: 19, "TD-", "input", 500, 200, 400, 200
+            pin: 20, "CAGE", "passive", -200, 700, -200, 600
+            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
         params:
             description: "Connector for Small Form Factor Pluggable (SFP) module, 1 Gbit/s, serial-to-serial data-agnostic optical transceiver"
             datasheet: "http://www.10gtek.com/templates/wzten/pdf/INF-8074.pdf"
@@ -265,26 +265,26 @@ def SFPPositive():
     return create component:
         pins: 17
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
-            pin: 1, power, "VeeT", -100, 700, -100, 600
-            pin: 2, output, "TX_FAULT", 500, 400, 400, 400
-            pin: 3, input, "TX_DISABLE", -500, 300, -400, 300
-            pin: 4, io, "SDA", -500, -300, -400, -300
-            pin: 5, input, "SCL", -500, -200, -400, -200
-            pin: 6, "MOD_ABS", -500, -100, -400, -100
-            pin: 7, input, "RS0", -500, 100, -400, 100
-            pin: 8, output, "RX_LOS", 500, -400, 400, -400
-            pin: 9, input, "RS1", -500, 200, -400, 200
-            pin: 10, power, "VeeR", 0, 700, 0, 600
-            pin: 12, output, "RD-", 500, -100, 400, -100
-            pin: 13, output, "RD+", 500, -200, 400, -200
-            pin: 15, power, "VccR", 0, -700, 0, -600
-            pin: 16, power, "VccT", -100, -700, -100, -600
-            pin: 18, input, "TD+", 500, 100, 400, 100
-            pin: 19, input, "TD-", 500, 200, 400, 200
-            pin: 20, "CAGE", -200, 700, -200, 600
-            label: params.refdes, -350, -650, anchor="center", vanchor="center"
+            pin: 1, "VeeT", "power_input", -100, 700, -100, 600
+            pin: 2, "TX_FAULT", "open_collector", 500, 400, 400, 400
+            pin: 3, "TX_DISABLE", "input", -500, 300, -400, 300
+            pin: 4, "SDA", "io", -500, -300, -400, -300
+            pin: 5, "SCL", "input", -500, -200, -400, -200
+            pin: 6, "MOD_ABS", "passive", -500, -100, -400, -100
+            pin: 7, "RS0", "input", -500, 100, -400, 100
+            pin: 8, "RX_LOS", "open_collector", 500, -400, 400, -400
+            pin: 9, "RS1", "input", -500, 200, -400, 200
+            pin: 10, "VeeR", "power_input", 0, 700, 0, 600
+            pin: 12, "RD-", "output", 500, -100, 400, -100
+            pin: 13, "RD+", "output", 500, -200, 400, -200
+            pin: 15, "VccR", "power_input", 0, -700, 0, -600
+            pin: 16, "VccT", "power_input", -100, -700, -100, -600
+            pin: 18, "TD+", "input", 500, 100, 400, 100
+            pin: 19, "TD-", "input", 500, 200, 400, 200
+            pin: 20, "CAGE", "passive", -200, 700, -200, 600
+            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
         params:
             description: "Connector for Small Form Factor Pluggable (SFP+) module, 10 Gbit/s, serial-to-serial data-agnostic optical transceiver"
             datasheet: "https://members.snia.org/document/dl/25892"
@@ -297,12 +297,12 @@ def TSDP341xx():
         display: create graphic (params):
             line: 75, -200, 5, -200
             line: 75, 200, 5, 200
-            lineWidth: 10
+            line_width: 10
             arc: -359.017, 7.5, 77.593, 126.343, 233.657
-            label: "DEMOD", -125, -10, anchor="center", vanchor="center"
+            label: "DEMOD", -125, -10, anchor="middle", vanchor="middle"
             rect: -240, -220, 245, 440
             rect: 50, -175, 50, 125
-            lineWidth: 10
+            line_width: 10
             rect: -400, -250, 700, 500
             line: -345, -15, -380, -50
             line: -345, -15, -365, -15
@@ -322,10 +322,10 @@ def TSDP341xx():
             line: 65, 140, 65, 130
             path: "M", 75, -175, "L", 75, -200, "L", 100, -200
             line: 75, 0, 75, -50
-            pin: 1, output, "OUT", 400, 0, 300, 0
-            pin: 2, power, "GND", 400, 200, 300, 200
-            pin: 3, power, "Vs", 400, -200, 300, -200
-            label: params.refdes, -400, -300, anchor="center", vanchor="center"
+            pin: 1, "OUT", "output", 400, 0, 300, 0
+            pin: 2, "GND", "power_reference", 400, 200, 300, 200
+            pin: 3, "Vs", "power_input", 400, -200, 300, -200
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Vishay_MOLD-3Pin"
             description: "IR Receiver Modules for Data Transmission"
@@ -340,12 +340,12 @@ def TSMP58138():
         display: create graphic (params):
             line: 75, -200, 5, -200
             line: 75, 200, 5, 200
-            lineWidth: 10
+            line_width: 10
             arc: -359.017, 7.5, 77.593, 126.343, 233.657
-            label: "CONDITION", -115, 0, anchor="center", vanchor="center"
+            label: "CONDITION", -115, 0, anchor="middle", vanchor="middle"
             rect: -240, -235, 245, 470
             rect: 50, -175, 50, 125
-            lineWidth: 10
+            line_width: 10
             rect: -400, -250, 700, 500
             line: -345, -15, -380, -50
             line: -345, -15, -365, -15
@@ -365,10 +365,10 @@ def TSMP58138():
             line: 65, 140, 65, 130
             path: "M", 75, -175, "L", 75, -200, "L", 100, -200
             line: 75, 0, 75, -50
-            pin: 1, output, "OUT", 400, 0, 300, 0
-            pin: 2, power, "GND", 400, 200, 300, 200
-            pin: 3, power, "Vs", 400, -200, 300, -200
-            label: params.refdes, -400, -300, anchor="center", vanchor="center"
+            pin: 1, "OUT", "output", 400, 0, 300, 0
+            pin: 2, "GND", "power_reference", 400, 200, 300, 200
+            pin: 3, "Vs", "power_input", 400, -200, 300, -200
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Vishay_MINICAST-3Pin"
             description: "Photo Module (Repeater) for PCM Remote Control Systems"
@@ -383,12 +383,12 @@ def TSOP17xx():
         display: create graphic (params):
             line: 75, -200, 5, -200
             line: 75, 200, 5, 200
-            lineWidth: 10
+            line_width: 10
             arc: -359.017, 7.5, 77.593, 126.343, 233.657
-            label: "DEMOD", -125, -10, anchor="center", vanchor="center"
+            label: "DEMOD", -125, -10, anchor="middle", vanchor="middle"
             rect: -240, -220, 245, 440
             rect: 50, -175, 50, 125
-            lineWidth: 10
+            line_width: 10
             rect: -400, -250, 700, 500
             line: -345, -15, -380, -50
             line: -345, -15, -365, -15
@@ -408,10 +408,10 @@ def TSOP17xx():
             line: 65, 140, 65, 130
             path: "M", 75, -175, "L", 75, -200, "L", 100, -200
             line: 75, 0, 75, -50
-            pin: 1, power, "GND", 400, 200, 300, 200
-            pin: 2, power, "Vs", 400, -200, 300, -200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            label: params.refdes, -400, -300, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 400, 200, 300, 200
+            pin: 2, "Vs", "power_input", 400, -200, 300, -200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Vishay_CAST-3Pin"
             description: "Photo Modules for PCM Remote Control Systems"
@@ -426,12 +426,12 @@ def TSOP32S40F():
         display: create graphic (params):
             line: 75, -200, 5, -200
             line: 75, 200, 5, 200
-            lineWidth: 10
+            line_width: 10
             arc: -359.017, 7.5, 77.593, 126.343, 233.657
-            label: "DEMOD", -125, -10, anchor="center", vanchor="center"
+            label: "DEMOD", -125, -10, anchor="middle", vanchor="middle"
             rect: -240, -220, 245, 440
             rect: 50, -175, 50, 125
-            lineWidth: 10
+            line_width: 10
             rect: -400, -250, 700, 500
             line: -345, -15, -380, -50
             line: -345, -15, -365, -15
@@ -451,10 +451,10 @@ def TSOP32S40F():
             line: 65, 140, 65, 130
             path: "M", 75, -175, "L", 75, -200, "L", 100, -200
             line: 75, 0, 75, -50
-            pin: 1, output, "OUT", 400, 0, 300, 0
-            pin: 2, power, "Vs", 400, -200, 300, -200
-            pin: 3, power, "GND", 400, 200, 300, 200
-            label: params.refdes, -400, -300, anchor="center", vanchor="center"
+            pin: 1, "OUT", "output", 400, 0, 300, 0
+            pin: 2, "Vs", "power_input", 400, -200, 300, -200
+            pin: 3, "GND", "power_reference", 400, 200, 300, 200
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Vishay_MOLD-3Pin"
             description: "IR Receiver Modules for Remote Control Systems"
@@ -469,12 +469,12 @@ def TSOP331xx():
         display: create graphic (params):
             line: 75, -200, 5, -200
             line: 75, 200, 5, 200
-            lineWidth: 10
+            line_width: 10
             arc: -359.017, 7.5, 77.593, 126.343, 233.657
-            label: "DEMOD", -125, -10, anchor="center", vanchor="center"
+            label: "DEMOD", -125, -10, anchor="middle", vanchor="middle"
             rect: -240, -220, 245, 440
             rect: 50, -175, 50, 125
-            lineWidth: 10
+            line_width: 10
             rect: -400, -250, 700, 500
             line: -345, -15, -380, -50
             line: -345, -15, -365, -15
@@ -494,10 +494,10 @@ def TSOP331xx():
             line: 65, 140, 65, 130
             path: "M", 75, -175, "L", 75, -200, "L", 100, -200
             line: 75, 0, 75, -50
-            pin: 1, output, "OUT", 400, 0, 300, 0
-            pin: 2, power, "GND", 400, 200, 300, 200
-            pin: 3, power, "Vs", 400, -200, 300, -200
-            label: params.refdes, -400, -300, anchor="center", vanchor="center"
+            pin: 1, "OUT", "output", 400, 0, 300, 0
+            pin: 2, "GND", "power_reference", 400, 200, 300, 200
+            pin: 3, "Vs", "power_input", 400, -200, 300, -200
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Vishay_MINIMOLD-3Pin"
             description: "IR Receiver Modules for Remote Control Systems"
@@ -512,12 +512,12 @@ def TSOP34S40F():
         display: create graphic (params):
             line: 75, -200, 5, -200
             line: 75, 200, 5, 200
-            lineWidth: 10
+            line_width: 10
             arc: -359.017, 7.5, 77.593, 126.343, 233.657
-            label: "DEMOD", -125, -10, anchor="center", vanchor="center"
+            label: "DEMOD", -125, -10, anchor="middle", vanchor="middle"
             rect: -240, -220, 245, 440
             rect: 50, -175, 50, 125
-            lineWidth: 10
+            line_width: 10
             rect: -400, -250, 700, 500
             line: -345, -15, -380, -50
             line: -345, -15, -365, -15
@@ -537,10 +537,10 @@ def TSOP34S40F():
             line: 65, 140, 65, 130
             path: "M", 75, -175, "L", 75, -200, "L", 100, -200
             line: 75, 0, 75, -50
-            pin: 1, output, "OUT", 400, 0, 300, 0
-            pin: 2, power, "GND", 400, 200, 300, 200
-            pin: 3, power, "Vs", 400, -200, 300, -200
-            label: params.refdes, -400, -300, anchor="center", vanchor="center"
+            pin: 1, "OUT", "output", 400, 0, 300, 0
+            pin: 2, "GND", "power_reference", 400, 200, 300, 200
+            pin: 3, "Vs", "power_input", 400, -200, 300, -200
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Vishay_MOLD-3Pin"
             description: "IR Receiver Modules for Remote Control Systems"
@@ -555,12 +555,12 @@ def TSOP581xx():
         display: create graphic (params):
             line: 75, -200, 5, -200
             line: 75, 200, 5, 200
-            lineWidth: 10
+            line_width: 10
             arc: -359.017, 7.5, 77.593, 126.343, 233.657
-            label: "DEMOD", -125, -10, anchor="center", vanchor="center"
+            label: "DEMOD", -125, -10, anchor="middle", vanchor="middle"
             rect: -240, -220, 245, 440
             rect: 50, -175, 50, 125
-            lineWidth: 10
+            line_width: 10
             rect: -400, -250, 700, 500
             line: -345, -15, -380, -50
             line: -345, -15, -365, -15
@@ -580,10 +580,10 @@ def TSOP581xx():
             line: 65, 140, 65, 130
             path: "M", 75, -175, "L", 75, -200, "L", 100, -200
             line: 75, 0, 75, -50
-            pin: 1, output, "OUT", 400, 0, 300, 0
-            pin: 2, power, "GND", 400, 200, 300, 200
-            pin: 3, power, "Vs", 400, -200, 300, -200
-            label: params.refdes, -400, -300, anchor="center", vanchor="center"
+            pin: 1, "OUT", "output", 400, 0, 300, 0
+            pin: 2, "GND", "power_reference", 400, 200, 300, 200
+            pin: 3, "Vs", "power_input", 400, -200, 300, -200
+            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "OptoDevice:Vishay_MINICAST-3Pin"
             description: "Photo Modules for PCM Remote Control Systems"

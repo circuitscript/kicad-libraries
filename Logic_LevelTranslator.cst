@@ -5,7 +5,7 @@ def _74LVC2T45DC():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             path: "M", -100, -100, "L", -100, -140, "L", -30, -140
             path: "M", -100, 100, "L", -100, 60, "L", -30, 60
@@ -19,15 +19,15 @@ def _74LVC2T45DC():
             path: "M", 40, 100, "L", 40, 170, "L", 40, 180, "L", -30, 140, "L", 40, 100
             path: "M", 110, -100, "L", 110, -60, "L", 40, -60
             path: "M", 110, 100, "L", 110, 140, "L", 40, 140
-            pin: 1, power, "VCCA", -100, -500, -100, -400
-            pin: 2, io, "1A", -400, -100, -300, -100
-            pin: 3, io, "2A", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, input, "DIR", -400, 300, -300, 300
-            pin: 6, io, "2B", 400, 100, 300, 100
-            pin: 7, io, "1B", 400, -100, 300, -100
-            pin: 8, power, "VCCB", 100, -500, 100, -400
-            label: params.refdes, 250, 450, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 2, "1A", "io", -400, -100, -300, -100
+            pin: 3, "2A", "io", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "DIR", "input", -400, 300, -300, 300
+            pin: 6, "2B", "io", 400, 100, 300, 100
+            pin: 7, "1B", "io", 400, -100, 300, -100
+            pin: 8, "VCCB", "power_input", 100, -500, 100, -400
+            label: params.refdes, 250, 450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
             description: "Dual supply translating transceiver, 3-state, 2-bit, VSSOP-8"
@@ -40,24 +40,24 @@ def CD40109BPW():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
-            pin: 1, power, "V_{CC}", -100, -700, -100, -600
-            pin: 2, input, "ENABLE_A", -400, 100, -300, 100
-            pin: 3, input, "A", -400, -400, -300, -400
-            pin: 4, output, "E", 400, -400, 300, -400
-            pin: 5, output, "F", 400, -300, 300, -300
-            pin: 6, input, "B", -400, -300, -300, -300
-            pin: 7, input, "ENABLE_B", -400, 200, -300, 200
-            pin: 8, power, "V_{SS}", 0, 700, 0, 600
-            pin: 9, input, "ENABLE_C", -400, 300, -300, 300
-            pin: 10, input, "C", -400, -200, -300, -200
-            pin: 11, output, "G", 400, -200, 300, -200
-            pin: 13, output, "H", 400, -100, 300, -100
-            pin: 14, input, "D", -400, -100, -300, -100
-            pin: 15, input, "ENABLE_D", -400, 400, -300, 400
-            pin: 16, power, "V_{DD}", 100, -700, 100, -600
-            label: params.refdes, -300, -650, anchor="center", vanchor="center"
+            pin: 1, "V_{CC}", "power_input", -100, -700, -100, -600
+            pin: 2, "ENABLE_A", "input", -400, 100, -300, 100
+            pin: 3, "A", "input", -400, -400, -300, -400
+            pin: 4, "E", "output", 400, -400, 300, -400
+            pin: 5, "F", "output", 400, -300, 300, -300
+            pin: 6, "B", "input", -400, -300, -300, -300
+            pin: 7, "ENABLE_B", "input", -400, 200, -300, 200
+            pin: 8, "V_{SS}", "power_input", 0, 700, 0, 600
+            pin: 9, "ENABLE_C", "input", -400, 300, -300, 300
+            pin: 10, "C", "input", -400, -200, -300, -200
+            pin: 11, "G", "output", 400, -200, 300, -200
+            pin: 13, "H", "output", 400, -100, 300, -100
+            pin: 14, "D", "input", -400, -100, -300, -100
+            pin: 15, "ENABLE_D", "input", -400, 400, -300, 400
+            pin: 16, "V_{DD}", "power_input", 100, -700, 100, -600
+            label: params.refdes, -300, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "CMOS Quad Low to High Voltage Level Shifter, Input 3 to 18V, up to 18V output , TSSOP-16"
@@ -70,29 +70,29 @@ def FXMA108():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, power, "VCCA", -100, -600, -100, -500
-            pin: 2, io, "A0", -400, -300, -300, -300
-            pin: 3, io, "A1", -400, -200, -300, -200
-            pin: 4, io, "A2", -400, -100, -300, -100
-            pin: 5, io, "A3", -400, 0, -300, 0
-            pin: 6, io, "A4", -400, 100, -300, 100
-            pin: 7, io, "A5", -400, 200, -300, 200
-            pin: 8, io, "A6", -400, 300, -300, 300
-            pin: 9, io, "A7", -400, 400, -300, 400
-            pin: 10, power, "GND", 0, 600, 0, 500
-            pin: 11, input, "~{OE}", -400, -400, -300, -400
-            pin: 12, io, "B7", 400, 400, 300, 400
-            pin: 13, io, "B6", 400, 300, 300, 300
-            pin: 14, io, "B5", 400, 200, 300, 200
-            pin: 15, io, "B4", 400, 100, 300, 100
-            pin: 16, io, "B3", 400, 0, 300, 0
-            pin: 17, io, "B2", 400, -100, 300, -100
-            pin: 18, io, "B1", 400, -200, 300, -200
-            pin: 19, io, "B0", 400, -300, 300, -300
-            pin: 20, power, "VCCB", 100, -600, 100, -500
-            label: params.refdes, -250, -550, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -600, -100, -500
+            pin: 2, "A0", "io", -400, -300, -300, -300
+            pin: 3, "A1", "io", -400, -200, -300, -200
+            pin: 4, "A2", "io", -400, -100, -300, -100
+            pin: 5, "A3", "io", -400, 0, -300, 0
+            pin: 6, "A4", "io", -400, 100, -300, 100
+            pin: 7, "A5", "io", -400, 200, -300, 200
+            pin: 8, "A6", "io", -400, 300, -300, 300
+            pin: 9, "A7", "io", -400, 400, -300, 400
+            pin: 10, "GND", "power_reference", 0, 600, 0, 500
+            pin: 11, "~{OE}", "input", -400, -400, -300, -400
+            pin: 12, "B7", "io", 400, 400, 300, 400
+            pin: 13, "B6", "io", 400, 300, 300, 300
+            pin: 14, "B5", "io", 400, 200, 300, 200
+            pin: 15, "B4", "io", 400, 100, 300, 100
+            pin: 16, "B3", "io", 400, 0, 300, 0
+            pin: 17, "B2", "io", 400, -100, 300, -100
+            pin: 18, "B1", "io", 400, -200, 300, -200
+            pin: 19, "B0", "io", 400, -300, 300, -300
+            pin: 20, "VCCB", "power_input", 100, -600, 100, -500
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WQFN-20-1EP_2.5x4.5mm_P0.5mm_EP1x2.9mm"
             description: "Dual-Supply, 8-Bit Signal Translator with Configurable Voltage Supplies and Signals Levels, 3-State Outputs and Auto Direction Sensing, WQFN-20"
@@ -105,7 +105,7 @@ def LSF0108BQ():
     return create component:
         pins: 21
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 40, "L", -100, 40, "L", -100, 0, "L", -180, 0
@@ -113,28 +113,28 @@ def LSF0108BQ():
             path: "M", 40, -40, "L", -30, 0, "L", -30, -80, "L", 40, -40
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, power, "GND", 0, 700, 0, 600
-            pin: 2, power, "RefA", -100, -700, -100, -600
-            pin: 3, io, "A1", -400, -300, -300, -300
-            pin: 4, io, "A2", -400, -200, -300, -200
-            pin: 5, io, "A3", -400, -100, -300, -100
-            pin: 6, io, "A4", -400, 0, -300, 0
-            pin: 7, io, "A5", -400, 100, -300, 100
-            pin: 8, io, "A6", -400, 200, -300, 200
-            pin: 9, io, "A7", -400, 300, -300, 300
-            pin: 10, io, "A8", -400, 400, -300, 400
-            pin: 11, io, "B8", 400, 400, 300, 400
-            pin: 12, io, "B7", 400, 300, 300, 300
-            pin: 13, io, "B6", 400, 200, 300, 200
-            pin: 14, io, "B5", 400, 100, 300, 100
-            pin: 15, io, "B4", 400, 0, 300, 0
-            pin: 16, io, "B3", 400, -100, 300, -100
-            pin: 17, io, "B2", 400, -200, 300, -200
-            pin: 18, io, "B1", 400, -300, 300, -300
-            pin: 19, power, "RefB", 100, -700, 100, -600
-            pin: 20, input, "EN", -400, -400, -300, -400
-            pin: 21, "EPAD", 100, 700, 100, 600
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 700, 0, 600
+            pin: 2, "RefA", "power_input", -100, -700, -100, -600
+            pin: 3, "A1", "io", -400, -300, -300, -300
+            pin: 4, "A2", "io", -400, -200, -300, -200
+            pin: 5, "A3", "io", -400, -100, -300, -100
+            pin: 6, "A4", "io", -400, 0, -300, 0
+            pin: 7, "A5", "io", -400, 100, -300, 100
+            pin: 8, "A6", "io", -400, 200, -300, 200
+            pin: 9, "A7", "io", -400, 300, -300, 300
+            pin: 10, "A8", "io", -400, 400, -300, 400
+            pin: 11, "B8", "io", 400, 400, 300, 400
+            pin: 12, "B7", "io", 400, 300, 300, 300
+            pin: 13, "B6", "io", 400, 200, 300, 200
+            pin: 14, "B5", "io", 400, 100, 300, 100
+            pin: 15, "B4", "io", 400, 0, 300, 0
+            pin: 16, "B3", "io", 400, -100, 300, -100
+            pin: 17, "B2", "io", 400, -200, 300, -200
+            pin: 18, "B1", "io", 400, -300, 300, -300
+            pin: 19, "RefB", "power_input", 100, -700, 100, -600
+            pin: 20, "EN", "input", -400, -400, -300, -400
+            pin: 21, "EPAD", "passive", 100, 700, 100, 600
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DHVQFN-20-1EP_2.5x4.5mm_P0.5mm_EP1x3mm"
             description: "8-bit Bidirectional Voltage Level Translator, Auto Direction Sensing, 0 to +5V, 100MHz , DHVQFN-20"
@@ -147,7 +147,7 @@ def LSF0108PW():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 40, "L", -100, 40, "L", -100, 0, "L", -180, 0
@@ -155,27 +155,27 @@ def LSF0108PW():
             path: "M", 40, -40, "L", -30, 0, "L", -30, -80, "L", 40, -40
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, power, "GND", 0, 700, 0, 600
-            pin: 2, power, "RefA", -100, -700, -100, -600
-            pin: 3, io, "A1", -400, -300, -300, -300
-            pin: 4, io, "A2", -400, -200, -300, -200
-            pin: 5, io, "A3", -400, -100, -300, -100
-            pin: 6, io, "A4", -400, 0, -300, 0
-            pin: 7, io, "A5", -400, 100, -300, 100
-            pin: 8, io, "A6", -400, 200, -300, 200
-            pin: 9, io, "A7", -400, 300, -300, 300
-            pin: 10, io, "A8", -400, 400, -300, 400
-            pin: 11, io, "B8", 400, 400, 300, 400
-            pin: 12, io, "B7", 400, 300, 300, 300
-            pin: 13, io, "B6", 400, 200, 300, 200
-            pin: 14, io, "B5", 400, 100, 300, 100
-            pin: 15, io, "B4", 400, 0, 300, 0
-            pin: 16, io, "B3", 400, -100, 300, -100
-            pin: 17, io, "B2", 400, -200, 300, -200
-            pin: 18, io, "B1", 400, -300, 300, -300
-            pin: 19, power, "RefB", 100, -700, 100, -600
-            pin: 20, input, "EN", -400, -400, -300, -400
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 700, 0, 600
+            pin: 2, "RefA", "power_input", -100, -700, -100, -600
+            pin: 3, "A1", "io", -400, -300, -300, -300
+            pin: 4, "A2", "io", -400, -200, -300, -200
+            pin: 5, "A3", "io", -400, -100, -300, -100
+            pin: 6, "A4", "io", -400, 0, -300, 0
+            pin: 7, "A5", "io", -400, 100, -300, 100
+            pin: 8, "A6", "io", -400, 200, -300, 200
+            pin: 9, "A7", "io", -400, 300, -300, 300
+            pin: 10, "A8", "io", -400, 400, -300, 400
+            pin: 11, "B8", "io", 400, 400, 300, 400
+            pin: 12, "B7", "io", 400, 300, 300, 300
+            pin: 13, "B6", "io", 400, 200, 300, 200
+            pin: 14, "B5", "io", 400, 100, 300, 100
+            pin: 15, "B4", "io", 400, 0, 300, 0
+            pin: 16, "B3", "io", 400, -100, 300, -100
+            pin: 17, "B2", "io", 400, -200, 300, -200
+            pin: 18, "B1", "io", 400, -300, 300, -300
+            pin: 19, "RefB", "power_input", 100, -700, 100, -600
+            pin: 20, "EN", "input", -400, -400, -300, -400
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "8-bit Bidirectional Voltage Level Translator, Auto Direction Sensing, 0 to +5V, 100MHz , TSSOP-20"
@@ -188,21 +188,21 @@ def NCN4555MN():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, input, "~{STOP}", -500, -200, -400, -200
-            pin: 2, input, "MOD_VCC", -500, -100, -400, -100
-            pin: 3, power, "VDD", -100, -500, -100, -400
-            pin: 5, power, "VBAT", 100, -500, 100, -400
-            pin: 7, power, "SIM_VCC", 500, 0, 400, 0
-            pin: 8, io, "SIM_I/O", 500, 300, 400, 300
-            pin: 9, output, "SIM_RST", 500, 100, 400, 100
-            pin: 10, power, "GND", 0, 500, 0, 400
-            pin: 11, output, "SIM_CLK", 500, 200, 400, 200
-            pin: 13, input, "CLK", -500, 200, -400, 200
-            pin: 14, input, "RST", -500, 100, -400, 100
-            pin: 15, io, "I/O", -500, 300, -400, 300
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "~{STOP}", "input", -500, -200, -400, -200
+            pin: 2, "MOD_VCC", "input", -500, -100, -400, -100
+            pin: 3, "VDD", "power_input", -100, -500, -100, -400
+            pin: 5, "VBAT", "power_input", 100, -500, 100, -400
+            pin: 7, "SIM_VCC", "power_output", 500, 0, 400, 0
+            pin: 8, "SIM_I/O", "io", 500, 300, 400, 300
+            pin: 9, "SIM_RST", "output", 500, 100, 400, 100
+            pin: 10, "GND", "power_reference", 0, 500, 0, 400
+            pin: 11, "SIM_CLK", "output", 500, 200, 400, 200
+            pin: 13, "CLK", "input", -500, 200, -400, 200
+            pin: 14, "RST", "input", -500, 100, -400, 100
+            pin: 15, "I/O", "io", -500, 300, -400, 300
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.75x1.75mm"
             description: "SIM Card Power Supply and Level Shifter, QFN-16"
@@ -215,7 +215,7 @@ def NLSV2T244D():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             line: -150, -100, -50, -100
             line: -150, 100, -50, 100
@@ -223,15 +223,15 @@ def NLSV2T244D():
             path: "M", -50, 150, "L", -50, 50, "L", 50, 100, "L", -50, 150
             line: 150, -100, 50, -100
             line: 150, 100, 50, 100
-            pin: 1, power, "VCCA", -100, -500, -100, -400
-            pin: 2, input, "A1", -400, -100, -300, -100
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, input, "~{OE}", -400, 300, -300, 300
-            pin: 5, power, "GND", 0, 500, 0, 400
-            pin: 6, output, "B2", 400, 100, 300, 100
-            pin: 7, output, "B1", 400, -100, 300, -100
-            pin: 8, power, "VCCB", 100, -500, 100, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 2, "A1", "input", -400, -100, -300, -100
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "~{OE}", "input", -400, 300, -300, 300
+            pin: 5, "GND", "power_reference", 0, 500, 0, 400
+            pin: 6, "B2", "output", 400, 100, 300, 100
+            pin: 7, "B1", "output", 400, -100, 300, -100
+            pin: 8, "VCCB", "power_input", 100, -500, 100, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Dual-Bit Dual-Supply Non-Inverting Level Translator, Output Enable, SOIC-8"
@@ -244,7 +244,7 @@ def NLSV2T244DM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             line: -150, -100, -50, -100
             line: -150, 100, -50, 100
@@ -252,15 +252,15 @@ def NLSV2T244DM():
             path: "M", -50, 150, "L", -50, 50, "L", 50, 100, "L", -50, 150
             line: 150, -100, 50, -100
             line: 150, 100, 50, 100
-            pin: 1, power, "VCCA", -100, -500, -100, -400
-            pin: 2, input, "A1", -400, -100, -300, -100
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, input, "~{OE}", -400, 300, -300, 300
-            pin: 5, power, "GND", 0, 500, 0, 400
-            pin: 6, output, "B2", 400, 100, 300, 100
-            pin: 7, output, "B1", 400, -100, 300, -100
-            pin: 8, power, "VCCB", 100, -500, 100, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 2, "A1", "input", -400, -100, -300, -100
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "~{OE}", "input", -400, 300, -300, 300
+            pin: 5, "GND", "power_reference", 0, 500, 0, 400
+            pin: 6, "B2", "output", 400, 100, 300, 100
+            pin: 7, "B1", "output", 400, -100, 300, -100
+            pin: 8, "VCCB", "power_input", 100, -500, 100, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Dual-Bit Dual-Supply Non-Inverting Level Translator, Output Enable, MSOP-8"
@@ -273,7 +273,7 @@ def NLSV2T244MU():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             line: -150, -100, -50, -100
             line: -150, 100, -50, 100
@@ -281,15 +281,15 @@ def NLSV2T244MU():
             path: "M", -50, 150, "L", -50, 50, "L", 50, 100, "L", -50, 150
             line: 150, -100, 50, -100
             line: 150, 100, 50, 100
-            pin: 1, power, "VCCA", -100, -500, -100, -400
-            pin: 2, input, "A1", -400, -100, -300, -100
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, input, "~{OE}", -400, 300, -300, 300
-            pin: 5, power, "GND", 0, 500, 0, 400
-            pin: 6, output, "B2", 400, 100, 300, 100
-            pin: 7, output, "B1", 400, -100, 300, -100
-            pin: 8, power, "VCCB", 100, -500, 100, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 2, "A1", "input", -400, -100, -300, -100
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "~{OE}", "input", -400, 300, -300, 300
+            pin: 5, "GND", "power_reference", 0, 500, 0, 400
+            pin: 6, "B2", "output", 400, 100, 300, 100
+            pin: 7, "B1", "output", 400, -100, 300, -100
+            pin: 8, "VCCB", "power_input", 100, -500, 100, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:OnSemi_UDFN-8_1.2x1.8mm_P0.4mm"
             description: "Dual-Bit Dual-Supply Non-Inverting Level Translator, Output Enable, UDFN-8"
@@ -302,14 +302,14 @@ def SN74AUP1T34DCK():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "VCCA", -100, -300, -100, -200
-            pin: 2, input, "A", -400, 0, -300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "B", 400, 0, 300, 0
-            pin: 5, power, "VCCB", 100, -300, 100, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -300, -100, -200
+            pin: 2, "A", "input", -400, 0, -300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "B", "output", 400, 0, 300, 0
+            pin: 5, "VCCB", "power_input", 100, -300, 100, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "1-Bit Unidirectional Voltage-Level Translator, SC-70"
@@ -322,24 +322,24 @@ def SN74AVC4T245PW():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, power, "VCCA", -100, -600, -100, -500
-            pin: 2, input, "1DIR", -500, -200, -400, -200
-            pin: 3, input, "2DIR", -500, -100, -400, -100
-            pin: 4, io, "1A1", -500, 100, -400, 100
-            pin: 5, io, "1A2", -500, 200, -400, 200
-            pin: 6, io, "2A1", -500, 300, -400, 300
-            pin: 7, io, "2A2", -500, 400, -400, 400
-            pin: 8, power, "GND", 0, 600, 0, 500
-            pin: 10, io, "2B2", 500, 400, 400, 400
-            pin: 11, io, "2B1", 500, 300, 400, 300
-            pin: 12, io, "1B2", 500, 200, 400, 200
-            pin: 13, io, "1B1", 500, 100, 400, 100
-            pin: 14, input, "2~{OE}", -500, -300, -400, -300
-            pin: 15, input, "1~{OE}", -500, -400, -400, -400
-            pin: 16, power, "VCCB", 100, -600, 100, -500
-            label: params.refdes, -350, -550, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -600, -100, -500
+            pin: 2, "1DIR", "input", -500, -200, -400, -200
+            pin: 3, "2DIR", "input", -500, -100, -400, -100
+            pin: 4, "1A1", "io", -500, 100, -400, 100
+            pin: 5, "1A2", "io", -500, 200, -400, 200
+            pin: 6, "2A1", "io", -500, 300, -400, 300
+            pin: 7, "2A2", "io", -500, 400, -400, 400
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            pin: 10, "2B2", "io", 500, 400, 400, 400
+            pin: 11, "2B1", "io", 500, 300, 400, 300
+            pin: 12, "1B2", "io", 500, 200, 400, 200
+            pin: 13, "1B1", "io", 500, 100, 400, 100
+            pin: 14, "2~{OE}", "input", -500, -300, -400, -300
+            pin: 15, "1~{OE}", "input", -500, -400, -400, -400
+            pin: 16, "VCCB", "power_input", 100, -600, 100, -500
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "4-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs, TSSOP-16"
@@ -352,31 +352,31 @@ def SN74AVC8T245PW():
     return create component:
         pins: 22
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1100
-            pin: 1, power, "VCCA", -100, -600, -100, -500
-            pin: 2, input, "DIR", -500, -400, -400, -400
-            pin: 3, io, "A1", -500, -200, -400, -200
-            pin: 4, io, "A2", -500, -100, -400, -100
-            pin: 5, io, "A3", -500, 0, -400, 0
-            pin: 6, io, "A4", -500, 100, -400, 100
-            pin: 7, io, "A5", -500, 200, -400, 200
-            pin: 8, io, "A6", -500, 300, -400, 300
-            pin: 9, io, "A7", -500, 400, -400, 400
-            pin: 10, io, "A8", -500, 500, -400, 500
-            pin: 11, power, "GND", 0, 700, 0, 600
-            pin: 14, io, "B8", 500, 500, 400, 500
-            pin: 15, io, "B7", 500, 400, 400, 400
-            pin: 16, io, "B6", 500, 300, 400, 300
-            pin: 17, io, "B5", 500, 200, 400, 200
-            pin: 18, io, "B4", 500, 100, 400, 100
-            pin: 19, io, "B3", 500, 0, 400, 0
-            pin: 20, io, "B2", 500, -100, 400, -100
-            pin: 21, io, "B1", 500, -200, 400, -200
-            pin: 22, input, "~{OE}", 500, -400, 400, -400
-            pin: 23, power, "VCCB", 100, -600, 100, -500
-            pin: 24, power, "VCCB", 0, -600, 0, -500
-            label: params.refdes, -350, -550, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -600, -100, -500
+            pin: 2, "DIR", "input", -500, -400, -400, -400
+            pin: 3, "A1", "io", -500, -200, -400, -200
+            pin: 4, "A2", "io", -500, -100, -400, -100
+            pin: 5, "A3", "io", -500, 0, -400, 0
+            pin: 6, "A4", "io", -500, 100, -400, 100
+            pin: 7, "A5", "io", -500, 200, -400, 200
+            pin: 8, "A6", "io", -500, 300, -400, 300
+            pin: 9, "A7", "io", -500, 400, -400, 400
+            pin: 10, "A8", "io", -500, 500, -400, 500
+            pin: 11, "GND", "power_reference", 0, 700, 0, 600
+            pin: 14, "B8", "io", 500, 500, 400, 500
+            pin: 15, "B7", "io", 500, 400, 400, 400
+            pin: 16, "B6", "io", 500, 300, 400, 300
+            pin: 17, "B5", "io", 500, 200, 400, 200
+            pin: 18, "B4", "io", 500, 100, 400, 100
+            pin: 19, "B3", "io", 500, 0, 400, 0
+            pin: 20, "B2", "io", 500, -100, 400, -100
+            pin: 21, "B1", "io", 500, -200, 400, -200
+            pin: 22, "~{OE}", "input", 500, -400, 400, -400
+            pin: 23, "VCCB", "power_input", 100, -600, 100, -500
+            pin: 24, "VCCB", "power_input", 0, -600, 0, -500
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
             description: "8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs, TSSOP-24"
@@ -389,17 +389,17 @@ def SN74LV1T125DCK():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             line: -30, 0, -100, 0
             line: 40, 0, 100, 0
             path: "M", -30, 30, "L", -30, -30, "L", 40, 0, "L", -30, 30
-            pin: 1, input, "~{OE}", -300, -100, -200, -100
-            pin: 2, input, "A", -300, 0, -200, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "Y", 300, 0, 200, 0
-            pin: 5, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, 200, -250, anchor="center", vanchor="center"
+            pin: 1, "~{OE}", "input", -300, -100, -200, -100
+            pin: 2, "A", "input", -300, 0, -200, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "Y", "output", 300, 0, 200, 0
+            pin: 5, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, 200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SC70-5"
@@ -412,16 +412,16 @@ def SN74LV1T34DBV():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             line: -30, 0, -100, 0
             line: 40, 0, 100, 0
             path: "M", -30, 30, "L", -30, -30, "L", 40, 0, "L", -30, 30
-            pin: 2, input, "A", -300, 0, -200, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "Y", 300, 0, 200, 0
-            pin: 5, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, 200, -250, anchor="center", vanchor="center"
+            pin: 2, "A", "input", -300, 0, -200, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "Y", "output", 300, 0, 200, 0
+            pin: 5, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, 200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Single Power Supply, Single Buffer GATE, CMOS Logic, Level Shifter, SOT-23-5"
@@ -434,16 +434,16 @@ def SN74LV1T34DCK():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             line: -30, 0, -100, 0
             line: 40, 0, 100, 0
             path: "M", -30, 30, "L", -30, -30, "L", 40, 0, "L", -30, 30
-            pin: 2, input, "A", -300, 0, -200, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "Y", 300, 0, 200, 0
-            pin: 5, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, 200, -250, anchor="center", vanchor="center"
+            pin: 2, "A", "input", -300, 0, -200, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "Y", "output", 300, 0, 200, 0
+            pin: 5, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, 200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Single Power Supply, Single Buffer GATE, CMOS Logic, Level Shifter, SOT-353"
@@ -456,7 +456,7 @@ def SN74LVC1T45DBV():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 0, "L", -30, -80, "L", 40, -40, "L", -30, 0
@@ -464,13 +464,13 @@ def SN74LVC1T45DBV():
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 40, 0, "L", 40, 70, "L", 40, 80, "L", -30, 40, "L", 40, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, power, "VCCA", -100, -400, -100, -300
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, io, "A", -400, 0, -300, 0
-            pin: 4, io, "B", 400, 0, 300, 0
-            pin: 5, input, "DIR", -400, 200, -300, 200
-            pin: 6, power, "VCCB", 100, -400, 100, -300
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -400, -100, -300
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "A", "io", -400, 0, -300, 0
+            pin: 4, "B", "io", 400, 0, 300, 0
+            pin: 5, "DIR", "input", -400, 200, -300, 200
+            pin: 6, "VCCB", "power_input", 100, -400, 100, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Single-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs, SOT-23-6"
@@ -483,7 +483,7 @@ def SN74LVC1T45DCK():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 0, "L", -30, -80, "L", 40, -40, "L", -30, 0
@@ -491,13 +491,13 @@ def SN74LVC1T45DCK():
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 40, 0, "L", 40, 70, "L", 40, 80, "L", -30, 40, "L", 40, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, power, "VCCA", -100, -400, -100, -300
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, io, "A", -400, 0, -300, 0
-            pin: 4, io, "B", 400, 0, 300, 0
-            pin: 5, input, "DIR", -400, 200, -300, 200
-            pin: 6, power, "VCCB", 100, -400, 100, -300
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -400, -100, -300
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "A", "io", -400, 0, -300, 0
+            pin: 4, "B", "io", 400, 0, 300, 0
+            pin: 5, "DIR", "input", -400, 200, -300, 200
+            pin: 6, "VCCB", "power_input", 100, -400, 100, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "Single-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs, SOT-363"
@@ -510,7 +510,7 @@ def SN74LVC1T45DRL():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 0, "L", -30, -80, "L", 40, -40, "L", -30, 0
@@ -518,13 +518,13 @@ def SN74LVC1T45DRL():
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 40, 0, "L", 40, 70, "L", 40, 80, "L", -30, 40, "L", 40, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, power, "VCCA", -100, -400, -100, -300
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, io, "A", -400, 0, -300, 0
-            pin: 4, io, "B", 400, 0, 300, 0
-            pin: 5, input, "DIR", -400, 200, -300, 200
-            pin: 6, power, "VCCB", 100, -400, 100, -300
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -400, -100, -300
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "A", "io", -400, 0, -300, 0
+            pin: 4, "B", "io", 400, 0, 300, 0
+            pin: 5, "DIR", "input", -400, 200, -300, 200
+            pin: 6, "VCCB", "power_input", 100, -400, 100, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-563"
             description: "Single-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs, SOT-563"
@@ -537,29 +537,29 @@ def SN74LVC245APW():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
-            pin: 1, input, "DIR", -500, -400, -400, -400
-            pin: 2, io, "A1", -500, -200, -400, -200
-            pin: 3, io, "A2", -500, -100, -400, -100
-            pin: 4, io, "A3", -500, 0, -400, 0
-            pin: 5, io, "A4", -500, 100, -400, 100
-            pin: 6, io, "A5", -500, 200, -400, 200
-            pin: 7, io, "A6", -500, 300, -400, 300
-            pin: 8, io, "A7", -500, 400, -400, 400
-            pin: 9, io, "A8", -500, 500, -400, 500
-            pin: 10, power, "GND", 0, 700, 0, 600
-            pin: 11, io, "B8", 500, 500, 400, 500
-            pin: 12, io, "B7", 500, 400, 400, 400
-            pin: 13, io, "B6", 500, 300, 400, 300
-            pin: 14, io, "B5", 500, 200, 400, 200
-            pin: 15, io, "B4", 500, 100, 400, 100
-            pin: 16, io, "B3", 500, 0, 400, 0
-            pin: 17, io, "B2", 500, -100, 400, -100
-            pin: 18, io, "B1", 500, -200, 400, -200
-            pin: 19, input, "~{OE}", 500, -400, 400, -400
-            pin: 20, power, "VCC", 0, -700, 0, -600
-            label: params.refdes, -400, -700, anchor="center", vanchor="center"
+            pin: 1, "DIR", "input", -500, -400, -400, -400
+            pin: 2, "A1", "io", -500, -200, -400, -200
+            pin: 3, "A2", "io", -500, -100, -400, -100
+            pin: 4, "A3", "io", -500, 0, -400, 0
+            pin: 5, "A4", "io", -500, 100, -400, 100
+            pin: 6, "A5", "io", -500, 200, -400, 200
+            pin: 7, "A6", "io", -500, 300, -400, 300
+            pin: 8, "A7", "io", -500, 400, -400, 400
+            pin: 9, "A8", "io", -500, 500, -400, 500
+            pin: 10, "GND", "power_reference", 0, 700, 0, 600
+            pin: 11, "B8", "io", 500, 500, 400, 500
+            pin: 12, "B7", "io", 500, 400, 400, 400
+            pin: 13, "B6", "io", 500, 300, 400, 300
+            pin: 14, "B5", "io", 500, 200, 400, 200
+            pin: 15, "B4", "io", 500, 100, 400, 100
+            pin: 16, "B3", "io", 500, 0, 400, 0
+            pin: 17, "B2", "io", 500, -100, 400, -100
+            pin: 18, "B1", "io", 500, -200, 400, -200
+            pin: 19, "~{OE}", "input", 500, -400, 400, -400
+            pin: 20, "VCC", "power_input", 0, -700, 0, -600
+            label: params.refdes, -400, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "8-Bit Single-Supply Bus Transceiver With 5V tolerant input voltage and 3-State Outputs 24mA, TSSOP-20"
@@ -572,7 +572,7 @@ def SN74LVC2T45DCUR():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             path: "M", -100, -100, "L", -100, -140, "L", -30, -140
             path: "M", -30, -100, "L", -30, -180, "L", 40, -140, "L", -30, -100
@@ -586,15 +586,15 @@ def SN74LVC2T45DCUR():
             path: "M", 40, 60, "L", 110, 60, "L", 110, 100, "L", 160, 100
             path: "M", 40, 100, "L", 40, 170, "L", 40, 180, "L", -30, 140, "L", 40, 100
             path: "M", 110, 100, "L", 110, 140, "L", 40, 140
-            pin: 1, power, "VCCA", -100, -500, -100, -400
-            pin: 2, io, "A1", -400, -100, -300, -100
-            pin: 3, io, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, input, "DIR", -400, 300, -300, 300
-            pin: 6, io, "B2", 400, 100, 300, 100
-            pin: 7, io, "B1", 400, -100, 300, -100
-            pin: 8, power, "VCCB", 100, -500, 100, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 2, "A1", "io", -400, -100, -300, -100
+            pin: 3, "A2", "io", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "DIR", "input", -400, 300, -300, 300
+            pin: 6, "B2", "io", 400, 100, 300, 100
+            pin: 7, "B1", "io", 400, -100, 300, -100
+            pin: 8, "VCCB", "power_input", 100, -500, 100, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
             description: "Dual-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs, VSSOP-8"
@@ -607,7 +607,7 @@ def SN74LVC2T45YZP():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             path: "M", -100, -100, "L", -100, -140, "L", -30, -140
             path: "M", -30, -100, "L", -30, -180, "L", 40, -140, "L", -30, -100
@@ -621,15 +621,15 @@ def SN74LVC2T45YZP():
             path: "M", 40, 60, "L", 110, 60, "L", 110, 100, "L", 160, 100
             path: "M", 40, 100, "L", 40, 170, "L", 40, 180, "L", -30, 140, "L", 40, 100
             path: "M", 110, 100, "L", 110, 140, "L", 40, 140
-            pin: 1, io, "A1", -400, -100, -300, -100
-            pin: 2, io, "A2", -400, 100, -300, 100
-            pin: 3, input, "DIR", -400, 300, -300, 300
-            pin: 4, power, "VCCA", -100, -500, -100, -400
-            pin: 5, power, "GND", 0, 500, 0, 400
-            pin: 6, power, "VCCB", 100, -500, 100, -400
-            pin: 7, io, "B1", 400, -100, 300, -100
-            pin: 8, io, "B2", 400, 100, 300, 100
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "A1", "io", -400, -100, -300, -100
+            pin: 2, "A2", "io", -400, 100, -300, 100
+            pin: 3, "DIR", "input", -400, 300, -300, 300
+            pin: 4, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 5, "GND", "power_reference", 0, 500, 0, 400
+            pin: 6, "VCCB", "power_input", 100, -500, 100, -400
+            pin: 7, "B1", "io", 400, -100, 300, -100
+            pin: 8, "B2", "io", 400, 100, 300, 100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Texas_DSBGA-8_0.9x1.9mm_Layout2x4_P0.5mm"
             description: "Dual-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs, DSBGA-8"
@@ -642,7 +642,7 @@ def SN74LVC8T245():
     return create component:
         pins: 21
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -1000, 600, 2000
             path: "M", -100, -700, "L", -100, -740, "L", -30, -740
             path: "M", -100, -300, "L", -100, -340, "L", -30, -340
@@ -692,28 +692,28 @@ def SN74LVC8T245():
             path: "M", 110, -100, "L", 110, -60, "L", 40, -60
             path: "M", 110, 300, "L", 110, 340, "L", 40, 340
             path: "M", 110, 700, "L", 110, 740, "L", 40, 740
-            pin: 1, power, "V_{CCA}", -100, -1100, -100, -1000
-            pin: 2, input, "DIR", -400, 900, -300, 900
-            pin: 3, io, "A1", -400, -700, -300, -700
-            pin: 4, io, "A2", -400, -500, -300, -500
-            pin: 5, io, "A3", -400, -300, -300, -300
-            pin: 6, io, "A4", -400, -100, -300, -100
-            pin: 7, io, "A5", -400, 100, -300, 100
-            pin: 8, io, "A6", -400, 300, -300, 300
-            pin: 9, io, "A7", -400, 500, -300, 500
-            pin: 10, io, "A8", -400, 700, -300, 700
-            pin: 11, power, "GND", 0, 1100, 0, 1000
-            pin: 14, io, "B8", 400, 700, 300, 700
-            pin: 15, io, "B7", 400, 500, 300, 500
-            pin: 16, io, "B6", 400, 300, 300, 300
-            pin: 17, io, "B5", 400, 100, 300, 100
-            pin: 18, io, "B4", 400, -100, 300, -100
-            pin: 19, io, "B3", 400, -300, 300, -300
-            pin: 20, io, "B2", 400, -500, 300, -500
-            pin: 21, io, "B1", 400, -700, 300, -700
-            pin: 22, input, "~{OE}", -400, 800, -300, 800
-            pin: 23, power, "V_{CCB}", 100, -1100, 100, -1000
-            label: params.refdes, -250, -1100, anchor="center", vanchor="center"
+            pin: 1, "V_{CCA}", "power_input", -100, -1100, -100, -1000
+            pin: 2, "DIR", "input", -400, 900, -300, 900
+            pin: 3, "A1", "io", -400, -700, -300, -700
+            pin: 4, "A2", "io", -400, -500, -300, -500
+            pin: 5, "A3", "io", -400, -300, -300, -300
+            pin: 6, "A4", "io", -400, -100, -300, -100
+            pin: 7, "A5", "io", -400, 100, -300, 100
+            pin: 8, "A6", "io", -400, 300, -300, 300
+            pin: 9, "A7", "io", -400, 500, -300, 500
+            pin: 10, "A8", "io", -400, 700, -300, 700
+            pin: 11, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 14, "B8", "io", 400, 700, 300, 700
+            pin: 15, "B7", "io", 400, 500, 300, 500
+            pin: 16, "B6", "io", 400, 300, 300, 300
+            pin: 17, "B5", "io", 400, 100, 300, 100
+            pin: 18, "B4", "io", 400, -100, 300, -100
+            pin: 19, "B3", "io", 400, -300, 300, -300
+            pin: 20, "B2", "io", 400, -500, 300, -500
+            pin: 21, "B1", "io", 400, -700, 300, -700
+            pin: 22, "~{OE}", "input", -400, 800, -300, 800
+            pin: 23, "V_{CCB}", "power_input", 100, -1100, 100, -1000
+            label: params.refdes, -250, -1100, anchor="middle", vanchor="middle"
         params:
             description: "8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs"
             datasheet: "https://www.ti.com/lit/ds/symlink/sn74lvc8t245.pdf"
@@ -725,7 +725,7 @@ def TCA9517ADGK():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
             path: "M", -100, -100, "L", -100, -140, "L", -30, -140
             path: "M", -100, 100, "L", -100, 60, "L", -30, 60
@@ -739,15 +739,15 @@ def TCA9517ADGK():
             path: "M", 40, 100, "L", 40, 170, "L", 40, 180, "L", -30, 140, "L", 40, 100
             path: "M", 110, -100, "L", 110, -60, "L", 40, -60
             path: "M", 110, 100, "L", 110, 140, "L", 40, 140
-            pin: 1, power, "VCCA", -100, -500, -100, -400
-            pin: 2, io, "SCLA", -500, -100, -400, -100
-            pin: 3, io, "SDAA", -500, 100, -400, 100
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, "EN", 500, 300, 400, 300
-            pin: 6, io, "SDAB", 500, 100, 400, 100
-            pin: 7, io, "SCLB", 500, -100, 400, -100
-            pin: 8, power, "VCCB", 100, -500, 100, -400
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 2, "SCLA", "io", -500, -100, -400, -100
+            pin: 3, "SDAA", "io", -500, 100, -400, 100
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "EN", "passive", 500, 300, 400, 300
+            pin: 6, "SDAB", "io", 500, 100, 400, 100
+            pin: 7, "SCLB", "io", 500, -100, 400, -100
+            pin: 8, "VCCB", "power_input", 100, -500, 100, -400
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
             description: "Level-Translating I2C Bus Buffer/Repeater, VSSOP-8"
@@ -760,7 +760,7 @@ def TXB0101DBV():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 0, "L", -30, -80, "L", 40, -40, "L", -30, 0
@@ -768,13 +768,13 @@ def TXB0101DBV():
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 40, 0, "L", 40, 70, "L", 40, 80, "L", -30, 40, "L", 40, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, power, "V_{CCA}", -100, -400, -100, -300
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, io, "A", -400, 0, -300, 0
-            pin: 4, io, "B", 400, 0, 300, 0
-            pin: 5, input, "OE", -400, -200, -300, -200
-            pin: 6, power, "V_{CCB}", 100, -400, 100, -300
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "V_{CCA}", "power_input", -100, -400, -100, -300
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "A", "io", -400, 0, -300, 0
+            pin: 4, "B", "io", 400, 0, 300, 0
+            pin: 5, "OE", "input", -400, -200, -300, -200
+            pin: 6, "V_{CCB}", "power_input", 100, -400, 100, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "1-Bit Bidirectional Voltage-Level Translator With Auto Direction Sensing and ±15-kV ESD Protection, SOT-23-6"
@@ -787,7 +787,7 @@ def TXB0101YZP():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 0, "L", -30, -80, "L", 40, -40, "L", -30, 0
@@ -795,13 +795,13 @@ def TXB0101YZP():
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 40, 0, "L", 40, 70, "L", 40, 80, "L", -30, 40, "L", 40, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, input, "OE", -400, -200, -300, -200
-            pin: 2, io, "A", -400, 0, -300, 0
-            pin: 3, power, "V_{CCA}", -100, -400, -100, -300
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, power, "V_{CCB}", 100, -400, 100, -300
-            pin: 6, io, "B", 400, 0, 300, 0
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -400, -200, -300, -200
+            pin: 2, "A", "io", -400, 0, -300, 0
+            pin: 3, "V_{CCA}", "power_input", -100, -400, -100, -300
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "V_{CCB}", "power_input", 100, -400, 100, -300
+            pin: 6, "B", "io", 400, 0, 300, 0
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Texas_DSBGA-6_0.9x1.4mm_Layout2x3_P0.5mm"
             description: "1-Bit Bidirectional Voltage-Level Translator With Auto Direction Sensing and ±15-kV ESD Protection, DSBGA-6"
@@ -814,7 +814,7 @@ def TXB0102DCT():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             path: "M", -100, -100, "L", -100, -140, "L", -30, -140
             path: "M", -100, 100, "L", -100, 60, "L", -30, 60
@@ -828,15 +828,15 @@ def TXB0102DCT():
             path: "M", 40, 100, "L", 40, 180, "L", -30, 140, "L", 40, 100
             path: "M", 110, -100, "L", 110, -60, "L", 40, -60
             path: "M", 110, 100, "L", 110, 140, "L", 40, 140
-            pin: 1, io, "B2", 400, 100, 300, 100
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 3, power, "VCCA", -100, -500, -100, -400
-            pin: 4, io, "A2", -400, 100, -300, 100
-            pin: 5, io, "A1", -400, -100, -300, -100
-            pin: 6, input, "OE", -400, -300, -300, -300
-            pin: 7, power, "VCCB", 100, -500, 100, -400
-            pin: 8, io, "B1", 400, -100, 300, -100
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "B2", "io", 400, 100, 300, 100
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 3, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 4, "A2", "io", -400, 100, -300, 100
+            pin: 5, "A1", "io", -400, -100, -300, -100
+            pin: 6, "OE", "input", -400, -300, -300, -300
+            pin: 7, "VCCB", "power_input", 100, -500, 100, -400
+            pin: 8, "B1", "io", 400, -100, 300, -100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_3x3mm_P0.65mm"
             description: "2-Bit Bidirectional Voltage-Level Translator With Auto Direction Sensing and ±15-kV ESD Protection, TSSOP-8"
@@ -849,7 +849,7 @@ def TXB0102DCU():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             path: "M", -100, -100, "L", -100, -140, "L", -30, -140
             path: "M", -100, 100, "L", -100, 60, "L", -30, 60
@@ -863,15 +863,15 @@ def TXB0102DCU():
             path: "M", 40, 100, "L", 40, 180, "L", -30, 140, "L", 40, 100
             path: "M", 110, -100, "L", 110, -60, "L", 40, -60
             path: "M", 110, 100, "L", 110, 140, "L", 40, 140
-            pin: 1, io, "B2", 400, 100, 300, 100
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 3, power, "VCCA", -100, -500, -100, -400
-            pin: 4, io, "A2", -400, 100, -300, 100
-            pin: 5, io, "A1", -400, -100, -300, -100
-            pin: 6, input, "OE", -400, -300, -300, -300
-            pin: 7, power, "VCCB", 100, -500, 100, -400
-            pin: 8, io, "B1", 400, -100, 300, -100
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "B2", "io", 400, 100, 300, 100
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 3, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 4, "A2", "io", -400, 100, -300, 100
+            pin: 5, "A1", "io", -400, -100, -300, -100
+            pin: 6, "OE", "input", -400, -300, -300, -300
+            pin: 7, "VCCB", "power_input", 100, -500, 100, -400
+            pin: 8, "B1", "io", 400, -100, 300, -100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
             description: "2-Bit Bidirectional Voltage-Level Translator With Auto Direction Sensing and ±15-kV ESD Protection, VSSOP-8"
@@ -884,7 +884,7 @@ def TXB0102YZP():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             path: "M", -100, -100, "L", -100, -140, "L", -30, -140
             path: "M", -100, 100, "L", -100, 60, "L", -30, 60
@@ -898,15 +898,15 @@ def TXB0102YZP():
             path: "M", 40, 100, "L", 40, 180, "L", -30, 140, "L", 40, 100
             path: "M", 110, -100, "L", 110, -60, "L", 40, -60
             path: "M", 110, 100, "L", 110, 140, "L", 40, 140
-            pin: 1, input, "OE", -400, -300, -300, -300
-            pin: 2, io, "A1", -400, -100, -300, -100
-            pin: 3, io, "A2", -400, 100, -300, 100
-            pin: 4, power, "VCCA", -100, -500, -100, -400
-            pin: 5, power, "GND", 0, 500, 0, 400
-            pin: 6, power, "VCCB", 100, -500, 100, -400
-            pin: 7, io, "B1", 400, -100, 300, -100
-            pin: 8, io, "B2", 400, 100, 300, 100
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -400, -300, -300, -300
+            pin: 2, "A1", "io", -400, -100, -300, -100
+            pin: 3, "A2", "io", -400, 100, -300, 100
+            pin: 4, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 5, "GND", "power_reference", 0, 500, 0, 400
+            pin: 6, "VCCB", "power_input", 100, -500, 100, -400
+            pin: 7, "B1", "io", 400, -100, 300, -100
+            pin: 8, "B2", "io", 400, 100, 300, 100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Texas_DSBGA-8_0.9x1.9mm_Layout2x4_P0.5mm"
             description: "2-Bit Bidirectional Voltage-Level Translator With Auto Direction Sensing and ±15-kV ESD Protection, DSBGA-8"
@@ -919,7 +919,7 @@ def TXB0104D():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             rect: -300, 500, 0, 100
             path: "M", -90, -295, "L", -90, -335, "L", -20, -335
@@ -946,19 +946,19 @@ def TXB0104D():
             path: "M", 120, -95, "L", 120, -55, "L", 50, -55
             path: "M", 120, 105, "L", 120, 145, "L", 50, 145
             path: "M", 120, 305, "L", 120, 345, "L", 50, 345
-            pin: 1, power, "VCCA", -100, -700, -100, -600
-            pin: 2, io, "A1", -400, -300, -300, -300
-            pin: 3, io, "A2", -400, -100, -300, -100
-            pin: 4, io, "A3", -400, 100, -300, 100
-            pin: 5, io, "A4", -400, 300, -300, 300
-            pin: 7, power, "GND", 0, 700, 0, 600
-            pin: 8, input, "OE", -400, -500, -300, -500
-            pin: 10, io, "B4", 400, 300, 300, 300
-            pin: 11, io, "B3", 400, 100, 300, 100
-            pin: 12, io, "B2", 400, -100, 300, -100
-            pin: 13, io, "B1", 400, -300, 300, -300
-            pin: 14, power, "VCCB", 100, -700, 100, -600
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -700, -100, -600
+            pin: 2, "A1", "io", -400, -300, -300, -300
+            pin: 3, "A2", "io", -400, -100, -300, -100
+            pin: 4, "A3", "io", -400, 100, -300, 100
+            pin: 5, "A4", "io", -400, 300, -300, 300
+            pin: 7, "GND", "power_reference", 0, 700, 0, 600
+            pin: 8, "OE", "input", -400, -500, -300, -500
+            pin: 10, "B4", "io", 400, 300, 300, 300
+            pin: 11, "B3", "io", 400, 100, 300, 100
+            pin: 12, "B2", "io", 400, -100, 300, -100
+            pin: 13, "B1", "io", 400, -300, 300, -300
+            pin: 14, "VCCB", "power_input", 100, -700, 100, -600
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "4-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, SOIC-14"
@@ -971,7 +971,7 @@ def TXB0104PW():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             rect: -300, 500, 0, 100
             path: "M", -90, -295, "L", -90, -335, "L", -20, -335
@@ -998,19 +998,19 @@ def TXB0104PW():
             path: "M", 120, -95, "L", 120, -55, "L", 50, -55
             path: "M", 120, 105, "L", 120, 145, "L", 50, 145
             path: "M", 120, 305, "L", 120, 345, "L", 50, 345
-            pin: 1, power, "VCCA", -100, -700, -100, -600
-            pin: 2, io, "A1", -400, -300, -300, -300
-            pin: 3, io, "A2", -400, -100, -300, -100
-            pin: 4, io, "A3", -400, 100, -300, 100
-            pin: 5, io, "A4", -400, 300, -300, 300
-            pin: 7, power, "GND", 0, 700, 0, 600
-            pin: 8, input, "OE", -400, -500, -300, -500
-            pin: 10, io, "B4", 400, 300, 300, 300
-            pin: 11, io, "B3", 400, 100, 300, 100
-            pin: 12, io, "B2", 400, -100, 300, -100
-            pin: 13, io, "B1", 400, -300, 300, -300
-            pin: 14, power, "VCCB", 100, -700, 100, -600
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -700, -100, -600
+            pin: 2, "A1", "io", -400, -300, -300, -300
+            pin: 3, "A2", "io", -400, -100, -300, -100
+            pin: 4, "A3", "io", -400, 100, -300, 100
+            pin: 5, "A4", "io", -400, 300, -300, 300
+            pin: 7, "GND", "power_reference", 0, 700, 0, 600
+            pin: 8, "OE", "input", -400, -500, -300, -500
+            pin: 10, "B4", "io", 400, 300, 300, 300
+            pin: 11, "B3", "io", 400, 100, 300, 100
+            pin: 12, "B2", "io", 400, -100, 300, -100
+            pin: 13, "B1", "io", 400, -300, 300, -300
+            pin: 14, "VCCB", "power_input", 100, -700, 100, -600
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
             description: "4-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, TSSOP-14"
@@ -1023,7 +1023,7 @@ def TXB0104RGY():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             rect: -300, 500, 0, 100
             path: "M", -90, -295, "L", -90, -335, "L", -20, -335
@@ -1050,20 +1050,20 @@ def TXB0104RGY():
             path: "M", 120, -95, "L", 120, -55, "L", 50, -55
             path: "M", 120, 105, "L", 120, 145, "L", 50, 145
             path: "M", 120, 305, "L", 120, 345, "L", 50, 345
-            pin: 1, power, "VCCA", -100, -700, -100, -600
-            pin: 2, io, "A1", -400, -300, -300, -300
-            pin: 3, io, "A2", -400, -100, -300, -100
-            pin: 4, io, "A3", -400, 100, -300, 100
-            pin: 5, io, "A4", -400, 300, -300, 300
-            pin: 7, power, "GND", -100, 700, -100, 600
-            pin: 8, input, "OE", -400, -500, -300, -500
-            pin: 10, io, "B4", 400, 300, 300, 300
-            pin: 11, io, "B3", 400, 100, 300, 100
-            pin: 12, io, "B2", 400, -100, 300, -100
-            pin: 13, io, "B1", 400, -300, 300, -300
-            pin: 14, power, "VCCB", 100, -700, 100, -600
-            pin: 15, input, "Pad", 100, 700, 100, 600
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -700, -100, -600
+            pin: 2, "A1", "io", -400, -300, -300, -300
+            pin: 3, "A2", "io", -400, -100, -300, -100
+            pin: 4, "A3", "io", -400, 100, -300, 100
+            pin: 5, "A4", "io", -400, 300, -300, 300
+            pin: 7, "GND", "power_reference", -100, 700, -100, 600
+            pin: 8, "OE", "input", -400, -500, -300, -500
+            pin: 10, "B4", "io", 400, 300, 300, 300
+            pin: 11, "B3", "io", 400, 100, 300, 100
+            pin: 12, "B2", "io", 400, -100, 300, -100
+            pin: 13, "B1", "io", 400, -300, 300, -300
+            pin: 14, "VCCB", "power_input", 100, -700, 100, -600
+            pin: 15, "Pad", "input", 100, 700, 100, 600
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_S-PVQFN-N14"
             description: "4-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, Texas_PVGFN-14"
@@ -1076,7 +1076,7 @@ def TXB0104RUT():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             path: "M", -90, -295, "L", -90, -335, "L", -20, -335
             path: "M", -90, -95, "L", -90, -135, "L", -20, -135
@@ -1102,19 +1102,19 @@ def TXB0104RUT():
             path: "M", 120, -95, "L", 120, -55, "L", 50, -55
             path: "M", 120, 105, "L", 120, 145, "L", 50, 145
             path: "M", 120, 305, "L", 120, 345, "L", 50, 345
-            pin: 1, power, "VCCA", -100, -700, -100, -600
-            pin: 2, io, "A1", -400, -300, -300, -300
-            pin: 3, io, "A2", -400, -100, -300, -100
-            pin: 4, io, "A3", -400, 100, -300, 100
-            pin: 5, io, "A4", -400, 300, -300, 300
-            pin: 6, power, "GND", 0, 700, 0, 600
-            pin: 7, io, "B4", 400, 300, 300, 300
-            pin: 8, io, "B3", 400, 100, 300, 100
-            pin: 9, io, "B2", 400, -100, 300, -100
-            pin: 10, io, "B1", 400, -300, 300, -300
-            pin: 11, power, "VCCB", 100, -700, 100, -600
-            pin: 12, input, "OE", -400, -500, -300, -500
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -700, -100, -600
+            pin: 2, "A1", "io", -400, -300, -300, -300
+            pin: 3, "A2", "io", -400, -100, -300, -100
+            pin: 4, "A3", "io", -400, 100, -300, 100
+            pin: 5, "A4", "io", -400, 300, -300, 300
+            pin: 6, "GND", "power_reference", 0, 700, 0, 600
+            pin: 7, "B4", "io", 400, 300, 300, 300
+            pin: 8, "B3", "io", 400, 100, 300, 100
+            pin: 9, "B2", "io", 400, -100, 300, -100
+            pin: 10, "B1", "io", 400, -300, 300, -300
+            pin: 11, "VCCB", "power_input", 100, -700, 100, -600
+            pin: 12, "OE", "input", -400, -500, -300, -500
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_R-PUQFN-N12"
             description: "4-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, Texas_PUQFN-12"
@@ -1127,7 +1127,7 @@ def TXB0104YZT():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             rect: -300, 500, 0, 100
             path: "M", -90, -295, "L", -90, -335, "L", -20, -335
@@ -1154,19 +1154,19 @@ def TXB0104YZT():
             path: "M", 120, -95, "L", 120, -55, "L", 50, -55
             path: "M", 120, 105, "L", 120, 145, "L", 50, 145
             path: "M", 120, 305, "L", 120, 345, "L", 50, 345
-            pin: 1, input, "OE", -400, -500, -300, -500
-            pin: 2, io, "A1", -400, -300, -300, -300
-            pin: 3, io, "A2", -400, -100, -300, -100
-            pin: 4, io, "A3", -400, 100, -300, 100
-            pin: 5, io, "A4", -400, 300, -300, 300
-            pin: 6, power, "VCCA", -100, -700, -100, -600
-            pin: 7, power, "GND", 0, 700, 0, 600
-            pin: 8, power, "VCCB", 100, -700, 100, -600
-            pin: 9, io, "B1", 400, -300, 300, -300
-            pin: 10, io, "B2", 400, -100, 300, -100
-            pin: 11, io, "B3", 400, 100, 300, 100
-            pin: 12, io, "B4", 400, 300, 300, 300
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -400, -500, -300, -500
+            pin: 2, "A1", "io", -400, -300, -300, -300
+            pin: 3, "A2", "io", -400, -100, -300, -100
+            pin: 4, "A3", "io", -400, 100, -300, 100
+            pin: 5, "A4", "io", -400, 300, -300, 300
+            pin: 6, "VCCA", "power_input", -100, -700, -100, -600
+            pin: 7, "GND", "power_reference", 0, 700, 0, 600
+            pin: 8, "VCCB", "power_input", 100, -700, 100, -600
+            pin: 9, "B1", "io", 400, -300, 300, -300
+            pin: 10, "B2", "io", 400, -100, 300, -100
+            pin: 11, "B3", "io", 400, 100, 300, 100
+            pin: 12, "B4", "io", 400, 300, 300, 300
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Texas_DSBGA-12_1.36x1.86mm_Layout3x4_P0.5mm"
             description: "4-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, DSBGA-12"
@@ -1179,7 +1179,7 @@ def TXB0104ZXU():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             rect: -300, 500, 0, 100
             path: "M", -90, -295, "L", -90, -335, "L", -20, -335
@@ -1206,19 +1206,19 @@ def TXB0104ZXU():
             path: "M", 120, -95, "L", 120, -55, "L", 50, -55
             path: "M", 120, 105, "L", 120, 145, "L", 50, 145
             path: "M", 120, 305, "L", 120, 345, "L", 50, 345
-            pin: 1, input, "OE", -400, -500, -300, -500
-            pin: 2, io, "A1", -400, -300, -300, -300
-            pin: 3, io, "A2", -400, -100, -300, -100
-            pin: 4, io, "A3", -400, 100, -300, 100
-            pin: 5, io, "A4", -400, 300, -300, 300
-            pin: 6, power, "VCCA", -100, -700, -100, -600
-            pin: 7, power, "GND", 0, 700, 0, 600
-            pin: 8, power, "VCCB", 100, -700, 100, -600
-            pin: 9, io, "B1", 400, -300, 300, -300
-            pin: 10, io, "B2", 400, -100, 300, -100
-            pin: 11, io, "B3", 400, 100, 300, 100
-            pin: 12, io, "B4", 400, 300, 300, 300
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -400, -500, -300, -500
+            pin: 2, "A1", "io", -400, -300, -300, -300
+            pin: 3, "A2", "io", -400, -100, -300, -100
+            pin: 4, "A3", "io", -400, 100, -300, 100
+            pin: 5, "A4", "io", -400, 300, -300, 300
+            pin: 6, "VCCA", "power_input", -100, -700, -100, -600
+            pin: 7, "GND", "power_reference", 0, 700, 0, 600
+            pin: 8, "VCCB", "power_input", 100, -700, 100, -600
+            pin: 9, "B1", "io", 400, -300, 300, -300
+            pin: 10, "B2", "io", 400, -100, 300, -100
+            pin: 11, "B3", "io", 400, 100, 300, 100
+            pin: 12, "B4", "io", 400, 300, 300, 300
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Texas_MicroStar_Junior_BGA-12_2.0x2.5mm_Layout4x3_P0.5mm"
             description: "4-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, Texas_Junior-12"
@@ -1231,7 +1231,7 @@ def TXB0106PW():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 40, "L", -100, 40, "L", -100, 0, "L", -180, 0
@@ -1239,23 +1239,23 @@ def TXB0106PW():
             path: "M", 40, -40, "L", -30, 0, "L", -30, -80, "L", 40, -40
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, io, "A1", -400, -200, -300, -200
-            pin: 2, power, "V_{CCA}", -100, -600, -100, -500
-            pin: 3, io, "A2", -400, -100, -300, -100
-            pin: 4, io, "A3", -400, 0, -300, 0
-            pin: 5, io, "A4", -400, 100, -300, 100
-            pin: 6, io, "A5", -400, 200, -300, 200
-            pin: 7, io, "A6", -400, 300, -300, 300
-            pin: 8, input, "OE", -400, -300, -300, -300
-            pin: 9, power, "GND", 0, 600, 0, 500
-            pin: 10, io, "B6", 400, 300, 300, 300
-            pin: 11, io, "B5", 400, 200, 300, 200
-            pin: 12, io, "B4", 400, 100, 300, 100
-            pin: 13, io, "B3", 400, 0, 300, 0
-            pin: 14, io, "B2", 400, -100, 300, -100
-            pin: 15, power, "V_{CCB}", 100, -600, 100, -500
-            pin: 16, io, "B1", 400, -200, 300, -200
-            label: params.refdes, -250, -550, anchor="center", vanchor="center"
+            pin: 1, "A1", "io", -400, -200, -300, -200
+            pin: 2, "V_{CCA}", "power_input", -100, -600, -100, -500
+            pin: 3, "A2", "io", -400, -100, -300, -100
+            pin: 4, "A3", "io", -400, 0, -300, 0
+            pin: 5, "A4", "io", -400, 100, -300, 100
+            pin: 6, "A5", "io", -400, 200, -300, 200
+            pin: 7, "A6", "io", -400, 300, -300, 300
+            pin: 8, "OE", "input", -400, -300, -300, -300
+            pin: 9, "GND", "power_reference", 0, 600, 0, 500
+            pin: 10, "B6", "io", 400, 300, 300, 300
+            pin: 11, "B5", "io", 400, 200, 300, 200
+            pin: 12, "B4", "io", 400, 100, 300, 100
+            pin: 13, "B3", "io", 400, 0, 300, 0
+            pin: 14, "B2", "io", 400, -100, 300, -100
+            pin: 15, "V_{CCB}", "power_input", 100, -600, 100, -500
+            pin: 16, "B1", "io", 400, -200, 300, -200
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "6-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, TSSOP-16"
@@ -1268,7 +1268,7 @@ def TXB0106RGY():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 40, "L", -100, 40, "L", -100, 0, "L", -180, 0
@@ -1276,23 +1276,23 @@ def TXB0106RGY():
             path: "M", 40, -40, "L", -30, 0, "L", -30, -80, "L", 40, -40
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, io, "A1", -400, -200, -300, -200
-            pin: 2, power, "V_{CCA}", -100, -600, -100, -500
-            pin: 3, io, "A2", -400, -100, -300, -100
-            pin: 4, io, "A3", -400, 0, -300, 0
-            pin: 5, io, "A4", -400, 100, -300, 100
-            pin: 6, io, "A5", -400, 200, -300, 200
-            pin: 7, io, "A6", -400, 300, -300, 300
-            pin: 8, input, "OE", -400, -300, -300, -300
-            pin: 9, power, "GND", 0, 600, 0, 500
-            pin: 10, io, "B6", 400, 300, 300, 300
-            pin: 11, io, "B5", 400, 200, 300, 200
-            pin: 12, io, "B4", 400, 100, 300, 100
-            pin: 13, io, "B3", 400, 0, 300, 0
-            pin: 14, io, "B2", 400, -100, 300, -100
-            pin: 15, power, "V_{CCB}", 100, -600, 100, -500
-            pin: 16, io, "B1", 400, -200, 300, -200
-            label: params.refdes, -250, -550, anchor="center", vanchor="center"
+            pin: 1, "A1", "io", -400, -200, -300, -200
+            pin: 2, "V_{CCA}", "power_input", -100, -600, -100, -500
+            pin: 3, "A2", "io", -400, -100, -300, -100
+            pin: 4, "A3", "io", -400, 0, -300, 0
+            pin: 5, "A4", "io", -400, 100, -300, 100
+            pin: 6, "A5", "io", -400, 200, -300, 200
+            pin: 7, "A6", "io", -400, 300, -300, 300
+            pin: 8, "OE", "input", -400, -300, -300, -300
+            pin: 9, "GND", "power_reference", 0, 600, 0, 500
+            pin: 10, "B6", "io", 400, 300, 300, 300
+            pin: 11, "B5", "io", 400, 200, 300, 200
+            pin: 12, "B4", "io", 400, 100, 300, 100
+            pin: 13, "B3", "io", 400, 0, 300, 0
+            pin: 14, "B2", "io", 400, -100, 300, -100
+            pin: 15, "V_{CCB}", "power_input", 100, -600, 100, -500
+            pin: 16, "B1", "io", 400, -200, 300, -200
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_RGY_R-PVQFN-N16_EP2.05x2.55mm"
             description: "6-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, VQFN-16"
@@ -1305,7 +1305,7 @@ def TXB0108DQSR():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 40, "L", -100, 40, "L", -100, 0, "L", -180, 0
@@ -1313,27 +1313,27 @@ def TXB0108DQSR():
             path: "M", 40, -40, "L", -30, 0, "L", -30, -80, "L", 40, -40
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, io, "A1", -400, -300, -300, -300
-            pin: 2, io, "A2", -400, -200, -300, -200
-            pin: 3, io, "A3", -400, -100, -300, -100
-            pin: 4, io, "A4", -400, 0, -300, 0
-            pin: 5, power, "VCCA", -100, -700, -100, -600
-            pin: 6, input, "OE", -400, -400, -300, -400
-            pin: 7, io, "A5", -400, 100, -300, 100
-            pin: 8, io, "A6", -400, 200, -300, 200
-            pin: 9, io, "A7", -400, 300, -300, 300
-            pin: 10, io, "A8", -400, 400, -300, 400
-            pin: 11, io, "B8", 400, 400, 300, 400
-            pin: 12, io, "B7", 400, 300, 300, 300
-            pin: 13, io, "B6", 400, 200, 300, 200
-            pin: 14, io, "B5", 400, 100, 300, 100
-            pin: 15, power, "GND", 0, 700, 0, 600
-            pin: 16, power, "VCCB", 100, -700, 100, -600
-            pin: 17, io, "B4", 400, 0, 300, 0
-            pin: 18, io, "B3", 400, -100, 300, -100
-            pin: 19, io, "B2", 400, -200, 300, -200
-            pin: 20, io, "B1", 400, -300, 300, -300
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "A1", "io", -400, -300, -300, -300
+            pin: 2, "A2", "io", -400, -200, -300, -200
+            pin: 3, "A3", "io", -400, -100, -300, -100
+            pin: 4, "A4", "io", -400, 0, -300, 0
+            pin: 5, "VCCA", "power_input", -100, -700, -100, -600
+            pin: 6, "OE", "input", -400, -400, -300, -400
+            pin: 7, "A5", "io", -400, 100, -300, 100
+            pin: 8, "A6", "io", -400, 200, -300, 200
+            pin: 9, "A7", "io", -400, 300, -300, 300
+            pin: 10, "A8", "io", -400, 400, -300, 400
+            pin: 11, "B8", "io", 400, 400, 300, 400
+            pin: 12, "B7", "io", 400, 300, 300, 300
+            pin: 13, "B6", "io", 400, 200, 300, 200
+            pin: 14, "B5", "io", 400, 100, 300, 100
+            pin: 15, "GND", "power_reference", 0, 700, 0, 600
+            pin: 16, "VCCB", "power_input", 100, -700, 100, -600
+            pin: 17, "B4", "io", 400, 0, 300, 0
+            pin: 18, "B3", "io", 400, -100, 300, -100
+            pin: 19, "B2", "io", 400, -200, 300, -200
+            pin: 20, "B1", "io", 400, -300, 300, -300
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:USON-20_2x4mm_P0.4mm"
             description: "8-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, USON-20"
@@ -1346,7 +1346,7 @@ def TXB0108PW():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 40, "L", -100, 40, "L", -100, 0, "L", -180, 0
@@ -1354,27 +1354,27 @@ def TXB0108PW():
             path: "M", 40, -40, "L", -30, 0, "L", -30, -80, "L", 40, -40
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, io, "A1", -400, -300, -300, -300
-            pin: 2, power, "V_{CCA}", -100, -700, -100, -600
-            pin: 3, io, "A2", -400, -200, -300, -200
-            pin: 4, io, "A3", -400, -100, -300, -100
-            pin: 5, io, "A4", -400, 0, -300, 0
-            pin: 6, io, "A5", -400, 100, -300, 100
-            pin: 7, io, "A6", -400, 200, -300, 200
-            pin: 8, io, "A7", -400, 300, -300, 300
-            pin: 9, io, "A8", -400, 400, -300, 400
-            pin: 10, input, "OE", -400, -400, -300, -400
-            pin: 11, power, "GND", 0, 700, 0, 600
-            pin: 12, io, "B8", 400, 400, 300, 400
-            pin: 13, io, "B7", 400, 300, 300, 300
-            pin: 14, io, "B6", 400, 200, 300, 200
-            pin: 15, io, "B5", 400, 100, 300, 100
-            pin: 16, io, "B4", 400, 0, 300, 0
-            pin: 17, io, "B3", 400, -100, 300, -100
-            pin: 18, io, "B2", 400, -200, 300, -200
-            pin: 19, power, "V_{CCB}", 100, -700, 100, -600
-            pin: 20, io, "B1", 400, -300, 300, -300
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "A1", "io", -400, -300, -300, -300
+            pin: 2, "V_{CCA}", "power_input", -100, -700, -100, -600
+            pin: 3, "A2", "io", -400, -200, -300, -200
+            pin: 4, "A3", "io", -400, -100, -300, -100
+            pin: 5, "A4", "io", -400, 0, -300, 0
+            pin: 6, "A5", "io", -400, 100, -300, 100
+            pin: 7, "A6", "io", -400, 200, -300, 200
+            pin: 8, "A7", "io", -400, 300, -300, 300
+            pin: 9, "A8", "io", -400, 400, -300, 400
+            pin: 10, "OE", "input", -400, -400, -300, -400
+            pin: 11, "GND", "power_reference", 0, 700, 0, 600
+            pin: 12, "B8", "io", 400, 400, 300, 400
+            pin: 13, "B7", "io", 400, 300, 300, 300
+            pin: 14, "B6", "io", 400, 200, 300, 200
+            pin: 15, "B5", "io", 400, 100, 300, 100
+            pin: 16, "B4", "io", 400, 0, 300, 0
+            pin: 17, "B3", "io", 400, -100, 300, -100
+            pin: 18, "B2", "io", 400, -200, 300, -200
+            pin: 19, "V_{CCB}", "power_input", 100, -700, 100, -600
+            pin: 20, "B1", "io", 400, -300, 300, -300
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "8-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, TSSOP-20"
@@ -1387,7 +1387,7 @@ def TXB0108RGY():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             path: "M", -100, 0, "L", -100, -40, "L", -30, -40
             path: "M", -30, 40, "L", -100, 40, "L", -100, 0, "L", -180, 0
@@ -1395,27 +1395,27 @@ def TXB0108RGY():
             path: "M", 40, -40, "L", -30, 0, "L", -30, -80, "L", 40, -40
             path: "M", 40, -40, "L", 110, -40, "L", 110, 0, "L", 160, 0
             path: "M", 110, 0, "L", 110, 40, "L", 40, 40
-            pin: 1, io, "A1", -400, -300, -300, -300
-            pin: 2, power, "V_{CCA}", -100, -700, -100, -600
-            pin: 3, io, "A2", -400, -200, -300, -200
-            pin: 4, io, "A3", -400, -100, -300, -100
-            pin: 5, io, "A4", -400, 0, -300, 0
-            pin: 6, io, "A5", -400, 100, -300, 100
-            pin: 7, io, "A6", -400, 200, -300, 200
-            pin: 8, io, "A7", -400, 300, -300, 300
-            pin: 9, io, "A8", -400, 400, -300, 400
-            pin: 10, input, "OE", -400, -400, -300, -400
-            pin: 11, power, "GND", 0, 700, 0, 600
-            pin: 12, io, "B8", 400, 400, 300, 400
-            pin: 13, io, "B7", 400, 300, 300, 300
-            pin: 14, io, "B6", 400, 200, 300, 200
-            pin: 15, io, "B5", 400, 100, 300, 100
-            pin: 16, io, "B4", 400, 0, 300, 0
-            pin: 17, io, "B3", 400, -100, 300, -100
-            pin: 18, io, "B2", 400, -200, 300, -200
-            pin: 19, power, "V_{CCB}", 100, -700, 100, -600
-            pin: 20, io, "B1", 400, -300, 300, -300
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "A1", "io", -400, -300, -300, -300
+            pin: 2, "V_{CCA}", "power_input", -100, -700, -100, -600
+            pin: 3, "A2", "io", -400, -200, -300, -200
+            pin: 4, "A3", "io", -400, -100, -300, -100
+            pin: 5, "A4", "io", -400, 0, -300, 0
+            pin: 6, "A5", "io", -400, 100, -300, 100
+            pin: 7, "A6", "io", -400, 200, -300, 200
+            pin: 8, "A7", "io", -400, 300, -300, 300
+            pin: 9, "A8", "io", -400, 400, -300, 400
+            pin: 10, "OE", "input", -400, -400, -300, -400
+            pin: 11, "GND", "power_reference", 0, 700, 0, 600
+            pin: 12, "B8", "io", 400, 400, 300, 400
+            pin: 13, "B7", "io", 400, 300, 300, 300
+            pin: 14, "B6", "io", 400, 200, 300, 200
+            pin: 15, "B5", "io", 400, 100, 300, 100
+            pin: 16, "B4", "io", 400, 0, 300, 0
+            pin: 17, "B3", "io", 400, -100, 300, -100
+            pin: 18, "B2", "io", 400, -200, 300, -200
+            pin: 19, "V_{CCB}", "power_input", 100, -700, 100, -600
+            pin: 20, "B1", "io", 400, -300, 300, -300
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_RGY_R-PVQFN-N20_EP2.05x3.05mm"
             description: "8-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, VQFN-20"
@@ -1428,7 +1428,7 @@ def TXBN0304RUT():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
             path: "M", -90, -295, "L", -90, -335, "L", -20, -335
             path: "M", -90, -95, "L", -90, -135, "L", -20, -135
@@ -1454,19 +1454,19 @@ def TXBN0304RUT():
             path: "M", 120, -95, "L", 120, -55, "L", 50, -55
             path: "M", 120, 105, "L", 120, 145, "L", 50, 145
             path: "M", 120, 305, "L", 120, 345, "L", 50, 345
-            pin: 1, power, "VCCA", -100, -700, -100, -600
-            pin: 2, io, "A1", -400, -300, -300, -300
-            pin: 3, io, "A2", -400, -100, -300, -100
-            pin: 4, io, "A3", -400, 100, -300, 100
-            pin: 5, io, "A4", -400, 300, -300, 300
-            pin: 6, power, "GND", 0, 700, 0, 600
-            pin: 7, io, "B4", 400, 300, 300, 300
-            pin: 8, io, "B3", 400, 100, 300, 100
-            pin: 9, io, "B2", 400, -100, 300, -100
-            pin: 10, io, "B1", 400, -300, 300, -300
-            pin: 11, power, "VCCB", 100, -700, 100, -600
-            pin: 12, input, "~{OE}", -400, 500, -300, 500
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -700, -100, -600
+            pin: 2, "A1", "io", -400, -300, -300, -300
+            pin: 3, "A2", "io", -400, -100, -300, -100
+            pin: 4, "A3", "io", -400, 100, -300, 100
+            pin: 5, "A4", "io", -400, 300, -300, 300
+            pin: 6, "GND", "power_reference", 0, 700, 0, 600
+            pin: 7, "B4", "io", 400, 300, 300, 300
+            pin: 8, "B3", "io", 400, 100, 300, 100
+            pin: 9, "B2", "io", 400, -100, 300, -100
+            pin: 10, "B1", "io", 400, -300, 300, -300
+            pin: 11, "VCCB", "power_input", 100, -700, 100, -600
+            pin: 12, "~{OE}", "input", -400, 500, -300, 500
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_R-PUQFN-N12"
             description: "4-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing, 0.9 - 3.6V APort, 0.9 - 3.6V BPort, Active Low Output Enable, Texas_PUQFN-12"
@@ -1479,7 +1479,7 @@ def TXS0101DBV():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             line: -170, -100, -50, -100
             line: -80, -140, 80, -140
@@ -1488,13 +1488,13 @@ def TXS0101DBV():
             line: 0, -150, 0, -190
             line: 50, -100, 50, -140
             line: 170, -100, 50, -100
-            pin: 1, power, "V_{CCA}", -100, -500, -100, -400
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 3, io, "A", -400, -100, -300, -100
-            pin: 4, io, "B", 400, -100, 300, -100
-            pin: 5, input, "OE", -400, -300, -300, -300
-            pin: 6, power, "V_{CCB}", 100, -500, 100, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "V_{CCA}", "power_input", -100, -500, -100, -400
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 3, "A", "io", -400, -100, -300, -100
+            pin: 4, "B", "io", 400, -100, 300, -100
+            pin: 5, "OE", "input", -400, -300, -300, -300
+            pin: 6, "V_{CCB}", "power_input", 100, -500, 100, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "1-Bit Bidirectional Voltage-Level Shifter for Open-Drain and Push-Pull Application, SOT-23"
@@ -1507,7 +1507,7 @@ def TXS0101YZP():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             line: -170, -100, -50, -100
             line: -80, -140, 80, -140
@@ -1516,13 +1516,13 @@ def TXS0101YZP():
             line: 0, -150, 0, -190
             line: 50, -100, 50, -140
             line: 170, -100, 50, -100
-            pin: 1, input, "OE", -400, -300, -300, -300
-            pin: 2, io, "A", -400, -100, -300, -100
-            pin: 3, power, "V_{CCA}", -100, -500, -100, -400
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, power, "V_{CCB}", 100, -500, 100, -400
-            pin: 6, io, "B", 400, -100, 300, -100
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -400, -300, -300, -300
+            pin: 2, "A", "io", -400, -100, -300, -100
+            pin: 3, "V_{CCA}", "power_input", -100, -500, -100, -400
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "V_{CCB}", "power_input", 100, -500, 100, -400
+            pin: 6, "B", "io", 400, -100, 300, -100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Texas_DSBGA-6_0.9x1.4mm_Layout2x3_P0.5mm"
             description: "1-Bit Bidirectional Voltage-Level Shifter for Open-Drain and Push-Pull Application, Texas DSBGA-6"
@@ -1535,7 +1535,7 @@ def TXS0102DCT():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             line: -170, 100, -50, 100
             line: -80, 60, 80, 60
@@ -1551,15 +1551,15 @@ def TXS0102DCT():
             line: 0, -150, 0, -190
             line: 50, -100, 50, -140
             line: 170, -100, 50, -100
-            pin: 1, io, "B2", 400, 100, 300, 100
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 3, power, "VCCA", -100, -500, -100, -400
-            pin: 4, io, "A2", -400, 100, -300, 100
-            pin: 5, io, "A1", -400, -100, -300, -100
-            pin: 6, input, "OE", -400, -300, -300, -300
-            pin: 7, power, "VCCB", 100, -500, 100, -400
-            pin: 8, io, "B1", 400, -100, 300, -100
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "B2", "io", 400, 100, 300, 100
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 3, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 4, "A2", "io", -400, 100, -300, 100
+            pin: 5, "A1", "io", -400, -100, -300, -100
+            pin: 6, "OE", "input", -400, -300, -300, -300
+            pin: 7, "VCCB", "power_input", 100, -500, 100, -400
+            pin: 8, "B1", "io", 400, -100, 300, -100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
             description: "2-Bit Bidirectional Voltage-Level Shifter for Open-Drain and Push-Pull Application, SSOP-8"
@@ -1572,7 +1572,7 @@ def TXS0102DCU():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             line: -170, 100, -50, 100
             line: -80, 60, 80, 60
@@ -1588,15 +1588,15 @@ def TXS0102DCU():
             line: 0, -150, 0, -190
             line: 50, -100, 50, -140
             line: 170, -100, 50, -100
-            pin: 1, io, "B2", 400, 100, 300, 100
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 3, power, "VCCA", -100, -500, -100, -400
-            pin: 4, io, "A2", -400, 100, -300, 100
-            pin: 5, io, "A1", -400, -100, -300, -100
-            pin: 6, input, "OE", -400, -300, -300, -300
-            pin: 7, power, "VCCB", 100, -500, 100, -400
-            pin: 8, io, "B1", 400, -100, 300, -100
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "B2", "io", 400, 100, 300, 100
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 3, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 4, "A2", "io", -400, 100, -300, 100
+            pin: 5, "A1", "io", -400, -100, -300, -100
+            pin: 6, "OE", "input", -400, -300, -300, -300
+            pin: 7, "VCCB", "power_input", 100, -500, 100, -400
+            pin: 8, "B1", "io", 400, -100, 300, -100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
             description: "2-Bit Bidirectional Voltage-Level Shifter for Open-Drain and Push-Pull Application, VSSOP-8"
@@ -1609,7 +1609,7 @@ def TXS0102DQE():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             line: -170, 100, -50, 100
             line: -80, 60, 80, 60
@@ -1625,15 +1625,15 @@ def TXS0102DQE():
             line: 0, -150, 0, -190
             line: 50, -100, 50, -140
             line: 170, -100, 50, -100
-            pin: 1, power, "VCCA", -100, -500, -100, -400
-            pin: 2, io, "A1", -400, -100, -300, -100
-            pin: 3, io, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, input, "OE", -400, -300, -300, -300
-            pin: 6, io, "B2", 400, 100, 300, 100
-            pin: 7, io, "B1", 400, -100, 300, -100
-            pin: 8, power, "VCCB", 100, -500, 100, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 2, "A1", "io", -400, -100, -300, -100
+            pin: 3, "A2", "io", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "OE", "input", -400, -300, -300, -300
+            pin: 6, "B2", "io", 400, 100, 300, 100
+            pin: 7, "B1", "io", 400, -100, 300, -100
+            pin: 8, "VCCB", "power_input", 100, -500, 100, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:X2SON-8_1.4x1mm_P0.35mm"
             description: "2-Bit Bidirectional Voltage-Level Shifter for Open-Drain and Push-Pull Application, X2SON-8"
@@ -1646,7 +1646,7 @@ def TXS0102YZP():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             line: -170, 100, -50, 100
             line: -80, 60, 80, 60
@@ -1662,15 +1662,15 @@ def TXS0102YZP():
             line: 0, -150, 0, -190
             line: 50, -100, 50, -140
             line: 170, -100, 50, -100
-            pin: 1, input, "OE", -400, -300, -300, -300
-            pin: 2, io, "A1", -400, -100, -300, -100
-            pin: 3, io, "A2", -400, 100, -300, 100
-            pin: 4, power, "VCCA", -100, -500, -100, -400
-            pin: 5, power, "GND", 0, 500, 0, 400
-            pin: 6, power, "VCCB", 100, -500, 100, -400
-            pin: 7, io, "B1", 400, -100, 300, -100
-            pin: 8, io, "B2", 400, 100, 300, 100
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -400, -300, -300, -300
+            pin: 2, "A1", "io", -400, -100, -300, -100
+            pin: 3, "A2", "io", -400, 100, -300, 100
+            pin: 4, "VCCA", "power_input", -100, -500, -100, -400
+            pin: 5, "GND", "power_reference", 0, 500, 0, 400
+            pin: 6, "VCCB", "power_input", 100, -500, 100, -400
+            pin: 7, "B1", "io", 400, -100, 300, -100
+            pin: 8, "B2", "io", 400, 100, 300, 100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Texas_DSBGA-8_0.9x1.9mm_Layout2x4_P0.5mm"
             description: "2-Bit Bidirectional Voltage-Level Shifter for Open-Drain and Push-Pull Application, DSBGA-8"
@@ -1683,21 +1683,21 @@ def TXS0104EPW():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, power, "V_{CCA}", -100, -500, -100, -400
-            pin: 2, io, "A1", -400, -100, -300, -100
-            pin: 3, io, "A2", -400, 0, -300, 0
-            pin: 4, io, "A3", -400, 100, -300, 100
-            pin: 5, io, "A4", -400, 200, -300, 200
-            pin: 7, power, "GND", 0, 500, 0, 400
-            pin: 8, input, "OE", -400, -200, -300, -200
-            pin: 10, io, "B4", 400, 200, 300, 200
-            pin: 11, io, "B3", 400, 100, 300, 100
-            pin: 12, io, "B2", 400, 0, 300, 0
-            pin: 13, io, "B1", 400, -100, 300, -100
-            pin: 14, power, "V_{CCB}", 100, -500, 100, -400
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "V_{CCA}", "power_input", -100, -500, -100, -400
+            pin: 2, "A1", "io", -400, -100, -300, -100
+            pin: 3, "A2", "io", -400, 0, -300, 0
+            pin: 4, "A3", "io", -400, 100, -300, 100
+            pin: 5, "A4", "io", -400, 200, -300, 200
+            pin: 7, "GND", "power_reference", 0, 500, 0, 400
+            pin: 8, "OE", "input", -400, -200, -300, -200
+            pin: 10, "B4", "io", 400, 200, 300, 200
+            pin: 11, "B3", "io", 400, 100, 300, 100
+            pin: 12, "B2", "io", 400, 0, 300, 0
+            pin: 13, "B1", "io", 400, -100, 300, -100
+            pin: 14, "V_{CCB}", "power_input", 100, -500, 100, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
             description: "Bidirectional  level-shifting voltage translator, TSSOP-14"
@@ -1710,29 +1710,29 @@ def TXS0108EPW():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
-            pin: 1, io, "A1", -400, -300, -300, -300
-            pin: 2, power, "VCCA", -100, -700, -100, -600
-            pin: 3, io, "A2", -400, -200, -300, -200
-            pin: 4, io, "A3", -400, -100, -300, -100
-            pin: 5, io, "A4", -400, 0, -300, 0
-            pin: 6, io, "A5", -400, 100, -300, 100
-            pin: 7, io, "A6", -400, 200, -300, 200
-            pin: 8, io, "A7", -400, 300, -300, 300
-            pin: 9, io, "A8", -400, 400, -300, 400
-            pin: 10, input, "OE", -400, -400, -300, -400
-            pin: 11, power, "GND", 0, 700, 0, 600
-            pin: 12, io, "B8", 400, 400, 300, 400
-            pin: 13, io, "B7", 400, 300, 300, 300
-            pin: 14, io, "B6", 400, 200, 300, 200
-            pin: 15, io, "B5", 400, 100, 300, 100
-            pin: 16, io, "B4", 400, 0, 300, 0
-            pin: 17, io, "B3", 400, -100, 300, -100
-            pin: 18, io, "B2", 400, -200, 300, -200
-            pin: 19, power, "VCCB", 100, -700, 100, -600
-            pin: 20, io, "B1", 400, -300, 300, -300
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "A1", "io", -400, -300, -300, -300
+            pin: 2, "VCCA", "power_input", -100, -700, -100, -600
+            pin: 3, "A2", "io", -400, -200, -300, -200
+            pin: 4, "A3", "io", -400, -100, -300, -100
+            pin: 5, "A4", "io", -400, 0, -300, 0
+            pin: 6, "A5", "io", -400, 100, -300, 100
+            pin: 7, "A6", "io", -400, 200, -300, 200
+            pin: 8, "A7", "io", -400, 300, -300, 300
+            pin: 9, "A8", "io", -400, 400, -300, 400
+            pin: 10, "OE", "input", -400, -400, -300, -400
+            pin: 11, "GND", "power_reference", 0, 700, 0, 600
+            pin: 12, "B8", "io", 400, 400, 300, 400
+            pin: 13, "B7", "io", 400, 300, 300, 300
+            pin: 14, "B6", "io", 400, 200, 300, 200
+            pin: 15, "B5", "io", 400, 100, 300, 100
+            pin: 16, "B4", "io", 400, 0, 300, 0
+            pin: 17, "B3", "io", 400, -100, 300, -100
+            pin: 18, "B2", "io", 400, -200, 300, -200
+            pin: 19, "VCCB", "power_input", 100, -700, 100, -600
+            pin: 20, "B1", "io", 400, -300, 300, -300
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "Bidirectional  level-shifting voltage translator, TSSOP-20"
@@ -1746,31 +1746,31 @@ def TXS02612RTW():
         pins: 24
         display: create graphic (params):
             rect: -500, -900, 1000, 1800
-            pin: 1, io, "DAT2A", -600, -300, -500, -300
-            pin: 2, power, "GND", 0, 1000, 0, 900
-            pin: 3, io, "DAT3A", -600, -200, -500, -200
-            pin: 4, io, "CMDA", -600, -100, -500, -100
-            pin: 5, power, "V_{CCA}", -200, -1000, -200, -900
-            pin: 6, io, "DAT0A", -600, -500, -500, -500
-            pin: 7, io, "DAT1A", -600, -400, -500, -400
-            pin: 8, io, "DAT2_{B1}", 600, 400, 500, 400
-            pin: 9, input, "CLKA", -600, 0, -500, 0
-            pin: 10, io, "DAT3_{B1}", 600, 500, 500, 500
-            pin: 12, io, "CMD_{B1}", 600, 600, 500, 600
-            pin: 13, output, "CLK_{B1}", 600, 700, 500, 700
-            pin: 14, io, "DAT0_{B1}", 600, 200, 500, 200
-            pin: 15, io, "DAT1_{B1}", 600, 300, 500, 300
-            pin: 16, io, "DAT1_{B0}", 600, -400, 500, -400
-            pin: 17, power, "VCC_{B1}", 100, -1000, 100, -900
-            pin: 18, io, "DAT0_{B0}", 600, -500, 500, -500
-            pin: 19, output, "CLK_{B0}", 600, 0, 500, 0
-            pin: 20, io, "CMD_{B0}", 600, -100, 500, -100
-            pin: 21, power, "VCC_{B0}", 300, -1000, 300, -900
-            pin: 22, io, "DAT3_{B0}", 600, -200, 500, -200
-            pin: 23, io, "DAT2_{B0}", 600, -300, 500, -300
-            pin: 24, input, "SEL", -600, 300, -500, 300
-            pin: 25, "EPAD", -200, 1000, -200, 900
-            label: params.refdes, -450, -950, anchor="center", vanchor="center"
+            pin: 1, "DAT2A", "io", -600, -300, -500, -300
+            pin: 2, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 3, "DAT3A", "io", -600, -200, -500, -200
+            pin: 4, "CMDA", "io", -600, -100, -500, -100
+            pin: 5, "V_{CCA}", "power_input", -200, -1000, -200, -900
+            pin: 6, "DAT0A", "io", -600, -500, -500, -500
+            pin: 7, "DAT1A", "io", -600, -400, -500, -400
+            pin: 8, "DAT2_{B1}", "io", 600, 400, 500, 400
+            pin: 9, "CLKA", "input", -600, 0, -500, 0
+            pin: 10, "DAT3_{B1}", "io", 600, 500, 500, 500
+            pin: 12, "CMD_{B1}", "io", 600, 600, 500, 600
+            pin: 13, "CLK_{B1}", "output", 600, 700, 500, 700
+            pin: 14, "DAT0_{B1}", "io", 600, 200, 500, 200
+            pin: 15, "DAT1_{B1}", "io", 600, 300, 500, 300
+            pin: 16, "DAT1_{B0}", "io", 600, -400, 500, -400
+            pin: 17, "VCC_{B1}", "power_input", 100, -1000, 100, -900
+            pin: 18, "DAT0_{B0}", "io", 600, -500, 500, -500
+            pin: 19, "CLK_{B0}", "output", 600, 0, 500, 0
+            pin: 20, "CMD_{B0}", "io", 600, -100, 500, -100
+            pin: 21, "VCC_{B0}", "power_input", 300, -1000, 300, -900
+            pin: 22, "DAT3_{B0}", "io", 600, -200, 500, -200
+            pin: 23, "DAT2_{B0}", "io", 600, -300, 500, -300
+            pin: 24, "SEL", "input", -600, 300, -500, 300
+            pin: 25, "EPAD", "passive", -200, 1000, -200, 900
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm_ThermalVias"
             description: "SDIO port expander with voltage-level translation, 6:12 Demultiplexer/Multiplexer, 1.1V to 3.6V supply range, QFN-24"

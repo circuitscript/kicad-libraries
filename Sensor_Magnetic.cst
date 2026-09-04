@@ -5,12 +5,12 @@ def A1101xLH():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "V_{CC}", -100, -400, -100, -300
-            pin: 2, output, "V_{OUT}", 300, 0, 200, 0
-            pin: 3, power, "GND", -100, 400, -100, 300
-            label: params.refdes, 0, -450, anchor="center", vanchor="center"
+            pin: 1, "V_{CC}", "power_input", -100, -400, -100, -300
+            pin: 2, "V_{OUT}", "open_collector", 300, 0, 200, 0
+            pin: 3, "GND", "power_reference", -100, 400, -100, 300
+            label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23W"
             description: "Hall effect switch, unipolar (south-polarity), Bop=100G, Brp=45G, 3.8-24V supply, SOT-23W"
@@ -23,12 +23,12 @@ def A1101xUA():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "V_{CC}", -100, -400, -100, -300
-            pin: 2, power, "GND", -100, 400, -100, 300
-            pin: 3, output, "V_{OUT}", 300, 0, 200, 0
-            label: params.refdes, 0, -450, anchor="center", vanchor="center"
+            pin: 1, "V_{CC}", "power_input", -100, -400, -100, -300
+            pin: 2, "GND", "power_reference", -100, 400, -100, 300
+            pin: 3, "V_{OUT}", "open_collector", 300, 0, 200, 0
+            label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92S"
             description: "Hall effect switch, unipolar (south-polarity), Bop=100G, Brp=45G, 3.8-24V supply, TO-92S (3-pin SIP)"
@@ -41,7 +41,7 @@ def A1301xLH():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -300, 450, 600
             line: -185, -15, -195, -5
             line: -185, -15, -175, -5
@@ -50,12 +50,12 @@ def A1301xLH():
             line: -25, -15, -15, -5
             arc: -105, -15, 80, 0, 180
             path: "M", -103, -20, "L", -76, 7, "L", -86, 17, "L", -113, -10
-            lineWidth: 10
+            line_width: 10
             circle: -105, -15, 60
-            pin: 1, power, "V_{CC}", -100, -400, -100, -300
-            pin: 2, output, "V_{OUT}", 300, 0, 200, 0
-            pin: 3, power, "GND", -100, 400, -100, 300
-            label: params.refdes, 0, -450, anchor="center", vanchor="center"
+            pin: 1, "V_{CC}", "power_input", -100, -400, -100, -300
+            pin: 2, "V_{OUT}", "output", 300, 0, 200, 0
+            pin: 3, "GND", "power_reference", -100, 400, -100, 300
+            label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23W"
             description: "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
@@ -68,7 +68,7 @@ def A1301xUA():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -300, 450, 600
             line: -185, -15, -195, -5
             line: -185, -15, -175, -5
@@ -77,12 +77,12 @@ def A1301xUA():
             line: -25, -15, -15, -5
             arc: -105, -15, 80, 0, 180
             path: "M", -103, -20, "L", -76, 7, "L", -86, 17, "L", -113, -10
-            lineWidth: 10
+            line_width: 10
             circle: -105, -15, 60
-            pin: 1, power, "V_{CC}", -100, -400, -100, -300
-            pin: 2, power, "GND", -100, 400, -100, 300
-            pin: 3, output, "V_{OUT}", 300, 0, 200, 0
-            label: params.refdes, 0, -450, anchor="center", vanchor="center"
+            pin: 1, "V_{CC}", "power_input", -100, -400, -100, -300
+            pin: 2, "GND", "power_reference", -100, 400, -100, 300
+            pin: 3, "V_{OUT}", "output", 300, 0, 200, 0
+            label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92S"
             description: "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, TO-92S (3-pin SIP)"
@@ -95,7 +95,7 @@ def A1369xUANegative10():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -300, 450, 600
             line: -185, -15, -195, -5
             line: -185, -15, -175, -5
@@ -104,12 +104,12 @@ def A1369xUANegative10():
             line: -25, -15, -15, -5
             arc: -105, -15, 80, 0, 180
             path: "M", -103, -20, "L", -76, 7, "L", -86, 17, "L", -113, -10
-            lineWidth: 10
+            line_width: 10
             circle: -105, -15, 60
-            pin: 1, power, "V_{CC}", -100, -400, -100, -300
-            pin: 2, power, "GND", -100, 400, -100, 300
-            pin: 3, io, "V_{OUT}", 300, 0, 200, 0
-            label: params.refdes, 250, -250, anchor="center", vanchor="center"
+            pin: 1, "V_{CC}", "power_input", -100, -400, -100, -300
+            pin: 2, "GND", "power_reference", -100, 400, -100, 300
+            pin: 3, "V_{OUT}", "io", 300, 0, 200, 0
+            label: params.refdes, 250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92S"
             description: "Customer-Programmable Linear Hall Effect Sensor, -8.5 to -12.5mV/G, TO-92S (3-pin SIP)"
@@ -122,12 +122,12 @@ def AH1806NegativeP():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "VDD", 0, -400, 0, -300
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, output, "OUTPUT", 300, 0, 200, 0
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -400, 0, -300
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "OUTPUT", "open_collector", 300, 0, 200, 0
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             description: "High Sensitivity Micropower Omnipolar Hall-Effect Switch, SIP-3"
             datasheet: "https://www.diodes.com/assets/Datasheets/AH1806.pdf"
@@ -139,12 +139,12 @@ def AH1806NegativeW():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "VDD", 0, -400, 0, -300
-            pin: 2, output, "OUTPUT", 300, 0, 200, 0
-            pin: 3, power, "GND", 0, 400, 0, 300
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -400, 0, -300
+            pin: 2, "OUTPUT", "open_collector", 300, 0, 200, 0
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SC-59"
             description: "High Sensitivity Micropower Omnipolar Hall-Effect Switch, SC-59"
@@ -157,12 +157,12 @@ def AH1806NegativeZ():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "VDD", 0, -400, 0, -300
-            pin: 5, output, "OUTPUT", 300, 0, 200, 0
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "VDD", "power_input", 0, -400, 0, -300
+            pin: 5, "OUTPUT", "open_collector", 300, 0, 200, 0
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-553"
             description: "High Sensitivity Micropower Omnipolar Hall-Effect Switch, SOT-553"
@@ -175,7 +175,7 @@ def AK7452():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
             line: -110, 0, -130, 20
             line: -110, 0, -90, 20
@@ -184,23 +184,23 @@ def AK7452():
             arc: 0, -0.477, 110.001, 0.249, 179.751
             path: "M", -30, -50, "L", 10, -10, "L", -10, 10, "L", -50, -30, "L", -40, -40, "L", -30, -50, "L", -25, -45
             path: "M", 10, -10, "L", 50, 30, "L", 30, 50, "L", -10, 10
-            lineWidth: 10
+            line_width: 10
             circle: 0, 0, 80
-            pin: 1, output, "U", 500, -300, 400, -300
-            pin: 2, output, "V", 500, -200, 400, -200
-            pin: 3, output, "W", 500, -100, 400, -100
-            pin: 5, output, "MISO", -500, -200, -400, -200
-            pin: 6, input, "MOSI", -500, -300, -400, -300
-            pin: 7, input, "SCLK", -500, -100, -400, -100
-            pin: 8, input, "~{CSN}", -500, 0, -400, 0
-            pin: 9, power, "VDD", 0, -500, 0, -400
-            pin: 11, "TESTE", 100, 500, 100, 400
-            pin: 12, power, "VSS", 0, 500, 0, 400
-            pin: 13, output, "ERROR", -500, 200, -400, 200
-            pin: 14, output, "Z", 500, 300, 400, 300
-            pin: 15, output, "B", 500, 200, 400, 200
-            pin: 16, output, "A", 500, 100, 400, 100
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 1, "U", "output", 500, -300, 400, -300
+            pin: 2, "V", "output", 500, -200, 400, -200
+            pin: 3, "W", "output", 500, -100, 400, -100
+            pin: 5, "MISO", "output", -500, -200, -400, -200
+            pin: 6, "MOSI", "input", -500, -300, -400, -300
+            pin: 7, "SCLK", "input", -500, -100, -400, -100
+            pin: 8, "~{CSN}", "input", -500, 0, -400, 0
+            pin: 9, "VDD", "power_input", 0, -500, 0, -400
+            pin: 11, "TESTE", "passive", 100, 500, 100, 400
+            pin: 12, "VSS", "power_reference", 0, 500, 0, 400
+            pin: 13, "ERROR", "output", -500, 200, -400, 200
+            pin: 14, "Z", "output", 500, 300, 400, 300
+            pin: 15, "B", "output", 500, 200, 400, 200
+            pin: 16, "A", "output", 500, 100, 400, 100
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Magnetic rotary angle sensor, 14-bit, SPI interface, ABZ, UVW, TSSOP-16"
@@ -213,31 +213,31 @@ def AS5045B():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
             line: -110, 0, -130, 20
             line: -110, 0, -90, 20
             path: "M", -30, -50, "L", 10, -10, "L", -10, 10, "L", -50, -30, "L", -40, -40, "L", -30, -50, "L", -25, -45
             path: "M", 10, -10, "L", 50, 30, "L", 30, 50, "L", -10, 10
-            lineWidth: 10
+            line_width: 10
             line: 110, 0, 90, 20
             line: 110, 0, 130, 20
             circle: 0, 0, 80
             arc: 0, -0.477, 110.001, 0.249, 179.751
-            pin: 1, output, "~{MagINC}", -500, 200, -400, 200
-            pin: 2, output, "~{MagDEC}", -500, 300, -400, 300
-            pin: 3, output, "A", -500, -300, -400, -300
-            pin: 4, output, "B", -500, -200, -400, -200
-            pin: 6, output, "I", -500, -100, -400, -100
-            pin: 7, power, "VSS", 0, 500, 0, 400
-            pin: 8, input, "PDIO", 500, -300, 400, -300
-            pin: 9, output, "DO", 500, -200, 400, -200
-            pin: 10, input, "CLK", 500, -100, 400, -100
-            pin: 11, input, "~{CS}", 500, 0, 400, 0
-            pin: 12, output, "PWM", 500, 300, 400, 300
-            pin: 15, power, "VDD3V3", -100, -500, -100, -400
-            pin: 16, power, "VDD5V", 0, -500, 0, -400
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 1, "~{MagINC}", "open_collector", -500, 200, -400, 200
+            pin: 2, "~{MagDEC}", "open_collector", -500, 300, -400, 300
+            pin: 3, "A", "output", -500, -300, -400, -300
+            pin: 4, "B", "output", -500, -200, -400, -200
+            pin: 6, "I", "output", -500, -100, -400, -100
+            pin: 7, "VSS", "power_reference", 0, 500, 0, 400
+            pin: 8, "PDIO", "input", 500, -300, 400, -300
+            pin: 9, "DO", "output", 500, -200, 400, -200
+            pin: 10, "CLK", "input", 500, -100, 400, -100
+            pin: 11, "~{CS}", "input", 500, 0, 400, 0
+            pin: 12, "PWM", "output", 500, 300, 400, 300
+            pin: 15, "VDD3V3", "power_input", -100, -500, -100, -400
+            pin: 16, "VDD5V", "power_input", 0, -500, 0, -400
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-16_5.3x6.2mm_P0.65mm"
             description: "Magnetic Position Sensor, 12-bit, PWM Output, ABI Output, SPI Interface, SSOP-16"
@@ -250,32 +250,32 @@ def AS5047D():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
             line: -110, 0, -130, 20
             line: -110, 0, -90, 20
             path: "M", -30, -50, "L", 10, -10, "L", -10, 10, "L", -50, -30, "L", -40, -40, "L", -30, -50, "L", -25, -45
             path: "M", 10, -10, "L", 50, 30, "L", 30, 50, "L", -10, 10
-            lineWidth: 10
+            line_width: 10
             line: 110, 0, 90, 20
             line: 110, 0, 130, 20
             circle: 0, 0, 80
             arc: 0, -0.477, 110.001, 0.249, 179.751
-            pin: 1, input, "~{CS}", -500, 0, -400, 0
-            pin: 2, input, "CLK", -500, -100, -400, -100
-            pin: 3, output, "MISO", -500, -200, -400, -200
-            pin: 4, input, "MOSI", -500, -300, -400, -300
-            pin: 5, input, "TST", -500, 300, -400, 300
-            pin: 6, output, "B", 500, -200, 400, -200
-            pin: 7, output, "A", 500, -300, 400, -300
-            pin: 8, output, "W/PWM", 500, 300, 400, 300
-            pin: 9, output, "V", 500, 200, 400, 200
-            pin: 10, output, "U", 500, 100, 400, 100
-            pin: 11, power, "VDD", 0, -500, 0, -400
-            pin: 12, power, "VDD3V3", -500, 200, -400, 200
-            pin: 13, power, "GND", 0, 500, 0, 400
-            pin: 14, output, "I/PWM", 500, -100, 400, -100
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "~{CS}", "input", -500, 0, -400, 0
+            pin: 2, "CLK", "input", -500, -100, -400, -100
+            pin: 3, "MISO", "output", -500, -200, -400, -200
+            pin: 4, "MOSI", "input", -500, -300, -400, -300
+            pin: 5, "TST", "input", -500, 300, -400, 300
+            pin: 6, "B", "output", 500, -200, 400, -200
+            pin: 7, "A", "output", 500, -300, 400, -300
+            pin: 8, "W/PWM", "output", 500, 300, 400, 300
+            pin: 9, "V", "output", 500, 200, 400, 200
+            pin: 10, "U", "output", 500, 100, 400, 100
+            pin: 11, "VDD", "power_input", 0, -500, 0, -400
+            pin: 12, "VDD3V3", "power_output", -500, 200, -400, 200
+            pin: 13, "GND", "power_reference", 0, 500, 0, 400
+            pin: 14, "I/PWM", "output", 500, -100, 400, -100
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
             description: "On-Axis Magnetic Position Sensor, 14-bit, PWM Output, ABI Output, UVW Output, SPI Interface, TSSOP-14"
@@ -288,7 +288,7 @@ def AS5048A():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
             line: -110, 0, -130, 20
             line: -110, 0, -90, 20
@@ -297,23 +297,23 @@ def AS5048A():
             arc: 0, -0.477, 110.001, 0.249, 179.751
             path: "M", -30, -50, "L", 10, -10, "L", -10, 10, "L", -50, -30, "L", -40, -40, "L", -30, -50, "L", -25, -45
             path: "M", 10, -10, "L", 50, 30, "L", 30, 50, "L", -10, 10
-            lineWidth: 10
+            line_width: 10
             circle: 0, 0, 80
-            pin: 1, input, "~{CSn}", -500, 0, -400, 0
-            pin: 2, input, "CLK", -500, -100, -400, -100
-            pin: 3, output, "MISO", -500, -200, -400, -200
-            pin: 4, input, "MOSI", -500, -300, -400, -300
-            pin: 5, "TEST", -300, 500, -300, 400
-            pin: 6, "TEST", -200, 500, -200, 400
-            pin: 7, "TEST", -100, 500, -100, 400
-            pin: 8, "TEST", 0, 500, 0, 400
-            pin: 9, "TEST", 100, 500, 100, 400
-            pin: 10, "TEST", 200, 500, 200, 400
-            pin: 11, power, "VDD5V", 0, -500, 0, -400
-            pin: 12, power, "VDD3V", -100, -500, -100, -400
-            pin: 13, power, "GND", 300, 500, 300, 400
-            pin: 14, output, "PWM", 500, 0, 400, 0
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 1, "~{CSn}", "input", -500, 0, -400, 0
+            pin: 2, "CLK", "input", -500, -100, -400, -100
+            pin: 3, "MISO", "output", -500, -200, -400, -200
+            pin: 4, "MOSI", "input", -500, -300, -400, -300
+            pin: 5, "TEST", "passive", -300, 500, -300, 400
+            pin: 6, "TEST", "passive", -200, 500, -200, 400
+            pin: 7, "TEST", "passive", -100, 500, -100, 400
+            pin: 8, "TEST", "passive", 0, 500, 0, 400
+            pin: 9, "TEST", "passive", 100, 500, 100, 400
+            pin: 10, "TEST", "passive", 200, 500, 200, 400
+            pin: 11, "VDD5V", "power_input", 0, -500, 0, -400
+            pin: 12, "VDD3V", "power_input", -100, -500, -100, -400
+            pin: 13, "GND", "power_reference", 300, 500, 300, 400
+            pin: 14, "PWM", "output", 500, 0, 400, 0
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
             description: "Magnetic position sensor, 14-bit, PWM output, SPI Interface, TSSOP-14"
@@ -326,7 +326,7 @@ def AS5048B():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
             line: -110, 0, -130, 20
             line: -110, 0, -90, 20
@@ -335,23 +335,23 @@ def AS5048B():
             arc: 0, -0.477, 110.001, 0.249, 179.751
             path: "M", -30, -50, "L", 10, -10, "L", -10, 10, "L", -50, -30, "L", -40, -40, "L", -30, -50, "L", -25, -45
             path: "M", 10, -10, "L", 50, 30, "L", 30, 50, "L", -10, 10
-            lineWidth: 10
+            line_width: 10
             circle: 0, 0, 80
-            pin: 1, io, "SDA", -500, 0, -400, 0
-            pin: 2, input, "SCL", -500, -100, -400, -100
-            pin: 3, input, "A2", -500, -200, -400, -200
-            pin: 4, input, "A1", -500, -300, -400, -300
-            pin: 5, "TEST", -300, 500, -300, 400
-            pin: 6, "TEST", -200, 500, -200, 400
-            pin: 7, "TEST", -100, 500, -100, 400
-            pin: 8, "TEST", 0, 500, 0, 400
-            pin: 9, "TEST", 100, 500, 100, 400
-            pin: 10, "TEST", 200, 500, 200, 400
-            pin: 11, power, "VDD5V", 0, -500, 0, -400
-            pin: 12, power, "VDD3V", -100, -500, -100, -400
-            pin: 13, power, "GND", 300, 500, 300, 400
-            pin: 14, output, "PWM", 500, 0, 400, 0
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -500, 0, -400, 0
+            pin: 2, "SCL", "input", -500, -100, -400, -100
+            pin: 3, "A2", "input", -500, -200, -400, -200
+            pin: 4, "A1", "input", -500, -300, -400, -300
+            pin: 5, "TEST", "passive", -300, 500, -300, 400
+            pin: 6, "TEST", "passive", -200, 500, -200, 400
+            pin: 7, "TEST", "passive", -100, 500, -100, 400
+            pin: 8, "TEST", "passive", 0, 500, 0, 400
+            pin: 9, "TEST", "passive", 100, 500, 100, 400
+            pin: 10, "TEST", "passive", 200, 500, 200, 400
+            pin: 11, "VDD5V", "power_input", 0, -500, 0, -400
+            pin: 12, "VDD3V", "power_input", -100, -500, -100, -400
+            pin: 13, "GND", "power_reference", 300, 500, 300, 400
+            pin: 14, "PWM", "output", 500, 0, 400, 0
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
             description: "Magnetic position sensor, 14-bit, PWM output, I2C Interface, TSSOP-14"
@@ -364,7 +364,7 @@ def AS5055A():
     return create component:
         pins: 11
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
             line: -110, 0, -130, 20
             line: -110, 0, -90, 20
@@ -373,20 +373,20 @@ def AS5055A():
             arc: 0, -0.477, 110.001, 0.249, 179.751
             path: "M", -30, -50, "L", 10, -10, "L", -10, 10, "L", -50, -30, "L", -40, -40, "L", -30, -50, "L", -25, -45
             path: "M", 10, -10, "L", 50, 30, "L", 30, 50, "L", -10, 10
-            lineWidth: 10
+            line_width: 10
             circle: 0, 0, 80
-            pin: 1, input, "MOSI", -500, -300, -400, -300
-            pin: 2, output, "MISO", -500, -200, -400, -200
-            pin: 3, input, "SCK", -500, -100, -400, -100
-            pin: 4, input, "~{SS}", -500, 0, -400, 0
-            pin: 9, "TEST", 0, 500, 0, 400
-            pin: 10, input, "~{EN_INT}", -500, 300, -400, 300
-            pin: 11, power, "VDDp", 0, -500, 0, -400
-            pin: 12, power, "VDD", -100, -500, -100, -400
-            pin: 13, power, "VSS", 100, 500, 100, 400
-            pin: 14, input, "WM", -500, 100, -400, 100
-            pin: 15, output, "~{INT}", -500, 200, -400, 200
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 1, "MOSI", "input", -500, -300, -400, -300
+            pin: 2, "MISO", "output", -500, -200, -400, -200
+            pin: 3, "SCK", "input", -500, -100, -400, -100
+            pin: 4, "~{SS}", "input", -500, 0, -400, 0
+            pin: 9, "TEST", "passive", 0, 500, 0, 400
+            pin: 10, "~{EN_INT}", "input", -500, 300, -400, 300
+            pin: 11, "VDDp", "power_input", 0, -500, 0, -400
+            pin: 12, "VDD", "power_input", -100, -500, -100, -400
+            pin: 13, "VSS", "power_reference", 100, 500, 100, 400
+            pin: 14, "WM", "input", -500, 100, -400, 100
+            pin: 15, "~{INT}", "output", -500, 200, -400, 200
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.7x2.7mm_PullBack"
             description: "Magnetic position sensor, 12-bit, SPI interface, QFN-16"
@@ -399,17 +399,17 @@ def BM1422AGMV():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, power, "AVDD", -100, -400, -100, -300
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, "VREG", 500, 100, 400, 100
-            pin: 5, io, "SDA", -500, -100, -400, -100
-            pin: 7, input, "SCL", -500, -200, -400, -200
-            pin: 8, output, "DRDY", 500, -200, 400, -200
-            pin: 9, input, "ADDR", -500, 200, -400, 200
-            pin: 10, power, "DVDD", 100, -400, 100, -300
-            label: params.refdes, -340, 360, anchor="center", vanchor="center"
+            pin: 1, "AVDD", "power_input", -100, -400, -100, -300
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VREG", "passive", 500, 100, 400, 100
+            pin: 5, "SDA", "io", -500, -100, -400, -100
+            pin: 7, "SCL", "input", -500, -200, -400, -200
+            pin: 8, "DRDY", "output", 500, -200, 400, -200
+            pin: 9, "ADDR", "input", -500, 200, -400, 200
+            pin: 10, "DVDD", "power_input", 100, -400, 100, -300
+            label: params.refdes, -340, 360, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:Rohm_MLGA010V020A_LGA-10_2x2mm_P0.45mm_LayoutBorder2x3y"
             description: "Low power 3axis magnetic sensor, I2C interface, MLGA010V020A"
@@ -422,19 +422,19 @@ def BMM150():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -200, 700, 500
-            pin: 1, io, "SDI", -500, -100, -400, -100
-            pin: 2, io, "SDO", -500, 0, -400, 0
-            pin: 3, io, "SCK", -500, 100, -400, 100
-            pin: 4, input, "CSB", -500, 200, -400, 200
-            pin: 5, power, "VDDIO", -100, -300, -100, -200
-            pin: 6, power, "VDD", 0, -300, 0, -200
-            pin: 7, power, "GND", 0, 400, 0, 300
-            pin: 8, output, "DRDY", 400, -100, 300, -100
-            pin: 9, output, "INT", 400, 0, 300, 0
-            pin: 10, input, "PS", 400, 200, 300, 200
-            label: params.refdes, -400, -250, anchor="center", vanchor="center"
+            pin: 1, "SDI", "io", -500, -100, -400, -100
+            pin: 2, "SDO", "io", -500, 0, -400, 0
+            pin: 3, "SCK", "io", -500, 100, -400, 100
+            pin: 4, "CSB", "input", -500, 200, -400, 200
+            pin: 5, "VDDIO", "power_input", -100, -300, -100, -200
+            pin: 6, "VDD", "power_input", 0, -300, 0, -200
+            pin: 7, "GND", "power_reference", 0, 400, 0, 300
+            pin: 8, "DRDY", "output", 400, -100, 300, -100
+            pin: 9, "INT", "output", 400, 0, 300, 0
+            pin: 10, "PS", "input", 400, 200, 300, 200
+            label: params.refdes, -400, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:WLCSP-12_1.56x1.56mm_P0.4mm"
             description: "Geomagnetic Sensor, WLCSP-12"
@@ -447,12 +447,12 @@ def DRV5055A1xDBZxQ1():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "VCC", -100, -400, -100, -300
-            pin: 2, output, "OUT", 300, 0, 200, 0
-            pin: 3, power, "GND", -100, 400, -100, 300
-            label: params.refdes, 100, -500, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", -100, -400, -100, -300
+            pin: 2, "OUT", "output", 300, 0, 200, 0
+            pin: 3, "GND", "power_reference", -100, 400, -100, 300
+            label: params.refdes, 100, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "100 mV/mT,±21-mT, 20-kHz, 3.3/5V, SOT-23"
@@ -465,12 +465,12 @@ def DRV5055A1xLPGxQ1():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "VCC", -100, -400, -100, -300
-            pin: 2, power, "GND", -100, 400, -100, 300
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            label: params.refdes, 200, -500, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", -100, -400, -100, -300
+            pin: 2, "GND", "power_reference", -100, 400, -100, 300
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            label: params.refdes, 200, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "100 mV/mT,±21-mT, 20-kHz, 3.3/5V, TO-92"
@@ -483,20 +483,20 @@ def IST8310():
     return create component:
         pins: 11
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "SCL", -400, 0, -300, 0
-            pin: 2, power, "AVDD", -100, -500, -100, -400
-            pin: 5, input, "CAD0", 400, 200, 300, 200
-            pin: 6, input, "CAD1", 400, 300, 300, 300
-            pin: 7, "VPP", 100, -500, 100, -400
-            pin: 9, power, "VSS", 0, 500, 0, 400
-            pin: 10, "C1", 400, -100, 300, -100
-            pin: 13, power, "DVDD", 0, -500, 0, -400
-            pin: 14, input, "~{RST}", -400, 300, -300, 300
-            pin: 15, output, "DRDY", -400, 100, -300, 100
-            pin: 16, io, "SDA", -400, -100, -300, -100
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", -400, 0, -300, 0
+            pin: 2, "AVDD", "power_input", -100, -500, -100, -400
+            pin: 5, "CAD0", "input", 400, 200, 300, 200
+            pin: 6, "CAD1", "input", 400, 300, 300, 300
+            pin: 7, "VPP", "passive", 100, -500, 100, -400
+            pin: 9, "VSS", "power_reference", 0, 500, 0, 400
+            pin: 10, "C1", "passive", 400, -100, 300, -100
+            pin: 13, "DVDD", "power_input", 0, -500, 0, -400
+            pin: 14, "~{RST}", "input", -400, 300, -300, 300
+            pin: 15, "DRDY", "output", -400, 100, -300, 100
+            pin: 16, "SDA", "io", -400, -100, -300, -100
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:LGA-16_3x3mm_P0.5mm"
             description: "3D Magnetometer, I2C Interface, LGA-16"
@@ -509,17 +509,17 @@ def LIS2MDL():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, input, "SCL/SPC", -500, -100, -400, -100
-            pin: 3, input, "~{CS}", -500, -200, -400, -200
-            pin: 4, io, "SDA/SDI/SDO", -500, 0, -400, 0
-            pin: 5, power, "C1", 500, 100, 400, 100
-            pin: 6, power, "GND", 0, 500, 0, 400
-            pin: 7, output, "DRDY", 500, -200, 400, -200
-            pin: 9, power, "Vdd", 0, -500, 0, -400
-            pin: 10, power, "Vdd_IO", 100, -500, 100, -400
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "SCL/SPC", "input", -500, -100, -400, -100
+            pin: 3, "~{CS}", "input", -500, -200, -400, -200
+            pin: 4, "SDA/SDI/SDO", "io", -500, 0, -400, 0
+            pin: 5, "C1", "power_output", 500, 100, 400, 100
+            pin: 6, "GND", "power_reference", 0, 500, 0, 400
+            pin: 7, "DRDY", "output", 500, -200, 400, -200
+            pin: 9, "Vdd", "power_input", 0, -500, 0, -400
+            pin: 10, "Vdd_IO", "power_input", 100, -500, 100, -400
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:LGA-12_2x2mm_P0.5mm"
             description: "Ultra-low-power, 3-axis digital output magnetometer, LGA-12"
@@ -532,19 +532,19 @@ def LIS3MDL():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, input, "SCL/SPC", -500, -100, -400, -100
-            pin: 3, power, "GND", 0, 500, 0, 400
-            pin: 4, power, "C1", 500, 100, 400, 100
-            pin: 5, power, "Vdd", 0, -500, 0, -400
-            pin: 6, power, "Vdd_IO", 100, -500, 100, -400
-            pin: 7, output, "INT", 500, -100, 400, -100
-            pin: 8, output, "DRDY", 500, -200, 400, -200
-            pin: 9, io, "SDO/SA1", -500, 100, -400, 100
-            pin: 10, input, "~{CS}", -500, -200, -400, -200
-            pin: 11, io, "SDA/SDI/SDO", -500, 0, -400, 0
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "SCL/SPC", "input", -500, -100, -400, -100
+            pin: 3, "GND", "power_reference", 0, 500, 0, 400
+            pin: 4, "C1", "power_output", 500, 100, 400, 100
+            pin: 5, "Vdd", "power_input", 0, -500, 0, -400
+            pin: 6, "Vdd_IO", "power_input", 100, -500, 100, -400
+            pin: 7, "INT", "output", 500, -100, 400, -100
+            pin: 8, "DRDY", "output", 500, -200, 400, -200
+            pin: 9, "SDO/SA1", "io", -500, 100, -400, 100
+            pin: 10, "~{CS}", "input", -500, -200, -400, -200
+            pin: 11, "SDA/SDI/SDO", "io", -500, 0, -400, 0
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:LGA-12_2x2mm_P0.5mm"
             description: "Ultra-low-power, 3-axis digital output magnetometer, LGA-12"
@@ -557,7 +557,7 @@ def MA730():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
             line: -110, 0, -130, 20
             line: -110, 0, -90, 20
@@ -566,25 +566,25 @@ def MA730():
             arc: 0, -0.477, 110.001, 0.249, 179.751
             path: "M", -30, -50, "L", 10, -10, "L", -10, 10, "L", -50, -30, "L", -40, -40, "L", -30, -50, "L", -25, -45
             path: "M", 10, -10, "L", 50, 30, "L", 30, 50, "L", -10, 10
-            lineWidth: 10
+            line_width: 10
             circle: 0, 0, 80
-            pin: 1, output, "SSD", -500, 200, -400, 200
-            pin: 2, output, "A", 500, 100, 400, 100
-            pin: 3, output, "Z", 500, 300, 400, 300
-            pin: 4, input, "MOSI", -500, -300, -400, -300
-            pin: 5, input, "~{CS}", -500, 0, -400, 0
-            pin: 6, output, "B", 500, 200, 400, 200
-            pin: 7, output, "MISO", -500, -200, -400, -200
-            pin: 8, power, "GND", 0, 500, 0, 400
-            pin: 9, output, "PWM", 500, -300, 400, -300
-            pin: 10, "TEST", 100, 500, 100, 400
-            pin: 11, output, "MGL", 500, -100, 400, -100
-            pin: 12, input, "SCLK", -500, -100, -400, -100
-            pin: 13, power, "VDD", 0, -500, 0, -400
-            pin: 15, input, "SSCK", -500, 300, -400, 300
-            pin: 16, output, "MGH", 500, -200, 400, -200
-            pin: 17, input, "PAD", -100, 500, -100, 400
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 1, "SSD", "output", -500, 200, -400, 200
+            pin: 2, "A", "output", 500, 100, 400, 100
+            pin: 3, "Z", "output", 500, 300, 400, 300
+            pin: 4, "MOSI", "input", -500, -300, -400, -300
+            pin: 5, "~{CS}", "input", -500, 0, -400, 0
+            pin: 6, "B", "output", 500, 200, 400, 200
+            pin: 7, "MISO", "output", -500, -200, -400, -200
+            pin: 8, "GND", "power_reference", 0, 500, 0, 400
+            pin: 9, "PWM", "output", 500, -300, 400, -300
+            pin: 10, "TEST", "passive", 100, 500, 100, 400
+            pin: 11, "MGL", "output", 500, -100, 400, -100
+            pin: 12, "SCLK", "input", -500, -100, -400, -100
+            pin: 13, "VDD", "power_input", 0, -500, 0, -400
+            pin: 15, "SSCK", "input", -500, 300, -400, 300
+            pin: 16, "MGH", "output", 500, -200, 400, -200
+            pin: 17, "PAD", "input", -100, 500, -100, 400
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.75x1.75mm"
             description: "Magnetic rotary angle sensor, 14-bit, SPI interface, ABZ, PWM, QFN-16"
@@ -597,19 +597,19 @@ def MLX90395xLW():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, output, "INT", -500, 300, -400, 300
-            pin: 2, input, "~{CS}", -500, -300, -400, -300
-            pin: 3, input, "SCLK", -500, -200, -400, -200
-            pin: 5, input, "MOSI", -500, -100, -400, -100
-            pin: 6, output, "MISO", -500, 0, -400, 0
-            pin: 7, io, "INT/TRG", -500, 200, -400, 200
-            pin: 11, input, "A1", 500, -300, 400, -300
-            pin: 12, input, "A0", 500, -200, 400, -200
-            pin: 13, power, "V_{SS}", 0, 500, 0, 400
-            pin: 15, power, "V_{DD}", 0, -500, 0, -400
-            label: params.refdes, -390, -460, anchor="center", vanchor="center"
+            pin: 1, "INT", "output", -500, 300, -400, 300
+            pin: 2, "~{CS}", "input", -500, -300, -400, -300
+            pin: 3, "SCLK", "input", -500, -200, -400, -200
+            pin: 5, "MOSI", "input", -500, -100, -400, -100
+            pin: 6, "MISO", "output", -500, 0, -400, 0
+            pin: 7, "INT/TRG", "io", -500, 200, -400, 200
+            pin: 11, "A1", "input", 500, -300, 400, -300
+            pin: 12, "A0", "input", 500, -200, 400, -200
+            pin: 13, "V_{SS}", "power_input", 0, 500, 0, 400
+            pin: 15, "V_{DD}", "power_input", 0, -500, 0, -400
+            label: params.refdes, -390, -460, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.675x1.675mm"
             description: "3-axis Magnetometer Node, SPI / I2C interface, VQFN-16"
@@ -622,13 +622,13 @@ def MMC5633NJL():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "SCL", -400, -100, -300, -100
-            pin: 2, io, "SDA", -400, 0, -300, 0
-            pin: 3, power, "VDD", 0, -300, 0, -200
-            pin: 4, power, "VSA", 0, 300, 0, 200
-            label: params.refdes, -100, -325, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", -400, -100, -300, -100
+            pin: 2, "SDA", "io", -400, 0, -300, 0
+            pin: 3, "VDD", "power_input", 0, -300, 0, -200
+            pin: 4, "VSA", "power_input", 0, 300, 0, 200
+            label: params.refdes, -100, -325, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:WLP-4_0.86x0.86mm_P0.4mm"
             description: "3-axis AMR Magnetometer, 30 G, I2C & I3C  Interface, 2mG RMS, WLP-4"
@@ -641,16 +641,16 @@ def MMC5883MA():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "SCL", -400, -100, -300, -100
-            pin: 2, power, "VDD", 0, -300, 0, -200
-            pin: 9, power, "GND", 0, 300, 0, 200
-            pin: 10, "CAP", 400, 0, 300, 0
-            pin: 13, power, "VDDIO", 100, -300, 100, -200
-            pin: 15, output, "INT", -400, 100, -300, 100
-            pin: 16, io, "SDA", -400, 0, -300, 0
-            label: params.refdes, -300, -300, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", -400, -100, -300, -100
+            pin: 2, "VDD", "power_input", 0, -300, 0, -200
+            pin: 9, "GND", "power_reference", 0, 300, 0, 200
+            pin: 10, "CAP", "passive", 400, 0, 300, 0
+            pin: 13, "VDDIO", "power_input", 100, -300, 100, -200
+            pin: 15, "INT", "output", -400, 100, -300, 100
+            pin: 16, "SDA", "io", -400, 0, -300, 0
+            label: params.refdes, -300, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:LGA-16_3x3mm_P0.5mm"
             description: "3-axis Magnetic Sensor, I2C Interface, LGA-16"
@@ -663,7 +663,7 @@ def MT6701CT():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -100, 0, -120, 20
             line: -100, 0, -80, 20
             line: 120, 0, 100, 20
@@ -672,17 +672,17 @@ def MT6701CT():
             rect: -400, -600, 800, 1200
             path: "M", -20, -50, "L", 20, -10, "L", 0, 10, "L", -40, -30, "L", -30, -40, "L", -20, -50, "L", -15, -45
             path: "M", 20, -10, "L", 60, 30, "L", 40, 50, "L", 0, 10
-            lineWidth: 10
+            line_width: 10
             circle: 10, 0, 80
-            pin: 1, power, "VDD", 0, -700, 0, -600
-            pin: 2, input, "MODE", -500, 0, -400, 0
-            pin: 3, output, "OUT", 500, 300, 400, 300
-            pin: 4, power, "GND", 0, 700, 0, 600
-            pin: 5, output, "PUSH", 500, 500, 400, 500
-            pin: 6, output, "A", 500, -500, 400, -500
-            pin: 7, output, "B", 500, -400, 400, -400
-            pin: 8, output, "Z", 500, -300, 400, -300
-            label: params.refdes, -380.441, -647.232, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -700, 0, -600
+            pin: 2, "MODE", "input", -500, 0, -400, 0
+            pin: 3, "OUT", "output", 500, 300, 400, 300
+            pin: 4, "GND", "power_reference", 0, 700, 0, 600
+            pin: 5, "PUSH", "output", 500, 500, 400, 500
+            pin: 6, "A", "output", 500, -500, 400, -500
+            pin: 7, "B", "output", 500, -400, 400, -400
+            pin: 8, "Z", "output", 500, -300, 400, -300
+            label: params.refdes, -380.441, -647.232, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
             description: "Hall Based Angle Position Encoder Sensor, I2C, SSI, ABZ & UVW interfaces, 3.3..5V supply, SOIC-8"
@@ -695,7 +695,7 @@ def MT6701QT():
     return create component:
         pins: 11
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -100, 0, -120, 20
             line: -100, 0, -80, 20
             line: 120, 0, 100, 20
@@ -704,20 +704,20 @@ def MT6701QT():
             rect: -400, -600, 800, 1200
             path: "M", -20, -50, "L", 20, -10, "L", 0, 10, "L", -40, -30, "L", -30, -40, "L", -20, -50, "L", -15, -45
             path: "M", 20, -10, "L", 60, 30, "L", 40, 50, "L", 0, 10
-            lineWidth: 10
+            line_width: 10
             circle: 10, 0, 80
-            pin: 5, output, "PUSH", 500, 500, 400, 500
-            pin: 6, output, "A", 500, -500, 400, -500
-            pin: 7, output, "B", 500, -400, 400, -400
-            pin: 8, output, "Z", 500, -300, 400, -300
-            pin: 9, output, "W", 500, 100, 400, 100
-            pin: 11, output, "U", 500, -100, 400, -100
-            pin: 12, output, "V", 500, 0, 400, 0
-            pin: 13, power, "VDD", 0, -700, 0, -600
-            pin: 14, input, "MODE", -500, 0, -400, 0
-            pin: 15, output, "OUT", 500, 300, 400, 300
-            pin: 16, power, "GND", 0, 700, 0, 600
-            label: params.refdes, -380.441, -647.232, anchor="center", vanchor="center"
+            pin: 5, "PUSH", "output", 500, 500, 400, 500
+            pin: 6, "A", "output", 500, -500, 400, -500
+            pin: 7, "B", "output", 500, -400, 400, -400
+            pin: 8, "Z", "output", 500, -300, 400, -300
+            pin: 9, "W", "output", 500, 100, 400, 100
+            pin: 11, "U", "output", 500, -100, 400, -100
+            pin: 12, "V", "output", 500, 0, 400, 0
+            pin: 13, "VDD", "power_input", 0, -700, 0, -600
+            pin: 14, "MODE", "input", -500, 0, -400, 0
+            pin: 15, "OUT", "output", 500, 300, 400, 300
+            pin: 16, "GND", "power_reference", 0, 700, 0, 600
+            label: params.refdes, -380.441, -647.232, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm"
             description: "Hall Based Angle Position Encoder Sensor, I2C, SSI, ABZ & UVW interfaces, 3.3..5V supply, QFN-16"
@@ -730,26 +730,26 @@ def MT6816CT():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: -110, 0, -130, 20
             line: -110, 0, -90, 20
             path: "M", -10, -10, "L", -50, 30, "L", -30, 50, "L", 10, 10
             path: "M", 30, -50, "L", -10, -10, "L", 10, 10, "L", 50, -30, "L", 40, -40, "L", 30, -50, "L", 25, -45
-            lineWidth: 10
+            line_width: 10
             line: 110, 0, 90, 20
             line: 110, 0, 130, 20
             circle: 0, 0, 80
             arc: 0, -0.477, 110.001, 0.249, 179.751
-            pin: 1, input, "~{CS}", 500, 100, 400, 100
-            pin: 2, input, "HVPP", -500, 0, -400, 0
-            pin: 3, output, "OUT", 500, 200, 400, 200
-            pin: 4, power, "VDD", 0, -400, 0, -300
-            pin: 5, output, "A/U", 500, -200, 400, -200
-            pin: 6, output, "B/V", 500, -100, 400, -100
-            pin: 7, output, "Z/W", 500, 0, 400, 0
-            pin: 8, power, "GND", 0, 400, 0, 300
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "~{CS}", "input", 500, 100, 400, 100
+            pin: 2, "HVPP", "input", -500, 0, -400, 0
+            pin: 3, "OUT", "output", 500, 200, 400, 200
+            pin: 4, "VDD", "power_input", 0, -400, 0, -300
+            pin: 5, "A/U", "output", 500, -200, 400, -200
+            pin: 6, "B/V", "output", 500, -100, 400, -100
+            pin: 7, "Z/W", "output", 500, 0, 400, 0
+            pin: 8, "GND", "power_reference", 0, 400, 0, 300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
             description: "High Speed & High Resolution Magnetic Angle Sensor IC, SOIC-8"
@@ -762,12 +762,12 @@ def SM351LT():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "VCC", -200, -300, -200, -200
-            pin: 2, output, "OUTPUT", 400, 0, 300, 0
-            pin: 3, power, "GND", -200, 300, -200, 200
-            label: params.refdes, 200, -350, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", -200, -300, -200, -200
+            pin: 2, "OUTPUT", "output", 400, 0, 300, 0
+            pin: 3, "GND", "power_reference", -200, 300, -200, 200
+            label: params.refdes, 200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "Hall Effect Switch, SOT-23"
@@ -780,15 +780,15 @@ def Si7210NegativeBNegativexxNegativeIM2():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, input, "SCL", -400, -100, -300, -100
-            pin: 4, io, "SDA", -400, 0, -300, 0
-            pin: 5, power, "GND", 100, 300, 100, 200
-            pin: 6, io, "Out", 400, 0, 300, 0
-            pin: 8, power, "V_{DD}", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "SCL", "input", -400, -100, -300, -100
+            pin: 4, "SDA", "io", -400, 0, -300, 0
+            pin: 5, "GND", "power_reference", 100, 300, 100, 200
+            pin: 6, "Out", "io", 400, 0, 300, 0
+            pin: 8, "V_{DD}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:TDFN-8_1.4x1.6mm_P0.4mm"
             description: "I2C Hall Effect Magnetic Position and Temperature Sensor, TDFN-8"
@@ -801,14 +801,14 @@ def Si7210NegativeBNegativexxNegativeIV():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, io, "SDA", -400, 0, -300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "SCL", -400, -100, -300, -100
-            pin: 4, power, "V_{DD}", 0, -300, 0, -200
-            pin: 5, output, "ALERT", 400, 0, 300, 0
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -400, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "SCL", "input", -400, -100, -300, -100
+            pin: 4, "V_{DD}", "power_input", 0, -300, 0, -200
+            pin: 5, "ALERT", "output", 400, 0, 300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "I2C Hall Effect Magnetic Position and Temperature Sensor, SOT-23-5"
@@ -821,7 +821,7 @@ def TLE5012B():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -100, 0, -120, 20
             line: -100, 0, -80, 20
             line: 120, 0, 100, 20
@@ -830,17 +830,17 @@ def TLE5012B():
             rect: -300, -300, 600, 600
             path: "M", -20, -50, "L", 20, -10, "L", 0, 10, "L", -40, -30, "L", -30, -40, "L", -20, -50, "L", -15, -45
             path: "M", 20, -10, "L", 60, 30, "L", 40, 50, "L", 0, 10
-            lineWidth: 10
+            line_width: 10
             circle: 10, 0, 80
-            pin: 1, io, "IFC", 400, 100, 300, 100
-            pin: 2, input, "SCK", -400, 100, -300, 100
-            pin: 3, input, "CSQ", -400, -100, -300, -100
-            pin: 4, io, "DATA", -400, 0, -300, 0
-            pin: 5, io, "IFA", 400, -100, 300, -100
-            pin: 6, power, "VDD", 0, -400, 0, -300
-            pin: 7, power, "GND", 0, 400, 0, 300
-            pin: 8, output, "IFB", 400, 0, 300, 0
-            label: params.refdes, 100, -350, anchor="center", vanchor="center"
+            pin: 1, "IFC", "io", 400, 100, 300, 100
+            pin: 2, "SCK", "input", -400, 100, -300, 100
+            pin: 3, "CSQ", "input", -400, -100, -300, -100
+            pin: 4, "DATA", "io", -400, 0, -300, 0
+            pin: 5, "IFA", "io", 400, -100, 300, -100
+            pin: 6, "VDD", "power_input", 0, -400, 0, -300
+            pin: 7, "GND", "power_reference", 0, 400, 0, 300
+            pin: 8, "IFB", "output", 400, 0, 300, 0
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "15bit magnetic angle sensor based on GMR principle with diagnostic functions, SOIC-8"
@@ -853,15 +853,15 @@ def TLV493D():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 550, 700
-            pin: 1, io, "SCL/INT", -400, -100, -300, -100
-            pin: 2, power, "GND", 100, 400, 100, 300
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "VDD", 0, -500, 0, -400
-            pin: 5, power, "GND", -100, 400, -100, 300
-            pin: 6, io, "SDA/ADDR", -400, 0, -300, 0
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "SCL/INT", "io", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 100, 400, 100, 300
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "VDD", "power_input", 0, -500, 0, -400
+            pin: 5, "GND", "power_reference", -100, 400, -100, 300
+            pin: 6, "SDA/ADDR", "io", -400, 0, -300, 0
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Low power 3D magnetic sensor, I2C interface, SOT-23-6"
@@ -874,14 +874,14 @@ def TMAG5110A2xxDBV():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "VCC", -100, -400, -100, -300
-            pin: 2, power, "GND", -100, 400, -100, 300
-            pin: 3, "NC", 0, 400, 0, 300
-            pin: 4, output, "OUT1", 300, -100, 200, -100
-            pin: 5, output, "OUT2", 300, 100, 200, 100
-            label: params.refdes, 0, -420, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", -100, -400, -100, -300
+            pin: 2, "GND", "power_reference", -100, 400, -100, 300
+            pin: 3, "NC", "passive", 0, 400, 0, 300
+            pin: 4, "OUT1", "open_collector", 300, -100, 200, -100
+            pin: 5, "OUT2", "open_collector", 300, 100, 200, 100
+            label: params.refdes, 0, -420, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "2-dimensional, dual channel, Hall effect latch, XY, 1.4 mT, SOT-23-5"
@@ -894,7 +894,7 @@ def TMAG5170NegativeQ1():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
             line: -110, 0, -130, 20
             line: -110, 0, -90, 20
@@ -903,17 +903,17 @@ def TMAG5170NegativeQ1():
             arc: 0, -0.477, 110.001, 0.249, 179.751
             path: "M", -30, -50, "L", 10, -10, "L", -10, 10, "L", -50, -30, "L", -40, -40, "L", -30, -50, "L", -25, -45
             path: "M", 10, -10, "L", 50, 30, "L", 30, 50, "L", -10, 10
-            lineWidth: 10
+            line_width: 10
             circle: 0, 0, 80
-            pin: 1, input, "SCLK", -500, -300, -400, -300
-            pin: 2, input, "MOSI", -500, -200, -400, -200
-            pin: 3, output, "MISO", -500, -100, -400, -100
-            pin: 4, input, "~{CS}", -500, 0, -400, 0
-            pin: 5, power, "VCC", 0, -500, 0, -400
-            pin: 6, power, "GND", 0, 500, 0, 400
-            pin: 7, "TEST", 200, 500, 200, 400
-            pin: 8, io, "~{ALERT}", 500, -300, 400, -300
-            label: params.refdes, -100, -525, anchor="center", vanchor="center"
+            pin: 1, "SCLK", "input", -500, -300, -400, -300
+            pin: 2, "MOSI", "input", -500, -200, -400, -200
+            pin: 3, "MISO", "output", -500, -100, -400, -100
+            pin: 4, "~{CS}", "input", -500, 0, -400, 0
+            pin: 5, "VCC", "power_input", 0, -500, 0, -400
+            pin: 6, "GND", "power_reference", 0, 500, 0, 400
+            pin: 7, "TEST", "passive", 200, 500, 200, 400
+            pin: 8, "~{ALERT}", "io", 500, -300, 400, -300
+            label: params.refdes, -100, -525, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
             description: "Magnetic 3-axis linear sensor, 12-bit, Automotive, SPI Interface, VSSOP-8"

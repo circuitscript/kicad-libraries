@@ -5,34 +5,34 @@ def HFNegativeA11NegativeSMT():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -700, 1200, 1400
             circle: 150, 50, 0.004
-            pin: 1, power, "3.3V", 0, -900, 0, -700
-            pin: 2, power, "3.3V", 100, -900, 100, -700
-            pin: 3, power, "GND", -100, 900, -100, 700
-            pin: 4, output, "UART_TXD", -800, -600, -600, -600
-            pin: 5, input, "UART_RXD", -800, -500, -600, -500
-            pin: 6, output, "UART_RTS", -800, -400, -600, -400
-            pin: 7, input, "UART_CTS", -800, -300, -600, -300
-            pin: 8, "TX+", 800, 0, 600, 0
-            pin: 9, "TX-", 800, 100, 600, 100
-            pin: 10, "RX+", 800, 500, 600, 500
-            pin: 11, "RX-", 800, 600, 600, 600
-            pin: 14, output, "~{LINK}", -800, 400, -600, 400
-            pin: 15, input, "~{RESET}", -800, 200, -600, 200
-            pin: 16, output, "~{READY}", -800, 500, -600, 500
-            pin: 17, input, "~{RELOAD}", -800, 600, -600, 600
-            pin: 18, power, "GND", 0, 900, 0, 700
-            pin: 19, power, "GND", 100, 900, 100, 700
-            pin: 20, power, "GND", 200, 900, 200, 700
-            pin: 21, input, "UART1_RXD", -800, -100, -600, -100
-            pin: 22, output, "UART1_TXD", -800, 0, -600, 0
-            pin: 23, power, "1.8VOUT", 800, 300, 600, 300
-            pin: 24, power, "GND", 800, -400, 600, -400
-            pin: 25, "RF", 800, -500, 600, -500
-            pin: 26, power, "GND", 800, -600, 600, -600
-            label: params.refdes, -600, -850, anchor="center", vanchor="center"
+            pin: 1, "3.3V", "power_input", 0, -900, 0, -700
+            pin: 2, "3.3V", "power_input", 100, -900, 100, -700
+            pin: 3, "GND", "power_reference", -100, 900, -100, 700
+            pin: 4, "UART_TXD", "output", -800, -600, -600, -600
+            pin: 5, "UART_RXD", "input", -800, -500, -600, -500
+            pin: 6, "UART_RTS", "output", -800, -400, -600, -400
+            pin: 7, "UART_CTS", "input", -800, -300, -600, -300
+            pin: 8, "TX+", "passive", 800, 0, 600, 0
+            pin: 9, "TX-", "passive", 800, 100, 600, 100
+            pin: 10, "RX+", "passive", 800, 500, 600, 500
+            pin: 11, "RX-", "passive", 800, 600, 600, 600
+            pin: 14, "~{LINK}", "output", -800, 400, -600, 400
+            pin: 15, "~{RESET}", "input", -800, 200, -600, 200
+            pin: 16, "~{READY}", "output", -800, 500, -600, 500
+            pin: 17, "~{RELOAD}", "input", -800, 600, -600, 600
+            pin: 18, "GND", "power_reference", 0, 900, 0, 700
+            pin: 19, "GND", "power_reference", 100, 900, 100, 700
+            pin: 20, "GND", "power_reference", 200, 900, 200, 700
+            pin: 21, "UART1_RXD", "input", -800, -100, -600, -100
+            pin: 22, "UART1_TXD", "output", -800, 0, -600, 0
+            pin: 23, "1.8VOUT", "power_output", 800, 300, 600, 300
+            pin: 24, "GND", "power_reference", 800, -400, 600, -400
+            pin: 25, "RF", "passive", 800, -500, 600, -500
+            pin: 26, "GND", "power_reference", 800, -600, 600, -600
+            label: params.refdes, -600, -850, anchor="middle", vanchor="middle"
         params:
             description: "WiFi IEEE802.11b/g/n with Ethernet Module, UART, GPIO"
             datasheet: "http://www.hi-flying.com/index.php?route=tool/upload/download&code=190ec6c62d497905ed783d140f8e5af7a753b8ab"
@@ -44,40 +44,40 @@ def USRNegativeC322():
     return create component:
         pins: 31
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1000, 1200, 2000
-            pin: 1, power, "GND", 0, 1100, 0, 1000
-            pin: 2, io, "GPIO0", 700, -900, 600, -900
-            pin: 3, io, "GPIO1", 700, -800, 600, -800
-            pin: 4, input, "~{RESET}", -700, -100, -600, -100
-            pin: 5, "SOP2", -700, 700, -600, 700
-            pin: 6, "SOP1", -700, 600, -600, 600
-            pin: 7, "SOP0", -700, 500, -600, 500
-            pin: 8, "ANA_DC-DC", -700, 900, -600, 900
-            pin: 13, power, "VBT_CC", -100, -1100, -100, -1000
-            pin: 14, power, "VDD_ANA2", 0, -1100, 0, -1000
-            pin: 15, io, "GPIO2", 700, -700, 600, -700
-            pin: 18, io, "GPIO3", 700, -600, 600, -600
-            pin: 19, output, "UART0_TX", -700, -900, -600, -900
-            pin: 20, input, "UART0_RX", -700, -800, -600, -800
-            pin: 21, input, "~{RELOAD}", -700, 0, -600, 0
-            pin: 22, output, "~{READY}", -700, 200, -600, 200
-            pin: 23, output, "~{LINK}", -700, 300, -600, 300
-            pin: 24, input, "UART0_CTS", -700, -700, -600, -700
-            pin: 25, output, "UART0_RTS", -700, -600, -600, -600
-            pin: 26, io, "GPIO4", 700, -500, 600, -500
-            pin: 27, io, "GPIO5", 700, -400, 600, -400
-            pin: 30, output, "UART1_TX", -700, -400, -600, -400
-            pin: 31, input, "UART1_RX", -700, -300, -600, -300
-            pin: 32, io, "GPIO6", 700, -300, 600, -300
-            pin: 33, io, "GPIO7", 700, -200, 600, -200
-            pin: 34, io, "GPIO8", 700, -100, 600, -100
-            pin: 35, io, "GPIO9", 700, 0, 600, 0
-            pin: 36, io, "GPIO10", 700, 100, 600, 100
-            pin: 37, io, "GPIO11", 700, 200, 600, 200
-            pin: 38, io, "GPIO12", 700, 300, 600, 300
-            pin: 41, io, "GPIO13", 700, 400, 600, 400
-            label: params.refdes, -600, -1100, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 2, "GPIO0", "io", 700, -900, 600, -900
+            pin: 3, "GPIO1", "io", 700, -800, 600, -800
+            pin: 4, "~{RESET}", "input", -700, -100, -600, -100
+            pin: 5, "SOP2", "passive", -700, 700, -600, 700
+            pin: 6, "SOP1", "passive", -700, 600, -600, 600
+            pin: 7, "SOP0", "passive", -700, 500, -600, 500
+            pin: 8, "ANA_DC-DC", "passive", -700, 900, -600, 900
+            pin: 13, "VBT_CC", "power_input", -100, -1100, -100, -1000
+            pin: 14, "VDD_ANA2", "power_input", 0, -1100, 0, -1000
+            pin: 15, "GPIO2", "io", 700, -700, 600, -700
+            pin: 18, "GPIO3", "io", 700, -600, 600, -600
+            pin: 19, "UART0_TX", "output", -700, -900, -600, -900
+            pin: 20, "UART0_RX", "input", -700, -800, -600, -800
+            pin: 21, "~{RELOAD}", "input", -700, 0, -600, 0
+            pin: 22, "~{READY}", "open_collector", -700, 200, -600, 200
+            pin: 23, "~{LINK}", "open_collector", -700, 300, -600, 300
+            pin: 24, "UART0_CTS", "input", -700, -700, -600, -700
+            pin: 25, "UART0_RTS", "output", -700, -600, -600, -600
+            pin: 26, "GPIO4", "io", 700, -500, 600, -500
+            pin: 27, "GPIO5", "io", 700, -400, 600, -400
+            pin: 30, "UART1_TX", "output", -700, -400, -600, -400
+            pin: 31, "UART1_RX", "input", -700, -300, -600, -300
+            pin: 32, "GPIO6", "io", 700, -300, 600, -300
+            pin: 33, "GPIO7", "io", 700, -200, 600, -200
+            pin: 34, "GPIO8", "io", 700, -100, 600, -100
+            pin: 35, "GPIO9", "io", 700, 0, 600, 0
+            pin: 36, "GPIO10", "io", 700, 100, 600, 100
+            pin: 37, "GPIO11", "io", 700, 200, 600, 200
+            pin: 38, "GPIO12", "io", 700, 300, 600, 300
+            pin: 41, "GPIO13", "io", 700, 400, 600, 400
+            label: params.refdes, -600, -1100, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_WiFi:USR-C322"
             description: "802.11 b/g/n Wi-Fi Module"

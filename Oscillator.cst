@@ -5,34 +5,34 @@ def _5P49V6965():
     return create component:
         pins: 25
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1100, 800, 2100
-            pin: 1, input, "CLKIN", -500, -300, -400, -300
-            pin: 2, input, "CLKINB", -500, -200, -400, -200
-            pin: 3, output, "XOUT", -500, -700, -400, -700
-            pin: 4, input, "XIN/REF", -500, -500, -400, -500
-            pin: 5, power, "VDDA", -300, -1200, -300, -1100
-            pin: 6, input, "CLKSEL", -500, 0, -400, 0
-            pin: 7, input, "SD/OE", -500, 500, -400, 500
-            pin: 8, io, "SEL1/SDA", -500, 200, -400, 200
-            pin: 9, input, "SEL0/SCL", -500, 300, -400, 300
-            pin: 10, power, "VDDO4", 300, -1200, 300, -1100
-            pin: 11, output, "OUT4", 500, 400, 400, 400
-            pin: 12, output, "OUT4B", 500, 500, 400, 500
-            pin: 13, output, "OUT3B", 500, 200, 400, 200
-            pin: 14, output, "OUT3", 500, 100, 400, 100
-            pin: 15, power, "VDDO3", 200, -1200, 200, -1100
-            pin: 16, output, "OUT2B", 500, -100, 400, -100
-            pin: 17, output, "OUT2", 500, -200, 400, -200
-            pin: 18, power, "VDDO2", 100, -1200, 100, -1100
-            pin: 19, output, "OUT1B", 500, -400, 400, -400
-            pin: 20, output, "OUT1", 500, -500, 400, -500
-            pin: 21, power, "VDDO1", 0, -1200, 0, -1100
-            pin: 22, power, "VDDD", -200, -1200, -200, -1100
-            pin: 23, power, "VDDO0", -100, -1200, -100, -1100
-            pin: 24, io, "OUT0_SEL_I2CB", 500, 700, 400, 700
-            pin: 25, power, "GND", 0, 1100, 0, 1000
-            label: params.refdes, -450, -1150, anchor="center", vanchor="center"
+            pin: 1, "CLKIN", "input", -500, -300, -400, -300
+            pin: 2, "CLKINB", "input", -500, -200, -400, -200
+            pin: 3, "XOUT", "output", -500, -700, -400, -700
+            pin: 4, "XIN/REF", "input", -500, -500, -400, -500
+            pin: 5, "VDDA", "power_input", -300, -1200, -300, -1100
+            pin: 6, "CLKSEL", "input", -500, 0, -400, 0
+            pin: 7, "SD/OE", "input", -500, 500, -400, 500
+            pin: 8, "SEL1/SDA", "io", -500, 200, -400, 200
+            pin: 9, "SEL0/SCL", "input", -500, 300, -400, 300
+            pin: 10, "VDDO4", "power_input", 300, -1200, 300, -1100
+            pin: 11, "OUT4", "output", 500, 400, 400, 400
+            pin: 12, "OUT4B", "output", 500, 500, 400, 500
+            pin: 13, "OUT3B", "output", 500, 200, 400, 200
+            pin: 14, "OUT3", "output", 500, 100, 400, 100
+            pin: 15, "VDDO3", "power_input", 200, -1200, 200, -1100
+            pin: 16, "OUT2B", "output", 500, -100, 400, -100
+            pin: 17, "OUT2", "output", 500, -200, 400, -200
+            pin: 18, "VDDO2", "power_input", 100, -1200, 100, -1100
+            pin: 19, "OUT1B", "output", 500, -400, 400, -400
+            pin: 20, "OUT1", "output", 500, -500, 400, -500
+            pin: 21, "VDDO1", "power_input", 0, -1200, 0, -1100
+            pin: 22, "VDDD", "power_input", -200, -1200, -200, -1100
+            pin: 23, "VDDO0", "power_input", -100, -1200, -100, -1100
+            pin: 24, "OUT0_SEL_I2CB", "io", 500, 700, 400, 700
+            pin: 25, "GND", "power_reference", 0, 1100, 0, 1000
+            label: params.refdes, -450, -1150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.8x2.8mm"
             description: "Programmable Clock Generator, I2C interface, 1kHz-350MHz, QFN-24"
@@ -45,14 +45,14 @@ def ABLNO():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -225, -75, "L", -200, -75, "L", -200, -125, "L", -175, -125, "L", -175, -75, "L", -150, -75, "L", -150, -125, "L", -125, -125, "L", -125, -75
-            pin: 1, input, "Vctrl", -400, 0, -300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "RFout", 400, 0, 300, 0
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -350, -250, anchor="center", vanchor="center"
+            pin: 1, "Vctrl", "input", -400, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "RFout", "output", 400, 0, 300, 0
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -350, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Abracon_ABLNO"
             description: "LVCMOS Ultra Low Phase Noise XO / VCXO, Abracon ABLNO"
@@ -65,14 +65,14 @@ def ACONegativexxxMHzNegativeA():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -200, 600, 400
             path: "M", -275, -100, "L", -250, -100, "L", -250, -150, "L", -225, -150, "L", -225, -100, "L", -200, -100, "L", -200, -150, "L", -175, -150, "L", -175, -100
-            pin: 1, input, "Tri-State", -500, 0, -400, 0
-            pin: 7, power, "GND", 0, 300, 0, 200
-            pin: 8, output, "OUT", 300, 0, 200, 0
-            pin: 14, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "Tri-State", "input", -500, 0, -400, 0
+            pin: 7, "GND", "power_reference", 0, 300, 0, 200
+            pin: 8, "OUT", "output", 300, 0, 200, 0
+            pin: 14, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_DIP-14"
             description: "HCMOS Crystal Clock Oscillator, DIP14-style metal package"
@@ -85,14 +85,14 @@ def ASCO():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -225, -100, "L", -200, -100, "L", -200, -150, "L", -175, -150, "L", -175, -100, "L", -150, -100, "L", -150, -150, "L", -125, -150, "L", -125, -100
-            pin: 1, input, "Tri-State", -400, 0, -300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "Tri-State", "input", -400, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Abracon_ASCO-4Pin_1.6x1.2mm"
             description: "Crystal Clock Oscillator, Abracon ASCO"
@@ -105,14 +105,14 @@ def ASDMBNegativexxxMHz():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -175, -100, "L", -150, -100, "L", -150, -150, "L", -125, -150, "L", -125, -100, "L", -100, -100, "L", -100, -150, "L", -75, -150, "L", -75, -100
-            pin: 1, input, "Standby", -400, 0, -300, 0
-            pin: 2, power, "GND", 100, 300, 100, 200
-            pin: 3, output, "Out", 400, 0, 300, 0
-            pin: 4, power, "VDD", 100, -300, 100, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "Standby", "input", -400, 0, -300, 0
+            pin: 2, "GND", "power_reference", 100, 300, 100, 200
+            pin: 3, "Out", "output", 400, 0, 300, 0
+            pin: 4, "VDD", "power_input", 100, -300, 100, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm"
             description: "1.8-3.3V SMD Ultra Miniature Crystal Clock Oscillator, Abracon"
@@ -125,14 +125,14 @@ def ASENegativexxxMHz():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "EN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vdd", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vdd", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
             description: "3.3V CMOS SMD Crystal Clock Oscillator, Abracon"
@@ -145,14 +145,14 @@ def ASVNegativexxxMHz():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "EN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vdd", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vdd", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Abracon_ASV-4Pin_7.0x5.1mm"
             description: "3.3V HCMOS SMD Crystal Clock Oscillator, Abracon"
@@ -165,15 +165,15 @@ def CFPSNegative72():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 0.039
+            line_width: 0.039
             rect: -300, -200, 600, 400
-            lineWidth: 0.02
+            line_width: 0.02
             path: "M", -225, 125, "L", -200, 125, "L", -200, 75, "L", -175, 75, "L", -175, 125, "L", -150, 125, "L", -150, 75, "L", -125, 75, "L", -125, 125
-            pin: 1, input, "EN", -400, 0, -300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "Output", 400, 0, 300, 0
-            pin: 4, power, "+Vs", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -400, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "Output", "output", 400, 0, 300, 0
+            pin: 4, "+Vs", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_IQD_IQXO70-4Pin_7.5x5.0mm"
             description: "500kHz-100MHz 5V Crystal Oscillator, IQD CFPS-72"
@@ -186,17 +186,17 @@ def CVCO55xx():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             arc: -225, -100.107, 25, 0.244, 179.756
             arc: -175, -99.893, 25, 180.244, 359.756
             arc: -125, -100.107, 25, 0.244, 179.756
             arc: -75, -99.893, 25, 180.244, 359.756
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, "Vtune", -400, 0, -300, 0
-            pin: 10, output, "RFout", 400, 0, 300, 0
-            pin: 14, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "Vtune", "passive", -400, 0, -300, 0
+            pin: 10, "RFout", "output", 400, 0, 300, 0
+            pin: 14, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_CK605_LandPatternPL-012"
             description: "Voltage Controlled Oscillator, Crystek, 0.50\" SQ SMD"
@@ -209,14 +209,14 @@ def CXO_DIP14():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
-            pin: 1, input, "EN", -300, 0, -200, 0
-            pin: 7, power, "GND", 0, 300, 0, 200
-            pin: 8, output, "OUT", 300, 0, 200, 0
-            pin: 14, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -300, 0, -200, 0
+            pin: 7, "GND", "power_reference", 0, 300, 0, 200
+            pin: 8, "OUT", "output", 300, 0, 200, 0
+            pin: 14, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_DIP-14"
             description: "Crystal Clock Oscillator, DIP14-style metal package"
@@ -229,14 +229,14 @@ def CXO_DIP8():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
-            pin: 1, input, "EN", -300, 0, -200, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, output, "OUT", 300, 0, 200, 0
-            pin: 8, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -300, 0, -200, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "OUT", "output", 300, 0, 200, 0
+            pin: 8, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_DIP-8"
             description: "Crystal Clock Oscillator, DIP8-style metal package"
@@ -249,14 +249,14 @@ def DFANegativeS11():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 500, 400
             path: "M", 25, 25, "L", 50, 25, "L", 50, -25, "L", 75, -25, "L", 75, 25, "L", 100, 25, "L", 100, -25, "L", 125, -25
-            pin: 1, input, "Vctrl", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "V+", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "Vctrl", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "V+", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Fordahl_DFAS11-4Pin_7.0x5.0mm"
             description: "Temperature compensated Crystal Clock Oscillator"
@@ -269,14 +269,14 @@ def DFANegativeS15():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 500, 400
             path: "M", 25, 25, "L", 50, 25, "L", 50, -25, "L", 75, -25, "L", 75, 25, "L", 100, 25, "L", 100, -25, "L", 125, -25
-            pin: 1, input, "Vctrl", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "V+", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "Vctrl", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "V+", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Fordahl_DFAS15-4Pin_5.0x3.2mm"
             description: "Temperature compensated Crystal Clock Oscillator"
@@ -289,14 +289,14 @@ def DFANegativeS2():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 500, 400
             path: "M", 25, 25, "L", 50, 25, "L", 50, -25, "L", 75, -25, "L", 75, 25, "L", 100, 25, "L", 100, -25, "L", 125, -25
-            pin: 1, input, "Vctrl", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "V+", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "Vctrl", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "V+", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Fordahl_DFAS2-4Pin_7.3x5.1mm"
             description: "Temperature compensated Crystal Clock Oscillator"
@@ -309,14 +309,14 @@ def DFANegativeS3():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 500, 400
             path: "M", 25, 25, "L", 50, 25, "L", 50, -25, "L", 75, -25, "L", 75, 25, "L", 100, 25, "L", 100, -25, "L", 125, -25
-            pin: 1, input, "Vctrl", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "V+", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "Vctrl", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "V+", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Fordahl_DFAS3-4Pin_9.1x7.2mm"
             description: "Temperature compensated Crystal Clock Oscillator"
@@ -329,13 +329,13 @@ def DGOF5S3():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -100, 25, "L", -75, 25, "L", -75, -25, "L", -50, -25, "L", -50, 25, "L", -25, 25, "L", -25, -25, "L", 0, -25, "L", 0, 25
-            pin: 7, power, "GND", 0, 300, 0, 200
-            pin: 8, output, "OUT", 300, 0, 200, 0
-            pin: 14, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 7, "GND", "power_reference", 0, 300, 0, 200
+            pin: 8, "OUT", "output", 300, 0, 200, 0
+            pin: 14, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_DIP-14"
             description: "HCMOS Crystal Clock Oscillator, DIP14-style metal package"
@@ -348,14 +348,14 @@ def ECSNegative2520MVNegativexxxNegativexx():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -175, -100, "L", -150, -100, "L", -150, -150, "L", -125, -150, "L", -125, -100, "L", -100, -100, "L", -100, -150, "L", -75, -150, "L", -75, -100
-            pin: 1, input, "Tri-State", -400, 0, -300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "Tri-State", "input", -400, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm"
             description: "HCMOS Crystal Clock Oscillator, 2.5x2.0 mm SMD"
@@ -368,13 +368,13 @@ def FT5HN():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", 25, -100, "L", 50, -100, "L", 50, -150, "L", 75, -150, "L", 75, -100, "L", 100, -100, "L", 100, -150, "L", 125, -150, "L", 125, -100
-            pin: 1, power, "GND", -100, 300, -100, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "VDD", -100, -300, -100, -200
-            label: params.refdes, 50, -450, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 300, -100, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "VDD", "power_input", -100, -300, -100, -200
+            label: params.refdes, 50, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Fox_FT5H_5.0x3.2mm"
             description: "HCMOS temperature compensated oscillator"
@@ -387,14 +387,14 @@ def FT5HV():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -175, -100, "L", -150, -100, "L", -150, -150, "L", -125, -150, "L", -125, -100, "L", -100, -100, "L", -100, -150, "L", -75, -150, "L", -75, -100
-            pin: 1, input, "VC", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, 200, -450, anchor="center", vanchor="center"
+            pin: 1, "VC", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, 200, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Fox_FT5H_5.0x3.2mm"
             description: "HCMOS temperature compensated voltage controlled oscillator"
@@ -407,14 +407,14 @@ def IQXONegative70():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -40, 30, "L", -30, 30, "L", -30, -30, "L", -10, -30, "L", -10, 30, "L", 10, 30, "L", 10, -30, "L", 30, -30, "L", 30, 30, "L", 40, 30
-            pin: 1, input, "E/B", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "V+", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "E/B", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "V+", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_IQD_IQXO70-4Pin_7.5x5.0mm"
             description: "Crystal Clock Oscillator, SMD package 7.5x5.0mm²"
@@ -427,17 +427,17 @@ def JTOSNegative50():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             arc: -225, -100.107, 25, 0.244, 179.756
             arc: -175, -99.893, 25, 180.244, 359.756
             arc: -125, -100.107, 25, 0.244, 179.756
             arc: -75, -99.893, 25, 180.244, 359.756
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, power, "VCC", 0, -300, 0, -200
-            pin: 5, input, "Vtune", -400, 0, -300, 0
-            pin: 13, output, "RFout", 400, 0, 300, 0
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "VCC", "power_input", 0, -300, 0, -200
+            pin: 5, "Vtune", "input", -400, 0, -300, 0
+            pin: 13, "RFout", "output", 400, 0, 300, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_BK377_LandPatternPL-005"
             description: "Voltage Controlled Oscillator, 25 to 47 MHz, Mini-Circuits BK377"
@@ -450,14 +450,14 @@ def KC2520Z():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", 70, -80, "L", 100, -80, "L", 100, -130, "L", 130, -130, "L", 130, -80, "L", 160, -80, "L", 160, -130, "L", 190, -130, "L", 190, -80
-            pin: 1, input, "INH", -400, 0, -300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "CLK", 400, 0, 300, 0
-            pin: 4, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, 100, -500, anchor="center", vanchor="center"
+            pin: 1, "INH", "input", -400, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "CLK", "output", 400, 0, 300, 0
+            pin: 4, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, 100, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Kyocera_KC2520Z-4Pin_2.5x2.0mm"
             description: "1.8432MHz ~ 125MHz Crystal Oscillator"
@@ -470,13 +470,13 @@ def KT2520KNegativeT():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -180, 20, "L", -150, 20, "L", -150, -30, "L", -120, -30, "L", -120, 20, "L", -90, 20, "L", -90, -30, "L", -60, -30, "L", -60, 20
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "OUT", 300, 0, 200, 0
-            pin: 6, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -160, -240, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "OUT", "output", 300, 0, 200, 0
+            pin: 6, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -160, -240, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Kyocera_2520-6Pin_2.5x2.0mm"
             description: "10-60MHz Temperature Compensated Crystal Oscillator, Kyocera 2520"
@@ -489,15 +489,15 @@ def LTC6905xS5Negative80():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", 125, -50, "L", 150, -50, "L", 150, -100, "L", 175, -100, "L", 175, -50, "L", 200, -50, "L", 200, -100, "L", 225, -100, "L", 225, -50
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "OE", -400, -100, -300, -100
-            pin: 4, input, "DIV", -400, 100, -300, 100
-            pin: 5, output, "OUT", 400, 0, 300, 0
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OE", "input", -400, -100, -300, -100
+            pin: 4, "DIV", "input", -400, 100, -300, 100
+            pin: 5, "OUT", "output", 400, 0, 300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:TSOT-23-5"
             description: "2.7-5.5V 80MHz Precision Fixed Frequency Silicon Oscillator, TSOT-23-5"
@@ -510,13 +510,13 @@ def MAX7375AXR805():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 500, 400
             path: "M", -125, 25, "L", -100, 25, "L", -100, -25, "L", -75, -25, "L", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25
-            pin: 1, power, "V+", 0, -300, 0, -200
-            pin: 2, output, "CLOCK", 400, 0, 300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -100, -250, anchor="center", vanchor="center"
+            pin: 1, "V+", "power_input", 0, -300, 0, -200
+            pin: 2, "CLOCK", "output", 400, 0, 300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -100, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-323_SC-70"
             description: "Silicon Clock Oscillator 8MHz, SC-70-3"
@@ -529,18 +529,18 @@ def MV267():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             arc: -175, -0.107, 25, 0.244, 179.756
             arc: -125, 0.107, 25, 180.244, 359.756
             arc: -75, -0.107, 25, 0.244, 179.756
             arc: -25, 0.107, 25, 180.244, 359.756
-            pin: 1, output, "Uref", -400, -100, -300, -100
-            pin: 2, power, "Us", 0, -300, 0, -200
-            pin: 3, output, "RF", 400, 0, 300, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, input, "Uin", -400, 100, -300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "Uref", "output", -400, -100, -300, -100
+            pin: 2, "Us", "power_input", 0, -300, 0, -200
+            pin: 3, "RF", "output", 400, 0, 300, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "Uin", "input", -400, 100, -300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_OCXO_Morion_MV267"
             description: "5/10 MHz Low Phase-Noise Precision OCXO, Morion MV267"
@@ -553,18 +553,18 @@ def MV317():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             arc: -175, -0.107, 25, 0.244, 179.756
             arc: -125, 0.107, 25, 180.244, 359.756
             arc: -75, -0.107, 25, 0.244, 179.756
             arc: -25, 0.107, 25, 180.244, 359.756
-            pin: 1, output, "Uref", -400, -100, -300, -100
-            pin: 2, power, "Us", 0, -300, 0, -200
-            pin: 3, output, "RF", 400, 0, 300, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, input, "Uin", -400, 100, -300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "Uref", "output", -400, -100, -300, -100
+            pin: 2, "Us", "power_input", 0, -300, 0, -200
+            pin: 3, "RF", "output", 400, 0, 300, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "Uin", "input", -400, 100, -300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_OCXO_Morion_MV317"
             description: "60, 80, 100, 120 & 122.76 MHz OCXO, Morion MV317"
@@ -577,17 +577,17 @@ def NB3N502():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "X1/CLK", -400, -100, -300, -100
-            pin: 2, power, "VDD", 0, -500, 0, -400
-            pin: 3, power, "GND", 0, 500, 0, 400
-            pin: 4, output, "REF", 400, 0, 300, 0
-            pin: 5, output, "CLKOUT", 400, 100, 300, 100
-            pin: 6, input, "S0", -400, 100, -300, 100
-            pin: 7, input, "S1", -400, 200, -300, 200
-            pin: 8, output, "X2", -400, 0, -300, 0
-            label: params.refdes, 100, -600, anchor="center", vanchor="center"
+            pin: 1, "X1/CLK", "input", -400, -100, -300, -100
+            pin: 2, "VDD", "power_input", 0, -500, 0, -400
+            pin: 3, "GND", "power_reference", 0, 500, 0, 400
+            pin: 4, "REF", "output", 400, 0, 300, 0
+            pin: 5, "CLKOUT", "output", 400, 100, 300, 100
+            pin: 6, "S0", "input", -400, 100, -300, 100
+            pin: 7, "S1", "input", -400, 200, -300, 200
+            pin: 8, "X2", "output", -400, 0, -300, 0
+            label: params.refdes, 100, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "3.3V / 5.0V 14 MHz to 190 MHz PLL Clock Multiplier, SOIC-8"
@@ -600,17 +600,17 @@ def NB3N511():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 700
-            pin: 1, input, "X1/ICLK", -400, -200, -300, -200
-            pin: 2, power, "VDD", 0, -500, 0, -400
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, input, "S1", -400, 100, -300, 100
-            pin: 5, output, "CLKOUT", 400, 0, 300, 0
-            pin: 6, input, "S0", -400, 0, -300, 0
-            pin: 7, input, "OE", -400, 200, -300, 200
-            pin: 8, "X2", -400, -100, -300, -100
-            label: params.refdes, 100, -600, anchor="center", vanchor="center"
+            pin: 1, "X1/ICLK", "input", -400, -200, -300, -200
+            pin: 2, "VDD", "power_input", 0, -500, 0, -400
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "S1", "input", -400, 100, -300, 100
+            pin: 5, "CLKOUT", "output", 400, 0, 300, 0
+            pin: 6, "S0", "input", -400, 0, -300, 0
+            pin: 7, "OE", "input", -400, 200, -300, 200
+            pin: 8, "X2", "passive", -400, -100, -300, -100
+            label: params.refdes, 100, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "3.3V / 5.0V 14 MHz to 200 MHz PLL Clock Multiplier, SOIC-8"
@@ -623,14 +623,14 @@ def OCXONegative14():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -200, 600, 400
             path: "M", -275, -75, "L", -250, -75, "L", -250, -125, "L", -225, -125, "L", -225, -75, "L", -200, -75, "L", -200, -125, "L", -175, -125, "L", -175, -75
-            pin: 1, input, "Vcontrol", -500, 0, -400, 0
-            pin: 7, power, "GND", 0, 300, 0, 200
-            pin: 8, output, "OUT", 300, 0, 200, 0
-            pin: 14, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "Vcontrol", "input", -500, 0, -400, 0
+            pin: 7, "GND", "power_reference", 0, 300, 0, 200
+            pin: 8, "OUT", "output", 300, 0, 200, 0
+            pin: 14, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_DIP-14"
             description: "Voltage-Controlled Crystal Clock Oscillator, DIP14-style metal package"
@@ -643,17 +643,17 @@ def OH300():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             arc: -225, -100.107, 25, 0.244, 179.756
             arc: -175, -99.893, 25, 180.244, 359.756
             arc: -125, -100.107, 25, 0.244, 179.756
             arc: -75, -99.893, 25, 180.244, 359.756
-            pin: 1, input, "Vcontrol", -400, 0, -300, 0
-            pin: 3, power, "VCC", 0, -300, 0, -200
-            pin: 4, output, "OUT", 400, 0, 300, 0
-            pin: 7, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "Vcontrol", "input", -400, 0, -300, 0
+            pin: 3, "VCC", "power_input", 0, -300, 0, -200
+            pin: 4, "OUT", "output", 400, 0, 300, 0
+            pin: 7, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_OCXO_ConnorWinfield_OH300"
             description: "100MHz Sinewave output OCXO, low phase-noise, high stability, Connor-Winfield OH300"
@@ -666,14 +666,14 @@ def SGNegative210SED():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
-            pin: 1, input, "OE", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm"
             description: "Crystal Oscillator Low Profile / High Stability SPXO"
@@ -686,14 +686,14 @@ def SGNegative210STF():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
-            pin: 1, input, "~{ST}", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "~{ST}", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm"
             description: "CMOS Crystal Oscillator SPXO"
@@ -706,14 +706,14 @@ def SGNegative3030CM():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
-            pin: 1, power, "VIO", 100, -300, 100, -200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vcc", -100, -300, -100, -200
-            label: params.refdes, -200, 250, anchor="center", vanchor="center"
+            pin: 1, "VIO", "power_input", 100, -300, 100, -200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vcc", "power_input", -100, -300, -100, -200
+            label: params.refdes, -200, 250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG3030CM"
             description: "32.768kHz Crystal Oscillator (SPXO)"
@@ -726,14 +726,14 @@ def SGNegative5032CAN():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "~{ST}", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "~{ST}", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002LB-4Pin_5.0x3.2mm"
             description: "CMOS Clock Oscillator 1 to 75 MHz"
@@ -746,14 +746,14 @@ def SGNegative7050CAN():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "~{ST}", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "~{ST}", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002CA-4Pin_7.0x5.0mm"
             description: "CMOS Clock Oscillator 1 to 75 MHz"
@@ -766,14 +766,14 @@ def SGNegative8002CA():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "OE", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002CA-4Pin_7.0x5.0mm"
             description: "CMOS Clock Oscillator 1 to 125 MHz"
@@ -786,14 +786,14 @@ def SGNegative8002CE():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "OE", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002CE-4Pin_3.2x2.5mm"
             description: "CMOS Clock Oscillator"
@@ -806,14 +806,14 @@ def SGNegative8002DB():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
-            pin: 1, input, "OE", -300, 0, -200, 0
-            pin: 7, power, "GND", 0, 300, 0, 200
-            pin: 8, output, "OUT", 300, 0, 200, 0
-            pin: 14, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -300, 0, -200, 0
+            pin: 7, "GND", "power_reference", 0, 300, 0, 200
+            pin: 8, "OUT", "output", 300, 0, 200, 0
+            pin: 14, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SeikoEpson_SG-8002DB"
             description: "Crystal Clock Oscillator, DIP14-style plastic package"
@@ -826,14 +826,14 @@ def SGNegative8002DC():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
-            pin: 1, input, "OE", -300, 0, -200, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, output, "OUT", 300, 0, 200, 0
-            pin: 8, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -300, 0, -200, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "OUT", "output", 300, 0, 200, 0
+            pin: 8, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SeikoEpson_SG-8002DC"
             description: "Crystal Clock Oscillator, DIP8-style plastic package"
@@ -846,14 +846,14 @@ def SGNegative8002JA():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "OE", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002JA-4Pin_14.0x8.7mm"
             description: "CMOS Clock Oscillator"
@@ -866,14 +866,14 @@ def SGNegative8002JC():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "OE", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002JC-4Pin_10.5x5.0mm"
             description: "CMOS Clock Oscillator"
@@ -886,14 +886,14 @@ def SGNegative8002LB():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "OE", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SeikoEpson_SG8002LB-4Pin_5.0x3.2mm"
             description: "CMOS Clock Oscillator 1 to 125 MHz"
@@ -906,15 +906,15 @@ def Si512A_2_5x3_2mm():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "FS", -400, -100, -300, -100
-            pin: 2, input, "OE", -400, 100, -300, 100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, output, "CLK", 400, 100, 300, 100
-            pin: 6, power, "VDD", 0, -400, 0, -300
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "FS", "input", -400, -100, -300, -100
+            pin: 2, "OE", "input", -400, 100, -300, 100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "CLK", "output", 400, 100, 300, 100
+            pin: 6, "VDD", "power_input", 0, -400, 0, -300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Silicon_Labs_LGA-6_2.5x3.2mm_P1.25mm"
             description: "Dual frequency crystal oscillator (XO) 100 kHz to 250 MHz, Single-ended CMOS output"
@@ -927,15 +927,15 @@ def Si513A_2_5x3_2mm():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "OE", -400, -100, -300, -100
-            pin: 2, input, "FS", -400, 100, -300, 100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, output, "CLK", 400, 100, 300, 100
-            pin: 6, power, "VDD", 0, -400, 0, -300
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -400, -100, -300, -100
+            pin: 2, "FS", "input", -400, 100, -300, 100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "CLK", "output", 400, 100, 300, 100
+            pin: 6, "VDD", "power_input", 0, -400, 0, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_Silicon_Labs_LGA-6_2.5x3.2mm_P1.25mm"
             description: "Dual frequency crystal oscillator (XO) 100 kHz to 250 MHz, Single-ended CMOS output"
@@ -948,30 +948,30 @@ def Si5351ANegativeBNegativeGM():
     return create component:
         pins: 21
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, input, "XA", -600, -700, -500, -700
-            pin: 2, input, "XB", -600, -500, -500, -500
-            pin: 3, input, "A0", -600, 100, -500, 100
-            pin: 4, input, "SCL", -600, 300, -500, 300
-            pin: 5, io, "SDA", -600, 200, -500, 200
-            pin: 6, input, "SSEN", -600, 700, -500, 700
-            pin: 7, input, "OEB", -600, 600, -500, 600
-            pin: 8, output, "CLK3", 600, -100, 500, -100
-            pin: 9, output, "CLK2", 600, -300, 500, -300
-            pin: 10, power, "VDDOB", 0, -900, 0, -800
-            pin: 11, power, "VDDOA", -100, -900, -100, -800
-            pin: 12, output, "CLK1", 600, -500, 500, -500
-            pin: 13, output, "CLK0", 600, -700, 500, -700
-            pin: 14, power, "VDDOD", 200, -900, 200, -800
-            pin: 15, output, "CLK7", 600, 700, 500, 700
-            pin: 16, output, "CLK6", 600, 500, 500, 500
-            pin: 17, output, "CLK5", 600, 300, 500, 300
-            pin: 18, power, "VDDOC", 100, -900, 100, -800
-            pin: 19, output, "CLK4", 600, 100, 500, 100
-            pin: 20, power, "VDD", -200, -900, -200, -800
-            pin: 21, power, "GND", 0, 900, 0, 800
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "XA", "input", -600, -700, -500, -700
+            pin: 2, "XB", "input", -600, -500, -500, -500
+            pin: 3, "A0", "input", -600, 100, -500, 100
+            pin: 4, "SCL", "input", -600, 300, -500, 300
+            pin: 5, "SDA", "io", -600, 200, -500, 200
+            pin: 6, "SSEN", "input", -600, 700, -500, 700
+            pin: 7, "OEB", "input", -600, 600, -500, 600
+            pin: 8, "CLK3", "output", 600, -100, 500, -100
+            pin: 9, "CLK2", "output", 600, -300, 500, -300
+            pin: 10, "VDDOB", "power_input", 0, -900, 0, -800
+            pin: 11, "VDDOA", "power_input", -100, -900, -100, -800
+            pin: 12, "CLK1", "output", 600, -500, 500, -500
+            pin: 13, "CLK0", "output", 600, -700, 500, -700
+            pin: 14, "VDDOD", "power_input", 200, -900, 200, -800
+            pin: 15, "CLK7", "output", 600, 700, 500, 700
+            pin: 16, "CLK6", "output", 600, 500, 500, 500
+            pin: 17, "CLK5", "output", 600, 300, 500, 300
+            pin: 18, "VDDOC", "power_input", 100, -900, 100, -800
+            pin: 19, "CLK4", "output", 600, 100, 500, 100
+            pin: 20, "VDD", "power_input", -200, -900, -200, -800
+            pin: 21, "GND", "power_reference", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
             description: "I2C Programmable Any-Frequency CMOS Clock Generator, QFN-20"
@@ -984,19 +984,19 @@ def Si5351ANegativeBNegativeGT():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, power, "VDD", -100, -500, -100, -400
-            pin: 2, input, "XA", -500, -300, -400, -300
-            pin: 3, input, "XB", -500, -100, -400, -100
-            pin: 4, input, "SCL", -500, 200, -400, 200
-            pin: 5, io, "SDA", -500, 300, -400, 300
-            pin: 6, output, "CLK2", 500, 200, 400, 200
-            pin: 7, power, "VDDO", 100, -500, 100, -400
-            pin: 8, power, "GND", 0, 500, 0, 400
-            pin: 9, output, "CLK1", 500, 0, 400, 0
-            pin: 10, output, "CLK0", 500, -200, 400, -200
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", -100, -500, -100, -400
+            pin: 2, "XA", "input", -500, -300, -400, -300
+            pin: 3, "XB", "input", -500, -100, -400, -100
+            pin: 4, "SCL", "input", -500, 200, -400, 200
+            pin: 5, "SDA", "io", -500, 300, -400, 300
+            pin: 6, "CLK2", "output", 500, 200, 400, 200
+            pin: 7, "VDDO", "power_input", 100, -500, 100, -400
+            pin: 8, "GND", "power_reference", 0, 500, 0, 400
+            pin: 9, "CLK1", "output", 500, 0, 400, 0
+            pin: 10, "CLK0", "output", 500, -200, 400, -200
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "I2C Programmable Any-Frequency CMOS Clock Generator, MSOP-10"
@@ -1009,30 +1009,30 @@ def Si5351BNegativeBNegativeGM():
     return create component:
         pins: 21
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, input, "XA", -600, -700, -500, -700
-            pin: 2, input, "XB", -600, -500, -500, -500
-            pin: 3, input, "VC", -600, -200, -500, -200
-            pin: 4, input, "SCL", -600, 300, -500, 300
-            pin: 5, io, "SDA", -600, 200, -500, 200
-            pin: 6, input, "SSEN", -600, 700, -500, 700
-            pin: 7, input, "OEB", -600, 600, -500, 600
-            pin: 8, output, "CLK3", 600, -100, 500, -100
-            pin: 9, output, "CLK2", 600, -300, 500, -300
-            pin: 10, power, "VDDOB", 0, -900, 0, -800
-            pin: 11, power, "VDDOA", -100, -900, -100, -800
-            pin: 12, output, "CLK1", 600, -500, 500, -500
-            pin: 13, output, "CLK0", 600, -700, 500, -700
-            pin: 14, power, "VDDOD", 200, -900, 200, -800
-            pin: 15, output, "CLK7", 600, 700, 500, 700
-            pin: 16, output, "CLK6", 600, 500, 500, 500
-            pin: 17, output, "CLK5", 600, 300, 500, 300
-            pin: 18, power, "VDDOC", 100, -900, 100, -800
-            pin: 19, output, "CLK4", 600, 100, 500, 100
-            pin: 20, power, "VDD", -200, -900, -200, -800
-            pin: 21, power, "GND", 0, 900, 0, 800
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "XA", "input", -600, -700, -500, -700
+            pin: 2, "XB", "input", -600, -500, -500, -500
+            pin: 3, "VC", "input", -600, -200, -500, -200
+            pin: 4, "SCL", "input", -600, 300, -500, 300
+            pin: 5, "SDA", "io", -600, 200, -500, 200
+            pin: 6, "SSEN", "input", -600, 700, -500, 700
+            pin: 7, "OEB", "input", -600, 600, -500, 600
+            pin: 8, "CLK3", "output", 600, -100, 500, -100
+            pin: 9, "CLK2", "output", 600, -300, 500, -300
+            pin: 10, "VDDOB", "power_input", 0, -900, 0, -800
+            pin: 11, "VDDOA", "power_input", -100, -900, -100, -800
+            pin: 12, "CLK1", "output", 600, -500, 500, -500
+            pin: 13, "CLK0", "output", 600, -700, 500, -700
+            pin: 14, "VDDOD", "power_input", 200, -900, 200, -800
+            pin: 15, "CLK7", "output", 600, 700, 500, 700
+            pin: 16, "CLK6", "output", 600, 500, 500, 500
+            pin: 17, "CLK5", "output", 600, 300, 500, 300
+            pin: 18, "VDDOC", "power_input", 100, -900, 100, -800
+            pin: 19, "CLK4", "output", 600, 100, 500, 100
+            pin: 20, "VDD", "power_input", -200, -900, -200, -800
+            pin: 21, "GND", "power_reference", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
             description: "I2C Programmable Any-Frequency CMOS Clock Generator + VCXO, QFN-20"
@@ -1045,30 +1045,30 @@ def Si5351CNegativeBNegativeGM():
     return create component:
         pins: 21
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, input, "XA", -600, -700, -500, -700
-            pin: 2, input, "XB", -600, -500, -500, -500
-            pin: 3, output, "INTR", -600, 400, -500, 400
-            pin: 4, input, "SCL", -600, 300, -500, 300
-            pin: 5, io, "SDA", -600, 200, -500, 200
-            pin: 6, input, "CLKIN", -600, -200, -500, -200
-            pin: 7, input, "OEB", -600, 600, -500, 600
-            pin: 8, output, "CLK3", 600, -100, 500, -100
-            pin: 9, output, "CLK2", 600, -300, 500, -300
-            pin: 10, power, "VDDOB", 0, -900, 0, -800
-            pin: 11, power, "VDDOA", -100, -900, -100, -800
-            pin: 12, output, "CLK1", 600, -500, 500, -500
-            pin: 13, output, "CLK0", 600, -700, 500, -700
-            pin: 14, power, "VDDOD", 200, -900, 200, -800
-            pin: 15, output, "CLK7", 600, 700, 500, 700
-            pin: 16, output, "CLK6", 600, 500, 500, 500
-            pin: 17, output, "CLK5", 600, 300, 500, 300
-            pin: 18, power, "VDDOC", 100, -900, 100, -800
-            pin: 19, output, "CLK4", 600, 100, 500, 100
-            pin: 20, power, "VDD", -200, -900, -200, -800
-            pin: 21, power, "GND", 0, 900, 0, 800
-            label: params.refdes, -500, -850, anchor="center", vanchor="center"
+            pin: 1, "XA", "input", -600, -700, -500, -700
+            pin: 2, "XB", "input", -600, -500, -500, -500
+            pin: 3, "INTR", "output", -600, 400, -500, 400
+            pin: 4, "SCL", "input", -600, 300, -500, 300
+            pin: 5, "SDA", "io", -600, 200, -500, 200
+            pin: 6, "CLKIN", "input", -600, -200, -500, -200
+            pin: 7, "OEB", "input", -600, 600, -500, 600
+            pin: 8, "CLK3", "output", 600, -100, 500, -100
+            pin: 9, "CLK2", "output", 600, -300, 500, -300
+            pin: 10, "VDDOB", "power_input", 0, -900, 0, -800
+            pin: 11, "VDDOA", "power_input", -100, -900, -100, -800
+            pin: 12, "CLK1", "output", 600, -500, 500, -500
+            pin: 13, "CLK0", "output", 600, -700, 500, -700
+            pin: 14, "VDDOD", "power_input", 200, -900, 200, -800
+            pin: 15, "CLK7", "output", 600, 700, 500, 700
+            pin: 16, "CLK6", "output", 600, 500, 500, 500
+            pin: 17, "CLK5", "output", 600, 300, 500, 300
+            pin: 18, "VDDOC", "power_input", 100, -900, 100, -800
+            pin: 19, "CLK4", "output", 600, 100, 500, 100
+            pin: 20, "VDD", "power_input", -200, -900, -200, -800
+            pin: 21, "GND", "power_reference", 0, 900, 0, 800
+            label: params.refdes, -500, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
             description: "I2C Programmable Any-Frequency CMOS Clock Generator, QFN-20"
@@ -1081,17 +1081,17 @@ def Si570():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             path: "M", -75, 50, "L", -50, 50, "L", -50, -50, "L", 0, -50, "L", 0, 50, "L", 50, 50, "L", 50, -50, "L", 100, -50, "L", 100, 50, "L", 125, 50
-            pin: 2, input, "OE", -500, -100, -400, -100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, output, "CLK+", 500, -100, 400, -100
-            pin: 5, output, "CLK-", 500, 100, 400, 100
-            pin: 6, power, "Vcc", 0, -400, 0, -300
-            pin: 7, io, "SDA", -500, 100, -400, 100
-            pin: 8, input, "SCL", -500, 200, -400, 200
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 2, "OE", "input", -500, -100, -400, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "CLK+", "output", 500, -100, 400, -100
+            pin: 5, "CLK-", "output", 500, 100, 400, 100
+            pin: 6, "Vcc", "power_input", 0, -400, 0, -300
+            pin: 7, "SDA", "io", -500, 100, -400, 100
+            pin: 8, "SCL", "input", -500, 200, -400, 200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SI570_SI571_Standard"
             description: "10 MHZ TO 1.4 GHZ I2C PROGRAMMABLE XO/VCXO"
@@ -1104,18 +1104,18 @@ def Si571():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -350, 900, 700
             path: "M", -75, 50, "L", -50, 50, "L", -50, -50, "L", 0, -50, "L", 0, 50, "L", 50, 50, "L", 50, -50, "L", 100, -50, "L", 100, 50, "L", 125, 50
-            pin: 1, input, "Vc", -600, -200, -450, -200
-            pin: 2, input, "OE", -600, -100, -450, -100
-            pin: 3, power, "GND", 0, 500, 0, 350
-            pin: 4, output, "CLK+", 600, -100, 450, -100
-            pin: 5, output, "CLK-", 600, 100, 450, 100
-            pin: 6, power, "Vcc", 0, -500, 0, -350
-            pin: 7, io, "SDA", -600, 100, -450, 100
-            pin: 8, input, "SCL", -600, 200, -450, 200
-            label: params.refdes, -400, -400, anchor="center", vanchor="center"
+            pin: 1, "Vc", "input", -600, -200, -450, -200
+            pin: 2, "OE", "input", -600, -100, -450, -100
+            pin: 3, "GND", "power_reference", 0, 500, 0, 350
+            pin: 4, "CLK+", "output", 600, -100, 450, -100
+            pin: 5, "CLK-", "output", 600, 100, 450, 100
+            pin: 6, "Vcc", "power_input", 0, -500, 0, -350
+            pin: 7, "SDA", "io", -600, 100, -450, 100
+            pin: 8, "SCL", "input", -600, 200, -450, 200
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SI570_SI571_Standard"
             description: "10 MHZ TO 1.4 GHZ I2C PROGRAMMABLE XO/VCXO"
@@ -1128,14 +1128,14 @@ def SiT8008xxNegative7xNegativexxE():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "OE", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vdd", 0, -300, 0, -200
-            label: params.refdes, 160, -350, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vdd", "power_input", 0, -300, 0, -200
+            label: params.refdes, 160, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_2.0x1.6mm"
             description: "SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.0x1.6mm (with output enable pin)"
@@ -1148,13 +1148,13 @@ def SiT8008xxNegative7xNegativexxN():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vdd", 0, -300, 0, -200
-            label: params.refdes, 160, -350, anchor="center", vanchor="center"
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vdd", "power_input", 0, -300, 0, -200
+            label: params.refdes, 160, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_2.0x1.6mm"
             description: "SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.0x1.6mm (with NC pin)"
@@ -1167,14 +1167,14 @@ def SiT8008xxNegative7xNegativexxS():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "~{ST}", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vdd", 0, -300, 0, -200
-            label: params.refdes, 160, -350, anchor="center", vanchor="center"
+            pin: 1, "~{ST}", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vdd", "power_input", 0, -300, 0, -200
+            label: params.refdes, 160, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_2.0x1.6mm"
             description: "SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 2.0x1.6mm (with standby pin)"
@@ -1187,15 +1187,15 @@ def SiT9365xxNegativexBxNegativexxE():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", 50, 30, "L", 75, 30, "L", 75, -25, "L", 125, -25, "L", 125, 30, "L", 175, 30, "L", 175, -25, "L", 225, -25, "L", 225, 30, "L", 245, 30
-            pin: 1, input, "OE", -400, 0, -300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "OUT+", 400, -100, 300, -100
-            pin: 5, output, "OUT-", 400, 100, 300, 100
-            pin: 6, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "OE", "input", -400, 0, -300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "OUT+", "output", 400, -100, 300, -100
+            pin: 5, "OUT-", "output", 400, 100, 300, 100
+            pin: 6, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SiTime_PQFD-6L_3.2x2.5mm"
             description: "SiTime Standard Frequency Ultra-low Jitter Differential Oscillator, 25-325MHz, PQFD-6, 3.2x2.5mm (with enable pin)"
@@ -1208,14 +1208,14 @@ def SiT9365xxNegativexBxNegativexxN():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", 50, 30, "L", 75, 30, "L", 75, -25, "L", 125, -25, "L", 125, 30, "L", 175, 30, "L", 175, -25, "L", 225, -25, "L", 225, 30, "L", 245, 30
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "OUT+", 400, -100, 300, -100
-            pin: 5, output, "OUT-", 400, 100, 300, 100
-            pin: 6, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "OUT+", "output", 400, -100, 300, -100
+            pin: 5, "OUT-", "output", 400, 100, 300, 100
+            pin: 6, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SiTime_PQFD-6L_3.2x2.5mm"
             description: "SiTime Standard Frequency Ultra-low Jitter Differential Oscillator, 25-325MHz, PQFD-6, 3.2x2.5mm"
@@ -1228,18 +1228,18 @@ def TCXO3():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -300, 900, 500
             path: "M", -100, 0, "L", -75, 0, "L", -75, -100, "L", -25, -100, "L", -25, 0, "L", 25, 0, "L", 25, -100, "L", 75, -100, "L", 75, 0, "L", 100, 0
-            pin: 1, output, "FREQ", 500, -100, 400, -100
-            pin: 3, power, "URef", -200, -400, -200, -300
-            pin: 10, power, "GND", -200, 300, -200, 200
-            pin: 11, power, "GND", -100, 300, -100, 200
-            pin: 12, power, "GND", 0, 300, 0, 200
-            pin: 15, power, "+5V", 0, -400, 0, -300
-            pin: 18, input, "Vctrl", -600, -100, -500, -100
-            pin: 23, power, "GND", 100, 300, 100, 200
-            label: params.refdes, 325, -450, anchor="center", vanchor="center"
+            pin: 1, "FREQ", "output", 500, -100, 400, -100
+            pin: 3, "URef", "power_output", -200, -400, -200, -300
+            pin: 10, "GND", "power_reference", -200, 300, -200, 200
+            pin: 11, "GND", "power_reference", -100, 300, -100, 200
+            pin: 12, "GND", "power_reference", 0, 300, 0, 200
+            pin: 15, "+5V", "power_input", 0, -400, 0, -300
+            pin: 18, "Vctrl", "input", -600, -100, -500, -100
+            pin: 23, "GND", "power_reference", 100, 300, 100, 200
+            label: params.refdes, 325, -450, anchor="middle", vanchor="middle"
         params:
             description: "Temperature compensated crystal oscillator"
             datasheet: "http://www.hcelectronics.cz/PDF/TCXO3_A.pdf"
@@ -1251,13 +1251,13 @@ def TG2520SMNNegativexx_xxxxxxMhzNegativexxxxNM():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -75, 25, "L", -50, 25, "L", -50, -25, "L", -25, -25, "L", -25, 25, "L", 0, 25, "L", 0, -25, "L", 25, -25, "L", 25, 25
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_SeikoEpson_TG2520SMN-xxx-xxxxxx-4Pin_2.5x2.0mm"
             description: "Crystal Oscillator Low Profile / High Stability TCXO"
@@ -1270,14 +1270,14 @@ def TXCNegative7C():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "EN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "Vdd", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "Vdd", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_TXC_7C-4Pin_5.0x3.2mm"
             description: "CMOS SMD Crystal Clock Oscillator, TXC"
@@ -1290,14 +1290,14 @@ def VCNegative81():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -200, 600, 400
             path: "M", -275, -75, "L", -250, -75, "L", -250, -125, "L", -225, -125, "L", -225, -75, "L", -200, -75, "L", -200, -125, "L", -175, -125, "L", -175, -75
-            pin: 1, input, "Vcontrol", -500, 0, -400, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, output, "OUT", 300, 0, 200, 0
-            pin: 8, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "Vcontrol", "input", -500, 0, -400, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "OUT", "output", 300, 0, 200, 0
+            pin: 8, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_DIP-8"
             description: "Voltage-Controlled Crystal Clock Oscillator, DIP8-style metal package"
@@ -1310,14 +1310,14 @@ def XO32():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", -50, 30, "L", -40, 30, "L", -40, -30, "L", -20, -30, "L", -20, 30, "L", 0, 30, "L", 0, -30, "L", 20, -30, "L", 20, 30, "L", 30, 30
-            pin: 1, input, "EN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "V+", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "V+", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_EuroQuartz_XO32-4Pin_3.2x2.5mm"
             description: "HCMOS Clock Oscillator"
@@ -1330,14 +1330,14 @@ def XO53():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", 30, 30, "L", 20, 30, "L", 20, -30, "L", 0, -30, "L", 0, 30, "L", -20, 30, "L", -20, -30, "L", -40, -30, "L", -40, 30, "L", -50, 30
-            pin: 1, input, "EN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "V+", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "V+", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_EuroQuartz_XO53-4Pin_5.0x3.2mm"
             description: "Low Power Consumption Clock Oscillator"
@@ -1350,14 +1350,14 @@ def XO91():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             path: "M", 30, 30, "L", 20, 30, "L", 20, -30, "L", 0, -30, "L", 0, 30, "L", -20, 30, "L", -20, -30, "L", -40, -30, "L", -40, 30, "L", -50, 30
-            pin: 1, input, "EN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 300, 0, 200, 0
-            pin: 4, power, "V+", 0, -300, 0, -200
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 300, 0, 200, 0
+            pin: 4, "V+", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_EuroQuartz_XO91-4Pin_7.0x5.0mm"
             description: "HCMOS Clock Oscillator"
@@ -1370,15 +1370,15 @@ def XUX51():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -200, -100, "L", -175, -100, "L", -175, -150, "L", -150, -150, "L", -150, -100, "L", -125, -100, "L", -125, -150, "L", -100, -150, "L", -100, -100
-            pin: 1, input, "E/D", -400, 0, -300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "OUT", 400, 0, 300, 0
-            pin: 5, output, "OUT2", 400, 100, 300, 100
-            pin: 6, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "E/D", "input", -400, 0, -300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "OUT", "output", 400, 0, 300, 0
+            pin: 5, "OUT2", "output", 400, 100, 300, 100
+            pin: 6, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm"
             description: "Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output"
@@ -1391,15 +1391,15 @@ def XUX71():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -200, -100, "L", -175, -100, "L", -175, -150, "L", -150, -150, "L", -150, -100, "L", -125, -100, "L", -125, -150, "L", -100, -150, "L", -100, -100
-            pin: 1, input, "E/D", -400, 0, -300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "OUT", 400, 0, 300, 0
-            pin: 5, output, "OUT2", 400, 100, 300, 100
-            pin: 6, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "E/D", "input", -400, 0, -300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "OUT", "output", 400, 0, 300, 0
+            pin: 5, "OUT2", "output", 400, 100, 300, 100
+            pin: 6, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_IDT_JU6-6_7.0x5.0mm_P2.54mm"
             description: "Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output"
@@ -1412,15 +1412,15 @@ def XUY51():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -200, -100, "L", -175, -100, "L", -175, -150, "L", -150, -150, "L", -150, -100, "L", -125, -100, "L", -125, -150, "L", -100, -150, "L", -100, -100
-            pin: 2, input, "E/D", -400, 0, -300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "OUT", 400, 0, 300, 0
-            pin: 5, output, "OUT2", 400, 100, 300, 100
-            pin: 6, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 2, "E/D", "input", -400, 0, -300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "OUT", "output", 400, 0, 300, 0
+            pin: 5, "OUT2", "output", 400, 100, 300, 100
+            pin: 6, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm"
             description: "Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output"
@@ -1433,15 +1433,15 @@ def XUY71():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             path: "M", -200, -100, "L", -175, -100, "L", -175, -150, "L", -150, -150, "L", -150, -100, "L", -125, -100, "L", -125, -150, "L", -100, -150, "L", -100, -100
-            pin: 2, input, "E/D", -400, 0, -300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, output, "OUT", 400, 0, 300, 0
-            pin: 5, output, "OUT2", 400, 100, 300, 100
-            pin: 6, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 2, "E/D", "input", -400, 0, -300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "OUT", "output", 400, 0, 300, 0
+            pin: 5, "OUT2", "output", 400, 100, 300, 100
+            pin: 6, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Oscillator:Oscillator_SMD_IDT_JU6-6_7.0x5.0mm_P2.54mm"
             description: "Low phase noise, quartz-based PLL oscillator, 0.016-1500 MHz, complementary output"

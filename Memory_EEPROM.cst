@@ -5,14 +5,14 @@ def _24AA02NegativeOT():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "SCL", 400, 0, 300, 0
-            pin: 2, power, "V_{SS}", 0, 300, 0, 200
-            pin: 3, io, "SDA", 400, -100, 300, -100
-            pin: 4, power, "V_{CC}", 0, -300, 0, -200
-            pin: 5, input, "WP", -400, 0, -300, 0
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", 400, 0, 300, 0
+            pin: 2, "V_{SS}", "power_input", 0, 300, 0, 200
+            pin: 3, "SDA", "io", 400, -100, 300, -100
+            pin: 4, "V_{CC}", "power_input", 0, -300, 0, -200
+            pin: 5, "WP", "input", -400, 0, -300, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "I2C Serial EEPROM, 2Kb, SOT-23"
@@ -25,15 +25,15 @@ def _24AA025ENegativeOT():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "SCL", 400, 0, 300, 0
-            pin: 2, power, "V_{SS}", 0, 300, 0, 200
-            pin: 3, io, "SDA", 400, -100, 300, -100
-            pin: 4, input, "A1", -400, 0, -300, 0
-            pin: 5, input, "A0", -400, -100, -300, -100
-            pin: 6, power, "V_{CC}", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", 400, 0, 300, 0
+            pin: 2, "V_{SS}", "power_input", 0, 300, 0, 200
+            pin: 3, "SDA", "io", 400, -100, 300, -100
+            pin: 4, "A1", "input", -400, 0, -300, 0
+            pin: 5, "A0", "input", -400, -100, -300, -100
+            pin: 6, "V_{CC}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "I2C Serial EEPROM with EUI-48 or EUI-64, 2Kb, SOT-23-6"
@@ -46,16 +46,16 @@ def _24AA025ENegativeSN():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "A0", -400, -100, -300, -100
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "V_{SS}", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 8, power, "V_{CC}", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -400, -100, -300, -100
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "V_{SS}", "power_input", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 8, "V_{CC}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "I2C Serial EEPROM with EUI-48 or EUI-64, 2Kb, SOIC-8"
@@ -68,13 +68,13 @@ def _24AA02ENegativeOT():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "SCL", 400, 0, 300, 0
-            pin: 2, power, "V_{SS}", 0, 300, 0, 200
-            pin: 3, io, "SDA", 400, -100, 300, -100
-            pin: 4, power, "V_{CC}", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", 400, 0, 300, 0
+            pin: 2, "V_{SS}", "power_input", 0, 300, 0, 200
+            pin: 3, "SDA", "io", 400, -100, 300, -100
+            pin: 4, "V_{CC}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "I2C Serial EEPROM with EUI-48 or EUI-64, 2Kb, SOT-23-5"
@@ -87,13 +87,13 @@ def _24AA02ENegativeSN():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 4, power, "V_{SS}", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 8, power, "V_{CC}", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 4, "V_{SS}", "power_input", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 8, "V_{CC}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "I2C Serial EEPROM with EUI-48 or EUI-64, 2Kb, SOIC-8"
@@ -106,17 +106,17 @@ def _24LC16():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "A0", -400, -100, -300, -100
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -400, -100, -300, -100
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             description: "I2C Serial EEPROM, 16Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21703d.pdf"
@@ -128,17 +128,17 @@ def _25CSM04xxSN():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "~{CS}", -400, 100, -300, 100
-            pin: 2, io, "SO", 400, 100, 300, 100
-            pin: 3, input, "~{WP}", -400, -100, -300, -100
-            pin: 4, power, "V_{SS}", 0, 300, 0, 200
-            pin: 5, input, "SI", 400, 0, 300, 0
-            pin: 6, input, "SCK", 400, -100, 300, -100
-            pin: 7, input, "~{HOLD}", -400, 0, -300, 0
-            pin: 8, power, "V_{CC}", 0, -300, 0, -200
-            label: params.refdes, 77.004, -350, anchor="center", vanchor="center"
+            pin: 1, "~{CS}", "input", -400, 100, -300, 100
+            pin: 2, "SO", "io", 400, 100, 300, 100
+            pin: 3, "~{WP}", "input", -400, -100, -300, -100
+            pin: 4, "V_{SS}", "power_input", 0, 300, 0, 200
+            pin: 5, "SI", "input", 400, 0, 300, 0
+            pin: 6, "SCK", "input", 400, -100, 300, -100
+            pin: 7, "~{HOLD}", "input", -400, 0, -300, 0
+            pin: 8, "V_{CC}", "power_input", 0, -300, 0, -200
+            label: params.refdes, 77.004, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "4Mbit SPI Serial EEPROM, SOIC-8"
@@ -151,17 +151,17 @@ def _25LCxxx():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "~{CS}", -400, 100, -300, 100
-            pin: 2, io, "MISO", 400, 100, 300, 100
-            pin: 3, input, "~{WP}", -400, -100, -300, -100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, input, "MOSI", 400, 0, 300, 0
-            pin: 6, input, "SCK", 400, -100, 300, -100
-            pin: 7, input, "~{HOLD}", -400, 0, -300, 0
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "~{CS}", "input", -400, 100, -300, 100
+            pin: 2, "MISO", "io", 400, 100, 300, 100
+            pin: 3, "~{WP}", "input", -400, -100, -300, -100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "MOSI", "input", 400, 0, 300, 0
+            pin: 6, "SCK", "input", 400, -100, 300, -100
+            pin: 7, "~{HOLD}", "input", -400, 0, -300, 0
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             description: "SPI Serial EEPROM, DIP-8/SOIC-8/TSSOP-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21832H.pdf"
@@ -173,17 +173,17 @@ def _25LCxxxNegativeMC():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "~{CS}", -400, 100, -300, 100
-            pin: 2, io, "MISO", 400, 100, 300, 100
-            pin: 3, input, "~{WP}", -400, -100, -300, -100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, input, "MOSI", 400, 0, 300, 0
-            pin: 6, input, "SCK", 400, -100, 300, -100
-            pin: 7, input, "~{HOLD}", -400, 0, -300, 0
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "~{CS}", "input", -400, 100, -300, 100
+            pin: 2, "MISO", "io", 400, 100, 300, 100
+            pin: 3, "~{WP}", "input", -400, -100, -300, -100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "MOSI", "input", 400, 0, 300, 0
+            pin: 6, "SCK", "input", 400, -100, 300, -100
+            pin: 7, "~{HOLD}", "input", -400, 0, -300, 0
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.75x1.45mm"
             description: "SPI Serial EEPROM, DFN8"
@@ -196,37 +196,37 @@ def _28C256():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -1000, 600, 2000
-            pin: 1, input, "A14", -400, 500, -300, 500
-            pin: 2, input, "A12", -400, 300, -300, 300
-            pin: 3, input, "A7", -400, -200, -300, -200
-            pin: 4, input, "A6", -400, -300, -300, -300
-            pin: 5, input, "A5", -400, -400, -300, -400
-            pin: 6, input, "A4", -400, -500, -300, -500
-            pin: 7, input, "A3", -400, -600, -300, -600
-            pin: 8, input, "A2", -400, -700, -300, -700
-            pin: 9, input, "A1", -400, -800, -300, -800
-            pin: 10, input, "A0", -400, -900, -300, -900
-            pin: 11, io, "D0", 400, -900, 300, -900
-            pin: 12, io, "D1", 400, -800, 300, -800
-            pin: 13, io, "D2", 400, -700, 300, -700
-            pin: 14, power, "GND", 0, 1100, 0, 1000
-            pin: 15, io, "D3", 400, -600, 300, -600
-            pin: 16, io, "D4", 400, -500, 300, -500
-            pin: 17, io, "D5", 400, -400, 300, -400
-            pin: 18, io, "D6", 400, -300, 300, -300
-            pin: 19, io, "D7", 400, -200, 300, -200
-            pin: 20, input, "~{CS}", -400, 900, -300, 900
-            pin: 21, input, "A10", -400, 100, -300, 100
-            pin: 22, input, "~{OE}", -400, 800, -300, 800
-            pin: 23, input, "A11", -400, 200, -300, 200
-            pin: 24, input, "A9", -400, 0, -300, 0
-            pin: 25, input, "A8", -400, -100, -300, -100
-            pin: 26, input, "A13", -400, 400, -300, 400
-            pin: 27, input, "~{WE}", -400, 700, -300, 700
-            pin: 28, power, "VCC", 0, -1100, 0, -1000
-            label: params.refdes, -300, -1050, anchor="center", vanchor="center"
+            pin: 1, "A14", "input", -400, 500, -300, 500
+            pin: 2, "A12", "input", -400, 300, -300, 300
+            pin: 3, "A7", "input", -400, -200, -300, -200
+            pin: 4, "A6", "input", -400, -300, -300, -300
+            pin: 5, "A5", "input", -400, -400, -300, -400
+            pin: 6, "A4", "input", -400, -500, -300, -500
+            pin: 7, "A3", "input", -400, -600, -300, -600
+            pin: 8, "A2", "input", -400, -700, -300, -700
+            pin: 9, "A1", "input", -400, -800, -300, -800
+            pin: 10, "A0", "input", -400, -900, -300, -900
+            pin: 11, "D0", "io", 400, -900, 300, -900
+            pin: 12, "D1", "io", 400, -800, 300, -800
+            pin: 13, "D2", "io", 400, -700, 300, -700
+            pin: 14, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 15, "D3", "io", 400, -600, 300, -600
+            pin: 16, "D4", "io", 400, -500, 300, -500
+            pin: 17, "D5", "io", 400, -400, 300, -400
+            pin: 18, "D6", "io", 400, -300, 300, -300
+            pin: 19, "D7", "io", 400, -200, 300, -200
+            pin: 20, "~{CS}", "input", -400, 900, -300, 900
+            pin: 21, "A10", "input", -400, 100, -300, 100
+            pin: 22, "~{OE}", "input", -400, 800, -300, 800
+            pin: 23, "A11", "input", -400, 200, -300, 200
+            pin: 24, "A9", "input", -400, 0, -300, 0
+            pin: 25, "A8", "input", -400, -100, -300, -100
+            pin: 26, "A13", "input", -400, 400, -300, 400
+            pin: 27, "~{WE}", "input", -400, 700, -300, 700
+            pin: 28, "VCC", "power_input", 0, -1100, 0, -1000
+            label: params.refdes, -300, -1050, anchor="middle", vanchor="middle"
         params:
             description: "Paged Parallel EEPROM 256Kb (32K x 8), DIP-28/SOIC-28"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/doc0006.pdf"
@@ -238,15 +238,15 @@ def _93AAxxA():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "CS", -400, -100, -300, -100
-            pin: 2, input, "SCLK", 400, -100, 300, -100
-            pin: 3, input, "DI", 400, 0, 300, 0
-            pin: 4, io, "DO", 400, 100, 300, 100
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "CS", "input", -400, -100, -300, -100
+            pin: 2, "SCLK", "input", 400, -100, 300, -100
+            pin: 3, "DI", "input", 400, 0, 300, 0
+            pin: 4, "DO", "io", 400, 100, 300, 100
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             description: "Serial EEPROM, 93 Series, 1.8V, DIP-8/SOIC-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20001749K.pdf"
@@ -258,15 +258,15 @@ def _93AAxxATNegativexOT():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, io, "DO", 400, 100, 300, 100
-            pin: 2, power, "Vss", 0, 300, 0, 200
-            pin: 3, input, "DI", 400, 0, 300, 0
-            pin: 4, input, "CLK", 400, -100, 300, -100
-            pin: 5, input, "CS", -400, -100, -300, -100
-            pin: 6, power, "Vcc", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "DO", "io", 400, 100, 300, 100
+            pin: 2, "Vss", "power_reference", 0, 300, 0, 200
+            pin: 3, "DI", "input", 400, 0, 300, 0
+            pin: 4, "CLK", "input", 400, -100, 300, -100
+            pin: 5, "CS", "input", -400, -100, -300, -100
+            pin: 6, "Vcc", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Serial EEPROM, 93 Series, 8-bit word, 1.8V, SOT-23-6"
@@ -279,16 +279,16 @@ def _93AAxxC():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "CS", -400, -100, -300, -100
-            pin: 2, input, "SCLK", 400, -100, 300, -100
-            pin: 3, input, "DI", 400, 0, 300, 0
-            pin: 4, io, "DO", 400, 100, 300, 100
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 6, input, "ORG", -400, 0, -300, 0
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "CS", "input", -400, -100, -300, -100
+            pin: 2, "SCLK", "input", 400, -100, 300, -100
+            pin: 3, "DI", "input", 400, 0, 300, 0
+            pin: 4, "DO", "io", 400, 100, 300, 100
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 6, "ORG", "input", -400, 0, -300, 0
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             description: "Serial EEPROM, 93 Series, with ORG Pin, 1.8V, DIP-8/SOIC-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20001749K.pdf"
@@ -300,15 +300,15 @@ def _93CxxA():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "CS", -400, -100, -300, -100
-            pin: 2, input, "SCLK", 400, -100, 300, -100
-            pin: 3, input, "DI", 400, 0, 300, 0
-            pin: 4, io, "DO", 400, 100, 300, 100
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "CS", "input", -400, -100, -300, -100
+            pin: 2, "SCLK", "input", 400, -100, 300, -100
+            pin: 3, "DI", "input", 400, 0, 300, 0
+            pin: 4, "DO", "io", 400, 100, 300, 100
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             description: "Serial EEPROM, 93 Series, 5.0V, DIP-8/SOIC-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20001749K.pdf"
@@ -320,16 +320,16 @@ def _93CxxC():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "CS", -400, -100, -300, -100
-            pin: 2, input, "SCLK", 400, -100, 300, -100
-            pin: 3, input, "DI", 400, 0, 300, 0
-            pin: 4, io, "DO", 400, 100, 300, 100
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 6, input, "ORG", -400, 0, -300, 0
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "CS", "input", -400, -100, -300, -100
+            pin: 2, "SCLK", "input", 400, -100, 300, -100
+            pin: 3, "DI", "input", 400, 0, 300, 0
+            pin: 4, "DO", "io", 400, 100, 300, 100
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 6, "ORG", "input", -400, 0, -300, 0
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             description: "Serial EEPROM, 93 Series, with ORG Pin, 5.0V, DIP-8/SOIC-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20001749K.pdf"
@@ -341,15 +341,15 @@ def _93LCxxA():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "CS", -400, -100, -300, -100
-            pin: 2, input, "SCLK", 400, -100, 300, -100
-            pin: 3, input, "DI", 400, 0, 300, 0
-            pin: 4, io, "DO", 400, 100, 300, 100
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "CS", "input", -400, -100, -300, -100
+            pin: 2, "SCLK", "input", 400, -100, 300, -100
+            pin: 3, "DI", "input", 400, 0, 300, 0
+            pin: 4, "DO", "io", 400, 100, 300, 100
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             description: "Serial EEPROM, 93 Series, 2.5V, DIP-8/SOIC-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20001749K.pdf"
@@ -361,15 +361,15 @@ def _93LCxxAxxOT():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, io, "DO", 400, 100, 300, 100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, input, "DI", 400, 0, 300, 0
-            pin: 4, input, "CLK", 400, -100, 300, -100
-            pin: 5, input, "CS", -400, -100, -300, -100
-            pin: 6, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "DO", "io", 400, 100, 300, 100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "DI", "input", 400, 0, 300, 0
+            pin: 4, "CLK", "input", 400, -100, 300, -100
+            pin: 5, "CS", "input", -400, -100, -300, -100
+            pin: 6, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Serial EEPROM, 93 Series, 2.5V, SOT-23-6"
@@ -382,16 +382,16 @@ def _93LCxxC():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "CS", -400, -100, -300, -100
-            pin: 2, input, "SCLK", 400, -100, 300, -100
-            pin: 3, input, "DI", 400, 0, 300, 0
-            pin: 4, io, "DO", 400, 100, 300, 100
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 6, input, "ORG", -400, 0, -300, 0
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "CS", "input", -400, -100, -300, -100
+            pin: 2, "SCLK", "input", 400, -100, 300, -100
+            pin: 3, "DI", "input", 400, 0, 300, 0
+            pin: 4, "DO", "io", 400, 100, 300, 100
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 6, "ORG", "input", -400, 0, -300, 0
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             description: "Serial EEPROM, 93 Series, with ORG Pin, 2.5V, DIP-8/SOIC-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20001749K.pdf"
@@ -403,17 +403,17 @@ def AT24CS01NegativeMAHM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "A0", -400, -100, -300, -100
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -400, -100, -300, -100
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm"
             description: "I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, UDFN8"
@@ -426,17 +426,17 @@ def AT24CS01NegativeSSHM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "A0", -400, -100, -300, -100
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -400, -100, -300, -100
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, SO8"
@@ -449,14 +449,14 @@ def AT24CS01NegativeSTUM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "SCL", 400, 0, 300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, io, "SDA", 400, -100, 300, -100
-            pin: 4, power, "VCC", 0, -300, 0, -200
-            pin: 5, input, "WP", 400, 100, 300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", 400, 0, 300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "SDA", "io", 400, -100, 300, -100
+            pin: 4, "VCC", "power_input", 0, -300, 0, -200
+            pin: 5, "WP", "input", 400, 100, 300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, SOT-23-5"
@@ -469,17 +469,17 @@ def AT24CS01NegativeXHM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "A0", -400, -100, -300, -100
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -400, -100, -300, -100
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
             description: "I2C Serial EEPROM, 1Kb (128x8) with Unique Serial Number, TSSOP8"
@@ -492,16 +492,16 @@ def AT24CS04NegativeMAHM():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm"
             description: "I2C Serial EEPROM, 4Kb (512x8) with Unique Serial Number, UDFN8"
@@ -514,16 +514,16 @@ def AT24CS04NegativeSSHM():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "I2C Serial EEPROM, 4Kb (512x8) with Unique Serial Number, SO8"
@@ -536,16 +536,16 @@ def AT24CS04NegativeXHM():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
             description: "I2C Serial EEPROM, 4Kb (512x8) with Unique Serial Number, TSSOP8"
@@ -558,15 +558,15 @@ def AT24CS08NegativeMAHM():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm"
             description: "I2C Serial EEPROM, 8Kb (1024x8) with Unique Serial Number, UDFN8"
@@ -579,15 +579,15 @@ def AT24CS08NegativeSSHM():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "I2C Serial EEPROM, 8Kb (1024x8) with Unique Serial Number, SO8"
@@ -600,15 +600,15 @@ def AT24CS08NegativeXHM():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
             description: "I2C Serial EEPROM, 8Kb (1024x8) with Unique Serial Number, TSSOP8"
@@ -621,14 +621,14 @@ def AT24CS16NegativeMAHM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm"
             description: "I2C Serial EEPROM, 16Kb (2048x8) with Unique Serial Number, UDFN8"
@@ -641,14 +641,14 @@ def AT24CS16NegativeSSHM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "I2C Serial EEPROM, 16Kb (2048x8) with Unique Serial Number, SO8"
@@ -661,14 +661,14 @@ def AT24CS16NegativeXHM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
             description: "I2C Serial EEPROM, 16Kb (2048x8) with Unique Serial Number, TSSOP8"
@@ -681,17 +681,17 @@ def AT24CS32NegativeSSHM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "A0", -400, -100, -300, -100
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -400, -100, -300, -100
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "I2C Serial EEPROM, 32Kb (4096x8) with Unique Serial Number, SO8"
@@ -704,17 +704,17 @@ def AT24CS32NegativeXHM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "A0", -400, -100, -300, -100
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -400, -100, -300, -100
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
             description: "I2C Serial EEPROM, 32Kb (4096x8) with Unique Serial Number, TSSOP8"
@@ -727,17 +727,17 @@ def AT24CS64NegativeSSHM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "A0", -400, -100, -300, -100
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -400, -100, -300, -100
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "I2C Serial EEPROM, 64Kb (8192x8) with Unique Serial Number, SO8"
@@ -750,17 +750,17 @@ def AT24CS64NegativeXHM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "A0", -400, -100, -300, -100
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -400, -100, -300, -100
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
             description: "I2C Serial EEPROM, 64Kb (8192x8) with Unique Serial Number, TSSOP8"
@@ -773,16 +773,16 @@ def CAT24M01L():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, 100, -350, anchor="center", vanchor="center"
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "1 Mb I2C CMOS Serial EEPROM, DIP-8"
@@ -795,16 +795,16 @@ def CAT24M01W():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, 100, -350, anchor="center", vanchor="center"
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "1 Mb I2C CMOS Serial EEPROM, SOIC-8 (150 mil)"
@@ -817,16 +817,16 @@ def CAT24M01X():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, 100, -350, anchor="center", vanchor="center"
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
             description: "1 Mb I2C CMOS Serial EEPROM, SOIC-8 (208 mil)"
@@ -839,16 +839,16 @@ def CAT24M01Y():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, 100, -350, anchor="center", vanchor="center"
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
             description: "1 Mb I2C CMOS Serial EEPROM, TSSOP-8"
@@ -861,11 +861,11 @@ def DS2431():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, io, "IO", 400, 0, 300, 0
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "IO", "io", 400, 0, 300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "1024-bit, 1-Wire® EEPROM chip, TO-92"
@@ -878,11 +878,11 @@ def DS2431P():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, io, "IO", 400, 0, 300, 0
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "IO", "io", 400, 0, 300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO_J-Lead:TSOC-6_3.76x3.94mm_P1.27mm"
             description: "1024-bit, 1-Wire® EEPROM chip, TSOC-6"
@@ -895,11 +895,11 @@ def DS2431Q():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 2, io, "IO", 400, 0, 300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 2, "IO", "io", 400, 0, 300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Maxim_TDFN-6-1EP_3x3mm_P0.95mm_EP1.5x2.3mm"
             description: "1024-bit, 1-Wire® EEPROM chip, TDFN"
@@ -912,35 +912,35 @@ def KM28C64A():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -1000, 600, 2000
-            pin: 2, input, "A12", -400, 300, -300, 300
-            pin: 3, input, "A7", -400, -200, -300, -200
-            pin: 4, input, "A6", -400, -300, -300, -300
-            pin: 5, input, "A5", -400, -400, -300, -400
-            pin: 6, input, "A4", -400, -500, -300, -500
-            pin: 7, input, "A3", -400, -600, -300, -600
-            pin: 8, input, "A2", -400, -700, -300, -700
-            pin: 9, input, "A1", -400, -800, -300, -800
-            pin: 10, input, "A0", -400, -900, -300, -900
-            pin: 11, io, "I/O0", 400, -900, 300, -900
-            pin: 12, io, "I/O1", 400, -800, 300, -800
-            pin: 13, io, "I/O2", 400, -700, 300, -700
-            pin: 14, power, "GND", 0, 1100, 0, 1000
-            pin: 15, io, "I/O3", 400, -600, 300, -600
-            pin: 16, io, "I/O4", 400, -500, 300, -500
-            pin: 17, io, "I/O5", 400, -400, 300, -400
-            pin: 18, io, "I/O6", 400, -300, 300, -300
-            pin: 19, io, "I/O7", 400, -200, 300, -200
-            pin: 20, input, "~{CE}", -400, 900, -300, 900
-            pin: 21, input, "A10", -400, 100, -300, 100
-            pin: 22, input, "~{OE}", -400, 800, -300, 800
-            pin: 23, input, "A11", -400, 200, -300, 200
-            pin: 24, input, "A9", -400, 0, -300, 0
-            pin: 25, input, "A8", -400, -100, -300, -100
-            pin: 27, input, "~{WE}", -400, 700, -300, 700
-            pin: 28, power, "VCC", 0, -1100, 0, -1000
-            label: params.refdes, -300, -1050, anchor="center", vanchor="center"
+            pin: 2, "A12", "input", -400, 300, -300, 300
+            pin: 3, "A7", "input", -400, -200, -300, -200
+            pin: 4, "A6", "input", -400, -300, -300, -300
+            pin: 5, "A5", "input", -400, -400, -300, -400
+            pin: 6, "A4", "input", -400, -500, -300, -500
+            pin: 7, "A3", "input", -400, -600, -300, -600
+            pin: 8, "A2", "input", -400, -700, -300, -700
+            pin: 9, "A1", "input", -400, -800, -300, -800
+            pin: 10, "A0", "input", -400, -900, -300, -900
+            pin: 11, "I/O0", "io", 400, -900, 300, -900
+            pin: 12, "I/O1", "io", 400, -800, 300, -800
+            pin: 13, "I/O2", "io", 400, -700, 300, -700
+            pin: 14, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 15, "I/O3", "io", 400, -600, 300, -600
+            pin: 16, "I/O4", "io", 400, -500, 300, -500
+            pin: 17, "I/O5", "io", 400, -400, 300, -400
+            pin: 18, "I/O6", "io", 400, -300, 300, -300
+            pin: 19, "I/O7", "io", 400, -200, 300, -200
+            pin: 20, "~{CE}", "input", -400, 900, -300, 900
+            pin: 21, "A10", "input", -400, 100, -300, 100
+            pin: 22, "~{OE}", "input", -400, 800, -300, 800
+            pin: 23, "A11", "input", -400, 200, -300, 200
+            pin: 24, "A9", "input", -400, 0, -300, 0
+            pin: 25, "A8", "input", -400, -100, -300, -100
+            pin: 27, "~{WE}", "input", -400, 700, -300, 700
+            pin: 28, "VCC", "power_input", 0, -1100, 0, -1000
+            label: params.refdes, -300, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-28_W15.24mm"
             description: "EEPROM 8K x 8, 5V, Not  in Production, DIP-28"
@@ -953,36 +953,36 @@ def KM28C65A():
     return create component:
         pins: 27
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -1000, 600, 2000
-            pin: 1, output, "RDY/~{BSY}", -400, 500, -300, 500
-            pin: 2, input, "A12", -400, 300, -300, 300
-            pin: 3, input, "A7", -400, -200, -300, -200
-            pin: 4, input, "A6", -400, -300, -300, -300
-            pin: 5, input, "A5", -400, -400, -300, -400
-            pin: 6, input, "A4", -400, -500, -300, -500
-            pin: 7, input, "A3", -400, -600, -300, -600
-            pin: 8, input, "A2", -400, -700, -300, -700
-            pin: 9, input, "A1", -400, -800, -300, -800
-            pin: 10, input, "A0", -400, -900, -300, -900
-            pin: 11, io, "I/O0", 400, -900, 300, -900
-            pin: 12, io, "I/O1", 400, -800, 300, -800
-            pin: 13, io, "I/O2", 400, -700, 300, -700
-            pin: 14, power, "GND", 0, 1100, 0, 1000
-            pin: 15, io, "I/O3", 400, -600, 300, -600
-            pin: 16, io, "I/O4", 400, -500, 300, -500
-            pin: 17, io, "I/O5", 400, -400, 300, -400
-            pin: 18, io, "I/O6", 400, -300, 300, -300
-            pin: 19, io, "I/O7", 400, -200, 300, -200
-            pin: 20, input, "~{CE}", -400, 900, -300, 900
-            pin: 21, input, "A10", -400, 100, -300, 100
-            pin: 22, input, "~{OE}", -400, 800, -300, 800
-            pin: 23, input, "A11", -400, 200, -300, 200
-            pin: 24, input, "A9", -400, 0, -300, 0
-            pin: 25, input, "A8", -400, -100, -300, -100
-            pin: 27, input, "~{WE}", -400, 700, -300, 700
-            pin: 28, power, "VCC", 0, -1100, 0, -1000
-            label: params.refdes, -300, -1050, anchor="center", vanchor="center"
+            pin: 1, "RDY/~{BSY}", "output", -400, 500, -300, 500
+            pin: 2, "A12", "input", -400, 300, -300, 300
+            pin: 3, "A7", "input", -400, -200, -300, -200
+            pin: 4, "A6", "input", -400, -300, -300, -300
+            pin: 5, "A5", "input", -400, -400, -300, -400
+            pin: 6, "A4", "input", -400, -500, -300, -500
+            pin: 7, "A3", "input", -400, -600, -300, -600
+            pin: 8, "A2", "input", -400, -700, -300, -700
+            pin: 9, "A1", "input", -400, -800, -300, -800
+            pin: 10, "A0", "input", -400, -900, -300, -900
+            pin: 11, "I/O0", "io", 400, -900, 300, -900
+            pin: 12, "I/O1", "io", 400, -800, 300, -800
+            pin: 13, "I/O2", "io", 400, -700, 300, -700
+            pin: 14, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 15, "I/O3", "io", 400, -600, 300, -600
+            pin: 16, "I/O4", "io", 400, -500, 300, -500
+            pin: 17, "I/O5", "io", 400, -400, 300, -400
+            pin: 18, "I/O6", "io", 400, -300, 300, -300
+            pin: 19, "I/O7", "io", 400, -200, 300, -200
+            pin: 20, "~{CE}", "input", -400, 900, -300, 900
+            pin: 21, "A10", "input", -400, 100, -300, 100
+            pin: 22, "~{OE}", "input", -400, 800, -300, 800
+            pin: 23, "A11", "input", -400, 200, -300, 200
+            pin: 24, "A9", "input", -400, 0, -300, 0
+            pin: 25, "A8", "input", -400, -100, -300, -100
+            pin: 27, "~{WE}", "input", -400, 700, -300, 700
+            pin: 28, "VCC", "power_input", 0, -1100, 0, -1000
+            label: params.refdes, -300, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-28_W15.24mm"
             description: "EEPROM 8K x 8, 5V, Not  in Production, DIP-28"
@@ -995,17 +995,17 @@ def M24C02NegativeWDW():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "E0", -400, -100, -300, -100
-            pin: 2, input, "E1", -400, 0, -300, 0
-            pin: 3, input, "E2", -400, 100, -300, 100
-            pin: 4, power, "VSS", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "~{WC}", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "E0", "input", -400, -100, -300, -100
+            pin: 2, "E1", "input", -400, 0, -300, 0
+            pin: 3, "E2", "input", -400, 100, -300, 100
+            pin: 4, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "~{WC}", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
             description: "2Kb (256x8) I2C Serial EEPROM, 2.5-5.5V, TSSOP-8"
@@ -1018,17 +1018,17 @@ def M24C02NegativeWMN():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "E0", -400, -100, -300, -100
-            pin: 2, input, "E1", -400, 0, -300, 0
-            pin: 3, input, "E2", -400, 100, -300, 100
-            pin: 4, power, "VSS", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "~{WC}", 400, 100, 300, 100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "E0", "input", -400, -100, -300, -100
+            pin: 2, "E1", "input", -400, 0, -300, 0
+            pin: 3, "E2", "input", -400, 100, -300, 100
+            pin: 4, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "~{WC}", "input", 400, 100, 300, 100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "2Kb (256x8) I2C Serial EEPROM, 2.5-5.5V, SOIC-8"
@@ -1041,17 +1041,17 @@ def M95256NegativeWMN6P():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "~{S}", -400, 100, -300, 100
-            pin: 2, output, "Q", 400, 100, 300, 100
-            pin: 3, input, "~{W}", -400, -100, -300, -100
-            pin: 4, power, "VSS", 0, 300, 0, 200
-            pin: 5, input, "D", 400, 0, 300, 0
-            pin: 6, input, "C", 400, -100, 300, -100
-            pin: 7, input, "~{HOLD}", -400, 0, -300, 0
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "~{S}", "input", -400, 100, -300, 100
+            pin: 2, "Q", "output", 400, 100, 300, 100
+            pin: 3, "~{W}", "input", -400, -100, -300, -100
+            pin: 4, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 5, "D", "input", 400, 0, 300, 0
+            pin: 6, "C", "input", 400, -100, 300, -100
+            pin: 7, "~{HOLD}", "input", -400, 0, -300, 0
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "SPI EEPROM, 256Kb (32K x 8), No Identification Page, 2.5 to 5.5V, SO8"
@@ -1064,18 +1064,18 @@ def M95512NegativeAxxxNegativeMF():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "~{S}", -400, 100, -300, 100
-            pin: 2, output, "Q", 400, 100, 300, 100
-            pin: 3, input, "~{W}", -400, -100, -300, -100
-            pin: 4, power, "VSS", 0, 300, 0, 200
-            pin: 5, input, "D", 400, 0, 300, 0
-            pin: 6, input, "C", 400, -100, 300, -100
-            pin: 7, input, "~{HOLD}", -400, 0, -300, 0
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            pin: 9, "EP", 100, 300, 100, 200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "~{S}", "input", -400, 100, -300, 100
+            pin: 2, "Q", "output", 400, 100, 300, 100
+            pin: 3, "~{W}", "input", -400, -100, -300, -100
+            pin: 4, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 5, "D", "input", 400, 0, 300, 0
+            pin: 6, "C", "input", 400, -100, 300, -100
+            pin: 7, "~{HOLD}", "input", -400, 0, -300, 0
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            pin: 9, "EP", "passive", 100, 300, 100, 200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WFDFPN-8-1EP_3x2mm_P0.5mm_EP1.25x1.35mm"
             description: "Automotive 512-Kbit serial SPI bus EEPROMs with high-speed clock, DFN-8"
@@ -1088,25 +1088,25 @@ def TMS4C1050N():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -400, 1000, 900
-            pin: 1, input, "WE", -600, -300, -500, -300
-            pin: 2, input, "RSTW", -600, -200, -500, -200
-            pin: 3, input, "SWCLK", -600, -100, -500, -100
-            pin: 4, input, "D0", -600, 100, -500, 100
-            pin: 5, input, "D1", -600, 200, -500, 200
-            pin: 6, input, "D2", -600, 300, -500, 300
-            pin: 7, input, "D3", -600, 400, -500, 400
-            pin: 8, power, "GND", 0, 600, 0, 500
-            pin: 9, io, "Q3", 600, 400, 500, 400
-            pin: 10, io, "Q2", 600, 300, 500, 300
-            pin: 11, io, "Q1", 600, 200, 500, 200
-            pin: 12, io, "Q0", 600, 100, 500, 100
-            pin: 13, input, "SRCLK", 600, -100, 500, -100
-            pin: 14, input, "RSTR", 600, -200, 500, -200
-            pin: 15, input, "RE/OE", 600, -300, 500, -300
-            pin: 16, power, "VCC", 0, -500, 0, -400
-            label: params.refdes, -500, -450, anchor="center", vanchor="center"
+            pin: 1, "WE", "input", -600, -300, -500, -300
+            pin: 2, "RSTW", "input", -600, -200, -500, -200
+            pin: 3, "SWCLK", "input", -600, -100, -500, -100
+            pin: 4, "D0", "input", -600, 100, -500, 100
+            pin: 5, "D1", "input", -600, 200, -500, 200
+            pin: 6, "D2", "input", -600, 300, -500, 300
+            pin: 7, "D3", "input", -600, 400, -500, 400
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            pin: 9, "Q3", "io", 600, 400, 500, 400
+            pin: 10, "Q2", "io", 600, 300, 500, 300
+            pin: 11, "Q1", "io", 600, 200, 500, 200
+            pin: 12, "Q0", "io", 600, 100, 500, 100
+            pin: 13, "SRCLK", "input", 600, -100, 500, -100
+            pin: 14, "RSTR", "input", 600, -200, 500, -200
+            pin: 15, "RE/OE", "input", 600, -300, 500, -300
+            pin: 16, "VCC", "power_input", 0, -500, 0, -400
+            label: params.refdes, -500, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-16_W7.62mm"
             description: "Field Memory, 262264 x 4 bit, [Obsolete 1992-01]"

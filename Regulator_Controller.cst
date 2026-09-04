@@ -5,17 +5,17 @@ def ICE1PCS01():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, power, "GND", 0, 500, 0, 400
-            pin: 2, "ICOMP", -400, 0, -300, 0
-            pin: 3, input, "ISENSE", -400, -200, -300, -200
-            pin: 4, "FREQ", -400, 100, -300, 100
-            pin: 5, "VCOMP", -400, 200, -300, 200
-            pin: 6, input, "VSENSE", 400, -100, 300, -100
-            pin: 7, power, "VCC", 0, -500, 0, -400
-            pin: 8, output, "GATE", 400, 100, 300, 100
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 500, 0, 400
+            pin: 2, "ICOMP", "passive", -400, 0, -300, 0
+            pin: 3, "ISENSE", "input", -400, -200, -300, -200
+            pin: 4, "FREQ", "passive", -400, 100, -300, 100
+            pin: 5, "VCOMP", "passive", -400, 200, -300, 200
+            pin: 6, "VSENSE", "input", 400, -100, 300, -100
+            pin: 7, "VCC", "power_input", 0, -500, 0, -400
+            pin: 8, "GATE", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             description: "Standalone PFC Controller in CCM, DIP-8/SOIC-8"
             datasheet: "https://www.infineon.com/dgdl/Infineon-ICE1PCS01-DS-v01_03-en.pdf?fileId=db3a304412b407950112b427c6f13cc7"
@@ -27,17 +27,17 @@ def ICE1PCS02():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, power, "GND", 0, 500, 0, 400
-            pin: 2, "ICOMP", -400, 200, -300, 200
-            pin: 3, input, "ISENSE", -400, 0, -300, 0
-            pin: 4, input, "VINS", -400, -200, -300, -200
-            pin: 5, "VCOMP", -400, 300, -300, 300
-            pin: 6, input, "VSENSE", 400, -100, 300, -100
-            pin: 7, power, "VCC", 0, -500, 0, -400
-            pin: 8, output, "GATE", 400, 100, 300, 100
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 500, 0, 400
+            pin: 2, "ICOMP", "passive", -400, 200, -300, 200
+            pin: 3, "ISENSE", "input", -400, 0, -300, 0
+            pin: 4, "VINS", "input", -400, -200, -300, -200
+            pin: 5, "VCOMP", "passive", -400, 300, -300, 300
+            pin: 6, "VSENSE", "input", 400, -100, 300, -100
+            pin: 7, "VCC", "power_input", 0, -500, 0, -400
+            pin: 8, "GATE", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             description: "Standalone PFC Controller in CCM With Input Brown-Out Protection, 65kHz, DIP-8/SOIC-8"
             datasheet: "https://www.infineon.com/dgdl/Infineon-ICE1PCS02-DS-v01_02-en.pdf?fileId=db3a304412b407950112b427c9283ccb"
@@ -49,23 +49,23 @@ def ICE3PCS01():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, input, "BOFO", 400, 100, 300, 100
-            pin: 2, input, "ISENSE", -400, 100, -300, 100
-            pin: 3, power, "SGND", 0, 600, 0, 500
-            pin: 4, "ICOMP", -400, 300, -300, 300
-            pin: 5, "FREQ", -400, 400, -300, 400
-            pin: 6, output, "VB_OK", 400, 200, 300, 200
-            pin: 7, input, "VBTHL_EN", -400, -200, -300, -200
-            pin: 8, output, "VREF", -400, -100, -300, -100
-            pin: 9, input, "BOP", -400, -400, -300, -400
-            pin: 10, input, "OVP", 400, -400, 300, -400
-            pin: 11, input, "VSENSE", 400, -300, 300, -300
-            pin: 12, power, "VCC", 0, -600, 0, -500
-            pin: 13, output, "GATE", 400, -100, 300, -100
-            pin: 14, power, "PGND", 100, 600, 100, 500
-            label: params.refdes, -300, -550, anchor="center", vanchor="center"
+            pin: 1, "BOFO", "input", 400, 100, 300, 100
+            pin: 2, "ISENSE", "input", -400, 100, -300, 100
+            pin: 3, "SGND", "power_input", 0, 600, 0, 500
+            pin: 4, "ICOMP", "passive", -400, 300, -300, 300
+            pin: 5, "FREQ", "passive", -400, 400, -300, 400
+            pin: 6, "VB_OK", "output", 400, 200, 300, 200
+            pin: 7, "VBTHL_EN", "input", -400, -200, -300, -200
+            pin: 8, "VREF", "output", -400, -100, -300, -100
+            pin: 9, "BOP", "input", -400, -400, -300, -400
+            pin: 10, "OVP", "input", 400, -400, 300, -400
+            pin: 11, "VSENSE", "input", 400, -300, 300, -300
+            pin: 12, "VCC", "power_input", 0, -600, 0, -500
+            pin: 13, "GATE", "output", 400, -100, 300, -100
+            pin: 14, "PGND", "power_input", 100, 600, 100, 500
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "Standalone PFC Controller in CCM, SOIC-14"
@@ -78,17 +78,17 @@ def ICE3PCS02():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "ISENSE", -400, 0, -300, 0
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 3, "ICOMP", -400, 200, -300, 200
-            pin: 4, "FREQ", -400, 300, -300, 300
-            pin: 5, input, "OVP", 400, -300, 300, -300
-            pin: 6, input, "VSENSE", 400, -100, 300, -100
-            pin: 7, power, "VCC", 0, -500, 0, -400
-            pin: 8, output, "GATE", 400, 100, 300, 100
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "ISENSE", "input", -400, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 3, "ICOMP", "passive", -400, 200, -300, 200
+            pin: 4, "FREQ", "passive", -400, 300, -300, 300
+            pin: 5, "OVP", "input", 400, -300, 300, -300
+            pin: 6, "VSENSE", "input", 400, -100, 300, -100
+            pin: 7, "VCC", "power_input", 0, -500, 0, -400
+            pin: 8, "GATE", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Standalone PFC Controller in CCM, SOIC-8"
@@ -101,17 +101,17 @@ def ICE3PCS03():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "ISENSE", -400, 0, -300, 0
-            pin: 2, power, "GND", 0, 500, 0, 400
-            pin: 3, "ICOMP", -400, 200, -300, 200
-            pin: 4, "FREQ", -400, 300, -300, 300
-            pin: 5, input, "BOP", -400, -200, -300, -200
-            pin: 6, input, "VSENSE", 400, -100, 300, -100
-            pin: 7, power, "VCC", 0, -500, 0, -400
-            pin: 8, output, "GATE", 400, 100, 300, 100
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "ISENSE", "input", -400, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 500, 0, 400
+            pin: 3, "ICOMP", "passive", -400, 200, -300, 200
+            pin: 4, "FREQ", "passive", -400, 300, -300, 300
+            pin: 5, "BOP", "input", -400, -200, -300, -200
+            pin: 6, "VSENSE", "input", 400, -100, 300, -100
+            pin: 7, "VCC", "power_input", 0, -500, 0, -400
+            pin: 8, "GATE", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Standalone PFC Controller in CCM, SOIC-8"
@@ -124,17 +124,17 @@ def IR1153S():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
-            pin: 1, power, "COM", 0, 500, 0, 400
-            pin: 2, output, "COMP", -300, 0, -200, 0
-            pin: 3, "ISNS", -300, -200, -200, -200
-            pin: 4, input, "BOP", -300, 200, -200, 200
-            pin: 5, input, "OVP/EN", 300, 100, 200, 100
-            pin: 6, input, "VFB", 300, 200, 200, 200
-            pin: 7, power, "VCC", 0, -500, 0, -400
-            pin: 8, output, "GATE", 300, -100, 200, -100
-            label: params.refdes, 50, -525, anchor="center", vanchor="center"
+            pin: 1, "COM", "power_input", 0, 500, 0, 400
+            pin: 2, "COMP", "output", -300, 0, -200, 0
+            pin: 3, "ISNS", "passive", -300, -200, -200, -200
+            pin: 4, "BOP", "input", -300, 200, -200, 200
+            pin: 5, "OVP/EN", "input", 300, 100, 200, 100
+            pin: 6, "VFB", "input", 300, 200, 200, 200
+            pin: 7, "VCC", "power_input", 0, -500, 0, -400
+            pin: 8, "GATE", "output", 300, -100, 200, -100
+            label: params.refdes, 50, -525, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Fixed 22.2kHz Frequency, uPFC One Cycle Control IC With Brown-Out Protection, Continuous Conduction Mode, SOIC-8"
@@ -147,17 +147,17 @@ def IR1155S():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
-            pin: 1, power, "COM", 0, 500, 0, 400
-            pin: 2, "FREQ", -300, 100, -200, 100
-            pin: 3, "ISNS", -300, -200, -200, -200
-            pin: 4, input, "OVP", 300, 100, 200, 100
-            pin: 5, output, "COMP", -300, 0, -200, 0
-            pin: 6, input, "VFB", 300, 200, 200, 200
-            pin: 7, power, "VCC", 0, -500, 0, -400
-            pin: 8, output, "GATE", 300, -100, 200, -100
-            label: params.refdes, 50, -525, anchor="center", vanchor="center"
+            pin: 1, "COM", "power_input", 0, 500, 0, 400
+            pin: 2, "FREQ", "passive", -300, 100, -200, 100
+            pin: 3, "ISNS", "passive", -300, -200, -200, -200
+            pin: 4, "OVP", "input", 300, 100, 200, 100
+            pin: 5, "COMP", "output", -300, 0, -200, 0
+            pin: 6, "VFB", "input", 300, 200, 200, 200
+            pin: 7, "VCC", "power_input", 0, -500, 0, -400
+            pin: 8, "GATE", "output", 300, -100, 200, -100
+            label: params.refdes, 50, -525, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Programmable Frequency, One Cycle Control PFC IC, Continuous Conduction Mode, SOIC-8"
@@ -170,14 +170,14 @@ def IR1161L():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, power, "VCC", 0, -400, 0, -300
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, "MOT", -300, 100, -200, 100
-            pin: 4, input, "VD", -300, -100, -200, -100
-            pin: 5, output, "GATE", 300, 0, 200, 0
-            label: params.refdes, 50, -425, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -400, 0, -300
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "MOT", "passive", -300, 100, -200, 100
+            pin: 4, "VD", "input", -300, -100, -200, -100
+            pin: 5, "GATE", "output", 300, 0, 200, 0
+            label: params.refdes, 50, -425, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "SmartRectifier Control IC, 500kHz, 200V, 1.0/2.5A, SOT-23-5"
@@ -190,17 +190,17 @@ def IR1167S():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
-            pin: 1, power, "VCC", 0, -500, 0, -400
-            pin: 2, input, "OVT", -300, -200, -200, -200
-            pin: 3, "MOT", -300, 200, -200, 200
-            pin: 4, input, "EN", -300, 0, -200, 0
-            pin: 5, input, "VD", 300, -200, 200, -200
-            pin: 6, input, "VS", 300, 200, 200, 200
-            pin: 7, power, "GND", 0, 500, 0, 400
-            pin: 8, output, "VGATE", 300, 0, 200, 0
-            label: params.refdes, 50, -525, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -500, 0, -400
+            pin: 2, "OVT", "input", -300, -200, -200, -200
+            pin: 3, "MOT", "passive", -300, 200, -200, 200
+            pin: 4, "EN", "input", -300, 0, -200, 0
+            pin: 5, "VD", "input", 300, -200, 200, -200
+            pin: 6, "VS", "input", 300, 200, 200, 200
+            pin: 7, "GND", "power_reference", 0, 500, 0, 400
+            pin: 8, "VGATE", "output", 300, 0, 200, 0
+            label: params.refdes, 50, -525, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "SmartRectifier Control IC, 500kHz, 200V, 2.0/7.0A, SOIC-8"
@@ -213,17 +213,17 @@ def IR11688S():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
-            pin: 1, output, "GATE1", -300, -100, -200, -100
-            pin: 2, power, "VCC", 0, -500, 0, -400
-            pin: 3, "MOT", -300, 200, -200, 200
-            pin: 4, input, "VD1", -300, 0, -200, 0
-            pin: 5, input, "VD2", 300, 200, 200, 200
-            pin: 6, input, "VS", 300, -200, 200, -200
-            pin: 7, power, "GND", 0, 500, 0, 400
-            pin: 8, output, "GATE2", 300, 100, 200, 100
-            label: params.refdes, 50, -525, anchor="center", vanchor="center"
+            pin: 1, "GATE1", "output", -300, -100, -200, -100
+            pin: 2, "VCC", "power_input", 0, -500, 0, -400
+            pin: 3, "MOT", "passive", -300, 200, -200, 200
+            pin: 4, "VD1", "input", -300, 0, -200, 0
+            pin: 5, "VD2", "input", 300, 200, 200, 200
+            pin: 6, "VS", "input", 300, -200, 200, -200
+            pin: 7, "GND", "power_reference", 0, 500, 0, 400
+            pin: 8, "GATE2", "output", 300, 100, 200, 100
+            label: params.refdes, 50, -525, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Dual Synchronous Rectification Control IC, 400kHz, 200V, 1.0/4.0A, SOIC-8"
@@ -236,17 +236,17 @@ def IR1168S():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
-            pin: 1, output, "GATE1", -300, -100, -200, -100
-            pin: 2, power, "VCC", 0, -500, 0, -400
-            pin: 3, input, "VS1", -300, -200, -200, -200
-            pin: 4, input, "VD1", -300, 200, -200, 200
-            pin: 5, input, "VD2", 300, 200, 200, 200
-            pin: 6, input, "VS2", 300, -200, 200, -200
-            pin: 7, power, "GND", 0, 500, 0, 400
-            pin: 8, output, "GATE2", 300, 100, 200, 100
-            label: params.refdes, 50, -525, anchor="center", vanchor="center"
+            pin: 1, "GATE1", "output", -300, -100, -200, -100
+            pin: 2, "VCC", "power_input", 0, -500, 0, -400
+            pin: 3, "VS1", "input", -300, -200, -200, -200
+            pin: 4, "VD1", "input", -300, 200, -200, 200
+            pin: 5, "VD2", "input", 300, 200, 200, 200
+            pin: 6, "VS2", "input", 300, -200, 200, -200
+            pin: 7, "GND", "power_reference", 0, 500, 0, 400
+            pin: 8, "GATE2", "output", 300, 100, 200, 100
+            label: params.refdes, 50, -525, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Dual Smart Rectifier Driver IC, 500kHz, 200V, 1.0/4.0A, SOIC-8"
@@ -259,17 +259,17 @@ def IR1169S():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
-            pin: 1, power, "VCC", 0, -500, 0, -400
-            pin: 2, input, "SYNC", -300, -200, -200, -200
-            pin: 3, "MOT", -300, 200, -200, 200
-            pin: 4, input, "EN", -300, 0, -200, 0
-            pin: 5, input, "VD", 300, -200, 200, -200
-            pin: 6, input, "VS", 300, 200, 200, 200
-            pin: 7, power, "GND", 0, 500, 0, 400
-            pin: 8, output, "VGATE", 300, 0, 200, 0
-            label: params.refdes, 50, -525, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -500, 0, -400
+            pin: 2, "SYNC", "input", -300, -200, -200, -200
+            pin: 3, "MOT", "passive", -300, 200, -200, 200
+            pin: 4, "EN", "input", -300, 0, -200, 0
+            pin: 5, "VD", "input", 300, -200, 200, -200
+            pin: 6, "VS", "input", 300, 200, 200, 200
+            pin: 7, "GND", "power_reference", 0, 500, 0, 400
+            pin: 8, "VGATE", "output", 300, 0, 200, 0
+            label: params.refdes, 50, -525, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Advanced SmartRectifier Control IC, 500kHz, 200V, 1.0/4.0A, SOIC-8"
@@ -282,14 +282,14 @@ def IRS2505L():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, "CMP", -300, 0, -200, 0
-            pin: 2, power, "COM", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "PFC", 300, 100, 200, 100
-            pin: 5, input, "VBUS", 300, -100, 200, -100
-            label: params.refdes, 50, -450, anchor="center", vanchor="center"
+            pin: 1, "CMP", "passive", -300, 0, -200, 0
+            pin: 2, "COM", "power_input", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "PFC", "output", 300, 100, 200, 100
+            pin: 5, "VBUS", "input", 300, -100, 200, -100
+            label: params.refdes, 50, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Boost PFC and SMPS Control IC, Critical Conduction Mode, SOT-23-5"
@@ -302,37 +302,37 @@ def ISL6551():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1000, 800, 2000
-            pin: 1, power, "VSS", 0, 1100, 0, 1000
-            pin: 2, "CT", -500, 300, -400, 300
-            pin: 3, "RD", -500, 400, -400, 400
-            pin: 4, "R_RESDLY", -500, 500, -400, 500
-            pin: 5, "R_RA", -500, 600, -400, 600
-            pin: 6, input, "ISENSE", -500, -600, -400, -600
-            pin: 7, input, "PKILIM", -500, -800, -400, -800
-            pin: 8, output, "BGREF", -500, -900, -400, -900
-            pin: 9, "R_LEB", -500, 700, -400, 700
-            pin: 10, "CS_COMP", -500, 800, -400, 800
-            pin: 11, "CSS", -500, 900, -400, 900
-            pin: 12, input, "EANI", -500, -100, -400, -100
-            pin: 13, input, "EAI", -500, 0, -400, 0
-            pin: 14, output, "EAO", -500, 100, -400, 100
-            pin: 15, input, "SHARE", 500, 800, 400, 800
-            pin: 16, input, "LATSD", -500, -400, -400, -400
-            pin: 17, output, "DCOK", 500, 900, 400, 900
-            pin: 18, input, "ON/OFF", -500, -300, -400, -300
-            pin: 19, output, "SYNC2", 500, 500, 400, 500
-            pin: 20, output, "SYNC1", 500, 300, 400, 300
-            pin: 21, output, "LOWER2", 500, 0, 400, 0
-            pin: 22, output, "LOWER1", 500, -400, 400, -400
-            pin: 23, output, "UPPER2", 500, -200, 400, -200
-            pin: 24, output, "UPPER1", 500, -600, 400, -600
-            pin: 25, power, "PGND", 100, 1100, 100, 1000
-            pin: 26, power, "VDDP2", 200, -1100, 200, -1000
-            pin: 27, power, "VDDP1", 100, -1100, 100, -1000
-            pin: 28, power, "VDD", 0, -1100, 0, -1000
-            label: params.refdes, -400, -1050, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 0, 1100, 0, 1000
+            pin: 2, "CT", "passive", -500, 300, -400, 300
+            pin: 3, "RD", "passive", -500, 400, -400, 400
+            pin: 4, "R_RESDLY", "passive", -500, 500, -400, 500
+            pin: 5, "R_RA", "passive", -500, 600, -400, 600
+            pin: 6, "ISENSE", "input", -500, -600, -400, -600
+            pin: 7, "PKILIM", "input", -500, -800, -400, -800
+            pin: 8, "BGREF", "output", -500, -900, -400, -900
+            pin: 9, "R_LEB", "passive", -500, 700, -400, 700
+            pin: 10, "CS_COMP", "passive", -500, 800, -400, 800
+            pin: 11, "CSS", "passive", -500, 900, -400, 900
+            pin: 12, "EANI", "input", -500, -100, -400, -100
+            pin: 13, "EAI", "input", -500, 0, -400, 0
+            pin: 14, "EAO", "output", -500, 100, -400, 100
+            pin: 15, "SHARE", "input", 500, 800, 400, 800
+            pin: 16, "LATSD", "input", -500, -400, -400, -400
+            pin: 17, "DCOK", "output", 500, 900, 400, 900
+            pin: 18, "ON/OFF", "input", -500, -300, -400, -300
+            pin: 19, "SYNC2", "output", 500, 500, 400, 500
+            pin: 20, "SYNC1", "output", 500, 300, 400, 300
+            pin: 21, "LOWER2", "output", 500, 0, 400, 0
+            pin: 22, "LOWER1", "output", 500, -400, 400, -400
+            pin: 23, "UPPER2", "output", 500, -200, 400, -200
+            pin: 24, "UPPER1", "output", 500, -600, 400, -600
+            pin: 25, "PGND", "power_input", 100, 1100, 100, 1000
+            pin: 26, "VDDP2", "power_input", 200, -1100, 200, -1000
+            pin: 27, "VDDP1", "power_input", 100, -1100, 100, -1000
+            pin: 28, "VDD", "power_input", 0, -1100, 0, -1000
+            label: params.refdes, -400, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
             description: "ZVS Full Bridge PWM Controller, SOIC-28"
@@ -345,29 +345,29 @@ def L4981A():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -800, 600, 1600
-            pin: 1, power, "P-GND", 100, 900, 100, 800
-            pin: 2, input, "IPK", -400, -300, -300, -300
-            pin: 3, input, "OVP", 400, -300, 300, -300
-            pin: 4, input, "IAC", -400, -700, -300, -700
-            pin: 5, output, "CA-OUT", -400, 200, -300, 200
-            pin: 6, input, "LFF", 400, -100, 300, -100
-            pin: 7, input, "VRMS", -400, -600, -300, -600
-            pin: 8, output, "MULT-OUT", -400, -200, -300, -200
-            pin: 9, input, "ISENSE", -400, 300, -300, 300
-            pin: 10, power, "S-GND", 0, 900, 0, 800
-            pin: 11, output, "VREF", 400, 300, 300, 300
-            pin: 12, "SS", -400, 500, -300, 500
-            pin: 13, output, "VA-OUT", 400, -500, 300, -500
-            pin: 14, input, "VFEED", 400, -700, 300, -700
-            pin: 15, input, "P-UVLO", -400, 0, -300, 0
-            pin: 16, io, "SYNC", -400, -400, -300, -400
-            pin: 17, "ROSC", -400, 600, -300, 600
-            pin: 18, "COSC", -400, 700, -300, 700
-            pin: 19, power, "VCC", 0, -900, 0, -800
-            pin: 20, output, "GDRV", 400, 100, 300, 100
-            label: params.refdes, -300, -850, anchor="center", vanchor="center"
+            pin: 1, "P-GND", "power_input", 100, 900, 100, 800
+            pin: 2, "IPK", "input", -400, -300, -300, -300
+            pin: 3, "OVP", "input", 400, -300, 300, -300
+            pin: 4, "IAC", "input", -400, -700, -300, -700
+            pin: 5, "CA-OUT", "output", -400, 200, -300, 200
+            pin: 6, "LFF", "input", 400, -100, 300, -100
+            pin: 7, "VRMS", "input", -400, -600, -300, -600
+            pin: 8, "MULT-OUT", "output", -400, -200, -300, -200
+            pin: 9, "ISENSE", "input", -400, 300, -300, 300
+            pin: 10, "S-GND", "power_input", 0, 900, 0, 800
+            pin: 11, "VREF", "output", 400, 300, 300, 300
+            pin: 12, "SS", "passive", -400, 500, -300, 500
+            pin: 13, "VA-OUT", "output", 400, -500, 300, -500
+            pin: 14, "VFEED", "input", 400, -700, 300, -700
+            pin: 15, "P-UVLO", "input", -400, 0, -300, 0
+            pin: 16, "SYNC", "io", -400, -400, -300, -400
+            pin: 17, "ROSC", "passive", -400, 600, -300, 600
+            pin: 18, "COSC", "passive", -400, 700, -300, 700
+            pin: 19, "VCC", "power_input", 0, -900, 0, -800
+            pin: 20, "GDRV", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -850, anchor="middle", vanchor="middle"
         params:
             description: "Power Factor Corrector, Fixed Frequency Average Current Mode, DIP-20/SOIC-20"
             datasheet: "http://www.st.com/resource/en/datasheet/l4981.pdf"
@@ -379,29 +379,29 @@ def L4981B():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -800, 600, 1600
-            pin: 1, power, "P-GND", 100, 900, 100, 800
-            pin: 2, input, "IPK", -400, -300, -300, -300
-            pin: 3, input, "OVP", 400, -300, 300, -300
-            pin: 4, input, "IAC", -400, -700, -300, -700
-            pin: 5, output, "CA-OUT", -400, 200, -300, 200
-            pin: 6, input, "LFF", 400, -100, 300, -100
-            pin: 7, input, "VRMS", -400, -600, -300, -600
-            pin: 8, output, "MULT-OUT", -400, -200, -300, -200
-            pin: 9, input, "ISENSE", -400, 300, -300, 300
-            pin: 10, power, "S-GND", 0, 900, 0, 800
-            pin: 11, output, "VREF", 400, 300, 300, 300
-            pin: 12, "SS", -400, 500, -300, 500
-            pin: 13, output, "VA-OUT", 400, -500, 300, -500
-            pin: 14, input, "VFEED", 400, -700, 300, -700
-            pin: 15, input, "P-UVLO", -400, 0, -300, 0
-            pin: 16, input, "FREQ-MOD", -400, -400, -300, -400
-            pin: 17, "ROSC", -400, 600, -300, 600
-            pin: 18, "COSC", -400, 700, -300, 700
-            pin: 19, power, "VCC", 0, -900, 0, -800
-            pin: 20, output, "GDRV", 400, 100, 300, 100
-            label: params.refdes, -300, -850, anchor="center", vanchor="center"
+            pin: 1, "P-GND", "power_input", 100, 900, 100, 800
+            pin: 2, "IPK", "input", -400, -300, -300, -300
+            pin: 3, "OVP", "input", 400, -300, 300, -300
+            pin: 4, "IAC", "input", -400, -700, -300, -700
+            pin: 5, "CA-OUT", "output", -400, 200, -300, 200
+            pin: 6, "LFF", "input", 400, -100, 300, -100
+            pin: 7, "VRMS", "input", -400, -600, -300, -600
+            pin: 8, "MULT-OUT", "output", -400, -200, -300, -200
+            pin: 9, "ISENSE", "input", -400, 300, -300, 300
+            pin: 10, "S-GND", "power_input", 0, 900, 0, 800
+            pin: 11, "VREF", "output", 400, 300, 300, 300
+            pin: 12, "SS", "passive", -400, 500, -300, 500
+            pin: 13, "VA-OUT", "output", 400, -500, 300, -500
+            pin: 14, "VFEED", "input", 400, -700, 300, -700
+            pin: 15, "P-UVLO", "input", -400, 0, -300, 0
+            pin: 16, "FREQ-MOD", "input", -400, -400, -300, -400
+            pin: 17, "ROSC", "passive", -400, 600, -300, 600
+            pin: 18, "COSC", "passive", -400, 700, -300, 700
+            pin: 19, "VCC", "power_input", 0, -900, 0, -800
+            pin: 20, "GDRV", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -850, anchor="middle", vanchor="middle"
         params:
             description: "Power Factor Corrector, Line Modulated Frequency Average Current Mode, DIP-20/SOIC-20"
             datasheet: "http://www.st.com/resource/en/datasheet/l4981.pdf"
@@ -413,19 +413,19 @@ def L4984D():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "INV", -400, -300, -300, -300
-            pin: 2, output, "COMP", -400, -100, -300, -100
-            pin: 3, input, "MULT", -400, 0, -300, 0
-            pin: 4, input, "CS", 400, 300, 300, 300
-            pin: 5, "VFF", -400, 200, -300, 200
-            pin: 6, input, "PFC_OK", 400, -100, 300, -100
-            pin: 7, "TIMER", -400, 300, -300, 300
-            pin: 8, power, "GND", 0, 500, 0, 400
-            pin: 9, output, "GD", 400, 100, 300, 100
-            pin: 10, power, "VCC", 0, -500, 0, -400
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "INV", "input", -400, -300, -300, -300
+            pin: 2, "COMP", "output", -400, -100, -300, -100
+            pin: 3, "MULT", "input", -400, 0, -300, 0
+            pin: 4, "CS", "input", 400, 300, 300, 300
+            pin: 5, "VFF", "passive", -400, 200, -300, 200
+            pin: 6, "PFC_OK", "input", 400, -100, 300, -100
+            pin: 7, "TIMER", "passive", -400, 300, -300, 300
+            pin: 8, "GND", "power_reference", 0, 500, 0, 400
+            pin: 9, "GD", "output", 400, 100, 300, 100
+            pin: 10, "VCC", "power_input", 0, -500, 0, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-10_3.9x4.9mm_P1.00mm"
             description: "CCM PFC Controller, SSOP-10"
@@ -438,17 +438,17 @@ def L6561():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "INV", -400, -200, -300, -200
-            pin: 2, output, "COMP", -400, 0, -300, 0
-            pin: 3, input, "MULT", -400, 200, -300, 200
-            pin: 4, input, "CS", 400, 200, 300, 200
-            pin: 5, input, "ZCD", 400, -200, 300, -200
-            pin: 6, power, "GND", 0, 400, 0, 300
-            pin: 7, output, "GD", 400, 0, 300, 0
-            pin: 8, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "INV", "input", -400, -200, -300, -200
+            pin: 2, "COMP", "output", -400, 0, -300, 0
+            pin: 3, "MULT", "input", -400, 200, -300, 200
+            pin: 4, "CS", "input", 400, 200, 300, 200
+            pin: 5, "ZCD", "input", 400, -200, 300, -200
+            pin: 6, "GND", "power_reference", 0, 400, 0, 300
+            pin: 7, "GD", "output", 400, 0, 300, 0
+            pin: 8, "VCC", "power_input", 0, -400, 0, -300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             description: "Transition Mode Power Factor Corrector, DIP-8/SOIC-8"
             datasheet: "http://www.st.com/resource/en/datasheet/l6561.pdf"
@@ -460,23 +460,23 @@ def L6563():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, input, "INV", -400, -400, -300, -400
-            pin: 2, output, "COMP", -400, -200, -300, -200
-            pin: 3, input, "MULT", -400, 0, -300, 0
-            pin: 4, input, "CS", 400, 0, 300, 0
-            pin: 5, "VFF", -400, 300, -300, 300
-            pin: 6, "TBO", -400, 400, -300, 400
-            pin: 7, input, "PFC_OK", 400, 300, 300, 300
-            pin: 8, output, "PWM_LATCH", 400, 100, 300, 100
-            pin: 9, output, "PWM_STOP", 400, 200, 300, 200
-            pin: 10, input, "RUN", -400, 200, -300, 200
-            pin: 11, input, "ZCD", 400, -400, 300, -400
-            pin: 12, power, "GND", 0, 600, 0, 500
-            pin: 13, output, "GD", 400, -200, 300, -200
-            pin: 14, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -300, -550, anchor="center", vanchor="center"
+            pin: 1, "INV", "input", -400, -400, -300, -400
+            pin: 2, "COMP", "output", -400, -200, -300, -200
+            pin: 3, "MULT", "input", -400, 0, -300, 0
+            pin: 4, "CS", "input", 400, 0, 300, 0
+            pin: 5, "VFF", "passive", -400, 300, -300, 300
+            pin: 6, "TBO", "passive", -400, 400, -300, 400
+            pin: 7, "PFC_OK", "input", 400, 300, 300, 300
+            pin: 8, "PWM_LATCH", "output", 400, 100, 300, 100
+            pin: 9, "PWM_STOP", "output", 400, 200, 300, 200
+            pin: 10, "RUN", "input", -400, 200, -300, 200
+            pin: 11, "ZCD", "input", 400, -400, 300, -400
+            pin: 12, "GND", "power_reference", 0, 600, 0, 500
+            pin: 13, "GD", "output", 400, -200, 300, -200
+            pin: 14, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "Advanced Transition-Mode PFC Controller, SOIC-14"
@@ -489,24 +489,24 @@ def L6563H():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, input, "INV", -400, -400, -300, -400
-            pin: 2, output, "COMP", -400, -200, -300, -200
-            pin: 3, input, "MULT", -400, 0, -300, 0
-            pin: 4, input, "CS", 400, 0, 300, 0
-            pin: 5, "VFF", -400, 300, -300, 300
-            pin: 6, "TBO", -400, 400, -300, 400
-            pin: 7, input, "PFC_OK", 400, 300, 300, 300
-            pin: 8, output, "PWM_LATCH", 400, 100, 300, 100
-            pin: 9, input, "HVS", -100, -600, -100, -500
-            pin: 11, output, "PWM_STOP", 400, 200, 300, 200
-            pin: 12, input, "RUN", -400, 200, -300, 200
-            pin: 13, input, "ZCD", 400, -400, 300, -400
-            pin: 14, power, "GND", 0, 600, 0, 500
-            pin: 15, output, "GD", 400, -200, 300, -200
-            pin: 16, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, -300, -550, anchor="center", vanchor="center"
+            pin: 1, "INV", "input", -400, -400, -300, -400
+            pin: 2, "COMP", "output", -400, -200, -300, -200
+            pin: 3, "MULT", "input", -400, 0, -300, 0
+            pin: 4, "CS", "input", 400, 0, 300, 0
+            pin: 5, "VFF", "passive", -400, 300, -300, 300
+            pin: 6, "TBO", "passive", -400, 400, -300, 400
+            pin: 7, "PFC_OK", "input", 400, 300, 300, 300
+            pin: 8, "PWM_LATCH", "output", 400, 100, 300, 100
+            pin: 9, "HVS", "input", -100, -600, -100, -500
+            pin: 11, "PWM_STOP", "output", 400, 200, 300, 200
+            pin: 12, "RUN", "input", -400, 200, -300, 200
+            pin: 13, "ZCD", "input", 400, -400, 300, -400
+            pin: 14, "GND", "power_reference", 0, 600, 0, 500
+            pin: 15, "GD", "output", 400, -200, 300, -200
+            pin: 16, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "High Voltage Start-Up Transition-Mode PFC, SOIC-16"
@@ -519,19 +519,19 @@ def L6564():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "INV", -400, -300, -300, -300
-            pin: 2, output, "COMP", -400, -100, -300, -100
-            pin: 3, input, "MULT", -400, 100, -300, 100
-            pin: 4, input, "CS", 400, 300, 300, 300
-            pin: 5, "VFF", -400, 300, -300, 300
-            pin: 6, input, "PFC_OK", 400, -100, 300, -100
-            pin: 7, input, "ZCD", 400, -300, 300, -300
-            pin: 8, power, "GND", 0, 500, 0, 400
-            pin: 9, output, "GD", 400, 100, 300, 100
-            pin: 10, power, "VCC", 0, -500, 0, -400
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "INV", "input", -400, -300, -300, -300
+            pin: 2, "COMP", "output", -400, -100, -300, -100
+            pin: 3, "MULT", "input", -400, 100, -300, 100
+            pin: 4, "CS", "input", 400, 300, 300, 300
+            pin: 5, "VFF", "passive", -400, 300, -300, 300
+            pin: 6, "PFC_OK", "input", 400, -100, 300, -100
+            pin: 7, "ZCD", "input", 400, -300, 300, -300
+            pin: 8, "GND", "power_reference", 0, 500, 0, 400
+            pin: 9, "GD", "output", 400, 100, 300, 100
+            pin: 10, "VCC", "power_input", 0, -500, 0, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-10_3.9x4.9mm_P1.00mm"
             description: "10-Pin Transition-Mode PFC Controller, SSOP-10"
@@ -544,20 +544,20 @@ def L6564H():
     return create component:
         pins: 11
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "INV", -400, -300, -300, -300
-            pin: 2, output, "COMP", -400, -100, -300, -100
-            pin: 3, input, "MULT", -400, 100, -300, 100
-            pin: 4, input, "CS", 400, 300, 300, 300
-            pin: 5, "VFF", -400, 300, -300, 300
-            pin: 6, input, "PFC_OK", 400, -100, 300, -100
-            pin: 8, input, "HVS", -100, -500, -100, -400
-            pin: 11, input, "ZCD", 400, -300, 300, -300
-            pin: 12, power, "GND", 0, 500, 0, 400
-            pin: 13, output, "GD", 400, 100, 300, 100
-            pin: 14, power, "VCC", 0, -500, 0, -400
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "INV", "input", -400, -300, -300, -300
+            pin: 2, "COMP", "output", -400, -100, -300, -100
+            pin: 3, "MULT", "input", -400, 100, -300, 100
+            pin: 4, "CS", "input", 400, 300, 300, 300
+            pin: 5, "VFF", "passive", -400, 300, -300, 300
+            pin: 6, "PFC_OK", "input", 400, -100, 300, -100
+            pin: 8, "HVS", "input", -100, -500, -100, -400
+            pin: 11, "ZCD", "input", 400, -300, 300, -300
+            pin: 12, "GND", "power_reference", 0, 500, 0, 400
+            pin: 13, "GD", "output", 400, 100, 300, 100
+            pin: 14, "VCC", "power_input", 0, -500, 0, -400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "High Voltage Start-Up Transition-Mode PFC, SOIC-14"
@@ -570,24 +570,24 @@ def L6598():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
-            pin: 1, "CSS", -500, 200, -400, 200
-            pin: 2, "RFSTART", -500, 300, -400, 300
-            pin: 3, "CF", -500, 400, -400, 400
-            pin: 4, "RFMIN", -500, 500, -400, 500
-            pin: 5, output, "OPOUT", -500, -500, -400, -500
-            pin: 6, input, "OPIN-", -500, -400, -400, -400
-            pin: 7, input, "OPIN+", -500, -300, -400, -300
-            pin: 8, input, "EN1", -500, -100, -400, -100
-            pin: 9, input, "EN2", -500, 0, -400, 0
-            pin: 10, power, "GND", 0, 700, 0, 600
-            pin: 11, output, "LVG", 500, 500, 400, 500
-            pin: 12, power, "VS", 0, -700, 0, -600
-            pin: 14, input, "OUT", 500, 0, 400, 0
-            pin: 15, output, "HVG", 500, -200, 400, -200
-            pin: 16, input, "VBOOT", 500, -500, 400, -500
-            label: params.refdes, -400, -650, anchor="center", vanchor="center"
+            pin: 1, "CSS", "passive", -500, 200, -400, 200
+            pin: 2, "RFSTART", "passive", -500, 300, -400, 300
+            pin: 3, "CF", "passive", -500, 400, -400, 400
+            pin: 4, "RFMIN", "passive", -500, 500, -400, 500
+            pin: 5, "OPOUT", "output", -500, -500, -400, -500
+            pin: 6, "OPIN-", "input", -500, -400, -400, -400
+            pin: 7, "OPIN+", "input", -500, -300, -400, -300
+            pin: 8, "EN1", "input", -500, -100, -400, -100
+            pin: 9, "EN2", "input", -500, 0, -400, 0
+            pin: 10, "GND", "power_reference", 0, 700, 0, 600
+            pin: 11, "LVG", "output", 500, 500, 400, 500
+            pin: 12, "VS", "power_input", 0, -700, 0, -600
+            pin: 14, "OUT", "input", 500, 0, 400, 0
+            pin: 15, "HVG", "output", 500, -200, 400, -200
+            pin: 16, "VBOOT", "input", 500, -500, 400, -500
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
         params:
             description: "High Voltage Resonant Controller, DIP-16/SOIC-16"
             datasheet: "www.st.com/resource/en/datasheet/l6598.pdf"
@@ -599,24 +599,24 @@ def L6599():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
-            pin: 1, "CSS", -500, 100, -400, 100
-            pin: 2, "DELAY", -500, 200, -400, 200
-            pin: 3, "CF", -500, 300, -400, 300
-            pin: 4, "RFMIN", -500, -100, -400, -100
-            pin: 5, input, "STBY", -500, -200, -400, -200
-            pin: 6, input, "ISEN", -500, 500, -400, 500
-            pin: 7, input, "LINE", -500, -500, -400, -500
-            pin: 8, input, "DIS", -500, -300, -400, -300
-            pin: 9, output, "PFC_STOP", -500, 400, -400, 400
-            pin: 10, power, "GND", 0, 700, 0, 600
-            pin: 11, output, "LVG", 500, 500, 400, 500
-            pin: 12, power, "VCC", 0, -700, 0, -600
-            pin: 14, input, "OUT", 500, 0, 400, 0
-            pin: 15, output, "HVG", 500, -200, 400, -200
-            pin: 16, input, "VBOOT", 500, -500, 400, -500
-            label: params.refdes, -400, -650, anchor="center", vanchor="center"
+            pin: 1, "CSS", "passive", -500, 100, -400, 100
+            pin: 2, "DELAY", "passive", -500, 200, -400, 200
+            pin: 3, "CF", "passive", -500, 300, -400, 300
+            pin: 4, "RFMIN", "passive", -500, -100, -400, -100
+            pin: 5, "STBY", "input", -500, -200, -400, -200
+            pin: 6, "ISEN", "input", -500, 500, -400, 500
+            pin: 7, "LINE", "input", -500, -500, -400, -500
+            pin: 8, "DIS", "input", -500, -300, -400, -300
+            pin: 9, "PFC_STOP", "open_collector", -500, 400, -400, 400
+            pin: 10, "GND", "power_reference", 0, 700, 0, 600
+            pin: 11, "LVG", "output", 500, 500, 400, 500
+            pin: 12, "VCC", "power_input", 0, -700, 0, -600
+            pin: 14, "OUT", "input", 500, 0, 400, 0
+            pin: 15, "HVG", "output", 500, -200, 400, -200
+            pin: 16, "VBOOT", "input", 500, -500, 400, -500
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
         params:
             description: "High Voltage Resonant Controller, DIP-16/SOIC-16"
             datasheet: "www.st.com/resource/en/datasheet/l6599.pdf"
@@ -628,17 +628,17 @@ def L6727():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "BOOT", 400, -300, 300, -300
-            pin: 2, output, "UGATE", 400, -200, 300, -200
-            pin: 3, power, "GND", 0, 500, 0, 400
-            pin: 4, output, "LGATE", 400, 300, 300, 300
-            pin: 5, power, "VCC", 0, -500, 0, -400
-            pin: 6, input, "FB", -400, 300, -300, 300
-            pin: 7, input, "COMP/DIS/OC", -400, -100, -300, -100
-            pin: 8, "PHASE", 400, 0, 300, 0
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "BOOT", "input", 400, -300, 300, -300
+            pin: 2, "UGATE", "output", 400, -200, 300, -200
+            pin: 3, "GND", "power_reference", 0, 500, 0, 400
+            pin: 4, "LGATE", "output", 400, 300, 300, 300
+            pin: 5, "VCC", "power_input", 0, -500, 0, -400
+            pin: 6, "FB", "input", -400, 300, -300, 300
+            pin: 7, "COMP/DIS/OC", "input", -400, -100, -300, -100
+            pin: 8, "PHASE", "passive", 400, 0, 300, 0
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Single Phase PWM Controller, SOIC-8"
@@ -652,48 +652,48 @@ def LM25119():
         unit:
             pins: 12
             display: create graphic (params):
-                pin: 1, power, "VCC1", 0, -500, 0, -400
-                pin: 2, output, "LO1", 500, 0, 400, 0
-                pin: 3, power, "PGND1", 0, 500, 0, 400
-                pin: 4, input, "CSG1", 500, 200, 400, 200
-                pin: 5, input, "CS1", 500, 100, 400, 100
-                pin: 6, input, "RAMP1", -500, -100, -400, -100
-                pin: 7, input, "SS1", -500, 300, -400, 300
-                pin: 9, input, "FB1", -500, -300, -400, -300
-                pin: 10, output, "COMP1", -500, -200, -400, -200
-                pin: 30, power, "HB1", 500, -300, 400, -300
-                pin: 31, output, "HO1", 500, -200, 400, -200
-                pin: 32, io, "SW1", 500, -100, 400, -100
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
+                pin: 1, "VCC1", "power_input", 0, -500, 0, -400
+                pin: 2, "LO1", "output", 500, 0, 400, 0
+                pin: 3, "PGND1", "power_input", 0, 500, 0, 400
+                pin: 4, "CSG1", "input", 500, 200, 400, 200
+                pin: 5, "CS1", "input", 500, 100, 400, 100
+                pin: 6, "RAMP1", "input", -500, -100, -400, -100
+                pin: 7, "SS1", "input", -500, 300, -400, 300
+                pin: 9, "FB1", "input", -500, -300, -400, -300
+                pin: 10, "COMP1", "output", -500, -200, -400, -200
+                pin: 30, "HB1", "power_input", 500, -300, 400, -300
+                pin: 31, "HO1", "output", 500, -200, 400, -200
+                pin: 32, "SW1", "io", 500, -100, 400, -100
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         unit:
             pins: 13
             display: create graphic (params):
-                pin: 11, input, "EN2", -500, 200, -400, 200
-                pin: 15, output, "COMP2", -500, -200, -400, -200
-                pin: 16, input, "FB2", -500, -300, -400, -300
-                pin: 18, input, "SS2", -500, 300, -400, 300
-                pin: 19, input, "RAMP2", -500, -100, -400, -100
-                pin: 20, input, "CS2", 500, 100, 400, 100
-                pin: 21, input, "CSG2", 500, 200, 400, 200
-                pin: 22, power, "PGND2", 0, 500, 0, 400
-                pin: 23, output, "LO2", 500, 0, 400, 0
-                pin: 24, power, "VCC2", 0, -500, 0, -400
-                pin: 25, io, "SW2", 500, -100, 400, -100
-                pin: 26, output, "HO2", 500, -200, 400, -200
-                pin: 27, power, "HB2", 500, -300, 400, -300
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
+                pin: 11, "EN2", "input", -500, 200, -400, 200
+                pin: 15, "COMP2", "output", -500, -200, -400, -200
+                pin: 16, "FB2", "input", -500, -300, -400, -300
+                pin: 18, "SS2", "input", -500, 300, -400, 300
+                pin: 19, "RAMP2", "input", -500, -100, -400, -100
+                pin: 20, "CS2", "input", 500, 100, 400, 100
+                pin: 21, "CSG2", "input", 500, 200, 400, 200
+                pin: 22, "PGND2", "power_input", 0, 500, 0, 400
+                pin: 23, "LO2", "output", 500, 0, 400, 0
+                pin: 24, "VCC2", "power_input", 0, -500, 0, -400
+                pin: 25, "SW2", "io", 500, -100, 400, -100
+                pin: 26, "HO2", "output", 500, -200, 400, -200
+                pin: 27, "HB2", "power_input", 500, -300, 400, -300
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         unit:
             pins: 8
             display: create graphic (params):
-                pin: 8, input, "VCCDIS", -500, 0, -400, 0
-                pin: 12, power, "AGND", -100, 500, -100, 400
-                pin: 13, input, "RT", -500, 100, -400, 100
-                pin: 14, output, "RES", -500, 200, -400, 200
-                pin: 17, input, "DEMB", -500, -100, -400, -100
-                pin: 28, input, "UVLO", -500, -200, -400, -200
-                pin: 29, power, "VIN", 0, -500, 0, -400
-                pin: 33, "EP", 100, 500, 100, 400
-                label: params.refdes, 0, -550, anchor="center", vanchor="center"
+                pin: 8, "VCCDIS", "input", -500, 0, -400, 0
+                pin: 12, "AGND", "power_reference", -100, 500, -100, 400
+                pin: 13, "RT", "input", -500, 100, -400, 100
+                pin: 14, "RES", "output", -500, 200, -400, 200
+                pin: 17, "DEMB", "input", -500, -100, -400, -100
+                pin: 28, "UVLO", "input", -500, -200, -400, -200
+                pin: 29, "VIN", "power_input", 0, -500, 0, -400
+                pin: 33, "EP", "any", 100, 500, 100, 400
+                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "Wide Input Range, Dual Synchronous Buck Controller, WQFN-32"
@@ -706,17 +706,17 @@ def LM3478MA():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "I_{SEN}", 500, 200, 400, 200
-            pin: 2, input, "COMP", -500, 200, -400, 200
-            pin: 3, input, "FB", 500, 0, 400, 0
-            pin: 4, power, "AGND", -100, 400, -100, 300
-            pin: 5, power, "PGND", 100, 400, 100, 300
-            pin: 6, output, "DR", 500, -200, 400, -200
-            pin: 7, input, "FA/SD", -500, 0, -400, 0
-            pin: 8, power, "V_{IN}", -500, -200, -400, -200
-            label: params.refdes, -375, -350, anchor="center", vanchor="center"
+            pin: 1, "I_{SEN}", "input", 500, 200, 400, 200
+            pin: 2, "COMP", "input", -500, 200, -400, 200
+            pin: 3, "FB", "input", 500, 0, 400, 0
+            pin: 4, "AGND", "power_reference", -100, 400, -100, 300
+            pin: 5, "PGND", "power_input", 100, 400, 100, 300
+            pin: 6, "DR", "output", 500, -200, 400, -200
+            pin: 7, "FA/SD", "input", -500, 0, -400, 0
+            pin: 8, "V_{IN}", "power_input", -500, -200, -400, -200
+            label: params.refdes, -375, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "2.97~40V Wide Input Range Boost/SEPIC/Flyback DC-DC Controller, SOIC-8"
@@ -729,17 +729,17 @@ def LM5023():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "QR", 400, -300, 300, -300
-            pin: 2, output, "VSD", -400, -100, -300, -100
-            pin: 3, "SS", -400, 300, -300, 300
-            pin: 4, input, "COMP", 400, 300, 300, 300
-            pin: 5, input, "CS", 400, 100, 300, 100
-            pin: 6, power, "GND", 0, 500, 0, 400
-            pin: 7, output, "OUT", 400, -100, 300, -100
-            pin: 8, power, "VCC", 0, -500, 0, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "QR", "input", 400, -300, 300, -300
+            pin: 2, "VSD", "output", -400, -100, -300, -100
+            pin: 3, "SS", "passive", -400, 300, -300, 300
+            pin: 4, "COMP", "input", 400, 300, 300, 300
+            pin: 5, "CS", "input", 400, 100, 300, 100
+            pin: 6, "GND", "power_reference", 0, 500, 0, 400
+            pin: 7, "OUT", "output", 400, -100, 300, -100
+            pin: 8, "VCC", "power_input", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
             description: "Quasi-Resonant Current-Mode PWM Controller for Off-Line Supplies, OVP/OTP, Latched OVP, VSSOP-8"
@@ -752,25 +752,25 @@ def LT1248():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "GND", 0, 900, 0, 800
-            pin: 2, input, "PKLIM", 600, -100, 500, -100
-            pin: 3, output, "CAOUT", 600, -500, 500, -500
-            pin: 4, input, "ISENSE", 600, -300, 500, -300
-            pin: 5, input, "MOUT", 600, -700, 500, -700
-            pin: 6, input, "IAC", -600, -100, -500, -100
-            pin: 7, output, "VAOUT", -600, -700, -500, -700
-            pin: 8, input, "OVP", -600, -300, -500, -300
-            pin: 9, power, "VREF", -600, 100, -500, 100
-            pin: 10, input, "EN/SYNC", -600, 300, -500, 300
-            pin: 11, input, "VSENSE", -600, -500, -500, -500
-            pin: 12, "RSET", -600, 600, -500, 600
-            pin: 13, "SS", -600, 700, -500, 700
-            pin: 14, "CSET", -600, 500, -500, 500
-            pin: 15, power, "VCC", 0, -900, 0, -800
-            pin: 16, output, "GTDR", 600, 100, 500, 100
-            label: params.refdes, 300, -950, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 900, 0, 800
+            pin: 2, "PKLIM", "input", 600, -100, 500, -100
+            pin: 3, "CAOUT", "output", 600, -500, 500, -500
+            pin: 4, "ISENSE", "input", 600, -300, 500, -300
+            pin: 5, "MOUT", "input", 600, -700, 500, -700
+            pin: 6, "IAC", "input", -600, -100, -500, -100
+            pin: 7, "VAOUT", "output", -600, -700, -500, -700
+            pin: 8, "OVP", "input", -600, -300, -500, -300
+            pin: 9, "VREF", "power_output", -600, 100, -500, 100
+            pin: 10, "EN/SYNC", "input", -600, 300, -500, 300
+            pin: 11, "VSENSE", "input", -600, -500, -500, -500
+            pin: 12, "RSET", "passive", -600, 600, -500, 600
+            pin: 13, "SS", "passive", -600, 700, -500, 700
+            pin: 14, "CSET", "passive", -600, 500, -500, 500
+            pin: 15, "VCC", "power_input", 0, -900, 0, -800
+            pin: 16, "GTDR", "output", 600, 100, 500, 100
+            label: params.refdes, 300, -950, anchor="middle", vanchor="middle"
         params:
             description: "Power Factor Controller, DIP-16/SOIC-16"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1248fd.pdf"
@@ -782,17 +782,17 @@ def LT1249():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, power, "GND", 0, 600, 0, 500
-            pin: 2, output, "CAOUT", -600, 0, -500, 0
-            pin: 3, input, "MOUT", -600, 200, -500, 200
-            pin: 4, input, "IAC", -600, 400, -500, 400
-            pin: 5, output, "VAOUT", -600, -400, -500, -400
-            pin: 6, input, "VSENSE", -600, -200, -500, -200
-            pin: 7, power, "VCC", 0, -600, 0, -500
-            pin: 8, output, "GTDR", 600, 0, 500, 0
-            label: params.refdes, 250, -650, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 600, 0, 500
+            pin: 2, "CAOUT", "output", -600, 0, -500, 0
+            pin: 3, "MOUT", "input", -600, 200, -500, 200
+            pin: 4, "IAC", "input", -600, 400, -500, 400
+            pin: 5, "VAOUT", "output", -600, -400, -500, -400
+            pin: 6, "VSENSE", "input", -600, -200, -500, -200
+            pin: 7, "VCC", "power_input", 0, -600, 0, -500
+            pin: 8, "GTDR", "output", 600, 0, 500, 0
+            label: params.refdes, 250, -650, anchor="middle", vanchor="middle"
         params:
             description: "Power Factor Controller, DIP-8/SOIC-8"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1249fbs.pdf"
@@ -804,29 +804,29 @@ def LT1509():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, output, "GTDR1", 600, 100, 500, 100
-            pin: 2, power, "GND2", -100, 900, -100, 800
-            pin: 3, power, "GND1", 0, 900, 0, 800
-            pin: 4, "CSET", -600, 300, -500, 300
-            pin: 5, input, "PKLIM", 600, -700, 500, -700
-            pin: 6, output, "CAOUT", 600, -100, 500, -100
-            pin: 7, input, "ISENSE", 600, -300, 500, -300
-            pin: 8, input, "MOUT", 600, -500, 500, -500
-            pin: 9, input, "IAC", -600, -100, -500, -100
-            pin: 10, output, "VAOUT", -600, -700, -500, -700
-            pin: 11, input, "OVP", -600, -300, -500, -300
-            pin: 12, power, "VREF", -600, 100, -500, 100
-            pin: 13, "SS2", -600, 600, -500, 600
-            pin: 14, input, "VSENSE", -600, -500, -500, -500
-            pin: 15, "RSET", -600, 400, -500, 400
-            pin: 16, "SS1", -600, 700, -500, 700
-            pin: 17, power, "VCC", 0, -900, 0, -800
-            pin: 18, input, "VC", 600, 700, 500, 700
-            pin: 19, input, "RAMP", 600, 500, 500, 500
-            pin: 20, output, "GTDR2", 600, 300, 500, 300
-            label: params.refdes, 300, -950, anchor="center", vanchor="center"
+            pin: 1, "GTDR1", "output", 600, 100, 500, 100
+            pin: 2, "GND2", "power_reference", -100, 900, -100, 800
+            pin: 3, "GND1", "power_reference", 0, 900, 0, 800
+            pin: 4, "CSET", "passive", -600, 300, -500, 300
+            pin: 5, "PKLIM", "input", 600, -700, 500, -700
+            pin: 6, "CAOUT", "output", 600, -100, 500, -100
+            pin: 7, "ISENSE", "input", 600, -300, 500, -300
+            pin: 8, "MOUT", "input", 600, -500, 500, -500
+            pin: 9, "IAC", "input", -600, -100, -500, -100
+            pin: 10, "VAOUT", "output", -600, -700, -500, -700
+            pin: 11, "OVP", "input", -600, -300, -500, -300
+            pin: 12, "VREF", "power_output", -600, 100, -500, 100
+            pin: 13, "SS2", "passive", -600, 600, -500, 600
+            pin: 14, "VSENSE", "input", -600, -500, -500, -500
+            pin: 15, "RSET", "passive", -600, 400, -500, 400
+            pin: 16, "SS1", "passive", -600, 700, -500, 700
+            pin: 17, "VCC", "power_input", 0, -900, 0, -800
+            pin: 18, "VC", "input", 600, 700, 500, 700
+            pin: 19, "RAMP", "input", 600, 500, 500, 500
+            pin: 20, "GTDR2", "output", 600, 300, 500, 300
+            label: params.refdes, 300, -950, anchor="middle", vanchor="middle"
         params:
             description: "Power Factor and PWM Controller, DIP-20/SOIC-20"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/lt1509.pdf"
@@ -838,31 +838,31 @@ def LT4295xUFD():
     return create component:
         pins: 22
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1400
-            pin: 1, power, "GND", 0, 800, 0, 700
-            pin: 2, input, "AUX", -600, 100, -500, 100
-            pin: 3, "RCLASS++", 600, 600, 500, 600
-            pin: 4, "RCLASS", 600, 500, 500, 500
-            pin: 5, output, "T2P", 600, 0, 500, 0
-            pin: 6, power, "VCC", 0, -800, 0, -700
-            pin: 10, "ROSC", -600, 300, -500, 300
-            pin: 11, "SFST", -600, 400, -500, 400
-            pin: 12, input, "FSSDLY", -600, -600, -500, -600
-            pin: 13, input, "ITHB", 600, 200, 500, 200
-            pin: 14, "FB31", 600, 300, 500, 300
-            pin: 15, "RLDCMP", -600, 500, -500, 500
-            pin: 16, "ISEN-", 600, -400, 500, -400
-            pin: 17, "ISEN+", 600, -500, 500, -500
-            pin: 18, output, "SG", 600, -200, 500, -200
-            pin: 20, output, "PG", 600, -600, 500, -600
-            pin: 21, power, "VCC", -100, -800, -100, -700
-            pin: 23, output, "SWVCC", -600, -500, -500, -500
-            pin: 24, power, "VIN", 100, -800, 100, -700
-            pin: 25, input, "HSSRC", -600, -300, -500, -300
-            pin: 26, output, "HSGATE", -600, -200, -500, -200
-            pin: 28, input, "VPORT", -600, 0, -500, 0
-            label: params.refdes, -500, -750, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 800, 0, 700
+            pin: 2, "AUX", "input", -600, 100, -500, 100
+            pin: 3, "RCLASS++", "passive", 600, 600, 500, 600
+            pin: 4, "RCLASS", "passive", 600, 500, 500, 500
+            pin: 5, "T2P", "open_collector", 600, 0, 500, 0
+            pin: 6, "VCC", "power_input", 0, -800, 0, -700
+            pin: 10, "ROSC", "passive", -600, 300, -500, 300
+            pin: 11, "SFST", "passive", -600, 400, -500, 400
+            pin: 12, "FSSDLY", "input", -600, -600, -500, -600
+            pin: 13, "ITHB", "input", 600, 200, 500, 200
+            pin: 14, "FB31", "passive", 600, 300, 500, 300
+            pin: 15, "RLDCMP", "passive", -600, 500, -500, 500
+            pin: 16, "ISEN-", "passive", 600, -400, 500, -400
+            pin: 17, "ISEN+", "passive", 600, -500, 500, -500
+            pin: 18, "SG", "output", 600, -200, 500, -200
+            pin: 20, "PG", "output", 600, -600, 500, -600
+            pin: 21, "VCC", "power_input", -100, -800, -100, -700
+            pin: 23, "SWVCC", "output", -600, -500, -500, -500
+            pin: 24, "VIN", "power_input", 100, -800, 100, -700
+            pin: 25, "HSSRC", "input", -600, -300, -500, -300
+            pin: 26, "HSGATE", "output", -600, -200, -500, -200
+            pin: 28, "VPORT", "input", -600, 0, -500, 0
+            label: params.refdes, -500, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-28-1EP_4x5mm_P0.5mm_EP2.65x3.65mm"
             description: "IEEE 802.3bt PD Interface with Forward/Flyback Controller, QFN-28"
@@ -875,17 +875,17 @@ def LTC1624CS8():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "ISENSE", -500, -200, -400, -200
-            pin: 2, input, "Ith/RUN", -500, 0, -400, 0
-            pin: 3, input, "SET", -500, 200, -400, 200
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, input, "SW", 500, 200, 400, 200
-            pin: 6, output, "TG", 500, 0, 400, 0
-            pin: 7, output, "BOOST", 500, -200, 400, -200
-            pin: 8, power, "VIN", 0, -400, 0, -300
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "ISENSE", "input", -500, -200, -400, -200
+            pin: 2, "Ith/RUN", "input", -500, 0, -400, 0
+            pin: 3, "SET", "input", -500, 200, -400, 200
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "SW", "input", 500, 200, 400, 200
+            pin: 6, "TG", "open_collector", 500, 0, 400, 0
+            pin: 7, "BOOST", "output", 500, -200, 400, -200
+            pin: 8, "VIN", "power_input", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High Efficiency N-Channel Switching Regulator Controller, SOIC-8"
@@ -898,20 +898,20 @@ def LTC3805xMSE():
     return create component:
         pins: 11
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, "SSFLT", -400, 100, -300, 100
-            pin: 2, "Ith", -400, 0, -300, 0
-            pin: 3, input, "FB", 400, 300, 300, 300
-            pin: 4, input, "RUN", -400, -300, -300, -300
-            pin: 5, "FS", -400, 200, -300, 200
-            pin: 6, input, "SYNC", -400, 300, -300, 300
-            pin: 7, input, "Isense", 400, 100, 300, 100
-            pin: 8, input, "OC", 400, -100, 300, -100
-            pin: 9, power, "VCC", 0, -500, 0, -400
-            pin: 10, output, "GATE", 400, -300, 300, -300
-            pin: 11, power, "GND", 0, 500, 0, 400
-            label: params.refdes, -310, -450, anchor="center", vanchor="center"
+            pin: 1, "SSFLT", "passive", -400, 100, -300, 100
+            pin: 2, "Ith", "passive", -400, 0, -300, 0
+            pin: 3, "FB", "input", 400, 300, 300, 300
+            pin: 4, "RUN", "input", -400, -300, -300, -300
+            pin: 5, "FS", "passive", -400, 200, -300, 200
+            pin: 6, "SYNC", "input", -400, 300, -300, 300
+            pin: 7, "Isense", "input", 400, 100, 300, 100
+            pin: 8, "OC", "input", 400, -100, 300, -100
+            pin: 9, "VCC", "power_input", 0, -500, 0, -400
+            pin: 10, "GATE", "output", 400, -300, 300, -300
+            pin: 11, "GND", "power_reference", 0, 500, 0, 400
+            label: params.refdes, -310, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm"
             description: "Adjustable Frequency current Mode Flyback DC/DC controller, MSOP-10"
@@ -924,42 +924,42 @@ def LTC3890():
     return create component:
         pins: 33
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -900, 1200, 1800
-            pin: 1, input, "SENSE1-", -700, -200, -600, -200
-            pin: 2, input, "FREQ", -700, 400, -600, 400
-            pin: 3, input, "PHASMD", 700, 400, 600, 400
-            pin: 4, output, "CLKOUT", -700, 500, -600, 500
-            pin: 5, input, "PLLIN/MODE", -700, 300, -600, 300
-            pin: 6, power, "GND", -100, 1000, -100, 900
-            pin: 7, input, "RUN1", -700, 0, -600, 0
-            pin: 8, input, "RUN2", 700, 0, 600, 0
-            pin: 9, input, "SENSE2-", 700, -200, 600, -200
-            pin: 10, input, "SENSE2+", 700, -300, 600, -300
-            pin: 11, input, "VFB2", 700, -100, 600, -100
-            pin: 12, "ITH2", 700, 700, 600, 700
-            pin: 13, input, "TRACK/SS2", 700, 800, 600, 800
-            pin: 14, output, "PGOOD2", 700, 100, 600, 100
-            pin: 15, output, "TG2", 700, -800, 600, -800
-            pin: 16, output, "SW2", 700, -600, 600, -600
-            pin: 17, output, "BOOST2", 700, -700, 600, -700
-            pin: 18, output, "BG2", 700, -500, 600, -500
-            pin: 19, power, "INTVcc", 100, -1000, 100, -900
-            pin: 20, power, "EXTVcc", 200, -1000, 200, -900
-            pin: 21, power, "PGND", 100, 1000, 100, 900
-            pin: 22, power, "Vin", -100, -1000, -100, -900
-            pin: 23, output, "BG1", -700, -500, -600, -500
-            pin: 24, output, "BOOST1", -700, -700, -600, -700
-            pin: 25, output, "SW1", -700, -600, -600, -600
-            pin: 26, output, "TG1", -700, -800, -600, -800
-            pin: 27, output, "PGOOD1", -700, 100, -600, 100
-            pin: 28, input, "ILIM", 700, 600, 600, 600
-            pin: 29, input, "TRACK/SS1", -700, 800, -600, 800
-            pin: 30, "ITH1", -700, 700, -600, 700
-            pin: 31, input, "VFB1", -700, -100, -600, -100
-            pin: 32, input, "SENSE1+", -700, -300, -600, -300
-            pin: 33, power, "GND", 0, 1000, 0, 900
-            label: params.refdes, -600, -950, anchor="center", vanchor="center"
+            pin: 1, "SENSE1-", "input", -700, -200, -600, -200
+            pin: 2, "FREQ", "input", -700, 400, -600, 400
+            pin: 3, "PHASMD", "input", 700, 400, 600, 400
+            pin: 4, "CLKOUT", "output", -700, 500, -600, 500
+            pin: 5, "PLLIN/MODE", "input", -700, 300, -600, 300
+            pin: 6, "GND", "power_reference", -100, 1000, -100, 900
+            pin: 7, "RUN1", "input", -700, 0, -600, 0
+            pin: 8, "RUN2", "input", 700, 0, 600, 0
+            pin: 9, "SENSE2-", "input", 700, -200, 600, -200
+            pin: 10, "SENSE2+", "input", 700, -300, 600, -300
+            pin: 11, "VFB2", "input", 700, -100, 600, -100
+            pin: 12, "ITH2", "passive", 700, 700, 600, 700
+            pin: 13, "TRACK/SS2", "input", 700, 800, 600, 800
+            pin: 14, "PGOOD2", "output", 700, 100, 600, 100
+            pin: 15, "TG2", "output", 700, -800, 600, -800
+            pin: 16, "SW2", "output", 700, -600, 600, -600
+            pin: 17, "BOOST2", "output", 700, -700, 600, -700
+            pin: 18, "BG2", "output", 700, -500, 600, -500
+            pin: 19, "INTVcc", "power_output", 100, -1000, 100, -900
+            pin: 20, "EXTVcc", "power_input", 200, -1000, 200, -900
+            pin: 21, "PGND", "power_input", 100, 1000, 100, 900
+            pin: 22, "Vin", "power_input", -100, -1000, -100, -900
+            pin: 23, "BG1", "output", -700, -500, -600, -500
+            pin: 24, "BOOST1", "output", -700, -700, -600, -700
+            pin: 25, "SW1", "output", -700, -600, -600, -600
+            pin: 26, "TG1", "output", -700, -800, -600, -800
+            pin: 27, "PGOOD1", "output", -700, 100, -600, 100
+            pin: 28, "ILIM", "input", 700, 600, 600, 600
+            pin: 29, "TRACK/SS1", "input", -700, 800, -600, 800
+            pin: 30, "ITH1", "passive", -700, 700, -600, 700
+            pin: 31, "VFB1", "input", -700, -100, -600, -100
+            pin: 32, "SENSE1+", "input", -700, -300, -600, -300
+            pin: 33, "GND", "power_reference", 0, 1000, 0, 900
+            label: params.refdes, -600, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm"
             description: "60V dual 2-phase synchronous step-down DC/DC controller, QFN-32"
@@ -972,37 +972,37 @@ def LTC3890Negative1():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -900, 1200, 1800
-            pin: 1, "ITH1", -700, 700, -600, 700
-            pin: 2, input, "VFB1", -700, -100, -600, -100
-            pin: 3, input, "SENSE1+", -700, -300, -600, -300
-            pin: 4, input, "SENSE1-", -700, -200, -600, -200
-            pin: 5, input, "FREQ", -700, 400, -600, 400
-            pin: 6, input, "PLLIN/MODE", -700, 300, -600, 300
-            pin: 7, power, "SGND", -100, 1000, -100, 900
-            pin: 8, input, "RUN1", -700, 0, -600, 0
-            pin: 9, input, "RUN2", 700, 0, 600, 0
-            pin: 10, input, "SENSE2-", 700, -200, 600, -200
-            pin: 11, input, "SENSE2+", 700, -300, 600, -300
-            pin: 12, input, "VFB2", 700, -100, 600, -100
-            pin: 13, "ITH2", 700, 700, 600, 700
-            pin: 14, input, "TRACK/SS2", 700, 800, 600, 800
-            pin: 15, output, "TG2", 700, -800, 600, -800
-            pin: 16, output, "SW2", 700, -600, 600, -600
-            pin: 17, output, "BOOST2", 700, -700, 600, -700
-            pin: 18, output, "BG2", 700, -500, 600, -500
-            pin: 19, power, "INTVcc", 100, -1000, 100, -900
-            pin: 20, power, "EXTVcc", 200, -1000, 200, -900
-            pin: 21, power, "PGND", 100, 1000, 100, 900
-            pin: 22, power, "Vin", -100, -1000, -100, -900
-            pin: 23, output, "BG1", -700, -500, -600, -500
-            pin: 24, output, "BOOST1", -700, -700, -600, -700
-            pin: 25, output, "SW1", -700, -600, -600, -600
-            pin: 26, output, "TG1", -700, -800, -600, -800
-            pin: 27, output, "PGOOD1", -700, 100, -600, 100
-            pin: 28, input, "TRACK/SS1", -700, 800, -600, 800
-            label: params.refdes, -600, -950, anchor="center", vanchor="center"
+            pin: 1, "ITH1", "passive", -700, 700, -600, 700
+            pin: 2, "VFB1", "input", -700, -100, -600, -100
+            pin: 3, "SENSE1+", "input", -700, -300, -600, -300
+            pin: 4, "SENSE1-", "input", -700, -200, -600, -200
+            pin: 5, "FREQ", "input", -700, 400, -600, 400
+            pin: 6, "PLLIN/MODE", "input", -700, 300, -600, 300
+            pin: 7, "SGND", "power_input", -100, 1000, -100, 900
+            pin: 8, "RUN1", "input", -700, 0, -600, 0
+            pin: 9, "RUN2", "input", 700, 0, 600, 0
+            pin: 10, "SENSE2-", "input", 700, -200, 600, -200
+            pin: 11, "SENSE2+", "input", 700, -300, 600, -300
+            pin: 12, "VFB2", "input", 700, -100, 600, -100
+            pin: 13, "ITH2", "passive", 700, 700, 600, 700
+            pin: 14, "TRACK/SS2", "input", 700, 800, 600, 800
+            pin: 15, "TG2", "output", 700, -800, 600, -800
+            pin: 16, "SW2", "output", 700, -600, 600, -600
+            pin: 17, "BOOST2", "output", 700, -700, 600, -700
+            pin: 18, "BG2", "output", 700, -500, 600, -500
+            pin: 19, "INTVcc", "power_output", 100, -1000, 100, -900
+            pin: 20, "EXTVcc", "power_input", 200, -1000, 200, -900
+            pin: 21, "PGND", "power_input", 100, 1000, 100, 900
+            pin: 22, "Vin", "power_input", -100, -1000, -100, -900
+            pin: 23, "BG1", "output", -700, -500, -600, -500
+            pin: 24, "BOOST1", "output", -700, -700, -600, -700
+            pin: 25, "SW1", "output", -700, -600, -600, -600
+            pin: 26, "TG1", "output", -700, -800, -600, -800
+            pin: 27, "PGOOD1", "output", -700, 100, -600, 100
+            pin: 28, "TRACK/SS1", "input", -700, 800, -600, 800
+            label: params.refdes, -600, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-28_3.9x9.9mm_P0.635mm"
             description: "60V dual 2-phase synchronous step-down DC/DC controller, SSOP-28"
@@ -1015,42 +1015,42 @@ def LTC3892():
     return create component:
         pins: 33
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -900, 1200, 1800
-            pin: 1, input, "FREQ", -700, 400, -600, 400
-            pin: 2, input, "PLLIN/MODE", -700, 300, -600, 300
-            pin: 3, output, "PGOOD1", -700, 100, -600, 100
-            pin: 4, output, "PGOOD2", 700, 100, 600, 100
-            pin: 5, power, "INTVcc", 100, -1000, 100, -900
-            pin: 6, input, "RUN1", -700, 0, -600, 0
-            pin: 7, input, "RUN2", 700, 0, 600, 0
-            pin: 8, input, "ILIM", 700, 600, 600, 600
-            pin: 9, input, "SENSE2-", 700, -200, 600, -200
-            pin: 10, input, "SENSE2+", 700, -300, 600, -300
-            pin: 11, input, "VFB2", 700, -100, 600, -100
-            pin: 12, "ITH2", 700, 700, 600, 700
-            pin: 13, input, "DRVUV", 700, 500, 600, 500
-            pin: 14, input, "DRVSET", 700, 400, 600, 400
-            pin: 15, input, "TRACK/SS2", 700, 800, 600, 800
-            pin: 16, output, "TG2", 700, -800, 600, -800
-            pin: 17, output, "SW2", 700, -600, 600, -600
-            pin: 18, output, "BOOST2", 700, -700, 600, -700
-            pin: 19, output, "BG2", 700, -500, 600, -500
-            pin: 20, power, "DRVcc", 200, -1000, 200, -900
-            pin: 21, power, "EXTVcc", 0, -1000, 0, -900
-            pin: 22, power, "Vin", -200, -1000, -200, -900
-            pin: 23, output, "BG1", -700, -500, -600, -500
-            pin: 24, output, "BOOST1", -700, -700, -600, -700
-            pin: 25, output, "SW1", -700, -600, -600, -600
-            pin: 26, output, "TG1", -700, -800, -600, -800
-            pin: 27, input, "TRACK/SS1", -700, 800, -600, 800
-            pin: 28, "VPRG1", -700, 500, -600, 500
-            pin: 29, "ITH1", -700, 700, -600, 700
-            pin: 30, input, "VFB1", -700, -100, -600, -100
-            pin: 31, input, "SENSE1+", -700, -300, -600, -300
-            pin: 32, input, "SENSE1-", -700, -200, -600, -200
-            pin: 33, power, "GND", 0, 1000, 0, 900
-            label: params.refdes, -600, -950, anchor="center", vanchor="center"
+            pin: 1, "FREQ", "input", -700, 400, -600, 400
+            pin: 2, "PLLIN/MODE", "input", -700, 300, -600, 300
+            pin: 3, "PGOOD1", "output", -700, 100, -600, 100
+            pin: 4, "PGOOD2", "output", 700, 100, 600, 100
+            pin: 5, "INTVcc", "power_output", 100, -1000, 100, -900
+            pin: 6, "RUN1", "input", -700, 0, -600, 0
+            pin: 7, "RUN2", "input", 700, 0, 600, 0
+            pin: 8, "ILIM", "input", 700, 600, 600, 600
+            pin: 9, "SENSE2-", "input", 700, -200, 600, -200
+            pin: 10, "SENSE2+", "input", 700, -300, 600, -300
+            pin: 11, "VFB2", "input", 700, -100, 600, -100
+            pin: 12, "ITH2", "passive", 700, 700, 600, 700
+            pin: 13, "DRVUV", "input", 700, 500, 600, 500
+            pin: 14, "DRVSET", "input", 700, 400, 600, 400
+            pin: 15, "TRACK/SS2", "input", 700, 800, 600, 800
+            pin: 16, "TG2", "output", 700, -800, 600, -800
+            pin: 17, "SW2", "output", 700, -600, 600, -600
+            pin: 18, "BOOST2", "output", 700, -700, 600, -700
+            pin: 19, "BG2", "output", 700, -500, 600, -500
+            pin: 20, "DRVcc", "power_output", 200, -1000, 200, -900
+            pin: 21, "EXTVcc", "power_input", 0, -1000, 0, -900
+            pin: 22, "Vin", "power_input", -200, -1000, -200, -900
+            pin: 23, "BG1", "output", -700, -500, -600, -500
+            pin: 24, "BOOST1", "output", -700, -700, -600, -700
+            pin: 25, "SW1", "output", -700, -600, -600, -600
+            pin: 26, "TG1", "output", -700, -800, -600, -800
+            pin: 27, "TRACK/SS1", "input", -700, 800, -600, 800
+            pin: 28, "VPRG1", "passive", -700, 500, -600, 500
+            pin: 29, "ITH1", "passive", -700, 700, -600, 700
+            pin: 30, "VFB1", "input", -700, -100, -600, -100
+            pin: 31, "SENSE1+", "input", -700, -300, -600, -300
+            pin: 32, "SENSE1-", "input", -700, -200, -600, -200
+            pin: 33, "GND", "power_reference", 0, 1000, 0, 900
+            label: params.refdes, -600, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm"
             description: "60V dual 2-phase synchronous step-down DC/DC controller, continuous conduction, QFN-32"
@@ -1063,38 +1063,38 @@ def LTC3892Negative1():
     return create component:
         pins: 29
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -900, 1200, 1800
-            pin: 1, "ITH1", -700, 700, -600, 700
-            pin: 2, input, "VFB1", -700, -100, -600, -100
-            pin: 3, input, "SENSE1+", -700, -300, -600, -300
-            pin: 4, input, "SENSE1-", -700, -200, -600, -200
-            pin: 5, input, "FREQ", -700, 400, -600, 400
-            pin: 6, input, "PLLIN/MODE", -700, 300, -600, 300
-            pin: 7, power, "INTVcc", 100, -1000, 100, -900
-            pin: 8, input, "RUN1", -700, 0, -600, 0
-            pin: 9, input, "RUN2", 700, 0, 600, 0
-            pin: 10, input, "SENSE2-", 700, -200, 600, -200
-            pin: 11, input, "SENSE2+", 700, -300, 600, -300
-            pin: 12, input, "VFB2", 700, -100, 600, -100
-            pin: 13, "ITH2", 700, 700, 600, 700
-            pin: 14, input, "DRVUV", 700, 500, 600, 500
-            pin: 15, input, "DRVSET", 700, 400, 600, 400
-            pin: 16, input, "TRACK/SS2", 700, 800, 600, 800
-            pin: 17, output, "TG2", 700, -800, 600, -800
-            pin: 18, output, "SW2", 700, -600, 600, -600
-            pin: 19, output, "BOOST2", 700, -700, 600, -700
-            pin: 20, output, "BG2", 700, -500, 600, -500
-            pin: 21, power, "DRVcc", 200, -1000, 200, -900
-            pin: 22, power, "EXTVcc", 0, -1000, 0, -900
-            pin: 23, power, "Vin", -200, -1000, -200, -900
-            pin: 24, output, "BG1", -700, -500, -600, -500
-            pin: 25, output, "BOOST1", -700, -700, -600, -700
-            pin: 26, output, "SW1", -700, -600, -600, -600
-            pin: 27, output, "TG1", -700, -800, -600, -800
-            pin: 28, input, "TRACK/SS1", -700, 800, -600, 800
-            pin: 29, power, "GND", 0, 1000, 0, 900
-            label: params.refdes, -600, -950, anchor="center", vanchor="center"
+            pin: 1, "ITH1", "passive", -700, 700, -600, 700
+            pin: 2, "VFB1", "input", -700, -100, -600, -100
+            pin: 3, "SENSE1+", "input", -700, -300, -600, -300
+            pin: 4, "SENSE1-", "input", -700, -200, -600, -200
+            pin: 5, "FREQ", "input", -700, 400, -600, 400
+            pin: 6, "PLLIN/MODE", "input", -700, 300, -600, 300
+            pin: 7, "INTVcc", "power_output", 100, -1000, 100, -900
+            pin: 8, "RUN1", "input", -700, 0, -600, 0
+            pin: 9, "RUN2", "input", 700, 0, 600, 0
+            pin: 10, "SENSE2-", "input", 700, -200, 600, -200
+            pin: 11, "SENSE2+", "input", 700, -300, 600, -300
+            pin: 12, "VFB2", "input", 700, -100, 600, -100
+            pin: 13, "ITH2", "passive", 700, 700, 600, 700
+            pin: 14, "DRVUV", "input", 700, 500, 600, 500
+            pin: 15, "DRVSET", "input", 700, 400, 600, 400
+            pin: 16, "TRACK/SS2", "input", 700, 800, 600, 800
+            pin: 17, "TG2", "output", 700, -800, 600, -800
+            pin: 18, "SW2", "output", 700, -600, 600, -600
+            pin: 19, "BOOST2", "output", 700, -700, 600, -700
+            pin: 20, "BG2", "output", 700, -500, 600, -500
+            pin: 21, "DRVcc", "power_output", 200, -1000, 200, -900
+            pin: 22, "EXTVcc", "power_input", 0, -1000, 0, -900
+            pin: 23, "Vin", "power_input", -200, -1000, -200, -900
+            pin: 24, "BG1", "output", -700, -500, -600, -500
+            pin: 25, "BOOST1", "output", -700, -700, -600, -700
+            pin: 26, "SW1", "output", -700, -600, -600, -600
+            pin: 27, "TG1", "output", -700, -800, -600, -800
+            pin: 28, "TRACK/SS1", "input", -700, 800, -600, 800
+            pin: 29, "GND", "power_reference", 0, 1000, 0, 900
+            label: params.refdes, -600, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.05x7.56mm_ThermalVias"
             description: "60V dual 2-phase synchronous step-down DC/DC controller, forced continuous conduction mode, TSSOP-28"
@@ -1107,43 +1107,43 @@ def LTC7810():
     return create component:
         pins: 34
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -900, 1200, 1800
-            pin: 1, input, "SENSE1-", -700, -200, -600, -200
-            pin: 2, input, "DRVSET", 700, 400, 600, 400
-            pin: 3, power, "INTVcc", 100, -1000, 100, -900
-            pin: 4, input, "PLLIN/SPREAD", -700, 300, -600, 300
-            pin: 5, power, "SGND", 0, 1000, 0, 900
-            pin: 6, input, "FREQ", -700, 400, -600, 400
-            pin: 7, "REGSD", -700, 200, -600, 200
-            pin: 8, input, "MODE", 700, 500, 600, 500
-            pin: 9, input, "OVLO", -700, 500, -600, 500
-            pin: 10, output, "NDRV", 700, 200, 600, 200
-            pin: 11, power, "EXTVcc", 0, -1000, 0, -900
-            pin: 12, input, "SENSE2-", 700, -200, 600, -200
-            pin: 13, input, "SENSE2+", 700, -300, 600, -300
-            pin: 14, input, "VFB2", 700, -100, 600, -100
-            pin: 15, "ITH2", 700, 700, 600, 700
-            pin: 16, input, "TRACK/SS2", 700, 800, 600, 800
-            pin: 19, output, "TG2", 700, -800, 600, -800
-            pin: 20, output, "SW2", 700, -600, 600, -600
-            pin: 21, output, "BOOST2", 700, -700, 600, -700
-            pin: 24, output, "BG2", 700, -500, 600, -500
-            pin: 25, power, "PGND", -100, 1000, -100, 900
-            pin: 26, power, "DRVcc", 200, -1000, 200, -900
-            pin: 29, input, "RUN2", 700, 0, 600, 0
-            pin: 32, input, "RUN1", -700, 0, -600, 0
-            pin: 35, power, "Vin", -200, -1000, -200, -900
-            pin: 37, output, "BG1", -700, -500, -600, -500
-            pin: 40, output, "BOOST1", -700, -700, -600, -700
-            pin: 41, output, "SW1", -700, -600, -600, -600
-            pin: 42, output, "TG1", -700, -800, -600, -800
-            pin: 45, input, "TRACK/SS1", -700, 800, -600, 800
-            pin: 46, "ITH1", -700, 700, -600, 700
-            pin: 47, input, "VFB1", -700, -100, -600, -100
-            pin: 48, input, "SENSE1+", -700, -300, -600, -300
-            pin: 49, power, "SGND", 100, 1000, 100, 900
-            label: params.refdes, -600, -950, anchor="center", vanchor="center"
+            pin: 1, "SENSE1-", "input", -700, -200, -600, -200
+            pin: 2, "DRVSET", "input", 700, 400, 600, 400
+            pin: 3, "INTVcc", "power_output", 100, -1000, 100, -900
+            pin: 4, "PLLIN/SPREAD", "input", -700, 300, -600, 300
+            pin: 5, "SGND", "power_input", 0, 1000, 0, 900
+            pin: 6, "FREQ", "input", -700, 400, -600, 400
+            pin: 7, "REGSD", "passive", -700, 200, -600, 200
+            pin: 8, "MODE", "input", 700, 500, 600, 500
+            pin: 9, "OVLO", "input", -700, 500, -600, 500
+            pin: 10, "NDRV", "output", 700, 200, 600, 200
+            pin: 11, "EXTVcc", "power_input", 0, -1000, 0, -900
+            pin: 12, "SENSE2-", "input", 700, -200, 600, -200
+            pin: 13, "SENSE2+", "input", 700, -300, 600, -300
+            pin: 14, "VFB2", "input", 700, -100, 600, -100
+            pin: 15, "ITH2", "passive", 700, 700, 600, 700
+            pin: 16, "TRACK/SS2", "input", 700, 800, 600, 800
+            pin: 19, "TG2", "output", 700, -800, 600, -800
+            pin: 20, "SW2", "output", 700, -600, 600, -600
+            pin: 21, "BOOST2", "output", 700, -700, 600, -700
+            pin: 24, "BG2", "output", 700, -500, 600, -500
+            pin: 25, "PGND", "power_input", -100, 1000, -100, 900
+            pin: 26, "DRVcc", "power_output", 200, -1000, 200, -900
+            pin: 29, "RUN2", "input", 700, 0, 600, 0
+            pin: 32, "RUN1", "input", -700, 0, -600, 0
+            pin: 35, "Vin", "power_input", -200, -1000, -200, -900
+            pin: 37, "BG1", "output", -700, -500, -600, -500
+            pin: 40, "BOOST1", "output", -700, -700, -600, -700
+            pin: 41, "SW1", "output", -700, -600, -600, -600
+            pin: 42, "TG1", "output", -700, -800, -600, -800
+            pin: 45, "TRACK/SS1", "input", -700, 800, -600, 800
+            pin: 46, "ITH1", "passive", -700, 700, -600, 700
+            pin: 47, "VFB1", "input", -700, -100, -600, -100
+            pin: 48, "SENSE1+", "input", -700, -300, -600, -300
+            pin: 49, "SGND", "power_input", 100, 1000, 100, 900
+            label: params.refdes, -600, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:LQFP-48-1EP_7x7mm_P0.5mm_EP3.6x3.6mm"
             description: "150V dual 2-phase synchronous step-down DC/DC controller, LQPF-48"
@@ -1156,16 +1156,16 @@ def NCP1200D40():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, input, "ADJ", -300, -200, -200, -200
-            pin: 2, input, "FB", -300, 0, -200, 0
-            pin: 3, input, "CS", 300, 200, 200, 200
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, output, "DRV", 300, 0, 200, 0
-            pin: 6, power, "VCC", 0, -400, 0, -300
-            pin: 8, input, "HV", 300, -200, 200, -200
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "ADJ", "input", -300, -200, -200, -200
+            pin: 2, "FB", "input", -300, 0, -200, 0
+            pin: 3, "CS", "input", 300, 200, 200, 200
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "DRV", "output", 300, 0, 200, 0
+            pin: 6, "VCC", "power_input", 0, -400, 0, -300
+            pin: 8, "HV", "input", 300, -200, 200, -200
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "PWM Current-Mode Controller for Off-Line Supplies, AC-DC, 40kHz, SOIC-8"
@@ -1178,16 +1178,16 @@ def NCP1200P40():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, input, "ADJ", -300, -200, -200, -200
-            pin: 2, input, "FB", -300, 0, -200, 0
-            pin: 3, input, "CS", 300, 200, 200, 200
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, output, "DRV", 300, 0, 200, 0
-            pin: 6, power, "VCC", 0, -400, 0, -300
-            pin: 8, input, "HV", 300, -200, 200, -200
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "ADJ", "input", -300, -200, -200, -200
+            pin: 2, "FB", "input", -300, 0, -200, 0
+            pin: 3, "CS", "input", 300, 200, 200, 200
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "DRV", "output", 300, 0, 200, 0
+            pin: 6, "VCC", "power_input", 0, -400, 0, -300
+            pin: 8, "HV", "input", 300, -200, 200, -200
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "PWM Current-Mode Controller for Off-Line Supplies, AC-DC, 40kHz, PDIP-8"
@@ -1200,16 +1200,16 @@ def NCP1207A():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, input, "DMG", -300, -100, -200, -100
-            pin: 2, input, "FB", -300, 100, -200, 100
-            pin: 3, input, "CS", 300, 100, 200, 100
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, output, "DRV", 300, -100, 200, -100
-            pin: 6, power, "VCC", -300, -200, -200, -200
-            pin: 8, input, "HV", 0, -400, 0, -300
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "DMG", "input", -300, -100, -200, -100
+            pin: 2, "FB", "input", -300, 100, -200, 100
+            pin: 3, "CS", "input", 300, 100, 200, 100
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "DRV", "output", 300, -100, 200, -100
+            pin: 6, "VCC", "power_input", -300, -200, -200, -200
+            pin: 8, "HV", "input", 0, -400, 0, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             description: "PWM Current-Mode Controller for Free Running Quasi-Resonant Operation, AC-DC, 8us min Toff, PDIP-8/SOIC-8"
             datasheet: "http://www.onsemi.com/pub/Collateral/NCP1207B.PDF"
@@ -1221,16 +1221,16 @@ def NCP1207B():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, input, "DMG", -300, -100, -200, -100
-            pin: 2, input, "FB", -300, 100, -200, 100
-            pin: 3, input, "CS", 300, 100, 200, 100
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, output, "DRV", 300, -100, 200, -100
-            pin: 6, power, "VCC", -300, -200, -200, -200
-            pin: 8, input, "HV", 0, -400, 0, -300
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "DMG", "input", -300, -100, -200, -100
+            pin: 2, "FB", "input", -300, 100, -200, 100
+            pin: 3, "CS", "input", 300, 100, 200, 100
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "DRV", "output", 300, -100, 200, -100
+            pin: 6, "VCC", "power_input", -300, -200, -200, -200
+            pin: 8, "HV", "input", 0, -400, 0, -300
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8-N7_3.9x4.9mm_P1.27mm"
             description: "PWM Current-Mode Controller for Free Running Quasi-Resonant Operation, AC-DC, 4.5us min Toff, SOIC-7"
@@ -1243,24 +1243,24 @@ def NCP1280():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, power, "VIN", 0, -600, 0, -500
-            pin: 3, input, "UV/OV", -400, 100, -300, 100
-            pin: 4, "FF", -400, -400, -300, -400
-            pin: 5, input, "CS", 400, 0, 300, 0
-            pin: 6, "CSKIP", 400, 400, 300, 400
-            pin: 7, "RT", 400, 300, 300, 300
-            pin: 8, input, "DCMAX", -400, 200, -300, 200
-            pin: 9, "SS", 400, 200, 300, 200
-            pin: 10, input, "VEA", -400, 400, -300, 400
-            pin: 11, output, "VREF", -400, 0, -300, 0
-            pin: 12, "TD", 400, 100, 300, 100
-            pin: 13, output, "OUT2", 400, -200, 300, -200
-            pin: 14, power, "GND", 0, 600, 0, 500
-            pin: 15, output, "OUT1", 400, -400, 300, -400
-            pin: 16, power, "VAUX", -400, -200, -300, -200
-            label: params.refdes, -300, -550, anchor="center", vanchor="center"
+            pin: 1, "VIN", "power_input", 0, -600, 0, -500
+            pin: 3, "UV/OV", "input", -400, 100, -300, 100
+            pin: 4, "FF", "passive", -400, -400, -300, -400
+            pin: 5, "CS", "input", 400, 0, 300, 0
+            pin: 6, "CSKIP", "passive", 400, 400, 300, 400
+            pin: 7, "RT", "passive", 400, 300, 300, 300
+            pin: 8, "DCMAX", "input", -400, 200, -300, 200
+            pin: 9, "SS", "passive", 400, 200, 300, 200
+            pin: 10, "VEA", "input", -400, 400, -300, 400
+            pin: 11, "VREF", "output", -400, 0, -300, 0
+            pin: 12, "TD", "passive", 400, 100, 300, 100
+            pin: 13, "OUT2", "output", 400, -200, 300, -200
+            pin: 14, "GND", "power_reference", 0, 600, 0, 500
+            pin: 15, "OUT1", "output", 400, -400, 300, -400
+            pin: 16, "VAUX", "power_input", -400, -200, -300, -200
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "Active Clamp Voltage Mode PWM Controller for Off-Line Applications, SOIC-16"
@@ -1273,17 +1273,17 @@ def NCP1380A():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "ZCD", -400, -100, -300, -100
-            pin: 2, input, "FB", -400, 200, -300, 200
-            pin: 3, input, "CS", 400, 100, 300, 100
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, output, "DRV", 400, -100, 300, -100
-            pin: 6, power, "VCC", 0, -400, 0, -300
-            pin: 7, input, "FAULT", -400, -200, -300, -200
-            pin: 8, "CT", -400, 100, -300, 100
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "ZCD", "input", -400, -100, -300, -100
+            pin: 2, "FB", "input", -400, 200, -300, 200
+            pin: 3, "CS", "input", 400, 100, 300, 100
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "DRV", "output", 400, -100, 300, -100
+            pin: 6, "VCC", "power_input", 0, -400, 0, -300
+            pin: 7, "FAULT", "input", -400, -200, -300, -200
+            pin: 8, "CT", "passive", -400, 100, -300, 100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Quasi-Resonant Current-Mode Controller for Off-Line Supplies, OVP/OTP, Latched OCP, SOIC-8"
@@ -1296,17 +1296,17 @@ def NCP1653():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "FB/SD", 400, -200, 300, -200
-            pin: 2, "VCONTROL", -400, 0, -300, 0
-            pin: 3, input, "IN", -400, 200, -300, 200
-            pin: 4, input, "CS", -400, -200, -300, -200
-            pin: 5, "VM", 400, 200, 300, 200
-            pin: 6, power, "GND", 0, 400, 0, 300
-            pin: 7, output, "DRV", 400, 0, 300, 0
-            pin: 8, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "FB/SD", "input", 400, -200, 300, -200
+            pin: 2, "VCONTROL", "passive", -400, 0, -300, 0
+            pin: 3, "IN", "input", -400, 200, -300, 200
+            pin: 4, "CS", "input", -400, -200, -300, -200
+            pin: 5, "VM", "passive", 400, 200, 300, 200
+            pin: 6, "GND", "power_reference", 0, 400, 0, 300
+            pin: 7, "DRV", "output", 400, 0, 300, 0
+            pin: 8, "VCC", "power_input", 0, -400, 0, -300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             description: "Compact, Fixed-Frequency, Continuous Conduction Mode PFC Controller, 100kHz, DIP-8/SOIC-8"
             datasheet: "https://www.onsemi.com/pub/Collateral/NCP1653-D.PDF"
@@ -1318,15 +1318,15 @@ def NCP4308AD():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "VCC", 0, -400, 0, -300
-            pin: 2, "MIN_TOFF", -400, -100, -300, -100
-            pin: 3, "MIN_TON", -400, 0, -300, 0
-            pin: 6, input, "CS", 400, -100, 300, -100
-            pin: 7, power, "GND", 0, 400, 0, 300
-            pin: 8, output, "DRV", 400, 100, 300, 100
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -400, 0, -300
+            pin: 2, "MIN_TOFF", "passive", -400, -100, -300, -100
+            pin: 3, "MIN_TON", "passive", -400, 0, -300, 0
+            pin: 6, "CS", "input", 400, -100, 300, -100
+            pin: 7, "GND", "power_reference", 0, 400, 0, 300
+            pin: 8, "DRV", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Synchronous Rectifier Controller, 4A/8A, 4V UVLO, GaN Capable, SOIC-8"
@@ -1339,15 +1339,15 @@ def NCP4308AMT():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "VCC", 0, -400, 0, -300
-            pin: 2, "MIN_TOFF", -400, -100, -300, -100
-            pin: 3, "MIN_TON", -400, 0, -300, 0
-            pin: 6, input, "CS", 400, -100, 300, -100
-            pin: 7, power, "GND", 0, 400, 0, 300
-            pin: 8, output, "DRV", 400, 100, 300, 100
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -400, 0, -300
+            pin: 2, "MIN_TOFF", "passive", -400, -100, -300, -100
+            pin: 3, "MIN_TON", "passive", -400, 0, -300, 0
+            pin: 6, "CS", "input", 400, -100, 300, -100
+            pin: 7, "GND", "power_reference", 0, 400, 0, 300
+            pin: 8, "DRV", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:OnSemi_DFN-8_2x2mm_P0.5mm"
             description: "Synchronous Rectifier Controller, 4A/8A, 4V UVLO, GaN Capable, WDFN-8"
@@ -1360,15 +1360,15 @@ def NCP4308DMN():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "VCC", 0, -400, 0, -300
-            pin: 2, "MIN_TOFF", -400, -100, -300, -100
-            pin: 3, "MIN_TON", -400, 0, -300, 0
-            pin: 6, input, "CS", 400, -100, 300, -100
-            pin: 7, power, "GND", 0, 400, 0, 300
-            pin: 8, output, "DRV", 400, 100, 300, 100
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -400, 0, -300
+            pin: 2, "MIN_TOFF", "passive", -400, -100, -300, -100
+            pin: 3, "MIN_TON", "passive", -400, 0, -300, 0
+            pin: 6, "CS", "input", 400, -100, 300, -100
+            pin: 7, "GND", "power_reference", 0, 400, 0, 300
+            pin: 8, "DRV", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_4x4mm_P0.8mm_EP2.39x2.21mm"
             description: "Synchronous Rectifier Controller, 4A/8A, 4V UVLO, DFN-8"
@@ -1381,16 +1381,16 @@ def NCP4308QD():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "VCC", 0, -400, 0, -300
-            pin: 2, "MIN_TOFF", -400, -100, -300, -100
-            pin: 3, "MIN_TON", -400, 0, -300, 0
-            pin: 5, "MAX_TON", -400, 100, -300, 100
-            pin: 6, input, "CS", 400, -100, 300, -100
-            pin: 7, power, "GND", 0, 400, 0, 300
-            pin: 8, output, "DRV", 400, 100, 300, 100
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -400, 0, -300
+            pin: 2, "MIN_TOFF", "passive", -400, -100, -300, -100
+            pin: 3, "MIN_TON", "passive", -400, 0, -300, 0
+            pin: 5, "MAX_TON", "passive", -400, 100, -300, 100
+            pin: 6, "CS", "input", 400, -100, 300, -100
+            pin: 7, "GND", "power_reference", 0, 400, 0, 300
+            pin: 8, "DRV", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Synchronous Rectifier Controller, 4A/8A, 4V UVLO, Max TON, SOIC-8"
@@ -1403,25 +1403,25 @@ def SG3525():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
-            pin: 1, input, "INV", -500, -400, -400, -400
-            pin: 2, input, "NI", -500, -500, -400, -500
-            pin: 3, "SYNC", -500, 0, -400, 0
-            pin: 4, output, "OSC", -500, 100, -400, 100
-            pin: 5, "CT", -500, 300, -400, 300
-            pin: 6, "RT", -500, 200, -400, 200
-            pin: 7, output, "DISCH", -500, 400, -400, 400
-            pin: 8, "SS", -500, 500, -400, 500
-            pin: 9, "COMP", -500, -300, -400, -300
-            pin: 10, "SD", -500, -100, -400, -100
-            pin: 11, output, "OUTA", 500, -100, 400, -100
-            pin: 12, power, "GND", 0, 700, 0, 600
-            pin: 13, power, "VC", 100, -700, 100, -600
-            pin: 14, output, "OUTB", 500, 100, 400, 100
-            pin: 15, power, "VIN", 0, -700, 0, -600
-            pin: 16, power, "REF", -500, -200, -400, -200
-            label: params.refdes, 150, -750, anchor="center", vanchor="center"
+            pin: 1, "INV", "input", -500, -400, -400, -400
+            pin: 2, "NI", "input", -500, -500, -400, -500
+            pin: 3, "SYNC", "passive", -500, 0, -400, 0
+            pin: 4, "OSC", "output", -500, 100, -400, 100
+            pin: 5, "CT", "passive", -500, 300, -400, 300
+            pin: 6, "RT", "passive", -500, 200, -400, 200
+            pin: 7, "DISCH", "open_collector", -500, 400, -400, 400
+            pin: 8, "SS", "passive", -500, 500, -400, 500
+            pin: 9, "COMP", "passive", -500, -300, -400, -300
+            pin: 10, "SD", "passive", -500, -100, -400, -100
+            pin: 11, "OUTA", "output", 500, -100, 400, -100
+            pin: 12, "GND", "power_reference", 0, 700, 0, 600
+            pin: 13, "VC", "power_input", 100, -700, 100, -600
+            pin: 14, "OUTB", "output", 500, 100, 400, 100
+            pin: 15, "VIN", "power_input", 0, -700, 0, -600
+            pin: 16, "REF", "power_input", -500, -200, -400, -200
+            label: params.refdes, 150, -750, anchor="middle", vanchor="middle"
         params:
             description: "Regulating Pulse Width Modulators, NOR Logic, PDIP-16/SOIC-16"
             datasheet: "www.st.com/resource/en/datasheet/sg3525.pdf"
@@ -1433,17 +1433,17 @@ def TDA4862():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "VSENSE", -400, 0, -300, 0
-            pin: 2, output, "VAOUT", -400, -200, -300, -200
-            pin: 3, input, "MULTIN", -400, 100, -300, 100
-            pin: 4, input, "ISENSE", 400, 100, 300, 100
-            pin: 5, "DETIN", 400, -200, 300, -200
-            pin: 6, power, "GND", 0, 400, 0, 300
-            pin: 7, output, "GTDRV", 400, 0, 300, 0
-            pin: 8, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "VSENSE", "input", -400, 0, -300, 0
+            pin: 2, "VAOUT", "output", -400, -200, -300, -200
+            pin: 3, "MULTIN", "input", -400, 100, -300, 100
+            pin: 4, "ISENSE", "input", 400, 100, 300, 100
+            pin: 5, "DETIN", "passive", 400, -200, 300, -200
+            pin: 6, "GND", "power_reference", 0, 400, 0, 300
+            pin: 7, "GTDRV", "output", 400, 0, 300, 0
+            pin: 8, "VCC", "power_input", 0, -400, 0, -300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             description: "Power Factor Controller IC for High Power Factor and Active Harmonic Filter, DIP-8/SOIC-8"
             datasheet: "https://www.infineon.com/dgdl/Infineon-PFC_DCMICTDA4862G-DS-v02_00-en.pdf?fileId=db3a304412b407950112b417ffae24a3"
@@ -1455,25 +1455,25 @@ def TL494():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1100
-            pin: 1, input, "1IN+", -500, -400, -400, -400
-            pin: 2, input, "1IN-", -500, -500, -400, -500
-            pin: 3, output, "FB", -500, -100, -400, -100
-            pin: 4, input, "DTC", -500, 100, -400, 100
-            pin: 5, "CT", -500, 400, -400, 400
-            pin: 6, "RT", -500, 300, -400, 300
-            pin: 7, power, "GND", 0, 600, 0, 500
-            pin: 8, "C1", 500, -200, 400, -200
-            pin: 9, "E1", 500, 100, 400, 100
-            pin: 10, "E2", 500, 200, 400, 200
-            pin: 11, "C2", 500, -100, 400, -100
-            pin: 12, power, "VCC", 0, -700, 0, -600
-            pin: 13, input, "OUTCTRL", -500, 200, -400, 200
-            pin: 14, power, "REF", -500, 0, -400, 0
-            pin: 15, input, "2IN-", -500, -200, -400, -200
-            pin: 16, input, "2IN+", -500, -300, -400, -300
-            label: params.refdes, 150, -750, anchor="center", vanchor="center"
+            pin: 1, "1IN+", "input", -500, -400, -400, -400
+            pin: 2, "1IN-", "input", -500, -500, -400, -500
+            pin: 3, "FB", "output", -500, -100, -400, -100
+            pin: 4, "DTC", "input", -500, 100, -400, 100
+            pin: 5, "CT", "passive", -500, 400, -400, 400
+            pin: 6, "RT", "passive", -500, 300, -400, 300
+            pin: 7, "GND", "power_reference", 0, 600, 0, 500
+            pin: 8, "C1", "passive", 500, -200, 400, -200
+            pin: 9, "E1", "passive", 500, 100, 400, 100
+            pin: 10, "E2", "passive", 500, 200, 400, 200
+            pin: 11, "C2", "passive", 500, -100, 400, -100
+            pin: 12, "VCC", "power_input", 0, -700, 0, -600
+            pin: 13, "OUTCTRL", "input", -500, 200, -400, 200
+            pin: 14, "REF", "power_output", -500, 0, -400, 0
+            pin: 15, "2IN-", "input", -500, -200, -400, -200
+            pin: 16, "2IN+", "input", -500, -300, -400, -300
+            label: params.refdes, 150, -750, anchor="middle", vanchor="middle"
         params:
             description: "Pulse-Width-Modulation Control Circuits, PDIP-16/SOIC-16/TSSOP-16"
             datasheet: "http://www.ti.com/lit/ds/symlink/tl494.pdf"
@@ -1485,16 +1485,16 @@ def TPS2375Negative1():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, "ILIM", -400, 0, -300, 0
-            pin: 2, "CLASS", -400, 100, -300, 100
-            pin: 3, "DET", -400, -100, -300, -100
-            pin: 4, power, "VSS", 0, 400, 0, 300
-            pin: 5, power, "RTN", 400, 100, 300, 100
-            pin: 6, output, "PG", 400, -100, 300, -100
-            pin: 8, power, "VDD", 0, -400, 0, -300
-            label: params.refdes, 100, 350, anchor="center", vanchor="center"
+            pin: 1, "ILIM", "passive", -400, 0, -300, 0
+            pin: 2, "CLASS", "passive", -400, 100, -300, 100
+            pin: 3, "DET", "passive", -400, -100, -300, -100
+            pin: 4, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 5, "RTN", "power_output", 400, 100, 300, 100
+            pin: 6, "PG", "open_collector", 400, -100, 300, -100
+            pin: 8, "VDD", "power_input", 0, -400, 0, -300
+            label: params.refdes, 100, 350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
             description: "IEEE802.3af PoE Controller, Auto-Retry"
@@ -1507,25 +1507,25 @@ def UC3525():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
-            pin: 1, input, "INV", -500, -400, -400, -400
-            pin: 2, input, "NI", -500, -500, -400, -500
-            pin: 3, "SYNC", -500, 0, -400, 0
-            pin: 4, output, "OSC", -500, 100, -400, 100
-            pin: 5, "CT", -500, 300, -400, 300
-            pin: 6, "RT", -500, 200, -400, 200
-            pin: 7, output, "DISCH", -500, 400, -400, 400
-            pin: 8, "SS", -500, 500, -400, 500
-            pin: 9, "COMP", -500, -300, -400, -300
-            pin: 10, "SD", -500, -100, -400, -100
-            pin: 11, output, "OUTA", 500, -100, 400, -100
-            pin: 12, power, "GND", 0, 700, 0, 600
-            pin: 13, power, "VC", 100, -700, 100, -600
-            pin: 14, output, "OUTB", 500, 100, 400, 100
-            pin: 15, power, "VIN", 0, -700, 0, -600
-            pin: 16, power, "REF", -500, -200, -400, -200
-            label: params.refdes, 150, -750, anchor="center", vanchor="center"
+            pin: 1, "INV", "input", -500, -400, -400, -400
+            pin: 2, "NI", "input", -500, -500, -400, -500
+            pin: 3, "SYNC", "passive", -500, 0, -400, 0
+            pin: 4, "OSC", "output", -500, 100, -400, 100
+            pin: 5, "CT", "passive", -500, 300, -400, 300
+            pin: 6, "RT", "passive", -500, 200, -400, 200
+            pin: 7, "DISCH", "open_collector", -500, 400, -400, 400
+            pin: 8, "SS", "passive", -500, 500, -400, 500
+            pin: 9, "COMP", "passive", -500, -300, -400, -300
+            pin: 10, "SD", "passive", -500, -100, -400, -100
+            pin: 11, "OUTA", "output", 500, -100, 400, -100
+            pin: 12, "GND", "power_reference", 0, 700, 0, 600
+            pin: 13, "VC", "power_input", 100, -700, 100, -600
+            pin: 14, "OUTB", "output", 500, 100, 400, 100
+            pin: 15, "VIN", "power_input", 0, -700, 0, -600
+            pin: 16, "REF", "power_input", -500, -200, -400, -200
+            label: params.refdes, 150, -750, anchor="middle", vanchor="middle"
         params:
             description: "Regulating Pulse Width Modulators, NOR Logic, PDIP-16/SOIC-16"
             datasheet: "http://www.ti.com/lit/ds/symlink/uc2525b.pdf"
@@ -1537,19 +1537,19 @@ def UC3842_SOIC14():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, "COMP", -500, -200, -400, -200
-            pin: 3, input, "FB", -500, -100, -400, -100
-            pin: 5, input, "CS", 500, 200, 400, 200
-            pin: 7, "RC", -500, 200, -400, 200
-            pin: 8, power, "PWRGND", 100, 400, 100, 300
-            pin: 9, power, "GND", 0, 400, 0, 300
-            pin: 10, output, "OUT", 500, -200, 400, -200
-            pin: 11, power, "VC", 100, -400, 100, -300
-            pin: 12, power, "VCC", 0, -400, 0, -300
-            pin: 14, power, "VREF", -500, 100, -400, 100
-            label: params.refdes, 150, -450, anchor="center", vanchor="center"
+            pin: 1, "COMP", "passive", -500, -200, -400, -200
+            pin: 3, "FB", "input", -500, -100, -400, -100
+            pin: 5, "CS", "input", 500, 200, 400, 200
+            pin: 7, "RC", "passive", -500, 200, -400, 200
+            pin: 8, "PWRGND", "power_input", 100, 400, 100, 300
+            pin: 9, "GND", "power_reference", 0, 400, 0, 300
+            pin: 10, "OUT", "output", 500, -200, 400, -200
+            pin: 11, "VC", "power_input", 100, -400, 100, -300
+            pin: 12, "VCC", "power_input", 0, -400, 0, -300
+            pin: 14, "VREF", "power_output", -500, 100, -400, 100
+            label: params.refdes, 150, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "Current-Mode PWM Controllers, 100% Duty Cycle, 16V/10V UVLO, SOIC-14"
@@ -1562,19 +1562,19 @@ def UC3842_SOIC16():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 3, "COMP", -500, -200, -400, -200
-            pin: 4, input, "FB", -500, -100, -400, -100
-            pin: 5, input, "CS", 500, 200, 400, 200
-            pin: 6, "RC", -500, 200, -400, 200
-            pin: 10, power, "PWRGND", 100, 400, 100, 300
-            pin: 11, power, "GND", 0, 400, 0, 300
-            pin: 12, output, "OUT", 500, -200, 400, -200
-            pin: 13, power, "VC", 100, -400, 100, -300
-            pin: 14, power, "VCC", 0, -400, 0, -300
-            pin: 15, power, "VREF", -500, 100, -400, 100
-            label: params.refdes, 150, -450, anchor="center", vanchor="center"
+            pin: 3, "COMP", "passive", -500, -200, -400, -200
+            pin: 4, "FB", "input", -500, -100, -400, -100
+            pin: 5, "CS", "input", 500, 200, 400, 200
+            pin: 6, "RC", "passive", -500, 200, -400, 200
+            pin: 10, "PWRGND", "power_input", 100, 400, 100, 300
+            pin: 11, "GND", "power_reference", 0, 400, 0, 300
+            pin: 12, "OUT", "output", 500, -200, 400, -200
+            pin: 13, "VC", "power_input", 100, -400, 100, -300
+            pin: 14, "VCC", "power_input", 0, -400, 0, -300
+            pin: 15, "VREF", "power_output", -500, 100, -400, 100
+            label: params.refdes, 150, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Current-Mode PWM Controllers, 100% Duty Cycle, 16V/10V UVLO, SOIC-16"
@@ -1587,17 +1587,17 @@ def UC3842_SOIC8():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, "COMP", -500, -200, -400, -200
-            pin: 2, input, "FB", -500, -100, -400, -100
-            pin: 3, input, "CS", 500, 200, 400, 200
-            pin: 4, "RC", -500, 200, -400, 200
-            pin: 5, power, "GND", 0, 400, 0, 300
-            pin: 6, output, "OUT", 500, -200, 400, -200
-            pin: 7, power, "VCC", 0, -400, 0, -300
-            pin: 8, power, "VREF", -500, 100, -400, 100
-            label: params.refdes, 150, -450, anchor="center", vanchor="center"
+            pin: 1, "COMP", "passive", -500, -200, -400, -200
+            pin: 2, "FB", "input", -500, -100, -400, -100
+            pin: 3, "CS", "input", 500, 200, 400, 200
+            pin: 4, "RC", "passive", -500, 200, -400, 200
+            pin: 5, "GND", "power_reference", 0, 400, 0, 300
+            pin: 6, "OUT", "output", 500, -200, 400, -200
+            pin: 7, "VCC", "power_input", 0, -400, 0, -300
+            pin: 8, "VREF", "power_output", -500, 100, -400, 100
+            label: params.refdes, 150, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Current-Mode PWM Controllers, 100% Duty Cycle, 16V/10V UVLO, SOIC-8"
@@ -1610,25 +1610,25 @@ def UC3854():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
-            pin: 1, power, "GND", 0, 700, 0, 600
-            pin: 2, input, "PKLMT", -400, 0, -300, 0
-            pin: 3, output, "CAOUT", -400, -300, -300, -300
-            pin: 4, input, "ISENSE", -400, -400, -300, -400
-            pin: 5, "MULTOUT", -400, -100, -300, -100
-            pin: 6, input, "IAC", -400, 200, -300, 200
-            pin: 7, output, "VAOUT", 400, -300, 300, -300
-            pin: 8, input, "VRMS", -400, 300, -300, 300
-            pin: 9, output, "VREF", 400, 200, 300, 200
-            pin: 10, input, "ENA", -400, 500, -300, 500
-            pin: 11, input, "VSENSE", 400, -400, 300, -400
-            pin: 12, "RSET", 400, 300, 300, 300
-            pin: 13, "SS", 400, 400, 300, 400
-            pin: 14, "CT", 400, 500, 300, 500
-            pin: 15, power, "VCC", 0, -700, 0, -600
-            pin: 16, output, "GTDRV", 400, 0, 300, 0
-            label: params.refdes, -300, -650, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 700, 0, 600
+            pin: 2, "PKLMT", "input", -400, 0, -300, 0
+            pin: 3, "CAOUT", "output", -400, -300, -300, -300
+            pin: 4, "ISENSE", "input", -400, -400, -300, -400
+            pin: 5, "MULTOUT", "passive", -400, -100, -300, -100
+            pin: 6, "IAC", "input", -400, 200, -300, 200
+            pin: 7, "VAOUT", "output", 400, -300, 300, -300
+            pin: 8, "VRMS", "input", -400, 300, -300, 300
+            pin: 9, "VREF", "output", 400, 200, 300, 200
+            pin: 10, "ENA", "input", -400, 500, -300, 500
+            pin: 11, "VSENSE", "input", 400, -400, 300, -400
+            pin: 12, "RSET", "passive", 400, 300, 300, 300
+            pin: 13, "SS", "passive", 400, 400, 300, 400
+            pin: 14, "CT", "passive", 400, 500, 300, 500
+            pin: 15, "VCC", "power_input", 0, -700, 0, -600
+            pin: 16, "GTDRV", "output", 400, 0, 300, 0
+            label: params.refdes, -300, -650, anchor="middle", vanchor="middle"
         params:
             description: "High-Power Factor Preregulator, DIP-16/SOIC-16W"
             datasheet: "http://www.ti.com/lit/ds/symlink/uc3854.pdf"
@@ -1640,17 +1640,17 @@ def UCC24610D():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
-            pin: 1, input, "SYNC", -300, -200, -200, -200
-            pin: 2, input, "EN/TOFF", -300, 100, -200, 100
-            pin: 3, input, "TON", -300, 200, -200, 200
-            pin: 4, power, "VCC", 0, -500, 0, -400
-            pin: 5, output, "GATE", 300, 0, 200, 0
-            pin: 6, power, "GND", 0, 500, 0, 400
-            pin: 7, input, "VS", 300, 200, 200, 200
-            pin: 8, input, "VD", 300, -200, 200, -200
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "SYNC", "input", -300, -200, -200, -200
+            pin: 2, "EN/TOFF", "input", -300, 100, -200, 100
+            pin: 3, "TON", "input", -300, 200, -200, 200
+            pin: 4, "VCC", "power_input", 0, -500, 0, -400
+            pin: 5, "GATE", "output", 300, 0, 200, 0
+            pin: 6, "GND", "power_reference", 0, 500, 0, 400
+            pin: 7, "VS", "input", 300, 200, 200, 200
+            pin: 8, "VD", "input", 300, -200, 200, -200
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "GREEN Rectifier Controller Device, 600kHz, SOIC-8"
@@ -1663,17 +1663,17 @@ def UCC24610DRB():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
-            pin: 1, input, "SYNC", -300, -200, -200, -200
-            pin: 2, input, "EN/TOFF", -300, 100, -200, 100
-            pin: 3, input, "TON", -300, 200, -200, 200
-            pin: 4, power, "VCC", 0, -500, 0, -400
-            pin: 5, output, "GATE", 300, 0, 200, 0
-            pin: 6, power, "GND", 0, 500, 0, 400
-            pin: 7, input, "VS", 300, 200, 200, 200
-            pin: 8, input, "VD", 300, -200, 200, -200
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "SYNC", "input", -300, -200, -200, -200
+            pin: 2, "EN/TOFF", "input", -300, 100, -200, 100
+            pin: 3, "TON", "input", -300, 200, -200, 200
+            pin: 4, "VCC", "power_input", 0, -500, 0, -400
+            pin: 5, "GATE", "output", 300, 0, 200, 0
+            pin: 6, "GND", "power_reference", 0, 500, 0, 400
+            pin: 7, "VS", "input", 300, 200, 200, 200
+            pin: 8, "VD", "input", 300, -200, 200, -200
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_DRB0008A"
             description: "GREEN Rectifier Controller Device, 600kHz, DFN-8"
@@ -1686,14 +1686,14 @@ def UCC24612Negative1DBV():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
-            pin: 1, output, "VG", 300, 0, 200, 0
-            pin: 2, input, "VS", 300, 200, 200, 200
-            pin: 3, "REG", -300, 200, -200, 200
-            pin: 4, power, "VDD", 0, -500, 0, -400
-            pin: 5, input, "VD", 300, -200, 200, -200
-            label: params.refdes, -200, -450, anchor="center", vanchor="center"
+            pin: 1, "VG", "output", 300, 0, 200, 0
+            pin: 2, "VS", "input", 300, 200, 200, 200
+            pin: 3, "REG", "passive", -300, 200, -200, 200
+            pin: 4, "VDD", "power_input", 0, -500, 0, -400
+            pin: 5, "VD", "input", 300, -200, 200, -200
+            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "High Frequency Synchronous Rectifier Controller, 1MHz, Min On Time = 375ns, SOT-23-5"
@@ -1706,15 +1706,15 @@ def UCC24630DBV():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
-            pin: 1, input, "VPC", 300, -200, 200, -200
-            pin: 2, input, "VSC", -300, -200, -200, -200
-            pin: 3, "TBLK", -300, 200, -200, 200
-            pin: 4, output, "DRV", 300, 0, 200, 0
-            pin: 5, power, "GND", 0, 500, 0, 400
-            pin: 6, power, "VDD", 0, -500, 0, -400
-            label: params.refdes, -200, -450, anchor="center", vanchor="center"
+            pin: 1, "VPC", "input", 300, -200, 200, -200
+            pin: 2, "VSC", "input", -300, -200, -200, -200
+            pin: 3, "TBLK", "passive", -300, 200, -200, 200
+            pin: 4, "DRV", "output", 300, 0, 200, 0
+            pin: 5, "GND", "power_reference", 0, 500, 0, 400
+            pin: 6, "VDD", "power_input", 0, -500, 0, -400
+            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Synchronous Rectifier Controller, 200kHz, CCM, SOT-23-6"
@@ -1727,17 +1727,17 @@ def UCC25600():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -300, 400, 600
-            pin: 1, "DT", -300, 100, -200, 100
-            pin: 2, input, "RT", -300, 0, -200, 0
-            pin: 3, input, "OC", -300, -200, -200, -200
-            pin: 4, "SS", -300, 200, -200, 200
-            pin: 5, output, "GD2", 300, 200, 200, 200
-            pin: 6, power, "GND", 0, 400, 0, 300
-            pin: 7, power, "VCC", 0, -400, 0, -300
-            pin: 8, output, "GD1", 300, -200, 200, -200
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "DT", "passive", -300, 100, -200, 100
+            pin: 2, "RT", "input", -300, 0, -200, 0
+            pin: 3, "OC", "input", -300, -200, -200, -200
+            pin: 4, "SS", "passive", -300, 200, -200, 200
+            pin: 5, "GD2", "output", 300, 200, 200, 200
+            pin: 6, "GND", "power_reference", 0, 400, 0, 300
+            pin: 7, "VCC", "power_input", 0, -400, 0, -300
+            pin: 8, "GD1", "output", 300, -200, 200, -200
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Performance Resonant Mode Controller, SOIC-8"
@@ -1750,23 +1750,23 @@ def UCC256301():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
-            pin: 1, input, "HV", -400, -400, -300, -400
-            pin: 3, power, "VCC", -100, -700, -100, -600
-            pin: 4, input, "BLK", -400, -300, -300, -300
-            pin: 5, input, "FB", -400, -200, -300, -200
-            pin: 6, input, "ISNS", -400, 0, -300, 0
-            pin: 7, input, "VCR", -400, 200, -300, 200
-            pin: 8, input, "BW", -400, 400, -300, 400
-            pin: 9, input, "LL/SS", -400, 500, -300, 500
-            pin: 10, output, "LO", 400, 500, 300, 500
-            pin: 11, power, "GND", 0, 700, 0, 600
-            pin: 12, power, "RVCC", 100, -700, 100, -600
-            pin: 14, input, "HB", 400, -400, 300, -400
-            pin: 15, output, "HO", 400, -100, 300, -100
-            pin: 16, input, "HS", 400, 200, 300, 200
-            label: params.refdes, 100, 650, anchor="center", vanchor="center"
+            pin: 1, "HV", "input", -400, -400, -300, -400
+            pin: 3, "VCC", "power_input", -100, -700, -100, -600
+            pin: 4, "BLK", "input", -400, -300, -300, -300
+            pin: 5, "FB", "input", -400, -200, -300, -200
+            pin: 6, "ISNS", "input", -400, 0, -300, 0
+            pin: 7, "VCR", "input", -400, 200, -300, 200
+            pin: 8, "BW", "input", -400, 400, -300, 400
+            pin: 9, "LL/SS", "input", -400, 500, -300, 500
+            pin: 10, "LO", "output", 400, 500, 300, 500
+            pin: 11, "GND", "power_reference", 0, 700, 0, 600
+            pin: 12, "RVCC", "power_output", 100, -700, 100, -600
+            pin: 14, "HB", "input", 400, -400, 300, -400
+            pin: 15, "HO", "output", 400, -100, 300, -100
+            pin: 16, "HS", "input", 400, 200, 300, 200
+            label: params.refdes, 100, 650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14-16_3.9x9.9mm_P1.27mm"
             description: "Hybrid Hysteretic LLC Resonant Controller, SOIC-16"
@@ -1779,17 +1779,17 @@ def UCC25800():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, input, "SYNC", -400, -300, -300, -300
-            pin: 2, io, "~{DIS/FLT}", -400, -200, -300, -200
-            pin: 3, output, "VREG", -400, 0, -300, 0
-            pin: 4, input, "OC/DT", -400, 300, -300, 300
-            pin: 5, "RT", 400, 300, 300, 300
-            pin: 6, power, "GND", 0, 600, 0, 500
-            pin: 7, output, "SW", 400, 0, 300, 0
-            pin: 8, power, "VCC", 0, -600, 0, -500
-            label: params.refdes, 250, -525, anchor="center", vanchor="center"
+            pin: 1, "SYNC", "input", -400, -300, -300, -300
+            pin: 2, "~{DIS/FLT}", "io", -400, -200, -300, -200
+            pin: 3, "VREG", "output", -400, 0, -300, 0
+            pin: 4, "OC/DT", "input", -400, 300, -300, 300
+            pin: 5, "RT", "passive", 400, 300, 300, 300
+            pin: 6, "GND", "power_reference", 0, 600, 0, 500
+            pin: 7, "SW", "output", 400, 0, 300, 0
+            pin: 8, "VCC", "power_input", 0, -600, 0, -500
+            label: params.refdes, 250, -525, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:HVSSOP-8-1EP_3x3mm_P0.65mm_EP1.57x1.89mm"
             description: "Ultra-low EMI Transformer Driver for Isolated Bias Supplies, HVSSOP-8"
@@ -1802,25 +1802,25 @@ def UCC2891():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1400
-            pin: 1, "RTDEL", -600, 300, -500, 300
-            pin: 2, "RTON", -600, 400, -500, 400
-            pin: 3, "RTOFF", -600, 500, -500, 500
-            pin: 4, output, "VREF", -600, -300, -500, -300
-            pin: 5, input, "SYNC", -600, -100, -500, -100
-            pin: 6, power, "GND", -100, 800, -100, 700
-            pin: 7, input, "CS", 600, 600, 500, 600
-            pin: 8, "RSLOPE", -600, 600, -500, 600
-            pin: 9, input, "FB", -600, 0, -500, 0
-            pin: 10, "SS/SD", -600, 200, -500, 200
-            pin: 11, power, "PGND", 100, 800, 100, 700
-            pin: 12, output, "AUX", 600, 0, 500, 0
-            pin: 13, output, "OUT", 600, -100, 500, -100
-            pin: 14, power, "VDD", 0, -800, 0, -700
-            pin: 15, "LINEUV", -600, -500, -500, -500
-            pin: 16, input, "VIN", -600, -600, -500, -600
-            label: params.refdes, 200, -850, anchor="center", vanchor="center"
+            pin: 1, "RTDEL", "passive", -600, 300, -500, 300
+            pin: 2, "RTON", "passive", -600, 400, -500, 400
+            pin: 3, "RTOFF", "passive", -600, 500, -500, 500
+            pin: 4, "VREF", "output", -600, -300, -500, -300
+            pin: 5, "SYNC", "input", -600, -100, -500, -100
+            pin: 6, "GND", "power_reference", -100, 800, -100, 700
+            pin: 7, "CS", "input", 600, 600, 500, 600
+            pin: 8, "RSLOPE", "passive", -600, 600, -500, 600
+            pin: 9, "FB", "input", -600, 0, -500, 0
+            pin: 10, "SS/SD", "passive", -600, 200, -500, 200
+            pin: 11, "PGND", "power_input", 100, 800, 100, 700
+            pin: 12, "AUX", "output", 600, 0, 500, 0
+            pin: 13, "OUT", "output", 600, -100, 500, -100
+            pin: 14, "VDD", "power_input", 0, -800, 0, -700
+            pin: 15, "LINEUV", "passive", -600, -500, -500, -500
+            pin: 16, "VIN", "input", -600, -600, -500, -600
+            label: params.refdes, 200, -850, anchor="middle", vanchor="middle"
         params:
             description: "SMPS Current-Mode Active Clamp PWM Controller, SOIC-16/TSSOP-16"
             datasheet: "http://www.ti.com/lit/ds/symlink/ucc2891.pdf"
@@ -1832,25 +1832,25 @@ def UCC2892():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1400
-            pin: 1, "RTDEL", -600, 300, -500, 300
-            pin: 2, "RTON", -600, 400, -500, 400
-            pin: 3, "RTOFF", -600, 500, -500, 500
-            pin: 4, output, "VREF", -600, -300, -500, -300
-            pin: 5, input, "SYNC", -600, -100, -500, -100
-            pin: 6, power, "GND", -100, 800, -100, 700
-            pin: 7, input, "CS", 600, 600, 500, 600
-            pin: 8, "RSLOPE", -600, 600, -500, 600
-            pin: 9, input, "FB", -600, 0, -500, 0
-            pin: 10, "SS/SD", -600, 200, -500, 200
-            pin: 11, power, "PGND", 100, 800, 100, 700
-            pin: 12, output, "AUX", 600, 0, 500, 0
-            pin: 13, output, "OUT", 600, -100, 500, -100
-            pin: 14, power, "VDD", 0, -800, 0, -700
-            pin: 15, "LINEUV", -600, -500, -500, -500
-            pin: 16, "LINEOV", -600, -600, -500, -600
-            label: params.refdes, 200, -850, anchor="center", vanchor="center"
+            pin: 1, "RTDEL", "passive", -600, 300, -500, 300
+            pin: 2, "RTON", "passive", -600, 400, -500, 400
+            pin: 3, "RTOFF", "passive", -600, 500, -500, 500
+            pin: 4, "VREF", "output", -600, -300, -500, -300
+            pin: 5, "SYNC", "input", -600, -100, -500, -100
+            pin: 6, "GND", "power_reference", -100, 800, -100, 700
+            pin: 7, "CS", "input", 600, 600, 500, 600
+            pin: 8, "RSLOPE", "passive", -600, 600, -500, 600
+            pin: 9, "FB", "input", -600, 0, -500, 0
+            pin: 10, "SS/SD", "passive", -600, 200, -500, 200
+            pin: 11, "PGND", "power_input", 100, 800, 100, 700
+            pin: 12, "AUX", "output", 600, 0, 500, 0
+            pin: 13, "OUT", "output", 600, -100, 500, -100
+            pin: 14, "VDD", "power_input", 0, -800, 0, -700
+            pin: 15, "LINEUV", "passive", -600, -500, -500, -500
+            pin: 16, "LINEOV", "passive", -600, -600, -500, -600
+            label: params.refdes, 200, -850, anchor="middle", vanchor="middle"
         params:
             description: "SMPS Current-Mode Active Clamp PWM Controller, SOIC-16/TSSOP-16"
             datasheet: "http://www.ti.com/lit/ds/symlink/ucc2892.pdf"
@@ -1862,27 +1862,27 @@ def UCC2897():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1400
-            pin: 1, input, "VIN", -600, -600, -500, -600
-            pin: 3, "RTDEL", -600, 300, -500, 300
-            pin: 4, "RTON", -600, 400, -500, 400
-            pin: 5, "RTOFF", -600, 500, -500, 500
-            pin: 6, output, "VREF", -600, -300, -500, -300
-            pin: 7, input, "SYNC", -600, -100, -500, -100
-            pin: 8, power, "GND", -100, 800, -100, 700
-            pin: 9, input, "CS", 600, 600, 500, 600
-            pin: 10, "RSLOPE", -600, 600, -500, 600
-            pin: 11, input, "FB", -600, 0, -500, 0
-            pin: 12, "SS/SD", -600, 200, -500, 200
-            pin: 13, power, "PGND", 100, 800, 100, 700
-            pin: 14, output, "AUX", 600, 0, 500, 0
-            pin: 15, output, "OUT", 600, -100, 500, -100
-            pin: 16, power, "PVDD", 100, -800, 100, -700
-            pin: 17, power, "VDD", -100, -800, -100, -700
-            pin: 18, "LINEUV", -600, -400, -500, -400
-            pin: 19, "LINEOV", -600, -500, -500, -500
-            label: params.refdes, 200, -850, anchor="center", vanchor="center"
+            pin: 1, "VIN", "input", -600, -600, -500, -600
+            pin: 3, "RTDEL", "passive", -600, 300, -500, 300
+            pin: 4, "RTON", "passive", -600, 400, -500, 400
+            pin: 5, "RTOFF", "passive", -600, 500, -500, 500
+            pin: 6, "VREF", "output", -600, -300, -500, -300
+            pin: 7, "SYNC", "input", -600, -100, -500, -100
+            pin: 8, "GND", "power_reference", -100, 800, -100, 700
+            pin: 9, "CS", "input", 600, 600, 500, 600
+            pin: 10, "RSLOPE", "passive", -600, 600, -500, 600
+            pin: 11, "FB", "input", -600, 0, -500, 0
+            pin: 12, "SS/SD", "passive", -600, 200, -500, 200
+            pin: 13, "PGND", "power_input", 100, 800, 100, 700
+            pin: 14, "AUX", "output", 600, 0, 500, 0
+            pin: 15, "OUT", "output", 600, -100, 500, -100
+            pin: 16, "PVDD", "power_input", 100, -800, 100, -700
+            pin: 17, "VDD", "power_input", -100, -800, -100, -700
+            pin: 18, "LINEUV", "passive", -600, -400, -500, -400
+            pin: 19, "LINEOV", "passive", -600, -500, -500, -500
+            label: params.refdes, 200, -850, anchor="middle", vanchor="middle"
         params:
             description: "SMPS Advanced Current-Mode Active Clamp PWM Controller, TSSOP-20/QFN-20"
             datasheet: "http://www.ti.com/lit/ds/symlink/ucc2897.pdf"
@@ -1894,17 +1894,17 @@ def UCC3800():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, "COMP", -500, -200, -400, -200
-            pin: 2, input, "FB", -500, -100, -400, -100
-            pin: 3, input, "CS", 500, 200, 400, 200
-            pin: 4, "RC", -500, 200, -400, 200
-            pin: 5, power, "GND", 0, 400, 0, 300
-            pin: 6, output, "OUT", 500, -200, 400, -200
-            pin: 7, power, "VCC", 0, -400, 0, -300
-            pin: 8, power, "REF", -500, 100, -400, 100
-            label: params.refdes, 150, -450, anchor="center", vanchor="center"
+            pin: 1, "COMP", "passive", -500, -200, -400, -200
+            pin: 2, "FB", "input", -500, -100, -400, -100
+            pin: 3, "CS", "input", 500, 200, 400, 200
+            pin: 4, "RC", "passive", -500, 200, -400, 200
+            pin: 5, "GND", "power_reference", 0, 400, 0, 300
+            pin: 6, "OUT", "output", 500, -200, 400, -200
+            pin: 7, "VCC", "power_input", 0, -400, 0, -300
+            pin: 8, "REF", "power_input", -500, 100, -400, 100
+            label: params.refdes, 150, -450, anchor="middle", vanchor="middle"
         params:
             description: "Low-Power BiCMOS Current-Mode PWM Controllers, 100% Duty Cycle, 7.2V/6.9V UVLO, DIP-8/SOIC-8/TSSOP-8"
             datasheet: "http://www.ti.com/lit/ds/symlink/ucc3800.pdf"
@@ -1916,17 +1916,17 @@ def UCC3808D():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, "COMP", -400, -200, -300, -200
-            pin: 2, input, "FB", -400, -100, -300, -100
-            pin: 3, input, "CS", -400, 0, -300, 0
-            pin: 4, "RC", -400, 200, -300, 200
-            pin: 5, power, "GND", 0, 400, 0, 300
-            pin: 6, output, "OUTB", 400, 100, 300, 100
-            pin: 7, output, "OUTA", 400, -100, 300, -100
-            pin: 8, power, "VDD", 0, -400, 0, -300
-            label: params.refdes, 100, -450, anchor="center", vanchor="center"
+            pin: 1, "COMP", "passive", -400, -200, -300, -200
+            pin: 2, "FB", "input", -400, -100, -300, -100
+            pin: 3, "CS", "input", -400, 0, -300, 0
+            pin: 4, "RC", "passive", -400, 200, -300, 200
+            pin: 5, "GND", "power_reference", 0, 400, 0, 300
+            pin: 6, "OUTB", "output", 400, 100, 300, 100
+            pin: 7, "OUTA", "output", 400, -100, 300, -100
+            pin: 8, "VDD", "power_input", 0, -400, 0, -300
+            label: params.refdes, 100, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Low Power Current Mode Push-Pull PWM, SOIC-8"
@@ -1939,17 +1939,17 @@ def UCC3808N():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, output, "OUTA", 400, -100, 300, -100
-            pin: 2, power, "VDD", 0, -400, 0, -300
-            pin: 3, "COMP", -400, -200, -300, -200
-            pin: 4, input, "FB", -400, -100, -300, -100
-            pin: 5, input, "CS", -400, 0, -300, 0
-            pin: 6, "RC", -400, 200, -300, 200
-            pin: 7, power, "GND", 0, 400, 0, 300
-            pin: 8, output, "OUTB", 400, 100, 300, 100
-            label: params.refdes, 100, -450, anchor="center", vanchor="center"
+            pin: 1, "OUTA", "output", 400, -100, 300, -100
+            pin: 2, "VDD", "power_input", 0, -400, 0, -300
+            pin: 3, "COMP", "passive", -400, -200, -300, -200
+            pin: 4, "FB", "input", -400, -100, -300, -100
+            pin: 5, "CS", "input", -400, 0, -300, 0
+            pin: 6, "RC", "passive", -400, 200, -300, 200
+            pin: 7, "GND", "power_reference", 0, 400, 0, 300
+            pin: 8, "OUTB", "output", 400, 100, 300, 100
+            label: params.refdes, 100, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Low Power Current Mode Push-Pull PWM, PDIP-8"
@@ -1962,29 +1962,29 @@ def UCC3895DW():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1200
-            pin: 1, input, "EAN", -600, -500, -500, -500
-            pin: 2, io, "EAOUT", -600, -400, -500, -400
-            pin: 3, input, "RAMP", -600, -300, -500, -300
-            pin: 4, output, "REF", -600, -200, -500, -200
-            pin: 5, power, "GND", 0, 700, 0, 600
-            pin: 6, io, "SYNC", -600, -100, -500, -100
-            pin: 7, "CT", -600, 100, -500, 100
-            pin: 8, "RT", -600, 200, -500, 200
-            pin: 9, "DELAB", -600, 300, -500, 300
-            pin: 10, "DELCD", -600, 400, -500, 400
-            pin: 11, input, "ADS", 600, 400, 500, 400
-            pin: 12, input, "CS", 600, 300, 500, 300
-            pin: 13, output, "OUTD", 600, 100, 500, 100
-            pin: 14, output, "OUTC", 600, 0, 500, 0
-            pin: 15, power, "VDD", 0, -700, 0, -600
-            pin: 16, power, "PGND", 100, 700, 100, 600
-            pin: 17, output, "OUTB", 600, -100, 500, -100
-            pin: 18, output, "OUTA", 600, -200, 500, -200
-            pin: 19, "SS/DISB", 600, -400, 500, -400
-            pin: 20, input, "EAP", 600, -500, 500, -500
-            label: params.refdes, -500, -650, anchor="center", vanchor="center"
+            pin: 1, "EAN", "input", -600, -500, -500, -500
+            pin: 2, "EAOUT", "io", -600, -400, -500, -400
+            pin: 3, "RAMP", "input", -600, -300, -500, -300
+            pin: 4, "REF", "output", -600, -200, -500, -200
+            pin: 5, "GND", "power_reference", 0, 700, 0, 600
+            pin: 6, "SYNC", "io", -600, -100, -500, -100
+            pin: 7, "CT", "passive", -600, 100, -500, 100
+            pin: 8, "RT", "passive", -600, 200, -500, 200
+            pin: 9, "DELAB", "passive", -600, 300, -500, 300
+            pin: 10, "DELCD", "passive", -600, 400, -500, 400
+            pin: 11, "ADS", "input", 600, 400, 500, 400
+            pin: 12, "CS", "input", 600, 300, 500, 300
+            pin: 13, "OUTD", "output", 600, 100, 500, 100
+            pin: 14, "OUTC", "output", 600, 0, 500, 0
+            pin: 15, "VDD", "power_input", 0, -700, 0, -600
+            pin: 16, "PGND", "power_input", 100, 700, 100, 600
+            pin: 17, "OUTB", "output", 600, -100, 500, -100
+            pin: 18, "OUTA", "output", 600, -200, 500, -200
+            pin: 19, "SS/DISB", "passive", 600, -400, 500, -400
+            pin: 20, "EAP", "input", 600, -500, 500, -500
+            label: params.refdes, -500, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "BiCMOS, Advanced Phase-ShiftPWM Controller, SOIC-20"
@@ -1997,29 +1997,29 @@ def UCC3895N():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1200
-            pin: 1, input, "EAN", -600, -500, -500, -500
-            pin: 2, io, "EAOUT", -600, -400, -500, -400
-            pin: 3, input, "RAMP", -600, -300, -500, -300
-            pin: 4, output, "REF", -600, -200, -500, -200
-            pin: 5, power, "GND", 0, 700, 0, 600
-            pin: 6, io, "SYNC", -600, -100, -500, -100
-            pin: 7, "CT", -600, 100, -500, 100
-            pin: 8, "RT", -600, 200, -500, 200
-            pin: 9, "DELAB", -600, 300, -500, 300
-            pin: 10, "DELCD", -600, 400, -500, 400
-            pin: 11, input, "ADS", 600, 400, 500, 400
-            pin: 12, input, "CS", 600, 300, 500, 300
-            pin: 13, output, "OUTD", 600, 100, 500, 100
-            pin: 14, output, "OUTC", 600, 0, 500, 0
-            pin: 15, power, "VDD", 0, -700, 0, -600
-            pin: 16, power, "PGND", 100, 700, 100, 600
-            pin: 17, output, "OUTB", 600, -100, 500, -100
-            pin: 18, output, "OUTA", 600, -200, 500, -200
-            pin: 19, "SS/DISB", 600, -400, 500, -400
-            pin: 20, input, "EAP", 600, -500, 500, -500
-            label: params.refdes, -500, -650, anchor="center", vanchor="center"
+            pin: 1, "EAN", "input", -600, -500, -500, -500
+            pin: 2, "EAOUT", "io", -600, -400, -500, -400
+            pin: 3, "RAMP", "input", -600, -300, -500, -300
+            pin: 4, "REF", "output", -600, -200, -500, -200
+            pin: 5, "GND", "power_reference", 0, 700, 0, 600
+            pin: 6, "SYNC", "io", -600, -100, -500, -100
+            pin: 7, "CT", "passive", -600, 100, -500, 100
+            pin: 8, "RT", "passive", -600, 200, -500, 200
+            pin: 9, "DELAB", "passive", -600, 300, -500, 300
+            pin: 10, "DELCD", "passive", -600, 400, -500, 400
+            pin: 11, "ADS", "input", 600, 400, 500, 400
+            pin: 12, "CS", "input", 600, 300, 500, 300
+            pin: 13, "OUTD", "output", 600, 100, 500, 100
+            pin: 14, "OUTC", "output", 600, 0, 500, 0
+            pin: 15, "VDD", "power_input", 0, -700, 0, -600
+            pin: 16, "PGND", "power_input", 100, 700, 100, 600
+            pin: 17, "OUTB", "output", 600, -100, 500, -100
+            pin: 18, "OUTA", "output", 600, -200, 500, -200
+            pin: 19, "SS/DISB", "passive", 600, -400, 500, -400
+            pin: 20, "EAP", "input", 600, -500, 500, -500
+            label: params.refdes, -500, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-20_W7.62mm_LongPads"
             description: "BiCMOS, Advanced Phase-ShiftPWM Controller, DIP-20"
@@ -2032,29 +2032,29 @@ def UCC3895PW():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1200
-            pin: 1, input, "EAN", -600, -500, -500, -500
-            pin: 2, io, "EAOUT", -600, -400, -500, -400
-            pin: 3, input, "RAMP", -600, -300, -500, -300
-            pin: 4, output, "REF", -600, -200, -500, -200
-            pin: 5, power, "GND", 0, 700, 0, 600
-            pin: 6, io, "SYNC", -600, -100, -500, -100
-            pin: 7, "CT", -600, 100, -500, 100
-            pin: 8, "RT", -600, 200, -500, 200
-            pin: 9, "DELAB", -600, 300, -500, 300
-            pin: 10, "DELCD", -600, 400, -500, 400
-            pin: 11, input, "ADS", 600, 400, 500, 400
-            pin: 12, input, "CS", 600, 300, 500, 300
-            pin: 13, output, "OUTD", 600, 100, 500, 100
-            pin: 14, output, "OUTC", 600, 0, 500, 0
-            pin: 15, power, "VDD", 0, -700, 0, -600
-            pin: 16, power, "PGND", 100, 700, 100, 600
-            pin: 17, output, "OUTB", 600, -100, 500, -100
-            pin: 18, output, "OUTA", 600, -200, 500, -200
-            pin: 19, "SS/DISB", 600, -400, 500, -400
-            pin: 20, input, "EAP", 600, -500, 500, -500
-            label: params.refdes, -500, -650, anchor="center", vanchor="center"
+            pin: 1, "EAN", "input", -600, -500, -500, -500
+            pin: 2, "EAOUT", "io", -600, -400, -500, -400
+            pin: 3, "RAMP", "input", -600, -300, -500, -300
+            pin: 4, "REF", "output", -600, -200, -500, -200
+            pin: 5, "GND", "power_reference", 0, 700, 0, 600
+            pin: 6, "SYNC", "io", -600, -100, -500, -100
+            pin: 7, "CT", "passive", -600, 100, -500, 100
+            pin: 8, "RT", "passive", -600, 200, -500, 200
+            pin: 9, "DELAB", "passive", -600, 300, -500, 300
+            pin: 10, "DELCD", "passive", -600, 400, -500, 400
+            pin: 11, "ADS", "input", 600, 400, 500, 400
+            pin: 12, "CS", "input", 600, 300, 500, 300
+            pin: 13, "OUTD", "output", 600, 100, 500, 100
+            pin: 14, "OUTC", "output", 600, 0, 500, 0
+            pin: 15, "VDD", "power_input", 0, -700, 0, -600
+            pin: 16, "PGND", "power_input", 100, 700, 100, 600
+            pin: 17, "OUTB", "output", 600, -100, 500, -100
+            pin: 18, "OUTA", "output", 600, -200, 500, -200
+            pin: 19, "SS/DISB", "passive", 600, -400, 500, -400
+            pin: 20, "EAP", "input", 600, -500, 500, -500
+            label: params.refdes, -500, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "BiCMOS, Advanced Phase-ShiftPWM Controller, TSSOP-20"

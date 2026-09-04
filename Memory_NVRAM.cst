@@ -5,17 +5,17 @@ def _47L04():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "VCAP", 100, -300, 100, -200
-            pin: 2, input, "A1", 400, 0, 300, 0
-            pin: 3, input, "A2", 400, 100, 300, 100
-            pin: 4, power, "VSS", 0, 400, 0, 300
-            pin: 5, io, "SDA", -400, 0, -300, 0
-            pin: 6, input, "SCL", -400, -100, -300, -100
-            pin: 7, input, "HS", -400, 200, -300, 200
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "VCAP", "power_input", 100, -300, 100, -200
+            pin: 2, "A1", "input", 400, 0, 300, 0
+            pin: 3, "A2", "input", 400, 100, 300, 100
+            pin: 4, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 5, "SDA", "io", -400, 0, -300, 0
+            pin: 6, "SCL", "input", -400, -100, -300, -100
+            pin: 7, "HS", "input", -400, 200, -300, 200
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             description: "4kbit I2C serial EERAM, SRAM with EEPROM backup, 2.7-3.6V, DIP-8/SOIC-8/TSSOP-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20005371C.pdf"
@@ -27,39 +27,39 @@ def CY14B256LANegativeSP():
     return create component:
         pins: 30
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -800, 800, 1600
-            pin: 1, power, "VCAP", -100, -900, -100, -800
-            pin: 3, input, "A14", -500, 700, -400, 700
-            pin: 4, input, "A12", -500, 500, -400, 500
-            pin: 5, input, "A7", -500, 0, -400, 0
-            pin: 6, input, "A6", -500, -100, -400, -100
-            pin: 7, input, "A5", -500, -200, -400, -200
-            pin: 9, input, "A4", -500, -300, -400, -300
-            pin: 13, power, "VSS", 0, 900, 0, 800
-            pin: 16, io, "DQ0", 500, -700, 400, -700
-            pin: 17, input, "A3", -500, -400, -400, -400
-            pin: 18, input, "A2", -500, -500, -400, -500
-            pin: 19, input, "A1", -500, -600, -400, -600
-            pin: 20, input, "A0", -500, -700, -400, -700
-            pin: 21, io, "DQ1", 500, -600, 400, -600
-            pin: 22, io, "DQ2", 500, -500, 400, -500
-            pin: 25, power, "VCC", 0, -900, 0, -800
-            pin: 26, io, "DQ3", 500, -400, 400, -400
-            pin: 27, io, "DQ4", 500, -300, 400, -300
-            pin: 28, io, "DQ5", 500, -200, 400, -200
-            pin: 29, io, "DQ7", 500, 0, 400, 0
-            pin: 30, input, "~{CE}", 500, 200, 400, 200
-            pin: 31, input, "A10", -500, 300, -400, 300
-            pin: 32, input, "~{OE}", 500, 300, 400, 300
-            pin: 33, io, "DQ6", 500, -100, 400, -100
-            pin: 40, input, "A11", -500, 400, -400, 400
-            pin: 42, input, "A9", -500, 200, -400, 200
-            pin: 43, input, "A8", -500, 100, -400, 100
-            pin: 44, input, "A13", -500, 600, -400, 600
-            pin: 45, input, "~{WE}", 500, 400, 400, 400
-            pin: 46, io, "~{HSB}", 500, 500, 400, 500
-            label: params.refdes, -400, -825, anchor="center", vanchor="center"
+            pin: 1, "VCAP", "power_input", -100, -900, -100, -800
+            pin: 3, "A14", "input", -500, 700, -400, 700
+            pin: 4, "A12", "input", -500, 500, -400, 500
+            pin: 5, "A7", "input", -500, 0, -400, 0
+            pin: 6, "A6", "input", -500, -100, -400, -100
+            pin: 7, "A5", "input", -500, -200, -400, -200
+            pin: 9, "A4", "input", -500, -300, -400, -300
+            pin: 13, "VSS", "power_reference", 0, 900, 0, 800
+            pin: 16, "DQ0", "io", 500, -700, 400, -700
+            pin: 17, "A3", "input", -500, -400, -400, -400
+            pin: 18, "A2", "input", -500, -500, -400, -500
+            pin: 19, "A1", "input", -500, -600, -400, -600
+            pin: 20, "A0", "input", -500, -700, -400, -700
+            pin: 21, "DQ1", "io", 500, -600, 400, -600
+            pin: 22, "DQ2", "io", 500, -500, 400, -500
+            pin: 25, "VCC", "power_input", 0, -900, 0, -800
+            pin: 26, "DQ3", "io", 500, -400, 400, -400
+            pin: 27, "DQ4", "io", 500, -300, 400, -300
+            pin: 28, "DQ5", "io", 500, -200, 400, -200
+            pin: 29, "DQ7", "io", 500, 0, 400, 0
+            pin: 30, "~{CE}", "input", 500, 200, 400, 200
+            pin: 31, "A10", "input", -500, 300, -400, 300
+            pin: 32, "~{OE}", "input", 500, 300, 400, 300
+            pin: 33, "DQ6", "io", 500, -100, 400, -100
+            pin: 40, "A11", "input", -500, 400, -400, 400
+            pin: 42, "A9", "input", -500, 200, -400, 200
+            pin: 43, "A8", "input", -500, 100, -400, 100
+            pin: 44, "A13", "input", -500, 600, -400, 600
+            pin: 45, "~{WE}", "input", 500, 400, 400, 400
+            pin: 46, "~{HSB}", "io", 500, 500, 400, 500
+            label: params.refdes, -400, -825, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-48_7.5x15.9mm_P0.635mm"
             description: "256-Kbit (32K x 8-bit) nvSRAM, single 3V +20% to –10% operation, 25/45ns, SSOP-48"
@@ -72,39 +72,39 @@ def CY14E256LANegativeZS():
     return create component:
         pins: 30
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -800, 800, 1600
-            pin: 3, input, "A0", -500, -700, -400, -700
-            pin: 4, input, "A1", -500, -600, -400, -600
-            pin: 5, input, "A2", -500, -500, -400, -500
-            pin: 6, input, "A3", -500, -400, -400, -400
-            pin: 7, input, "A4", -500, -300, -400, -300
-            pin: 8, input, "~{CE}", 500, 200, 400, 200
-            pin: 9, io, "DQ0", 500, -700, 400, -700
-            pin: 10, io, "DQ1", 500, -600, 400, -600
-            pin: 11, power, "VCC", 0, -900, 0, -800
-            pin: 12, power, "VSS", 0, 900, 0, 800
-            pin: 13, io, "DQ2", 500, -500, 400, -500
-            pin: 14, io, "DQ3", 500, -400, 400, -400
-            pin: 15, input, "~{WE}", 500, 400, 400, 400
-            pin: 16, input, "A5", -500, -200, -400, -200
-            pin: 17, input, "A6", -500, -100, -400, -100
-            pin: 18, input, "A7", -500, 0, -400, 0
-            pin: 19, input, "A8", -500, 100, -400, 100
-            pin: 20, input, "A9", -500, 200, -400, 200
-            pin: 25, input, "A10", -500, 300, -400, 300
-            pin: 26, input, "A11", -500, 400, -400, 400
-            pin: 27, input, "A12", -500, 500, -400, 500
-            pin: 28, input, "A13", -500, 600, -400, 600
-            pin: 29, input, "A14", -500, 700, -400, 700
-            pin: 30, power, "VCAP", -100, -900, -100, -800
-            pin: 31, io, "DQ4", 500, -300, 400, -300
-            pin: 32, io, "DQ5", 500, -200, 400, -200
-            pin: 35, io, "DQ6", 500, -100, 400, -100
-            pin: 36, io, "DQ7", 500, 0, 400, 0
-            pin: 37, input, "~{OE}", 500, 300, 400, 300
-            pin: 44, io, "~{HSB}", 500, 500, 400, 500
-            label: params.refdes, -400, -825, anchor="center", vanchor="center"
+            pin: 3, "A0", "input", -500, -700, -400, -700
+            pin: 4, "A1", "input", -500, -600, -400, -600
+            pin: 5, "A2", "input", -500, -500, -400, -500
+            pin: 6, "A3", "input", -500, -400, -400, -400
+            pin: 7, "A4", "input", -500, -300, -400, -300
+            pin: 8, "~{CE}", "input", 500, 200, 400, 200
+            pin: 9, "DQ0", "io", 500, -700, 400, -700
+            pin: 10, "DQ1", "io", 500, -600, 400, -600
+            pin: 11, "VCC", "power_input", 0, -900, 0, -800
+            pin: 12, "VSS", "power_reference", 0, 900, 0, 800
+            pin: 13, "DQ2", "io", 500, -500, 400, -500
+            pin: 14, "DQ3", "io", 500, -400, 400, -400
+            pin: 15, "~{WE}", "input", 500, 400, 400, 400
+            pin: 16, "A5", "input", -500, -200, -400, -200
+            pin: 17, "A6", "input", -500, -100, -400, -100
+            pin: 18, "A7", "input", -500, 0, -400, 0
+            pin: 19, "A8", "input", -500, 100, -400, 100
+            pin: 20, "A9", "input", -500, 200, -400, 200
+            pin: 25, "A10", "input", -500, 300, -400, 300
+            pin: 26, "A11", "input", -500, 400, -400, 400
+            pin: 27, "A12", "input", -500, 500, -400, 500
+            pin: 28, "A13", "input", -500, 600, -400, 600
+            pin: 29, "A14", "input", -500, 700, -400, 700
+            pin: 30, "VCAP", "power_input", -100, -900, -100, -800
+            pin: 31, "DQ4", "io", 500, -300, 400, -300
+            pin: 32, "DQ5", "io", 500, -200, 400, -200
+            pin: 35, "DQ6", "io", 500, -100, 400, -100
+            pin: 36, "DQ7", "io", 500, 0, 400, 0
+            pin: 37, "~{OE}", "input", 500, 300, 400, 300
+            pin: 44, "~{HSB}", "io", 500, 500, 400, 500
+            label: params.refdes, -400, -825, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSOP-II-44_10.16x18.41mm_P0.8mm"
             description: "256-Kbit (32K x 8-bit) nvSRAM, single 5V +/-10% operation, 25/45ns, TSOP-II-44"
@@ -117,40 +117,40 @@ def CY14U256LANegativeBA():
     return create component:
         pins: 31
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -800, 800, 1600
-            pin: 1, power, "VCC", 0, -900, 0, -800
-            pin: 2, power, "VSS", 0, 900, 0, 800
-            pin: 3, input, "A0", -500, -700, -400, -700
-            pin: 4, input, "A1", -500, -600, -400, -600
-            pin: 5, input, "A2", -500, -500, -400, -500
-            pin: 6, input, "A3", -500, -400, -400, -400
-            pin: 7, input, "A4", -500, -300, -400, -300
-            pin: 8, input, "A5", -500, -200, -400, -200
-            pin: 9, input, "A6", -500, -100, -400, -100
-            pin: 10, input, "A7", -500, 0, -400, 0
-            pin: 11, input, "A8", -500, 100, -400, 100
-            pin: 12, input, "A9", -500, 200, -400, 200
-            pin: 13, input, "A10", -500, 300, -400, 300
-            pin: 14, input, "A11", -500, 400, -400, 400
-            pin: 15, input, "A12", -500, 500, -400, 500
-            pin: 16, input, "A13", -500, 600, -400, 600
-            pin: 17, input, "A14", -500, 700, -400, 700
-            pin: 18, power, "VCAP", -100, -900, -100, -800
-            pin: 19, power, "VCCQ", 100, -900, 100, -800
-            pin: 20, io, "DQ0", 500, -700, 400, -700
-            pin: 21, io, "DQ1", 500, -600, 400, -600
-            pin: 22, io, "DQ2", 500, -500, 400, -500
-            pin: 23, io, "DQ3", 500, -400, 400, -400
-            pin: 24, io, "DQ4", 500, -300, 400, -300
-            pin: 25, io, "DQ5", 500, -200, 400, -200
-            pin: 26, io, "DQ6", 500, -100, 400, -100
-            pin: 27, io, "DQ7", 500, 0, 400, 0
-            pin: 28, input, "~{CE}", 500, 200, 400, 200
-            pin: 29, input, "~{OE}", 500, 300, 400, 300
-            pin: 30, input, "~{WE}", 500, 400, 400, 400
-            pin: 31, io, "~{HSB}", 500, 500, 400, 500
-            label: params.refdes, -400, -825, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -900, 0, -800
+            pin: 2, "VSS", "power_reference", 0, 900, 0, 800
+            pin: 3, "A0", "input", -500, -700, -400, -700
+            pin: 4, "A1", "input", -500, -600, -400, -600
+            pin: 5, "A2", "input", -500, -500, -400, -500
+            pin: 6, "A3", "input", -500, -400, -400, -400
+            pin: 7, "A4", "input", -500, -300, -400, -300
+            pin: 8, "A5", "input", -500, -200, -400, -200
+            pin: 9, "A6", "input", -500, -100, -400, -100
+            pin: 10, "A7", "input", -500, 0, -400, 0
+            pin: 11, "A8", "input", -500, 100, -400, 100
+            pin: 12, "A9", "input", -500, 200, -400, 200
+            pin: 13, "A10", "input", -500, 300, -400, 300
+            pin: 14, "A11", "input", -500, 400, -400, 400
+            pin: 15, "A12", "input", -500, 500, -400, 500
+            pin: 16, "A13", "input", -500, 600, -400, 600
+            pin: 17, "A14", "input", -500, 700, -400, 700
+            pin: 18, "VCAP", "power_input", -100, -900, -100, -800
+            pin: 19, "VCCQ", "power_input", 100, -900, 100, -800
+            pin: 20, "DQ0", "io", 500, -700, 400, -700
+            pin: 21, "DQ1", "io", 500, -600, 400, -600
+            pin: 22, "DQ2", "io", 500, -500, 400, -500
+            pin: 23, "DQ3", "io", 500, -400, 400, -400
+            pin: 24, "DQ4", "io", 500, -300, 400, -300
+            pin: 25, "DQ5", "io", 500, -200, 400, -200
+            pin: 26, "DQ6", "io", 500, -100, 400, -100
+            pin: 27, "DQ7", "io", 500, 0, 400, 0
+            pin: 28, "~{CE}", "input", 500, 200, 400, 200
+            pin: 29, "~{OE}", "input", 500, 300, 400, 300
+            pin: 30, "~{WE}", "input", 500, 400, 400, 400
+            pin: 31, "~{HSB}", "io", 500, 500, 400, 500
+            label: params.refdes, -400, -825, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Infineon_TFBGA-48_6x10mm_Layout6x8_P0.75mm"
             description: "256-Kbit (32K x 8-bit) nvSRAM, core VCC = 2.7V to 3.6V, I/O VCCQ = 1.65V to 1.95V, 35ns, TFBGA-48"
@@ -163,35 +163,35 @@ def FM16W08NegativeSG():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -350, -650, 700, 1300
-            pin: 2, input, "A12", -500, 600, -350, 600
-            pin: 3, input, "A7", -500, 100, -350, 100
-            pin: 4, input, "A6", -500, 0, -350, 0
-            pin: 5, input, "A5", -500, -100, -350, -100
-            pin: 6, input, "A4", -500, -200, -350, -200
-            pin: 7, input, "A3", -500, -300, -350, -300
-            pin: 8, input, "A2", -500, -400, -350, -400
-            pin: 9, input, "A1", -500, -500, -350, -500
-            pin: 10, input, "A0", -500, -600, -350, -600
-            pin: 11, io, "DQ0", 500, -600, 350, -600
-            pin: 12, io, "DQ1", 500, -500, 350, -500
-            pin: 13, io, "DQ2", 500, -400, 350, -400
-            pin: 14, power, "VSS", 0, 800, 0, 650
-            pin: 15, io, "DQ3", 500, -300, 350, -300
-            pin: 16, io, "DQ4", 500, -200, 350, -200
-            pin: 17, io, "DQ5", 500, -100, 350, -100
-            pin: 18, io, "DQ6", 500, 0, 350, 0
-            pin: 19, io, "DQ7", 500, 100, 350, 100
-            pin: 20, input, "~{CE}", 500, 600, 350, 600
-            pin: 21, input, "A10", -500, 400, -350, 400
-            pin: 22, input, "~{OE}", 500, 300, 350, 300
-            pin: 23, input, "A11", -500, 500, -350, 500
-            pin: 24, input, "A9", -500, 300, -350, 300
-            pin: 25, input, "A8", -500, 200, -350, 200
-            pin: 27, input, "~{WE}", 500, 400, 350, 400
-            pin: 28, power, "VDD", 0, -800, 0, -650
-            label: params.refdes, -300, -700, anchor="center", vanchor="center"
+            pin: 2, "A12", "input", -500, 600, -350, 600
+            pin: 3, "A7", "input", -500, 100, -350, 100
+            pin: 4, "A6", "input", -500, 0, -350, 0
+            pin: 5, "A5", "input", -500, -100, -350, -100
+            pin: 6, "A4", "input", -500, -200, -350, -200
+            pin: 7, "A3", "input", -500, -300, -350, -300
+            pin: 8, "A2", "input", -500, -400, -350, -400
+            pin: 9, "A1", "input", -500, -500, -350, -500
+            pin: 10, "A0", "input", -500, -600, -350, -600
+            pin: 11, "DQ0", "io", 500, -600, 350, -600
+            pin: 12, "DQ1", "io", 500, -500, 350, -500
+            pin: 13, "DQ2", "io", 500, -400, 350, -400
+            pin: 14, "VSS", "power_reference", 0, 800, 0, 650
+            pin: 15, "DQ3", "io", 500, -300, 350, -300
+            pin: 16, "DQ4", "io", 500, -200, 350, -200
+            pin: 17, "DQ5", "io", 500, -100, 350, -100
+            pin: 18, "DQ6", "io", 500, 0, 350, 0
+            pin: 19, "DQ7", "io", 500, 100, 350, 100
+            pin: 20, "~{CE}", "input", 500, 600, 350, 600
+            pin: 21, "A10", "input", -500, 400, -350, 400
+            pin: 22, "~{OE}", "input", 500, 300, 350, 300
+            pin: 23, "A11", "input", -500, 500, -350, 500
+            pin: 24, "A9", "input", -500, 300, -350, 300
+            pin: 25, "A8", "input", -500, 200, -350, 200
+            pin: 27, "~{WE}", "input", 500, 400, 350, 400
+            pin: 28, "VDD", "power_input", 0, -800, 0, -650
+            label: params.refdes, -300, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
             description: "64Kb FRAM nonvolatile memory, SOIC-28"
@@ -204,37 +204,37 @@ def FM18W08NegativeSG():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -350, -750, 700, 1500
-            pin: 1, input, "A14", -500, 700, -350, 700
-            pin: 2, input, "A12", -500, 500, -350, 500
-            pin: 3, input, "A7", -500, 0, -350, 0
-            pin: 4, input, "A6", -500, -100, -350, -100
-            pin: 5, input, "A5", -500, -200, -350, -200
-            pin: 6, input, "A4", -500, -300, -350, -300
-            pin: 7, input, "A3", -500, -400, -350, -400
-            pin: 8, input, "A2", -500, -500, -350, -500
-            pin: 9, input, "A1", -500, -600, -350, -600
-            pin: 10, input, "A0", -500, -700, -350, -700
-            pin: 11, io, "DQ0", 500, -700, 350, -700
-            pin: 12, io, "DQ1", 500, -600, 350, -600
-            pin: 13, io, "DQ2", 500, -500, 350, -500
-            pin: 14, power, "VSS", 0, 900, 0, 750
-            pin: 15, io, "DQ3", 500, -400, 350, -400
-            pin: 16, io, "DQ4", 500, -300, 350, -300
-            pin: 17, io, "DQ5", 500, -200, 350, -200
-            pin: 18, io, "DQ6", 500, -100, 350, -100
-            pin: 19, io, "DQ7", 500, 0, 350, 0
-            pin: 20, input, "~{CE}", 500, 700, 350, 700
-            pin: 21, input, "A10", -500, 300, -350, 300
-            pin: 22, input, "~{OE}", 500, 400, 350, 400
-            pin: 23, input, "A11", -500, 400, -350, 400
-            pin: 24, input, "A9", -500, 200, -350, 200
-            pin: 25, input, "A8", -500, 100, -350, 100
-            pin: 26, input, "A13", -500, 600, -350, 600
-            pin: 27, input, "~{WE}", 500, 500, 350, 500
-            pin: 28, power, "VDD", 0, -900, 0, -750
-            label: params.refdes, -300, -800, anchor="center", vanchor="center"
+            pin: 1, "A14", "input", -500, 700, -350, 700
+            pin: 2, "A12", "input", -500, 500, -350, 500
+            pin: 3, "A7", "input", -500, 0, -350, 0
+            pin: 4, "A6", "input", -500, -100, -350, -100
+            pin: 5, "A5", "input", -500, -200, -350, -200
+            pin: 6, "A4", "input", -500, -300, -350, -300
+            pin: 7, "A3", "input", -500, -400, -350, -400
+            pin: 8, "A2", "input", -500, -500, -350, -500
+            pin: 9, "A1", "input", -500, -600, -350, -600
+            pin: 10, "A0", "input", -500, -700, -350, -700
+            pin: 11, "DQ0", "io", 500, -700, 350, -700
+            pin: 12, "DQ1", "io", 500, -600, 350, -600
+            pin: 13, "DQ2", "io", 500, -500, 350, -500
+            pin: 14, "VSS", "power_reference", 0, 900, 0, 750
+            pin: 15, "DQ3", "io", 500, -400, 350, -400
+            pin: 16, "DQ4", "io", 500, -300, 350, -300
+            pin: 17, "DQ5", "io", 500, -200, 350, -200
+            pin: 18, "DQ6", "io", 500, -100, 350, -100
+            pin: 19, "DQ7", "io", 500, 0, 350, 0
+            pin: 20, "~{CE}", "input", 500, 700, 350, 700
+            pin: 21, "A10", "input", -500, 300, -350, 300
+            pin: 22, "~{OE}", "input", 500, 400, 350, 400
+            pin: 23, "A11", "input", -500, 400, -350, 400
+            pin: 24, "A9", "input", -500, 200, -350, 200
+            pin: 25, "A8", "input", -500, 100, -350, 100
+            pin: 26, "A13", "input", -500, 600, -350, 600
+            pin: 27, "~{WE}", "input", 500, 500, 350, 500
+            pin: 28, "VDD", "power_input", 0, -900, 0, -750
+            label: params.refdes, -300, -800, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
             description: "256k FRAM nonvolatile memory, SOIC-28"
@@ -247,17 +247,17 @@ def FM24C64B():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "A0", -400, -100, -300, -100
-            pin: 2, input, "A1", -400, 0, -300, 0
-            pin: 3, input, "A2", -400, 100, -300, 100
-            pin: 4, power, "VSS", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -400, -100, -300, -100
+            pin: 2, "A1", "input", -400, 0, -300, 0
+            pin: 3, "A2", "input", -400, 100, -300, 100
+            pin: 4, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "64Kb serial FRAM nonvolatile Memory, SOIC-8"
@@ -270,14 +270,14 @@ def FM24CL16B():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 4, power, "VSS", 0, 300, 0, 200
-            pin: 5, io, "SDA", 400, -100, 300, -100
-            pin: 6, input, "SCL", 400, 0, 300, 0
-            pin: 7, input, "WP", 400, 100, 300, 100
-            pin: 8, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 4, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 5, "SDA", "io", 400, -100, 300, -100
+            pin: 6, "SCL", "input", 400, 0, 300, 0
+            pin: 7, "WP", "input", 400, 100, 300, 100
+            pin: 8, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "16Kb serial FRAM nonvolatile Memory, SOIC-8"
@@ -290,17 +290,17 @@ def MB85RS16():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, input, "~{CS}", 400, 200, 300, 200
-            pin: 2, output, "SO", 400, 100, 300, 100
-            pin: 3, input, "~{WP}", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, input, "SI", 400, 0, 300, 0
-            pin: 6, input, "SCK", 400, -100, 300, -100
-            pin: 7, input, "~{HOLD}", -400, -100, -300, -100
-            pin: 8, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "~{CS}", "input", 400, 200, 300, 200
+            pin: 2, "SO", "output", 400, 100, 300, 100
+            pin: 3, "~{WP}", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "SI", "input", 400, 0, 300, 0
+            pin: 6, "SCK", "input", 400, -100, 300, -100
+            pin: 7, "~{HOLD}", "input", -400, -100, -300, -100
+            pin: 8, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             description: "FRAM memory with SPI interface, SOIC-8 SON-8"
             datasheet: "http://www.fujitsu.com/downloads/MICRO/fsa/pdf/products/memory/fram/MB85RS16-DS501-00014-6v0-E.pdf"
@@ -312,18 +312,18 @@ def MR20H40():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "~{CS}", -400, 100, -300, 100
-            pin: 2, output, "SO", 400, 0, 300, 0
-            pin: 3, input, "~{WP}", -400, -100, -300, -100
-            pin: 4, power, "VSS", 0, 400, 0, 300
-            pin: 5, input, "SI", 400, 100, 300, 100
-            pin: 6, input, "SCK", 400, -100, 300, -100
-            pin: 7, input, "~{HOLD}", -400, 0, -300, 0
-            pin: 8, power, "VDD", 0, -400, 0, -300
-            pin: 9, power, "PAD", -100, 400, -100, 300
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "~{CS}", "input", -400, 100, -300, 100
+            pin: 2, "SO", "output", 400, 0, 300, 0
+            pin: 3, "~{WP}", "input", -400, -100, -300, -100
+            pin: 4, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 5, "SI", "input", 400, 100, 300, 100
+            pin: 6, "SCK", "input", 400, -100, 300, -100
+            pin: 7, "~{HOLD}", "input", -400, 0, -300, 0
+            pin: 8, "VDD", "power_input", 0, -400, 0, -300
+            pin: 9, "PAD", "power_input", -100, 400, -100, 300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             description: "4Mb MRAM memory with SPI interface, DFN-8"
             datasheet: "https://www.everspin.com/file/217/download"
@@ -335,39 +335,39 @@ def STK14C88():
     return create component:
         pins: 30
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -800, 800, 1600
-            pin: 1, power, "VCAP", -100, -900, -100, -800
-            pin: 2, input, "A14", -500, 700, -400, 700
-            pin: 3, input, "A12", -500, 500, -400, 500
-            pin: 4, input, "A7", -500, 0, -400, 0
-            pin: 5, input, "A6", -500, -100, -400, -100
-            pin: 6, input, "A5", -500, -200, -400, -200
-            pin: 7, input, "A4", -500, -300, -400, -300
-            pin: 8, input, "A3", -500, -400, -400, -400
-            pin: 10, input, "A2", -500, -500, -400, -500
-            pin: 11, input, "A1", -500, -600, -400, -600
-            pin: 12, input, "A0", -500, -700, -400, -700
-            pin: 13, io, "DQ0", 500, -700, 400, -700
-            pin: 14, io, "DQ1", 500, -600, 400, -600
-            pin: 15, io, "DQ2", 500, -500, 400, -500
-            pin: 16, power, "VSS", 0, 900, 0, 800
-            pin: 17, io, "DQ3", 500, -400, 400, -400
-            pin: 18, io, "DQ4", 500, -300, 400, -300
-            pin: 19, io, "DQ5", 500, -200, 400, -200
-            pin: 20, io, "DQ6", 500, -100, 400, -100
-            pin: 21, io, "DQ7", 500, 0, 400, 0
-            pin: 22, input, "~{E}/~{CE}", 500, 200, 400, 200
-            pin: 23, input, "A10", -500, 300, -400, 300
-            pin: 25, input, "~{G}/~{OE}", 500, 300, 400, 300
-            pin: 26, input, "A11", -500, 400, -400, 400
-            pin: 27, input, "A9", -500, 200, -400, 200
-            pin: 28, input, "A8", -500, 100, -400, 100
-            pin: 29, input, "A13", -500, 600, -400, 600
-            pin: 30, input, "~{W}/~{WE}", 500, 400, 400, 400
-            pin: 31, io, "~{HSB}", 500, 500, 400, 500
-            pin: 32, power, "VCC", 0, -900, 0, -800
-            label: params.refdes, -400, -825, anchor="center", vanchor="center"
+            pin: 1, "VCAP", "power_input", -100, -900, -100, -800
+            pin: 2, "A14", "input", -500, 700, -400, 700
+            pin: 3, "A12", "input", -500, 500, -400, 500
+            pin: 4, "A7", "input", -500, 0, -400, 0
+            pin: 5, "A6", "input", -500, -100, -400, -100
+            pin: 6, "A5", "input", -500, -200, -400, -200
+            pin: 7, "A4", "input", -500, -300, -400, -300
+            pin: 8, "A3", "input", -500, -400, -400, -400
+            pin: 10, "A2", "input", -500, -500, -400, -500
+            pin: 11, "A1", "input", -500, -600, -400, -600
+            pin: 12, "A0", "input", -500, -700, -400, -700
+            pin: 13, "DQ0", "io", 500, -700, 400, -700
+            pin: 14, "DQ1", "io", 500, -600, 400, -600
+            pin: 15, "DQ2", "io", 500, -500, 400, -500
+            pin: 16, "VSS", "power_reference", 0, 900, 0, 800
+            pin: 17, "DQ3", "io", 500, -400, 400, -400
+            pin: 18, "DQ4", "io", 500, -300, 400, -300
+            pin: 19, "DQ5", "io", 500, -200, 400, -200
+            pin: 20, "DQ6", "io", 500, -100, 400, -100
+            pin: 21, "DQ7", "io", 500, 0, 400, 0
+            pin: 22, "~{E}/~{CE}", "input", 500, 200, 400, 200
+            pin: 23, "A10", "input", -500, 300, -400, 300
+            pin: 25, "~{G}/~{OE}", "input", 500, 300, 400, 300
+            pin: 26, "A11", "input", -500, 400, -400, 400
+            pin: 27, "A9", "input", -500, 200, -400, 200
+            pin: 28, "A8", "input", -500, 100, -400, 100
+            pin: 29, "A13", "input", -500, 600, -400, 600
+            pin: 30, "~{W}/~{WE}", "input", 500, 400, 400, 400
+            pin: 31, "~{HSB}", "io", 500, 500, 400, 500
+            pin: 32, "VCC", "power_input", 0, -900, 0, -800
+            label: params.refdes, -400, -825, anchor="middle", vanchor="middle"
         params:
             description: "256-Kbit (32K x 8-bit) AutoStore nvSRAM, single 5V +/-10% operation, 20/25/35/45ns, DIP-32/SOIC-32/LCC-32"
             datasheet: "https://www.farnell.com/datasheets/5333.pdf"

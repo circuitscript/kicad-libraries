@@ -5,23 +5,23 @@ def L70NegativeR():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, power, "GND", 0, 600, 0, 500
-            pin: 2, output, "TXD1", 500, -200, 400, -200
-            pin: 3, input, "RXD1", 500, -100, 400, -100
-            pin: 4, output, "1PPS", 500, 200, 400, 200
-            pin: 5, input, "STANDBY", 500, 100, 400, 100
-            pin: 6, power, "V_BCKP", 0, -600, 0, -500
-            pin: 8, power, "VCC", 100, -600, 100, -500
-            pin: 9, input, "~{RESET}", 500, 300, 400, 300
-            pin: 11, input, "RF_IN", -500, -100, -400, -100
-            pin: 13, output, "ANTON", -500, -300, -400, -300
-            pin: 14, power, "VCC_RF", -100, -600, -100, -500
-            pin: 16, "RESERVED", -500, 100, -400, 100
-            pin: 17, "RESERVED", -500, 200, -400, 200
-            pin: 18, "RESERVED", -500, 300, -400, 300
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 600, 0, 500
+            pin: 2, "TXD1", "output", 500, -200, 400, -200
+            pin: 3, "RXD1", "input", 500, -100, 400, -100
+            pin: 4, "1PPS", "output", 500, 200, 400, 200
+            pin: 5, "STANDBY", "input", 500, 100, 400, 100
+            pin: 6, "V_BCKP", "power_input", 0, -600, 0, -500
+            pin: 8, "VCC", "power_input", 100, -600, 100, -500
+            pin: 9, "~{RESET}", "input", 500, 300, 400, 300
+            pin: 11, "RF_IN", "input", -500, -100, -400, -100
+            pin: 13, "ANTON", "output", -500, -300, -400, -300
+            pin: 14, "VCC_RF", "power_output", -100, -600, -100, -500
+            pin: 16, "RESERVED", "passive", -500, 100, -400, 100
+            pin: 17, "RESERVED", "passive", -500, 200, -400, 200
+            pin: 18, "RESERVED", "passive", -500, 300, -400, 300
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:Quectel_L70-R"
             description: "Quectel GPS Module"
@@ -34,19 +34,19 @@ def L80NegativeR():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, input, "RXD1", 500, -100, 400, -100
-            pin: 2, output, "TXD1", 500, -200, 400, -200
-            pin: 3, power, "GND", 0, 500, 0, 400
-            pin: 4, power, "VCC", -100, -500, -100, -400
-            pin: 5, power, "V_BCKP", 100, -500, 100, -400
-            pin: 6, output, "1PPS", 500, 100, 400, 100
-            pin: 7, "RESERVED", -500, -100, -400, -100
-            pin: 8, "RESERVED", -500, 0, -400, 0
-            pin: 10, input, "~{RESET}", 500, 200, 400, 200
-            pin: 11, "RESERVED", -500, 100, -400, 100
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 1, "RXD1", "input", 500, -100, 400, -100
+            pin: 2, "TXD1", "output", 500, -200, 400, -200
+            pin: 3, "GND", "power_reference", 0, 500, 0, 400
+            pin: 4, "VCC", "power_input", -100, -500, -100, -400
+            pin: 5, "V_BCKP", "power_input", 100, -500, 100, -400
+            pin: 6, "1PPS", "output", 500, 100, 400, 100
+            pin: 7, "RESERVED", "passive", -500, -100, -400, -100
+            pin: 8, "RESERVED", "passive", -500, 0, -400, 0
+            pin: 10, "~{RESET}", "input", 500, 200, 400, 200
+            pin: 11, "RESERVED", "passive", -500, 100, -400, 100
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:Quectel_L80-R"
             description: "Quectel GPS Module"
@@ -59,32 +59,32 @@ def LEANegativeM8F():
     return create component:
         pins: 23
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1100, 1200, 2200
-            pin: 1, io, "SDA2/~{SPI_CS}", -700, -200, -600, -200
-            pin: 2, input, "SCL2/SPI_CLK", -700, -100, -600, -100
-            pin: 3, output, "TxD1/SPI_MISO", -700, -500, -600, -500
-            pin: 4, input, "RxD1/SPI_MOSI", -700, -400, -600, -400
-            pin: 5, input, "D_SEL", -700, 1000, -600, 1000
-            pin: 6, power, "VCC", -300, -1200, -300, -1100
-            pin: 7, power, "GND", 0, 1200, 0, 1100
-            pin: 8, power, "VCC_OUT", -100, -1200, -100, -1100
-            pin: 9, output, "REF_FREQ_OUT", 700, 300, 600, 300
-            pin: 10, input, "~{RESET}", -700, 900, -600, 900
-            pin: 11, power, "V_BCKP", -200, -1200, -200, -1100
-            pin: 12, input, "~{SAFEBOOT}", -700, 800, -600, 800
-            pin: 16, input, "RF_IN", 700, 0, 600, 0
-            pin: 18, power, "VCC_RF", 300, -1200, 300, -1100
-            pin: 19, power, "V_ANT", 200, -1200, 200, -1100
-            pin: 21, input, "FREQ_PHASE_IN1", -700, 400, -600, 400
-            pin: 22, io, "SDA_DAC", -700, 100, -600, 100
-            pin: 23, output, "SCL_DAC", -700, 200, -600, 200
-            pin: 24, power, "VDD_USB", 0, -1200, 0, -1100
-            pin: 25, io, "USB_DM", -700, -800, -600, -800
-            pin: 26, io, "USB_DP", -700, -700, -600, -700
-            pin: 27, input, "FREQ_PHASE_IN0", -700, 500, -600, 500
-            pin: 28, io, "TIMEPULSE/TP2/~{SAFEBOOT}", -700, 700, -600, 700
-            label: params.refdes, -550, -1150, anchor="center", vanchor="center"
+            pin: 1, "SDA2/~{SPI_CS}", "io", -700, -200, -600, -200
+            pin: 2, "SCL2/SPI_CLK", "input", -700, -100, -600, -100
+            pin: 3, "TxD1/SPI_MISO", "output", -700, -500, -600, -500
+            pin: 4, "RxD1/SPI_MOSI", "input", -700, -400, -600, -400
+            pin: 5, "D_SEL", "input", -700, 1000, -600, 1000
+            pin: 6, "VCC", "power_input", -300, -1200, -300, -1100
+            pin: 7, "GND", "power_reference", 0, 1200, 0, 1100
+            pin: 8, "VCC_OUT", "power_output", -100, -1200, -100, -1100
+            pin: 9, "REF_FREQ_OUT", "output", 700, 300, 600, 300
+            pin: 10, "~{RESET}", "input", -700, 900, -600, 900
+            pin: 11, "V_BCKP", "power_input", -200, -1200, -200, -1100
+            pin: 12, "~{SAFEBOOT}", "input", -700, 800, -600, 800
+            pin: 16, "RF_IN", "input", 700, 0, 600, 0
+            pin: 18, "VCC_RF", "power_output", 300, -1200, 300, -1100
+            pin: 19, "V_ANT", "power_input", 200, -1200, 200, -1100
+            pin: 21, "FREQ_PHASE_IN1", "input", -700, 400, -600, 400
+            pin: 22, "SDA_DAC", "io", -700, 100, -600, 100
+            pin: 23, "SCL_DAC", "output", -700, 200, -600, 200
+            pin: 24, "VDD_USB", "power_input", 0, -1200, 0, -1100
+            pin: 25, "USB_DM", "io", -700, -800, -600, -800
+            pin: 26, "USB_DP", "io", -700, -700, -600, -700
+            pin: 27, "FREQ_PHASE_IN0", "input", -700, 500, -600, 500
+            pin: 28, "TIMEPULSE/TP2/~{SAFEBOOT}", "io", -700, 700, -600, 700
+            label: params.refdes, -550, -1150, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_LEA"
             description: "GNSS Module LEA M8, VCC 3V to 3.6V"
@@ -97,28 +97,28 @@ def LEANegativeM8S():
     return create component:
         pins: 19
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -900, 1000, 1800
-            pin: 1, io, "SDA", -600, 100, -500, 100
-            pin: 2, input, "SCL", -600, 200, -500, 200
-            pin: 3, output, "TXD", -600, -200, -500, -200
-            pin: 4, input, "RXD", -600, -100, -500, -100
-            pin: 6, power, "VCC", -300, -1000, -300, -900
-            pin: 7, power, "GND", 0, 1000, 0, 900
-            pin: 8, power, "VCC_OUT", -100, -1000, -100, -900
-            pin: 10, input, "~{RESET}", -600, 800, -500, 800
-            pin: 11, power, "V_BCKP", -200, -1000, -200, -900
-            pin: 12, input, "~{SAFEBOOT}", -600, 700, -500, 700
-            pin: 16, input, "RF_IN", 600, 0, 500, 0
-            pin: 18, power, "VCC_RF", 300, -1000, 300, -900
-            pin: 19, power, "V_ANT", 200, -1000, 200, -900
-            pin: 20, input, "EXTINT1", -600, 400, -500, 400
-            pin: 24, power, "VDD_USB", 0, -1000, 0, -900
-            pin: 25, io, "USB_DM", -600, -500, -500, -500
-            pin: 26, io, "USB_DP", -600, -400, -500, -400
-            pin: 27, input, "EXTINT0", -600, 500, -500, 500
-            pin: 28, output, "TIMEPULSE", 600, 300, 500, 300
-            label: params.refdes, -450, -950, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -600, 100, -500, 100
+            pin: 2, "SCL", "input", -600, 200, -500, 200
+            pin: 3, "TXD", "output", -600, -200, -500, -200
+            pin: 4, "RXD", "input", -600, -100, -500, -100
+            pin: 6, "VCC", "power_input", -300, -1000, -300, -900
+            pin: 7, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 8, "VCC_OUT", "power_output", -100, -1000, -100, -900
+            pin: 10, "~{RESET}", "input", -600, 800, -500, 800
+            pin: 11, "V_BCKP", "power_input", -200, -1000, -200, -900
+            pin: 12, "~{SAFEBOOT}", "input", -600, 700, -500, 700
+            pin: 16, "RF_IN", "input", 600, 0, 500, 0
+            pin: 18, "VCC_RF", "power_output", 300, -1000, 300, -900
+            pin: 19, "V_ANT", "power_input", 200, -1000, 200, -900
+            pin: 20, "EXTINT1", "input", -600, 400, -500, 400
+            pin: 24, "VDD_USB", "power_input", 0, -1000, 0, -900
+            pin: 25, "USB_DM", "io", -600, -500, -500, -500
+            pin: 26, "USB_DP", "io", -600, -400, -500, -400
+            pin: 27, "EXTINT0", "input", -600, 500, -500, 500
+            pin: 28, "TIMEPULSE", "output", 600, 300, 500, 300
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_LEA"
             description: "GNSS Module LEA M8, VCC 2.7V to 3.6V"
@@ -131,29 +131,29 @@ def LEANegativeM8T():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -900, 1200, 1800
-            pin: 1, io, "SDA/~{SPI_CS}", -700, 0, -600, 0
-            pin: 2, input, "SCL/SPI_CLK", -700, 100, -600, 100
-            pin: 3, output, "TXD/SPI_MISO", -700, -300, -600, -300
-            pin: 4, input, "RXD/SPI_MOSI", -700, -200, -600, -200
-            pin: 5, input, "D_SEL", -700, 800, -600, 800
-            pin: 6, power, "VCC", -300, -1000, -300, -900
-            pin: 7, power, "GND", 0, 1000, 0, 900
-            pin: 8, power, "VCC_OUT", -100, -1000, -100, -900
-            pin: 10, input, "~{RESET}", -700, 700, -600, 700
-            pin: 11, power, "V_BCKP", -200, -1000, -200, -900
-            pin: 12, io, "TP2/~{SAFEBOOT}", -700, 600, -600, 600
-            pin: 16, input, "RF_IN", 700, 0, 600, 0
-            pin: 18, power, "VCC_RF", 300, -1000, 300, -900
-            pin: 19, power, "V_ANT", 200, -1000, 200, -900
-            pin: 20, input, "EXTINT1", -700, 300, -600, 300
-            pin: 24, power, "VDD_USB", 0, -1000, 0, -900
-            pin: 25, io, "USB_DM", -700, -600, -600, -600
-            pin: 26, io, "USB_DP", -700, -500, -600, -500
-            pin: 27, input, "EXTINT0", -700, 400, -600, 400
-            pin: 28, output, "TIMEPULSE", 700, 300, 600, 300
-            label: params.refdes, -550, -950, anchor="center", vanchor="center"
+            pin: 1, "SDA/~{SPI_CS}", "io", -700, 0, -600, 0
+            pin: 2, "SCL/SPI_CLK", "input", -700, 100, -600, 100
+            pin: 3, "TXD/SPI_MISO", "output", -700, -300, -600, -300
+            pin: 4, "RXD/SPI_MOSI", "input", -700, -200, -600, -200
+            pin: 5, "D_SEL", "input", -700, 800, -600, 800
+            pin: 6, "VCC", "power_input", -300, -1000, -300, -900
+            pin: 7, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 8, "VCC_OUT", "power_output", -100, -1000, -100, -900
+            pin: 10, "~{RESET}", "input", -700, 700, -600, 700
+            pin: 11, "V_BCKP", "power_input", -200, -1000, -200, -900
+            pin: 12, "TP2/~{SAFEBOOT}", "io", -700, 600, -600, 600
+            pin: 16, "RF_IN", "input", 700, 0, 600, 0
+            pin: 18, "VCC_RF", "power_output", 300, -1000, 300, -900
+            pin: 19, "V_ANT", "power_input", 200, -1000, 200, -900
+            pin: 20, "EXTINT1", "input", -700, 300, -600, 300
+            pin: 24, "VDD_USB", "power_input", 0, -1000, 0, -900
+            pin: 25, "USB_DM", "io", -700, -600, -600, -600
+            pin: 26, "USB_DP", "io", -700, -500, -600, -500
+            pin: 27, "EXTINT0", "input", -700, 400, -600, 400
+            pin: 28, "TIMEPULSE", "output", 700, 300, 600, 300
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_LEA"
             description: "GNSS Module LEA M8, VCC 2.7V to 3.6V"
@@ -166,24 +166,24 @@ def MAXNegative8C():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1200
-            pin: 1, power, "GND", 0, 700, 0, 600
-            pin: 2, output, "TXD", -600, -300, -500, -300
-            pin: 3, input, "RXD", -600, -400, -500, -400
-            pin: 4, output, "TIMEPULSE", 600, 300, 500, 300
-            pin: 5, input, "EXTINT", -600, 200, -500, 200
-            pin: 6, power, "V_BCKP", 0, -700, 0, -600
-            pin: 7, power, "VCC_IO", -100, -700, -100, -600
-            pin: 8, power, "VCC", -200, -700, -200, -600
-            pin: 9, input, "~{RESET}", -600, 400, -500, 400
-            pin: 11, input, "RF_IN", 600, 0, 500, 0
-            pin: 13, output, "LNA_EN", 600, -200, 500, -200
-            pin: 14, power, "VCC_RF", 200, -700, 200, -600
-            pin: 16, io, "SDA", -600, -100, -500, -100
-            pin: 17, input, "SCL", -600, 0, -500, 0
-            pin: 18, input, "~{SAFEBOOT}", -600, 300, -500, 300
-            label: params.refdes, -400, -650, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 700, 0, 600
+            pin: 2, "TXD", "output", -600, -300, -500, -300
+            pin: 3, "RXD", "input", -600, -400, -500, -400
+            pin: 4, "TIMEPULSE", "output", 600, 300, 500, 300
+            pin: 5, "EXTINT", "input", -600, 200, -500, 200
+            pin: 6, "V_BCKP", "power_input", 0, -700, 0, -600
+            pin: 7, "VCC_IO", "power_input", -100, -700, -100, -600
+            pin: 8, "VCC", "power_input", -200, -700, -200, -600
+            pin: 9, "~{RESET}", "input", -600, 400, -500, 400
+            pin: 11, "RF_IN", "input", 600, 0, 500, 0
+            pin: 13, "LNA_EN", "output", 600, -200, 500, -200
+            pin: 14, "VCC_RF", "power_output", 200, -700, 200, -600
+            pin: 16, "SDA", "io", -600, -100, -500, -100
+            pin: 17, "SCL", "input", -600, 0, -500, 0
+            pin: 18, "~{SAFEBOOT}", "input", -600, 300, -500, 300
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_MAX"
             description: "GNSS Module MAX M8, VCC 1.65V to 3.6V"
@@ -196,25 +196,25 @@ def MAXNegativeM10S():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1200
-            pin: 1, power, "GND", 0, 700, 0, 600
-            pin: 2, output, "TXD", -600, -300, -500, -300
-            pin: 3, input, "RXD", -600, -400, -500, -400
-            pin: 4, output, "TIMEPULSE", 600, 300, 500, 300
-            pin: 5, input, "EXTINT", -600, 200, -500, 200
-            pin: 6, power, "V_BCKP", 0, -700, 0, -600
-            pin: 7, power, "VCC_IO", -100, -700, -100, -600
-            pin: 8, power, "VCC", -200, -700, -200, -600
-            pin: 9, input, "~{RESET}", -600, 400, -500, 400
-            pin: 11, input, "RF_IN", 600, 0, 500, 0
-            pin: 13, output, "LNA_EN", 600, -200, 500, -200
-            pin: 14, power, "VCC_RF", 200, -700, 200, -600
-            pin: 15, input, "VIO_SEL", -600, 500, -500, 500
-            pin: 16, io, "SDA", -600, -100, -500, -100
-            pin: 17, input, "SCL", -600, 0, -500, 0
-            pin: 18, input, "~{SAFEBOOT}", -600, 300, -500, 300
-            label: params.refdes, -400, -650, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 700, 0, 600
+            pin: 2, "TXD", "output", -600, -300, -500, -300
+            pin: 3, "RXD", "input", -600, -400, -500, -400
+            pin: 4, "TIMEPULSE", "output", 600, 300, 500, 300
+            pin: 5, "EXTINT", "input", -600, 200, -500, 200
+            pin: 6, "V_BCKP", "power_input", 0, -700, 0, -600
+            pin: 7, "VCC_IO", "power_input", -100, -700, -100, -600
+            pin: 8, "VCC", "power_input", -200, -700, -200, -600
+            pin: 9, "~{RESET}", "input", -600, 400, -500, 400
+            pin: 11, "RF_IN", "input", 600, 0, 500, 0
+            pin: 13, "LNA_EN", "output", 600, -200, 500, -200
+            pin: 14, "VCC_RF", "power_output", 200, -700, 200, -600
+            pin: 15, "VIO_SEL", "input", -600, 500, -500, 500
+            pin: 16, "SDA", "io", -600, -100, -500, -100
+            pin: 17, "SCL", "input", -600, 0, -500, 0
+            pin: 18, "~{SAFEBOOT}", "input", -600, 300, -500, 300
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_MAX"
             description: "GNSS Module MAX M10, VCC 1.65V to 3.6V"
@@ -227,24 +227,24 @@ def MAXNegativeM8W():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1200
-            pin: 1, power, "GND", 0, 700, 0, 600
-            pin: 2, output, "TXD", -600, -300, -500, -300
-            pin: 3, input, "RXD", -600, -400, -500, -400
-            pin: 4, output, "TIMEPULSE", 600, 300, 500, 300
-            pin: 5, input, "EXTINT", -600, 200, -500, 200
-            pin: 6, power, "V_BCKP", 0, -700, 0, -600
-            pin: 7, power, "VCC_IO", -100, -700, -100, -600
-            pin: 8, power, "VCC", -200, -700, -200, -600
-            pin: 9, input, "~{RESET}", -600, 400, -500, 400
-            pin: 11, input, "RF_IN", 600, 0, 500, 0
-            pin: 14, power, "VCC_RF", 200, -700, 200, -600
-            pin: 15, power, "V_ANT", 100, -700, 100, -600
-            pin: 16, io, "SDA", -600, -100, -500, -100
-            pin: 17, input, "SCL", -600, 0, -500, 0
-            pin: 18, input, "~{SAFEBOOT}", -600, 300, -500, 300
-            label: params.refdes, -400, -650, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 700, 0, 600
+            pin: 2, "TXD", "output", -600, -300, -500, -300
+            pin: 3, "RXD", "input", -600, -400, -500, -400
+            pin: 4, "TIMEPULSE", "output", 600, 300, 500, 300
+            pin: 5, "EXTINT", "input", -600, 200, -500, 200
+            pin: 6, "V_BCKP", "power_input", 0, -700, 0, -600
+            pin: 7, "VCC_IO", "power_input", -100, -700, -100, -600
+            pin: 8, "VCC", "power_input", -200, -700, -200, -600
+            pin: 9, "~{RESET}", "input", -600, 400, -500, 400
+            pin: 11, "RF_IN", "input", 600, 0, 500, 0
+            pin: 14, "VCC_RF", "power_output", 200, -700, 200, -600
+            pin: 15, "V_ANT", "power_input", 100, -700, 100, -600
+            pin: 16, "SDA", "io", -600, -100, -500, -100
+            pin: 17, "SCL", "input", -600, 0, -500, 0
+            pin: 18, "~{SAFEBOOT}", "input", -600, 300, -500, 300
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_MAX"
             description: "GNSS Module MAX M8, VCC 2.7V to 3.6V"
@@ -257,32 +257,32 @@ def MIANegativeM10Q():
     return create component:
         pins: 23
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1100, 1000, 2100
-            pin: 1, input, "SCL", -600, -900, -500, -900
-            pin: 2, io, "SDA", -600, -800, -500, -800
-            pin: 3, output, "TX", -600, -600, -500, -600
-            pin: 4, input, "RX", -600, -500, -500, -500
-            pin: 5, io, "EXTINT", -600, -300, -500, -300
-            pin: 6, output, "TIMEPULSE", -600, -200, -500, -200
-            pin: 7, io, "PIO6", -600, -100, -500, -100
-            pin: 8, input, "~{SAFEBOOT}", -600, 100, -500, 100
-            pin: 9, input, "~{RESET}", -600, 300, -500, 300
-            pin: 10, input, "VIO_SEL", -600, 500, -500, 500
-            pin: 11, input, "RTC_I", -600, 700, -500, 700
-            pin: 12, output, "RTC_O", -600, 800, -500, 800
-            pin: 13, power, "VCC", -200, -1200, -200, -1100
-            pin: 14, power, "V_IO", -100, -1200, -100, -1100
-            pin: 15, power, "V_BCKP", 0, -1200, 0, -1100
-            pin: 16, power, "GND", 0, 1100, 0, 1000
-            pin: 17, power, "VCC_RF", 200, -1200, 200, -1100
-            pin: 18, input, "RF_IN", 600, -800, 500, -800
-            pin: 19, output, "LNA_EN", 600, -600, 500, -600
-            pin: 20, "Reserved", 600, 400, 500, 400
-            pin: 21, "Reserved", 600, 500, 500, 500
-            pin: 22, "Reserved", 600, 700, 500, 700
-            pin: 23, "Reserved", 600, 800, 500, 800
-            label: params.refdes, -480, -1140, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", -600, -900, -500, -900
+            pin: 2, "SDA", "io", -600, -800, -500, -800
+            pin: 3, "TX", "output", -600, -600, -500, -600
+            pin: 4, "RX", "input", -600, -500, -500, -500
+            pin: 5, "EXTINT", "io", -600, -300, -500, -300
+            pin: 6, "TIMEPULSE", "output", -600, -200, -500, -200
+            pin: 7, "PIO6", "io", -600, -100, -500, -100
+            pin: 8, "~{SAFEBOOT}", "input", -600, 100, -500, 100
+            pin: 9, "~{RESET}", "input", -600, 300, -500, 300
+            pin: 10, "VIO_SEL", "input", -600, 500, -500, 500
+            pin: 11, "RTC_I", "input", -600, 700, -500, 700
+            pin: 12, "RTC_O", "output", -600, 800, -500, 800
+            pin: 13, "VCC", "power_input", -200, -1200, -200, -1100
+            pin: 14, "V_IO", "power_input", -100, -1200, -100, -1100
+            pin: 15, "V_BCKP", "power_input", 0, -1200, 0, -1100
+            pin: 16, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 17, "VCC_RF", "power_output", 200, -1200, 200, -1100
+            pin: 18, "RF_IN", "input", 600, -800, 500, -800
+            pin: 19, "LNA_EN", "output", 600, -600, 500, -600
+            pin: 20, "Reserved", "passive", 600, 400, 500, 400
+            pin: 21, "Reserved", "passive", 600, 500, 500, 500
+            pin: 22, "Reserved", "passive", 600, 700, 500, 700
+            pin: 23, "Reserved", "passive", 600, 800, 500, 800
+            label: params.refdes, -480, -1140, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:ublox_LGA-53_4.5x4.5mm_Layout9x9_P0.5mm"
             description: "GNSS receiver module (GPS, Galileo, GLONASS, BeiDou), I2C / UART interface, LGA-53 (MIA M-LGA53)"
@@ -295,26 +295,26 @@ def NEONegativeM8M():
     return create component:
         pins: 17
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -800, 1200, 1600
-            pin: 1, input, "~{SAFEBOOT}", -700, 500, -600, 500
-            pin: 2, input, "D_SEL", -700, 700, -600, 700
-            pin: 3, output, "TIMEPULSE", 700, 300, 600, 300
-            pin: 4, input, "EXTINT", -700, 300, -600, 300
-            pin: 5, io, "USB_DM", -700, -600, -600, -600
-            pin: 6, io, "USB_DP", -700, -500, -600, -500
-            pin: 7, power, "VDD_USB", 0, -900, 0, -800
-            pin: 8, input, "~{RESET}", -700, 600, -600, 600
-            pin: 9, power, "VCC_RF", 200, -900, 200, -800
-            pin: 10, power, "GND", 0, 900, 0, 800
-            pin: 11, input, "RF_IN", 700, 0, 600, 0
-            pin: 18, io, "SDA/~{SPI_CS}", -700, 0, -600, 0
-            pin: 19, input, "SCL/SPI_CLK", -700, 100, -600, 100
-            pin: 20, output, "TXD/SPI_MISO", -700, -300, -600, -300
-            pin: 21, input, "RXD/SPI_MOSI", -700, -200, -600, -200
-            pin: 22, power, "V_BCKP", -100, -900, -100, -800
-            pin: 23, power, "VCC", -200, -900, -200, -800
-            label: params.refdes, -550, -850, anchor="center", vanchor="center"
+            pin: 1, "~{SAFEBOOT}", "input", -700, 500, -600, 500
+            pin: 2, "D_SEL", "input", -700, 700, -600, 700
+            pin: 3, "TIMEPULSE", "output", 700, 300, 600, 300
+            pin: 4, "EXTINT", "input", -700, 300, -600, 300
+            pin: 5, "USB_DM", "io", -700, -600, -600, -600
+            pin: 6, "USB_DP", "io", -700, -500, -600, -500
+            pin: 7, "VDD_USB", "power_input", 0, -900, 0, -800
+            pin: 8, "~{RESET}", "input", -700, 600, -600, 600
+            pin: 9, "VCC_RF", "power_output", 200, -900, 200, -800
+            pin: 10, "GND", "power_reference", 0, 900, 0, 800
+            pin: 11, "RF_IN", "input", 700, 0, 600, 0
+            pin: 18, "SDA/~{SPI_CS}", "io", -700, 0, -600, 0
+            pin: 19, "SCL/SPI_CLK", "input", -700, 100, -600, 100
+            pin: 20, "TXD/SPI_MISO", "output", -700, -300, -600, -300
+            pin: 21, "RXD/SPI_MOSI", "input", -700, -200, -600, -200
+            pin: 22, "V_BCKP", "power_input", -100, -900, -100, -800
+            pin: 23, "VCC", "power_input", -200, -900, -200, -800
+            label: params.refdes, -550, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_NEO"
             description: "GNSS Module NEO M8, VCC 2.7V to 3.6V"
@@ -327,27 +327,27 @@ def NEONegativeM8N():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -800, 1200, 1600
-            pin: 1, input, "~{SAFEBOOT}", -700, 500, -600, 500
-            pin: 2, input, "D_SEL", -700, 700, -600, 700
-            pin: 3, output, "TIMEPULSE", 700, 300, 600, 300
-            pin: 4, input, "EXTINT", -700, 300, -600, 300
-            pin: 5, io, "USB_DM", -700, -600, -600, -600
-            pin: 6, io, "USB_DP", -700, -500, -600, -500
-            pin: 7, power, "VDD_USB", 0, -900, 0, -800
-            pin: 8, input, "~{RESET}", -700, 600, -600, 600
-            pin: 9, power, "VCC_RF", 200, -900, 200, -800
-            pin: 10, power, "GND", 0, 900, 0, 800
-            pin: 11, input, "RF_IN", 700, 0, 600, 0
-            pin: 14, output, "LNA_EN", 700, -200, 600, -200
-            pin: 18, io, "SDA/~{SPI_CS}", -700, 0, -600, 0
-            pin: 19, input, "SCL/SPI_CLK", -700, 100, -600, 100
-            pin: 20, output, "TXD/SPI_MISO", -700, -300, -600, -300
-            pin: 21, input, "RXD/SPI_MOSI", -700, -200, -600, -200
-            pin: 22, power, "V_BCKP", -100, -900, -100, -800
-            pin: 23, power, "VCC", -200, -900, -200, -800
-            label: params.refdes, -550, -850, anchor="center", vanchor="center"
+            pin: 1, "~{SAFEBOOT}", "input", -700, 500, -600, 500
+            pin: 2, "D_SEL", "input", -700, 700, -600, 700
+            pin: 3, "TIMEPULSE", "output", 700, 300, 600, 300
+            pin: 4, "EXTINT", "input", -700, 300, -600, 300
+            pin: 5, "USB_DM", "io", -700, -600, -600, -600
+            pin: 6, "USB_DP", "io", -700, -500, -600, -500
+            pin: 7, "VDD_USB", "power_input", 0, -900, 0, -800
+            pin: 8, "~{RESET}", "input", -700, 600, -600, 600
+            pin: 9, "VCC_RF", "power_output", 200, -900, 200, -800
+            pin: 10, "GND", "power_reference", 0, 900, 0, 800
+            pin: 11, "RF_IN", "input", 700, 0, 600, 0
+            pin: 14, "LNA_EN", "output", 700, -200, 600, -200
+            pin: 18, "SDA/~{SPI_CS}", "io", -700, 0, -600, 0
+            pin: 19, "SCL/SPI_CLK", "input", -700, 100, -600, 100
+            pin: 20, "TXD/SPI_MISO", "output", -700, -300, -600, -300
+            pin: 21, "RXD/SPI_MOSI", "input", -700, -200, -600, -200
+            pin: 22, "V_BCKP", "power_input", -100, -900, -100, -800
+            pin: 23, "VCC", "power_input", -200, -900, -200, -800
+            label: params.refdes, -550, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_NEO"
             description: "GNSS Module NEO M8, VCC 2.7V to 3.6V"
@@ -360,29 +360,29 @@ def NEONegativeM8P():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -800, 1200, 1600
-            pin: 1, input, "~{SAFEBOOT}", -700, 500, -600, 500
-            pin: 2, input, "D_SEL", -700, 700, -600, 700
-            pin: 3, output, "TIMEPULSE", 700, 300, 600, 300
-            pin: 4, input, "EXTINT", -700, 300, -600, 300
-            pin: 5, io, "USB_DM", -700, -600, -600, -600
-            pin: 6, io, "USB_DP", -700, -500, -600, -500
-            pin: 7, power, "VDD_USB", 0, -900, 0, -800
-            pin: 8, input, "~{RESET}", -700, 600, -600, 600
-            pin: 9, power, "VCC_RF", 200, -900, 200, -800
-            pin: 10, power, "GND", 0, 900, 0, 800
-            pin: 11, input, "RF_IN", 700, 0, 600, 0
-            pin: 14, output, "LNA_EN", 700, -200, 600, -200
-            pin: 15, output, "RTK_STAT", 700, 400, 600, 400
-            pin: 16, output, "GEOFENCE_STAT", 700, 500, 600, 500
-            pin: 18, io, "SDA/~{SPI_CS}", -700, 0, -600, 0
-            pin: 19, input, "SCL/SPI_CLK", -700, 100, -600, 100
-            pin: 20, output, "TXD/SPI_MISO", -700, -300, -600, -300
-            pin: 21, input, "RXD/SPI_MOSI", -700, -200, -600, -200
-            pin: 22, power, "V_BCKP", -100, -900, -100, -800
-            pin: 23, power, "VCC", -200, -900, -200, -800
-            label: params.refdes, -550, -850, anchor="center", vanchor="center"
+            pin: 1, "~{SAFEBOOT}", "input", -700, 500, -600, 500
+            pin: 2, "D_SEL", "input", -700, 700, -600, 700
+            pin: 3, "TIMEPULSE", "output", 700, 300, 600, 300
+            pin: 4, "EXTINT", "input", -700, 300, -600, 300
+            pin: 5, "USB_DM", "io", -700, -600, -600, -600
+            pin: 6, "USB_DP", "io", -700, -500, -600, -500
+            pin: 7, "VDD_USB", "power_input", 0, -900, 0, -800
+            pin: 8, "~{RESET}", "input", -700, 600, -600, 600
+            pin: 9, "VCC_RF", "power_output", 200, -900, 200, -800
+            pin: 10, "GND", "power_reference", 0, 900, 0, 800
+            pin: 11, "RF_IN", "input", 700, 0, 600, 0
+            pin: 14, "LNA_EN", "output", 700, -200, 600, -200
+            pin: 15, "RTK_STAT", "output", 700, 400, 600, 400
+            pin: 16, "GEOFENCE_STAT", "output", 700, 500, 600, 500
+            pin: 18, "SDA/~{SPI_CS}", "io", -700, 0, -600, 0
+            pin: 19, "SCL/SPI_CLK", "input", -700, 100, -600, 100
+            pin: 20, "TXD/SPI_MISO", "output", -700, -300, -600, -300
+            pin: 21, "RXD/SPI_MOSI", "input", -700, -200, -600, -200
+            pin: 22, "V_BCKP", "power_input", -100, -900, -100, -800
+            pin: 23, "VCC", "power_input", -200, -900, -200, -800
+            label: params.refdes, -550, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_NEO"
             description: "GNSS RTK Module NEO M8, VCC 2.7V to 3.6V"
@@ -395,28 +395,28 @@ def NEONegativeM8T():
     return create component:
         pins: 19
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -900, 1200, 1800
-            pin: 1, io, "TP2/~{SAFEBOOT}", -700, 500, -600, 500
-            pin: 2, input, "D_SEL", -700, 700, -600, 700
-            pin: 3, output, "TIMEPULSE", 700, 300, 600, 300
-            pin: 4, input, "EXTINT0", -700, 300, -600, 300
-            pin: 5, io, "USB_DM", -700, -700, -600, -700
-            pin: 6, io, "USB_DP", -700, -600, -600, -600
-            pin: 7, power, "VDD_USB", 0, -1000, 0, -900
-            pin: 8, input, "~{RESET}", -700, 600, -600, 600
-            pin: 9, power, "VCC_RF", 200, -1000, 200, -900
-            pin: 10, power, "GND", 0, 1000, 0, 900
-            pin: 11, input, "RF_IN", 700, 0, 600, 0
-            pin: 14, output, "LNA_EN", 700, -200, 600, -200
-            pin: 15, input, "EXTINT1", -700, 200, -600, 200
-            pin: 18, io, "SDA/~{SPI_CS}", -700, -100, -600, -100
-            pin: 19, input, "SCL/SPI_CLK", -700, 0, -600, 0
-            pin: 20, output, "TXD/SPI_MISO", -700, -400, -600, -400
-            pin: 21, input, "RXD/SPI_MOSI", -700, -300, -600, -300
-            pin: 22, power, "V_BCKP", -100, -1000, -100, -900
-            pin: 23, power, "VCC", -200, -1000, -200, -900
-            label: params.refdes, -550, -950, anchor="center", vanchor="center"
+            pin: 1, "TP2/~{SAFEBOOT}", "io", -700, 500, -600, 500
+            pin: 2, "D_SEL", "input", -700, 700, -600, 700
+            pin: 3, "TIMEPULSE", "output", 700, 300, 600, 300
+            pin: 4, "EXTINT0", "input", -700, 300, -600, 300
+            pin: 5, "USB_DM", "io", -700, -700, -600, -700
+            pin: 6, "USB_DP", "io", -700, -600, -600, -600
+            pin: 7, "VDD_USB", "power_input", 0, -1000, 0, -900
+            pin: 8, "~{RESET}", "input", -700, 600, -600, 600
+            pin: 9, "VCC_RF", "power_output", 200, -1000, 200, -900
+            pin: 10, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 11, "RF_IN", "input", 700, 0, 600, 0
+            pin: 14, "LNA_EN", "output", 700, -200, 600, -200
+            pin: 15, "EXTINT1", "input", -700, 200, -600, 200
+            pin: 18, "SDA/~{SPI_CS}", "io", -700, -100, -600, -100
+            pin: 19, "SCL/SPI_CLK", "input", -700, 0, -600, 0
+            pin: 20, "TXD/SPI_MISO", "output", -700, -400, -600, -400
+            pin: 21, "RXD/SPI_MOSI", "input", -700, -300, -600, -300
+            pin: 22, "V_BCKP", "power_input", -100, -1000, -100, -900
+            pin: 23, "VCC", "power_input", -200, -1000, -200, -900
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_NEO"
             description: "GNSS Module NEO M8, VCC 2.7V to 3.6V"
@@ -429,17 +429,17 @@ def RXMNegativeGPSNegativeRM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 3, output, "1PPS", 500, 0, 400, 0
-            pin: 4, output, "TX", -500, 300, -400, 300
-            pin: 5, input, "RX", -500, 200, -400, 200
-            pin: 8, input, "~{RESET}", -500, -100, -400, -100
-            pin: 11, power, "VBCKUP", 100, -600, 100, -500
-            pin: 12, power, "VCC", -100, -600, -100, -500
-            pin: 18, power, "GND", 0, 600, 0, 500
-            pin: 19, input, "RFIN", -500, -200, -400, -200
-            label: params.refdes, -300, -550, anchor="center", vanchor="center"
+            pin: 3, "1PPS", "output", 500, 0, 400, 0
+            pin: 4, "TX", "output", -500, 300, -400, 300
+            pin: 5, "RX", "input", -500, 200, -400, 200
+            pin: 8, "~{RESET}", "input", -500, -100, -400, -100
+            pin: 11, "VBCKUP", "power_input", 100, -600, 100, -500
+            pin: 12, "VCC", "power_input", -100, -600, -100, -500
+            pin: 18, "GND", "power_reference", 0, 600, 0, 500
+            pin: 19, "RFIN", "input", -500, -200, -400, -200
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:Linx_RXM-GPS"
             description: "Module GPS Low Power, 14mA tracking, 22 channels"
@@ -452,21 +452,21 @@ def SAMNegativeM8Q():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, power, "GND", 0, 500, 0, 400
-            pin: 2, power, "VCC_IO", 0, -500, 0, -400
-            pin: 3, power, "V_BCKP", 100, -500, 100, -400
-            pin: 7, output, "TIMEPULSE", -500, 0, -400, 0
-            pin: 8, input, "~{SAFEBOOT}", -500, 100, -400, 100
-            pin: 9, io, "SDA", 500, 100, 400, 100
-            pin: 12, input, "SCL", 500, 200, 400, 200
-            pin: 13, output, "TXD", 500, -100, 400, -100
-            pin: 14, input, "RXD", 500, -200, 400, -200
-            pin: 17, power, "VCC", -100, -500, -100, -400
-            pin: 18, input, "~{RESET}", -500, 200, -400, 200
-            pin: 19, input, "EXTINT", -500, -100, -400, -100
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 500, 0, 400
+            pin: 2, "VCC_IO", "power_input", 0, -500, 0, -400
+            pin: 3, "V_BCKP", "power_input", 100, -500, 100, -400
+            pin: 7, "TIMEPULSE", "output", -500, 0, -400, 0
+            pin: 8, "~{SAFEBOOT}", "input", -500, 100, -400, 100
+            pin: 9, "SDA", "io", 500, 100, 400, 100
+            pin: 12, "SCL", "input", 500, 200, 400, 200
+            pin: 13, "TXD", "output", 500, -100, 400, -100
+            pin: 14, "RXD", "input", 500, -200, 400, -200
+            pin: 17, "VCC", "power_input", -100, -500, -100, -400
+            pin: 18, "~{RESET}", "input", -500, 200, -400, 200
+            pin: 19, "EXTINT", "input", -500, -100, -400, -100
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_SAM-M8Q"
             description: "GPS ublox M8 variant"
@@ -479,22 +479,22 @@ def SIM28ML():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -500, 1200, 1000
-            pin: 1, power, "GND", 0, 600, 0, 500
-            pin: 2, output, "TXD0", -700, -300, -600, -300
-            pin: 3, input, "RXD0", -700, -200, -600, -200
-            pin: 4, output, "TIMEMARK", 700, 100, 600, 100
-            pin: 5, input, "EXTINT", -700, 400, -600, 400
-            pin: 6, power, "V_BACKUP", 0, -600, 0, -500
-            pin: 8, power, "Vcc", -100, -600, -100, -500
-            pin: 9, input, "~{RESET}", -700, 300, -600, 300
-            pin: 11, input, "RF_IN", 700, -100, 600, -100
-            pin: 13, power, "ANTON", 700, -200, 600, -200
-            pin: 14, power, "Vcc_RF", 200, -600, 200, -500
-            pin: 16, io, "TXD1/SDA", -700, -100, -600, -100
-            pin: 17, input, "RXD1/SCL", -700, 0, -600, 0
-            label: params.refdes, -550, -550, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 600, 0, 500
+            pin: 2, "TXD0", "output", -700, -300, -600, -300
+            pin: 3, "RXD0", "input", -700, -200, -600, -200
+            pin: 4, "TIMEMARK", "output", 700, 100, 600, 100
+            pin: 5, "EXTINT", "input", -700, 400, -600, 400
+            pin: 6, "V_BACKUP", "power_input", 0, -600, 0, -500
+            pin: 8, "Vcc", "power_input", -100, -600, -100, -500
+            pin: 9, "~{RESET}", "input", -700, 300, -600, 300
+            pin: 11, "RF_IN", "input", 700, -100, 600, -100
+            pin: 13, "ANTON", "power_output", 700, -200, 600, -200
+            pin: 14, "Vcc_RF", "power_output", 200, -600, 200, -500
+            pin: 16, "TXD1/SDA", "io", -700, -100, -600, -100
+            pin: 17, "RXD1/SCL", "input", -700, 0, -600, 0
+            label: params.refdes, -550, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:SIM28ML"
             description: "Standalone GPS/A-GPS receiver module, built-in LNA, -165dBm sensitivity, 2.8-4.3V, SMD"
@@ -507,34 +507,34 @@ def ZEDNegativeF9P():
     return create component:
         pins: 25
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1000, 1200, 2000
-            pin: 2, input, "RF_IN", 700, -200, 600, -200
-            pin: 4, input, "ANT_DETECT", 700, -500, 600, -500
-            pin: 5, output, "ANT_OFF", 700, -600, 600, -600
-            pin: 6, input, "~{ANT_SHORT}", 700, -400, 600, -400
-            pin: 7, power, "VCC_RF", 200, -1100, 200, -1000
-            pin: 19, output, "GEOFENCE_STAT", 700, 600, 600, 600
-            pin: 20, output, "RTK_STAT", 700, 500, 600, 500
-            pin: 26, input, "RXD2", -700, -100, -600, -100
-            pin: 27, output, "TXD2", -700, -200, -600, -200
-            pin: 34, power, "VCC", -200, -1100, -200, -1000
-            pin: 36, power, "V_BCKP", -100, -1100, -100, -1000
-            pin: 38, power, "V_USB", 0, -1100, 0, -1000
-            pin: 39, io, "USB_DM", -700, -800, -600, -800
-            pin: 40, io, "USB_DP", -700, -700, -600, -700
-            pin: 42, output, "TXD/SPI_MISO", -700, -500, -600, -500
-            pin: 43, input, "RXD/SPI_MOSI", -700, -400, -600, -400
-            pin: 44, io, "SDA/~{SPI_CS}", -700, 100, -600, 100
-            pin: 45, io, "SCL/SPI_CLK", -700, 200, -600, 200
-            pin: 46, output, "TX_READY", 700, 700, 600, 700
-            pin: 47, input, "D_SEL", -700, 800, -600, 800
-            pin: 48, power, "GND", 0, 1100, 0, 1000
-            pin: 49, input, "~{RESET}", -700, 700, -600, 700
-            pin: 50, input, "~{SAFEBOOT}", -700, 600, -600, 600
-            pin: 51, input, "EXTINT", -700, 400, -600, 400
-            pin: 53, output, "TIMEPULSE", 700, 400, 600, 400
-            label: params.refdes, -550, -1050, anchor="center", vanchor="center"
+            pin: 2, "RF_IN", "input", 700, -200, 600, -200
+            pin: 4, "ANT_DETECT", "input", 700, -500, 600, -500
+            pin: 5, "ANT_OFF", "output", 700, -600, 600, -600
+            pin: 6, "~{ANT_SHORT}", "input", 700, -400, 600, -400
+            pin: 7, "VCC_RF", "power_output", 200, -1100, 200, -1000
+            pin: 19, "GEOFENCE_STAT", "output", 700, 600, 600, 600
+            pin: 20, "RTK_STAT", "output", 700, 500, 600, 500
+            pin: 26, "RXD2", "input", -700, -100, -600, -100
+            pin: 27, "TXD2", "output", -700, -200, -600, -200
+            pin: 34, "VCC", "power_input", -200, -1100, -200, -1000
+            pin: 36, "V_BCKP", "power_input", -100, -1100, -100, -1000
+            pin: 38, "V_USB", "power_input", 0, -1100, 0, -1000
+            pin: 39, "USB_DM", "io", -700, -800, -600, -800
+            pin: 40, "USB_DP", "io", -700, -700, -600, -700
+            pin: 42, "TXD/SPI_MISO", "output", -700, -500, -600, -500
+            pin: 43, "RXD/SPI_MOSI", "input", -700, -400, -600, -400
+            pin: 44, "SDA/~{SPI_CS}", "io", -700, 100, -600, 100
+            pin: 45, "SCL/SPI_CLK", "io", -700, 200, -600, 200
+            pin: 46, "TX_READY", "output", 700, 700, 600, 700
+            pin: 47, "D_SEL", "input", -700, 800, -600, 800
+            pin: 48, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 49, "~{RESET}", "input", -700, 700, -600, 700
+            pin: 50, "~{SAFEBOOT}", "input", -700, 600, -600, 600
+            pin: 51, "EXTINT", "input", -700, 400, -600, 400
+            pin: 53, "TIMEPULSE", "output", 700, 400, 600, 400
+            label: params.refdes, -550, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_ZED"
             description: "GNSS Module ZED F9, VCC 2.7V to 3.6V, LGA-54"
@@ -547,35 +547,35 @@ def ZOENegativeM8G():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -1400, 1600, 2800
-            pin: 1, io, "SQI_D0", -900, -1300, -800, -1300
-            pin: 2, input, "SQI_D1", -900, -1200, -800, -1200
-            pin: 3, io, "SQI_D2", -900, -1100, -800, -1100
-            pin: 4, io, "SQI_D3", -900, -1000, -800, -1000
-            pin: 5, io, "~{SQI_CS}", -900, -900, -800, -900
-            pin: 6, io, "SQI_CLK", -900, -800, -800, -800
-            pin: 7, input, "RXD/SPI_MOSI", -900, -600, -800, -600
-            pin: 8, output, "TXD/SPI_MISO", -900, -500, -800, -500
-            pin: 9, io, "SDA/~{SPI_CS}", -900, -300, -800, -300
-            pin: 10, input, "SCL/SPI_CLK", -900, -200, -800, -200
-            pin: 11, input, "~{RESET}", -900, 0, -800, 0
-            pin: 12, input, "RF_IN", -900, 200, -800, 200
-            pin: 13, input, "PIO13/EXTINT", -900, 400, -800, 400
-            pin: 14, io, "PIO14", -900, 500, -800, 500
-            pin: 15, io, "PIO15", -900, 600, -800, 600
-            pin: 16, input, "D_SEL", -900, 800, -800, 800
-            pin: 17, input, "~{SAFEBOOT}", -900, 1000, -800, 1000
-            pin: 18, input, "RTC_I", -900, 1200, -800, 1200
-            pin: 19, output, "RTC_O", -900, 1300, -800, 1300
-            pin: 20, power, "VCC", -300, -1500, -300, -1400
-            pin: 21, power, "V_BCKP", -100, -1500, -100, -1400
-            pin: 22, power, "GND", 0, 1500, 0, 1400
-            pin: 23, power, "VCC", 100, -1500, 100, -1400
-            pin: 24, power, "VCC", 300, -1500, 300, -1400
-            pin: 25, output, "TIMEPULSE", 900, -600, 800, -600
-            pin: 26, output, "LNA_EN", 900, -400, 800, -400
-            label: params.refdes, -750, -1550, anchor="center", vanchor="center"
+            pin: 1, "SQI_D0", "io", -900, -1300, -800, -1300
+            pin: 2, "SQI_D1", "input", -900, -1200, -800, -1200
+            pin: 3, "SQI_D2", "io", -900, -1100, -800, -1100
+            pin: 4, "SQI_D3", "io", -900, -1000, -800, -1000
+            pin: 5, "~{SQI_CS}", "io", -900, -900, -800, -900
+            pin: 6, "SQI_CLK", "io", -900, -800, -800, -800
+            pin: 7, "RXD/SPI_MOSI", "input", -900, -600, -800, -600
+            pin: 8, "TXD/SPI_MISO", "output", -900, -500, -800, -500
+            pin: 9, "SDA/~{SPI_CS}", "io", -900, -300, -800, -300
+            pin: 10, "SCL/SPI_CLK", "input", -900, -200, -800, -200
+            pin: 11, "~{RESET}", "input", -900, 0, -800, 0
+            pin: 12, "RF_IN", "input", -900, 200, -800, 200
+            pin: 13, "PIO13/EXTINT", "input", -900, 400, -800, 400
+            pin: 14, "PIO14", "io", -900, 500, -800, 500
+            pin: 15, "PIO15", "io", -900, 600, -800, 600
+            pin: 16, "D_SEL", "input", -900, 800, -800, 800
+            pin: 17, "~{SAFEBOOT}", "input", -900, 1000, -800, 1000
+            pin: 18, "RTC_I", "input", -900, 1200, -800, 1200
+            pin: 19, "RTC_O", "output", -900, 1300, -800, 1300
+            pin: 20, "VCC", "power_input", -300, -1500, -300, -1400
+            pin: 21, "V_BCKP", "power_input", -100, -1500, -100, -1400
+            pin: 22, "GND", "power_reference", 0, 1500, 0, 1400
+            pin: 23, "VCC", "power_input", 100, -1500, 100, -1400
+            pin: 24, "VCC", "power_input", 300, -1500, 300, -1400
+            pin: 25, "TIMEPULSE", "output", 900, -600, 800, -600
+            pin: 26, "LNA_EN", "output", 900, -400, 800, -400
+            label: params.refdes, -750, -1550, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_ZOE_M8"
             description: "ultra small GNSS  module IC, SiP"
@@ -588,35 +588,35 @@ def ZOENegativeM8Q():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -1400, 1600, 2800
-            pin: 1, io, "SQI_D0", -900, -1300, -800, -1300
-            pin: 2, input, "SQI_D1", -900, -1200, -800, -1200
-            pin: 3, io, "SQI_D2", -900, -1100, -800, -1100
-            pin: 4, io, "SQI_D3", -900, -1000, -800, -1000
-            pin: 5, io, "~{SQI_CS}", -900, -900, -800, -900
-            pin: 6, io, "SQI_CLK", -900, -800, -800, -800
-            pin: 7, input, "RXD/SPI_MOSI", -900, -600, -800, -600
-            pin: 8, output, "TXD/SPI_MISO", -900, -500, -800, -500
-            pin: 9, io, "SDA/~{SPI_CS}", -900, -300, -800, -300
-            pin: 10, input, "SCL/SPI_CLK", -900, -200, -800, -200
-            pin: 11, input, "~{RESET}", -900, 0, -800, 0
-            pin: 12, input, "RF_IN", -900, 200, -800, 200
-            pin: 13, input, "PIO13/EXTINT", -900, 400, -800, 400
-            pin: 14, io, "PIO14", -900, 500, -800, 500
-            pin: 15, io, "PIO15", -900, 600, -800, 600
-            pin: 16, input, "D_SEL", -900, 800, -800, 800
-            pin: 17, input, "~{SAFEBOOT}", -900, 1000, -800, 1000
-            pin: 18, input, "RTC_I", -900, 1200, -800, 1200
-            pin: 19, output, "RTC_O", -900, 1300, -800, 1300
-            pin: 20, power, "VCC", -300, -1500, -300, -1400
-            pin: 21, power, "V_BCKP", -100, -1500, -100, -1400
-            pin: 22, power, "GND", 0, 1500, 0, 1400
-            pin: 23, power, "V_DCDC_OUT", 100, -1500, 100, -1400
-            pin: 24, power, "V_CORE", 300, -1500, 300, -1400
-            pin: 25, output, "TIMEPULSE", 900, -600, 800, -600
-            pin: 26, output, "LNA_EN", 900, -400, 800, -400
-            label: params.refdes, -750, -1550, anchor="center", vanchor="center"
+            pin: 1, "SQI_D0", "io", -900, -1300, -800, -1300
+            pin: 2, "SQI_D1", "input", -900, -1200, -800, -1200
+            pin: 3, "SQI_D2", "io", -900, -1100, -800, -1100
+            pin: 4, "SQI_D3", "io", -900, -1000, -800, -1000
+            pin: 5, "~{SQI_CS}", "io", -900, -900, -800, -900
+            pin: 6, "SQI_CLK", "io", -900, -800, -800, -800
+            pin: 7, "RXD/SPI_MOSI", "input", -900, -600, -800, -600
+            pin: 8, "TXD/SPI_MISO", "output", -900, -500, -800, -500
+            pin: 9, "SDA/~{SPI_CS}", "io", -900, -300, -800, -300
+            pin: 10, "SCL/SPI_CLK", "input", -900, -200, -800, -200
+            pin: 11, "~{RESET}", "input", -900, 0, -800, 0
+            pin: 12, "RF_IN", "input", -900, 200, -800, 200
+            pin: 13, "PIO13/EXTINT", "input", -900, 400, -800, 400
+            pin: 14, "PIO14", "io", -900, 500, -800, 500
+            pin: 15, "PIO15", "io", -900, 600, -800, 600
+            pin: 16, "D_SEL", "input", -900, 800, -800, 800
+            pin: 17, "~{SAFEBOOT}", "input", -900, 1000, -800, 1000
+            pin: 18, "RTC_I", "input", -900, 1200, -800, 1200
+            pin: 19, "RTC_O", "output", -900, 1300, -800, 1300
+            pin: 20, "VCC", "power_input", -300, -1500, -300, -1400
+            pin: 21, "V_BCKP", "power_input", -100, -1500, -100, -1400
+            pin: 22, "GND", "power_reference", 0, 1500, 0, 1400
+            pin: 23, "V_DCDC_OUT", "power_output", 100, -1500, 100, -1400
+            pin: 24, "V_CORE", "power_input", 300, -1500, 300, -1400
+            pin: 25, "TIMEPULSE", "output", 900, -600, 800, -600
+            pin: 26, "LNA_EN", "output", 900, -400, 800, -400
+            label: params.refdes, -750, -1550, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_GPS:ublox_ZOE_M8"
             description: "ultra small GNSS  module IC, SiP"

@@ -5,7 +5,7 @@ def ADM3053():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1100
             line: -30, -450, -30, -350
             line: -30, -300, -30, -200
@@ -21,19 +21,19 @@ def ADM3053():
             line: 30, 150, 30, 250
             line: 30, 300, 30, 400
             line: 30, 450, 30, 550
-            pin: 1, power, "GND1", -500, 500, -400, 500
-            pin: 4, output, "RXD", -500, 100, -400, 100
-            pin: 5, input, "TXD", -500, 0, -400, 0
-            pin: 6, power, "VIO", -500, -200, -400, -200
-            pin: 8, power, "VCC", -500, -400, -400, -400
-            pin: 11, power, "GND2", 500, 500, 400, 500
-            pin: 12, power, "VISOOUT", 500, -300, 400, -300
-            pin: 14, input, "VREF", 500, -200, 400, -200
-            pin: 15, io, "CANL", 500, 200, 400, 200
-            pin: 17, io, "CANH", 500, 100, 400, 100
-            pin: 18, input, "RS", 500, 300, 400, 300
-            pin: 19, power, "VISOIN", 500, -400, 400, -400
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            pin: 1, "GND1", "power_reference", -500, 500, -400, 500
+            pin: 4, "RXD", "output", -500, 100, -400, 100
+            pin: 5, "TXD", "input", -500, 0, -400, 0
+            pin: 6, "VIO", "power_input", -500, -200, -400, -200
+            pin: 8, "VCC", "power_input", -500, -400, -400, -400
+            pin: 11, "GND2", "power_reference", 500, 500, 400, 500
+            pin: 12, "VISOOUT", "power_output", 500, -300, 400, -300
+            pin: 14, "VREF", "input", 500, -200, 400, -200
+            pin: 15, "CANL", "io", 500, 200, 400, 200
+            pin: 17, "CANH", "io", 500, 100, 400, 100
+            pin: 18, "RS", "input", 500, 300, 400, 300
+            pin: 19, "VISOIN", "power_input", 500, -400, 400, -400
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "Isolated CAN Transceiver, integrated isolated DC-DC converter, 1Mbps"
@@ -46,7 +46,7 @@ def ADM3057ExRW():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1200
             line: 0, -600, 0, -550
             line: 0, -525, 0, -475
@@ -64,23 +64,23 @@ def ADM3057ExRW():
             line: 0, 375, 0, 425
             line: 0, 450, 0, 500
             line: 0, 525, 0, 575
-            pin: 1, power, "GND1", -200, 700, -200, 600
-            pin: 3, power, "VCC", -200, -700, -200, -600
-            pin: 4, power, "VIO", -300, -700, -300, -600
-            pin: 5, output, "RXD", -600, -200, -500, -200
-            pin: 6, input, "SILENT", -600, 300, -500, 300
-            pin: 7, input, "TXD", -600, -300, -500, -300
-            pin: 8, input, "STBY", -600, 200, -500, 200
-            pin: 9, input, "AUXIN", -600, 0, -500, 0
-            pin: 11, "GND2", 100, 700, 100, 600
-            pin: 12, input, "RS", 600, 200, 500, 200
-            pin: 13, io, "CANL", 600, -200, 500, -200
-            pin: 14, io, "CANH", 600, -300, 500, -300
-            pin: 16, "VISOIN", 100, -700, 100, -600
-            pin: 17, output, "AUXOUT", 600, 0, 500, 0
-            pin: 18, "GNDISO", 600, 400, 500, 400
-            pin: 19, "VISOOUT", 600, -500, 500, -500
-            label: params.refdes, -500, -650, anchor="center", vanchor="center"
+            pin: 1, "GND1", "power_reference", -200, 700, -200, 600
+            pin: 3, "VCC", "power_input", -200, -700, -200, -600
+            pin: 4, "VIO", "power_input", -300, -700, -300, -600
+            pin: 5, "RXD", "output", -600, -200, -500, -200
+            pin: 6, "SILENT", "input", -600, 300, -500, 300
+            pin: 7, "TXD", "input", -600, -300, -500, -300
+            pin: 8, "STBY", "input", -600, 200, -500, 200
+            pin: 9, "AUXIN", "input", -600, 0, -500, 0
+            pin: 11, "GND2", "passive", 100, 700, 100, 600
+            pin: 12, "RS", "input", 600, 200, 500, 200
+            pin: 13, "CANL", "io", 600, -200, 500, -200
+            pin: 14, "CANH", "io", 600, -300, 500, -300
+            pin: 16, "VISOIN", "passive", 100, -700, 100, -600
+            pin: 17, "AUXOUT", "output", 600, 0, 500, 0
+            pin: 18, "GNDISO", "passive", 600, 400, 500, 400
+            pin: 19, "VISOOUT", "passive", 600, -500, 500, -500
+            label: params.refdes, -500, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "Isolated CAN FD Transceiver, integrated isolated DC-DC converter, 12Mbps, SOIC-20W"
@@ -93,22 +93,22 @@ def ISO1044BD():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "VCC1", -400, -100, -300, -100
-            pin: 2, input, "TXD", -400, 100, -300, 100
-            pin: 3, output, "RXD", -400, 0, -300, 0
-            pin: 4, power, "GND1", -400, 200, -300, 200
-            pin: 5, io, "CANL", 400, 100, 300, 100
-            pin: 6, io, "CANH", 400, 0, 300, 0
-            pin: 7, power, "GND2", 400, 200, 300, 200
-            pin: 8, power, "VCC2", 400, -100, 300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "VCC1", "power_input", -400, -100, -300, -100
+            pin: 2, "TXD", "input", -400, 100, -300, 100
+            pin: 3, "RXD", "output", -400, 0, -300, 0
+            pin: 4, "GND1", "power_reference", -400, 200, -300, 200
+            pin: 5, "CANL", "io", 400, 100, 300, 100
+            pin: 6, "CANH", "io", 400, 0, 300, 0
+            pin: 7, "GND2", "power_reference", 400, 200, 300, 200
+            pin: 8, "VCC2", "power_input", 400, -100, 300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Isolated CAN FD Transceiver, SOIC-8"
@@ -121,22 +121,22 @@ def ISO1050DUB():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "VCC1", -400, -100, -300, -100
-            pin: 2, output, "RXD", -400, 0, -300, 0
-            pin: 3, input, "TXD", -400, 100, -300, 100
-            pin: 4, power, "GND1", -400, 200, -300, 200
-            pin: 5, power, "GND2", 400, 200, 300, 200
-            pin: 6, io, "CANL", 400, 100, 300, 100
-            pin: 7, io, "CANH", 400, 0, 300, 0
-            pin: 8, power, "VCC2", 400, -100, 300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "VCC1", "power_input", -400, -100, -300, -100
+            pin: 2, "RXD", "output", -400, 0, -300, 0
+            pin: 3, "TXD", "input", -400, 100, -300, 100
+            pin: 4, "GND1", "power_reference", -400, 200, -300, 200
+            pin: 5, "GND2", "power_reference", 400, 200, 300, 200
+            pin: 6, "CANL", "io", 400, 100, 300, 100
+            pin: 7, "CANH", "io", 400, 0, 300, 0
+            pin: 8, "VCC2", "power_input", 400, -100, 300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOP-8_6.62x9.15mm_P2.54mm"
             description: "Isolated CAN Transceiver, SOP-8"
@@ -149,27 +149,27 @@ def ISOW1044():
     return create component:
         pins: 17
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1200
             line: -100, -600, -100, 600
-            pin: 1, power, "VIO", -300, -700, -300, -600
-            pin: 2, input, "IN", -600, 0, -500, 0
-            pin: 3, input, "TXD", -600, -300, -500, -300
-            pin: 4, input, "STB", -600, 200, -500, 200
-            pin: 5, output, "RXD", -600, -200, -500, -200
-            pin: 6, power, "GNDIO", -300, 700, -300, 600
-            pin: 8, input, "EN/FLT", -600, 300, -500, 300
-            pin: 9, power, "VDD", -200, -700, -200, -600
-            pin: 10, power, "GND1", -200, 700, -200, 600
-            pin: 11, power, "GND2", 600, 500, 500, 500
-            pin: 12, power, "VISOOUT", 600, -500, 500, -500
-            pin: 13, power, "VSIN", 100, -700, 100, -600
-            pin: 14, output, "OUT", 600, 0, 500, 0
-            pin: 15, power, "GISOIN", 100, 700, 100, 600
-            pin: 18, io, "CANL", 600, -200, 500, -200
-            pin: 19, io, "CANH", 600, -300, 500, -300
-            pin: 20, power, "VISOIN", 0, -700, 0, -600
-            label: params.refdes, -500, -650, anchor="center", vanchor="center"
+            pin: 1, "VIO", "power_input", -300, -700, -300, -600
+            pin: 2, "IN", "input", -600, 0, -500, 0
+            pin: 3, "TXD", "input", -600, -300, -500, -300
+            pin: 4, "STB", "input", -600, 200, -500, 200
+            pin: 5, "RXD", "output", -600, -200, -500, -200
+            pin: 6, "GNDIO", "power_reference", -300, 700, -300, 600
+            pin: 8, "EN/FLT", "input", -600, 300, -500, 300
+            pin: 9, "VDD", "power_input", -200, -700, -200, -600
+            pin: 10, "GND1", "power_reference", -200, 700, -200, 600
+            pin: 11, "GND2", "power_output", 600, 500, 500, 500
+            pin: 12, "VISOOUT", "power_output", 600, -500, 500, -500
+            pin: 13, "VSIN", "power_input", 100, -700, 100, -600
+            pin: 14, "OUT", "output", 600, 0, 500, 0
+            pin: 15, "GISOIN", "power_input", 100, 700, 100, 600
+            pin: 18, "CANL", "io", 600, -200, 500, -200
+            pin: 19, "CANH", "io", 600, -300, 500, -300
+            pin: 20, "VISOIN", "power_input", 0, -700, 0, -600
+            label: params.refdes, -500, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "Isolated CAN FD Transceiver, Integrated DC-DC Converter, 5Mbps, Reinforced Isolation,  SOIC-20W"
@@ -182,17 +182,17 @@ def LTC2875NegativeDD():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, input, "SPLIT", 500, 0, 400, 0
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "RS", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "SPLIT", "input", 500, 0, 400, 0
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "RS", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.5mm_EP1.66x2.38mm"
             description: "High-Speed CAN Transceiver, 4Mbps, 3.3V or 5V supply, DFN-8"
@@ -205,17 +205,17 @@ def LTC2875NegativeS8():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, input, "SPLIT", 500, 0, 400, 0
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "RS", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "SPLIT", "input", 500, 0, 400, 0
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "RS", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed CAN Transceiver, 4Mbps, 3.3V or 5V supply, SOIC-8"
@@ -228,17 +228,17 @@ def MCP2021ANegativexxxxMD():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -300, 1000, 600
-            pin: 1, output, "RXD", -600, -200, -500, -200
-            pin: 2, input, "CS/LWAKE", 600, 0, 500, 0
-            pin: 3, power, "VREG", 100, -400, 100, -300
-            pin: 4, input, "TXD", -600, -100, -500, -100
-            pin: 5, power, "VSS", 0, 400, 0, 300
-            pin: 6, output, "LBUS", -600, 200, -500, 200
-            pin: 7, power, "VBB", 0, -400, 0, -300
-            pin: 8, output, "~{FAULT}/TXE", 600, 100, 500, 100
-            label: params.refdes, -465, -345, anchor="center", vanchor="center"
+            pin: 1, "RXD", "output", -600, -200, -500, -200
+            pin: 2, "CS/LWAKE", "input", 600, 0, 500, 0
+            pin: 3, "VREG", "power_output", 100, -400, 100, -300
+            pin: 4, "TXD", "input", -600, -100, -500, -100
+            pin: 5, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 6, "LBUS", "open_collector", -600, 200, -500, 200
+            pin: 7, "VBB", "power_input", 0, -400, 0, -300
+            pin: 8, "~{FAULT}/TXE", "open_collector", 600, 100, 500, 100
+            label: params.refdes, -465, -345, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_4x4mm_P0.8mm_EP2.5x3.6mm"
             description: "LIN Transceiver with Voltage Regulator, 3.3V/5V, DFN-8"
@@ -251,17 +251,17 @@ def MCP2021ANegativexxxxP():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -300, 1000, 600
-            pin: 1, output, "RXD", -600, -200, -500, -200
-            pin: 2, input, "CS/LWAKE", 600, 0, 500, 0
-            pin: 3, power, "VREG", 100, -400, 100, -300
-            pin: 4, input, "TXD", -600, -100, -500, -100
-            pin: 5, power, "VSS", 0, 400, 0, 300
-            pin: 6, output, "LBUS", -600, 200, -500, 200
-            pin: 7, power, "VBB", 0, -400, 0, -300
-            pin: 8, output, "~{FAULT}/TXE", 600, 100, 500, 100
-            label: params.refdes, -465, -345, anchor="center", vanchor="center"
+            pin: 1, "RXD", "output", -600, -200, -500, -200
+            pin: 2, "CS/LWAKE", "input", 600, 0, 500, 0
+            pin: 3, "VREG", "power_output", 100, -400, 100, -300
+            pin: 4, "TXD", "input", -600, -100, -500, -100
+            pin: 5, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 6, "LBUS", "open_collector", -600, 200, -500, 200
+            pin: 7, "VBB", "power_input", 0, -400, 0, -300
+            pin: 8, "~{FAULT}/TXE", "open_collector", 600, 100, 500, 100
+            label: params.refdes, -465, -345, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "LIN Transceiver with Voltage Regulator, 3.3V/5V, DIP-8"
@@ -274,17 +274,17 @@ def MCP2021ANegativexxxxSN():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -300, 1000, 600
-            pin: 1, output, "RXD", -600, -200, -500, -200
-            pin: 2, input, "CS/LWAKE", 600, 0, 500, 0
-            pin: 3, power, "VREG", 100, -400, 100, -300
-            pin: 4, input, "TXD", -600, -100, -500, -100
-            pin: 5, power, "VSS", 0, 400, 0, 300
-            pin: 6, output, "LBUS", -600, 200, -500, 200
-            pin: 7, power, "VBB", 0, -400, 0, -300
-            pin: 8, output, "~{FAULT}/TXE", 600, 100, 500, 100
-            label: params.refdes, -465, -345, anchor="center", vanchor="center"
+            pin: 1, "RXD", "output", -600, -200, -500, -200
+            pin: 2, "CS/LWAKE", "input", 600, 0, 500, 0
+            pin: 3, "VREG", "power_output", 100, -400, 100, -300
+            pin: 4, "TXD", "input", -600, -100, -500, -100
+            pin: 5, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 6, "LBUS", "open_collector", -600, 200, -500, 200
+            pin: 7, "VBB", "power_input", 0, -400, 0, -300
+            pin: 8, "~{FAULT}/TXE", "open_collector", 600, 100, 500, 100
+            label: params.refdes, -465, -345, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "LIN Transceiver with Voltage Regulator, 3.3V/5V, SOIC-8"
@@ -297,18 +297,18 @@ def MCP2022ANegativexxxxP():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -300, 1000, 600
-            pin: 1, output, "RXD", -600, -200, -500, -200
-            pin: 2, input, "CS/LWAKE", 600, 0, 500, 0
-            pin: 3, power, "VREG", 100, -400, 100, -300
-            pin: 4, input, "TXD", -600, -100, -500, -100
-            pin: 5, output, "~{RESET}", 600, 200, 500, 200
-            pin: 11, power, "VSS", 0, 400, 0, 300
-            pin: 12, output, "LBUS", -600, 200, -500, 200
-            pin: 13, power, "VBB", 0, -400, 0, -300
-            pin: 14, output, "~{FAULT}/TXE", 600, 100, 500, 100
-            label: params.refdes, -465, -345, anchor="center", vanchor="center"
+            pin: 1, "RXD", "output", -600, -200, -500, -200
+            pin: 2, "CS/LWAKE", "input", 600, 0, 500, 0
+            pin: 3, "VREG", "power_output", 100, -400, 100, -300
+            pin: 4, "TXD", "input", -600, -100, -500, -100
+            pin: 5, "~{RESET}", "output", 600, 200, 500, 200
+            pin: 11, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 12, "LBUS", "open_collector", -600, 200, -500, 200
+            pin: 13, "VBB", "power_input", 0, -400, 0, -300
+            pin: 14, "~{FAULT}/TXE", "open_collector", 600, 100, 500, 100
+            label: params.refdes, -465, -345, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "LIN Transceiver with Voltage Regulator, 3.3V/5V, DIP-14"
@@ -321,18 +321,18 @@ def MCP2022ANegativexxxxSL():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -300, 1000, 600
-            pin: 1, output, "RXD", -600, -200, -500, -200
-            pin: 2, input, "CS/LWAKE", 600, 0, 500, 0
-            pin: 3, power, "VREG", 100, -400, 100, -300
-            pin: 4, input, "TXD", -600, -100, -500, -100
-            pin: 5, output, "~{RESET}", 600, 200, 500, 200
-            pin: 11, power, "VSS", 0, 400, 0, 300
-            pin: 12, output, "LBUS", -600, 200, -500, 200
-            pin: 13, power, "VBB", 0, -400, 0, -300
-            pin: 14, output, "~{FAULT}/TXE", 600, 100, 500, 100
-            label: params.refdes, -465, -345, anchor="center", vanchor="center"
+            pin: 1, "RXD", "output", -600, -200, -500, -200
+            pin: 2, "CS/LWAKE", "input", 600, 0, 500, 0
+            pin: 3, "VREG", "power_output", 100, -400, 100, -300
+            pin: 4, "TXD", "input", -600, -100, -500, -100
+            pin: 5, "~{RESET}", "output", 600, 200, 500, 200
+            pin: 11, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 12, "LBUS", "open_collector", -600, 200, -500, 200
+            pin: 13, "VBB", "power_input", 0, -400, 0, -300
+            pin: 14, "~{FAULT}/TXE", "open_collector", 600, 100, 500, 100
+            label: params.refdes, -465, -345, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "LIN Transceiver with Voltage Regulator, 3.3V/5V, SOIC-14"
@@ -345,18 +345,18 @@ def MCP2022ANegativexxxxST():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -300, 1000, 600
-            pin: 1, output, "RXD", -600, -200, -500, -200
-            pin: 2, input, "CS/LWAKE", 600, 0, 500, 0
-            pin: 3, power, "VREG", 100, -400, 100, -300
-            pin: 4, input, "TXD", -600, -100, -500, -100
-            pin: 5, output, "~{RESET}", 600, 200, 500, 200
-            pin: 11, power, "VSS", 0, 400, 0, 300
-            pin: 12, output, "LBUS", -600, 200, -500, 200
-            pin: 13, power, "VBB", 0, -400, 0, -300
-            pin: 14, output, "~{FAULT}/TXE", 600, 100, 500, 100
-            label: params.refdes, -465, -345, anchor="center", vanchor="center"
+            pin: 1, "RXD", "output", -600, -200, -500, -200
+            pin: 2, "CS/LWAKE", "input", 600, 0, 500, 0
+            pin: 3, "VREG", "power_output", 100, -400, 100, -300
+            pin: 4, "TXD", "input", -600, -100, -500, -100
+            pin: 5, "~{RESET}", "output", 600, 200, 500, 200
+            pin: 11, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 12, "LBUS", "open_collector", -600, 200, -500, 200
+            pin: 13, "VBB", "power_input", 0, -400, 0, -300
+            pin: 14, "~{FAULT}/TXE", "open_collector", 600, 100, 500, 100
+            label: params.refdes, -465, -345, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
             description: "LIN Transceiver with Voltage Regulator, 3.3V/5V, TSSOP-14"
@@ -369,22 +369,22 @@ def MCP2050Negative330NegativeEMQ():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -900, -600, 1800, 1100
-            pin: 1, output, "RXD", 1000, -300, 900, -300
-            pin: 2, input, "CS/LWAKE", 1000, -100, 900, -100
-            pin: 3, power, "VREG", 100, -700, 100, -600
-            pin: 4, input, "TXD", 1000, -400, 900, -400
-            pin: 5, output, "~{RESET}", 1000, 300, 900, 300
-            pin: 7, output, "LBUS", -1000, 0, -900, 0
-            pin: 8, power, "VSS", 0, 600, 0, 500
-            pin: 12, power, "VBB", 0, -700, 0, -600
-            pin: 13, output, "FAULT/TXE", 1000, 0, 900, 0
-            pin: 14, input, "WWDTSELECT", 1000, 400, 900, 400
-            pin: 15, input, "~{WWDTTRIG}", 1000, 100, 900, 100
-            pin: 17, output, "~{WWDTRESET}", 1000, 200, 900, 200
-            pin: 18, output, "VBAT_RATIO", 1000, -200, 900, -200
-            label: params.refdes, -900, 550, anchor="center", vanchor="center"
+            pin: 1, "RXD", "output", 1000, -300, 900, -300
+            pin: 2, "CS/LWAKE", "input", 1000, -100, 900, -100
+            pin: 3, "VREG", "power_output", 100, -700, 100, -600
+            pin: 4, "TXD", "input", 1000, -400, 900, -400
+            pin: 5, "~{RESET}", "output", 1000, 300, 900, 300
+            pin: 7, "LBUS", "open_collector", -1000, 0, -900, 0
+            pin: 8, "VSS", "power_reference", 0, 600, 0, 500
+            pin: 12, "VBB", "power_input", 0, -700, 0, -600
+            pin: 13, "FAULT/TXE", "open_collector", 1000, 0, 900, 0
+            pin: 14, "WWDTSELECT", "input", 1000, 400, 900, 400
+            pin: 15, "~{WWDTTRIG}", "input", 1000, 100, 900, 100
+            pin: 17, "~{WWDTRESET}", "output", 1000, 200, 900, 200
+            pin: 18, "VBAT_RATIO", "output", 1000, -200, 900, -200
+            label: params.refdes, -900, 550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
             description: "LIN Transceiver with Voltage Regulator, 3.3V, QFN-20"
@@ -397,22 +397,22 @@ def MCP2050Negative330NegativeEP():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -900, -600, 1800, 1100
-            pin: 1, output, "VBAT_RATIO", 1000, -200, 900, -200
-            pin: 2, output, "RXD", 1000, -300, 900, -300
-            pin: 3, input, "CS/LWAKE", 1000, -100, 900, -100
-            pin: 4, power, "VREG", 100, -700, 100, -600
-            pin: 5, input, "TXD", 1000, -400, 900, -400
-            pin: 6, output, "~{RESET}", 1000, 300, 900, 300
-            pin: 8, power, "VSS", 0, 600, 0, 500
-            pin: 9, output, "LBUS", -1000, 0, -900, 0
-            pin: 10, power, "VBB", 0, -700, 0, -600
-            pin: 11, output, "FAULT/TXE", 1000, 0, 900, 0
-            pin: 12, input, "WWDTSELECT", 1000, 400, 900, 400
-            pin: 13, input, "~{WWDTTRIG}", 1000, 100, 900, 100
-            pin: 14, output, "~{WWDTRESET}", 1000, 200, 900, 200
-            label: params.refdes, -900, 550, anchor="center", vanchor="center"
+            pin: 1, "VBAT_RATIO", "output", 1000, -200, 900, -200
+            pin: 2, "RXD", "output", 1000, -300, 900, -300
+            pin: 3, "CS/LWAKE", "input", 1000, -100, 900, -100
+            pin: 4, "VREG", "power_output", 100, -700, 100, -600
+            pin: 5, "TXD", "input", 1000, -400, 900, -400
+            pin: 6, "~{RESET}", "output", 1000, 300, 900, 300
+            pin: 8, "VSS", "power_reference", 0, 600, 0, 500
+            pin: 9, "LBUS", "open_collector", -1000, 0, -900, 0
+            pin: 10, "VBB", "power_input", 0, -700, 0, -600
+            pin: 11, "FAULT/TXE", "open_collector", 1000, 0, 900, 0
+            pin: 12, "WWDTSELECT", "input", 1000, 400, 900, 400
+            pin: 13, "~{WWDTTRIG}", "input", 1000, 100, 900, 100
+            pin: 14, "~{WWDTRESET}", "output", 1000, 200, 900, 200
+            label: params.refdes, -900, 550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "LIN Transceiver with Voltage Regulator, 3.3V, PDIP"
@@ -425,22 +425,22 @@ def MCP2050Negative330NegativeESL():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -900, -600, 1800, 1100
-            pin: 1, output, "VBAT_RATIO", 1000, -200, 900, -200
-            pin: 2, output, "RXD", 1000, -300, 900, -300
-            pin: 3, input, "CS/LWAKE", 1000, -100, 900, -100
-            pin: 4, power, "VREG", 100, -700, 100, -600
-            pin: 5, input, "TXD", 1000, -400, 900, -400
-            pin: 6, output, "~{RESET}", 1000, 300, 900, 300
-            pin: 8, power, "VSS", 0, 600, 0, 500
-            pin: 9, output, "LBUS", -1000, 0, -900, 0
-            pin: 10, power, "VBB", 0, -700, 0, -600
-            pin: 11, output, "FAULT/TXE", 1000, 0, 900, 0
-            pin: 12, input, "WWDTSELECT", 1000, 400, 900, 400
-            pin: 13, input, "~{WWDTTRIG}", 1000, 100, 900, 100
-            pin: 14, output, "~{WWDTRESET}", 1000, 200, 900, 200
-            label: params.refdes, -900, 550, anchor="center", vanchor="center"
+            pin: 1, "VBAT_RATIO", "output", 1000, -200, 900, -200
+            pin: 2, "RXD", "output", 1000, -300, 900, -300
+            pin: 3, "CS/LWAKE", "input", 1000, -100, 900, -100
+            pin: 4, "VREG", "power_output", 100, -700, 100, -600
+            pin: 5, "TXD", "input", 1000, -400, 900, -400
+            pin: 6, "~{RESET}", "output", 1000, 300, 900, 300
+            pin: 8, "VSS", "power_reference", 0, 600, 0, 500
+            pin: 9, "LBUS", "open_collector", -1000, 0, -900, 0
+            pin: 10, "VBB", "power_input", 0, -700, 0, -600
+            pin: 11, "FAULT/TXE", "open_collector", 1000, 0, 900, 0
+            pin: 12, "WWDTSELECT", "input", 1000, 400, 900, 400
+            pin: 13, "~{WWDTTRIG}", "input", 1000, 100, 900, 100
+            pin: 14, "~{WWDTRESET}", "output", 1000, 200, 900, 200
+            label: params.refdes, -900, 550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "LIN Transceiver with Voltage Regulator, 3.3V, SOIC-14"
@@ -453,27 +453,27 @@ def MCP2515NegativexSO():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1400
-            pin: 1, output, "TXCAN", 600, -500, 500, -500
-            pin: 2, input, "RXCAN", 600, -600, 500, -600
-            pin: 3, output, "CLKOUT/SOF", -600, 400, -500, 400
-            pin: 4, input, "~{TX0RTS}", 600, 300, 500, 300
-            pin: 5, input, "~{TX1RTS}", 600, 400, 500, 400
-            pin: 6, input, "~{TX2RTS}", 600, 500, 500, 500
-            pin: 7, output, "OSC2", -600, 200, -500, 200
-            pin: 8, input, "OSC1", -600, 300, -500, 300
-            pin: 9, power, "VSS", 0, 800, 0, 700
-            pin: 10, output, "~{RX1BF}", 600, 200, 500, 200
-            pin: 11, output, "~{RX0BF}", 600, 100, 500, 100
-            pin: 12, output, "~{INT}", 600, 0, 500, 0
-            pin: 13, input, "SCK", -600, -300, -500, -300
-            pin: 14, input, "SI", -600, -600, -500, -600
-            pin: 15, output, "SO", -600, -500, -500, -500
-            pin: 16, input, "~{CS}", -600, -400, -500, -400
-            pin: 17, input, "~{RESET}", 600, 600, 500, 600
-            pin: 18, power, "VDD", 0, -800, 0, -700
-            label: params.refdes, -400, -775, anchor="center", vanchor="center"
+            pin: 1, "TXCAN", "output", 600, -500, 500, -500
+            pin: 2, "RXCAN", "input", 600, -600, 500, -600
+            pin: 3, "CLKOUT/SOF", "output", -600, 400, -500, 400
+            pin: 4, "~{TX0RTS}", "input", 600, 300, 500, 300
+            pin: 5, "~{TX1RTS}", "input", 600, 400, 500, 400
+            pin: 6, "~{TX2RTS}", "input", 600, 500, 500, 500
+            pin: 7, "OSC2", "output", -600, 200, -500, 200
+            pin: 8, "OSC1", "input", -600, 300, -500, 300
+            pin: 9, "VSS", "power_reference", 0, 800, 0, 700
+            pin: 10, "~{RX1BF}", "output", 600, 200, 500, 200
+            pin: 11, "~{RX0BF}", "output", 600, 100, 500, 100
+            pin: 12, "~{INT}", "output", 600, 0, 500, 0
+            pin: 13, "SCK", "input", -600, -300, -500, -300
+            pin: 14, "SI", "input", -600, -600, -500, -600
+            pin: 15, "SO", "output", -600, -500, -500, -500
+            pin: 16, "~{CS}", "input", -600, -400, -500, -400
+            pin: 17, "~{RESET}", "input", 600, 600, 500, 600
+            pin: 18, "VDD", "power_input", 0, -800, 0, -700
+            label: params.refdes, -400, -775, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
             description: "Stand-Alone CAN Controller with SPI Interface, SOIC-18"
@@ -486,27 +486,27 @@ def MCP2515NegativexST():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1400
-            pin: 1, output, "TXCAN", 600, -500, 500, -500
-            pin: 2, input, "RXCAN", 600, -600, 500, -600
-            pin: 3, output, "CLKOUT/SOF", -600, 400, -500, 400
-            pin: 4, input, "~{TX0RTS}", 600, 300, 500, 300
-            pin: 5, input, "~{TX1RTS}", 600, 400, 500, 400
-            pin: 7, input, "~{TX2RTS}", 600, 500, 500, 500
-            pin: 8, output, "OSC2", -600, 200, -500, 200
-            pin: 9, input, "OSC1", -600, 300, -500, 300
-            pin: 10, power, "VSS", 0, 800, 0, 700
-            pin: 11, output, "~{RX1BF}", 600, 200, 500, 200
-            pin: 12, output, "~{RX0BF}", 600, 100, 500, 100
-            pin: 13, output, "~{INT}", 600, 0, 500, 0
-            pin: 14, input, "SCK", -600, -300, -500, -300
-            pin: 16, input, "SI", -600, -600, -500, -600
-            pin: 17, output, "SO", -600, -500, -500, -500
-            pin: 18, input, "~{CS}", -600, -400, -500, -400
-            pin: 19, input, "~{RESET}", 600, 600, 500, 600
-            pin: 20, power, "VDD", 0, -800, 0, -700
-            label: params.refdes, -400, -775, anchor="center", vanchor="center"
+            pin: 1, "TXCAN", "output", 600, -500, 500, -500
+            pin: 2, "RXCAN", "input", 600, -600, 500, -600
+            pin: 3, "CLKOUT/SOF", "output", -600, 400, -500, 400
+            pin: 4, "~{TX0RTS}", "input", 600, 300, 500, 300
+            pin: 5, "~{TX1RTS}", "input", 600, 400, 500, 400
+            pin: 7, "~{TX2RTS}", "input", 600, 500, 500, 500
+            pin: 8, "OSC2", "output", -600, 200, -500, 200
+            pin: 9, "OSC1", "input", -600, 300, -500, 300
+            pin: 10, "VSS", "power_reference", 0, 800, 0, 700
+            pin: 11, "~{RX1BF}", "output", 600, 200, 500, 200
+            pin: 12, "~{RX0BF}", "output", 600, 100, 500, 100
+            pin: 13, "~{INT}", "output", 600, 0, 500, 0
+            pin: 14, "SCK", "input", -600, -300, -500, -300
+            pin: 16, "SI", "input", -600, -600, -500, -600
+            pin: 17, "SO", "output", -600, -500, -500, -500
+            pin: 18, "~{CS}", "input", -600, -400, -500, -400
+            pin: 19, "~{RESET}", "input", 600, 600, 500, 600
+            pin: 20, "VDD", "power_input", 0, -800, 0, -700
+            label: params.refdes, -400, -775, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "Stand-Alone CAN Controller with SPI Interface, TSSOP-20"
@@ -519,23 +519,23 @@ def MCP2517FDNegativexJHA():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -400, 1000, 800
-            pin: 1, output, "TXCAN", 600, -200, 500, -200
-            pin: 2, input, "RXCAN", 600, -300, 500, -300
-            pin: 3, output, "CLKO/SOF", 600, -100, 500, -100
-            pin: 4, output, "~{INT}", 600, 100, 500, 100
-            pin: 5, output, "OSC2", -600, 200, -500, 200
-            pin: 6, input, "OSC1", -600, 300, -500, 300
-            pin: 7, power, "VSS", 0, 500, 0, 400
-            pin: 8, io, "~{INT1}/GPIO1", 600, 300, 500, 300
-            pin: 9, io, "~{INT0}/GPIO0/XSTBY", 600, 200, 500, 200
-            pin: 10, input, "SCK", -600, 0, -500, 0
-            pin: 11, input, "SDI", -600, -300, -500, -300
-            pin: 12, output, "SDO", -600, -200, -500, -200
-            pin: 13, input, "~{CS}", -600, -100, -500, -100
-            pin: 14, power, "VDD", 0, -500, 0, -400
-            label: params.refdes, -500, -500, anchor="center", vanchor="center"
+            pin: 1, "TXCAN", "output", 600, -200, 500, -200
+            pin: 2, "RXCAN", "input", 600, -300, 500, -300
+            pin: 3, "CLKO/SOF", "output", 600, -100, 500, -100
+            pin: 4, "~{INT}", "output", 600, 100, 500, 100
+            pin: 5, "OSC2", "output", -600, 200, -500, 200
+            pin: 6, "OSC1", "input", -600, 300, -500, 300
+            pin: 7, "VSS", "power_reference", 0, 500, 0, 400
+            pin: 8, "~{INT1}/GPIO1", "io", 600, 300, 500, 300
+            pin: 9, "~{INT0}/GPIO0/XSTBY", "io", 600, 200, 500, 200
+            pin: 10, "SCK", "input", -600, 0, -500, 0
+            pin: 11, "SDI", "input", -600, -300, -500, -300
+            pin: 12, "SDO", "output", -600, -200, -500, -200
+            pin: 13, "~{CS}", "input", -600, -100, -500, -100
+            pin: 14, "VDD", "power_input", 0, -500, 0, -400
+            label: params.refdes, -500, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-14-1EP_3x4.5mm_P0.65mm_EP1.65x4.25mm"
             description: "External CAN FD Controller with SPI Interface, VDFN-14"
@@ -548,23 +548,23 @@ def MCP2517FDNegativexSL():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -400, 1000, 800
-            pin: 1, output, "TXCAN", 600, -200, 500, -200
-            pin: 2, input, "RXCAN", 600, -300, 500, -300
-            pin: 3, output, "CLKO/SOF", 600, -100, 500, -100
-            pin: 4, output, "~{INT}", 600, 100, 500, 100
-            pin: 5, output, "OSC2", -600, 200, -500, 200
-            pin: 6, input, "OSC1", -600, 300, -500, 300
-            pin: 7, power, "VSS", 0, 500, 0, 400
-            pin: 8, io, "~{INT1}/GPIO1", 600, 300, 500, 300
-            pin: 9, io, "~{INT0}/GPIO0/XSTBY", 600, 200, 500, 200
-            pin: 10, input, "SCK", -600, 0, -500, 0
-            pin: 11, input, "SDI", -600, -300, -500, -300
-            pin: 12, output, "SDO", -600, -200, -500, -200
-            pin: 13, input, "~{CS}", -600, -100, -500, -100
-            pin: 14, power, "VDD", 0, -500, 0, -400
-            label: params.refdes, -500, -500, anchor="center", vanchor="center"
+            pin: 1, "TXCAN", "output", 600, -200, 500, -200
+            pin: 2, "RXCAN", "input", 600, -300, 500, -300
+            pin: 3, "CLKO/SOF", "output", 600, -100, 500, -100
+            pin: 4, "~{INT}", "output", 600, 100, 500, 100
+            pin: 5, "OSC2", "output", -600, 200, -500, 200
+            pin: 6, "OSC1", "input", -600, 300, -500, 300
+            pin: 7, "VSS", "power_reference", 0, 500, 0, 400
+            pin: 8, "~{INT1}/GPIO1", "io", 600, 300, 500, 300
+            pin: 9, "~{INT0}/GPIO0/XSTBY", "io", 600, 200, 500, 200
+            pin: 10, "SCK", "input", -600, 0, -500, 0
+            pin: 11, "SDI", "input", -600, -300, -500, -300
+            pin: 12, "SDO", "output", -600, -200, -500, -200
+            pin: 13, "~{CS}", "input", -600, -100, -500, -100
+            pin: 14, "VDD", "power_input", 0, -500, 0, -400
+            label: params.refdes, -500, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "External CAN FD Controller with SPI Interface, SOIC-14"
@@ -577,31 +577,31 @@ def MCP251863TNegativeENegative9PX():
     return create component:
         pins: 22
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1400
-            pin: 1, input, "RXCAN", 600, 400, 500, 400
-            pin: 2, output, "CLKO", 600, 600, 500, 600
-            pin: 3, output, "~{INT}", -600, 100, -500, 100
-            pin: 4, output, "OSC2", -600, 500, -500, 500
-            pin: 5, input, "OSC1", -600, 600, -500, 600
-            pin: 7, power, "VSS", 0, 800, 0, 700
-            pin: 8, output, "~{INT1}", -600, 300, -500, 300
-            pin: 9, output, "~{INT0}", -600, 200, -500, 200
-            pin: 10, power, "GND", -100, 800, -100, 700
-            pin: 11, output, "RXD", 600, 200, 500, 200
-            pin: 13, power, "VCC", 100, -800, 100, -700
-            pin: 14, power, "VIO", -200, -800, -200, -700
-            pin: 16, io, "CANL", 600, -500, 500, -500
-            pin: 17, io, "CANH", 600, -600, 500, -600
-            pin: 18, input, "STBY", -600, -600, -500, -600
-            pin: 20, output, "TXD", 600, 100, 500, 100
-            pin: 22, input, "SCK", -600, -100, -500, -100
-            pin: 23, input, "SDI", -600, -400, -500, -400
-            pin: 24, output, "SDO", -600, -300, -500, -300
-            pin: 25, input, "~{CS}", -600, -200, -500, -200
-            pin: 26, power, "VDD", -100, -800, -100, -700
-            pin: 28, output, "TXCAN", 600, 500, 500, 500
-            label: params.refdes, -500, -760, anchor="center", vanchor="center"
+            pin: 1, "RXCAN", "input", 600, 400, 500, 400
+            pin: 2, "CLKO", "output", 600, 600, 500, 600
+            pin: 3, "~{INT}", "output", -600, 100, -500, 100
+            pin: 4, "OSC2", "output", -600, 500, -500, 500
+            pin: 5, "OSC1", "input", -600, 600, -500, 600
+            pin: 7, "VSS", "power_reference", 0, 800, 0, 700
+            pin: 8, "~{INT1}", "output", -600, 300, -500, 300
+            pin: 9, "~{INT0}", "output", -600, 200, -500, 200
+            pin: 10, "GND", "power_reference", -100, 800, -100, 700
+            pin: 11, "RXD", "output", 600, 200, 500, 200
+            pin: 13, "VCC", "power_input", 100, -800, 100, -700
+            pin: 14, "VIO", "power_input", -200, -800, -200, -700
+            pin: 16, "CANL", "io", 600, -500, 500, -500
+            pin: 17, "CANH", "io", 600, -600, 500, -600
+            pin: 18, "STBY", "input", -600, -600, -500, -600
+            pin: 20, "TXD", "output", 600, 100, 500, 100
+            pin: 22, "SCK", "input", -600, -100, -500, -100
+            pin: 23, "SDI", "input", -600, -400, -500, -400
+            pin: 24, "SDO", "output", -600, -300, -500, -300
+            pin: 25, "~{CS}", "input", -600, -200, -500, -200
+            pin: 26, "VDD", "power_input", -100, -800, -100, -700
+            pin: 28, "TXCAN", "output", 600, 500, 500, 500
+            label: params.refdes, -500, -760, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.25x3.25mm"
             description: "External CAN FD Controller with Integrated Transceiver, VQFN-28"
@@ -614,31 +614,31 @@ def MCP251863TNegativeHNegativeSS():
     return create component:
         pins: 22
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1400
-            pin: 1, power, "VIO", -200, -800, -200, -700
-            pin: 3, io, "CANL", 600, -500, 500, -500
-            pin: 4, io, "CANH", 600, -600, 500, -600
-            pin: 5, input, "STBY", -600, -600, -500, -600
-            pin: 6, output, "~{INT1}", -600, 300, -500, 300
-            pin: 7, output, "~{INT0}", -600, 200, -500, 200
-            pin: 9, input, "SCK", -600, -100, -500, -100
-            pin: 10, input, "SDI", -600, -400, -500, -400
-            pin: 11, output, "SDO", -600, -300, -500, -300
-            pin: 13, input, "~{CS}", -600, -200, -500, -200
-            pin: 14, power, "VDD", -100, -800, -100, -700
-            pin: 15, output, "TXCAN", 600, 500, 500, 500
-            pin: 16, input, "RXCAN", 600, 400, 500, 400
-            pin: 18, output, "CLKO", 600, 600, 500, 600
-            pin: 19, output, "~{INT}", -600, 100, -500, 100
-            pin: 20, output, "OSC2", -600, 500, -500, 500
-            pin: 21, input, "OSC1", -600, 600, -500, 600
-            pin: 22, power, "VSS", 0, 800, 0, 700
-            pin: 23, output, "TXD", 600, 100, 500, 100
-            pin: 24, power, "GND", -100, 800, -100, 700
-            pin: 25, power, "VCC", 100, -800, 100, -700
-            pin: 28, output, "RXD", 600, 200, 500, 200
-            label: params.refdes, -500, -760, anchor="center", vanchor="center"
+            pin: 1, "VIO", "power_input", -200, -800, -200, -700
+            pin: 3, "CANL", "io", 600, -500, 500, -500
+            pin: 4, "CANH", "io", 600, -600, 500, -600
+            pin: 5, "STBY", "input", -600, -600, -500, -600
+            pin: 6, "~{INT1}", "output", -600, 300, -500, 300
+            pin: 7, "~{INT0}", "output", -600, 200, -500, 200
+            pin: 9, "SCK", "input", -600, -100, -500, -100
+            pin: 10, "SDI", "input", -600, -400, -500, -400
+            pin: 11, "SDO", "output", -600, -300, -500, -300
+            pin: 13, "~{CS}", "input", -600, -200, -500, -200
+            pin: 14, "VDD", "power_input", -100, -800, -100, -700
+            pin: 15, "TXCAN", "output", 600, 500, 500, 500
+            pin: 16, "RXCAN", "input", 600, 400, 500, 400
+            pin: 18, "CLKO", "output", 600, 600, 500, 600
+            pin: 19, "~{INT}", "output", -600, 100, -500, 100
+            pin: 20, "OSC2", "output", -600, 500, -500, 500
+            pin: 21, "OSC1", "input", -600, 600, -500, 600
+            pin: 22, "VSS", "power_reference", 0, 800, 0, 700
+            pin: 23, "TXD", "output", 600, 100, 500, 100
+            pin: 24, "GND", "power_reference", -100, 800, -100, 700
+            pin: 25, "VCC", "power_input", 100, -800, 100, -700
+            pin: 28, "RXD", "output", 600, 200, 500, 200
+            label: params.refdes, -500, -760, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
             description: "External CAN FD Controller with Integrated Transceiver, SSOP-28"
@@ -651,17 +651,17 @@ def MCP2542FDxMF():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "VIO", -100, -400, -100, -300
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "STBY", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "VIO", "power_input", -100, -400, -100, -300
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "STBY", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
             description: "CAN-FD Transceiver, Wake-Up on CAN activity, 8Mbps, 5V supply, STBY pin, 3x3 DFN-8"
@@ -674,17 +674,17 @@ def MCP2551NegativeINegativeP():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "Vref", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "Rs", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "Vref", "power_output", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "Rs", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "High-Speed CAN Transceiver, 1Mbps, 5V supply, DIP-8"
@@ -697,17 +697,17 @@ def MCP2551NegativeINegativeSN():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "Vref", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "Rs", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "Vref", "power_output", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "Rs", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed CAN Transceiver, 1Mbps, 5V supply, SOIC-8"
@@ -720,16 +720,16 @@ def MCP2557FDNegativexMF():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -400, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
             description: "CAN FD Transceiver with Silent Mode, up to 8 Mbps, DFN-8"
@@ -742,16 +742,16 @@ def MCP2557FDNegativexMNY():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -400, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:TDFN-8-1EP_3x2mm_P0.5mm_EP1.80x1.65mm"
             description: "CAN FD Transceiver with Silent Mode, up to 8 Mbps, TDFN-8"
@@ -764,16 +764,16 @@ def MCP2557FDNegativexSN():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -400, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CAN FD Transceiver with Silent Mode, up to 8 Mbps, SOIC-8"
@@ -786,17 +786,17 @@ def MCP2558FDNegativexMF():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "VIO", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -400, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "VIO", "power_input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
             description: "CAN FD Transceiver with Silent Mode, up to 8 Mbps, DFN-8"
@@ -809,17 +809,17 @@ def MCP2558FDNegativexMNY():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "VIO", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -400, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "VIO", "power_input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:TDFN-8-1EP_3x2mm_P0.5mm_EP1.80x1.65mm"
             description: "CAN FD Transceiver with Silent Mode, up to 8 Mbps, TDFN-8"
@@ -832,17 +832,17 @@ def MCP2558FDNegativexSN():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "VIO", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -400, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "VIO", "power_input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CAN FD Transceiver with Silent Mode, up to 8 Mbps, SOIC-8"
@@ -855,17 +855,17 @@ def MCP2561NegativeENegativeMF():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, "SPLIT", 500, 0, 400, 0
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "STBY", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "SPLIT", "passive", 500, 0, 400, 0
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "STBY", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
             description: "High-Speed CAN Transceiver, 1Mbps, 5V supply, SPLIT pin, -40C to +125C, DFN-8"
@@ -878,17 +878,17 @@ def MCP2561NegativeENegativeP():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, "SPLIT", 500, 0, 400, 0
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "STBY", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "SPLIT", "passive", 500, 0, 400, 0
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "STBY", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "High-Speed CAN Transceiver, 1Mbps, 5V supply, SPLIT pin, -40C to +125C, DIP-8"
@@ -901,17 +901,17 @@ def MCP2561NegativeENegativeSN():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, "SPLIT", 500, 0, 400, 0
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "STBY", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "SPLIT", "passive", 500, 0, 400, 0
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "STBY", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed CAN Transceiver, 1Mbps, 5V supply, SPLIT pin, -40C to +125C, SOIC-8"
@@ -924,18 +924,18 @@ def MCP2562NegativeENegativeMF():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "Vio", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "SHDN", -500, 200, -400, 200
-            pin: 9, power, "PAD", -100, 400, -100, 300
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "Vio", "power_input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "SHDN", "input", -500, 200, -400, 200
+            pin: 9, "PAD", "power_input", -100, 400, -100, 300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
             description: "High-Speed CAN Transceiver, 1Mbps, 5V supply, Vio pin, -40C to +125C, DFN-8"
@@ -948,17 +948,17 @@ def MCP2562NegativeENegativeP():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "Vio", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "STBY", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "Vio", "power_input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "STBY", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "High-Speed CAN Transceiver, 1Mbps, 5V supply, Vio pin, -40C to +125C, DIP-8"
@@ -971,17 +971,17 @@ def MCP2562NegativeENegativeSN():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "Vio", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "STBY", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "Vio", "power_input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "STBY", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed CAN Transceiver, 1Mbps, 5V supply, Vio pin, -40C to +125C, SOIC-8"
@@ -994,36 +994,36 @@ def MCP25625xNegativexNegativeML():
     return create component:
         pins: 27
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 1900
-            pin: 1, input, "~{CS}", -600, -500, -500, -500
-            pin: 2, input, "~{RESET}", -600, 700, -500, 700
-            pin: 3, power, "V_{DD}", -200, -1100, -200, -1000
-            pin: 4, output, "TxCAN", 600, -200, 500, -200
-            pin: 5, input, "RxCAN", 600, -100, 500, -100
-            pin: 6, output, "CLKOUT", 600, 600, 500, 600
-            pin: 7, input, "~{Tx0RTS}", -600, -300, -500, -300
-            pin: 8, input, "~{Tx1RTS}", -600, -200, -500, -200
-            pin: 9, input, "~{Tx2RTS}", -600, -100, -500, -100
-            pin: 10, output, "R_{XD}", 600, -500, 500, -500
-            pin: 11, power, "V_{IO}", -100, -1100, -100, -1000
-            pin: 12, io, "CANL", 600, -700, 500, -700
-            pin: 13, io, "CANH", 600, -800, 500, -800
-            pin: 15, input, "STBY", -600, 600, -500, 600
-            pin: 16, input, "T_{XD}", 600, -400, 500, -400
-            pin: 18, power, "V_{SS}", 100, 1000, 100, 900
-            pin: 19, power, "V_{DDA}", 100, -1100, 100, -1000
-            pin: 20, output, "OSC2", 600, 400, 500, 400
-            pin: 21, input, "OSC1", 600, 100, 500, 100
-            pin: 22, power, "GND", -100, 1000, -100, 900
-            pin: 23, output, "~{Rx1BF}", -600, 200, -500, 200
-            pin: 24, output, "~{Rx0BF}", -600, 100, -500, 100
-            pin: 25, output, "~{INT}", -600, 400, -500, 400
-            pin: 26, input, "SCK", -600, -800, -500, -800
-            pin: 27, input, "SI", -600, -700, -500, -700
-            pin: 28, output, "SO", -600, -600, -500, -600
-            pin: 29, "EP", 200, 1000, 200, 900
-            label: params.refdes, -450, -1050, anchor="center", vanchor="center"
+            pin: 1, "~{CS}", "input", -600, -500, -500, -500
+            pin: 2, "~{RESET}", "input", -600, 700, -500, 700
+            pin: 3, "V_{DD}", "power_input", -200, -1100, -200, -1000
+            pin: 4, "TxCAN", "output", 600, -200, 500, -200
+            pin: 5, "RxCAN", "input", 600, -100, 500, -100
+            pin: 6, "CLKOUT", "output", 600, 600, 500, 600
+            pin: 7, "~{Tx0RTS}", "input", -600, -300, -500, -300
+            pin: 8, "~{Tx1RTS}", "input", -600, -200, -500, -200
+            pin: 9, "~{Tx2RTS}", "input", -600, -100, -500, -100
+            pin: 10, "R_{XD}", "output", 600, -500, 500, -500
+            pin: 11, "V_{IO}", "power_input", -100, -1100, -100, -1000
+            pin: 12, "CANL", "io", 600, -700, 500, -700
+            pin: 13, "CANH", "io", 600, -800, 500, -800
+            pin: 15, "STBY", "input", -600, 600, -500, 600
+            pin: 16, "T_{XD}", "input", 600, -400, 500, -400
+            pin: 18, "V_{SS}", "power_input", 100, 1000, 100, 900
+            pin: 19, "V_{DDA}", "power_input", 100, -1100, 100, -1000
+            pin: 20, "OSC2", "output", 600, 400, 500, 400
+            pin: 21, "OSC1", "input", 600, 100, 500, 100
+            pin: 22, "GND", "power_reference", -100, 1000, -100, 900
+            pin: 23, "~{Rx1BF}", "output", -600, 200, -500, 200
+            pin: 24, "~{Rx0BF}", "output", -600, 100, -500, 100
+            pin: 25, "~{INT}", "output", -600, 400, -500, 400
+            pin: 26, "SCK", "input", -600, -800, -500, -800
+            pin: 27, "SI", "input", -600, -700, -500, -700
+            pin: 28, "SO", "output", -600, -600, -500, -600
+            pin: 29, "EP", "passive", 200, 1000, 200, 900
+            label: params.refdes, -450, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm"
             description: "Stand-Alone CAN Controller with SPI Interface and integated Transceiver, VQFN-28"
@@ -1036,35 +1036,35 @@ def MCP25625xNegativexNegativeSS():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 1900
-            pin: 1, power, "V_{IO}", -100, -1100, -100, -1000
-            pin: 3, io, "CANL", 600, -700, 500, -700
-            pin: 4, io, "CANH", 600, -800, 500, -800
-            pin: 5, input, "STBY", -600, 600, -500, 600
-            pin: 6, input, "~{Tx1RTS}", -600, -200, -500, -200
-            pin: 7, input, "~{Tx2RTS}", -600, -100, -500, -100
-            pin: 8, output, "OSC2", 600, 400, 500, 400
-            pin: 9, input, "OSC1", 600, 100, 500, 100
-            pin: 10, power, "GND", -100, 1000, -100, 900
-            pin: 11, output, "~{Rx1BF}", -600, 200, -500, 200
-            pin: 12, output, "~{Rx0BF}", -600, 100, -500, 100
-            pin: 13, output, "~{INT}", -600, 400, -500, 400
-            pin: 14, input, "SCK", -600, -800, -500, -800
-            pin: 15, input, "SI", -600, -700, -500, -700
-            pin: 16, output, "SO", -600, -600, -500, -600
-            pin: 17, input, "~{CS}", -600, -500, -500, -500
-            pin: 18, input, "~{RESET}", -600, 700, -500, 700
-            pin: 19, power, "V_{DD}", -200, -1100, -200, -1000
-            pin: 20, output, "TxCAN", 600, -200, 500, -200
-            pin: 21, input, "RxCAN", 600, -100, 500, -100
-            pin: 22, output, "CLKOUT", 600, 600, 500, 600
-            pin: 23, input, "~{Tx0RTS}", -600, -300, -500, -300
-            pin: 24, input, "T_{XD}", 600, -400, 500, -400
-            pin: 26, power, "V_{SS}", 100, 1000, 100, 900
-            pin: 27, power, "V_{DDA}", 100, -1100, 100, -1000
-            pin: 28, output, "R_{XD}", 600, -500, 500, -500
-            label: params.refdes, -450, -1050, anchor="center", vanchor="center"
+            pin: 1, "V_{IO}", "power_input", -100, -1100, -100, -1000
+            pin: 3, "CANL", "io", 600, -700, 500, -700
+            pin: 4, "CANH", "io", 600, -800, 500, -800
+            pin: 5, "STBY", "input", -600, 600, -500, 600
+            pin: 6, "~{Tx1RTS}", "input", -600, -200, -500, -200
+            pin: 7, "~{Tx2RTS}", "input", -600, -100, -500, -100
+            pin: 8, "OSC2", "output", 600, 400, 500, 400
+            pin: 9, "OSC1", "input", 600, 100, 500, 100
+            pin: 10, "GND", "power_reference", -100, 1000, -100, 900
+            pin: 11, "~{Rx1BF}", "output", -600, 200, -500, 200
+            pin: 12, "~{Rx0BF}", "output", -600, 100, -500, 100
+            pin: 13, "~{INT}", "output", -600, 400, -500, 400
+            pin: 14, "SCK", "input", -600, -800, -500, -800
+            pin: 15, "SI", "input", -600, -700, -500, -700
+            pin: 16, "SO", "output", -600, -600, -500, -600
+            pin: 17, "~{CS}", "input", -600, -500, -500, -500
+            pin: 18, "~{RESET}", "input", -600, 700, -500, 700
+            pin: 19, "V_{DD}", "power_input", -200, -1100, -200, -1000
+            pin: 20, "TxCAN", "output", 600, -200, 500, -200
+            pin: 21, "RxCAN", "input", 600, -100, 500, -100
+            pin: 22, "CLKOUT", "output", 600, 600, 500, 600
+            pin: 23, "~{Tx0RTS}", "input", -600, -300, -500, -300
+            pin: 24, "T_{XD}", "input", 600, -400, 500, -400
+            pin: 26, "V_{SS}", "power_input", 100, 1000, 100, 900
+            pin: 27, "V_{DDA}", "power_input", 100, -1100, 100, -1000
+            pin: 28, "R_{XD}", "output", 600, -500, 500, -500
+            label: params.refdes, -450, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
             description: "Stand-Alone CAN Controller with SPI Interface and integated Transceiver, SSOP-28"
@@ -1077,7 +1077,7 @@ def PCA82C251():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -400, 400, 800
             path: "M", -200, 100, "L", -60, 100, "L", -60, -40
             path: "M", -100, -180, "L", -100, -20, "L", 60, -100, "L", -100, -180
@@ -1090,19 +1090,19 @@ def PCA82C251():
             line: 90, 0, 200, 0
             line: 150, -300, 200, -300
             line: 150, -100, 200, -100
-            lineWidth: 10
+            line_width: 10
             circle: 90, 0, 5
             circle: 150, -100, 5
-            label: "Volt", 50, -300, anchor="center", vanchor="center"
-            pin: 1, input, "TxD", -400, -100, -200, -100
-            pin: 2, power, "GND", 400, 300, 200, 300
-            pin: 3, power, "VCC", -400, -300, -200, -300
-            pin: 4, output, "RxD", -400, 300, -200, 300
-            pin: 5, output, "Vref", 400, -300, 200, -300
-            pin: 6, io, "CAN-", 400, 0, 200, 0
-            pin: 7, io, "CAN+", 400, -100, 200, -100
-            pin: 8, input, "Rsl", -400, 100, -200, 100
-            label: params.refdes, -200, -550, anchor="center", vanchor="center"
+            label: "Volt", 50, -300, anchor="middle", vanchor="middle"
+            pin: 1, "TxD", "input", -400, -100, -200, -100
+            pin: 2, "GND", "power_reference", 400, 300, 200, 300
+            pin: 3, "VCC", "power_input", -400, -300, -200, -300
+            pin: 4, "RxD", "output", -400, 300, -200, 300
+            pin: 5, "Vref", "output", 400, -300, 200, -300
+            pin: 6, "CAN-", "io", 400, 0, 200, 0
+            pin: 7, "CAN+", "io", 400, -100, 200, -100
+            pin: 8, "Rsl", "input", -400, 100, -200, 100
+            label: params.refdes, -200, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
             description: "CAN Transceiver for 24V Systems, SO-8"
@@ -1115,17 +1115,17 @@ def SIT1057TKNegative3():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "VIO", -100, -400, -100, -300
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "VIO", "power_input", -100, -400, -100, -300
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.2x2.15mm"
             description: "CAN-FD Transceiver, 5Mbps, 5V supply, I/O compatible with 3.3V (VIO supply), high-speed / silent mode pin, WSON-8 / DFN-8"
@@ -1138,17 +1138,17 @@ def SN65HVD1050D():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, "VREF", 500, 0, 400, 0
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "VREF", "passive", 500, 0, 400, 0
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CAN Bus Transceiver, EMC optimised, 5.0V, 1Mbps, SOIC-8"
@@ -1161,17 +1161,17 @@ def SN65HVD230():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, input, "D", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -300, 0, -200
-            pin: 4, output, "R", -400, 0, -300, 0
-            pin: 5, output, "Vref", -400, 100, -300, 100
-            pin: 6, io, "CANL", 400, 100, 300, 100
-            pin: 7, io, "CANH", 400, 0, 300, 0
-            pin: 8, input, "Rs", -400, 200, -300, 200
-            label: params.refdes, -100, -400, anchor="center", vanchor="center"
+            pin: 1, "D", "input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -300, 0, -200
+            pin: 4, "R", "output", -400, 0, -300, 0
+            pin: 5, "Vref", "output", -400, 100, -300, 100
+            pin: 6, "CANL", "io", 400, 100, 300, 100
+            pin: 7, "CANH", "io", 400, 0, 300, 0
+            pin: 8, "Rs", "input", -400, 200, -300, 200
+            label: params.refdes, -100, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CAN Bus Transceivers, 3.3V, 1Mbps, Low-Power capabilities, SOIC-8"
@@ -1184,15 +1184,15 @@ def SN65HVD232():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, input, "D", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -300, 0, -200
-            pin: 4, output, "R", -400, 0, -300, 0
-            pin: 6, io, "CANL", 400, 100, 300, 100
-            pin: 7, io, "CANH", 400, 0, 300, 0
-            label: params.refdes, -100, -400, anchor="center", vanchor="center"
+            pin: 1, "D", "input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -300, 0, -200
+            pin: 4, "R", "output", -400, 0, -300, 0
+            pin: 6, "CANL", "io", 400, 100, 300, 100
+            pin: 7, "CANH", "io", 400, 0, 300, 0
+            label: params.refdes, -100, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CAN Bus Transceivers, 3.3V, 1Mbps, SOIC-8"
@@ -1205,17 +1205,17 @@ def SN65HVD233():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, input, "D", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -300, 0, -200
-            pin: 4, output, "R", -400, 0, -300, 0
-            pin: 5, input, "LBK", -400, 100, -300, 100
-            pin: 6, io, "CANL", 400, 100, 300, 100
-            pin: 7, io, "CANH", 400, 0, 300, 0
-            pin: 8, input, "Rs", -400, 200, -300, 200
-            label: params.refdes, -100, -400, anchor="center", vanchor="center"
+            pin: 1, "D", "input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -300, 0, -200
+            pin: 4, "R", "output", -400, 0, -300, 0
+            pin: 5, "LBK", "input", -400, 100, -300, 100
+            pin: 6, "CANL", "io", 400, 100, 300, 100
+            pin: 7, "CANH", "io", 400, 0, 300, 0
+            pin: 8, "Rs", "input", -400, 200, -300, 200
+            label: params.refdes, -100, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CAN Bus Transceiver, 3.3V, 1Mbps, Loopback feature, SOIC-8"
@@ -1228,17 +1228,17 @@ def SN65HVD234():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, input, "D", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -300, 0, -200
-            pin: 4, output, "R", -400, 0, -300, 0
-            pin: 5, input, "EN", -400, 100, -300, 100
-            pin: 6, io, "CANL", 400, 100, 300, 100
-            pin: 7, io, "CANH", 400, 0, 300, 0
-            pin: 8, input, "Rs", -400, 200, -300, 200
-            label: params.refdes, -100, -400, anchor="center", vanchor="center"
+            pin: 1, "D", "input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -300, 0, -200
+            pin: 4, "R", "output", -400, 0, -300, 0
+            pin: 5, "EN", "input", -400, 100, -300, 100
+            pin: 6, "CANL", "io", 400, 100, 300, 100
+            pin: 7, "CANH", "io", 400, 0, 300, 0
+            pin: 8, "Rs", "input", -400, 200, -300, 200
+            label: params.refdes, -100, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CAN Bus Transceiver, 3.3V, 1Mbps, Enable feature, SOIC-8"
@@ -1251,17 +1251,17 @@ def SN65HVD235():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, input, "D", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -300, 0, -200
-            pin: 4, output, "R", -400, 0, -300, 0
-            pin: 5, input, "AB", -400, 100, -300, 100
-            pin: 6, io, "CANL", 400, 100, 300, 100
-            pin: 7, io, "CANH", 400, 0, 300, 0
-            pin: 8, input, "Rs", -400, 200, -300, 200
-            label: params.refdes, -100, -400, anchor="center", vanchor="center"
+            pin: 1, "D", "input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -300, 0, -200
+            pin: 4, "R", "output", -400, 0, -300, 0
+            pin: 5, "AB", "input", -400, 100, -300, 100
+            pin: 6, "CANL", "io", 400, 100, 300, 100
+            pin: 7, "CANH", "io", 400, 0, 300, 0
+            pin: 8, "Rs", "input", -400, 200, -300, 200
+            label: params.refdes, -100, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CAN Bus Transceiver, 3.3V, 1Mbps, Autobaud feature, SOIC-8"
@@ -1274,16 +1274,16 @@ def SN65HVD255D():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CAN Bus Transceiver with Fast Loop Times for Highly Loaded Networks, SOIC-8"
@@ -1296,17 +1296,17 @@ def SN65HVD256D():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 100, -400, 100, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "VRXD", -100, -400, -100, -300
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 100, -400, 100, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "VRXD", "power_input", -100, -400, -100, -300
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CAN Bus Transceiver with Fast Loop Times for Highly Loaded Networks, SOIC-8"
@@ -1319,17 +1319,17 @@ def SN65HVD257D():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, output, "FAULT", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "FAULT", "open_collector", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CAN Bus Transceiver with Fast Loop Times for Highly Loaded Networks, SOIC-8"
@@ -1342,22 +1342,22 @@ def TCAN1043xDxQ1():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 600, 0, 500
-            pin: 3, power, "VCC", 0, -600, 0, -500
-            pin: 4, output, "RXD", -500, -300, -400, -300
-            pin: 5, power, "VIO", -100, -600, -100, -500
-            pin: 6, input, "EN", -500, 0, -400, 0
-            pin: 7, output, "INH", 500, 300, 400, 300
-            pin: 8, output, "~{FAULT}", -500, 200, -400, 200
-            pin: 9, input, "WAKE", -500, 300, -400, 300
-            pin: 10, power, "VSUP", 100, -600, 100, -500
-            pin: 12, io, "CANL", 500, 0, 400, 0
-            pin: 13, io, "CANH", 500, -200, 400, -200
-            pin: 14, input, "~{STB}", -500, 100, -400, 100
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "VCC", "power_input", 0, -600, 0, -500
+            pin: 4, "RXD", "output", -500, -300, -400, -300
+            pin: 5, "VIO", "power_input", -100, -600, -100, -500
+            pin: 6, "EN", "input", -500, 0, -400, 0
+            pin: 7, "INH", "open_emitter", 500, 300, 400, 300
+            pin: 8, "~{FAULT}", "output", -500, 200, -400, 200
+            pin: 9, "WAKE", "input", -500, 300, -400, 300
+            pin: 10, "VSUP", "power_input", 100, -600, 100, -500
+            pin: 12, "CANL", "io", 500, 0, 400, 0
+            pin: 13, "CANH", "io", 500, -200, 400, -200
+            pin: 14, "~{STB}", "input", -500, 100, -400, 100
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "High-speed CAN-FD Transceiver with Sleep Mode, SOIC-14"
@@ -1370,17 +1370,17 @@ def TCAN330():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, io, "RXD", -500, -100, -400, -100
-            pin: 5, input, "SHDN", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "io", -500, -100, -400, -100
+            pin: 5, "SHDN", "input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             description: "High-Speed CAN Transceiver, 1Mbps, 3.3V supply, silent mode, shutdown mode, SOT-23-8/SOIC-8"
             datasheet: "http://www.ti.com/lit/ds/symlink/tcan337.pdf"
@@ -1392,15 +1392,15 @@ def TCAN332():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, io, "RXD", -500, -100, -400, -100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "io", -500, -100, -400, -100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             description: "High-Speed CAN Transceiver, 1Mbps, 3.3V supply, SOT-23-8/SOIC-8"
             datasheet: "http://www.ti.com/lit/ds/symlink/tcan337.pdf"
@@ -1412,17 +1412,17 @@ def TCAN334():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, io, "RXD", -500, -100, -400, -100
-            pin: 5, input, "SHDN", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "STB", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "io", -500, -100, -400, -100
+            pin: 5, "SHDN", "input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "STB", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             description: "High-Speed CAN Transceiver, 1Mbps, 3.3V supply, low power standby mode, shutdown mode, SOT-23-8/SOIC-8"
             datasheet: "http://www.ti.com/lit/ds/symlink/tcan337.pdf"
@@ -1434,17 +1434,17 @@ def TCAN337():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, io, "RXD", -500, -100, -400, -100
-            pin: 5, output, "FAULT", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "io", -500, -100, -400, -100
+            pin: 5, "FAULT", "open_collector", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             description: "High-Speed CAN Transceiver, 1Mbps, 3.3V supply, silent mode, fault output, SOT-23-8/SOIC-8"
             datasheet: "http://www.ti.com/lit/ds/symlink/tcan337.pdf"
@@ -1456,29 +1456,29 @@ def TCAN4550RGY():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -900, 600, 1800
-            pin: 1, input, "OSC1", -400, 300, -300, 300
-            pin: 2, output, "~{WKRQ}", -400, -100, -300, -100
-            pin: 3, output, "GPO1", -400, 0, -300, 0
-            pin: 4, input, "SCLK", -400, -700, -300, -700
-            pin: 5, input, "SDI", -400, -600, -300, -600
-            pin: 6, output, "SDO", -400, -500, -300, -500
-            pin: 7, input, "~{CS}", -400, -400, -300, -400
-            pin: 8, output, "~{INT}", -400, -200, -300, -200
-            pin: 9, output, "GPO2", -400, 100, -300, 100
-            pin: 10, io, "CANL", 400, -500, 300, -500
-            pin: 11, io, "CANH", 400, -300, 300, -300
-            pin: 12, input, "WAKE", 400, 600, 300, 600
-            pin: 13, power, "GND", 0, 1000, 0, 900
-            pin: 14, power, "V_{SUP}", 0, -1000, 0, -900
-            pin: 15, output, "INH", 400, 300, 300, 300
-            pin: 16, power, "V_{CCOUT}", 200, -1000, 200, -900
-            pin: 17, power, "V_{IO}", -200, -1000, -200, -900
-            pin: 18, output, "FLTR", 400, 800, 300, 800
-            pin: 19, input, "RST", -400, 800, -300, 800
-            pin: 20, output, "OSC2", -400, 600, -300, 600
-            label: params.refdes, -310, 950, anchor="center", vanchor="center"
+            pin: 1, "OSC1", "input", -400, 300, -300, 300
+            pin: 2, "~{WKRQ}", "output", -400, -100, -300, -100
+            pin: 3, "GPO1", "output", -400, 0, -300, 0
+            pin: 4, "SCLK", "input", -400, -700, -300, -700
+            pin: 5, "SDI", "input", -400, -600, -300, -600
+            pin: 6, "SDO", "output", -400, -500, -300, -500
+            pin: 7, "~{CS}", "input", -400, -400, -300, -400
+            pin: 8, "~{INT}", "output", -400, -200, -300, -200
+            pin: 9, "GPO2", "output", -400, 100, -300, 100
+            pin: 10, "CANL", "io", 400, -500, 300, -500
+            pin: 11, "CANH", "io", 400, -300, 300, -300
+            pin: 12, "WAKE", "input", 400, 600, 300, 600
+            pin: 13, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 14, "V_{SUP}", "power_input", 0, -1000, 0, -900
+            pin: 15, "INH", "output", 400, 300, 300, 300
+            pin: 16, "V_{CCOUT}", "power_output", 200, -1000, 200, -900
+            pin: 17, "V_{IO}", "power_output", -200, -1000, -200, -900
+            pin: 18, "FLTR", "output", 400, 800, 300, 800
+            pin: 19, "RST", "input", -400, 800, -300, 800
+            pin: 20, "OSC2", "output", -400, 600, -300, 600
+            label: params.refdes, -310, 950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_RGY_R-PVQFN-N20_EP2.05x3.05mm"
             description: "CAN-FD controller with integrated transceiver, 5Mbps, 3.3V to 5V supply, SPI interface, VQFN-20"
@@ -1491,29 +1491,29 @@ def TCAN4551RGYRQ1():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -900, 600, 1800
-            pin: 1, input, "OSC1", -400, 300, -300, 300
-            pin: 2, output, "~{WKRQ}", -400, -100, -300, -100
-            pin: 3, output, "GPO1", -400, 0, -300, 0
-            pin: 4, input, "SCLK", -400, -700, -300, -700
-            pin: 5, input, "SDI", -400, -600, -300, -600
-            pin: 6, output, "SDO", -400, -500, -300, -500
-            pin: 7, input, "~{CS}", -400, -400, -300, -400
-            pin: 8, output, "~{INT}", -400, -200, -300, -200
-            pin: 9, output, "GPO2", -400, 100, -300, 100
-            pin: 10, io, "CANL", 400, -500, 300, -500
-            pin: 11, io, "CANH", 400, -300, 300, -300
-            pin: 12, input, "WAKE", 400, 600, 300, 600
-            pin: 13, power, "GND", 0, 1000, 0, 900
-            pin: 14, power, "V_{SUP}", 0, -1000, 0, -900
-            pin: 15, output, "INH", 400, 300, 300, 300
-            pin: 16, output, "V_{CCFLTR}", 200, -1000, 200, -900
-            pin: 17, power, "V_{IO}", -200, -1000, -200, -900
-            pin: 18, output, "FLTR", 400, 800, 300, 800
-            pin: 19, input, "RST", -400, 800, -300, 800
-            pin: 20, output, "OSC2", -400, 600, -300, 600
-            label: params.refdes, -310, 950, anchor="center", vanchor="center"
+            pin: 1, "OSC1", "input", -400, 300, -300, 300
+            pin: 2, "~{WKRQ}", "output", -400, -100, -300, -100
+            pin: 3, "GPO1", "output", -400, 0, -300, 0
+            pin: 4, "SCLK", "input", -400, -700, -300, -700
+            pin: 5, "SDI", "input", -400, -600, -300, -600
+            pin: 6, "SDO", "output", -400, -500, -300, -500
+            pin: 7, "~{CS}", "input", -400, -400, -300, -400
+            pin: 8, "~{INT}", "output", -400, -200, -300, -200
+            pin: 9, "GPO2", "output", -400, 100, -300, 100
+            pin: 10, "CANL", "io", 400, -500, 300, -500
+            pin: 11, "CANH", "io", 400, -300, 300, -300
+            pin: 12, "WAKE", "input", 400, 600, 300, 600
+            pin: 13, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 14, "V_{SUP}", "power_input", 0, -1000, 0, -900
+            pin: 15, "INH", "output", 400, 300, 300, 300
+            pin: 16, "V_{CCFLTR}", "output", 200, -1000, 200, -900
+            pin: 17, "V_{IO}", "power_output", -200, -1000, -200, -900
+            pin: 18, "FLTR", "output", 400, 800, 300, 800
+            pin: 19, "RST", "input", -400, 800, -300, 800
+            pin: 20, "OSC2", "output", -400, 600, -300, 600
+            label: params.refdes, -310, 950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_RGY_R-PVQFN-N20_EP2.05x3.05mm"
             description: "CAN-FD controller with integrated transceiver, 5Mbps, 3.3V to 5V supply, SPI interface, VQFN-20"
@@ -1526,17 +1526,17 @@ def TJA1021xT():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, output, "RXD", -500, -200, -400, -200
-            pin: 2, input, "~{SLP}", -500, 100, -400, 100
-            pin: 3, input, "~{WAKE}", -500, 200, -400, 200
-            pin: 4, input, "TXD", -500, -100, -400, -100
-            pin: 5, power, "GND", 0, 400, 0, 300
-            pin: 6, io, "LIN", 500, 100, 400, 100
-            pin: 7, power, "VBAT", 0, -400, 0, -300
-            pin: 8, output, "INH", 500, -100, 400, -100
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "RXD", "open_collector", -500, -200, -400, -200
+            pin: 2, "~{SLP}", "input", -500, 100, -400, 100
+            pin: 3, "~{WAKE}", "input", -500, 200, -400, 200
+            pin: 4, "TXD", "input", -500, -100, -400, -100
+            pin: 5, "GND", "power_reference", 0, 400, 0, 300
+            pin: 6, "LIN", "io", 500, 100, 400, 100
+            pin: 7, "VBAT", "power_input", 0, -400, 0, -300
+            pin: 8, "INH", "output", 500, -100, 400, -100
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "LIN 2.2A / SAE J2602 transceiver, SOIC-8"
@@ -1549,17 +1549,17 @@ def TJA1021xTK():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, output, "RXD", -500, -200, -400, -200
-            pin: 2, input, "~{SLP}", -500, 100, -400, 100
-            pin: 3, input, "~{WAKE}", -500, 200, -400, 200
-            pin: 4, input, "TXD", -500, -100, -400, -100
-            pin: 5, power, "GND", 0, 400, 0, 300
-            pin: 6, io, "LIN", 500, 100, 400, 100
-            pin: 7, power, "VBAT", 0, -400, 0, -300
-            pin: 8, output, "INH", 500, -100, 400, -100
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "RXD", "open_collector", -500, -200, -400, -200
+            pin: 2, "~{SLP}", "input", -500, 100, -400, 100
+            pin: 3, "~{WAKE}", "input", -500, 200, -400, 200
+            pin: 4, "TXD", "input", -500, -100, -400, -100
+            pin: 5, "GND", "power_reference", 0, 400, 0, 300
+            pin: 6, "LIN", "io", 500, 100, 400, 100
+            pin: 7, "VBAT", "power_input", 0, -400, 0, -300
+            pin: 8, "INH", "output", 500, -100, 400, -100
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
             description: "LIN 2.2A / SAE J2602 transceiver, VSON-8 (DFN-8)"
@@ -1572,15 +1572,15 @@ def TJA1029T():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, output, "RXD", -500, -200, -400, -200
-            pin: 2, input, "~{SLP}", -500, 100, -400, 100
-            pin: 4, input, "TXD", -500, -100, -400, -100
-            pin: 5, power, "GND", 0, 400, 0, 300
-            pin: 6, io, "LIN", 500, 100, 400, 100
-            pin: 7, power, "VBAT", 0, -400, 0, -300
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "RXD", "open_collector", -500, -200, -400, -200
+            pin: 2, "~{SLP}", "input", -500, 100, -400, 100
+            pin: 4, "TXD", "input", -500, -100, -400, -100
+            pin: 5, "GND", "power_reference", 0, 400, 0, 300
+            pin: 6, "LIN", "io", 500, 100, 400, 100
+            pin: 7, "VBAT", "power_input", 0, -400, 0, -300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "LIN 2.2A/SAE J2602 transceiver with TXD dominant timeout, SOIC-8"
@@ -1593,15 +1593,15 @@ def TJA1029TK():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, output, "RXD", -500, -200, -400, -200
-            pin: 2, input, "~{SLP}", -500, 100, -400, 100
-            pin: 4, input, "TXD", -500, -100, -400, -100
-            pin: 5, power, "GND", 0, 400, 0, 300
-            pin: 6, io, "LIN", 500, 100, 400, 100
-            pin: 7, power, "VBAT", 0, -400, 0, -300
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "RXD", "open_collector", -500, -200, -400, -200
+            pin: 2, "~{SLP}", "input", -500, 100, -400, 100
+            pin: 4, "TXD", "input", -500, -100, -400, -100
+            pin: 5, "GND", "power_reference", 0, 400, 0, 300
+            pin: 6, "LIN", "io", 500, 100, 400, 100
+            pin: 7, "VBAT", "power_input", 0, -400, 0, -300
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
             description: "LIN 2.2A / SAE J2602 transceiver with TXD dominant timeout, VSON-8 (DFN-8)"
@@ -1614,23 +1614,23 @@ def TJA1043T():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 600, 0, 500
-            pin: 3, power, "VCC", 0, -600, 0, -500
-            pin: 4, output, "RXD", -500, -300, -400, -300
-            pin: 5, power, "VIO", -100, -600, -100, -500
-            pin: 6, input, "EN", -500, 0, -400, 0
-            pin: 7, output, "INH", 500, 300, 400, 300
-            pin: 8, output, "~{ERR}", -500, 200, -400, 200
-            pin: 9, input, "WAKE", -500, 300, -400, 300
-            pin: 10, power, "VBAT", 100, -600, 100, -500
-            pin: 11, output, "SPLIT", 500, -100, 400, -100
-            pin: 12, io, "CANL", 500, 0, 400, 0
-            pin: 13, io, "CANH", 500, -200, 400, -200
-            pin: 14, input, "~{STB}", -500, 100, -400, 100
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "VCC", "power_input", 0, -600, 0, -500
+            pin: 4, "RXD", "output", -500, -300, -400, -300
+            pin: 5, "VIO", "power_input", -100, -600, -100, -500
+            pin: 6, "EN", "input", -500, 0, -400, 0
+            pin: 7, "INH", "open_emitter", 500, 300, 400, 300
+            pin: 8, "~{ERR}", "output", -500, 200, -400, 200
+            pin: 9, "WAKE", "input", -500, 300, -400, 300
+            pin: 10, "VBAT", "power_input", 100, -600, 100, -500
+            pin: 11, "SPLIT", "output", 500, -100, 400, -100
+            pin: 12, "CANL", "io", 500, 0, 400, 0
+            pin: 13, "CANH", "io", 500, -200, 400, -200
+            pin: 14, "~{STB}", "input", -500, 100, -400, 100
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "High-speed CAN-FD Transceiver with Sleep Mode, SOIC-14"
@@ -1643,23 +1643,23 @@ def TJA1043TK():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 600, 0, 500
-            pin: 3, power, "VCC", 0, -600, 0, -500
-            pin: 4, output, "RXD", -500, -300, -400, -300
-            pin: 5, power, "VIO", -100, -600, -100, -500
-            pin: 6, input, "EN", -500, 0, -400, 0
-            pin: 7, output, "INH", 500, 300, 400, 300
-            pin: 8, output, "~{ERR}", -500, 200, -400, 200
-            pin: 9, input, "WAKE", -500, 300, -400, 300
-            pin: 10, power, "VBAT", 100, -600, 100, -500
-            pin: 11, output, "SPLIT", 500, -100, 400, -100
-            pin: 12, io, "CANL", 500, 0, 400, 0
-            pin: 13, io, "CANH", 500, -200, 400, -200
-            pin: 14, input, "~{STB}", -500, 100, -400, 100
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "VCC", "power_input", 0, -600, 0, -500
+            pin: 4, "RXD", "output", -500, -300, -400, -300
+            pin: 5, "VIO", "power_input", -100, -600, -100, -500
+            pin: 6, "EN", "input", -500, 0, -400, 0
+            pin: 7, "INH", "open_emitter", 500, 300, 400, 300
+            pin: 8, "~{ERR}", "output", -500, 200, -400, 200
+            pin: 9, "WAKE", "input", -500, 300, -400, 300
+            pin: 10, "VBAT", "power_input", 100, -600, 100, -500
+            pin: 11, "SPLIT", "output", 500, -100, 400, -100
+            pin: 12, "CANL", "io", 500, 0, 400, 0
+            pin: 13, "CANH", "io", 500, -200, 400, -200
+            pin: 14, "~{STB}", "input", -500, 100, -400, 100
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-14-1EP_3x4.5mm_P0.65mm_EP1.65x4.25mm"
             description: "High-speed CAN-FD Transceiver with Sleep Mode, HVSON-14"
@@ -1672,17 +1672,17 @@ def TJA1049T():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "SPLIT", 500, 0, 400, 0
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "STB", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "SPLIT", "power_output", 500, 0, 400, 0
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "STB", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed CAN Transceiver, standby mode, split pin, SOIC-8"
@@ -1695,17 +1695,17 @@ def TJA1049TNegative3():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "VIO", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "STB", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "VIO", "power_input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "STB", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed CAN Transceiver, separate VIO, standby mode, SOIC-8"
@@ -1718,17 +1718,17 @@ def TJA1049TK():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, "SPLIT", 500, 0, 400, 0
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "STB", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "SPLIT", "passive", 500, 0, 400, 0
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "STB", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
             description: "High-Speed CAN Transceiver, standby mode, VSON-8 (DFN-8)"
@@ -1741,17 +1741,17 @@ def TJA1049TKNegative3():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "VIO", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "STB", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "VIO", "power_input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "STB", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
             description: "High-Speed CAN Transceiver, separate VIO, standby mode, VSON-8 (DFN-8)"
@@ -1764,16 +1764,16 @@ def TJA1051T():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed CAN Transceiver, silent mode, SOIC-8"
@@ -1786,17 +1786,17 @@ def TJA1051TNegative3():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "VIO", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "VIO", "power_input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed CAN Transceiver, separate VIO, silent mode, SOIC-8"
@@ -1809,17 +1809,17 @@ def TJA1051TNegativeE():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, input, "EN", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "EN", "input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed CAN Transceiver, enable pin, silent mode, SOIC-8"
@@ -1832,17 +1832,17 @@ def TJA1051TKNegative3():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, input, "TXD", -500, -200, -400, -200
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "VCC", 0, -400, 0, -300
-            pin: 4, output, "RXD", -500, -100, -400, -100
-            pin: 5, power, "VIO", -500, 100, -400, 100
-            pin: 6, io, "CANL", 500, 100, 400, 100
-            pin: 7, io, "CANH", 500, -100, 400, -100
-            pin: 8, input, "S", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -200, -400, -200
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "VCC", "power_input", 0, -400, 0, -300
+            pin: 4, "RXD", "output", -500, -100, -400, -100
+            pin: 5, "VIO", "power_input", -500, 100, -400, 100
+            pin: 6, "CANL", "io", 500, 100, 400, 100
+            pin: 7, "CANH", "io", 500, -100, 400, -100
+            pin: 8, "S", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
             description: "High-Speed CAN Transceiver, separate VIO, silent mode, VSON-8 (DFN-8)"
@@ -1855,7 +1855,7 @@ def TJA1052iNegative1():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
             line: -50, -450, -50, -350
             line: -50, -300, -50, -200
@@ -1869,16 +1869,16 @@ def TJA1052iNegative1():
             line: 50, 150, 50, 50
             line: 50, 300, 50, 200
             line: 50, 450, 50, 350
-            pin: 1, power, "VDD1", -200, -600, -200, -500
-            pin: 2, power, "GND1", -200, 600, -200, 500
-            pin: 3, input, "TXD", -500, -200, -400, -200
-            pin: 5, output, "RXD", -500, 100, -400, 100
-            pin: 9, power, "GND2", 200, 600, 200, 500
-            pin: 12, io, "CANL", 500, 100, 400, 100
-            pin: 13, io, "CANH", 500, -200, 400, -200
-            pin: 14, input, "STB", 500, 300, 400, 300
-            pin: 16, power, "VDD2", 200, -600, 200, -500
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            pin: 1, "VDD1", "power_input", -200, -600, -200, -500
+            pin: 2, "GND1", "power_reference", -200, 600, -200, 500
+            pin: 3, "TXD", "input", -500, -200, -400, -200
+            pin: 5, "RXD", "output", -500, 100, -400, 100
+            pin: 9, "GND2", "power_reference", 200, 600, 200, 500
+            pin: 12, "CANL", "io", 500, 100, 400, 100
+            pin: 13, "CANH", "io", 500, -200, 400, -200
+            pin: 14, "STB", "input", 500, 300, 400, 300
+            pin: 16, "VDD2", "power_input", 200, -600, 200, -500
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Isolated CAN Transceiver 1.0kV, up to 5Mbps"
@@ -1891,23 +1891,23 @@ def TJA1145T():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, input, "TXD", -500, -300, -400, -300
-            pin: 2, power, "GND", 0, 600, 0, 500
-            pin: 3, power, "VCC", 0, -600, 0, -500
-            pin: 4, output, "RXD", -500, -400, -400, -400
-            pin: 5, power, "VIO", -100, -600, -100, -500
-            pin: 6, output, "SDO", -500, -100, -400, -100
-            pin: 7, output, "INH", 500, 400, 400, 400
-            pin: 8, input, "SCK", -500, 0, -400, 0
-            pin: 9, input, "WAKE", -500, 400, -400, 400
-            pin: 10, power, "BAT", 100, -600, 100, -500
-            pin: 11, input, "SDI", -500, 100, -400, 100
-            pin: 12, io, "CANL", 500, 100, 400, 100
-            pin: 13, io, "CANH", 500, -100, 400, -100
-            pin: 14, input, "~{SCS}", -500, 200, -400, 200
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -300, -400, -300
+            pin: 2, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "VCC", "power_input", 0, -600, 0, -500
+            pin: 4, "RXD", "output", -500, -400, -400, -400
+            pin: 5, "VIO", "power_input", -100, -600, -100, -500
+            pin: 6, "SDO", "output", -500, -100, -400, -100
+            pin: 7, "INH", "open_emitter", 500, 400, 400, 400
+            pin: 8, "SCK", "input", -500, 0, -400, 0
+            pin: 9, "WAKE", "input", -500, 400, -400, 400
+            pin: 10, "BAT", "power_input", 100, -600, 100, -500
+            pin: 11, "SDI", "input", -500, 100, -400, 100
+            pin: 12, "CANL", "io", 500, 100, 400, 100
+            pin: 13, "CANH", "io", 500, -100, 400, -100
+            pin: 14, "~{SCS}", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "High-speed CAN transceiver for partial networking, SOIC-14"
@@ -1920,23 +1920,23 @@ def TJA1145TK():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, input, "TXD", -500, -300, -400, -300
-            pin: 2, power, "GND", 0, 600, 0, 500
-            pin: 3, power, "VCC", 0, -600, 0, -500
-            pin: 4, output, "RXD", -500, -400, -400, -400
-            pin: 5, power, "VIO", -100, -600, -100, -500
-            pin: 6, output, "SDO", -500, -100, -400, -100
-            pin: 7, output, "INH", 500, 400, 400, 400
-            pin: 8, input, "SCK", -500, 0, -400, 0
-            pin: 9, input, "WAKE", -500, 400, -400, 400
-            pin: 10, power, "BAT", 100, -600, 100, -500
-            pin: 11, input, "SDI", -500, 100, -400, 100
-            pin: 12, io, "CANL", 500, 100, 400, 100
-            pin: 13, io, "CANH", 500, -100, 400, -100
-            pin: 14, input, "~{SCS}", -500, 200, -400, 200
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            pin: 1, "TXD", "input", -500, -300, -400, -300
+            pin: 2, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "VCC", "power_input", 0, -600, 0, -500
+            pin: 4, "RXD", "output", -500, -400, -400, -400
+            pin: 5, "VIO", "power_input", -100, -600, -100, -500
+            pin: 6, "SDO", "output", -500, -100, -400, -100
+            pin: 7, "INH", "open_emitter", 500, 400, 400, 400
+            pin: 8, "SCK", "input", -500, 0, -400, 0
+            pin: 9, "WAKE", "input", -500, 400, -400, 400
+            pin: 10, "BAT", "power_input", 100, -600, 100, -500
+            pin: 11, "SDI", "input", -500, 100, -400, 100
+            pin: 12, "CANL", "io", 500, 100, 400, 100
+            pin: 13, "CANH", "io", 500, -100, 400, -100
+            pin: 14, "~{SCS}", "input", -500, 200, -400, 200
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-14-1EP_3x4.5mm_P0.65mm_EP1.65x4.25mm"
             description: "High-speed CAN transceiver for partial networking, DFN-14"

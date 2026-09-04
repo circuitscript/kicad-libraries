@@ -5,8 +5,8 @@ def APANegative106NegativeF5():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -15,11 +15,11 @@ def APANegative106NegativeF5():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, output, "DO", 300, -100, 200, -100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, power, "VDD", 0, -300, 0, -200
-            pin: 4, input, "DI", -300, -100, -200, -100
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "DO", "output", 300, -100, 200, -100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "VDD", "power_input", 0, -300, 0, -200
+            pin: 4, "DI", "input", -300, -100, -200, -100
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_THT:LED_D5.0mm-4_RGB"
             description: "RGB LED with integrated controller, 5mm Package"
@@ -32,8 +32,8 @@ def APA102():
     return create component:
         pins: 6
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -42,13 +42,13 @@ def APA102():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, input, "DI", -300, -100, -200, -100
-            pin: 2, input, "CI", -300, 0, -200, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, power, "VCC", 0, -300, 0, -200
-            pin: 5, output, "CO", 300, 0, 200, 0
-            pin: 6, output, "DO", 300, -100, 200, -100
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "DI", "input", -300, -100, -200, -100
+            pin: 2, "CI", "input", -300, 0, -200, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "VCC", "power_input", 0, -300, 0, -200
+            pin: 5, "CO", "output", 300, 0, 200, 0
+            pin: 6, "DO", "output", 300, -100, 200, -100
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_RGB_5050-6"
             description: "RGB LED with integrated controller"
@@ -61,8 +61,8 @@ def APA102Negative2020():
     return create component:
         pins: 6
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -71,13 +71,13 @@ def APA102Negative2020():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, output, "CKO", 300, 0, 200, 0
-            pin: 3, output, "SDO", 300, -100, 200, -100
-            pin: 4, input, "SDI", -300, -100, -200, -100
-            pin: 5, input, "CKI", -300, 0, -200, 0
-            pin: 6, power, "GND", 0, 300, 0, 200
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "CKO", "output", 300, 0, 200, 0
+            pin: 3, "SDO", "output", 300, -100, 200, -100
+            pin: 4, "SDI", "input", -300, -100, -200, -100
+            pin: 5, "CKI", "input", -300, 0, -200, 0
+            pin: 6, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED-APA102-2020"
             description: "RGB LED with integrated controller"
@@ -90,14 +90,14 @@ def APFA3010():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "R", -75, -150, anchor="center", vanchor="center"
-            label: "G", -75, 50, anchor="center", vanchor="center"
-            label: "B", -75, 250, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "R", -75, -150, anchor="middle", vanchor="middle"
+            label: "G", -75, 50, anchor="middle", vanchor="middle"
+            label: "B", -75, 250, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -100, -350, 200, 700
             rect: 50, -250, 0, 0
             line: -100, 200, 50, 200
-            lineWidth: 10
+            line_width: 10
             line: -50, -250, -50, -150
             line: -50, -50, -50, 50
             line: -50, 150, -50, 250
@@ -107,20 +107,20 @@ def APFA3010():
             path: "M", 0, -250, "L", 60, -310, "L", 30, -310, "L", 60, -310, "L", 60, -280
             path: "M", 0, -50, "L", 60, -110, "L", 30, -110, "L", 60, -110, "L", 60, -80
             path: "M", 0, 150, "L", 60, 90, "L", 30, 90, "L", 60, 90, "L", 60, 120
-            lineWidth: 10
+            line_width: 10
             path: "M", 50, -250, "L", 50, -150, "L", -50, -200, "L", 50, -250
             line: 50, -200, -100, -200
-            lineWidth: 10
+            line_width: 10
             path: "M", 50, -50, "L", 50, 50, "L", -50, 0, "L", 50, -50
             path: "M", 50, 150, "L", 50, 250, "L", -50, 200, "L", 50, 150
             path: "M", 50, 200, "L", 80, 200, "L", 80, -200, "L", 50, -200
             line: 100, 0, -100, 0
             circle: 80, 0, 10
-            pin: 1, input, "R", -200, -200, -100, -200
-            pin: 2, power, "A", 200, 0, 100, 0
-            pin: 3, input, "G", -200, 0, -100, 0
-            pin: 4, input, "B", -200, 200, -100, 200
-            label: params.refdes, 0, -400, anchor="center", vanchor="center"
+            pin: 1, "R", "input", -200, -200, -100, -200, display_name=false
+            pin: 2, "A", "power_input", 200, 0, 100, 0, display_name=false
+            pin: 3, "G", "input", -200, 0, -100, 0, display_name=false
+            pin: 4, "B", "input", -200, 200, -100, 200, display_name=false
+            label: params.refdes, 0, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Kingbright_APFA3010_3x1.5mm_Horizontal"
             description: "LED RGB, Common Anode, SMD, 3.0x1.5mm, Horizontal"
@@ -133,14 +133,14 @@ def ASMBNegativeMTB0Negative0A3A2():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "R", -75, -150, anchor="center", vanchor="center"
-            label: "G", -75, 50, anchor="center", vanchor="center"
-            label: "B", -75, 250, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "R", -75, -150, anchor="middle", vanchor="middle"
+            label: "G", -75, 50, anchor="middle", vanchor="middle"
+            label: "B", -75, 250, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -100, -350, 200, 700
             rect: 50, -250, 0, 0
             line: -100, 200, 50, 200
-            lineWidth: 10
+            line_width: 10
             line: -50, -250, -50, -150
             line: -50, -50, -50, 50
             line: -50, 150, -50, 250
@@ -150,20 +150,20 @@ def ASMBNegativeMTB0Negative0A3A2():
             path: "M", 0, -250, "L", 60, -310, "L", 30, -310, "L", 60, -310, "L", 60, -280
             path: "M", 0, -50, "L", 60, -110, "L", 30, -110, "L", 60, -110, "L", 60, -80
             path: "M", 0, 150, "L", 60, 90, "L", 30, 90, "L", 60, 90, "L", 60, 120
-            lineWidth: 10
+            line_width: 10
             path: "M", 50, -250, "L", 50, -150, "L", -50, -200, "L", 50, -250
             line: 50, -200, -100, -200
-            lineWidth: 10
+            line_width: 10
             path: "M", 50, -50, "L", 50, 50, "L", -50, 0, "L", 50, -50
             path: "M", 50, 150, "L", 50, 250, "L", -50, 200, "L", 50, 150
             path: "M", 50, 200, "L", 80, 200, "L", 80, -200, "L", 50, -200
             line: 100, 0, -100, 0
             circle: 80, 0, 10
-            pin: 1, "A", 200, 0, 100, 0
-            pin: 2, "BK", -200, 200, -100, 200
-            pin: 3, "GK", -200, 0, -100, 0
-            pin: 4, "RK", -200, -200, -100, -200
-            label: params.refdes, 0, -400, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", 200, 0, 100, 0, display_name=false
+            pin: 2, "BK", "passive", -200, 200, -100, 200, display_name=false
+            pin: 3, "GK", "passive", -200, 0, -100, 0, display_name=false
+            pin: 4, "RK", "passive", -200, -200, -100, -200, display_name=false
+            label: params.refdes, 0, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Avago_PLCC4_3.2x2.8mm_CW"
             description: "Tricolor Black Surface LED, Common Anode Pin 1, PLCC-4"
@@ -176,14 +176,14 @@ def ASMBNegativeMTB1Negative0A3A2():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "R", -75, -150, anchor="center", vanchor="center"
-            label: "G", -75, 50, anchor="center", vanchor="center"
-            label: "B", -75, 250, anchor="center", vanchor="center"
+            label: "R", -75, -150, anchor="middle", vanchor="middle"
+            label: "G", -75, 50, anchor="middle", vanchor="middle"
+            label: "B", -75, 250, anchor="middle", vanchor="middle"
             rect: 50, -250, 0, 0
-            lineWidth: 10
+            line_width: 10
             rect: -100, -400, 200, 750
             line: -100, 200, 50, 200
-            lineWidth: 10
+            line_width: 10
             line: -50, -250, -50, -150
             line: -50, -50, -50, 50
             line: -50, 150, -50, 250
@@ -193,20 +193,20 @@ def ASMBNegativeMTB1Negative0A3A2():
             path: "M", 0, -250, "L", 60, -310, "L", 30, -310, "L", 60, -310, "L", 60, -280
             path: "M", 0, -50, "L", 60, -110, "L", 30, -110, "L", 60, -110, "L", 60, -80
             path: "M", 0, 150, "L", 60, 90, "L", 30, 90, "L", 60, 90, "L", 60, 120
-            lineWidth: 10
+            line_width: 10
             path: "M", 50, -250, "L", 50, -150, "L", -50, -200, "L", 50, -250
             line: 50, -200, -100, -200
-            lineWidth: 10
+            line_width: 10
             path: "M", 50, -50, "L", 50, 50, "L", -50, 0, "L", 50, -50
             path: "M", 50, 150, "L", 50, 250, "L", -50, 200, "L", 50, 150
             path: "M", 50, 200, "L", 80, 200, "L", 80, -200, "L", 50, -200
             line: 100, 0, -100, 0
             circle: 80, 0, 10
-            pin: 1, "RK", -200, -200, -100, -200
-            pin: 2, "GK", -200, 0, -100, 0
-            pin: 3, "BK", -200, 200, -100, 200
-            pin: 4, "A", 200, 0, 100, 0
-            label: params.refdes, 0, -500, anchor="center", vanchor="center"
+            pin: 1, "RK", "passive", -200, -200, -100, -200, display_name=false
+            pin: 2, "GK", "passive", -200, 0, -100, 0, display_name=false
+            pin: 3, "BK", "passive", -200, 200, -100, 200, display_name=false
+            pin: 4, "A", "passive", 200, 0, 100, 0, display_name=false
+            label: params.refdes, 0, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Avago_PLCC4_3.2x2.8mm_CW"
             description: "Tricolor Black Surface LED, Common Anode Pin 4, PLCC-4"
@@ -219,15 +219,15 @@ def ASMTNegativeYTC2Negative0AA02():
     return create component:
         pins: 6
         display: create graphic (params):
-            label: "B", -20, 136, anchor="center", vanchor="center"
-            label: "R", -15, -71, anchor="center", vanchor="center"
-            label: "G", 179, 33, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "B", -20, 136, anchor="middle", vanchor="middle"
+            label: "R", -15, -71, anchor="middle", vanchor="middle"
+            label: "G", 179, 33, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: -200, -100, 200, -100
             line: -200, 0, 200, 0
             line: -200, 100, 200, 100
-            lineWidth: 10
+            line_width: 10
             path: "M", -150, -150, "L", -150, -50, "L", -50, -100, "L", -150, -150
             path: "M", -150, 50, "L", -150, 150, "L", -50, 100, "L", -150, 50
             line: -110, -150, -70, -190
@@ -238,7 +238,7 @@ def ASMTNegativeYTC2Negative0AA02():
             line: -70, 50, -30, 10
             path: "M", -60, -180, "L", -30, -190, "L", -40, -160
             path: "M", -60, 20, "L", -30, 10, "L", -40, 40
-            lineWidth: 10
+            line_width: 10
             line: -50, -150, -50, -50
             line: -50, 50, -50, 150
             path: "M", 50, -50, "L", 50, 50, "L", 150, 0, "L", 50, -50
@@ -246,15 +246,15 @@ def ASMTNegativeYTC2Negative0AA02():
             path: "M", 120, -60, "L", 130, -90, "L", 100, -80
             line: 130, -50, 170, -90
             path: "M", 140, -80, "L", 170, -90, "L", 160, -60
-            lineWidth: 10
+            line_width: 10
             line: 150, -50, 150, 50
-            pin: 1, "KB", 300, 100, 200, 100
-            pin: 2, "KG", 300, 0, 200, 0
-            pin: 3, "KR", 300, -100, 200, -100
-            pin: 4, "AR", -300, -100, -200, -100
-            pin: 5, "AG", -300, 0, -200, 0
-            pin: 6, "AB", -300, 100, -200, 100
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "KB", "passive", 300, 100, 200, 100, display_name=false
+            pin: 2, "KG", "passive", 300, 0, 200, 0, display_name=false
+            pin: 3, "KR", "passive", 300, -100, 200, -100, display_name=false
+            pin: 4, "AR", "passive", -300, -100, -200, -100, display_name=false
+            pin: 5, "AG", "passive", -300, 0, -200, 0, display_name=false
+            pin: 6, "AB", "passive", -300, 100, -200, 100, display_name=false
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Avago_PLCC6_3x2.8mm"
             description: "Triple LED RVB (Avago Technology)"
@@ -267,15 +267,15 @@ def CLS6BNegativeFKW():
     return create component:
         pins: 6
         display: create graphic (params):
-            label: "R", -25, -71, anchor="center", vanchor="center"
-            label: "B", -25, 131, anchor="center", vanchor="center"
-            label: "G", 174, 28, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "R", -25, -71, anchor="middle", vanchor="middle"
+            label: "B", -25, 131, anchor="middle", vanchor="middle"
+            label: "G", 174, 28, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: -200, -100, 200, -100
             line: -200, 0, 200, 0
             line: -200, 100, 200, 100
-            lineWidth: 10
+            line_width: 10
             path: "M", -150, -150, "L", -150, -50, "L", -50, -100, "L", -150, -150
             path: "M", -150, 50, "L", -150, 150, "L", -50, 100, "L", -150, 50
             line: -110, -150, -70, -190
@@ -286,7 +286,7 @@ def CLS6BNegativeFKW():
             line: -70, 50, -30, 10
             path: "M", -60, -180, "L", -30, -190, "L", -40, -160
             path: "M", -60, 20, "L", -30, 10, "L", -40, 40
-            lineWidth: 10
+            line_width: 10
             line: -50, -150, -50, -50
             line: -50, 50, -50, 150
             path: "M", 50, -50, "L", 50, 50, "L", 150, 0, "L", 50, -50
@@ -294,15 +294,15 @@ def CLS6BNegativeFKW():
             path: "M", 120, -60, "L", 130, -90, "L", 100, -80
             line: 130, -50, 170, -90
             path: "M", 140, -80, "L", 170, -90, "L", 160, -60
-            lineWidth: 10
+            line_width: 10
             line: 150, -50, 150, 50
-            pin: 1, "AB", -300, 100, -200, 100
-            pin: 2, "KB", 300, 100, 200, 100
-            pin: 3, "AR", -300, -100, -200, -100
-            pin: 4, "KR", 300, -100, 200, -100
-            pin: 5, "AG", -300, 0, -200, 0
-            pin: 6, "KR", 300, 0, 200, 0
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "AB", "passive", -300, 100, -200, 100, display_name=false
+            pin: 2, "KB", "passive", 300, 100, 200, 100, display_name=false
+            pin: 3, "AR", "passive", -300, -100, -200, -100, display_name=false
+            pin: 4, "KR", "passive", 300, -100, 200, -100, display_name=false
+            pin: 5, "AG", "passive", -300, 0, -200, 0, display_name=false
+            pin: 6, "KR", "passive", 300, 0, 200, 0, display_name=false
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Cree-PLCC6_4.7x1.5mm"
             description: "Cree PLCC6 3 in 1 SMD LED, PLCC-6"
@@ -315,14 +315,14 @@ def CLV1LNegativeFKB():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "R", -75, -150, anchor="center", vanchor="center"
-            label: "G", -75, 50, anchor="center", vanchor="center"
-            label: "B", -75, 250, anchor="center", vanchor="center"
+            label: "R", -75, -150, anchor="middle", vanchor="middle"
+            label: "G", -75, 50, anchor="middle", vanchor="middle"
+            label: "B", -75, 250, anchor="middle", vanchor="middle"
             rect: 50, -250, 0, 0
-            lineWidth: 10
+            line_width: 10
             rect: -110, -330, 220, 630
             line: -100, 200, 50, 200
-            lineWidth: 10
+            line_width: 10
             line: -50, -250, -50, -150
             line: -50, -50, -50, 50
             line: -50, 150, -50, 250
@@ -332,20 +332,20 @@ def CLV1LNegativeFKB():
             path: "M", 0, -250, "L", 60, -310, "L", 30, -310, "L", 60, -310, "L", 60, -280
             path: "M", 0, -50, "L", 60, -110, "L", 30, -110, "L", 60, -110, "L", 60, -80
             path: "M", 0, 150, "L", 60, 90, "L", 30, 90, "L", 60, 90, "L", 60, 120
-            lineWidth: 10
+            line_width: 10
             path: "M", 50, -250, "L", 50, -150, "L", -50, -200, "L", 50, -250
             line: 50, -200, -100, -200
-            lineWidth: 10
+            line_width: 10
             path: "M", 50, -50, "L", 50, 50, "L", -50, 0, "L", 50, -50
             path: "M", 50, 150, "L", 50, 250, "L", -50, 200, "L", 50, 150
             path: "M", 50, 200, "L", 80, 200, "L", 80, -200, "L", 50, -200
             line: 100, 0, -100, 0
             circle: 80, 0, 10
-            pin: 1, "A", 200, 0, 100, 0
-            pin: 2, "RK", -200, -200, -100, -200
-            pin: 3, "GK", -200, 0, -100, 0
-            pin: 4, "BK", -200, 200, -100, 200
-            label: params.refdes, 0, -370, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", 200, 0, 100, 0, display_name=false
+            pin: 2, "RK", "passive", -200, -200, -100, -200, display_name=false
+            pin: 3, "GK", "passive", -200, 0, -100, 0, display_name=false
+            pin: 4, "BK", "passive", -200, 200, -100, 200, display_name=false
+            label: params.refdes, 0, -370, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Cree-PLCC4_3.2x2.8mm_CCW"
             description: "Cree PLCC4 3 in 1 SMD LED"
@@ -359,63 +359,63 @@ def HDSPNegative4830():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "A", -200, 0, -100, 0
-                pin: 20, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 20, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 2, "A", -200, 0, -100, 0
-                pin: 19, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 19, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 3, "A", -200, 0, -100, 0
-                pin: 18, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 18, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 4, "A", -200, 0, -100, 0
-                pin: 17, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 17, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 5, "A", -200, 0, -100, 0
-                pin: 16, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 6, "A", -200, 0, -100, 0
-                pin: 15, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 6, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 15, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 7, "A", -200, 0, -100, 0
-                pin: 14, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 7, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 14, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 8, "A", -200, 0, -100, 0
-                pin: 13, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 8, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 13, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 9, "A", -200, 0, -100, 0
-                pin: 12, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 9, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 12, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 10, "A", -200, 0, -100, 0
-                pin: 11, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 10, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 11, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HDSP-4830"
             description: "10-element LED arrays, high efficient red"
@@ -428,7 +428,7 @@ def HDSPNegative4830_2():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -500, 200, 1100
             line: -100, -400, 100, -400
             line: -100, -300, 100, -300
@@ -438,7 +438,7 @@ def HDSPNegative4830_2():
             line: -100, 300, 100, 300
             line: -100, 400, 100, 400
             line: -100, 500, 100, 500
-            lineWidth: 10
+            line_width: 10
             path: "M", -30, -440, "L", -30, -360, "L", 50, -400, "L", -30, -440
             path: "M", -30, -340, "L", -30, -260, "L", 50, -300, "L", -30, -340
             path: "M", -30, -240, "L", -30, -160, "L", 50, -200, "L", -30, -240
@@ -461,27 +461,27 @@ def HDSPNegative4830_2():
             line: 50, 460, 50, 540
             line: 100, -100, -100, -100
             line: 100, 100, -100, 100
-            pin: 1, "A", -200, -400, -100, -400
-            pin: 2, "A", -200, -300, -100, -300
-            pin: 3, "A", -200, -200, -100, -200
-            pin: 4, "A", -200, -100, -100, -100
-            pin: 5, "A", -200, 0, -100, 0
-            pin: 6, "A", -200, 100, -100, 100
-            pin: 7, "A", -200, 200, -100, 200
-            pin: 8, "A", -200, 300, -100, 300
-            pin: 9, "A", -200, 400, -100, 400
-            pin: 10, "A", -200, 500, -100, 500
-            pin: 11, "K", 200, 500, 100, 500
-            pin: 12, "K", 200, 400, 100, 400
-            pin: 13, "K", 200, 300, 100, 300
-            pin: 14, "K", 200, 200, 100, 200
-            pin: 15, "K", 200, 100, 100, 100
-            pin: 16, "K", 200, 0, 100, 0
-            pin: 17, "K", 200, -100, 100, -100
-            pin: 18, "K", 200, -200, 100, -200
-            pin: 19, "K", 200, -300, 100, -300
-            pin: 20, "K", 200, -400, 100, -400
-            label: params.refdes, 0, -600, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", -200, -400, -100, -400, display_name=false
+            pin: 2, "A", "passive", -200, -300, -100, -300, display_name=false
+            pin: 3, "A", "passive", -200, -200, -100, -200, display_name=false
+            pin: 4, "A", "passive", -200, -100, -100, -100, display_name=false
+            pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+            pin: 6, "A", "passive", -200, 100, -100, 100, display_name=false
+            pin: 7, "A", "passive", -200, 200, -100, 200, display_name=false
+            pin: 8, "A", "passive", -200, 300, -100, 300, display_name=false
+            pin: 9, "A", "passive", -200, 400, -100, 400, display_name=false
+            pin: 10, "A", "passive", -200, 500, -100, 500, display_name=false
+            pin: 11, "K", "passive", 200, 500, 100, 500, display_name=false
+            pin: 12, "K", "passive", 200, 400, 100, 400, display_name=false
+            pin: 13, "K", "passive", 200, 300, 100, 300, display_name=false
+            pin: 14, "K", "passive", 200, 200, 100, 200, display_name=false
+            pin: 15, "K", "passive", 200, 100, 100, 100, display_name=false
+            pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+            pin: 17, "K", "passive", 200, -100, 100, -100, display_name=false
+            pin: 18, "K", "passive", 200, -200, 100, -200, display_name=false
+            pin: 19, "K", "passive", 200, -300, 100, -300, display_name=false
+            pin: 20, "K", "passive", 200, -400, 100, -400, display_name=false
+            label: params.refdes, 0, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HDSP-4830"
             description: "BAR GRAPH 10 segment block, high efficiency red"
@@ -495,63 +495,63 @@ def HDSPNegative4832():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "A", -200, 0, -100, 0
-                pin: 20, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 20, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 2, "A", -200, 0, -100, 0
-                pin: 19, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 19, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 3, "A", -200, 0, -100, 0
-                pin: 18, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 18, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 4, "A", -200, 0, -100, 0
-                pin: 17, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 17, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 5, "A", -200, 0, -100, 0
-                pin: 16, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 6, "A", -200, 0, -100, 0
-                pin: 15, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 6, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 15, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 7, "A", -200, 0, -100, 0
-                pin: 14, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 7, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 14, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 8, "A", -200, 0, -100, 0
-                pin: 13, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 8, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 13, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 9, "A", -200, 0, -100, 0
-                pin: 12, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 9, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 12, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 10, "A", -200, 0, -100, 0
-                pin: 11, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 10, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 11, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HDSP-4832"
             description: "10-element LED arrays, Mix of high efficient red, yellow and green"
@@ -564,7 +564,7 @@ def HDSPNegative4832_2():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -500, 200, 1100
             line: -100, -400, 100, -400
             line: -100, -300, 100, -300
@@ -574,7 +574,7 @@ def HDSPNegative4832_2():
             line: -100, 300, 100, 300
             line: -100, 400, 100, 400
             line: -100, 500, 100, 500
-            lineWidth: 10
+            line_width: 10
             path: "M", -30, -440, "L", -30, -360, "L", 50, -400, "L", -30, -440
             path: "M", -30, -340, "L", -30, -260, "L", 50, -300, "L", -30, -340
             path: "M", -30, -240, "L", -30, -160, "L", 50, -200, "L", -30, -240
@@ -597,27 +597,27 @@ def HDSPNegative4832_2():
             line: 50, 460, 50, 540
             line: 100, -100, -100, -100
             line: 100, 100, -100, 100
-            pin: 1, "A", -200, -400, -100, -400
-            pin: 2, "A", -200, -300, -100, -300
-            pin: 3, "A", -200, -200, -100, -200
-            pin: 4, "A", -200, -100, -100, -100
-            pin: 5, "A", -200, 0, -100, 0
-            pin: 6, "A", -200, 100, -100, 100
-            pin: 7, "A", -200, 200, -100, 200
-            pin: 8, "A", -200, 300, -100, 300
-            pin: 9, "A", -200, 400, -100, 400
-            pin: 10, "A", -200, 500, -100, 500
-            pin: 11, "K", 200, 500, 100, 500
-            pin: 12, "K", 200, 400, 100, 400
-            pin: 13, "K", 200, 300, 100, 300
-            pin: 14, "K", 200, 200, 100, 200
-            pin: 15, "K", 200, 100, 100, 100
-            pin: 16, "K", 200, 0, 100, 0
-            pin: 17, "K", 200, -100, 100, -100
-            pin: 18, "K", 200, -200, 100, -200
-            pin: 19, "K", 200, -300, 100, -300
-            pin: 20, "K", 200, -400, 100, -400
-            label: params.refdes, 0, -600, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", -200, -400, -100, -400, display_name=false
+            pin: 2, "A", "passive", -200, -300, -100, -300, display_name=false
+            pin: 3, "A", "passive", -200, -200, -100, -200, display_name=false
+            pin: 4, "A", "passive", -200, -100, -100, -100, display_name=false
+            pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+            pin: 6, "A", "passive", -200, 100, -100, 100, display_name=false
+            pin: 7, "A", "passive", -200, 200, -100, 200, display_name=false
+            pin: 8, "A", "passive", -200, 300, -100, 300, display_name=false
+            pin: 9, "A", "passive", -200, 400, -100, 400, display_name=false
+            pin: 10, "A", "passive", -200, 500, -100, 500, display_name=false
+            pin: 11, "K", "passive", 200, 500, 100, 500, display_name=false
+            pin: 12, "K", "passive", 200, 400, 100, 400, display_name=false
+            pin: 13, "K", "passive", 200, 300, 100, 300, display_name=false
+            pin: 14, "K", "passive", 200, 200, 100, 200, display_name=false
+            pin: 15, "K", "passive", 200, 100, 100, 100, display_name=false
+            pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+            pin: 17, "K", "passive", 200, -100, 100, -100, display_name=false
+            pin: 18, "K", "passive", 200, -200, 100, -200, display_name=false
+            pin: 19, "K", "passive", 200, -300, 100, -300, display_name=false
+            pin: 20, "K", "passive", 200, -400, 100, -400, display_name=false
+            label: params.refdes, 0, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HDSP-4832"
             description: "BAR GRAPH 10 segment block, Mix of high efficiency red, yellow and green"
@@ -631,63 +631,63 @@ def HDSPNegative4836():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "A", -200, 0, -100, 0
-                pin: 20, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 20, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 2, "A", -200, 0, -100, 0
-                pin: 19, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 19, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 3, "A", -200, 0, -100, 0
-                pin: 18, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 18, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 4, "A", -200, 0, -100, 0
-                pin: 17, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 17, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 5, "A", -200, 0, -100, 0
-                pin: 16, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 6, "A", -200, 0, -100, 0
-                pin: 15, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 6, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 15, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 7, "A", -200, 0, -100, 0
-                pin: 14, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 7, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 14, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 8, "A", -200, 0, -100, 0
-                pin: 13, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 8, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 13, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 9, "A", -200, 0, -100, 0
-                pin: 12, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 9, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 12, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 10, "A", -200, 0, -100, 0
-                pin: 11, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 10, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 11, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HDSP-4836"
             description: "10-element LED arrays, Mix of high efficient red, yellow and green"
@@ -700,7 +700,7 @@ def HDSPNegative4836_2():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -500, 200, 1100
             line: -100, -400, 100, -400
             line: -100, -300, 100, -300
@@ -710,7 +710,7 @@ def HDSPNegative4836_2():
             line: -100, 300, 100, 300
             line: -100, 400, 100, 400
             line: -100, 500, 100, 500
-            lineWidth: 10
+            line_width: 10
             path: "M", -30, -440, "L", -30, -360, "L", 50, -400, "L", -30, -440
             path: "M", -30, -340, "L", -30, -260, "L", 50, -300, "L", -30, -340
             path: "M", -30, -240, "L", -30, -160, "L", 50, -200, "L", -30, -240
@@ -733,27 +733,27 @@ def HDSPNegative4836_2():
             line: 50, 460, 50, 540
             line: 100, -100, -100, -100
             line: 100, 100, -100, 100
-            pin: 1, "A", -200, -400, -100, -400
-            pin: 2, "A", -200, -300, -100, -300
-            pin: 3, "A", -200, -200, -100, -200
-            pin: 4, "A", -200, -100, -100, -100
-            pin: 5, "A", -200, 0, -100, 0
-            pin: 6, "A", -200, 100, -100, 100
-            pin: 7, "A", -200, 200, -100, 200
-            pin: 8, "A", -200, 300, -100, 300
-            pin: 9, "A", -200, 400, -100, 400
-            pin: 10, "A", -200, 500, -100, 500
-            pin: 11, "K", 200, 500, 100, 500
-            pin: 12, "K", 200, 400, 100, 400
-            pin: 13, "K", 200, 300, 100, 300
-            pin: 14, "K", 200, 200, 100, 200
-            pin: 15, "K", 200, 100, 100, 100
-            pin: 16, "K", 200, 0, 100, 0
-            pin: 17, "K", 200, -100, 100, -100
-            pin: 18, "K", 200, -200, 100, -200
-            pin: 19, "K", 200, -300, 100, -300
-            pin: 20, "K", 200, -400, 100, -400
-            label: params.refdes, 0, -600, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", -200, -400, -100, -400, display_name=false
+            pin: 2, "A", "passive", -200, -300, -100, -300, display_name=false
+            pin: 3, "A", "passive", -200, -200, -100, -200, display_name=false
+            pin: 4, "A", "passive", -200, -100, -100, -100, display_name=false
+            pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+            pin: 6, "A", "passive", -200, 100, -100, 100, display_name=false
+            pin: 7, "A", "passive", -200, 200, -100, 200, display_name=false
+            pin: 8, "A", "passive", -200, 300, -100, 300, display_name=false
+            pin: 9, "A", "passive", -200, 400, -100, 400, display_name=false
+            pin: 10, "A", "passive", -200, 500, -100, 500, display_name=false
+            pin: 11, "K", "passive", 200, 500, 100, 500, display_name=false
+            pin: 12, "K", "passive", 200, 400, 100, 400, display_name=false
+            pin: 13, "K", "passive", 200, 300, 100, 300, display_name=false
+            pin: 14, "K", "passive", 200, 200, 100, 200, display_name=false
+            pin: 15, "K", "passive", 200, 100, 100, 100, display_name=false
+            pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+            pin: 17, "K", "passive", 200, -100, 100, -100, display_name=false
+            pin: 18, "K", "passive", 200, -200, 100, -200, display_name=false
+            pin: 19, "K", "passive", 200, -300, 100, -300, display_name=false
+            pin: 20, "K", "passive", 200, -400, 100, -400, display_name=false
+            label: params.refdes, 0, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HDSP-4836"
             description: "BAR GRAPH 10 segment block, Mix of high efficiency red, yellow and green"
@@ -767,63 +767,63 @@ def HDSPNegative4840():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "A", -200, 0, -100, 0
-                pin: 20, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 20, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 2, "A", -200, 0, -100, 0
-                pin: 19, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 19, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 3, "A", -200, 0, -100, 0
-                pin: 18, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 18, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 4, "A", -200, 0, -100, 0
-                pin: 17, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 17, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 5, "A", -200, 0, -100, 0
-                pin: 16, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 6, "A", -200, 0, -100, 0
-                pin: 15, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 6, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 15, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 7, "A", -200, 0, -100, 0
-                pin: 14, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 7, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 14, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 8, "A", -200, 0, -100, 0
-                pin: 13, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 8, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 13, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 9, "A", -200, 0, -100, 0
-                pin: 12, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 9, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 12, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 10, "A", -200, 0, -100, 0
-                pin: 11, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 10, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 11, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HDSP-4840"
             description: "10-element LED arrays, Yellow"
@@ -836,7 +836,7 @@ def HDSPNegative4840_2():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -500, 200, 1100
             line: -100, -400, 100, -400
             line: -100, -300, 100, -300
@@ -846,7 +846,7 @@ def HDSPNegative4840_2():
             line: -100, 300, 100, 300
             line: -100, 400, 100, 400
             line: -100, 500, 100, 500
-            lineWidth: 10
+            line_width: 10
             path: "M", -30, -440, "L", -30, -360, "L", 50, -400, "L", -30, -440
             path: "M", -30, -340, "L", -30, -260, "L", 50, -300, "L", -30, -340
             path: "M", -30, -240, "L", -30, -160, "L", 50, -200, "L", -30, -240
@@ -869,27 +869,27 @@ def HDSPNegative4840_2():
             line: 50, 460, 50, 540
             line: 100, -100, -100, -100
             line: 100, 100, -100, 100
-            pin: 1, "A", -200, -400, -100, -400
-            pin: 2, "A", -200, -300, -100, -300
-            pin: 3, "A", -200, -200, -100, -200
-            pin: 4, "A", -200, -100, -100, -100
-            pin: 5, "A", -200, 0, -100, 0
-            pin: 6, "A", -200, 100, -100, 100
-            pin: 7, "A", -200, 200, -100, 200
-            pin: 8, "A", -200, 300, -100, 300
-            pin: 9, "A", -200, 400, -100, 400
-            pin: 10, "A", -200, 500, -100, 500
-            pin: 11, "K", 200, 500, 100, 500
-            pin: 12, "K", 200, 400, 100, 400
-            pin: 13, "K", 200, 300, 100, 300
-            pin: 14, "K", 200, 200, 100, 200
-            pin: 15, "K", 200, 100, 100, 100
-            pin: 16, "K", 200, 0, 100, 0
-            pin: 17, "K", 200, -100, 100, -100
-            pin: 18, "K", 200, -200, 100, -200
-            pin: 19, "K", 200, -300, 100, -300
-            pin: 20, "K", 200, -400, 100, -400
-            label: params.refdes, 0, -600, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", -200, -400, -100, -400, display_name=false
+            pin: 2, "A", "passive", -200, -300, -100, -300, display_name=false
+            pin: 3, "A", "passive", -200, -200, -100, -200, display_name=false
+            pin: 4, "A", "passive", -200, -100, -100, -100, display_name=false
+            pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+            pin: 6, "A", "passive", -200, 100, -100, 100, display_name=false
+            pin: 7, "A", "passive", -200, 200, -100, 200, display_name=false
+            pin: 8, "A", "passive", -200, 300, -100, 300, display_name=false
+            pin: 9, "A", "passive", -200, 400, -100, 400, display_name=false
+            pin: 10, "A", "passive", -200, 500, -100, 500, display_name=false
+            pin: 11, "K", "passive", 200, 500, 100, 500, display_name=false
+            pin: 12, "K", "passive", 200, 400, 100, 400, display_name=false
+            pin: 13, "K", "passive", 200, 300, 100, 300, display_name=false
+            pin: 14, "K", "passive", 200, 200, 100, 200, display_name=false
+            pin: 15, "K", "passive", 200, 100, 100, 100, display_name=false
+            pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+            pin: 17, "K", "passive", 200, -100, 100, -100, display_name=false
+            pin: 18, "K", "passive", 200, -200, 100, -200, display_name=false
+            pin: 19, "K", "passive", 200, -300, 100, -300, display_name=false
+            pin: 20, "K", "passive", 200, -400, 100, -400, display_name=false
+            label: params.refdes, 0, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HDSP-4840"
             description: "BAR GRAPH 10 segment block, yellow"
@@ -903,63 +903,63 @@ def HDSPNegative4850():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "A", -200, 0, -100, 0
-                pin: 20, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 20, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 2, "A", -200, 0, -100, 0
-                pin: 19, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 19, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 3, "A", -200, 0, -100, 0
-                pin: 18, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 18, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 4, "A", -200, 0, -100, 0
-                pin: 17, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 17, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 5, "A", -200, 0, -100, 0
-                pin: 16, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 6, "A", -200, 0, -100, 0
-                pin: 15, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 6, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 15, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 7, "A", -200, 0, -100, 0
-                pin: 14, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 7, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 14, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 8, "A", -200, 0, -100, 0
-                pin: 13, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 8, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 13, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 9, "A", -200, 0, -100, 0
-                pin: 12, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 9, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 12, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 10, "A", -200, 0, -100, 0
-                pin: 11, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 10, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 11, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HDSP-4850"
             description: "10-element LED arrays, Green"
@@ -972,7 +972,7 @@ def HDSPNegative4850_2():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -500, 200, 1100
             line: -100, -400, 100, -400
             line: -100, -300, 100, -300
@@ -982,7 +982,7 @@ def HDSPNegative4850_2():
             line: -100, 300, 100, 300
             line: -100, 400, 100, 400
             line: -100, 500, 100, 500
-            lineWidth: 10
+            line_width: 10
             path: "M", -30, -440, "L", -30, -360, "L", 50, -400, "L", -30, -440
             path: "M", -30, -340, "L", -30, -260, "L", 50, -300, "L", -30, -340
             path: "M", -30, -240, "L", -30, -160, "L", 50, -200, "L", -30, -240
@@ -1005,27 +1005,27 @@ def HDSPNegative4850_2():
             line: 50, 460, 50, 540
             line: 100, -100, -100, -100
             line: 100, 100, -100, 100
-            pin: 1, "A", -200, -400, -100, -400
-            pin: 2, "A", -200, -300, -100, -300
-            pin: 3, "A", -200, -200, -100, -200
-            pin: 4, "A", -200, -100, -100, -100
-            pin: 5, "A", -200, 0, -100, 0
-            pin: 6, "A", -200, 100, -100, 100
-            pin: 7, "A", -200, 200, -100, 200
-            pin: 8, "A", -200, 300, -100, 300
-            pin: 9, "A", -200, 400, -100, 400
-            pin: 10, "A", -200, 500, -100, 500
-            pin: 11, "K", 200, 500, 100, 500
-            pin: 12, "K", 200, 400, 100, 400
-            pin: 13, "K", 200, 300, 100, 300
-            pin: 14, "K", 200, 200, 100, 200
-            pin: 15, "K", 200, 100, 100, 100
-            pin: 16, "K", 200, 0, 100, 0
-            pin: 17, "K", 200, -100, 100, -100
-            pin: 18, "K", 200, -200, 100, -200
-            pin: 19, "K", 200, -300, 100, -300
-            pin: 20, "K", 200, -400, 100, -400
-            label: params.refdes, 0, -600, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", -200, -400, -100, -400, display_name=false
+            pin: 2, "A", "passive", -200, -300, -100, -300, display_name=false
+            pin: 3, "A", "passive", -200, -200, -100, -200, display_name=false
+            pin: 4, "A", "passive", -200, -100, -100, -100, display_name=false
+            pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+            pin: 6, "A", "passive", -200, 100, -100, 100, display_name=false
+            pin: 7, "A", "passive", -200, 200, -100, 200, display_name=false
+            pin: 8, "A", "passive", -200, 300, -100, 300, display_name=false
+            pin: 9, "A", "passive", -200, 400, -100, 400, display_name=false
+            pin: 10, "A", "passive", -200, 500, -100, 500, display_name=false
+            pin: 11, "K", "passive", 200, 500, 100, 500, display_name=false
+            pin: 12, "K", "passive", 200, 400, 100, 400, display_name=false
+            pin: 13, "K", "passive", 200, 300, 100, 300, display_name=false
+            pin: 14, "K", "passive", 200, 200, 100, 200, display_name=false
+            pin: 15, "K", "passive", 200, 100, 100, 100, display_name=false
+            pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+            pin: 17, "K", "passive", 200, -100, 100, -100, display_name=false
+            pin: 18, "K", "passive", 200, -200, 100, -200, display_name=false
+            pin: 19, "K", "passive", 200, -300, 100, -300, display_name=false
+            pin: 20, "K", "passive", 200, -400, 100, -400, display_name=false
+            label: params.refdes, 0, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HDSP-4850"
             description: "BAR GRAPH 10 segment block, green"
@@ -1039,63 +1039,63 @@ def HLCPNegativeJ100():
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 1, "A", -200, 0, -100, 0
-                pin: 20, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 1, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 20, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 2, "A", -200, 0, -100, 0
-                pin: 19, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 2, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 19, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 3, "A", -200, 0, -100, 0
-                pin: 18, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 3, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 18, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 4, "A", -200, 0, -100, 0
-                pin: 17, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 4, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 17, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 5, "A", -200, 0, -100, 0
-                pin: 16, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 6, "A", -200, 0, -100, 0
-                pin: 15, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 6, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 15, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 7, "A", -200, 0, -100, 0
-                pin: 14, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 7, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 14, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 8, "A", -200, 0, -100, 0
-                pin: 13, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 8, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 13, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 9, "A", -200, 0, -100, 0
-                pin: 12, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 9, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 12, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         unit:
             pins: 2
             display: create graphic (params):
-                pin: 10, "A", -200, 0, -100, 0
-                pin: 11, "K", 200, 0, 100, 0
-                label: params.refdes, 0, -50, anchor="center", vanchor="center"
+                pin: 10, "A", "passive", -200, 0, -100, 0, display_name=false
+                pin: 11, "K", "passive", 200, 0, 100, 0, display_name=false
+                label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HLCP-J100"
             description: "10-element LED arrays, AIGaAs Red"
@@ -1108,7 +1108,7 @@ def HLCPNegativeJ100_2():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -500, 200, 1100
             line: -100, -400, 100, -400
             line: -100, -300, 100, -300
@@ -1118,7 +1118,7 @@ def HLCPNegativeJ100_2():
             line: -100, 300, 100, 300
             line: -100, 400, 100, 400
             line: -100, 500, 100, 500
-            lineWidth: 10
+            line_width: 10
             path: "M", -30, -440, "L", -30, -360, "L", 50, -400, "L", -30, -440
             path: "M", -30, -340, "L", -30, -260, "L", 50, -300, "L", -30, -340
             path: "M", -30, -240, "L", -30, -160, "L", 50, -200, "L", -30, -240
@@ -1141,27 +1141,27 @@ def HLCPNegativeJ100_2():
             line: 50, 460, 50, 540
             line: 100, -100, -100, -100
             line: 100, 100, -100, 100
-            pin: 1, "A", -200, -400, -100, -400
-            pin: 2, "A", -200, -300, -100, -300
-            pin: 3, "A", -200, -200, -100, -200
-            pin: 4, "A", -200, -100, -100, -100
-            pin: 5, "A", -200, 0, -100, 0
-            pin: 6, "A", -200, 100, -100, 100
-            pin: 7, "A", -200, 200, -100, 200
-            pin: 8, "A", -200, 300, -100, 300
-            pin: 9, "A", -200, 400, -100, 400
-            pin: 10, "A", -200, 500, -100, 500
-            pin: 11, "K", 200, 500, 100, 500
-            pin: 12, "K", 200, 400, 100, 400
-            pin: 13, "K", 200, 300, 100, 300
-            pin: 14, "K", 200, 200, 100, 200
-            pin: 15, "K", 200, 100, 100, 100
-            pin: 16, "K", 200, 0, 100, 0
-            pin: 17, "K", 200, -100, 100, -100
-            pin: 18, "K", 200, -200, 100, -200
-            pin: 19, "K", 200, -300, 100, -300
-            pin: 20, "K", 200, -400, 100, -400
-            label: params.refdes, 0, -600, anchor="center", vanchor="center"
+            pin: 1, "A", "passive", -200, -400, -100, -400, display_name=false
+            pin: 2, "A", "passive", -200, -300, -100, -300, display_name=false
+            pin: 3, "A", "passive", -200, -200, -100, -200, display_name=false
+            pin: 4, "A", "passive", -200, -100, -100, -100, display_name=false
+            pin: 5, "A", "passive", -200, 0, -100, 0, display_name=false
+            pin: 6, "A", "passive", -200, 100, -100, 100, display_name=false
+            pin: 7, "A", "passive", -200, 200, -100, 200, display_name=false
+            pin: 8, "A", "passive", -200, 300, -100, 300, display_name=false
+            pin: 9, "A", "passive", -200, 400, -100, 400, display_name=false
+            pin: 10, "A", "passive", -200, 500, -100, 500, display_name=false
+            pin: 11, "K", "passive", 200, 500, 100, 500, display_name=false
+            pin: 12, "K", "passive", 200, 400, 100, 400, display_name=false
+            pin: 13, "K", "passive", 200, 300, 100, 300, display_name=false
+            pin: 14, "K", "passive", 200, 200, 100, 200, display_name=false
+            pin: 15, "K", "passive", 200, 100, 100, 100, display_name=false
+            pin: 16, "K", "passive", 200, 0, 100, 0, display_name=false
+            pin: 17, "K", "passive", 200, -100, 100, -100, display_name=false
+            pin: 18, "K", "passive", 200, -200, 100, -200, display_name=false
+            pin: 19, "K", "passive", 200, -300, 100, -300, display_name=false
+            pin: 20, "K", "passive", 200, -400, 100, -400, display_name=false
+            label: params.refdes, 0, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Display:HLCP-J100"
             description: "BAR GRAPH 10 segment block, AlGaAs red"
@@ -1177,12 +1177,12 @@ def IR26Negative21C_L110_TR8():
             path: "M", -120, 30, "L", -180, 90, "L", -150, 90, "L", -180, 90, "L", -180, 60
             path: "M", -70, 30, "L", -130, 90, "L", -100, 90, "L", -130, 90, "L", -130, 60
             line: -50, 0, 50, 0
-            lineWidth: 10
+            line_width: 10
             line: -50, 50, -50, -50
             path: "M", 50, 50, "L", 50, -50, "L", -50, 0, "L", 50, 50
-            pin: 1, "K", -150, 0, -50, 0
-            pin: 2, "A", 150, 0, 50, 0
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -150, 0, -50, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 150, 0, 50, 0, display_name=false, display_id=false
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_1206_3216Metric"
             description: "940nm, 20 deg, Infrared LED, 1206"
@@ -1195,17 +1195,17 @@ def IRL81A():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -100, -50, -100, 50
             line: -100, 0, 0, 0
             path: "M", -95, -65, "L", -35, -125, "L", -35, -105, "L", -35, -125, "L", -55, -125
             path: "M", -45, -65, "L", 15, -125, "L", 15, -105
-            lineWidth: 10
+            line_width: 10
             path: "M", 0, 50, "L", 0, -50, "L", -100, 0, "L", 0, 50
             line: 15, -125, -5, -125
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_THT:LED_SideEmitter_Rectangular_W4.5mm_H1.6mm"
             description: "850nm High Power Infrared Emitter, Side-Emitter package"
@@ -1218,13 +1218,13 @@ def Inolux_INNegativeP55TATRGB():
     return create component:
         pins: 6
         display: create graphic (params):
-            label: "B", -25, 131, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "B", -25, 131, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: -200, -100, 200, -100
             line: -200, 0, 200, 0
             line: -200, 100, 200, 100
-            lineWidth: 10
+            line_width: 10
             path: "M", -150, -150, "L", -150, -50, "L", -50, -100, "L", -150, -150
             path: "M", -150, 50, "L", -150, 150, "L", -50, 100, "L", -150, 50
             line: -110, -150, -70, -190
@@ -1235,7 +1235,7 @@ def Inolux_INNegativeP55TATRGB():
             line: -70, 50, -30, 10
             path: "M", -60, -180, "L", -30, -190, "L", -40, -160
             path: "M", -60, 20, "L", -30, 10, "L", -40, 40
-            lineWidth: 10
+            line_width: 10
             line: -50, -150, -50, -50
             line: -50, 50, -50, 150
             path: "M", 50, -50, "L", 50, 50, "L", 150, 0, "L", 50, -50
@@ -1243,17 +1243,17 @@ def Inolux_INNegativeP55TATRGB():
             path: "M", 120, -60, "L", 130, -90, "L", 100, -80
             line: 130, -50, 170, -90
             path: "M", 140, -80, "L", 170, -90, "L", 160, -60
-            lineWidth: 10
+            line_width: 10
             line: 150, -50, 150, 50
-            label: "G", -25, -71, anchor="center", vanchor="center"
-            label: "R", 174, 28, anchor="center", vanchor="center"
-            pin: 1, "KB", 300, 100, 200, 100
-            pin: 2, "KR", 300, 0, 200, 0
-            pin: 3, "KG", 300, -100, 200, -100
-            pin: 4, "AG", -300, -100, -200, -100
-            pin: 5, "AR", -300, 0, -200, 0
-            pin: 6, "AB", -300, 100, -200, 100
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            label: "G", -25, -71, anchor="middle", vanchor="middle"
+            label: "R", 174, 28, anchor="middle", vanchor="middle"
+            pin: 1, "KB", "passive", 300, 100, 200, 100, display_name=false
+            pin: 2, "KR", "passive", 300, 0, 200, 0, display_name=false
+            pin: 3, "KG", "passive", 300, -100, 200, -100, display_name=false
+            pin: 4, "AG", "passive", -300, -100, -200, -100, display_name=false
+            pin: 5, "AR", "passive", -300, 0, -200, 0, display_name=false
+            pin: 6, "AB", "passive", -300, 100, -200, 100, display_name=false
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Inolux_IN-P55TATRGB_PLCC6_5.0x5.5mm_P1.8mm"
             description: "Inolux RGB LED, PLCC-6"
@@ -1266,8 +1266,8 @@ def Inolux_INNegativePI554FCH():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -1276,11 +1276,11 @@ def Inolux_INNegativePI554FCH():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, power, "VSS", 0, 300, 0, 200
-            pin: 2, input, "DIN", -300, 0, -200, 0
-            pin: 3, power, "VDD", 0, -300, 0, -200
-            pin: 4, output, "DO", 300, 0, 200, 0
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 2, "DIN", "input", -300, 0, -200, 0
+            pin: 3, "VDD", "power_input", 0, -300, 0, -200
+            pin: 4, "DO", "output", 300, 0, 200, 0
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Inolux_IN-PI554FCH_PLCC4_5.0x5.0mm_P3.2mm"
             description: "5050 RGB LED 4-Pin with integrated IC"
@@ -1293,8 +1293,8 @@ def Inolux_INNegativePI556FCH():
     return create component:
         pins: 5
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -1303,12 +1303,12 @@ def Inolux_INNegativePI556FCH():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, output, "DO", 300, 0, 200, 0
-            pin: 2, input, "DIN", -300, 0, -200, 0
-            pin: 3, power, "VDD", -100, -300, -100, -200
-            pin: 5, power, "VCC", 0, -300, 0, -200
-            pin: 6, power, "VSS", 0, 300, 0, 200
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "DO", "output", 300, 0, 200, 0
+            pin: 2, "DIN", "input", -300, 0, -200, 0
+            pin: 3, "VDD", "power_input", -100, -300, -100, -200
+            pin: 5, "VCC", "power_input", 0, -300, 0, -200
+            pin: 6, "VSS", "power_reference", 0, 300, 0, 200
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm"
             description: "5050 RGB LED 6-Pin with integrated IC"
@@ -1321,17 +1321,17 @@ def LD271():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -100, -50, -100, 50
             path: "M", -95, -65, "L", -35, -125, "L", -35, -105, "L", -35, -125, "L", -55, -125
             path: "M", -45, -65, "L", 15, -125, "L", 15, -105
             line: 0, 0, -100, 0
-            lineWidth: 10
+            line_width: 10
             path: "M", 0, 50, "L", -100, 0, "L", 0, -50, "L", 0, 50
             line: 15, -125, -5, -125
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_THT:LED_D5.0mm_IRGrey"
             description: "940nm IR-LED, 5mm"
@@ -1347,11 +1347,11 @@ def LED_Cree_XHP50_12V_HighDensity():
         display: create graphic (params):
             line: -300, 0, 300, 0
             path: "M", -270, 0, "L", -270, 120, "L", 270, 120, "L", 270, 0
-            lineWidth: 10
+            line_width: 10
             path: "M", -90, 160, "L", -100, 150, "L", -100, 90, "L", -110, 80
             line: 0, 0, 0, 180
             line: 0, 150, 0, 180
-            lineWidth: 10
+            line_width: 10
             path: "M", 170, 160, "L", 160, 150, "L", 160, 90, "L", 150, 80
             circle: -270, 0, 10
             circle: 0, 0, 10
@@ -1363,36 +1363,36 @@ def LED_Cree_XHP50_12V_HighDensity():
             line: -220, -60, -160, -120
             path: "M", -190, -120, "L", -160, -120, "L", -160, -90
             line: -170, -60, -110, -120
-            lineWidth: 10
+            line_width: 10
             path: "M", -160, 90, "L", -100, 120, "L", -160, 150, "L", -160, 90
             path: "M", -140, -120, "L", -110, -120, "L", -110, -90
-            lineWidth: 10
+            line_width: 10
             line: -120, -50, -120, 50
             path: "M", -120, 0, "L", -20, -50, "L", -20, 50, "L", -120, 0
             line: -100, -60, -40, -120
             path: "M", -70, -120, "L", -40, -120, "L", -40, -90
             line: -50, -60, 10, -120
             path: "M", -20, -120, "L", 10, -120, "L", 10, -90
-            lineWidth: 10
+            line_width: 10
             line: 20, -50, 20, 50
             path: "M", 20, 0, "L", 120, -50, "L", 120, 50, "L", 20, 0
             line: 40, -60, 100, -120
             path: "M", 70, -120, "L", 100, -120, "L", 100, -90
             line: 90, -60, 150, -120
-            lineWidth: 10
+            line_width: 10
             path: "M", 100, 90, "L", 160, 120, "L", 100, 150, "L", 100, 90
             path: "M", 120, -120, "L", 150, -120, "L", 150, -90
-            lineWidth: 10
+            line_width: 10
             line: 140, -50, 140, 50
             path: "M", 140, 0, "L", 240, -50, "L", 240, 50, "L", 140, 0
             line: 160, -60, 220, -120
             path: "M", 190, -120, "L", 220, -120, "L", 220, -90
             line: 210, -60, 270, -120
             path: "M", 240, -120, "L", 270, -120, "L", 270, -90
-            pin: 1, "K", -400, 0, -300, 0
-            pin: 2, "A", 400, 0, 300, 0
-            pin: 3, "PAD", 0, 300, 0, 200
-            label: params.refdes, 0, -350, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -400, 0, -300, 0, display_name=false
+            pin: 2, "A", "passive", 400, 0, 300, 0, display_name=false
+            pin: 3, "PAD", "passive", 0, 300, 0, 200, display_name=false
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Cree-XHP50_12V_HighDensity"
             description: "XLamp® XHP50 LED, 12V, 4 LEDs in series, high density"
@@ -1409,7 +1409,7 @@ def LED_Cree_XHP50_3V_HighDensity():
             line: -350, -100, -350, 400
             line: -350, -100, -30, -100
             line: -350, 300, -30, 300
-            lineWidth: 10
+            line_width: 10
             path: "M", -150, -260, "L", -160, -270, "L", -160, -330, "L", -170, -340
             path: "M", -150, 140, "L", -160, 130, "L", -160, 70, "L", -170, 60
             line: -30, -400, 350, -400
@@ -1418,7 +1418,7 @@ def LED_Cree_XHP50_3V_HighDensity():
             line: 30, -100, 30, 400
             line: 30, -100, 350, -100
             line: 30, 300, 350, 300
-            lineWidth: 10
+            line_width: 10
             path: "M", 230, -260, "L", 220, -270, "L", 220, -330, "L", 210, -340
             path: "M", 230, 140, "L", 220, 130, "L", 220, 70, "L", 210, 60
             line: 350, 300, 350, -400
@@ -1436,20 +1436,20 @@ def LED_Cree_XHP50_3V_HighDensity():
             circle: 290, 300, 10
             circle: 350, -100, 10
             circle: 350, 0, 10
-            lineWidth: 10
+            line_width: 10
             rect: -400, -450, 800, 900
             path: "M", -450, 400, "L", -450, 500, "L", 450, 500, "L", 450, 400
             line: -350, 0, -400, 0
             path: "M", -290, -100, "L", -290, -300, "L", -90, -300, "L", -90, -100
             path: "M", -290, 300, "L", -290, 100, "L", -90, 100, "L", -90, 300
-            lineWidth: 10
+            line_width: 10
             line: -240, -150, -240, -50
             path: "M", -240, -100, "L", -140, -150, "L", -140, -50, "L", -240, -100
             line: -240, 250, -240, 350
             path: "M", -240, 300, "L", -140, 250, "L", -140, 350, "L", -240, 300
             line: -230, -160, -170, -220
             line: -230, 240, -170, 180
-            lineWidth: 10
+            line_width: 10
             path: "M", -220, -330, "L", -160, -300, "L", -220, -270, "L", -220, -330
             path: "M", -220, 70, "L", -160, 100, "L", -220, 130, "L", -220, 70
             path: "M", -200, -220, "L", -170, -220, "L", -170, -190
@@ -1460,14 +1460,14 @@ def LED_Cree_XHP50_3V_HighDensity():
             path: "M", -150, 180, "L", -120, 180, "L", -120, 210
             path: "M", 90, -100, "L", 90, -300, "L", 290, -300, "L", 290, -100
             path: "M", 90, 300, "L", 90, 100, "L", 290, 100, "L", 290, 300
-            lineWidth: 10
+            line_width: 10
             line: 140, -150, 140, -50
             path: "M", 140, -100, "L", 240, -150, "L", 240, -50, "L", 140, -100
             line: 140, 250, 140, 350
             path: "M", 140, 300, "L", 240, 250, "L", 240, 350, "L", 140, 300
             line: 150, -160, 210, -220
             line: 150, 240, 210, 180
-            lineWidth: 10
+            line_width: 10
             path: "M", 160, -330, "L", 220, -300, "L", 160, -270, "L", 160, -330
             path: "M", 160, 70, "L", 220, 100, "L", 160, 130, "L", 160, 70
             path: "M", 180, -220, "L", 210, -220, "L", 210, -190
@@ -1477,10 +1477,10 @@ def LED_Cree_XHP50_3V_HighDensity():
             path: "M", 230, -220, "L", 260, -220, "L", 260, -190
             path: "M", 230, 180, "L", 260, 180, "L", 260, 210
             line: 350, 0, 400, 0
-            pin: 1, "K", -500, 0, -400, 0
-            pin: 2, "A", 500, 0, 400, 0
-            pin: 3, "PAD", 0, 600, 0, 500
-            label: params.refdes, 0, -600, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -500, 0, -400, 0, display_name=false
+            pin: 2, "A", "passive", 500, 0, 400, 0, display_name=false
+            pin: 3, "PAD", "passive", 0, 600, 0, 500, display_name=false
+            label: params.refdes, 0, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
             description: "XLamp® XHP50 LED, 3V, 4 LEDs in parallel, high density"
@@ -1495,7 +1495,7 @@ def LED_Cree_XHP50_6V_HighDensity():
         pins: 3
         display: create graphic (params):
             path: "M", -250, 300, "L", -250, 400, "L", 250, 400, "L", 250, 300
-            lineWidth: 10
+            line_width: 10
             path: "M", 30, -240, "L", 20, -250, "L", 20, -310, "L", 10, -320
             path: "M", 30, 310, "L", 20, 300, "L", 20, 240, "L", 10, 230
             circle: -150, -100, 10
@@ -1504,13 +1504,13 @@ def LED_Cree_XHP50_6V_HighDensity():
             circle: 150, -100, 10
             circle: 150, 0, 10
             circle: 150, 150, 10
-            lineWidth: 10
+            line_width: 10
             rect: -200, -350, 400, 700
             rect: -150, -280, 300, 550
             line: -200, 0, -150, 0
             line: -150, -100, 150, -100
             line: -150, 150, 150, 150
-            lineWidth: 10
+            line_width: 10
             line: -110, -150, -110, -50
             path: "M", -110, -100, "L", -10, -150, "L", -10, -50, "L", -110, -100
             line: -110, 100, -110, 200
@@ -1521,12 +1521,12 @@ def LED_Cree_XHP50_6V_HighDensity():
             path: "M", -70, 30, "L", -40, 30, "L", -40, 60
             line: -50, -160, 10, -220
             line: -50, 90, 10, 30
-            lineWidth: 10
+            line_width: 10
             path: "M", -40, -310, "L", 20, -280, "L", -40, -250, "L", -40, -310
             path: "M", -40, 240, "L", 20, 270, "L", -40, 300, "L", -40, 240
             path: "M", -20, -220, "L", 10, -220, "L", 10, -190
             path: "M", -20, 30, "L", 10, 30, "L", 10, 60
-            lineWidth: 10
+            line_width: 10
             line: 10, -150, 10, -50
             path: "M", 10, -100, "L", 110, -150, "L", 110, -50, "L", 10, -100
             line: 10, 100, 10, 200
@@ -1540,10 +1540,10 @@ def LED_Cree_XHP50_6V_HighDensity():
             path: "M", 100, -220, "L", 130, -220, "L", 130, -190
             path: "M", 100, 30, "L", 130, 30, "L", 130, 60
             line: 150, 0, 200, 0
-            pin: 1, "K", -300, 0, -200, 0
-            pin: 2, "A", 300, 0, 200, 0
-            pin: 3, "PAD", 0, 500, 0, 400
-            label: params.refdes, 0, -500, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -300, 0, -200, 0, display_name=false
+            pin: 2, "A", "passive", 300, 0, 200, 0, display_name=false
+            pin: 3, "PAD", "passive", 0, 500, 0, 400, display_name=false
+            label: params.refdes, 0, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Cree-XHP50_6V_HighDensity"
             description: "XLamp® XHP50 LED, 6V, 2x2 serial LEDs in parallel, high density"
@@ -1559,45 +1559,45 @@ def LED_Cree_XHP70_12V():
         display: create graphic (params):
             path: "M", -270, 0, "L", -270, 120, "L", 270, 120, "L", 270, 0
             line: -250, 0, 250, 0
-            lineWidth: 10
+            line_width: 10
             line: -245, 50, -245, -50
             path: "M", -230, -55, "L", -170, -115, "L", -200, -115, "L", -170, -115, "L", -170, -85
             path: "M", -180, -55, "L", -120, -115, "L", -150, -115, "L", -120, -115, "L", -120, -85
-            lineWidth: 10
+            line_width: 10
             path: "M", -160, 150, "L", -160, 90, "L", -100, 120, "L", -160, 150, "L", -160, 140
             path: "M", -145, 50, "L", -145, -50, "L", -245, 0, "L", -145, 50
             line: -125, 50, -125, -50
             path: "M", -110, -55, "L", -50, -115, "L", -80, -115, "L", -50, -115, "L", -50, -85
-            lineWidth: 10
+            line_width: 10
             path: "M", -90, 160, "L", -100, 150, "L", -100, 90, "L", -110, 80
             path: "M", -60, -55, "L", 0, -115, "L", -30, -115, "L", 0, -115, "L", 0, -85
-            lineWidth: 10
+            line_width: 10
             path: "M", -25, 50, "L", -25, -50, "L", -125, 0, "L", -25, 50
             line: 0, 0, 0, 180
             line: 0, 150, 0, 180
-            lineWidth: 10
+            line_width: 10
             line: 30, 50, 30, -50
             path: "M", 45, -55, "L", 105, -115, "L", 75, -115, "L", 105, -115, "L", 105, -85
             path: "M", 95, -55, "L", 155, -115, "L", 125, -115, "L", 155, -115, "L", 155, -85
-            lineWidth: 10
+            line_width: 10
             path: "M", 100, 150, "L", 100, 90, "L", 160, 120, "L", 100, 150, "L", 100, 140
             path: "M", 130, 50, "L", 130, -50, "L", 30, 0, "L", 130, 50
             line: 145, 50, 145, -50
             path: "M", 160, -55, "L", 220, -115, "L", 190, -115, "L", 220, -115, "L", 220, -85
-            lineWidth: 10
+            line_width: 10
             path: "M", 170, 160, "L", 160, 150, "L", 160, 90, "L", 150, 80
             path: "M", 210, -55, "L", 270, -115, "L", 240, -115, "L", 270, -115, "L", 270, -85
-            lineWidth: 10
+            line_width: 10
             path: "M", 245, 50, "L", 245, -50, "L", 145, 0, "L", 245, 50
             circle: -270, 0, 10
             circle: 0, 0, 14
             circle: 0, 120, 14
-            lineWidth: 10
+            line_width: 10
             circle: 270, 0, 10
-            pin: 1, "K", -350, 0, -250, 0
-            pin: 2, "A", 350, 0, 250, 0
-            pin: 3, "PAD", 0, 200, 0, 100
-            label: params.refdes, 0, -250, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -350, 0, -250, 0, display_name=false
+            pin: 2, "A", "passive", 350, 0, 250, 0, display_name=false
+            pin: 3, "PAD", "passive", 0, 200, 0, 100, display_name=false
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Cree-XHP70_12V"
             description: "XLamp® XHP70 LED, 12V footprint (all 4 LEDs in series)"
@@ -1614,31 +1614,31 @@ def LED_Cree_XHP70_6V():
             path: "M", -190, 200, "L", -190, 300, "L", 190, 300, "L", 190, 200
             line: -150, 100, 150, 100
             path: "M", -150, 220, "L", -150, -280, "L", 150, -280, "L", 150, 220, "L", -150, 220
-            lineWidth: 10
+            line_width: 10
             line: -120, -50, -120, -150
             line: -120, 150, -120, 50
             path: "M", -105, -155, "L", -45, -215, "L", -75, -215, "L", -45, -215, "L", -45, -185
             path: "M", -105, 45, "L", -45, -15, "L", -75, -15, "L", -45, -15, "L", -45, 15
             path: "M", -55, -155, "L", 5, -215, "L", -25, -215, "L", 5, -215, "L", 5, -185
             path: "M", -55, 45, "L", 5, -15, "L", -25, -15, "L", 5, -15, "L", 5, 15
-            lineWidth: 10
+            line_width: 10
             path: "M", -50, -250, "L", -50, -310, "L", 10, -280, "L", -50, -250, "L", -50, -260
-            lineWidth: 8
+            line_width: 8
             path: "M", -35, 250, "L", -35, 190, "L", 25, 220, "L", -35, 250, "L", -35, 240
-            lineWidth: 10
+            line_width: 10
             path: "M", -20, -50, "L", -20, -150, "L", -120, -100, "L", -20, -50
             path: "M", -20, 150, "L", -20, 50, "L", -120, 100, "L", -20, 150
             line: -5, -50, -5, -150
             line: 0, 150, 0, 50
             path: "M", 10, -155, "L", 70, -215, "L", 40, -215, "L", 70, -215, "L", 70, -185
             path: "M", 15, 45, "L", 75, -15, "L", 45, -15, "L", 75, -15, "L", 75, 15
-            lineWidth: 10
+            line_width: 10
             path: "M", 20, -240, "L", 10, -250, "L", 10, -310, "L", 0, -320
-            lineWidth: 8
+            line_width: 8
             path: "M", 35, 260, "L", 25, 250, "L", 25, 190, "L", 15, 180
             path: "M", 60, -155, "L", 120, -215, "L", 90, -215, "L", 120, -215, "L", 120, -185
             path: "M", 65, 45, "L", 125, -15, "L", 95, -15, "L", 125, -15, "L", 125, 15
-            lineWidth: 10
+            line_width: 10
             path: "M", 95, -50, "L", 95, -150, "L", -5, -100, "L", 95, -50
             path: "M", 100, 150, "L", 100, 50, "L", 0, 100, "L", 100, 150
             line: 150, -100, -150, -100
@@ -1648,10 +1648,10 @@ def LED_Cree_XHP70_6V():
             circle: 150, -100, 14
             circle: 150, 0, 14
             circle: 150, 100, 14
-            pin: 1, "K", -250, 0, -150, 0
-            pin: 2, "A", 250, 0, 150, 0
-            pin: 3, "PAD", 0, 400, 0, 300
-            label: params.refdes, 0, -450, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -250, 0, -150, 0, display_name=false
+            pin: 2, "A", "passive", 250, 0, 150, 0, display_name=false
+            pin: 3, "PAD", "passive", 0, 400, 0, 300, display_name=false
+            label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Cree-XHP70_6V"
             description: "XLamp® XHP70 LED, 6V footprint (2x2 serial LEDs in parallel)"
@@ -1664,26 +1664,26 @@ def LTSTNegativeC235KGKRKT():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "R", -100, -50, anchor="center", vanchor="center"
-            label: "G", -100, 50, anchor="center", vanchor="center"
+            label: "R", -100, -50, anchor="middle", vanchor="middle"
+            label: "G", -100, 50, anchor="middle", vanchor="middle"
             line: -200, -100, 80, -100
             line: -200, 100, 80, 100
-            lineWidth: 8
+            line_width: 8
             path: "M", -50, -150, "L", -50, -50, "L", 50, -100, "L", -50, -150
             path: "M", -50, 50, "L", -50, 150, "L", 50, 100, "L", -50, 50
             path: "M", 50, -200, "L", 110, -260, "L", 80, -260, "L", 110, -260, "L", 110, -230
-            lineWidth: 8
+            line_width: 8
             line: 50, -150, 50, -50
             line: 50, 50, 50, 150
             path: "M", 100, -150, "L", 160, -210, "L", 130, -210, "L", 160, -210, "L", 160, -180
             line: 200, -100, 75, -100
             line: 200, 100, 75, 100
             circle: 0, 0, 200
-            pin: 1, input, "K2", 300, 100, 200, 100
-            pin: 2, input, "A2", -300, 100, -200, 100
-            pin: 3, input, "A1", -300, -100, -200, -100
-            pin: 4, input, "K1", 300, -100, 200, -100
-            label: params.refdes, -200, -250, anchor="center", vanchor="center"
+            pin: 1, "K2", "input", 300, 100, 200, 100, display_name=false
+            pin: 2, "A2", "input", -300, 100, -200, 100, display_name=false
+            pin: 3, "A1", "input", -300, -100, -200, -100, display_name=false
+            pin: 4, "K1", "input", 300, -100, 200, -100, display_name=false
+            label: params.refdes, -200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_LiteOn_LTST-C235KGKRKT"
             description: "LED dual red/green, 4-pin, down-facing"
@@ -1696,8 +1696,8 @@ def LiteOn_LTSTNegativeE563C():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -1706,11 +1706,11 @@ def LiteOn_LTSTNegativeE563C():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, power, "VSS", 0, 300, 0, 200
-            pin: 2, input, "DIN", -300, 0, -200, 0
-            pin: 3, output, "DOUT", 300, 0, 200, 0
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 2, "DIN", "input", -300, 0, -200, 0
+            pin: 3, "DOUT", "output", 300, 0, 200, 0
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_LiteOn_LTST-E563C_PLCC4_5.0x5.0mm_P3.2mm"
             description: "5x5mm RGB LED with integrated controller"
@@ -1723,8 +1723,8 @@ def NeoPixel_THT():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -1733,11 +1733,11 @@ def NeoPixel_THT():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, output, "DOUT", 300, 0, 200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, power, "VDD", 0, -300, 0, -200
-            pin: 4, input, "DIN", -300, 0, -200, 0
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "DOUT", "output", 300, 0, 200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "VDD", "power_input", 0, -300, 0, -200
+            pin: 4, "DIN", "input", -300, 0, -200, 0
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             description: "RGB LED with integrated controller, 5mm/8mm LED package"
             datasheet: "https://www.adafruit.com/product/1938"
@@ -1749,15 +1749,15 @@ def QLS6ANegativeFKW():
     return create component:
         pins: 6
         display: create graphic (params):
-            label: "R", -25, -171, anchor="center", vanchor="center"
-            label: "G", -21, 33, anchor="center", vanchor="center"
-            label: "B", -20, 236, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "R", -25, -171, anchor="middle", vanchor="middle"
+            label: "G", -21, 33, anchor="middle", vanchor="middle"
+            label: "B", -20, 236, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -300, 400, 600
             line: -200, 0, 200, 0
             line: -200, 200, 200, 200
             path: "M", -175, 0, "L", -175, -100, "L", 150, -100, "L", 150, 0
-            lineWidth: 10
+            line_width: 10
             path: "M", -150, -250, "L", -50, -200, "L", -150, -150, "L", -150, -250
             path: "M", -150, -50, "L", -150, 50, "L", -50, 0, "L", -150, -50
             path: "M", -150, 150, "L", -150, 250, "L", -50, 200, "L", -150, 150
@@ -1794,18 +1794,18 @@ def QLS6ANegativeFKW():
             path: "M", -60, -280, "L", -30, -290, "L", -40, -260
             path: "M", -60, -80, "L", -30, -90, "L", -40, -60
             path: "M", -60, 120, "L", -30, 110, "L", -40, 140
-            lineWidth: 10
+            line_width: 10
             circle: -175, 0, 10
             circle: -175, 200, 10
             circle: 150, 0, 10
             circle: 150, 200, 10
-            pin: 1, "AB", -300, 200, -200, 200
-            pin: 2, "KB", 300, 200, 200, 200
-            pin: 3, "AR", -300, -200, -200, -200
-            pin: 4, "KR", 300, -200, 200, -200
-            pin: 5, "AG", -300, 0, -200, 0
-            pin: 6, "KR", 300, 0, 200, 0
-            label: params.refdes, -200, -350, anchor="center", vanchor="center"
+            pin: 1, "AB", "passive", -300, 200, -200, 200, display_name=false
+            pin: 2, "KB", "passive", 300, 200, 200, 200, display_name=false
+            pin: 3, "AR", "passive", -300, -200, -200, -200, display_name=false
+            pin: 4, "KR", "passive", 300, -200, 200, -200, display_name=false
+            pin: 5, "AG", "passive", -300, 0, -200, 0, display_name=false
+            pin: 6, "KR", "passive", 300, 0, 200, 0, display_name=false
+            label: params.refdes, -200, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_Cree-PLCC6_4.7x1.5mm"
             description: "Cree PLCC6 3 in 1 SMD LED with zener protection, PLCC-6"
@@ -1818,17 +1818,17 @@ def SFH4356P():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -100, -50, -100, 50
             path: "M", -95, -65, "L", -35, -125, "L", -35, -105, "L", -35, -125, "L", -55, -125
             path: "M", -45, -65, "L", 15, -125, "L", 15, -105
-            lineWidth: 10
+            line_width: 10
             path: "M", 0, -50, "L", -100, 0, "L", 0, 50, "L", 0, -50
             line: 0, 0, -100, 0
             line: 15, -125, -5, -125
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_THT:LED_D3.0mm_IRBlack"
             description: "Infrared LED , 3mm LED package"
@@ -1841,17 +1841,17 @@ def SFH460():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -100, -50, -100, 50
             path: "M", -95, -65, "L", -35, -125, "L", -35, -105, "L", -35, -125, "L", -55, -125
             path: "M", -45, -65, "L", 15, -125, "L", 15, -105
-            lineWidth: 10
+            line_width: 10
             path: "M", 0, -50, "L", 0, 50, "L", -100, 0, "L", 0, -50
             line: 0, 0, -100, 0
             line: 15, -125, -5, -125
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-18-2_Window"
             description: "GaAlAs Infrared LED, TO-18 package"
@@ -1864,17 +1864,17 @@ def SFH482():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: -100, -50, -100, 50
             path: "M", -95, -65, "L", -35, -125, "L", -35, -105, "L", -35, -125, "L", -55, -125
             path: "M", -45, -65, "L", 15, -125, "L", 15, -105
-            lineWidth: 10
+            line_width: 10
             path: "M", 0, -50, "L", 0, 50, "L", -100, 0, "L", 0, -50
             line: 0, 0, -100, 0
             line: 15, -125, -5, -125
-            pin: 1, "K", -200, 0, -100, 0
-            pin: 2, "A", 100, 0, 0, 0
-            label: params.refdes, 20, -70, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -200, 0, -100, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 100, 0, 0, 0, display_name=false, display_id=false
+            label: params.refdes, 20, -70, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-18-2_Window"
             description: "GaAlAs Infrared LED (880 nm), TO-18 package"
@@ -1887,8 +1887,8 @@ def SK6805():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -1897,11 +1897,11 @@ def SK6805():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, output, "DOUT", 300, 0, 200, 0
-            pin: 2, power, "VSS", 0, 300, 0, 200
-            pin: 3, input, "DIN", -300, 0, -200, 0
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "DOUT", "output", 300, 0, 200, 0
+            pin: 2, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 3, "DIN", "input", -300, 0, -200, 0
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm"
             description: "RGB LED with integrated controller"
@@ -1914,8 +1914,8 @@ def SK6812():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -1924,11 +1924,11 @@ def SK6812():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, power, "VSS", 0, 300, 0, 200
-            pin: 2, input, "DIN", -300, 0, -200, 0
-            pin: 3, power, "VDD", 0, -300, 0, -200
-            pin: 4, output, "DOUT", 300, 0, 200, 0
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 2, "DIN", "input", -300, 0, -200, 0
+            pin: 3, "VDD", "power_input", 0, -300, 0, -200
+            pin: 4, "DOUT", "output", 300, 0, 200, 0
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_SK6812_PLCC4_5.0x5.0mm_P3.2mm"
             description: "RGB LED with integrated controller"
@@ -1941,8 +1941,8 @@ def SK6812MINI():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -1951,11 +1951,11 @@ def SK6812MINI():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, output, "DOUT", 300, 0, 200, 0
-            pin: 2, power, "VSS", 0, 300, 0, 200
-            pin: 3, input, "DIN", -300, 0, -200, 0
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "DOUT", "output", 300, 0, 200, 0
+            pin: 2, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 3, "DIN", "input", -300, 0, -200, 0
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm"
             description: "RGB LED with integrated controller"
@@ -1968,23 +1968,23 @@ def SMLVN6RGB():
     return create component:
         pins: 6
         display: create graphic (params):
-            label: "B", 75, -150, anchor="center", vanchor="center"
-            label: "R", 75, 50, anchor="center", vanchor="center"
-            label: "G", 75, 250, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "B", 75, -150, anchor="middle", vanchor="middle"
+            label: "R", 75, 50, anchor="middle", vanchor="middle"
+            label: "G", 75, 250, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -110, -330, 220, 630
             rect: -50, -250, 0, 0
             rect: -50, -250, 0, 100
             rect: -50, -50, 0, 0
             rect: -50, -50, 0, 100
-            lineWidth: 10
+            line_width: 10
             path: "M", -50, -250, "L", -50, -150, "L", 50, -200, "L", -50, -250
             line: -50, -200, -100, -200
-            lineWidth: 10
+            line_width: 10
             path: "M", -50, -50, "L", -50, 50, "L", 50, 0, "L", -50, -50
             line: -50, 0, -100, 0
             line: -50, 0, 50, 0
-            lineWidth: 10
+            line_width: 10
             path: "M", -50, 150, "L", -50, 250, "L", 50, 200, "L", -50, 150
             line: -50, 200, -100, 200
             path: "M", 0, -250, "L", -60, -310, "L", -30, -310, "L", -60, -310, "L", -60, -280
@@ -1993,26 +1993,26 @@ def SMLVN6RGB():
             path: "M", 40, -250, "L", -20, -310, "L", 10, -310, "L", -20, -310, "L", -20, -280
             path: "M", 40, -50, "L", -20, -110, "L", 10, -110, "L", -20, -110, "L", -20, -80
             path: "M", 40, 150, "L", -20, 90, "L", 10, 90, "L", -20, 90, "L", -20, 120
-            lineWidth: 10
+            line_width: 10
             line: 50, -250, 50, -150
             path: "M", 50, -250, "L", 50, -150, "L", 50, -150
             line: 50, -200, -50, -200
             line: 50, -200, 100, -200
-            lineWidth: 10
+            line_width: 10
             line: 50, -50, 50, 50
             path: "M", 50, -50, "L", 50, 50, "L", 50, 50
             line: 50, 0, 100, 0
-            lineWidth: 10
+            line_width: 10
             line: 50, 150, 50, 250
             line: 50, 200, -50, 200
             line: 50, 200, 100, 200
-            pin: 1, "BA", -200, -200, -100, -200
-            pin: 2, "RA", -200, 0, -100, 0
-            pin: 3, "GA", -200, 200, -100, 200
-            pin: 4, "GK", 200, 200, 100, 200
-            pin: 5, "RK", 200, 0, 100, 0
-            pin: 6, "BK", 200, -200, 100, -200
-            label: params.refdes, 0, -500, anchor="center", vanchor="center"
+            pin: 1, "BA", "passive", -200, -200, -100, -200, display_name=false
+            pin: 2, "RA", "passive", -200, 0, -100, 0, display_name=false
+            pin: 3, "GA", "passive", -200, 200, -100, 200, display_name=false
+            pin: 4, "GK", "passive", 200, 200, 100, 200, display_name=false
+            pin: 5, "RK", "passive", 200, 0, 100, 0, display_name=false
+            pin: 6, "BK", "passive", 200, -200, 100, -200, display_name=false
+            label: params.refdes, 0, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_ROHM_SMLVN6"
             description: "High Brightness Tri-Color LED, RGB, 3.5x2.8mm"
@@ -2025,8 +2025,8 @@ def WS2812B():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -2035,11 +2035,11 @@ def WS2812B():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, power, "VDD", 0, -300, 0, -200
-            pin: 2, output, "DOUT", 300, 0, 200, 0
-            pin: 3, power, "VSS", 0, 300, 0, 200
-            pin: 4, input, "DIN", -300, 0, -200, 0
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -300, 0, -200
+            pin: 2, "DOUT", "output", 300, 0, 200, 0
+            pin: 3, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 4, "DIN", "input", -300, 0, -200, 0
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
             description: "RGB LED with integrated controller"
@@ -2052,8 +2052,8 @@ def WS2812BNegative2020():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -2062,11 +2062,11 @@ def WS2812BNegative2020():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, output, "DOUT", 300, 0, 200, 0
-            pin: 2, power, "VSS", 0, 300, 0, 200
-            pin: 3, input, "DIN", -300, 0, -200, 0
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "DOUT", "output", 300, 0, 200, 0
+            pin: 2, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 3, "DIN", "input", -300, 0, -200, 0
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
             description: "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
@@ -2079,8 +2079,8 @@ def WS2812S():
     return create component:
         pins: 5
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -2089,12 +2089,12 @@ def WS2812S():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, output, "DOUT", 300, 0, 200, 0
-            pin: 2, input, "DIN", -300, 0, -200, 0
-            pin: 3, power, "VCC", 0, -300, 0, -200
-            pin: 5, power, "VDD", -100, -300, -100, -200
-            pin: 6, power, "VSS", 0, 300, 0, 200
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "DOUT", "output", 300, 0, 200, 0
+            pin: 2, "DIN", "input", -300, 0, -200, 0
+            pin: 3, "VCC", "power_input", 0, -300, 0, -200
+            pin: 5, "VDD", "power_input", -100, -300, -100, -200
+            pin: 6, "VSS", "power_reference", 0, 300, 0, 200
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm"
             description: "RGB LED with integrated controller"
@@ -2107,8 +2107,8 @@ def WS2813():
     return create component:
         pins: 6
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -2117,13 +2117,13 @@ def WS2813():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, power, "VCC", 0, -300, 0, -200
-            pin: 2, power, "VDD", -100, -300, -100, -200
-            pin: 3, output, "DOUT", 300, 0, 200, 0
-            pin: 4, input, "DIN", -300, 0, -200, 0
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 6, input, "BIN", -300, 100, -200, 100
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -300, 0, -200
+            pin: 2, "VDD", "power_input", -100, -300, -100, -200
+            pin: 3, "DOUT", "output", 300, 0, 200, 0
+            pin: 4, "DIN", "input", -300, 0, -200, 0
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 6, "BIN", "input", -300, 100, -200, 100
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm"
             description: "RGB LED with integrated controller"
@@ -2136,8 +2136,8 @@ def WS2822S():
     return create component:
         pins: 6
         display: create graphic (params):
-            label: "RGB", 90, 165, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "RGB", 90, 165, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -200, -200, 400, 400
             line: 50, 100, 70, 100
             line: 50, 140, 70, 140
@@ -2146,13 +2146,13 @@ def WS2822S():
             path: "M", 145, 40, "L", 145, 140, "L", 145, 160
             path: "M", 185, 60, "L", 105, 60, "L", 145, 140, "L", 185, 60
             line: 185, 140, 105, 140
-            pin: 1, input, "DAI", -300, 100, -200, 100
-            pin: 2, input, "ADRI", -300, 0, -200, 0
-            pin: 3, power, "VCC", 0, -300, 0, -200
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, output, "ADRO", 300, 0, 200, 0
-            pin: 6, power, "VDD", -100, -300, -100, -200
-            label: params.refdes, 200, -225, anchor="center", vanchor="center"
+            pin: 1, "DAI", "input", -300, 100, -200, 100
+            pin: 2, "ADRI", "input", -300, 0, -200, 0
+            pin: 3, "VCC", "power_input", 0, -300, 0, -200
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "ADRO", "output", 300, 0, 200, 0
+            pin: 6, "VDD", "power_input", -100, -300, -100, -200
+            label: params.refdes, 200, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm"
             description: "RGB LED with integrated controller"

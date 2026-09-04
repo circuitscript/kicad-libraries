@@ -5,7 +5,7 @@ def ACPLNegativeC790():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             line: -300, -200, -170, -200
             line: -300, 200, -170, 200
@@ -25,15 +25,15 @@ def ACPLNegativeC790():
             path: "M", 250, 0, "L", 60, 190, "L", 60, -190, "L", 250, 0
             line: 300, -100, 150, -100
             line: 300, 100, 150, 100
-            pin: 1, power, "VDD1", -100, -400, -100, -300
-            pin: 2, input, "IN+", -400, -200, -300, -200
-            pin: 3, input, "IN-", -400, 200, -300, 200
-            pin: 4, power, "GND1", -100, 400, -100, 300
-            pin: 5, power, "GND2", 100, 400, 100, 300
-            pin: 6, output, "OUT-", 400, 100, 300, 100
-            pin: 7, output, "OUT+", 400, -100, 300, -100
-            pin: 8, power, "VDD2", 100, -400, 100, -300
-            label: params.refdes, -200, -425, anchor="center", vanchor="center"
+            pin: 1, "VDD1", "power_input", -100, -400, -100, -300, display_name=false
+            pin: 2, "IN+", "input", -400, -200, -300, -200, display_name=false
+            pin: 3, "IN-", "input", -400, 200, -300, 200, display_name=false
+            pin: 4, "GND1", "power_reference", -100, 400, -100, 300, display_name=false
+            pin: 5, "GND2", "power_reference", 100, 400, 100, 300, display_name=false
+            pin: 6, "OUT-", "output", 400, 100, 300, 100, display_name=false
+            pin: 7, "OUT+", "output", 400, -100, 300, -100, display_name=false
+            pin: 8, "VDD2", "power_input", 100, -400, 100, -300, display_name=false
+            label: params.refdes, -200, -425, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSO-8_6.8x5.9mm_P1.27mm_Clearance8mm"
             description: "Precision Isolation Amplifer, ±3% Gain Tolerance, Bandwidth 200kHz, SSO-8"
@@ -50,10 +50,10 @@ def ACPLNegativeC870():
             path: "M", -210, 200, "L", -210, 270, "L", -100, 270
             line: -170, 200, -210, 200
             circle: -100, 270, 7
-            label: "IN", -150, -200, anchor="center", vanchor="center"
-            label: "GND", -150, 185, anchor="center", vanchor="center"
-            label: "SHDN", -120, 0, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "IN", -150, -200, anchor="middle", vanchor="middle"
+            label: "GND", -150, 185, anchor="middle", vanchor="middle"
+            label: "SHDN", -120, 0, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -300, -300, 600, 600
             line: -300, -200, -170, -200
             path: "M", -170, 250, "L", -30, 110, "L", -30, -110, "L", -170, -250, "L", -170, 250
@@ -69,15 +69,15 @@ def ACPLNegativeC870():
             path: "M", 250, 0, "L", 60, 190, "L", 60, -190, "L", 250, 0
             line: 300, -100, 150, -100
             line: 300, 100, 150, 100
-            pin: 1, power, "VDD1", -100, -400, -100, -300
-            pin: 2, input, "IN", -400, -200, -300, -200
-            pin: 3, input, "IN-", -400, 0, -300, 0
-            pin: 4, power, "GND1", -100, 400, -100, 300
-            pin: 5, power, "GND2", 100, 400, 100, 300
-            pin: 6, output, "OUT-", 400, 100, 300, 100
-            pin: 7, output, "OUT+", 400, -100, 300, -100
-            pin: 8, power, "VDD2", 100, -400, 100, -300
-            label: params.refdes, -200, -425, anchor="center", vanchor="center"
+            pin: 1, "VDD1", "power_input", -100, -400, -100, -300, display_name=false
+            pin: 2, "IN", "input", -400, -200, -300, -200, display_name=false
+            pin: 3, "IN-", "input", -400, 0, -300, 0, display_name=false
+            pin: 4, "GND1", "power_reference", -100, 400, -100, 300, display_name=false
+            pin: 5, "GND2", "power_reference", 100, 400, 100, 300, display_name=false
+            pin: 6, "OUT-", "output", 400, 100, 300, 100, display_name=false
+            pin: 7, "OUT+", "output", 400, -100, 300, -100, display_name=false
+            pin: 8, "VDD2", "power_input", 100, -400, 100, -300, display_name=false
+            label: params.refdes, -200, -425, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSO-8_6.8x5.9mm_P1.27mm_Clearance8mm"
             description: "Precision Optycally Isolated Voltage Sensor, ±3% Gain Tolerance, Bandwidth 100kHz, SSO-8"
@@ -90,7 +90,7 @@ def AMC1100DWV():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             line: -300, -200, -170, -200
             line: -300, 200, -170, 200
@@ -110,15 +110,15 @@ def AMC1100DWV():
             path: "M", 250, 0, "L", 60, 190, "L", 60, -190, "L", 250, 0
             line: 300, -100, 150, -100
             line: 300, 100, 150, 100
-            pin: 1, power, "VDD1", -100, -400, -100, -300
-            pin: 2, input, "VINP", -400, -200, -300, -200
-            pin: 3, input, "VINN", -400, 200, -300, 200
-            pin: 4, power, "GND1", -100, 400, -100, 300
-            pin: 5, power, "GND2", 100, 400, 100, 300
-            pin: 6, output, "VOUTN", 400, 100, 300, 100
-            pin: 7, output, "VOUTP", 400, -100, 300, -100
-            pin: 8, power, "VDD2", 100, -400, 100, -300
-            label: params.refdes, -280, -360, anchor="center", vanchor="center"
+            pin: 1, "VDD1", "power_input", -100, -400, -100, -300, display_name=false
+            pin: 2, "VINP", "input", -400, -200, -300, -200, display_name=false
+            pin: 3, "VINN", "input", -400, 200, -300, 200, display_name=false
+            pin: 4, "GND1", "power_reference", -100, 400, -100, 300, display_name=false
+            pin: 5, "GND2", "power_reference", 100, 400, 100, 300, display_name=false
+            pin: 6, "VOUTN", "output", 400, 100, 300, 100, display_name=false
+            pin: 7, "VOUTP", "output", 400, -100, 300, -100, display_name=false
+            pin: 8, "VDD2", "power_input", 100, -400, 100, -300, display_name=false
+            label: params.refdes, -280, -360, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_7.5x5.85mm_P1.27mm"
             description: "Fully-differential isolated amplifier, fixed gain = 8, peak isolation voltage 4250V, transient immunity 2.5kV/us, UL1577/IEC60747-5-2 approved, SOIC-8"
@@ -134,7 +134,7 @@ def AMC1351DWV():
             path: "M", -210, 200, "L", -210, 270, "L", -100, 270
             line: -170, 200, -210, 200
             circle: -100, 270, 7
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             path: "M", -300, 0, "L", -230, 0, "L", -230, -200, "L", -170, -200
             path: "M", -170, 250, "L", -30, 110, "L", -30, -110, "L", -170, -250, "L", -170, 250
@@ -153,14 +153,14 @@ def AMC1351DWV():
             path: "M", 250, 0, "L", 60, 190, "L", 60, -190, "L", 250, 0
             line: 300, -100, 150, -100
             line: 300, 100, 150, 100
-            pin: 1, power, "VDD1", -100, -400, -100, -300
-            pin: 2, input, "IN", -400, 0, -300, 0
-            pin: 3, power, "GND1", -100, 400, -100, 300
-            pin: 5, power, "GND2", 100, 400, 100, 300
-            pin: 6, output, "OUTN", 400, 100, 300, 100
-            pin: 7, output, "OUTP", 400, -100, 300, -100
-            pin: 8, power, "VDD2", 100, -400, 100, -300
-            label: params.refdes, -280, -340, anchor="center", vanchor="center"
+            pin: 1, "VDD1", "power_input", -100, -400, -100, -300, display_name=false
+            pin: 2, "IN", "input", -400, 0, -300, 0, display_name=false
+            pin: 3, "GND1", "power_reference", -100, 400, -100, 300, display_name=false
+            pin: 5, "GND2", "power_reference", 100, 400, 100, 300, display_name=false
+            pin: 6, "OUTN", "output", 400, 100, 300, 100, display_name=false
+            pin: 7, "OUTP", "output", 400, -100, 300, -100, display_name=false
+            pin: 8, "VDD2", "power_input", 100, -400, 100, -300, display_name=false
+            label: params.refdes, -280, -340, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_7.5x5.85mm_P1.27mm"
             description: "Precision Reinforced Isolated Amplifier, 5V Input, 300 kHz Bandwidth, 0.4V/V, 0.2% Gain Tolerance, Differential Output, SOIC-8"
@@ -173,7 +173,7 @@ def AMC3330():
     return create component:
         pins: 15
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -600, 1200, 1200
             line: 0, -600, 0, -550
             line: 0, -530, 0, -480
@@ -192,22 +192,22 @@ def AMC3330():
             line: 0, 380, 0, 430
             line: 0, 450, 0, 500
             line: 0, 520, 0, 570
-            pin: 1, power, "DCDC_OUT", -700, -500, -600, -500
-            pin: 2, power, "DCDC_HGND", -700, -300, -600, -300
-            pin: 3, power, "HLDO_IN", -700, -100, -600, -100
-            pin: 5, power, "HLDO_OUT", -700, 0, -600, 0
-            pin: 6, input, "INP", -700, 200, -600, 200
-            pin: 7, input, "INN", -700, 500, -600, 500
-            pin: 8, power, "HGND", -200, 700, -200, 600
-            pin: 9, power, "GND", 200, 700, 200, 600
-            pin: 10, output, "OUTN", 700, 500, 600, 500
-            pin: 11, output, "OUTP", 700, 200, 600, 200
-            pin: 12, power, "VDD", 200, -700, 200, -600
-            pin: 13, power, "LDO_OUT", 700, -500, 600, -500
-            pin: 14, output, "DIAG", 700, 0, 600, 0
-            pin: 15, power, "DCDC_GND", 700, -200, 600, -200
-            pin: 16, power, "DCDC_IN", 700, -400, 600, -400
-            label: params.refdes, -50, -900, anchor="center", vanchor="center"
+            pin: 1, "DCDC_OUT", "power_output", -700, -500, -600, -500
+            pin: 2, "DCDC_HGND", "power_output", -700, -300, -600, -300
+            pin: 3, "HLDO_IN", "power_input", -700, -100, -600, -100
+            pin: 5, "HLDO_OUT", "power_output", -700, 0, -600, 0
+            pin: 6, "INP", "input", -700, 200, -600, 200
+            pin: 7, "INN", "input", -700, 500, -600, 500
+            pin: 8, "HGND", "power_input", -200, 700, -200, 600
+            pin: 9, "GND", "power_reference", 200, 700, 200, 600
+            pin: 10, "OUTN", "output", 700, 500, 600, 500
+            pin: 11, "OUTP", "output", 700, 200, 600, 200
+            pin: 12, "VDD", "power_input", 200, -700, 200, -600
+            pin: 13, "LDO_OUT", "power_output", 700, -500, 600, -500
+            pin: 14, "DIAG", "output", 700, 0, 600, 0
+            pin: 15, "DCDC_GND", "power_input", 700, -200, 600, -200
+            pin: 16, "DCDC_IN", "power_input", 700, -400, 600, -400
+            label: params.refdes, -50, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Reinforced Isolated Amplifier With Integrated DC/DC Converter, SOIC-16W"
@@ -220,15 +220,15 @@ def IL300():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -350, 400, 700
             path: "M", -200, -300, "L", -100, -300, "L", -100, -100, "L", -200, -100
             path: "M", -200, 100, "L", -100, 100, "L", -100, 300, "L", -200, 300
             path: "M", -130, -230, "L", -70, -230, "L", -100, -170, "L", -130, -230
-            lineWidth: 10
+            line_width: 10
             line: -130, 170, -70, 170
             path: "M", -130, 230, "L", -100, 170, "L", -70, 230, "L", -130, 230
-            lineWidth: 10
+            line_width: 10
             line: -70, -170, -130, -170
             line: -55, -195, -25, -165
             path: "M", -55, -165, "L", -25, -135, "L", -35, -155, "L", -45, -145, "L", -25, -135
@@ -252,7 +252,7 @@ def IL300():
             line: 20, -55, 50, -25
             path: "M", 20, -25, "L", 50, 5, "L", 40, -15, "L", 30, -5, "L", 50, 5
             path: "M", 50, -25, "L", 40, -45, "L", 30, -35, "L", 50, -25
-            lineWidth: 10
+            line_width: 10
             line: 70, -30, 130, -30
             path: "M", 130, 30, "L", 70, 30, "L", 100, -30, "L", 130, 30
             path: "M", 200, -200, "L", 100, -200, "L", 100, 200, "L", 200, 200
@@ -262,7 +262,7 @@ def IL300():
             pin: 4, -300, 300, -200, 300
             pin: 5, 300, 200, 200, 200
             pin: 6, 300, -200, 200, -200
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             description: "Isolated Linear Photocoupler, High Gain, Wideband, DIP8/SMD-DIP8"
             datasheet: "http://www.vishay.com/docs/83622/il300.pdf"
@@ -275,9 +275,9 @@ def ISO224xDWV():
         pins: 8
         display: create graphic (params):
             circle: -100, 290, 5
-            label: "IN", -170, -190, anchor="center", vanchor="center"
-            label: "GND", -170, 180, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "IN", -170, -190, anchor="middle", vanchor="middle"
+            label: "GND", -170, 180, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -300, -300, 600, 600
             path: "M", -300, -100, "L", -260, -100, "L", -260, -190, "L", -190, -190
             path: "M", -190, 250, "L", -50, 110, "L", -50, -110, "L", -190, -250, "L", -190, 250
@@ -293,24 +293,24 @@ def ISO224xDWV():
             path: "M", 240, 0, "L", 50, 190, "L", 50, -190, "L", 240, 0
             line: 300, -100, 140, -100
             line: 300, 100, 140, 100
-            lineWidth: 4
+            line_width: 4
             path: "M", -190, 180, "L", -215, 180, "L", -215, 290, "L", -100, 290
             line: -30, -300, -30, 300
             line: 30, -300, 30, 300
-            label: "VCAP", -250, 100, anchor="center", vanchor="center"
-            label: "VDD1", -160, -270, anchor="center", vanchor="center"
-            label: "GND1", -160, 270, anchor="center", vanchor="center"
-            label: "VDD2", 160, -270, anchor="center", vanchor="center"
-            label: "GND2", 160, 270, anchor="center", vanchor="center"
-            pin: 1, "VCAP", -400, 100, -300, 100
-            pin: 2, input, "IN", -400, -100, -300, -100
-            pin: 3, power, "VDD1", -100, -400, -100, -300
-            pin: 4, power, "GND1", -100, 400, -100, 300
-            pin: 5, power, "GND2", 100, 400, 100, 300
-            pin: 6, output, "OUTN", 400, 100, 300, 100
-            pin: 7, output, "OUTP", 400, -100, 300, -100
-            pin: 8, power, "VDD2", 100, -400, 100, -300
-            label: params.refdes, -280, -340, anchor="center", vanchor="center"
+            label: "VCAP", -250, 100, anchor="middle", vanchor="middle"
+            label: "VDD1", -160, -270, anchor="middle", vanchor="middle"
+            label: "GND1", -160, 270, anchor="middle", vanchor="middle"
+            label: "VDD2", 160, -270, anchor="middle", vanchor="middle"
+            label: "GND2", 160, 270, anchor="middle", vanchor="middle"
+            pin: 1, "VCAP", "passive", -400, 100, -300, 100, display_name=false
+            pin: 2, "IN", "input", -400, -100, -300, -100, display_name=false
+            pin: 3, "VDD1", "power_input", -100, -400, -100, -300, display_name=false
+            pin: 4, "GND1", "power_reference", -100, 400, -100, 300, display_name=false
+            pin: 5, "GND2", "power_reference", 100, 400, 100, 300, display_name=false
+            pin: 6, "OUTN", "output", 400, 100, 300, 100, display_name=false
+            pin: 7, "OUTP", "output", 400, -100, 300, -100, display_name=false
+            pin: 8, "VDD2", "power_input", 100, -400, 100, -300, display_name=false
+            label: params.refdes, -280, -340, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_7.5x5.85mm_P1.27mm"
             description: "Precision Isolated Amplifier, 7071V-Peak Isolation, ±12V Single-Ended Input, ±4V Differential Output, 0.4V/V, 4.5-18V Single Supply on High-Side, SOIC-8"

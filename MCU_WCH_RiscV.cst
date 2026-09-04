@@ -5,25 +5,25 @@ def CH32V003AxMx():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, io, "PC1", -400, -300, -300, -300
-            pin: 2, io, "PC2", -400, -200, -300, -200
-            pin: 3, io, "PC3", -400, -100, -300, -100
-            pin: 4, io, "PC4", -400, 0, -300, 0
-            pin: 5, io, "PC6", -400, 100, -300, 100
-            pin: 6, io, "PC7", -400, 200, -300, 200
-            pin: 7, io, "PD1", 400, -400, 300, -400
-            pin: 8, io, "PD4", 400, -300, 300, -300
-            pin: 9, io, "PD5", 400, -200, 300, -200
-            pin: 10, io, "PD6", 400, -100, 300, -100
-            pin: 11, io, "PD7", 400, 0, 300, 0
-            pin: 12, io, "PA1", 400, 300, 300, 300
-            pin: 13, io, "PA2", 400, 400, 300, 400
-            pin: 14, power, "VSS", 0, 600, 0, 500
-            pin: 15, power, "VDD", 0, -600, 0, -500
-            pin: 16, io, "PC0", -400, -400, -300, -400
-            label: params.refdes, -300, -600, anchor="center", vanchor="center"
+            pin: 1, "PC1", "io", -400, -300, -300, -300
+            pin: 2, "PC2", "io", -400, -200, -300, -200
+            pin: 3, "PC3", "io", -400, -100, -300, -100
+            pin: 4, "PC4", "io", -400, 0, -300, 0
+            pin: 5, "PC6", "io", -400, 100, -300, 100
+            pin: 6, "PC7", "io", -400, 200, -300, 200
+            pin: 7, "PD1", "io", 400, -400, 300, -400
+            pin: 8, "PD4", "io", 400, -300, 300, -300
+            pin: 9, "PD5", "io", 400, -200, 300, -200
+            pin: 10, "PD6", "io", 400, -100, 300, -100
+            pin: 11, "PD7", "io", 400, 0, 300, 0
+            pin: 12, "PA1", "io", 400, 300, 300, 300
+            pin: 13, "PA2", "io", 400, 400, 300, 400
+            pin: 14, "VSS", "power_reference", 0, 600, 0, 500
+            pin: 15, "VDD", "power_input", 0, -600, 0, -500
+            pin: 16, "PC0", "io", -400, -400, -300, -400
+            label: params.refdes, -300, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:STC_SOP-16_3.9x9.9mm_P1.27mm"
             description: "CH32V003 series are industrial-grade general-purpose microcontrollers designed based on 32-bit RISC-V instruction set and architecture. It adopts QingKe V2A core, RV32EC instruction set, and supports 2 levels of interrupt nesting. The series are mounted with rich peripheral interfaces and function modules. Its internal organizational structure meets the low-cost and low-power embedded application scenarios."
@@ -36,29 +36,29 @@ def CH32V003FxPx():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
-            pin: 1, io, "PD4", 400, -100, 300, -100
-            pin: 2, io, "PD5", 400, 0, 300, 0
-            pin: 3, io, "PD6", 400, 100, 300, 100
-            pin: 4, io, "PD7", 400, 200, 300, 200
-            pin: 5, io, "PA1", 400, 400, 300, 400
-            pin: 6, io, "PA2", 400, 500, 300, 500
-            pin: 7, power, "VSS", 0, 700, 0, 600
-            pin: 8, io, "PD0", 400, -500, 300, -500
-            pin: 9, power, "VDD", 0, -700, 0, -600
-            pin: 10, io, "PC0", -400, -500, -300, -500
-            pin: 11, io, "PC1", -400, -400, -300, -400
-            pin: 12, io, "PC2", -400, -300, -300, -300
-            pin: 13, io, "PC3", -400, -200, -300, -200
-            pin: 14, io, "PC4", -400, -100, -300, -100
-            pin: 15, io, "PC5", -400, 0, -300, 0
-            pin: 16, io, "PC6", -400, 100, -300, 100
-            pin: 17, io, "PC7", -400, 200, -300, 200
-            pin: 18, io, "PD1", 400, -400, 300, -400
-            pin: 19, io, "PD2", 400, -300, 300, -300
-            pin: 20, io, "PD3", 400, -200, 300, -200
-            label: params.refdes, -300, -700, anchor="center", vanchor="center"
+            pin: 1, "PD4", "io", 400, -100, 300, -100
+            pin: 2, "PD5", "io", 400, 0, 300, 0
+            pin: 3, "PD6", "io", 400, 100, 300, 100
+            pin: 4, "PD7", "io", 400, 200, 300, 200
+            pin: 5, "PA1", "io", 400, 400, 300, 400
+            pin: 6, "PA2", "io", 400, 500, 300, 500
+            pin: 7, "VSS", "power_reference", 0, 700, 0, 600
+            pin: 8, "PD0", "io", 400, -500, 300, -500
+            pin: 9, "VDD", "power_input", 0, -700, 0, -600
+            pin: 10, "PC0", "io", -400, -500, -300, -500
+            pin: 11, "PC1", "io", -400, -400, -300, -400
+            pin: 12, "PC2", "io", -400, -300, -300, -300
+            pin: 13, "PC3", "io", -400, -200, -300, -200
+            pin: 14, "PC4", "io", -400, -100, -300, -100
+            pin: 15, "PC5", "io", -400, 0, -300, 0
+            pin: 16, "PC6", "io", -400, 100, -300, 100
+            pin: 17, "PC7", "io", -400, 200, -300, 200
+            pin: 18, "PD1", "io", 400, -400, 300, -400
+            pin: 19, "PD2", "io", 400, -300, 300, -300
+            pin: 20, "PD3", "io", 400, -200, 300, -200
+            label: params.refdes, -300, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "CH32V003 series are industrial-grade general-purpose microcontrollers designed based on 32-bit RISC-V instruction set and architecture. It adopts QingKe V2A core, RV32EC instruction set, and supports 2 levels of interrupt nesting. The series are mounted with rich peripheral interfaces and function modules. Its internal organizational structure meets the low-cost and low-power embedded application scenarios."
@@ -71,29 +71,29 @@ def CH32V003FxUx():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
-            pin: 1, io, "PD7", 400, 200, 300, 200
-            pin: 2, io, "PA1", 400, 400, 300, 400
-            pin: 3, io, "PA2", 400, 500, 300, 500
-            pin: 4, power, "VSS", 0, 700, 0, 600
-            pin: 5, io, "PD0", 400, -500, 300, -500
-            pin: 6, power, "VDD", 0, -700, 0, -600
-            pin: 7, io, "PC0", -400, -500, -300, -500
-            pin: 8, io, "PC1", -400, -400, -300, -400
-            pin: 9, io, "PC2", -400, -300, -300, -300
-            pin: 10, io, "PC3", -400, -200, -300, -200
-            pin: 11, io, "PC4", -400, -100, -300, -100
-            pin: 12, io, "PC5", -400, 0, -300, 0
-            pin: 13, io, "PC6", -400, 100, -300, 100
-            pin: 14, io, "PC7", -400, 200, -300, 200
-            pin: 15, io, "PD1", 400, -400, 300, -400
-            pin: 16, io, "PD2", 400, -300, 300, -300
-            pin: 17, io, "PD3", 400, -200, 300, -200
-            pin: 18, io, "PD4", 400, -100, 300, -100
-            pin: 19, io, "PD5", 400, 0, 300, 0
-            pin: 20, io, "PD6", 400, 100, 300, 100
-            label: params.refdes, -300, -700, anchor="center", vanchor="center"
+            pin: 1, "PD7", "io", 400, 200, 300, 200
+            pin: 2, "PA1", "io", 400, 400, 300, 400
+            pin: 3, "PA2", "io", 400, 500, 300, 500
+            pin: 4, "VSS", "power_reference", 0, 700, 0, 600
+            pin: 5, "PD0", "io", 400, -500, 300, -500
+            pin: 6, "VDD", "power_input", 0, -700, 0, -600
+            pin: 7, "PC0", "io", -400, -500, -300, -500
+            pin: 8, "PC1", "io", -400, -400, -300, -400
+            pin: 9, "PC2", "io", -400, -300, -300, -300
+            pin: 10, "PC3", "io", -400, -200, -300, -200
+            pin: 11, "PC4", "io", -400, -100, -300, -100
+            pin: 12, "PC5", "io", -400, 0, -300, 0
+            pin: 13, "PC6", "io", -400, 100, -300, 100
+            pin: 14, "PC7", "io", -400, 200, -300, 200
+            pin: 15, "PD1", "io", 400, -400, 300, -400
+            pin: 16, "PD2", "io", 400, -300, 300, -300
+            pin: 17, "PD3", "io", 400, -200, 300, -200
+            pin: 18, "PD4", "io", 400, -100, 300, -100
+            pin: 19, "PD5", "io", 400, 0, 300, 0
+            pin: 20, "PD6", "io", 400, 100, 300, 100
+            label: params.refdes, -300, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm"
             description: "CH32V003 series are industrial-grade general-purpose microcontrollers designed based on 32-bit RISC-V instruction set and architecture. It adopts QingKe V2A core, RV32EC instruction set, and supports 2 levels of interrupt nesting. The series are mounted with rich peripheral interfaces and function modules. Its internal organizational structure meets the low-cost and low-power embedded application scenarios."
@@ -106,17 +106,17 @@ def CH32V003JxMx():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -200, 1200, 400
-            pin: 1, io, "PD6/PA1", 700, 0, 600, 0
-            pin: 2, power, "VSS", 0, 300, 0, 200
-            pin: 3, io, "PA2", 700, 100, 600, 100
-            pin: 4, power, "VDD", 0, -300, 0, -200
-            pin: 5, io, "PC1", -700, -100, -600, -100
-            pin: 6, io, "PC2", -700, 0, -600, 0
-            pin: 7, io, "PC4", -700, 100, -600, 100
-            pin: 8, io, "PD1/PD4/PD5", 700, -100, 600, -100
-            label: params.refdes, -600, -300, anchor="center", vanchor="center"
+            pin: 1, "PD6/PA1", "io", 700, 0, 600, 0
+            pin: 2, "VSS", "power_reference", 0, 300, 0, 200
+            pin: 3, "PA2", "io", 700, 100, 600, 100
+            pin: 4, "VDD", "power_input", 0, -300, 0, -200
+            pin: 5, "PC1", "io", -700, -100, -600, -100
+            pin: 6, "PC2", "io", -700, 0, -600, 0
+            pin: 7, "PC4", "io", -700, 100, -600, 100
+            pin: 8, "PD1/PD4/PD5", "io", 700, -100, 600, -100
+            label: params.refdes, -600, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:JEITA_SOIC-8_3.9x4.9mm_P1.27mm"
             description: "CH32V003 series are industrial-grade general-purpose microcontrollers designed based on 32-bit RISC-V instruction set and architecture. It adopts QingKe V2A core, RV32EC instruction set, and supports 2 levels of interrupt nesting. The series are mounted with rich peripheral interfaces and function modules. Its internal organizational structure meets the low-cost and low-power embedded application scenarios. JEITA SOIC-8 (SOP-8)"
@@ -129,22 +129,22 @@ def CH32V005D6U6():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, io, "PA1", 500, 200, 400, 200
-            pin: 2, io, "PA2", 500, 300, 400, 300
-            pin: 3, io, "PD0", 500, -300, 400, -300
-            pin: 4, power, "VDD", 0, -500, 0, -400
-            pin: 5, io, "PC0", -500, -300, -400, -300
-            pin: 6, io, "PC3", -500, -200, -400, -200
-            pin: 7, io, "PC4", -500, -100, -400, -100
-            pin: 8, io, "PC6", -500, 0, -400, 0
-            pin: 9, io, "PC7", -500, 100, -400, 100
-            pin: 10, io, "PD1", 500, -200, 400, -200
-            pin: 11, io, "PD4", 500, -100, 400, -100
-            pin: 12, io, "PD7", 500, 0, 400, 0
-            pin: 13, power, "VSS", 0, 500, 0, 400
-            label: params.refdes, -300, -480, anchor="center", vanchor="center"
+            pin: 1, "PA1", "io", 500, 200, 400, 200
+            pin: 2, "PA2", "io", 500, 300, 400, 300
+            pin: 3, "PD0", "io", 500, -300, 400, -300
+            pin: 4, "VDD", "power_input", 0, -500, 0, -400
+            pin: 5, "PC0", "io", -500, -300, -400, -300
+            pin: 6, "PC3", "io", -500, -200, -400, -200
+            pin: 7, "PC4", "io", -500, -100, -400, -100
+            pin: 8, "PC6", "io", -500, 0, -400, 0
+            pin: 9, "PC7", "io", -500, 100, -400, 100
+            pin: 10, "PD1", "io", 500, -200, 400, -200
+            pin: 11, "PD4", "io", 500, -100, 400, -100
+            pin: 12, "PD7", "io", 500, 0, 400, 0
+            pin: 13, "VSS", "power_reference", 0, 500, 0, 400
+            label: params.refdes, -300, -480, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:UQFN-12-1EP_2x2mm_P0.4mm_EP1.1x1.1mm"
             description: "QingKe 32-bit RISC-V core, 48MHz, 32KB Flash, 6KB RAM, 11 GPIO, UQFN-12"
@@ -157,55 +157,55 @@ def CH32V203CxTx():
     return create component:
         pins: 46
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1400, 1100, 2900
-            pin: 1, power, "VBAT", -100, -1500, -100, -1400
-            pin: 2, io, "PC13", -600, -600, -500, -600
-            pin: 3, io, "PC14", -600, -500, -500, -500
-            pin: 4, io, "PC15", -600, -400, -500, -400
-            pin: 5, io, "OSC_IN", -600, -900, -500, -900
-            pin: 6, io, "OSC_OUT", -600, -800, -500, -800
-            pin: 7, input, "~{RST}", -600, -1300, -500, -1300
-            pin: 8, power, "VSSA", 100, 1600, 100, 1500
-            pin: 9, power, "VDDA", 300, -1500, 300, -1400
-            pin: 10, io, "PA0", 700, -1300, 600, -1300
-            pin: 11, io, "PA1", 700, -1200, 600, -1200
-            pin: 12, io, "PA2", 700, -1100, 600, -1100
-            pin: 13, io, "PA3", 700, -1000, 600, -1000
-            pin: 14, io, "PA4", 700, -900, 600, -900
-            pin: 15, io, "PA5", 700, -800, 600, -800
-            pin: 16, io, "PA6", 700, -700, 600, -700
-            pin: 17, io, "PA7", 700, -600, 600, -600
-            pin: 18, io, "PB0", -600, -200, -500, -200
-            pin: 19, io, "PB1", -600, -100, -500, -100
-            pin: 20, io, "PB2", -600, 0, -500, 0
-            pin: 21, io, "PB10", -600, 800, -500, 800
-            pin: 22, io, "PB11", -600, 900, -500, 900
-            pin: 23, power, "VSS", 0, 1600, 0, 1500
-            pin: 24, power, "VDD_VIO", 0, -1500, 0, -1400
-            pin: 25, io, "PB12", -600, 1000, -500, 1000
-            pin: 26, io, "PB13", -600, 1100, -500, 1100
-            pin: 27, io, "PB14", -600, 1200, -500, 1200
-            pin: 28, io, "PB15", -600, 1300, -500, 1300
-            pin: 29, io, "PA8", 700, -500, 600, -500
-            pin: 30, io, "PA9", 700, -400, 600, -400
-            pin: 31, io, "PA10", 700, -300, 600, -300
-            pin: 32, io, "PA11", 700, -200, 600, -200
-            pin: 33, io, "PA12", 700, -100, 600, -100
-            pin: 34, io, "SWDIO", 700, 0, 600, 0
-            pin: 36, power, "VDD", 100, -1500, 100, -1400
-            pin: 37, io, "SWCLK", 700, 100, 600, 100
-            pin: 38, io, "PA15", 700, 200, 600, 200
-            pin: 39, io, "PB3", -600, 100, -500, 100
-            pin: 40, io, "PB4", -600, 200, -500, 200
-            pin: 41, io, "PB5", -600, 300, -500, 300
-            pin: 42, io, "PB6", -600, 400, -500, 400
-            pin: 43, io, "PB7", -600, 500, -500, 500
-            pin: 44, input, "BOOT0", -600, -1100, -500, -1100
-            pin: 45, io, "PB8", -600, 600, -500, 600
-            pin: 46, io, "PB9", -600, 700, -500, 700
-            pin: 48, power, "VDD", 200, -1500, 200, -1400
-            label: params.refdes, -500, -1550, anchor="center", vanchor="center"
+            pin: 1, "VBAT", "power_input", -100, -1500, -100, -1400
+            pin: 2, "PC13", "io", -600, -600, -500, -600
+            pin: 3, "PC14", "io", -600, -500, -500, -500
+            pin: 4, "PC15", "io", -600, -400, -500, -400
+            pin: 5, "OSC_IN", "io", -600, -900, -500, -900
+            pin: 6, "OSC_OUT", "io", -600, -800, -500, -800
+            pin: 7, "~{RST}", "input", -600, -1300, -500, -1300
+            pin: 8, "VSSA", "power_reference", 100, 1600, 100, 1500
+            pin: 9, "VDDA", "power_input", 300, -1500, 300, -1400
+            pin: 10, "PA0", "io", 700, -1300, 600, -1300
+            pin: 11, "PA1", "io", 700, -1200, 600, -1200
+            pin: 12, "PA2", "io", 700, -1100, 600, -1100
+            pin: 13, "PA3", "io", 700, -1000, 600, -1000
+            pin: 14, "PA4", "io", 700, -900, 600, -900
+            pin: 15, "PA5", "io", 700, -800, 600, -800
+            pin: 16, "PA6", "io", 700, -700, 600, -700
+            pin: 17, "PA7", "io", 700, -600, 600, -600
+            pin: 18, "PB0", "io", -600, -200, -500, -200
+            pin: 19, "PB1", "io", -600, -100, -500, -100
+            pin: 20, "PB2", "io", -600, 0, -500, 0
+            pin: 21, "PB10", "io", -600, 800, -500, 800
+            pin: 22, "PB11", "io", -600, 900, -500, 900
+            pin: 23, "VSS", "power_reference", 0, 1600, 0, 1500
+            pin: 24, "VDD_VIO", "power_input", 0, -1500, 0, -1400
+            pin: 25, "PB12", "io", -600, 1000, -500, 1000
+            pin: 26, "PB13", "io", -600, 1100, -500, 1100
+            pin: 27, "PB14", "io", -600, 1200, -500, 1200
+            pin: 28, "PB15", "io", -600, 1300, -500, 1300
+            pin: 29, "PA8", "io", 700, -500, 600, -500
+            pin: 30, "PA9", "io", 700, -400, 600, -400
+            pin: 31, "PA10", "io", 700, -300, 600, -300
+            pin: 32, "PA11", "io", 700, -200, 600, -200
+            pin: 33, "PA12", "io", 700, -100, 600, -100
+            pin: 34, "SWDIO", "io", 700, 0, 600, 0
+            pin: 36, "VDD", "power_input", 100, -1500, 100, -1400
+            pin: 37, "SWCLK", "io", 700, 100, 600, 100
+            pin: 38, "PA15", "io", 700, 200, 600, 200
+            pin: 39, "PB3", "io", -600, 100, -500, 100
+            pin: 40, "PB4", "io", -600, 200, -500, 200
+            pin: 41, "PB5", "io", -600, 300, -500, 300
+            pin: 42, "PB6", "io", -600, 400, -500, 400
+            pin: 43, "PB7", "io", -600, 500, -500, 500
+            pin: 44, "BOOT0", "input", -600, -1100, -500, -1100
+            pin: 45, "PB8", "io", -600, 600, -500, 600
+            pin: 46, "PB9", "io", -600, 700, -500, 700
+            pin: 48, "VDD", "power_input", 200, -1500, 200, -1400
+            label: params.refdes, -500, -1550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:LQFP-48_7x7mm_P0.5mm"
             description: "The CH32V203 is an industrial-grade enhanced low-power general-purpose MCU based on 32-bit RISC-V core."
@@ -218,29 +218,29 @@ def CH32V203F6P6():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -700, 800, 1400
-            pin: 1, io, "BOOT0", -500, -400, -400, -400
-            pin: 2, io, "OSC_IN", -500, -200, -400, -200
-            pin: 3, io, "OSC_OUT", -500, -100, -400, -100
-            pin: 4, input, "~{RST}", -500, -600, -400, -600
-            pin: 5, power, "VDDA", 100, -800, 100, -700
-            pin: 6, io, "PA0", 500, -600, 400, -600
-            pin: 7, io, "PA1", 500, -500, 400, -500
-            pin: 8, io, "PA2", 500, -400, 400, -400
-            pin: 9, io, "PA3", 500, -300, 400, -300
-            pin: 10, io, "PA4", 500, -200, 400, -200
-            pin: 11, io, "PA5", 500, -100, 400, -100
-            pin: 12, io, "PA6", 500, 0, 400, 0
-            pin: 13, io, "PA7", 500, 100, 400, 100
-            pin: 14, io, "PB1", -500, 100, -400, 100
-            pin: 15, power, "VSS", 0, 800, 0, 700
-            pin: 16, power, "VDD", 0, -800, 0, -700
-            pin: 17, io, "PA11", 500, 200, 400, 200
-            pin: 18, io, "PA12", 500, 300, 400, 300
-            pin: 19, io, "SWDIO", 500, 400, 400, 400
-            pin: 20, io, "SWCLK", 500, 500, 400, 500
-            label: params.refdes, -400, -750, anchor="center", vanchor="center"
+            pin: 1, "BOOT0", "io", -500, -400, -400, -400
+            pin: 2, "OSC_IN", "io", -500, -200, -400, -200
+            pin: 3, "OSC_OUT", "io", -500, -100, -400, -100
+            pin: 4, "~{RST}", "input", -500, -600, -400, -600
+            pin: 5, "VDDA", "power_input", 100, -800, 100, -700
+            pin: 6, "PA0", "io", 500, -600, 400, -600
+            pin: 7, "PA1", "io", 500, -500, 400, -500
+            pin: 8, "PA2", "io", 500, -400, 400, -400
+            pin: 9, "PA3", "io", 500, -300, 400, -300
+            pin: 10, "PA4", "io", 500, -200, 400, -200
+            pin: 11, "PA5", "io", 500, -100, 400, -100
+            pin: 12, "PA6", "io", 500, 0, 400, 0
+            pin: 13, "PA7", "io", 500, 100, 400, 100
+            pin: 14, "PB1", "io", -500, 100, -400, 100
+            pin: 15, "VSS", "power_reference", 0, 800, 0, 700
+            pin: 16, "VDD", "power_input", 0, -800, 0, -700
+            pin: 17, "PA11", "io", 500, 200, 400, 200
+            pin: 18, "PA12", "io", 500, 300, 400, 300
+            pin: 19, "SWDIO", "io", 500, 400, 400, 400
+            pin: 20, "SWCLK", "io", 500, 500, 400, 500
+            label: params.refdes, -400, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "The CH32V203 is an industrial-grade enhanced low-power general-purpose MCU based on 32-bit RISC-V core."
@@ -253,37 +253,37 @@ def CH32V203GxUx():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -900, -900, 1800, 1700
-            pin: 1, io, "BOOT0/PB8", 1000, 100, 900, 100
-            pin: 2, io, "OSC_IN/PD0", 1000, 300, 900, 300
-            pin: 3, io, "OSC_OUT/PD1", 1000, 400, 900, 400
-            pin: 4, input, "~{RST}", -1000, -800, -900, -800
-            pin: 5, power, "VDDA", 100, -1000, 100, -900
-            pin: 6, io, "PA0", -1000, -600, -900, -600
-            pin: 7, io, "PA1", -1000, -500, -900, -500
-            pin: 8, io, "PA2", -1000, -400, -900, -400
-            pin: 9, io, "PA3", -1000, -300, -900, -300
-            pin: 10, io, "PA4", -1000, -200, -900, -200
-            pin: 11, io, "PA5", -1000, -100, -900, -100
-            pin: 12, io, "PA6", -1000, 0, -900, 0
-            pin: 13, io, "PA7", -1000, 100, -900, 100
-            pin: 14, io, "PB0", 1000, -600, 900, -600
-            pin: 15, io, "PB1", 1000, -500, 900, -500
-            pin: 16, power, "VSS", 0, 900, 0, 800
-            pin: 17, power, "VDD", 0, -1000, 0, -900
-            pin: 18, io, "PA9", -1000, 200, -900, 200
-            pin: 19, io, "PA10/PA11/USB_D-", -1000, 300, -900, 300
-            pin: 20, io, "PA12/USB_D+", -1000, 400, -900, 400
-            pin: 21, io, "PA13/SWDIO", -1000, 500, -900, 500
-            pin: 22, io, "PA14/SWCLK", -1000, 600, -900, 600
-            pin: 23, io, "PA15", -1000, 700, -900, 700
-            pin: 24, io, "PB3", 1000, -400, 900, -400
-            pin: 25, io, "PB4", 1000, -300, 900, -300
-            pin: 26, io, "PB5", 1000, -200, 900, -200
-            pin: 27, io, "PB6", 1000, -100, 900, -100
-            pin: 28, io, "PB7", 1000, 0, 900, 0
-            label: params.refdes, -850, -960, anchor="center", vanchor="center"
+            pin: 1, "BOOT0/PB8", "io", 1000, 100, 900, 100
+            pin: 2, "OSC_IN/PD0", "io", 1000, 300, 900, 300
+            pin: 3, "OSC_OUT/PD1", "io", 1000, 400, 900, 400
+            pin: 4, "~{RST}", "input", -1000, -800, -900, -800
+            pin: 5, "VDDA", "power_input", 100, -1000, 100, -900
+            pin: 6, "PA0", "io", -1000, -600, -900, -600
+            pin: 7, "PA1", "io", -1000, -500, -900, -500
+            pin: 8, "PA2", "io", -1000, -400, -900, -400
+            pin: 9, "PA3", "io", -1000, -300, -900, -300
+            pin: 10, "PA4", "io", -1000, -200, -900, -200
+            pin: 11, "PA5", "io", -1000, -100, -900, -100
+            pin: 12, "PA6", "io", -1000, 0, -900, 0
+            pin: 13, "PA7", "io", -1000, 100, -900, 100
+            pin: 14, "PB0", "io", 1000, -600, 900, -600
+            pin: 15, "PB1", "io", 1000, -500, 900, -500
+            pin: 16, "VSS", "power_reference", 0, 900, 0, 800
+            pin: 17, "VDD", "power_input", 0, -1000, 0, -900
+            pin: 18, "PA9", "io", -1000, 200, -900, 200
+            pin: 19, "PA10/PA11/USB_D-", "io", -1000, 300, -900, 300
+            pin: 20, "PA12/USB_D+", "io", -1000, 400, -900, 400
+            pin: 21, "PA13/SWDIO", "io", -1000, 500, -900, 500
+            pin: 22, "PA14/SWCLK", "io", -1000, 600, -900, 600
+            pin: 23, "PA15", "io", -1000, 700, -900, 700
+            pin: 24, "PB3", "io", 1000, -400, 900, -400
+            pin: 25, "PB4", "io", 1000, -300, 900, -300
+            pin: 26, "PB5", "io", 1000, -200, 900, -200
+            pin: 27, "PB6", "io", 1000, -100, 900, -100
+            pin: 28, "PB7", "io", 1000, 0, 900, 0
+            label: params.refdes, -850, -960, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm"
             description: "NanjingQinheng WCH RISC-V MCU, 32-64KB flash, 10-20KB RAM, 144 MHz, 2.4-3.6V, 24 GPIO, ADC, OpAmp, CAN, USB, WQFN-28"
@@ -296,53 +296,53 @@ def CH32V30xCxTx():
     return create component:
         pins: 44
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1400, 1000, 2800
-            pin: 1, power, "VBAT", -100, -1500, -100, -1400
-            pin: 2, io, "PC13", -600, 700, -500, 700
-            pin: 3, io, "PC14", -600, 900, -500, 900
-            pin: 4, io, "PC15", -600, 1100, -500, 1100
-            pin: 5, io, "OSC_IN", 600, 900, 500, 900
-            pin: 6, io, "OSC_OUT", 600, 1100, 500, 1100
-            pin: 7, input, "~{RST}", -600, -1100, -500, -1100
-            pin: 8, power, "VSSA", 100, 1500, 100, 1400
-            pin: 9, power, "VDDA", 100, -1500, 100, -1400
-            pin: 10, io, "PA0", -600, -800, -500, -800
-            pin: 11, io, "PA1", -600, -700, -500, -700
-            pin: 12, io, "PA2", -600, -600, -500, -600
-            pin: 13, io, "PA3", -600, -500, -500, -500
-            pin: 14, io, "PA4", -600, -400, -500, -400
-            pin: 15, io, "PA5", -600, -300, -500, -300
-            pin: 16, io, "PA6", -600, -200, -500, -200
-            pin: 17, io, "PA7", -600, -100, -500, -100
-            pin: 18, io, "PB0", 600, -800, 500, -800
-            pin: 19, io, "PB1", 600, -700, 500, -700
-            pin: 20, io, "PB2", 600, -600, 500, -600
-            pin: 21, io, "PB10", 600, 200, 500, 200
-            pin: 22, io, "PB11", 600, 300, 500, 300
-            pin: 23, power, "VSS", 0, 1500, 0, 1400
-            pin: 24, power, "VDD", 0, -1500, 0, -1400
-            pin: 25, io, "PB12", 600, 400, 500, 400
-            pin: 26, io, "PB13", 600, 500, 500, 500
-            pin: 27, io, "PB14", 600, 600, 500, 600
-            pin: 28, io, "PB15", 600, 700, 500, 700
-            pin: 29, io, "PA8", -600, 0, -500, 0
-            pin: 30, io, "PA9", -600, 100, -500, 100
-            pin: 31, io, "PA10", -600, 200, -500, 200
-            pin: 32, io, "PA11", -600, 300, -500, 300
-            pin: 33, io, "PA12", -600, 400, -500, 400
-            pin: 34, io, "SWDIO", 600, -1100, 500, -1100
-            pin: 37, io, "SWCLK", 600, -1000, 500, -1000
-            pin: 38, io, "PA15", -600, 500, -500, 500
-            pin: 39, io, "PB3", 600, -500, 500, -500
-            pin: 40, io, "PB4", 600, -400, 500, -400
-            pin: 41, io, "PB5", 600, -300, 500, -300
-            pin: 42, io, "PB6", 600, -200, 500, -200
-            pin: 43, io, "PB7", 600, -100, 500, -100
-            pin: 44, input, "BOOT0", -600, -1000, -500, -1000
-            pin: 45, io, "PB8", 600, 0, 500, 0
-            pin: 46, io, "PB9", 600, 100, 500, 100
-            label: params.refdes, -500, -1500, anchor="center", vanchor="center"
+            pin: 1, "VBAT", "power_input", -100, -1500, -100, -1400
+            pin: 2, "PC13", "io", -600, 700, -500, 700
+            pin: 3, "PC14", "io", -600, 900, -500, 900
+            pin: 4, "PC15", "io", -600, 1100, -500, 1100
+            pin: 5, "OSC_IN", "io", 600, 900, 500, 900
+            pin: 6, "OSC_OUT", "io", 600, 1100, 500, 1100
+            pin: 7, "~{RST}", "input", -600, -1100, -500, -1100
+            pin: 8, "VSSA", "power_reference", 100, 1500, 100, 1400
+            pin: 9, "VDDA", "power_input", 100, -1500, 100, -1400
+            pin: 10, "PA0", "io", -600, -800, -500, -800
+            pin: 11, "PA1", "io", -600, -700, -500, -700
+            pin: 12, "PA2", "io", -600, -600, -500, -600
+            pin: 13, "PA3", "io", -600, -500, -500, -500
+            pin: 14, "PA4", "io", -600, -400, -500, -400
+            pin: 15, "PA5", "io", -600, -300, -500, -300
+            pin: 16, "PA6", "io", -600, -200, -500, -200
+            pin: 17, "PA7", "io", -600, -100, -500, -100
+            pin: 18, "PB0", "io", 600, -800, 500, -800
+            pin: 19, "PB1", "io", 600, -700, 500, -700
+            pin: 20, "PB2", "io", 600, -600, 500, -600
+            pin: 21, "PB10", "io", 600, 200, 500, 200
+            pin: 22, "PB11", "io", 600, 300, 500, 300
+            pin: 23, "VSS", "power_reference", 0, 1500, 0, 1400
+            pin: 24, "VDD", "power_input", 0, -1500, 0, -1400
+            pin: 25, "PB12", "io", 600, 400, 500, 400
+            pin: 26, "PB13", "io", 600, 500, 500, 500
+            pin: 27, "PB14", "io", 600, 600, 500, 600
+            pin: 28, "PB15", "io", 600, 700, 500, 700
+            pin: 29, "PA8", "io", -600, 0, -500, 0
+            pin: 30, "PA9", "io", -600, 100, -500, 100
+            pin: 31, "PA10", "io", -600, 200, -500, 200
+            pin: 32, "PA11", "io", -600, 300, -500, 300
+            pin: 33, "PA12", "io", -600, 400, -500, 400
+            pin: 34, "SWDIO", "io", 600, -1100, 500, -1100
+            pin: 37, "SWCLK", "io", 600, -1000, 500, -1000
+            pin: 38, "PA15", "io", -600, 500, -500, 500
+            pin: 39, "PB3", "io", 600, -500, 500, -500
+            pin: 40, "PB4", "io", 600, -400, 500, -400
+            pin: 41, "PB5", "io", 600, -300, 500, -300
+            pin: 42, "PB6", "io", 600, -200, 500, -200
+            pin: 43, "PB7", "io", 600, -100, 500, -100
+            pin: 44, "BOOT0", "input", -600, -1000, -500, -1000
+            pin: 45, "PB8", "io", 600, 0, 500, 0
+            pin: 46, "PB9", "io", 600, 100, 500, 100
+            label: params.refdes, -500, -1500, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:LQFP-48_7x7mm_P0.5mm"
             description: "The CH32V303/5/7 is an connectivity MCUs based on 32-bit RISC-V core."
@@ -355,29 +355,29 @@ def CH32V30xFxPx():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -700, 800, 1400
-            pin: 1, input, "~{RST}", -500, -600, -400, -600
-            pin: 2, io, "PA1/PA5", -500, -400, -400, -400
-            pin: 3, io, "PB10", 500, -400, 400, -400
-            pin: 4, io, "PB11", 500, -300, 400, -300
-            pin: 5, io, "PB12", 500, -200, 400, -200
-            pin: 6, io, "PB13", 500, -100, 400, -100
-            pin: 7, io, "PB14", 500, 0, 400, 0
-            pin: 8, io, "PB15", 500, 100, 400, 100
-            pin: 9, io, "PC6", -500, -200, -400, -200
-            pin: 10, io, "PC7", -500, -100, -400, -100
-            pin: 11, io, "PC8", -500, 0, -400, 0
-            pin: 12, io, "PA8/PC9", -500, 100, -400, 100
-            pin: 13, io, "SWDIO", -500, 400, -400, 400
-            pin: 14, power, "VDD33", 0, -800, 0, -700
-            pin: 15, io, "SWCLK", -500, 500, -400, 500
-            pin: 16, io, "PB6", 500, -600, 400, -600
-            pin: 17, io, "PB7", 500, -500, 400, -500
-            pin: 18, power, "VSS", 0, 800, 0, 700
-            pin: 19, io, "OSC_IN", 500, 300, 400, 300
-            pin: 20, io, "OSC_OUT", 500, 500, 400, 500
-            label: params.refdes, -400, -800, anchor="center", vanchor="center"
+            pin: 1, "~{RST}", "input", -500, -600, -400, -600
+            pin: 2, "PA1/PA5", "io", -500, -400, -400, -400
+            pin: 3, "PB10", "io", 500, -400, 400, -400
+            pin: 4, "PB11", "io", 500, -300, 400, -300
+            pin: 5, "PB12", "io", 500, -200, 400, -200
+            pin: 6, "PB13", "io", 500, -100, 400, -100
+            pin: 7, "PB14", "io", 500, 0, 400, 0
+            pin: 8, "PB15", "io", 500, 100, 400, 100
+            pin: 9, "PC6", "io", -500, -200, -400, -200
+            pin: 10, "PC7", "io", -500, -100, -400, -100
+            pin: 11, "PC8", "io", -500, 0, -400, 0
+            pin: 12, "PA8/PC9", "io", -500, 100, -400, 100
+            pin: 13, "SWDIO", "io", -500, 400, -400, 400
+            pin: 14, "VDD33", "power_input", 0, -800, 0, -700
+            pin: 15, "SWCLK", "io", -500, 500, -400, 500
+            pin: 16, "PB6", "io", 500, -600, 400, -600
+            pin: 17, "PB7", "io", 500, -500, 400, -500
+            pin: 18, "VSS", "power_reference", 0, 800, 0, 700
+            pin: 19, "OSC_IN", "io", 500, 300, 400, 300
+            pin: 20, "OSC_OUT", "io", 500, 500, 400, 500
+            label: params.refdes, -400, -800, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "The CH32V303/5/7 is an connectivity MCUs based on 32-bit RISC-V core."
@@ -390,68 +390,68 @@ def CH32V30xRxTx():
     return create component:
         pins: 59
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -2100, 1000, 4200
-            pin: 1, power, "VBAT", -100, -2200, -100, -2100
-            pin: 2, io, "PC13", 600, -200, 500, -200
-            pin: 3, io, "PC14", 600, 0, 500, 0
-            pin: 4, io, "PC15", 600, 200, 500, 200
-            pin: 5, io, "OSC_IN", 600, 400, 500, 400
-            pin: 6, io, "OSC_OUT", 600, 600, 500, 600
-            pin: 7, input, "~{RST}", -600, -1800, -500, -1800
-            pin: 8, io, "PC0", 600, -1500, 500, -1500
-            pin: 9, io, "PC1", 600, -1400, 500, -1400
-            pin: 10, io, "PC2", 600, -1300, 500, -1300
-            pin: 11, io, "PC3", 600, -1200, 500, -1200
-            pin: 12, power, "VSSA", 100, 2200, 100, 2100
-            pin: 13, power, "VDDA", 200, -2200, 200, -2100
-            pin: 14, io, "PA0", -600, -1500, -500, -1500
-            pin: 15, io, "PA1", -600, -1400, -500, -1400
-            pin: 16, io, "PA2", -600, -1300, -500, -1300
-            pin: 17, io, "PA3", -600, -1200, -500, -1200
-            pin: 18, power, "VSS", 0, 2200, 0, 2100
-            pin: 19, power, "VDD", 0, -2200, 0, -2100
-            pin: 20, io, "PA4", -600, -1100, -500, -1100
-            pin: 21, io, "PA5", -600, -1000, -500, -1000
-            pin: 22, io, "PA6", -600, -900, -500, -900
-            pin: 23, io, "PA7", -600, -800, -500, -800
-            pin: 24, io, "PC4", 600, -1100, 500, -1100
-            pin: 25, io, "PC5", 600, -1000, 500, -1000
-            pin: 26, io, "PB0", -600, 400, -500, 400
-            pin: 27, io, "PB1", -600, 500, -500, 500
-            pin: 28, io, "PB2", -600, 600, -500, 600
-            pin: 29, io, "PB10", -600, 1400, -500, 1400
-            pin: 30, io, "PB11", -600, 1500, -500, 1500
-            pin: 32, power, "VIO", 100, -2200, 100, -2100
-            pin: 33, io, "PB12", -600, 1600, -500, 1600
-            pin: 34, io, "PB13", -600, 1700, -500, 1700
-            pin: 35, io, "PB14", -600, 1800, -500, 1800
-            pin: 36, io, "PB15", -600, 1900, -500, 1900
-            pin: 37, io, "PC6", 600, -900, 500, -900
-            pin: 38, io, "PC7", 600, -800, 500, -800
-            pin: 39, io, "PC8", 600, -700, 500, -700
-            pin: 40, io, "PC9", 600, -600, 500, -600
-            pin: 41, io, "PA8", -600, -700, -500, -700
-            pin: 42, io, "PA9", -600, -600, -500, -600
-            pin: 43, io, "PA10", -600, -500, -500, -500
-            pin: 44, io, "PA11", -600, -400, -500, -400
-            pin: 45, io, "PA12", -600, -300, -500, -300
-            pin: 46, io, "SWDIO", -600, -100, -500, -100
-            pin: 49, io, "SWCLK", -600, 0, -500, 0
-            pin: 50, io, "PA15", -600, 200, -500, 200
-            pin: 51, io, "PC10", 600, -500, 500, -500
-            pin: 52, io, "PC11", 600, -400, 500, -400
-            pin: 53, io, "PC12", 600, -300, 500, -300
-            pin: 54, io, "PD2", 600, 800, 500, 800
-            pin: 55, io, "PB3", -600, 700, -500, 700
-            pin: 56, io, "PB4", -600, 800, -500, 800
-            pin: 57, io, "PB5", -600, 900, -500, 900
-            pin: 58, io, "PB6", -600, 1000, -500, 1000
-            pin: 59, io, "PB7", -600, 1100, -500, 1100
-            pin: 60, input, "BOOT0", -600, -1700, -500, -1700
-            pin: 61, io, "PB8", -600, 1200, -500, 1200
-            pin: 62, io, "PB9", -600, 1300, -500, 1300
-            label: params.refdes, -500, -2200, anchor="center", vanchor="center"
+            pin: 1, "VBAT", "power_input", -100, -2200, -100, -2100
+            pin: 2, "PC13", "io", 600, -200, 500, -200
+            pin: 3, "PC14", "io", 600, 0, 500, 0
+            pin: 4, "PC15", "io", 600, 200, 500, 200
+            pin: 5, "OSC_IN", "io", 600, 400, 500, 400
+            pin: 6, "OSC_OUT", "io", 600, 600, 500, 600
+            pin: 7, "~{RST}", "input", -600, -1800, -500, -1800
+            pin: 8, "PC0", "io", 600, -1500, 500, -1500
+            pin: 9, "PC1", "io", 600, -1400, 500, -1400
+            pin: 10, "PC2", "io", 600, -1300, 500, -1300
+            pin: 11, "PC3", "io", 600, -1200, 500, -1200
+            pin: 12, "VSSA", "power_reference", 100, 2200, 100, 2100
+            pin: 13, "VDDA", "power_input", 200, -2200, 200, -2100
+            pin: 14, "PA0", "io", -600, -1500, -500, -1500
+            pin: 15, "PA1", "io", -600, -1400, -500, -1400
+            pin: 16, "PA2", "io", -600, -1300, -500, -1300
+            pin: 17, "PA3", "io", -600, -1200, -500, -1200
+            pin: 18, "VSS", "power_reference", 0, 2200, 0, 2100
+            pin: 19, "VDD", "power_input", 0, -2200, 0, -2100
+            pin: 20, "PA4", "io", -600, -1100, -500, -1100
+            pin: 21, "PA5", "io", -600, -1000, -500, -1000
+            pin: 22, "PA6", "io", -600, -900, -500, -900
+            pin: 23, "PA7", "io", -600, -800, -500, -800
+            pin: 24, "PC4", "io", 600, -1100, 500, -1100
+            pin: 25, "PC5", "io", 600, -1000, 500, -1000
+            pin: 26, "PB0", "io", -600, 400, -500, 400
+            pin: 27, "PB1", "io", -600, 500, -500, 500
+            pin: 28, "PB2", "io", -600, 600, -500, 600
+            pin: 29, "PB10", "io", -600, 1400, -500, 1400
+            pin: 30, "PB11", "io", -600, 1500, -500, 1500
+            pin: 32, "VIO", "power_input", 100, -2200, 100, -2100
+            pin: 33, "PB12", "io", -600, 1600, -500, 1600
+            pin: 34, "PB13", "io", -600, 1700, -500, 1700
+            pin: 35, "PB14", "io", -600, 1800, -500, 1800
+            pin: 36, "PB15", "io", -600, 1900, -500, 1900
+            pin: 37, "PC6", "io", 600, -900, 500, -900
+            pin: 38, "PC7", "io", 600, -800, 500, -800
+            pin: 39, "PC8", "io", 600, -700, 500, -700
+            pin: 40, "PC9", "io", 600, -600, 500, -600
+            pin: 41, "PA8", "io", -600, -700, -500, -700
+            pin: 42, "PA9", "io", -600, -600, -500, -600
+            pin: 43, "PA10", "io", -600, -500, -500, -500
+            pin: 44, "PA11", "io", -600, -400, -500, -400
+            pin: 45, "PA12", "io", -600, -300, -500, -300
+            pin: 46, "SWDIO", "io", -600, -100, -500, -100
+            pin: 49, "SWCLK", "io", -600, 0, -500, 0
+            pin: 50, "PA15", "io", -600, 200, -500, 200
+            pin: 51, "PC10", "io", 600, -500, 500, -500
+            pin: 52, "PC11", "io", 600, -400, 500, -400
+            pin: 53, "PC12", "io", 600, -300, 500, -300
+            pin: 54, "PD2", "io", 600, 800, 500, 800
+            pin: 55, "PB3", "io", -600, 700, -500, 700
+            pin: 56, "PB4", "io", -600, 800, -500, 800
+            pin: 57, "PB5", "io", -600, 900, -500, 900
+            pin: 58, "PB6", "io", -600, 1000, -500, 1000
+            pin: 59, "PB7", "io", -600, 1100, -500, 1100
+            pin: 60, "BOOT0", "input", -600, -1700, -500, -1700
+            pin: 61, "PB8", "io", -600, 1200, -500, 1200
+            pin: 62, "PB9", "io", -600, 1300, -500, 1300
+            label: params.refdes, -500, -2200, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:LQFP-64_10x10mm_P0.5mm"
             description: "The CH32V303/5/7 is an connectivity MCUs based on 32-bit RISC-V core."
@@ -464,101 +464,101 @@ def CH32V30xVxTx():
     return create component:
         pins: 92
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -2700, 1200, 5400
-            pin: 1, io, "PE2", 700, 1200, 600, 1200
-            pin: 2, io, "PE3", 700, 1300, 600, 1300
-            pin: 3, io, "PE4", 700, 1400, 600, 1400
-            pin: 4, io, "PE5", 700, 1500, 600, 1500
-            pin: 5, io, "PE6", 700, 1600, 600, 1600
-            pin: 6, power, "VBAT", -200, -2800, -200, -2700
-            pin: 7, io, "PC13", 700, -1200, 600, -1200
-            pin: 8, io, "PC14", 700, -1100, 600, -1100
-            pin: 9, io, "PC15", 700, -900, 600, -900
-            pin: 10, power, "VSS", -100, 2800, -100, 2700
-            pin: 11, power, "VDD", -100, -2800, -100, -2700
-            pin: 12, io, "OSC_IN", -700, -2100, -600, -2100
-            pin: 13, io, "OSC_OUT", -700, -1900, -600, -1900
-            pin: 14, input, "~{RST}", -700, -2500, -600, -2500
-            pin: 15, io, "PC0", 700, -2500, 600, -2500
-            pin: 16, io, "PC1", 700, -2400, 600, -2400
-            pin: 17, io, "PC2", 700, -2300, 600, -2300
-            pin: 18, io, "PC3", 700, -2200, 600, -2200
-            pin: 19, power, "VSSA", 0, 2800, 0, 2700
-            pin: 20, input, "VREF-", -700, 2500, -600, 2500
-            pin: 21, input, "VREF+", -700, 2200, -600, 2200
-            pin: 22, power, "VDDA", 100, -2800, 100, -2700
-            pin: 23, io, "PA0", -700, -1600, -600, -1600
-            pin: 24, io, "PA1", -700, -1500, -600, -1500
-            pin: 25, io, "PA2", -700, -1400, -600, -1400
-            pin: 26, io, "PA3", -700, -1300, -600, -1300
-            pin: 29, io, "PA4", -700, -1200, -600, -1200
-            pin: 30, io, "PA5", -700, -1100, -600, -1100
-            pin: 31, io, "PA6", -700, -1000, -600, -1000
-            pin: 32, io, "PA7", -700, -900, -600, -900
-            pin: 33, io, "PC4", 700, -2100, 600, -2100
-            pin: 34, io, "PC5", 700, -2000, 600, -2000
-            pin: 35, io, "PB0", -700, 200, -600, 200
-            pin: 36, io, "PB1", -700, 300, -600, 300
-            pin: 37, io, "PB2", -700, 400, -600, 400
-            pin: 38, io, "PE7", 700, 1700, 600, 1700
-            pin: 39, io, "PE8", 700, 1800, 600, 1800
-            pin: 40, io, "PE9", 700, 1900, 600, 1900
-            pin: 41, io, "PE10", 700, 2000, 600, 2000
-            pin: 42, io, "PE11", 700, 2100, 600, 2100
-            pin: 43, io, "PE12", 700, 2200, 600, 2200
-            pin: 44, io, "PE13", 700, 2300, 600, 2300
-            pin: 45, io, "PE14", 700, 2400, 600, 2400
-            pin: 46, io, "PE15", 700, 2500, 600, 2500
-            pin: 47, io, "PB10", -700, 1200, -600, 1200
-            pin: 48, io, "PB11", -700, 1300, -600, 1300
-            pin: 50, power, "VIO", 0, -2800, 0, -2700
-            pin: 51, io, "PB12", -700, 1400, -600, 1400
-            pin: 52, io, "PB13", -700, 1500, -600, 1500
-            pin: 53, io, "PB14", -700, 1600, -600, 1600
-            pin: 54, io, "PB15", -700, 1700, -600, 1700
-            pin: 55, io, "PD8", 700, 100, 600, 100
-            pin: 56, io, "PD9", 700, 200, 600, 200
-            pin: 57, io, "PD10", 700, 300, 600, 300
-            pin: 58, io, "PD11", 700, 400, 600, 400
-            pin: 59, io, "PD12", 700, 500, 600, 500
-            pin: 60, io, "PD13", 700, 600, 600, 600
-            pin: 61, io, "PD14", 700, 700, 600, 700
-            pin: 62, io, "PD15", 700, 800, 600, 800
-            pin: 63, io, "PC6", 700, -1900, 600, -1900
-            pin: 64, io, "PC7", 700, -1800, 600, -1800
-            pin: 65, io, "PC8", 700, -1700, 600, -1700
-            pin: 66, io, "PC9", 700, -1600, 600, -1600
-            pin: 67, io, "PA8", -700, -800, -600, -800
-            pin: 68, io, "PA9", -700, -700, -600, -700
-            pin: 69, io, "PA10", -700, -600, -600, -600
-            pin: 70, io, "PA11", -700, -500, -600, -500
-            pin: 71, io, "PA12", -700, -400, -600, -400
-            pin: 72, io, "SWDIO", -700, -100, -600, -100
-            pin: 76, io, "SWCLK", -700, 0, -600, 0
-            pin: 77, io, "PA15", -700, -300, -600, -300
-            pin: 78, io, "PC10", 700, -1500, 600, -1500
-            pin: 79, io, "PC11", 700, -1400, 600, -1400
-            pin: 80, io, "PC12", 700, -1300, 600, -1300
-            pin: 81, io, "PD0", 700, -700, 600, -700
-            pin: 82, io, "PD1", 700, -600, 600, -600
-            pin: 83, io, "PD2", 700, -500, 600, -500
-            pin: 84, io, "PD3", 700, -400, 600, -400
-            pin: 85, io, "PD4", 700, -300, 600, -300
-            pin: 86, io, "PD5", 700, -200, 600, -200
-            pin: 87, io, "PD6", 700, -100, 600, -100
-            pin: 88, io, "PD7", 700, 0, 600, 0
-            pin: 89, io, "PB3", -700, 500, -600, 500
-            pin: 90, io, "PB4", -700, 600, -600, 600
-            pin: 91, io, "PB5", -700, 700, -600, 700
-            pin: 92, io, "PB6", -700, 800, -600, 800
-            pin: 93, io, "PB7", -700, 900, -600, 900
-            pin: 94, input, "BOOT0", -700, -2400, -600, -2400
-            pin: 95, io, "PB8", -700, 1000, -600, 1000
-            pin: 96, io, "PB9", -700, 1100, -600, 1100
-            pin: 97, io, "PE0", 700, 1000, 600, 1000
-            pin: 98, io, "PE1", 700, 1100, 600, 1100
-            label: params.refdes, -600, -2800, anchor="center", vanchor="center"
+            pin: 1, "PE2", "io", 700, 1200, 600, 1200
+            pin: 2, "PE3", "io", 700, 1300, 600, 1300
+            pin: 3, "PE4", "io", 700, 1400, 600, 1400
+            pin: 4, "PE5", "io", 700, 1500, 600, 1500
+            pin: 5, "PE6", "io", 700, 1600, 600, 1600
+            pin: 6, "VBAT", "power_input", -200, -2800, -200, -2700
+            pin: 7, "PC13", "io", 700, -1200, 600, -1200
+            pin: 8, "PC14", "io", 700, -1100, 600, -1100
+            pin: 9, "PC15", "io", 700, -900, 600, -900
+            pin: 10, "VSS", "power_reference", -100, 2800, -100, 2700
+            pin: 11, "VDD", "power_input", -100, -2800, -100, -2700
+            pin: 12, "OSC_IN", "io", -700, -2100, -600, -2100
+            pin: 13, "OSC_OUT", "io", -700, -1900, -600, -1900
+            pin: 14, "~{RST}", "input", -700, -2500, -600, -2500
+            pin: 15, "PC0", "io", 700, -2500, 600, -2500
+            pin: 16, "PC1", "io", 700, -2400, 600, -2400
+            pin: 17, "PC2", "io", 700, -2300, 600, -2300
+            pin: 18, "PC3", "io", 700, -2200, 600, -2200
+            pin: 19, "VSSA", "power_reference", 0, 2800, 0, 2700
+            pin: 20, "VREF-", "input", -700, 2500, -600, 2500
+            pin: 21, "VREF+", "input", -700, 2200, -600, 2200
+            pin: 22, "VDDA", "power_input", 100, -2800, 100, -2700
+            pin: 23, "PA0", "io", -700, -1600, -600, -1600
+            pin: 24, "PA1", "io", -700, -1500, -600, -1500
+            pin: 25, "PA2", "io", -700, -1400, -600, -1400
+            pin: 26, "PA3", "io", -700, -1300, -600, -1300
+            pin: 29, "PA4", "io", -700, -1200, -600, -1200
+            pin: 30, "PA5", "io", -700, -1100, -600, -1100
+            pin: 31, "PA6", "io", -700, -1000, -600, -1000
+            pin: 32, "PA7", "io", -700, -900, -600, -900
+            pin: 33, "PC4", "io", 700, -2100, 600, -2100
+            pin: 34, "PC5", "io", 700, -2000, 600, -2000
+            pin: 35, "PB0", "io", -700, 200, -600, 200
+            pin: 36, "PB1", "io", -700, 300, -600, 300
+            pin: 37, "PB2", "io", -700, 400, -600, 400
+            pin: 38, "PE7", "io", 700, 1700, 600, 1700
+            pin: 39, "PE8", "io", 700, 1800, 600, 1800
+            pin: 40, "PE9", "io", 700, 1900, 600, 1900
+            pin: 41, "PE10", "io", 700, 2000, 600, 2000
+            pin: 42, "PE11", "io", 700, 2100, 600, 2100
+            pin: 43, "PE12", "io", 700, 2200, 600, 2200
+            pin: 44, "PE13", "io", 700, 2300, 600, 2300
+            pin: 45, "PE14", "io", 700, 2400, 600, 2400
+            pin: 46, "PE15", "io", 700, 2500, 600, 2500
+            pin: 47, "PB10", "io", -700, 1200, -600, 1200
+            pin: 48, "PB11", "io", -700, 1300, -600, 1300
+            pin: 50, "VIO", "power_input", 0, -2800, 0, -2700
+            pin: 51, "PB12", "io", -700, 1400, -600, 1400
+            pin: 52, "PB13", "io", -700, 1500, -600, 1500
+            pin: 53, "PB14", "io", -700, 1600, -600, 1600
+            pin: 54, "PB15", "io", -700, 1700, -600, 1700
+            pin: 55, "PD8", "io", 700, 100, 600, 100
+            pin: 56, "PD9", "io", 700, 200, 600, 200
+            pin: 57, "PD10", "io", 700, 300, 600, 300
+            pin: 58, "PD11", "io", 700, 400, 600, 400
+            pin: 59, "PD12", "io", 700, 500, 600, 500
+            pin: 60, "PD13", "io", 700, 600, 600, 600
+            pin: 61, "PD14", "io", 700, 700, 600, 700
+            pin: 62, "PD15", "io", 700, 800, 600, 800
+            pin: 63, "PC6", "io", 700, -1900, 600, -1900
+            pin: 64, "PC7", "io", 700, -1800, 600, -1800
+            pin: 65, "PC8", "io", 700, -1700, 600, -1700
+            pin: 66, "PC9", "io", 700, -1600, 600, -1600
+            pin: 67, "PA8", "io", -700, -800, -600, -800
+            pin: 68, "PA9", "io", -700, -700, -600, -700
+            pin: 69, "PA10", "io", -700, -600, -600, -600
+            pin: 70, "PA11", "io", -700, -500, -600, -500
+            pin: 71, "PA12", "io", -700, -400, -600, -400
+            pin: 72, "SWDIO", "io", -700, -100, -600, -100
+            pin: 76, "SWCLK", "io", -700, 0, -600, 0
+            pin: 77, "PA15", "io", -700, -300, -600, -300
+            pin: 78, "PC10", "io", 700, -1500, 600, -1500
+            pin: 79, "PC11", "io", 700, -1400, 600, -1400
+            pin: 80, "PC12", "io", 700, -1300, 600, -1300
+            pin: 81, "PD0", "io", 700, -700, 600, -700
+            pin: 82, "PD1", "io", 700, -600, 600, -600
+            pin: 83, "PD2", "io", 700, -500, 600, -500
+            pin: 84, "PD3", "io", 700, -400, 600, -400
+            pin: 85, "PD4", "io", 700, -300, 600, -300
+            pin: 86, "PD5", "io", 700, -200, 600, -200
+            pin: 87, "PD6", "io", 700, -100, 600, -100
+            pin: 88, "PD7", "io", 700, 0, 600, 0
+            pin: 89, "PB3", "io", -700, 500, -600, 500
+            pin: 90, "PB4", "io", -700, 600, -600, 600
+            pin: 91, "PB5", "io", -700, 700, -600, 700
+            pin: 92, "PB6", "io", -700, 800, -600, 800
+            pin: 93, "PB7", "io", -700, 900, -600, 900
+            pin: 94, "BOOT0", "input", -700, -2400, -600, -2400
+            pin: 95, "PB8", "io", -700, 1000, -600, 1000
+            pin: 96, "PB9", "io", -700, 1100, -600, 1100
+            pin: 97, "PE0", "io", 700, 1000, 600, 1000
+            pin: 98, "PE1", "io", 700, 1100, 600, 1100
+            label: params.refdes, -600, -2800, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:LQFP-100_14x14mm_P0.5mm"
             description: "The CH32V303/5/7 is an connectivity MCUs based on 32-bit RISC-V core."
@@ -571,71 +571,71 @@ def CH32V30xWxUx():
     return create component:
         pins: 62
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1900, 1000, 3800
-            pin: 1, power, "VBAT", -200, -2000, -200, -1900
-            pin: 2, io, "PC13", 600, 400, 500, 400
-            pin: 3, io, "PC14", 600, 600, 500, 600
-            pin: 4, io, "PC15", 600, 800, 500, 800
-            pin: 5, io, "OSC_IN", 600, -1600, 500, -1600
-            pin: 6, io, "OSC_OUT", 600, -1400, 500, -1400
-            pin: 7, input, "~{RST}", -600, -1600, -500, -1600
-            pin: 8, io, "PC0", 600, -900, 500, -900
-            pin: 9, io, "PC1", 600, -800, 500, -800
-            pin: 10, io, "PC2", 600, -700, 500, -700
-            pin: 11, io, "PC3", 600, -600, 500, -600
-            pin: 12, power, "VSSA", 100, 2000, 100, 1900
-            pin: 13, power, "VDDA", 100, -2000, 100, -1900
-            pin: 14, io, "PA0", -600, -1300, -500, -1300
-            pin: 15, io, "PA1", -600, -1200, -500, -1200
-            pin: 16, io, "PA2", -600, -1100, -500, -1100
-            pin: 17, power, "VIO", 0, -2000, 0, -1900
-            pin: 18, power, "VSS", 0, 2000, 0, 1900
-            pin: 19, io, "PA3", -600, -1000, -500, -1000
-            pin: 20, io, "PA4", -600, -900, -500, -900
-            pin: 21, io, "PA5", -600, -800, -500, -800
-            pin: 22, io, "PA6", -600, -700, -500, -700
-            pin: 23, io, "PA7", -600, -600, -500, -600
-            pin: 24, io, "PC4", 600, -500, 500, -500
-            pin: 25, io, "PC5", 600, -400, 500, -400
-            pin: 26, io, "PB0", -600, 200, -500, 200
-            pin: 27, io, "PB1", -600, 300, -500, 300
-            pin: 28, io, "PB2", -600, 400, -500, 400
-            pin: 29, io, "PB10", -600, 1200, -500, 1200
-            pin: 30, io, "PB11", -600, 1300, -500, 1300
-            pin: 32, power, "VDD", -100, -2000, -100, -1900
-            pin: 33, io, "PD8", 600, 1100, 500, 1100
-            pin: 34, io, "PD9", 600, 1200, 500, 1200
-            pin: 35, io, "PB12", -600, 1400, -500, 1400
-            pin: 36, io, "PB13", -600, 1500, -500, 1500
-            pin: 37, io, "PB14", -600, 1600, -500, 1600
-            pin: 38, io, "PB15", -600, 1700, -500, 1700
-            pin: 39, io, "PC6", 600, -300, 500, -300
-            pin: 40, io, "PC7", 600, -200, 500, -200
-            pin: 41, io, "PC8", 600, -100, 500, -100
-            pin: 42, io, "PC9", 600, 0, 500, 0
-            pin: 43, io, "PA8", -600, -500, -500, -500
-            pin: 44, io, "PA9", -600, -400, -500, -400
-            pin: 45, io, "PA10", -600, -300, -500, -300
-            pin: 46, io, "PA11", -600, -200, -500, -200
-            pin: 47, io, "PA12", -600, -100, -500, -100
-            pin: 48, io, "SWDIO", 600, -1200, 500, -1200
-            pin: 52, io, "SWCLK", 600, -1100, 500, -1100
-            pin: 53, io, "PA15", -600, 0, -500, 0
-            pin: 54, io, "PC10", 600, 100, 500, 100
-            pin: 55, io, "PC11", 600, 200, 500, 200
-            pin: 56, io, "PC12", 600, 300, 500, 300
-            pin: 57, io, "PD2", 600, 1000, 500, 1000
-            pin: 58, io, "PB3", -600, 500, -500, 500
-            pin: 59, io, "PB4", -600, 600, -500, 600
-            pin: 60, io, "PB5", -600, 700, -500, 700
-            pin: 61, io, "PB6", -600, 800, -500, 800
-            pin: 62, io, "PB7", -600, 900, -500, 900
-            pin: 63, input, "BOOT0", -600, -1500, -500, -1500
-            pin: 64, io, "PB8", -600, 1000, -500, 1000
-            pin: 65, io, "PB9", -600, 1100, -500, 1100
-            pin: 66, io, "PE0", 600, 1400, 500, 1400
-            label: params.refdes, -500, -2000, anchor="center", vanchor="center"
+            pin: 1, "VBAT", "power_input", -200, -2000, -200, -1900
+            pin: 2, "PC13", "io", 600, 400, 500, 400
+            pin: 3, "PC14", "io", 600, 600, 500, 600
+            pin: 4, "PC15", "io", 600, 800, 500, 800
+            pin: 5, "OSC_IN", "io", 600, -1600, 500, -1600
+            pin: 6, "OSC_OUT", "io", 600, -1400, 500, -1400
+            pin: 7, "~{RST}", "input", -600, -1600, -500, -1600
+            pin: 8, "PC0", "io", 600, -900, 500, -900
+            pin: 9, "PC1", "io", 600, -800, 500, -800
+            pin: 10, "PC2", "io", 600, -700, 500, -700
+            pin: 11, "PC3", "io", 600, -600, 500, -600
+            pin: 12, "VSSA", "power_reference", 100, 2000, 100, 1900
+            pin: 13, "VDDA", "power_input", 100, -2000, 100, -1900
+            pin: 14, "PA0", "io", -600, -1300, -500, -1300
+            pin: 15, "PA1", "io", -600, -1200, -500, -1200
+            pin: 16, "PA2", "io", -600, -1100, -500, -1100
+            pin: 17, "VIO", "power_input", 0, -2000, 0, -1900
+            pin: 18, "VSS", "power_reference", 0, 2000, 0, 1900
+            pin: 19, "PA3", "io", -600, -1000, -500, -1000
+            pin: 20, "PA4", "io", -600, -900, -500, -900
+            pin: 21, "PA5", "io", -600, -800, -500, -800
+            pin: 22, "PA6", "io", -600, -700, -500, -700
+            pin: 23, "PA7", "io", -600, -600, -500, -600
+            pin: 24, "PC4", "io", 600, -500, 500, -500
+            pin: 25, "PC5", "io", 600, -400, 500, -400
+            pin: 26, "PB0", "io", -600, 200, -500, 200
+            pin: 27, "PB1", "io", -600, 300, -500, 300
+            pin: 28, "PB2", "io", -600, 400, -500, 400
+            pin: 29, "PB10", "io", -600, 1200, -500, 1200
+            pin: 30, "PB11", "io", -600, 1300, -500, 1300
+            pin: 32, "VDD", "power_input", -100, -2000, -100, -1900
+            pin: 33, "PD8", "io", 600, 1100, 500, 1100
+            pin: 34, "PD9", "io", 600, 1200, 500, 1200
+            pin: 35, "PB12", "io", -600, 1400, -500, 1400
+            pin: 36, "PB13", "io", -600, 1500, -500, 1500
+            pin: 37, "PB14", "io", -600, 1600, -500, 1600
+            pin: 38, "PB15", "io", -600, 1700, -500, 1700
+            pin: 39, "PC6", "io", 600, -300, 500, -300
+            pin: 40, "PC7", "io", 600, -200, 500, -200
+            pin: 41, "PC8", "io", 600, -100, 500, -100
+            pin: 42, "PC9", "io", 600, 0, 500, 0
+            pin: 43, "PA8", "io", -600, -500, -500, -500
+            pin: 44, "PA9", "io", -600, -400, -500, -400
+            pin: 45, "PA10", "io", -600, -300, -500, -300
+            pin: 46, "PA11", "io", -600, -200, -500, -200
+            pin: 47, "PA12", "io", -600, -100, -500, -100
+            pin: 48, "SWDIO", "io", 600, -1200, 500, -1200
+            pin: 52, "SWCLK", "io", 600, -1100, 500, -1100
+            pin: 53, "PA15", "io", -600, 0, -500, 0
+            pin: 54, "PC10", "io", 600, 100, 500, 100
+            pin: 55, "PC11", "io", 600, 200, 500, 200
+            pin: 56, "PC12", "io", 600, 300, 500, 300
+            pin: 57, "PD2", "io", 600, 1000, 500, 1000
+            pin: 58, "PB3", "io", -600, 500, -500, 500
+            pin: 59, "PB4", "io", -600, 600, -500, 600
+            pin: 60, "PB5", "io", -600, 700, -500, 700
+            pin: 61, "PB6", "io", -600, 800, -500, 800
+            pin: 62, "PB7", "io", -600, 900, -500, 900
+            pin: 63, "BOOT0", "input", -600, -1500, -500, -1500
+            pin: 64, "PB8", "io", -600, 1000, -500, 1000
+            pin: 65, "PB9", "io", -600, 1100, -500, 1100
+            pin: 66, "PE0", "io", 600, 1400, 500, 1400
+            label: params.refdes, -500, -2000, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-68-1EP_8x8mm_P0.4mm_EP6.4x6.4mm"
             description: "The CH32V303/5/7 is an connectivity MCUs based on 32-bit RISC-V core."
@@ -648,38 +648,38 @@ def CH32X035G8U6():
     return create component:
         pins: 29
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1100, 1000, 2200
-            pin: 1, io, "PC15/CC2", 600, -500, 500, -500
-            pin: 2, power, "VDD", 0, -1200, 0, -1100
-            pin: 3, io, "PC0", 600, -1000, 500, -1000
-            pin: 4, io, "PC3", 600, -900, 500, -900
-            pin: 5, io, "PA0", -600, -1000, -500, -1000
-            pin: 6, io, "PA1", -600, -900, -500, -900
-            pin: 7, io, "PA2", -600, -800, -500, -800
-            pin: 8, io, "PA3", -600, -700, -500, -700
-            pin: 9, io, "PA4", -600, -600, -500, -600
-            pin: 10, io, "PA5", -600, -500, -500, -500
-            pin: 11, io, "PA6", -600, -400, -500, -400
-            pin: 12, io, "PA7", -600, -300, -500, -300
-            pin: 13, io, "PB0", -600, 0, -500, 0
-            pin: 14, io, "PB3", -600, 200, -500, 200
-            pin: 15, io, "PB4", -600, 300, -500, 300
-            pin: 16, io, "PB1/PB5", -600, 100, -500, 100
-            pin: 17, io, "PB6", -600, 400, -500, 400
-            pin: 18, io, "PB7", -600, 500, -500, 500
-            pin: 19, io, "PB8", -600, 600, -500, 600
-            pin: 20, io, "PB9", -600, 700, -500, 700
-            pin: 21, io, "PB10", -600, 800, -500, 800
-            pin: 22, io, "PB11", -600, 900, -500, 900
-            pin: 23, io, "PB12", -600, 1000, -500, 1000
-            pin: 24, io, "PC19/DCK", 600, -300, 500, -300
-            pin: 25, io, "PC18/DIO", 600, -400, 500, -400
-            pin: 26, io, "PC11/PC16/UDM", 600, -700, 500, -700
-            pin: 27, io, "PC10/PC17/UDP", 600, -800, 500, -800
-            pin: 28, io, "PC14/CC1", 600, -600, 500, -600
-            pin: 29, power, "GND", 0, 1200, 0, 1100
-            label: params.refdes, -580, -1170, anchor="center", vanchor="center"
+            pin: 1, "PC15/CC2", "io", 600, -500, 500, -500
+            pin: 2, "VDD", "power_input", 0, -1200, 0, -1100
+            pin: 3, "PC0", "io", 600, -1000, 500, -1000
+            pin: 4, "PC3", "io", 600, -900, 500, -900
+            pin: 5, "PA0", "io", -600, -1000, -500, -1000
+            pin: 6, "PA1", "io", -600, -900, -500, -900
+            pin: 7, "PA2", "io", -600, -800, -500, -800
+            pin: 8, "PA3", "io", -600, -700, -500, -700
+            pin: 9, "PA4", "io", -600, -600, -500, -600
+            pin: 10, "PA5", "io", -600, -500, -500, -500
+            pin: 11, "PA6", "io", -600, -400, -500, -400
+            pin: 12, "PA7", "io", -600, -300, -500, -300
+            pin: 13, "PB0", "io", -600, 0, -500, 0
+            pin: 14, "PB3", "io", -600, 200, -500, 200
+            pin: 15, "PB4", "io", -600, 300, -500, 300
+            pin: 16, "PB1/PB5", "io", -600, 100, -500, 100
+            pin: 17, "PB6", "io", -600, 400, -500, 400
+            pin: 18, "PB7", "io", -600, 500, -500, 500
+            pin: 19, "PB8", "io", -600, 600, -500, 600
+            pin: 20, "PB9", "io", -600, 700, -500, 700
+            pin: 21, "PB10", "io", -600, 800, -500, 800
+            pin: 22, "PB11", "io", -600, 900, -500, 900
+            pin: 23, "PB12", "io", -600, 1000, -500, 1000
+            pin: 24, "PC19/DCK", "io", 600, -300, 500, -300
+            pin: 25, "PC18/DIO", "io", 600, -400, 500, -400
+            pin: 26, "PC11/PC16/UDM", "io", 600, -700, 500, -700
+            pin: 27, "PC10/PC17/UDP", "io", 600, -800, 500, -800
+            pin: 28, "PC14/CC1", "io", 600, -600, 500, -600
+            pin: 29, "GND", "power_reference", 0, 1200, 0, 1100
+            label: params.refdes, -580, -1170, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm"
             description: "48MHz RISC-V MCU with USB PD phy (Sink, Source, DRP), USB 2.0 Full speed phy (Host, Device), 20KB RAM, 62KB Flash, WQFN-28"
@@ -692,38 +692,38 @@ def CH592F():
     return create component:
         pins: 29
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1000, 800, 1900
-            pin: 1, io, "PA11", -500, -400, -400, -400
-            pin: 2, io, "PA10", -500, -500, -400, -500
-            pin: 3, "VDCID", -500, 400, -400, 400
-            pin: 4, "VSW", -500, 200, -400, 200
-            pin: 5, power, "VDD33/VIO33", 0, -1100, 0, -1000
-            pin: 6, io, "PA8", -500, -700, -400, -700
-            pin: 7, io, "PA9", -500, -600, -400, -600
-            pin: 8, io, "PB15", 500, -200, 400, -200
-            pin: 9, io, "PB14", 500, -300, 400, -300
-            pin: 10, io, "PB13", 500, -400, 400, -400
-            pin: 11, io, "PB12", 500, -500, 400, -500
-            pin: 12, io, "PB11", 500, -600, 400, -600
-            pin: 13, io, "PB10", 500, -700, 400, -700
-            pin: 14, io, "PB7", 500, -800, 400, -800
-            pin: 15, io, "PB4", 500, -900, 400, -900
-            pin: 16, io, "PB23", 500, 0, 400, 0
-            pin: 17, io, "PB22", 500, -100, 400, -100
-            pin: 18, output, "~{X32MO}", 500, 400, 400, 400
-            pin: 19, input, "X32MI", 500, 200, 400, 200
-            pin: 20, "VINTA", -500, 800, -400, 800
-            pin: 21, io, "ANT", 500, 800, 400, 800
-            pin: 22, "VDCIA", -500, 600, -400, 600
-            pin: 23, io, "PA4", -500, -900, -400, -900
-            pin: 24, io, "PA5", -500, -800, -400, -800
-            pin: 25, io, "PA15", -500, 0, -400, 0
-            pin: 26, io, "PA14", -500, -100, -400, -100
-            pin: 27, io, "PA13", -500, -200, -400, -200
-            pin: 28, io, "PA12", -500, -300, -400, -300
-            pin: 29, power, "GND", 0, 1000, 0, 900
-            label: params.refdes, -350, -1050, anchor="center", vanchor="center"
+            pin: 1, "PA11", "io", -500, -400, -400, -400
+            pin: 2, "PA10", "io", -500, -500, -400, -500
+            pin: 3, "VDCID", "passive", -500, 400, -400, 400
+            pin: 4, "VSW", "passive", -500, 200, -400, 200
+            pin: 5, "VDD33/VIO33", "power_input", 0, -1100, 0, -1000
+            pin: 6, "PA8", "io", -500, -700, -400, -700
+            pin: 7, "PA9", "io", -500, -600, -400, -600
+            pin: 8, "PB15", "io", 500, -200, 400, -200
+            pin: 9, "PB14", "io", 500, -300, 400, -300
+            pin: 10, "PB13", "io", 500, -400, 400, -400
+            pin: 11, "PB12", "io", 500, -500, 400, -500
+            pin: 12, "PB11", "io", 500, -600, 400, -600
+            pin: 13, "PB10", "io", 500, -700, 400, -700
+            pin: 14, "PB7", "io", 500, -800, 400, -800
+            pin: 15, "PB4", "io", 500, -900, 400, -900
+            pin: 16, "PB23", "io", 500, 0, 400, 0
+            pin: 17, "PB22", "io", 500, -100, 400, -100
+            pin: 18, "~{X32MO}", "output", 500, 400, 400, 400
+            pin: 19, "X32MI", "input", 500, 200, 400, 200
+            pin: 20, "VINTA", "passive", -500, 800, -400, 800
+            pin: 21, "ANT", "io", 500, 800, 400, 800
+            pin: 22, "VDCIA", "passive", -500, 600, -400, 600
+            pin: 23, "PA4", "io", -500, -900, -400, -900
+            pin: 24, "PA5", "io", -500, -800, -400, -800
+            pin: 25, "PA15", "io", -500, 0, -400, 0
+            pin: 26, "PA14", "io", -500, -100, -400, -100
+            pin: 27, "PA13", "io", -500, -200, -400, -200
+            pin: 28, "PA12", "io", -500, -300, -400, -300
+            pin: 29, "GND", "power_reference", 0, 1000, 0, 900
+            label: params.refdes, -350, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm"
             description: "RISC-V core Bluetooth LE 5.4 MCU, USB 2.0 host / device, segment LCD driver, SPI, I2C / SMBus, 4 UART, 12-bit ADC, touch-key detection module, WQFN-28"

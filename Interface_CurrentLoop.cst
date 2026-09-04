@@ -5,19 +5,19 @@ def XTR111AxDGQ():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, power, "VSP", 0, -500, 0, -400
-            pin: 2, output, "IS", 400, 100, 300, 100
-            pin: 3, output, "VG", 400, 300, 300, 300
-            pin: 4, input, "REGS", -400, -200, -300, -200
-            pin: 5, output, "REGF", -400, -300, -300, -300
-            pin: 6, input, "VIN", -400, 0, -300, 0
-            pin: 7, "SET", -400, 200, -300, 200
-            pin: 8, output, "~{EF}", 400, -100, 300, -100
-            pin: 9, input, "OD", 400, -300, 300, -300
-            pin: 10, power, "GND", 0, 500, 0, 400
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 1, "VSP", "power_input", 0, -500, 0, -400
+            pin: 2, "IS", "output", 400, 100, 300, 100
+            pin: 3, "VG", "output", 400, 300, 300, 300
+            pin: 4, "REGS", "input", -400, -200, -300, -200
+            pin: 5, "REGF", "output", -400, -300, -300, -300
+            pin: 6, "VIN", "input", -400, 0, -300, 0
+            pin: 7, "SET", "passive", -400, 200, -300, 200
+            pin: 8, "~{EF}", "open_collector", 400, -100, 300, -100
+            pin: 9, "OD", "input", 400, -300, 300, -300
+            pin: 10, "GND", "power_reference", 0, 500, 0, 400
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP2.2x3.1mm_Mask1.83x1.89mm_ThermalVias"
             description: "0-20mA/4-20mA Current Loop Transmitter, Precision Voltage-To-Current, MSOP-10"
@@ -30,17 +30,17 @@ def XTR115U():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 800
-            pin: 1, output, "VREF", -400, -200, -300, -200
-            pin: 2, input, "IIN", -400, 0, -300, 0
-            pin: 3, input, "IRET", -400, 200, -300, 200
-            pin: 4, "IO", 400, 200, 300, 200
-            pin: 5, "E", 400, 0, 300, 0
-            pin: 6, output, "B", 400, -200, 300, -200
-            pin: 7, output, "V+", 400, -400, 300, -400
-            pin: 8, output, "VREG", -400, -400, -300, -400
-            label: params.refdes, -300, -550, anchor="center", vanchor="center"
+            pin: 1, "VREF", "output", -400, -200, -300, -200
+            pin: 2, "IIN", "input", -400, 0, -300, 0
+            pin: 3, "IRET", "input", -400, 200, -300, 200
+            pin: 4, "IO", "passive", 400, 200, 300, 200
+            pin: 5, "E", "passive", 400, 0, 300, 0
+            pin: 6, "B", "output", 400, -200, 300, -200
+            pin: 7, "V+", "output", 400, -400, 300, -400
+            pin: 8, "VREG", "output", -400, -400, -300, -400
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "4-20mA Current Loop Transmitter, VREF 2.5V, SO-8"

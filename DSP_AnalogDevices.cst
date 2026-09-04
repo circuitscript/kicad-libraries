@@ -5,68 +5,68 @@ def ADAU1450():
     return create component:
         pins: 59
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -1800, 1600, 3600
-            pin: 1, power, "DGND", 100, 1900, 100, 1800
-            pin: 2, power, "IOVDD", 0, -1900, 0, -1800
-            pin: 3, output, "VDRIVE", 900, -1700, 800, -1700
-            pin: 4, input, "SPDIFIN", -900, -1500, -800, -1500
-            pin: 5, output, "SPDIFOUT", 900, -1500, 800, -1500
-            pin: 6, power, "AGND", -100, 1900, -100, 1800
-            pin: 7, power, "AVDD", -100, -1900, -100, -1800
-            pin: 8, input, "AUXADC0", -900, 1100, -800, 1100
-            pin: 9, input, "AUXADC1", -900, 1200, -800, 1200
-            pin: 10, input, "AUXADC2", -900, 1300, -800, 1300
-            pin: 11, input, "AUXADC3", -900, 1400, -800, 1400
-            pin: 12, input, "AUXADC4", -900, 1500, -800, 1500
-            pin: 13, input, "AUXADC5", -900, 1600, -800, 1600
-            pin: 14, power, "PGND", -200, 1900, -200, 1800
-            pin: 15, power, "PVDD", -200, -1900, -200, -1800
-            pin: 16, "PLLFILT", -900, -1700, -800, -1700
-            pin: 20, power, "DVDD", 100, -1900, 100, -1800
-            pin: 21, input, "XTALIN/MCLK", -900, -1300, -800, -1300
-            pin: 22, output, "XTALOUT", -900, -1000, -800, -1000
-            pin: 23, output, "CLKOUT", 900, -1300, 800, -1300
-            pin: 24, input, "~{RESET}", -900, 900, -800, 900
-            pin: 26, io, "SS_M/MP0", 900, 800, 800, 800
-            pin: 27, io, "MOSI_M/MP1", 900, 900, 800, 900
-            pin: 28, io, "SCL_M/SCLK_M/MP2", 900, 1000, 800, 1000
-            pin: 29, io, "SDA_M/MISO_M/MP3", 900, 1100, 800, 1100
-            pin: 30, io, "MISO/SDA", 900, 1200, 800, 1200
-            pin: 31, input, "SCLK/SCL", 900, 1300, 800, 1300
-            pin: 32, input, "MOSI/ADDR1", 900, 1400, 800, 1400
-            pin: 33, input, "SS/ADDR0", 900, 1500, 800, 1500
-            pin: 34, input, "SELFBOOT", -900, 800, -800, 800
-            pin: 39, io, "LRCLK_OUT0/MP4", 900, -800, 800, -800
-            pin: 40, io, "BCLK_OUT0", 900, -700, 800, -700
-            pin: 41, output, "SDATA_OUT0", 900, -600, 800, -600
-            pin: 42, io, "LRCLK_OUT1/MP5", 900, -400, 800, -400
-            pin: 43, io, "BCLK_OUT1", 900, -300, 800, -300
-            pin: 44, output, "SDATA_OUT1", 900, -200, 800, -200
-            pin: 45, io, "MP6", 900, 1600, 800, 1600
-            pin: 46, io, "MP7", 900, 1700, 800, 1700
-            pin: 47, io, "LRCLK_OUT2/MP8", 900, 0, 800, 0
-            pin: 48, io, "BCLK_OUT2", 900, 100, 800, 100
-            pin: 49, output, "SDATA_OUT2", 900, 200, 800, 200
-            pin: 50, io, "LRCLK_OUT3/MP9", 900, 400, 800, 400
-            pin: 51, io, "BCLK_OUT3", 900, 500, 800, 500
-            pin: 52, output, "SDATA_OUT3", 900, 600, 800, 600
-            pin: 57, io, "BCLK_IN0", -900, -800, -800, -800
-            pin: 58, io, "LRCLK_IN0/MP10", -900, -700, -800, -700
-            pin: 59, input, "SDATA_IN0", -900, -600, -800, -600
-            pin: 60, io, "BCLK_IN1", -900, -400, -800, -400
-            pin: 61, io, "LRCLK_IN1/MP11", -900, -300, -800, -300
-            pin: 62, input, "SDATA_IN1", -900, -200, -800, -200
-            pin: 63, "THD_M", 900, -1000, 800, -1000
-            pin: 64, "THD_P", 900, -1100, 800, -1100
-            pin: 65, io, "BCLK_IN2", -900, 0, -800, 0
-            pin: 66, io, "LRCLK_IN2/MP12", -900, 100, -800, 100
-            pin: 67, input, "SDATA_IN2", -900, 200, -800, 200
-            pin: 68, io, "BCLK_IN3", -900, 400, -800, 400
-            pin: 69, io, "LRCLK_IN3/MP13", -900, 500, -800, 500
-            pin: 70, input, "SDATA_IN3", -900, 600, -800, 600
-            pin: 73, power, "EP", 0, 1900, 0, 1800
-            label: params.refdes, -700, -1850, anchor="center", vanchor="center"
+            pin: 1, "DGND", "power_reference", 100, 1900, 100, 1800
+            pin: 2, "IOVDD", "power_input", 0, -1900, 0, -1800
+            pin: 3, "VDRIVE", "output", 900, -1700, 800, -1700
+            pin: 4, "SPDIFIN", "input", -900, -1500, -800, -1500
+            pin: 5, "SPDIFOUT", "output", 900, -1500, 800, -1500
+            pin: 6, "AGND", "power_reference", -100, 1900, -100, 1800
+            pin: 7, "AVDD", "power_input", -100, -1900, -100, -1800
+            pin: 8, "AUXADC0", "input", -900, 1100, -800, 1100
+            pin: 9, "AUXADC1", "input", -900, 1200, -800, 1200
+            pin: 10, "AUXADC2", "input", -900, 1300, -800, 1300
+            pin: 11, "AUXADC3", "input", -900, 1400, -800, 1400
+            pin: 12, "AUXADC4", "input", -900, 1500, -800, 1500
+            pin: 13, "AUXADC5", "input", -900, 1600, -800, 1600
+            pin: 14, "PGND", "power_input", -200, 1900, -200, 1800
+            pin: 15, "PVDD", "power_input", -200, -1900, -200, -1800
+            pin: 16, "PLLFILT", "passive", -900, -1700, -800, -1700
+            pin: 20, "DVDD", "power_input", 100, -1900, 100, -1800
+            pin: 21, "XTALIN/MCLK", "input", -900, -1300, -800, -1300
+            pin: 22, "XTALOUT", "output", -900, -1000, -800, -1000
+            pin: 23, "CLKOUT", "output", 900, -1300, 800, -1300
+            pin: 24, "~{RESET}", "input", -900, 900, -800, 900
+            pin: 26, "SS_M/MP0", "io", 900, 800, 800, 800
+            pin: 27, "MOSI_M/MP1", "io", 900, 900, 800, 900
+            pin: 28, "SCL_M/SCLK_M/MP2", "io", 900, 1000, 800, 1000
+            pin: 29, "SDA_M/MISO_M/MP3", "io", 900, 1100, 800, 1100
+            pin: 30, "MISO/SDA", "io", 900, 1200, 800, 1200
+            pin: 31, "SCLK/SCL", "input", 900, 1300, 800, 1300
+            pin: 32, "MOSI/ADDR1", "input", 900, 1400, 800, 1400
+            pin: 33, "SS/ADDR0", "input", 900, 1500, 800, 1500
+            pin: 34, "SELFBOOT", "input", -900, 800, -800, 800
+            pin: 39, "LRCLK_OUT0/MP4", "io", 900, -800, 800, -800
+            pin: 40, "BCLK_OUT0", "io", 900, -700, 800, -700
+            pin: 41, "SDATA_OUT0", "output", 900, -600, 800, -600
+            pin: 42, "LRCLK_OUT1/MP5", "io", 900, -400, 800, -400
+            pin: 43, "BCLK_OUT1", "io", 900, -300, 800, -300
+            pin: 44, "SDATA_OUT1", "output", 900, -200, 800, -200
+            pin: 45, "MP6", "io", 900, 1600, 800, 1600
+            pin: 46, "MP7", "io", 900, 1700, 800, 1700
+            pin: 47, "LRCLK_OUT2/MP8", "io", 900, 0, 800, 0
+            pin: 48, "BCLK_OUT2", "io", 900, 100, 800, 100
+            pin: 49, "SDATA_OUT2", "output", 900, 200, 800, 200
+            pin: 50, "LRCLK_OUT3/MP9", "io", 900, 400, 800, 400
+            pin: 51, "BCLK_OUT3", "io", 900, 500, 800, 500
+            pin: 52, "SDATA_OUT3", "output", 900, 600, 800, 600
+            pin: 57, "BCLK_IN0", "io", -900, -800, -800, -800
+            pin: 58, "LRCLK_IN0/MP10", "io", -900, -700, -800, -700
+            pin: 59, "SDATA_IN0", "input", -900, -600, -800, -600
+            pin: 60, "BCLK_IN1", "io", -900, -400, -800, -400
+            pin: 61, "LRCLK_IN1/MP11", "io", -900, -300, -800, -300
+            pin: 62, "SDATA_IN1", "input", -900, -200, -800, -200
+            pin: 63, "THD_M", "passive", 900, -1000, 800, -1000
+            pin: 64, "THD_P", "passive", 900, -1100, 800, -1100
+            pin: 65, "BCLK_IN2", "io", -900, 0, -800, 0
+            pin: 66, "LRCLK_IN2/MP12", "io", -900, 100, -800, 100
+            pin: 67, "SDATA_IN2", "input", -900, 200, -800, 200
+            pin: 68, "BCLK_IN3", "io", -900, 400, -800, 400
+            pin: 69, "LRCLK_IN3/MP13", "io", -900, 500, -800, 500
+            pin: 70, "SDATA_IN3", "input", -900, 600, -800, 600
+            pin: 73, "EP", "power_input", 0, 1900, 0, 1800
+            label: params.refdes, -700, -1850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-72-1EP_10x10mm_P0.5mm_EP5.3x5.3mm"
             description: "SigmaDSP SigmaDSP Digital Audio Processor, 147.456 MHz, 8kword Data RAM, I2C/SPI, LFCSP-72"
@@ -79,52 +79,52 @@ def ADAU1701():
     return create component:
         pins: 43
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -1200, 1200, 2400
-            pin: 1, power, "AGND", -200, 1300, -200, 1200
-            pin: 2, input, "ADC0", -700, -1100, -600, -1100
-            pin: 3, "ADC_RES", -700, -800, -600, -800
-            pin: 4, input, "ADC1", -700, -1000, -600, -1000
-            pin: 5, input, "~{RESET}", -700, 800, -600, 800
-            pin: 6, input, "SELFBOOT", -700, 900, -600, 900
-            pin: 7, input, "ADDR0", -700, 200, -600, 200
-            pin: 8, io, "MP4", 700, 200, 600, 200
-            pin: 9, io, "MP5", 700, 300, 600, 300
-            pin: 10, io, "MP1", 700, -100, 600, -100
-            pin: 11, io, "MP0", 700, -200, 600, -200
-            pin: 12, power, "DGND", 100, 1300, 100, 1200
-            pin: 13, power, "DVDD", 100, -1300, 100, -1200
-            pin: 14, io, "MP7", 700, 500, 600, 500
-            pin: 15, io, "MP6", 700, 400, 600, 400
-            pin: 16, io, "MP10", 700, 800, 600, 800
-            pin: 17, output, "VDRIVE", 700, -1100, 600, -1100
-            pin: 18, power, "IOVDD", 0, -1300, 0, -1200
-            pin: 19, io, "MP11", 700, 900, 600, 900
-            pin: 20, input, "ADDR1/CDATA/WB", -700, 300, -600, 300
-            pin: 21, io, "CLATCH/WP", -700, 400, -600, 400
-            pin: 22, io, "SDA/COUT", -700, 500, -600, 500
-            pin: 23, io, "SCL/CCLK", -700, 600, -600, 600
-            pin: 26, io, "MP9", 700, 700, 600, 700
-            pin: 27, io, "MP8", 700, 600, 600, 600
-            pin: 28, io, "MP3", 700, 100, 600, 100
-            pin: 29, io, "MP2", 700, 0, 600, 0
-            pin: 30, "RSVD", 0, 1300, 0, 1200
-            pin: 31, "OSCO", -700, -600, -600, -600
-            pin: 32, "MCLKI", -700, -500, -600, -500
-            pin: 33, power, "PGND", -100, 1300, -100, 1200
-            pin: 34, power, "PVDD", -100, -1300, -100, -1200
-            pin: 35, "PLL_LF", -700, -300, -600, -300
-            pin: 36, power, "AVDD", -200, -1300, -200, -1200
-            pin: 38, input, "PLL_MODE0", -700, -100, -600, -100
-            pin: 39, input, "PLL_MODE1", -700, 0, -600, 0
-            pin: 40, output, "CM", 700, -400, 600, -400
-            pin: 41, output, "FILTD", 700, 1100, 600, 1100
-            pin: 43, output, "VOUT3", 700, -600, 600, -600
-            pin: 44, output, "VOUT2", 700, -700, 600, -700
-            pin: 45, output, "VOUT1", 700, -800, 600, -800
-            pin: 46, output, "VOUT0", 700, -900, 600, -900
-            pin: 47, output, "FILTA", -700, 1100, -600, 1100
-            label: params.refdes, -500, -1250, anchor="center", vanchor="center"
+            pin: 1, "AGND", "power_reference", -200, 1300, -200, 1200
+            pin: 2, "ADC0", "input", -700, -1100, -600, -1100
+            pin: 3, "ADC_RES", "passive", -700, -800, -600, -800
+            pin: 4, "ADC1", "input", -700, -1000, -600, -1000
+            pin: 5, "~{RESET}", "input", -700, 800, -600, 800
+            pin: 6, "SELFBOOT", "input", -700, 900, -600, 900
+            pin: 7, "ADDR0", "input", -700, 200, -600, 200
+            pin: 8, "MP4", "io", 700, 200, 600, 200
+            pin: 9, "MP5", "io", 700, 300, 600, 300
+            pin: 10, "MP1", "io", 700, -100, 600, -100
+            pin: 11, "MP0", "io", 700, -200, 600, -200
+            pin: 12, "DGND", "power_reference", 100, 1300, 100, 1200
+            pin: 13, "DVDD", "power_input", 100, -1300, 100, -1200
+            pin: 14, "MP7", "io", 700, 500, 600, 500
+            pin: 15, "MP6", "io", 700, 400, 600, 400
+            pin: 16, "MP10", "io", 700, 800, 600, 800
+            pin: 17, "VDRIVE", "output", 700, -1100, 600, -1100
+            pin: 18, "IOVDD", "power_input", 0, -1300, 0, -1200
+            pin: 19, "MP11", "io", 700, 900, 600, 900
+            pin: 20, "ADDR1/CDATA/WB", "input", -700, 300, -600, 300
+            pin: 21, "CLATCH/WP", "io", -700, 400, -600, 400
+            pin: 22, "SDA/COUT", "io", -700, 500, -600, 500
+            pin: 23, "SCL/CCLK", "io", -700, 600, -600, 600
+            pin: 26, "MP9", "io", 700, 700, 600, 700
+            pin: 27, "MP8", "io", 700, 600, 600, 600
+            pin: 28, "MP3", "io", 700, 100, 600, 100
+            pin: 29, "MP2", "io", 700, 0, 600, 0
+            pin: 30, "RSVD", "passive", 0, 1300, 0, 1200
+            pin: 31, "OSCO", "passive", -700, -600, -600, -600
+            pin: 32, "MCLKI", "passive", -700, -500, -600, -500
+            pin: 33, "PGND", "power_input", -100, 1300, -100, 1200
+            pin: 34, "PVDD", "power_input", -100, -1300, -100, -1200
+            pin: 35, "PLL_LF", "passive", -700, -300, -600, -300
+            pin: 36, "AVDD", "power_input", -200, -1300, -200, -1200
+            pin: 38, "PLL_MODE0", "input", -700, -100, -600, -100
+            pin: 39, "PLL_MODE1", "input", -700, 0, -600, 0
+            pin: 40, "CM", "output", 700, -400, 600, -400
+            pin: 41, "FILTD", "output", 700, 1100, 600, 1100
+            pin: 43, "VOUT3", "output", 700, -600, 600, -600
+            pin: 44, "VOUT2", "output", 700, -700, 600, -700
+            pin: 45, "VOUT1", "output", 700, -800, 600, -800
+            pin: 46, "VOUT0", "output", 700, -900, 600, -900
+            pin: 47, "FILTA", "output", -700, 1100, -600, 1100
+            label: params.refdes, -500, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:LQFP-48_7x7mm_P0.5mm"
             description: "SigmaDSP 28-/56-Bit Audio Processor with Two ADCs and Four DACs, 50 MIPS, 1kword Program RAM, 2kword Data RAM, LQFP-48"

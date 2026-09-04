@@ -5,7 +5,7 @@ def ATA00AA18SNegativeL():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -13,13 +13,13 @@ def ATA00AA18SNegativeL():
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "-VIN", -500, 200, -400, 200
-            pin: 2, input, "ON/~{OFF}", -500, 0, -400, 0
-            pin: 8, power, "COM", 500, 0, 400, 0
-            pin: 9, power, "+VOUT", 500, -200, 400, -200
-            pin: 10, power, "-VOUT", 500, 200, 400, 200
-            pin: 16, power, "+VIN", -500, -200, -400, -200
-            label: params.refdes, 0, -450, anchor="center", vanchor="center"
+            pin: 1, "-VIN", "power_input", -500, 200, -400, 200
+            pin: 2, "ON/~{OFF}", "input", -500, 0, -400, 0
+            pin: 8, "COM", "power_output", 500, 0, 400, 0
+            pin: 9, "+VOUT", "power_output", 500, -200, 400, -200
+            pin: 10, "-VOUT", "power_output", 500, 200, 400, 200
+            pin: 16, "+VIN", "power_input", -500, -200, -400, -200
+            label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Artesyn_ATA_SMD"
             description: "Artesyn 3W Isolated DC/DC Converter Module, ±5V Output Voltage, 9-36V Input Voltage"
@@ -32,7 +32,7 @@ def ATA00F18SNegativeL():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -40,12 +40,12 @@ def ATA00F18SNegativeL():
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "-VIN", -500, 200, -400, 200
-            pin: 2, input, "ON/~{OFF}", -500, 0, -400, 0
-            pin: 9, power, "+VOUT", 500, -200, 400, -200
-            pin: 10, power, "-VOUT", 500, 0, 400, 0
-            pin: 16, power, "+VIN", -500, -200, -400, -200
-            label: params.refdes, 0, -450, anchor="center", vanchor="center"
+            pin: 1, "-VIN", "power_input", -500, 200, -400, 200
+            pin: 2, "ON/~{OFF}", "input", -500, 0, -400, 0
+            pin: 9, "+VOUT", "power_output", 500, -200, 400, -200
+            pin: 10, "-VOUT", "power_output", 500, 0, 400, 0
+            pin: 16, "+VIN", "power_input", -500, -200, -400, -200
+            label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Artesyn_ATA_SMD"
             description: "Artesyn 2W Isolated DC/DC Converter Module, 3.3V Output Voltage, 9-36V Input Voltage"
@@ -58,18 +58,18 @@ def Ag9905LP():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+VDC", 400, -100, 300, -100
-            pin: 3, power, "-VDC", 400, 100, 300, 100
-            pin: 4, "ADJ", 400, 0, 300, 0
-            pin: 5, power, "VIN+", -400, -100, -300, -100
-            pin: 7, power, "VIN-", -400, 100, -300, 100
-            label: params.refdes, -300, -300, anchor="center", vanchor="center"
+            pin: 1, "+VDC", "power_output", 400, -100, 300, -100
+            pin: 3, "-VDC", "power_output", 400, 100, 300, 100
+            pin: 4, "ADJ", "passive", 400, 0, 300, 0
+            pin: 5, "VIN+", "power_input", -400, -100, -300, -100
+            pin: 7, "VIN-", "power_input", -400, 100, -300, 100
+            label: params.refdes, -300, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Silvertel_Ag99xxLP_THT"
             description: "Regulated 7W DC/DC PoE converter IEEE 802.3af, 36V-57V input, +5V Output Voltage, LP-DIL-8"
@@ -82,15 +82,15 @@ def C11204Negative01():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "Vs", 0, -400, 0, -300
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, input, "RXD", -400, 100, -300, 100
-            pin: 4, output, "TXD", -400, 200, -300, 200
-            pin: 10, power, "Vo", 400, -200, 300, -200
-            pin: 16, input, "Temp", 400, 100, 300, 100
-            label: params.refdes, 0, 0, anchor="center", vanchor="center"
+            pin: 1, "Vs", "power_input", 0, -400, 0, -300
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "RXD", "input", -400, 100, -300, 100
+            pin: 4, "TXD", "output", -400, 200, -300, 200
+            pin: 10, "Vo", "power_output", 400, -200, 300, -200
+            pin: 16, "Temp", "input", 400, 100, 300, 100
+            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Hamamatsu_C11204-1_THT"
             description: "SiPM supply temperature compendsated, input 5V, output 20V-90V, UART"
@@ -103,18 +103,18 @@ def IA0305D():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 3, power, "+Vin", -400, -100, -300, -100
-            pin: 4, power, "-Vout", 400, 100, 300, 100
-            pin: 5, power, "+Vout", 400, -100, 300, -100
-            pin: 6, power, "0V", 400, 0, 300, 0
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 3, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 4, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 5, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "0V", "power_output", 400, 0, 300, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-IAxxxxD_THT"
             description: "XP Power 1W, 1000 VDC Isolated DC/DC Converter Module, Dual Output Voltage ±5V, ±100mA, 3.3V Input Voltage, DIP"
@@ -127,18 +127,18 @@ def IA0305S():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 4, power, "-Vout", 400, 100, 300, 100
-            pin: 5, power, "0V", 400, 0, 300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 4, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 5, "0V", "power_output", 400, 0, 300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-IAxxxxS_THT"
             description: "XP Power 1W, 1000 VDC Isolated DC/DC Converter Module, Dual Output Voltage ±5V, ±100mA, 3.3V Input Voltage, SIP"
@@ -151,18 +151,18 @@ def IA4803D():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 3, power, "+Vin", -400, -100, -300, -100
-            pin: 4, power, "-Vout", 400, 100, 300, 100
-            pin: 5, power, "+Vout", 400, -100, 300, -100
-            pin: 6, power, "0V", 400, 0, 300, 0
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 3, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 4, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 5, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "0V", "power_output", 400, 0, 300, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-IA48xxD_THT"
             description: "XP Power 1W, 1000 VDC Isolated DC/DC Converter Module, Dual Output Voltage ±3.3V, ±151mA, 48V Input Voltage, DIP"
@@ -175,18 +175,18 @@ def IA4803S():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 4, power, "-Vout", 400, 100, 300, 100
-            pin: 5, power, "0V", 400, 0, 300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 4, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 5, "0V", "power_output", 400, 0, 300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-IA48xxS_THT"
             description: "XP Power 1W, 1000 VDC Isolated DC/DC Converter Module, Dual Output Voltage ±3.3V, ±151mA, 48V Input Voltage, SIP"
@@ -199,18 +199,18 @@ def IH0503D():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 3, power, "+Vin", -400, -100, -300, -100
-            pin: 4, power, "-Vout", 400, 100, 300, 100
-            pin: 5, power, "+Vout", 400, -100, 300, -100
-            pin: 6, power, "0V", 400, 0, 300, 0
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 3, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 4, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 5, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "0V", "power_output", 400, 0, 300, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-IHxxxxD_THT"
             description: "XP Power 2W, 1000 VDC Isolated DC/DC Converter Module, Dual Output Voltage ±3.3V, ±200mA, 5V Input Voltage, DIP"
@@ -223,18 +223,18 @@ def IH0503DH():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 3, power, "+Vin", -400, -100, -300, -100
-            pin: 4, power, "-Vout", 400, 100, 300, 100
-            pin: 5, power, "+Vout", 400, -100, 300, -100
-            pin: 6, power, "0V", 400, 0, 300, 0
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 3, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 4, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 5, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "0V", "power_output", 400, 0, 300, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-IHxxxxDH_THT"
             description: "XP Power 2W, 3000-6000 VDC Isolated DC/DC Converter Module, Dual Output Voltage ±3.3V, ±200mA, 5V Input Voltage, DIP"
@@ -247,18 +247,18 @@ def IH0503S():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 4, power, "-Vout", 400, 100, 300, 100
-            pin: 5, power, "0V", 400, 0, 300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 4, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 5, "0V", "power_output", 400, 0, 300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-IHxxxxS_THT"
             description: "XP Power 2W, 1000 VDC Isolated DC/DC Converter Module, Dual Output Voltage ±3.3V, ±200mA, 5V Input Voltage, SIP"
@@ -271,18 +271,18 @@ def IH0503SH():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 4, power, "-Vout", 400, 100, 300, 100
-            pin: 5, power, "0V", 400, 0, 300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 4, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 5, "0V", "power_output", 400, 0, 300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-IHxxxxSH_THT"
             description: "XP Power 2W, 3000-6000 VDC Isolated DC/DC Converter Module, Dual Output Voltage ±3.3V, ±200mA, 5V Input Voltage, SIP"
@@ -295,7 +295,7 @@ def ISU0205D12():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -303,13 +303,13 @@ def ISU0205D12():
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "-VIN", -500, 200, -400, 200
-            pin: 2, input, "ON/~{OFF}", -500, 0, -400, 0
-            pin: 7, power, "-VOUT", 500, 200, 400, 200
-            pin: 8, power, "+VOUT", 500, -200, 400, -200
-            pin: 9, power, "COM", 500, 0, 400, 0
-            pin: 14, power, "+VIN", -500, -200, -400, -200
-            label: params.refdes, 0, -450, anchor="center", vanchor="center"
+            pin: 1, "-VIN", "power_input", -500, 200, -400, 200
+            pin: 2, "ON/~{OFF}", "input", -500, 0, -400, 0
+            pin: 7, "-VOUT", "power_output", 500, 200, 400, 200
+            pin: 8, "+VOUT", "power_output", 500, -200, 400, -200
+            pin: 9, "COM", "power_output", 500, 0, 400, 0
+            pin: 14, "+VIN", "power_input", -500, -200, -400, -200
+            label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-ISU02_SMD"
             description: "XP Power 2W Isolated DC/DC Dual Supply Converter Module, ±12V Output Voltage, 4.5-12V Input Voltage"
@@ -322,7 +322,7 @@ def ISU0205S05():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -330,12 +330,12 @@ def ISU0205S05():
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "-VIN", -500, 200, -400, 200
-            pin: 2, input, "ON/~{OFF}", -500, 0, -400, 0
-            pin: 8, power, "+VOUT", 500, -200, 400, -200
-            pin: 9, power, "-VOUT", 500, 0, 400, 0
-            pin: 14, power, "+VIN", -500, -200, -400, -200
-            label: params.refdes, 0, -450, anchor="center", vanchor="center"
+            pin: 1, "-VIN", "power_input", -500, 200, -400, 200
+            pin: 2, "ON/~{OFF}", "input", -500, 0, -400, 0
+            pin: 8, "+VOUT", "power_output", 500, -200, 400, -200
+            pin: 9, "-VOUT", "power_output", 500, 0, 400, 0
+            pin: 14, "+VIN", "power_input", -500, -200, -400, -200
+            label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-ISU02_SMD"
             description: "XP Power 2W Isolated DC/DC Converter Module, 5V Output Voltage, 4.5-12V Input Voltage"
@@ -348,18 +348,18 @@ def ITQ2403SANegativeH():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, input, "OnOff", -400, 0, -300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "OnOff", "input", -400, 0, -300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-ITQxxxxS-H_THT"
             description: "XP Power 6W, 3000 VDC Isolated DC/DC Converter Module, Single Output Voltage 3.3V, ±1500mA, 24V Input Voltage, SIP"
@@ -372,19 +372,19 @@ def ITQ2405SNegativeH():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, input, "OnOff", -400, 0, -300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "Common", 400, 0, 300, 0
-            pin: 8, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "OnOff", "input", -400, 0, -300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "Common", "power_output", 400, 0, 300, 0
+            pin: 8, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-ITQxxxxS-H_THT"
             description: "XP Power 6W, 3000 VDC Isolated DC/DC Converter Module, Dual Output Voltage ±5V, ±600mA, 24V Input Voltage, SIP"
@@ -397,17 +397,17 @@ def ITX0503SA():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-ITXxxxxSA_THT"
             description: "XP Power 6W, 1000 VDC Isolated DC/DC Converter Module, Fully Regulated Single Output Voltage 3.3V, ±1300mA, 5V Input Voltage, SIP"
@@ -420,18 +420,18 @@ def ITX0503SANegativeR():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, input, "OnOff", -400, 0, -300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "OnOff", "input", -400, 0, -300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-ITxxxxxS_THT"
             description: "XP Power 6W, 1000 VDC Isolated DC/DC Converter Module, Remote Control, Fully Regulated Single Output Voltage 3.3V, ±1300mA, 5V Input Voltage, SIP"
@@ -444,18 +444,18 @@ def ITX0505S():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "Common", 400, 0, 300, 0
-            pin: 8, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "Common", "power_output", 400, 0, 300, 0
+            pin: 8, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-ITxxxxxS_THT"
             description: "XP Power 6W, 1000 VDC Isolated DC/DC Converter Module, Fully Regulated Dual Output Voltage ±5V, ±600mA, 5V Input Voltage, SIP"
@@ -468,19 +468,19 @@ def ITX0505SNegativeR():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, input, "OnOff", -400, 0, -300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "Common", 400, 0, 300, 0
-            pin: 8, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "OnOff", "input", -400, 0, -300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "Common", "power_output", 400, 0, 300, 0
+            pin: 8, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER-ITxxxxxS_THT"
             description: "XP Power 6W, 1000 VDC Isolated DC/DC Converter Module, Remote Control, Fully Regulated Dual Output Voltage ±5V, ±600mA, 5V Input Voltage, SIP"
@@ -493,7 +493,7 @@ def JTD2024D05():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -501,13 +501,13 @@ def JTD2024D05():
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "+VIN", -500, -200, -400, -200
-            pin: 2, power, "-VIN", -500, 200, -400, 200
-            pin: 3, power, "+VOUT", 500, -200, 400, -200
-            pin: 4, power, "Common", 500, 0, 400, 0
-            pin: 5, power, "-VOUT", 500, 200, 400, 200
-            pin: 6, input, "On/~{Off}", -500, 0, -400, 0
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "+VIN", "power_input", -500, -200, -400, -200
+            pin: 2, "-VIN", "power_input", -500, 200, -400, 200
+            pin: 3, "+VOUT", "power_output", 500, -200, 400, -200
+            pin: 4, "Common", "power_output", 500, 0, 400, 0
+            pin: 5, "-VOUT", "power_output", 500, 200, 400, 200
+            pin: 6, "On/~{Off}", "input", -500, 0, -400, 0
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER_JTDxxxxxxx_THT"
             description: "Isolated 20W 4:1 input DC/DC converter module, 9-36V input voltage, ±5V output voltage, DIP"
@@ -520,7 +520,7 @@ def JTD2024S3V3():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -528,13 +528,13 @@ def JTD2024S3V3():
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "+VIN", -500, -200, -400, -200
-            pin: 2, power, "-VIN", -500, 200, -400, 200
-            pin: 3, power, "+VOUT", 500, -200, 400, -200
-            pin: 4, input, "Trim", 500, 0, 400, 0
-            pin: 5, power, "-VOUT", 500, 200, 400, 200
-            pin: 6, input, "On/~{Off}", -500, 0, -400, 0
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "+VIN", "power_input", -500, -200, -400, -200
+            pin: 2, "-VIN", "power_input", -500, 200, -400, 200
+            pin: 3, "+VOUT", "power_output", 500, -200, 400, -200
+            pin: 4, "Trim", "input", 500, 0, 400, 0
+            pin: 5, "-VOUT", "power_output", 500, 200, 400, 200
+            pin: 6, "On/~{Off}", "input", -500, 0, -400, 0
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER_JTDxxxxxxx_THT"
             description: "Isolated 20W 4:1 input DC/DC converter module, 9-36V input voltage, 3.3V output voltage, DIP"
@@ -547,7 +547,7 @@ def JTE0624D03():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: -50, -300, -50, -250
             line: -50, -200, -50, -150
@@ -561,12 +561,12 @@ def JTE0624D03():
             line: 0, 50, 0, 100
             line: 0, 200, 0, 150
             line: 0, 300, 0, 250
-            pin: 3, power, "VIN-", -500, 200, -400, 200
-            pin: 11, power, "VOUT-", 500, 200, 400, 200
-            pin: 14, power, "VOUT+", 500, -200, 400, -200
-            pin: 16, power, "COM", 500, 0, 400, 0
-            pin: 22, power, "VIN+", -500, -200, -400, -200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 3, "VIN-", "power_input", -500, 200, -400, 200
+            pin: 11, "VOUT-", "power_output", 500, 200, 400, 200
+            pin: 14, "VOUT+", "power_output", 500, -200, 400, -200
+            pin: 16, "COM", "power_output", 500, 0, 400, 0
+            pin: 22, "VIN+", "power_input", -500, -200, -400, -200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_XP_POWER_JTExxxxDxx_THT"
             description: "XP Power 6W Isolated DC/DC Converter Module, Dual Output Voltage ±3.3V, 9-36V Input Voltage"
@@ -579,16 +579,16 @@ def LMZ13608():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "VIN", -400, -100, -300, -100
-            pin: 4, input, "EN", -400, 100, -300, 100
-            pin: 5, power, "AGND", -100, 300, -100, 200
-            pin: 7, input, "FB", 400, 100, 300, 100
-            pin: 8, input, "SS", -400, 0, -300, 0
-            pin: 10, power, "VOUT", 400, -100, 300, -100
-            pin: 12, power, "PGND", 100, 300, 100, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "VIN", "power_input", -400, -100, -300, -100
+            pin: 4, "EN", "input", -400, 100, -300, 100
+            pin: 5, "AGND", "power_reference", -100, 300, -100, 200
+            pin: 7, "FB", "input", 400, 100, 300, 100
+            pin: 8, "SS", "input", -400, 0, -300, 0
+            pin: 10, "VOUT", "power_output", 400, -100, 300, -100
+            pin: 12, "PGND", "power_input", 100, 300, 100, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:Texas_NDY0011A"
             description: "8A Adjustable Step-Down DC/DC Power Module in 15x15mm, Texas NDY0011A"
@@ -601,16 +601,16 @@ def LMZ23605TZ():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, power, "VIN", -500, -200, -400, -200
-            pin: 2, input, "SYNC", -500, 200, -400, 200
-            pin: 3, input, "EN", -500, 0, -400, 0
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, input, "FB", 500, 0, 400, 0
-            pin: 6, "SS/TRK", -500, 100, -400, 100
-            pin: 7, power, "VOUT", 500, -200, 400, -200
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "VIN", "power_input", -500, -200, -400, -200
+            pin: 2, "SYNC", "input", -500, 200, -400, 200
+            pin: 3, "EN", "input", -500, 0, -400, 0
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "FB", "input", 500, 0, 400, 0
+            pin: 6, "SS/TRK", "passive", -500, 100, -400, 100
+            pin: 7, "VOUT", "power_output", 500, -200, 400, -200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:Texas_NDW-7_TabPin4"
             description: "5A Adjustable Step-Down DC/DC Power Module, Vin: 6-36V"
@@ -623,16 +623,16 @@ def LMZM23601():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, input, "MODE/SYNC", -500, 0, -400, 0
-            pin: 3, power, "VIN", -500, -200, -400, -200
-            pin: 4, input, "EN", -500, 200, -400, 200
-            pin: 5, output, "PG", 500, 200, 400, 200
-            pin: 6, power, "VOUT", 500, -200, 400, -200
-            pin: 7, input, "FB", 500, 0, 400, 0
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "MODE/SYNC", "input", -500, 0, -400, 0
+            pin: 3, "VIN", "power_input", -500, -200, -400, -200
+            pin: 4, "EN", "input", -500, 200, -400, 200
+            pin: 5, "PG", "open_collector", 500, 200, 400, 200
+            pin: 6, "VOUT", "power_output", 500, -200, 400, -200
+            pin: 7, "FB", "input", 500, 0, 400, 0
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:Texas_SIL0010A_MicroSiP-10-1EP_3.8x3mm_P0.6mm_EP0.7x2.9mm_ThermalVias"
             description: "1A Adjustable Step-Down DC/DC Power Module in 3.8x3mm, MicroSIP-10"
@@ -645,17 +645,17 @@ def LT1026():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, "C1-", -400, -300, -300, -300
-            pin: 2, "C2+", -400, 100, -300, 100
-            pin: 3, "C2-", -400, 300, -300, 300
-            pin: 4, power, "-Vout", 400, 300, 300, 300
-            pin: 5, power, "GND", 0, 500, 0, 400
-            pin: 6, power, "Vin", 0, -500, 0, -400
-            pin: 7, "C1+", -400, -100, -300, -100
-            pin: 8, power, "+Vout", 400, -300, 300, -300
-            label: params.refdes, -300, -400, anchor="center", vanchor="center"
+            pin: 1, "C1-", "passive", -400, -300, -300, -300
+            pin: 2, "C2+", "passive", -400, 100, -300, 100
+            pin: 3, "C2-", "passive", -400, 300, -300, 300
+            pin: 4, "-Vout", "power_output", 400, 300, 300, 300
+            pin: 5, "GND", "power_reference", 0, 500, 0, 400
+            pin: 6, "Vin", "power_input", 0, -500, 0, -400
+            pin: 7, "C1+", "passive", -400, -100, -300, -100
+            pin: 8, "+Vout", "power_output", 400, -300, 300, -300
+            label: params.refdes, -300, -400, anchor="middle", vanchor="middle"
         params:
             description: "voltage doubler and inverter"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1026fb.pdf"
@@ -667,27 +667,27 @@ def LTM4637xV():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -650, 900, 1300
-            pin: 1, input, "RUN", -600, -500, -450, -500
-            pin: 2, input, "MODE_PLLIN", -600, -300, -450, -300
-            pin: 3, "TEMP", -600, -100, -450, -100
-            pin: 4, "TRACK/SS", -600, 100, -450, 100
-            pin: 5, "FSET", -600, 300, -450, 300
-            pin: 6, "COMP", -600, 500, -450, 500
-            pin: 7, power, "EXTVCC", -100, -800, -100, -650
-            pin: 8, power, "SGND", -100, 800, -100, 650
-            pin: 9, power, "INTVCC", 0, -800, 0, -650
-            pin: 10, power, "GND", 0, 800, 0, 650
-            pin: 11, power, "VIN", 100, -800, 100, -650
-            pin: 12, output, "PGOOD", 600, -500, 450, -500
-            pin: 13, output, "DIFF_OUT", 600, -300, 450, -300
-            pin: 14, input, "VOUT_LCL", 600, -200, 450, -200
-            pin: 15, power, "VOUT", 600, 0, 450, 0
-            pin: 16, input, "VOSNS+", 600, 200, 450, 200
-            pin: 17, input, "VOSNS-", 600, 300, 450, 300
-            pin: 18, input, "VFB", 600, 500, 450, 500
-            label: params.refdes, -350, -700, anchor="center", vanchor="center"
+            pin: 1, "RUN", "input", -600, -500, -450, -500
+            pin: 2, "MODE_PLLIN", "input", -600, -300, -450, -300
+            pin: 3, "TEMP", "passive", -600, -100, -450, -100
+            pin: 4, "TRACK/SS", "passive", -600, 100, -450, 100
+            pin: 5, "FSET", "passive", -600, 300, -450, 300
+            pin: 6, "COMP", "passive", -600, 500, -450, 500
+            pin: 7, "EXTVCC", "power_input", -100, -800, -100, -650
+            pin: 8, "SGND", "power_input", -100, 800, -100, 650
+            pin: 9, "INTVCC", "power_output", 0, -800, 0, -650
+            pin: 10, "GND", "power_reference", 0, 800, 0, 650
+            pin: 11, "VIN", "power_input", 100, -800, 100, -650
+            pin: 12, "PGOOD", "open_collector", 600, -500, 450, -500
+            pin: 13, "DIFF_OUT", "output", 600, -300, 450, -300
+            pin: 14, "VOUT_LCL", "input", 600, -200, 450, -200
+            pin: 15, "VOUT", "power_output", 600, 0, 450, 0
+            pin: 16, "VOSNS+", "input", 600, 200, 450, 200
+            pin: 17, "VOSNS-", "input", 600, 300, 450, 300
+            pin: 18, "VFB", "input", 600, 500, 450, 500
+            label: params.refdes, -350, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:Linear_LGA-133_15.0x15.0mm_Layout12x12_P1.27mm"
             description: "20A DC/DC µModule Step-Down Regulator, LGA-133"
@@ -700,27 +700,27 @@ def LTM4637xY():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -650, 900, 1300
-            pin: 1, input, "RUN", -600, -500, -450, -500
-            pin: 2, input, "MODE_PLLIN", -600, -300, -450, -300
-            pin: 3, "TEMP", -600, -100, -450, -100
-            pin: 4, "TRACK/SS", -600, 100, -450, 100
-            pin: 5, "FSET", -600, 300, -450, 300
-            pin: 6, "COMP", -600, 500, -450, 500
-            pin: 7, power, "EXTVCC", -100, -800, -100, -650
-            pin: 8, power, "SGND", -100, 800, -100, 650
-            pin: 9, power, "INTVCC", 0, -800, 0, -650
-            pin: 10, power, "GND", 0, 800, 0, 650
-            pin: 11, power, "VIN", 100, -800, 100, -650
-            pin: 12, output, "PGOOD", 600, -500, 450, -500
-            pin: 13, output, "DIFF_OUT", 600, -300, 450, -300
-            pin: 14, input, "VOUT_LCL", 600, -200, 450, -200
-            pin: 15, power, "VOUT", 600, 0, 450, 0
-            pin: 16, input, "VOSNS+", 600, 200, 450, 200
-            pin: 17, input, "VOSNS-", 600, 300, 450, 300
-            pin: 18, input, "VFB", 600, 500, 450, 500
-            label: params.refdes, -350, -700, anchor="center", vanchor="center"
+            pin: 1, "RUN", "input", -600, -500, -450, -500
+            pin: 2, "MODE_PLLIN", "input", -600, -300, -450, -300
+            pin: 3, "TEMP", "passive", -600, -100, -450, -100
+            pin: 4, "TRACK/SS", "passive", -600, 100, -450, 100
+            pin: 5, "FSET", "passive", -600, 300, -450, 300
+            pin: 6, "COMP", "passive", -600, 500, -450, 500
+            pin: 7, "EXTVCC", "power_input", -100, -800, -100, -650
+            pin: 8, "SGND", "power_input", -100, 800, -100, 650
+            pin: 9, "INTVCC", "power_output", 0, -800, 0, -650
+            pin: 10, "GND", "power_reference", 0, 800, 0, 650
+            pin: 11, "VIN", "power_input", 100, -800, 100, -650
+            pin: 12, "PGOOD", "open_collector", 600, -500, 450, -500
+            pin: 13, "DIFF_OUT", "output", 600, -300, 450, -300
+            pin: 14, "VOUT_LCL", "input", 600, -200, 450, -200
+            pin: 15, "VOUT", "power_output", 600, 0, 450, 0
+            pin: 16, "VOSNS+", "input", 600, 200, 450, 200
+            pin: 17, "VOSNS-", "input", 600, 300, 450, 300
+            pin: 18, "VFB", "input", 600, 500, 450, 500
+            label: params.refdes, -350, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Linear_BGA-133_15.0x15.0mm_Layout12x12_P1.27mm"
             description: "20A DC/DC µModule Step-Down Regulator, BGA-133"
@@ -733,28 +733,28 @@ def LTM4638():
     return create component:
         pins: 19
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -700, 900, 1450
-            pin: 1, power, "V_{IN}", -600, -600, -450, -600
-            pin: 2, input, "RUN", -600, -300, -450, -300
-            pin: 3, "MODE/CLKIN", -600, -100, -450, -100
-            pin: 4, "PHMODE", -600, 0, -450, 0
-            pin: 5, "FREQ", -600, 200, -450, 200
-            pin: 6, "SW", -600, 300, -450, 300
-            pin: 7, "COMPa", -600, 500, -450, 500
-            pin: 8, "COMPb", -600, 600, -450, 600
-            pin: 9, power, "GND", 0, 900, 0, 750
-            pin: 10, power, "V_{OUT}", 600, -600, 450, -600
-            pin: 11, input, "V_{OSNS}+", 600, -500, 450, -500
-            pin: 12, input, "V_{OSNS}-", 600, -400, 450, -400
-            pin: 13, input, "FB", 600, -300, 450, -300
-            pin: 14, output, "PGOOD", 600, -100, 450, -100
-            pin: 15, output, "CLKOUT", 600, 0, 450, 0
-            pin: 16, "T_{SENSE}+", 600, 200, 450, 200
-            pin: 17, "T_{SENSE}-", 600, 300, 450, 300
-            pin: 18, "TRACK/SS", 600, 500, 450, 500
-            pin: 19, power, "INTV_{CC}", 600, 600, 450, 600
-            label: params.refdes, -400, -750, anchor="center", vanchor="center"
+            pin: 1, "V_{IN}", "power_input", -600, -600, -450, -600
+            pin: 2, "RUN", "input", -600, -300, -450, -300
+            pin: 3, "MODE/CLKIN", "passive", -600, -100, -450, -100
+            pin: 4, "PHMODE", "passive", -600, 0, -450, 0
+            pin: 5, "FREQ", "passive", -600, 200, -450, 200
+            pin: 6, "SW", "passive", -600, 300, -450, 300
+            pin: 7, "COMPa", "passive", -600, 500, -450, 500
+            pin: 8, "COMPb", "passive", -600, 600, -450, 600
+            pin: 9, "GND", "power_reference", 0, 900, 0, 750
+            pin: 10, "V_{OUT}", "power_output", 600, -600, 450, -600
+            pin: 11, "V_{OSNS}+", "input", 600, -500, 450, -500
+            pin: 12, "V_{OSNS}-", "input", 600, -400, 450, -400
+            pin: 13, "FB", "input", 600, -300, 450, -300
+            pin: 14, "PGOOD", "open_collector", 600, -100, 450, -100
+            pin: 15, "CLKOUT", "output", 600, 0, 450, 0
+            pin: 16, "T_{SENSE}+", "passive", 600, 200, 450, 200
+            pin: 17, "T_{SENSE}-", "passive", 600, 300, 450, 300
+            pin: 18, "TRACK/SS", "passive", 600, 500, 450, 500
+            pin: 19, "INTV_{CC}", "power_output", 600, 600, 450, 600
+            label: params.refdes, -400, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Analog_BGA-49_6.25x6.25mm_Layout7x7_P0.8mm"
             description: "Analog Devices 20VIN, 15A Step-Down DC/DC uModule Regulator, BGA-49"
@@ -768,28 +768,28 @@ def LTM4668():
         pins: 21
         display: create graphic (params):
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "VIN", -600, -700, -500, -700
-            pin: 2, power, "VIN", -600, -600, -500, -600
-            pin: 3, input, "RUN1", -600, -300, -500, -300
-            pin: 4, input, "RUN2", -600, -200, -500, -200
-            pin: 5, input, "RUN3", -600, -100, -500, -100
-            pin: 6, input, "RUN4", -600, 0, -500, 0
-            pin: 7, output, "INTVCC", -600, 300, -500, 300
-            pin: 8, input, "MODE/SYNC", -600, 500, -500, 500
-            pin: 9, power, "GND", 0, 900, 0, 800
-            pin: 10, power, "VOUT1", 600, -700, 500, -700
-            pin: 11, output, "FB1", 600, -600, 500, -600
-            pin: 12, output, "PGOOD1", 600, -500, 500, -500
-            pin: 13, power, "VOUT2", 600, -300, 500, -300
-            pin: 14, output, "FB2", 600, -200, 500, -200
-            pin: 15, output, "PGOOD2", 600, -100, 500, -100
-            pin: 16, power, "VOUT3", 600, 100, 500, 100
-            pin: 17, output, "FB3", 600, 200, 500, 200
-            pin: 18, output, "PGOOD3", 600, 300, 500, 300
-            pin: 19, power, "VOUT4", 600, 500, 500, 500
-            pin: 20, output, "FB4", 600, 600, 500, 600
-            pin: 21, output, "PGOOD4", 600, 700, 500, 700
-            label: params.refdes, 0, -950, anchor="center", vanchor="center"
+            pin: 1, "VIN", "power_input", -600, -700, -500, -700
+            pin: 2, "VIN", "power_input", -600, -600, -500, -600
+            pin: 3, "RUN1", "input", -600, -300, -500, -300
+            pin: 4, "RUN2", "input", -600, -200, -500, -200
+            pin: 5, "RUN3", "input", -600, -100, -500, -100
+            pin: 6, "RUN4", "input", -600, 0, -500, 0
+            pin: 7, "INTVCC", "output", -600, 300, -500, 300
+            pin: 8, "MODE/SYNC", "input", -600, 500, -500, 500
+            pin: 9, "GND", "power_reference", 0, 900, 0, 800
+            pin: 10, "VOUT1", "power_output", 600, -700, 500, -700
+            pin: 11, "FB1", "output", 600, -600, 500, -600
+            pin: 12, "PGOOD1", "open_collector", 600, -500, 500, -500
+            pin: 13, "VOUT2", "power_output", 600, -300, 500, -300
+            pin: 14, "FB2", "output", 600, -200, 500, -200
+            pin: 15, "PGOOD2", "open_collector", 600, -100, 500, -100
+            pin: 16, "VOUT3", "power_output", 600, 100, 500, 100
+            pin: 17, "FB3", "output", 600, 200, 500, 200
+            pin: 18, "PGOOD3", "open_collector", 600, 300, 500, 300
+            pin: 19, "VOUT4", "power_output", 600, 500, 500, 500
+            pin: 20, "FB4", "output", 600, 600, 500, 600
+            pin: 21, "PGOOD4", "open_collector", 600, 700, 500, 700
+            label: params.refdes, 0, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Analog_BGA-49_6.25x6.25mm_Layout7x7_P0.8mm"
             description: "Quad DC/DC μModule Regulator with Configurable 1.2A Output Array"
@@ -803,64 +803,64 @@ def LTM4671():
         pins: 57
         display: create graphic (params):
             rect: -650, -1850, 1300, 3700
-            pin: 1, power, "V_{IN}", -800, -1700, -650, -1700
-            pin: 2, power, "V_{IN}", -800, -1600, -650, -1600
-            pin: 3, power, "V_{IN}", -800, -1500, -650, -1500
-            pin: 4, power, "V_{IN}", -800, -1400, -650, -1400
-            pin: 5, power, "SV_{IN0}", -800, -1200, -650, -1200
-            pin: 6, power, "SV_{IN3}", -800, -1100, -650, -1100
-            pin: 7, input, "RUN0", -800, -900, -650, -900
-            pin: 8, input, "RUN1", -800, -800, -650, -800
-            pin: 9, input, "RUN2", -800, -700, -650, -700
-            pin: 10, input, "RUN3", -800, -600, -650, -600
-            pin: 11, output, "PGOOD0", -800, -400, -650, -400
-            pin: 12, output, "PGOOD1", -800, -300, -650, -300
-            pin: 13, output, "PGOOD2", -800, -200, -650, -200
-            pin: 14, output, "PGOOD3", -800, -100, -650, -100
-            pin: 15, "MODE/CLKIN0", -800, 100, -650, 100
-            pin: 16, "MODE/CLKIN12", -800, 200, -650, 200
-            pin: 17, "MODE/CLKIN3", -800, 300, -650, 300
-            pin: 18, output, "CLKOUT0", -800, 500, -650, 500
-            pin: 19, output, "CLKOUT3", -800, 600, -650, 600
-            pin: 20, input, "FREQ0", -800, 800, -650, 800
-            pin: 21, "FREQ12", -800, 900, -650, 900
-            pin: 22, input, "FREQ3", -800, 1000, -650, 1000
-            pin: 23, "COMP0a", -800, 1200, -650, 1200
-            pin: 24, "COMP0b", -800, 1300, -650, 1300
-            pin: 25, "COMP1", -800, 1400, -650, 1400
-            pin: 26, "COMP2", -800, 1500, -650, 1500
-            pin: 27, "COMP3a", -800, 1600, -650, 1600
-            pin: 28, "COMP3b", -800, 1700, -650, 1700
-            pin: 29, power, "GND", 0, 2000, 0, 1850
-            pin: 30, power, "V_{OUT0}", 800, -1700, 650, -1700
-            pin: 31, input, "VOSNS0^{+}", 800, -1600, 650, -1600
-            pin: 32, input, "VOSNS0^{-}", 800, -1500, 650, -1500
-            pin: 33, input, "FB0", 800, -1400, 650, -1400
-            pin: 34, power, "V_{OUT1}", 800, -1200, 650, -1200
-            pin: 35, input, "VOSNS1", 800, -1100, 650, -1100
-            pin: 36, input, "FB1", 800, -1000, 650, -1000
-            pin: 37, power, "V_{OUT2}", 800, -800, 650, -800
-            pin: 38, input, "VOSNS2", 800, -700, 650, -700
-            pin: 39, input, "FB2", 800, -600, 650, -600
-            pin: 40, power, "V_{OUT3}", 800, -400, 650, -400
-            pin: 41, input, "VOSNS3^{+}", 800, -300, 650, -300
-            pin: 42, input, "VOSNS3^{-}", 800, -200, 650, -200
-            pin: 43, input, "FB3", 800, -100, 650, -100
-            pin: 44, "TSENSE0^{+}", 800, 100, 650, 100
-            pin: 45, "TSENSE0^{-}", 800, 200, 650, 200
-            pin: 46, "TMON", 800, 300, 650, 300
-            pin: 47, "TSENSE3^{+}", 800, 400, 650, 400
-            pin: 48, "TSENSE3^{-}", 800, 500, 650, 500
-            pin: 49, "PHMODE0", 800, 700, 650, 700
-            pin: 50, "PHMODE3", 800, 800, 650, 800
-            pin: 51, "TRACK/SS0", 800, 1000, 650, 1000
-            pin: 52, "TRACK/SS1", 800, 1100, 650, 1100
-            pin: 53, "TRACK/SS2", 800, 1200, 650, 1200
-            pin: 54, "TRACK/SS3", 800, 1300, 650, 1300
-            pin: 55, power, "INTV_{CC0}", 800, 1500, 650, 1500
-            pin: 56, power, "INTV_{CC12}", 800, 1600, 650, 1600
-            pin: 57, power, "INTV_{CC3}", 800, 1700, 650, 1700
-            label: params.refdes, 0, -2000, anchor="center", vanchor="center"
+            pin: 1, "V_{IN}", "power_input", -800, -1700, -650, -1700
+            pin: 2, "V_{IN}", "power_input", -800, -1600, -650, -1600
+            pin: 3, "V_{IN}", "power_input", -800, -1500, -650, -1500
+            pin: 4, "V_{IN}", "power_input", -800, -1400, -650, -1400
+            pin: 5, "SV_{IN0}", "power_input", -800, -1200, -650, -1200
+            pin: 6, "SV_{IN3}", "power_input", -800, -1100, -650, -1100
+            pin: 7, "RUN0", "input", -800, -900, -650, -900
+            pin: 8, "RUN1", "input", -800, -800, -650, -800
+            pin: 9, "RUN2", "input", -800, -700, -650, -700
+            pin: 10, "RUN3", "input", -800, -600, -650, -600
+            pin: 11, "PGOOD0", "open_collector", -800, -400, -650, -400
+            pin: 12, "PGOOD1", "open_collector", -800, -300, -650, -300
+            pin: 13, "PGOOD2", "open_collector", -800, -200, -650, -200
+            pin: 14, "PGOOD3", "open_collector", -800, -100, -650, -100
+            pin: 15, "MODE/CLKIN0", "passive", -800, 100, -650, 100
+            pin: 16, "MODE/CLKIN12", "passive", -800, 200, -650, 200
+            pin: 17, "MODE/CLKIN3", "passive", -800, 300, -650, 300
+            pin: 18, "CLKOUT0", "output", -800, 500, -650, 500
+            pin: 19, "CLKOUT3", "output", -800, 600, -650, 600
+            pin: 20, "FREQ0", "input", -800, 800, -650, 800
+            pin: 21, "FREQ12", "passive", -800, 900, -650, 900
+            pin: 22, "FREQ3", "input", -800, 1000, -650, 1000
+            pin: 23, "COMP0a", "passive", -800, 1200, -650, 1200
+            pin: 24, "COMP0b", "passive", -800, 1300, -650, 1300
+            pin: 25, "COMP1", "passive", -800, 1400, -650, 1400
+            pin: 26, "COMP2", "passive", -800, 1500, -650, 1500
+            pin: 27, "COMP3a", "passive", -800, 1600, -650, 1600
+            pin: 28, "COMP3b", "passive", -800, 1700, -650, 1700
+            pin: 29, "GND", "power_reference", 0, 2000, 0, 1850
+            pin: 30, "V_{OUT0}", "power_output", 800, -1700, 650, -1700
+            pin: 31, "VOSNS0^{+}", "input", 800, -1600, 650, -1600
+            pin: 32, "VOSNS0^{-}", "input", 800, -1500, 650, -1500
+            pin: 33, "FB0", "input", 800, -1400, 650, -1400
+            pin: 34, "V_{OUT1}", "power_output", 800, -1200, 650, -1200
+            pin: 35, "VOSNS1", "input", 800, -1100, 650, -1100
+            pin: 36, "FB1", "input", 800, -1000, 650, -1000
+            pin: 37, "V_{OUT2}", "power_output", 800, -800, 650, -800
+            pin: 38, "VOSNS2", "input", 800, -700, 650, -700
+            pin: 39, "FB2", "input", 800, -600, 650, -600
+            pin: 40, "V_{OUT3}", "power_output", 800, -400, 650, -400
+            pin: 41, "VOSNS3^{+}", "input", 800, -300, 650, -300
+            pin: 42, "VOSNS3^{-}", "input", 800, -200, 650, -200
+            pin: 43, "FB3", "input", 800, -100, 650, -100
+            pin: 44, "TSENSE0^{+}", "passive", 800, 100, 650, 100
+            pin: 45, "TSENSE0^{-}", "passive", 800, 200, 650, 200
+            pin: 46, "TMON", "passive", 800, 300, 650, 300
+            pin: 47, "TSENSE3^{+}", "passive", 800, 400, 650, 400
+            pin: 48, "TSENSE3^{-}", "passive", 800, 500, 650, 500
+            pin: 49, "PHMODE0", "passive", 800, 700, 650, 700
+            pin: 50, "PHMODE3", "passive", 800, 800, 650, 800
+            pin: 51, "TRACK/SS0", "passive", 800, 1000, 650, 1000
+            pin: 52, "TRACK/SS1", "passive", 800, 1100, 650, 1100
+            pin: 53, "TRACK/SS2", "passive", 800, 1200, 650, 1200
+            pin: 54, "TRACK/SS3", "passive", 800, 1300, 650, 1300
+            pin: 55, "INTV_{CC0}", "power_output", 800, 1500, 650, 1500
+            pin: 56, "INTV_{CC12}", "power_output", 800, 1600, 650, 1600
+            pin: 57, "INTV_{CC3}", "power_output", 800, 1700, 650, 1700
+            label: params.refdes, 0, -2000, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Analog_BGA-209_9.5x16mm_Layout11x19_P0.8mm"
             description: "Quad DC/DC uModule Regulator with Configurable Dual 0.6-3.3V/12A, Dual 0.6-5.5V/5A Output Array, 3.1-20Vin (BGA-209)"
@@ -873,32 +873,32 @@ def LTM8049():
     return create component:
         pins: 23
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -800, 800, 1600
-            pin: 1, power, "V_{IN1}", -500, -700, -400, -700
-            pin: 2, input, "RUN1", -500, -600, -400, -600
-            pin: 3, input, "RT1", -500, -400, -400, -400
-            pin: 4, output, "CLKOUT1", -500, -300, -400, -300
-            pin: 5, input, "SYNC1", -500, -200, -400, -200
-            pin: 6, input, "SHARE1", -500, -100, -400, -100
-            pin: 7, input, "SHARE2", -500, 100, -400, 100
-            pin: 8, input, "SYNC2", -500, 200, -400, 200
-            pin: 9, output, "CLKOUT2", -500, 300, -400, 300
-            pin: 10, input, "RT2", -500, 400, -400, 400
-            pin: 11, input, "RUN2", -500, 600, -400, 600
-            pin: 12, power, "V_{IN2}", -500, 700, -400, 700
-            pin: 13, power, "GND", 0, 900, 0, 800
-            pin: 14, output, "SS1", 500, -700, 400, -700
-            pin: 15, output, "PG1", 500, -600, 400, -600
-            pin: 16, power, "V_{OUT1P}", 500, -500, 400, -500
-            pin: 17, input, "FBX1", 500, -300, 400, -300
-            pin: 18, power, "V_{OUT1N}", 500, -100, 400, -100
-            pin: 19, power, "V_{OUT2P}", 500, 100, 400, 100
-            pin: 20, input, "FBX2", 500, 300, 400, 300
-            pin: 21, power, "V_{OUT2N}", 500, 500, 400, 500
-            pin: 22, output, "PG2", 500, 600, 400, 600
-            pin: 23, output, "SS2", 500, 700, 400, 700
-            label: params.refdes, -350, -900, anchor="center", vanchor="center"
+            pin: 1, "V_{IN1}", "power_input", -500, -700, -400, -700
+            pin: 2, "RUN1", "input", -500, -600, -400, -600
+            pin: 3, "RT1", "input", -500, -400, -400, -400
+            pin: 4, "CLKOUT1", "output", -500, -300, -400, -300
+            pin: 5, "SYNC1", "input", -500, -200, -400, -200
+            pin: 6, "SHARE1", "input", -500, -100, -400, -100
+            pin: 7, "SHARE2", "input", -500, 100, -400, 100
+            pin: 8, "SYNC2", "input", -500, 200, -400, 200
+            pin: 9, "CLKOUT2", "output", -500, 300, -400, 300
+            pin: 10, "RT2", "input", -500, 400, -400, 400
+            pin: 11, "RUN2", "input", -500, 600, -400, 600
+            pin: 12, "V_{IN2}", "power_input", -500, 700, -400, 700
+            pin: 13, "GND", "power_reference", 0, 900, 0, 800
+            pin: 14, "SS1", "output", 500, -700, 400, -700
+            pin: 15, "PG1", "output", 500, -600, 400, -600
+            pin: 16, "V_{OUT1P}", "power_output", 500, -500, 400, -500
+            pin: 17, "FBX1", "input", 500, -300, 400, -300
+            pin: 18, "V_{OUT1N}", "power_output", 500, -100, 400, -100
+            pin: 19, "V_{OUT2P}", "power_output", 500, 100, 400, 100
+            pin: 20, "FBX2", "input", 500, 300, 400, 300
+            pin: 21, "V_{OUT2N}", "power_output", 500, 500, 400, 500
+            pin: 22, "PG2", "output", 500, 600, 400, 600
+            pin: 23, "SS2", "output", 500, 700, 400, 700
+            label: params.refdes, -350, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Analog_BGA-77_9x15mm_Layout7x11_P1.27mm"
             description: "Dual SEPIC or Inverting μModule DC/DC Converter, 2.6 to 20V input, 2.5V to 24V or -2.5V to -24V output, 1A @ 5V output current per converter, BGA-77 package."
@@ -911,19 +911,19 @@ def LTM8063():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, input, "RUN", -500, -300, -400, -300
-            pin: 2, input, "SYNC", -500, -100, -400, -100
-            pin: 3, input, "TR/SS", -500, 100, -400, 100
-            pin: 4, input, "RT", -500, 300, -400, 300
-            pin: 5, power, "VIN", -100, -500, -100, -400
-            pin: 6, power, "GND", 0, 500, 0, 400
-            pin: 7, power, "VIN", 100, -500, 100, -400
-            pin: 8, power, "VOUT", 500, -300, 400, -300
-            pin: 9, output, "PG", 500, 0, 400, 0
-            pin: 10, input, "FB", 500, 300, 400, 300
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "RUN", "input", -500, -300, -400, -300
+            pin: 2, "SYNC", "input", -500, -100, -400, -100
+            pin: 3, "TR/SS", "input", -500, 100, -400, 100
+            pin: 4, "RT", "input", -500, 300, -400, 300
+            pin: 5, "VIN", "power_input", -100, -500, -100, -400
+            pin: 6, "GND", "power_reference", 0, 500, 0, 400
+            pin: 7, "VIN", "power_input", 100, -500, 100, -400
+            pin: 8, "VOUT", "power_output", 500, -300, 400, -300
+            pin: 9, "PG", "open_collector", 500, 0, 400, 0
+            pin: 10, "FB", "input", 500, 300, 400, 300
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Analog_BGA-28_4x6.25mm_Layout4x7_P0.8mm"
             description: "40VIN, 2A Silent Switcher µModule Regulator, BGA-28"
@@ -936,17 +936,17 @@ def MEE1S0303SC():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, power, "-Vout", 400, 100, 300, 100
-            pin: 4, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 4, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Murata_MEE1SxxxxSC_THT"
             description: "1W, 1000 VDC isolated DC/DC converter, 3V3 input, 3V3 output, SIP"
@@ -959,17 +959,17 @@ def MEE3S0505SC():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, power, "-Vout", 400, 100, 300, 100
-            pin: 4, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 4, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Murata_MEE3SxxxxSC_THT"
             description: "3W, 1000 VDC isolated DC/DC converter, 5V input, 5V output, SIP"
@@ -982,7 +982,7 @@ def MGJ2D051505SC():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -990,12 +990,12 @@ def MGJ2D051505SC():
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "+VIN", -500, -200, -400, -200
-            pin: 2, power, "-VIN", -500, 200, -400, 200
-            pin: 5, power, "-VOUT", 500, 200, 400, 200
-            pin: 6, power, "0V", 500, 0, 400, 0
-            pin: 7, power, "+VOUT", 500, -200, 400, -200
-            label: params.refdes, 0, -450, anchor="center", vanchor="center"
+            pin: 1, "+VIN", "power_input", -500, -200, -400, -200
+            pin: 2, "-VIN", "power_input", -500, 200, -400, 200
+            pin: 5, "-VOUT", "power_output", 500, 200, 400, 200
+            pin: 6, "0V", "power_output", 500, 0, 400, 0
+            pin: 7, "+VOUT", "power_output", 500, -200, 400, -200
+            label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Murata_MGJ2DxxxxxxSC_THT"
             description: "5.2kVDC Isolated 2W Gate Drive, 5V Vin, +15V/-5V Vout"
@@ -1008,19 +1008,19 @@ def MGJ3T05150505MC():
     return create component:
         pins: 7
         display: create graphic (params):
-            label: "IGBT: +15V", 250, -350, anchor="center", vanchor="center"
-            label: "SiC: +20V", 250, -300, anchor="center", vanchor="center"
-            label: "MOSFET: +15V", 250, -250, anchor="center", vanchor="center"
-            label: "IGBT: 0V", 250, -150, anchor="center", vanchor="center"
-            label: "SiC: NC", 250, -100, anchor="center", vanchor="center"
-            label: "MOSFET: 0V", 250, -50, anchor="center", vanchor="center"
-            label: "IGBT: -10V", 250, 50, anchor="center", vanchor="center"
-            label: "SiC: -5V", 250, 100, anchor="center", vanchor="center"
-            label: "MOSFET: NC", 250, 150, anchor="center", vanchor="center"
-            label: "IGBT: NC", 250, 250, anchor="center", vanchor="center"
-            label: "SiC: 0V", 250, 300, anchor="center", vanchor="center"
-            label: "MOSFET: -5V", 250, 350, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "IGBT: +15V", 250, -350, anchor="middle", vanchor="middle"
+            label: "SiC: +20V", 250, -300, anchor="middle", vanchor="middle"
+            label: "MOSFET: +15V", 250, -250, anchor="middle", vanchor="middle"
+            label: "IGBT: 0V", 250, -150, anchor="middle", vanchor="middle"
+            label: "SiC: NC", 250, -100, anchor="middle", vanchor="middle"
+            label: "MOSFET: 0V", 250, -50, anchor="middle", vanchor="middle"
+            label: "IGBT: -10V", 250, 50, anchor="middle", vanchor="middle"
+            label: "SiC: -5V", 250, 100, anchor="middle", vanchor="middle"
+            label: "MOSFET: NC", 250, 150, anchor="middle", vanchor="middle"
+            label: "IGBT: NC", 250, 250, anchor="middle", vanchor="middle"
+            label: "SiC: 0V", 250, 300, anchor="middle", vanchor="middle"
+            label: "MOSFET: -5V", 250, 350, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -400, -400, 800, 800
             line: 0, -400, 0, -350
             line: 0, -300, 0, -250
@@ -1030,14 +1030,14 @@ def MGJ3T05150505MC():
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
             line: 0, 300, 0, 350
-            pin: 1, power, "-Vin", -500, 300, -400, 300
-            pin: 3, input, "~{Dis}/Sync", -500, 0, -400, 0
-            pin: 7, power, 500, 300, 400, 300
-            pin: 8, power, 500, 100, 400, 100
-            pin: 9, power, 500, -100, 400, -100
-            pin: 10, power, 500, -300, 400, -300
-            pin: 16, power, "+Vin", -500, -300, -400, -300
-            label: params.refdes, 0, -550, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -500, 300, -400, 300
+            pin: 3, "~{Dis}/Sync", "input", -500, 0, -400, 0
+            pin: 7, "", "power_output", 500, 300, 400, 300, display_name=false
+            pin: 8, "", "power_output", 500, 100, 400, 100, display_name=false
+            pin: 9, "", "power_output", 500, -100, 400, -100, display_name=false
+            pin: 10, "", "power_output", 500, -300, 400, -300, display_name=false
+            pin: 16, "+Vin", "power_input", -500, -300, -400, -300
+            label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Murata_MGJ3"
             description: "5.2kVDC Isolated 3W Gate Drive, 4.5-9V Vin, +15V/-5V or +15V/-10V or +20V/-5V Vout"
@@ -1050,16 +1050,16 @@ def MUN12AD01NegativeSH():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "SS", -400, 100, -300, 100
-            pin: 2, input, "FB", 400, 0, 300, 0
-            pin: 3, output, "PGOOD", 400, 100, 300, 100
-            pin: 4, power, "VOUT", 400, -100, 300, -100
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 7, input, "EN", -400, 0, -300, 0
-            pin: 8, power, "VIN", -400, -100, -300, -100
-            label: params.refdes, 0, -350, anchor="center", vanchor="center"
+            pin: 1, "SS", "input", -400, 100, -300, 100
+            pin: 2, "FB", "input", 400, 0, 300, 0
+            pin: 3, "PGOOD", "open_collector", 400, 100, 300, 100
+            pin: 4, "VOUT", "power_output", 400, -100, 300, -100
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 7, "EN", "input", -400, 0, -300, 0
+            pin: 8, "VIN", "power_input", -400, -100, -300, -100
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Cyntec_MUN12AD01-SH"
             description: "DC/DC Switching Regulator, Power Module, 1A, Cyntec MUN12AD01"
@@ -1072,16 +1072,16 @@ def MUN12AD03NegativeSH():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "SS", -400, 100, -300, 100
-            pin: 2, input, "FB", 400, 0, 300, 0
-            pin: 3, output, "PGOOD", 400, 100, 300, 100
-            pin: 4, power, "VOUT", 400, -100, 300, -100
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 7, input, "EN", -400, 0, -300, 0
-            pin: 8, power, "VIN", -400, -100, -300, -100
-            label: params.refdes, 0, -350, anchor="center", vanchor="center"
+            pin: 1, "SS", "input", -400, 100, -300, 100
+            pin: 2, "FB", "input", 400, 0, 300, 0
+            pin: 3, "PGOOD", "open_collector", 400, 100, 300, 100
+            pin: 4, "VOUT", "power_output", 400, -100, 300, -100
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 7, "EN", "input", -400, 0, -300, 0
+            pin: 8, "VIN", "power_input", -400, -100, -300, -100
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Cyntec_MUN12AD03-SH"
             description: "DC/DC Switching Regulator, Power Module, 3A, Cyntec MUN12AD03"
@@ -1094,17 +1094,17 @@ def MYRGPxx0060x21RC():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, "Lx", -100, -300, -100, -200
-            pin: 2, power, "V_{SS}", 0, 300, 0, 200
-            pin: 3, power, "V_{OUT}", 400, 0, 300, 0
-            pin: 4, input, "CE/MODE", -400, 0, -300, 0
-            pin: 6, power, "V_{IN}", -400, -100, -300, -100
-            pin: 7, "L1", 100, -300, 100, -200
-            pin: 8, "L2", 400, -100, 300, -100
-            pin: 9, "PAD", 100, 300, 100, 200
-            label: params.refdes, 150, -250, anchor="center", vanchor="center"
+            pin: 1, "Lx", "passive", -100, -300, -100, -200
+            pin: 2, "V_{SS}", "power_input", 0, 300, 0, 200
+            pin: 3, "V_{OUT}", "power_output", 400, 0, 300, 0
+            pin: 4, "CE/MODE", "input", -400, 0, -300, 0
+            pin: 6, "V_{IN}", "power_input", -400, -100, -300, -100
+            pin: 7, "L1", "passive", 100, -300, 100, -200
+            pin: 8, "L2", "passive", 400, -100, 300, -100
+            pin: 9, "PAD", "passive", 100, 300, 100, 200
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Murata_MYRxP"
             description: "PicoBK Inductor Built-in Step-Down “mini DC/DC” Converters. 3MHz, input 2V to 6V, fixed output voltage 0.8V to 4V, 600mA output current. 2.5 x 2.0mm."
@@ -1117,17 +1117,17 @@ def MYRGPxx0060x21RF():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, "Lx", -100, -300, -100, -200
-            pin: 2, power, "V_{SS}", 0, 300, 0, 200
-            pin: 3, input, "FB", 400, 0, 300, 0
-            pin: 4, input, "CE/MODE", -400, 0, -300, 0
-            pin: 6, power, "V_{IN}", -400, -100, -300, -100
-            pin: 7, "L1", 100, -300, 100, -200
-            pin: 8, "L2", 400, -100, 300, -100
-            pin: 9, "PAD", 100, 300, 100, 200
-            label: params.refdes, 150, -250, anchor="center", vanchor="center"
+            pin: 1, "Lx", "passive", -100, -300, -100, -200
+            pin: 2, "V_{SS}", "power_input", 0, 300, 0, 200
+            pin: 3, "FB", "input", 400, 0, 300, 0
+            pin: 4, "CE/MODE", "input", -400, 0, -300, 0
+            pin: 6, "V_{IN}", "power_input", -400, -100, -300, -100
+            pin: 7, "L1", "passive", 100, -300, 100, -200
+            pin: 8, "L2", "passive", 400, -100, 300, -100
+            pin: 9, "PAD", "passive", 100, 300, 100, 200
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Murata_MYRxP"
             description: "PicoBK Inductor Built-in Step-Down “mini DC/DC” Converters. 3MHz, input 1.8V to 6V, adjustable output voltage 0.9V to 4V, 600mA output current. 2.5 x 2.0mm."
@@ -1140,7 +1140,7 @@ def NCS1S1203SC():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -1148,12 +1148,12 @@ def NCS1S1203SC():
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "-VIN", -500, 200, -400, 200
-            pin: 2, power, "+VIN", -500, -200, -400, -200
-            pin: 3, input, "Control", -500, 0, -400, 0
-            pin: 6, power, "+VOUT", 500, -200, 400, -200
-            pin: 7, power, "-VOUT", 500, 200, 400, 200
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "-VIN", "power_input", -500, 200, -400, 200
+            pin: 2, "+VIN", "power_input", -500, -200, -400, -200
+            pin: 3, "Control", "input", -500, 0, -400, 0
+            pin: 6, "+VOUT", "power_output", 500, -200, 400, -200
+            pin: 7, "-VOUT", "power_output", 500, 200, 400, 200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Murata_NCS1SxxxxSC_THT"
             description: "Isolated 1W 4:1 input DC/DC converter module, 4.5-18V input voltage, 3.3V output voltage, SIP"
@@ -1166,19 +1166,19 @@ def NSD10NegativexxDyy():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -200, 800, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+IN", -500, -100, -400, -100
-            pin: 2, power, "-IN", -500, 100, -400, 100
-            pin: 3, power, "+OUT", 500, -100, 400, -100
-            pin: 4, power, "Common", 500, 0, 400, 0
-            pin: 5, power, "-OUT", 500, 100, 400, 100
-            pin: 6, input, "Control", -500, 0, -400, 0
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "+IN", "power_input", -500, -100, -400, -100
+            pin: 2, "-IN", "power_input", -500, 100, -400, 100
+            pin: 3, "+OUT", "power_output", 500, -100, 400, -100
+            pin: 4, "Common", "power_output", 500, 0, 400, 0
+            pin: 5, "-OUT", "power_output", 500, 100, 400, 100
+            pin: 6, "Control", "input", -500, 0, -400, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_MeanWell_NSD10_THT"
             description: "MeanWell 10W DC/DC converter, dual fixed output, 1kVDC isolation"
@@ -1191,18 +1191,18 @@ def NSD10NegativexxSyy():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+IN", -400, -100, -300, -100
-            pin: 2, power, "-IN", -400, 100, -300, 100
-            pin: 3, power, "+OUT", 400, -100, 300, -100
-            pin: 5, power, "-OUT", 400, 100, 300, 100
-            pin: 6, input, "Control", -400, 0, -300, 0
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "+IN", "power_input", -400, -100, -300, -100
+            pin: 2, "-IN", "power_input", -400, 100, -300, 100
+            pin: 3, "+OUT", "power_output", 400, -100, 300, -100
+            pin: 5, "-OUT", "power_output", 400, 100, 300, 100
+            pin: 6, "Control", "input", -400, 0, -300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_MeanWell_NSD10_THT"
             description: "MeanWell 10W DC/DC converter, fixed output, 1kVDC isolation"
@@ -1215,12 +1215,12 @@ def OKINegative78SRNegative3_3_1_5NegativeW36NegativeC():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -75, 400, 275
-            pin: 1, power, "IN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, power, "OUT", 300, 0, 200, 0
-            label: params.refdes, -150, -125, anchor="center", vanchor="center"
+            pin: 1, "IN", "power_input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "power_output", 300, 0, 200, 0
+            label: params.refdes, -150, -125, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Murata_OKI-78SR_Vertical"
             description: "1.5A Step-Down DC/DC-Regulator, 7-36V input, 3.3V fixed Output Voltage, LM78xx replacement, -40°C to +85°C, OKI-78SR_Vertical"
@@ -1233,12 +1233,12 @@ def OKINegative78SRNegative3_3_1_5NegativeW36HNegativeC():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -75, 400, 275
-            pin: 1, power, "IN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, power, "OUT", 300, 0, 200, 0
-            label: params.refdes, -150, -125, anchor="center", vanchor="center"
+            pin: 1, "IN", "power_input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "power_output", 300, 0, 200, 0
+            label: params.refdes, -150, -125, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_Murata_OKI-78SR_Horizontal"
             description: "1.5A Step-Down DC/DC-Regulator, 7-36V input, 3.3V fixed Output Voltage, LM78xx replacement, -40°C to +85°C, OKI-78SR_Horizontal"
@@ -1251,14 +1251,14 @@ def PTN78000W_EUSNegative5():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, power, "VI", -400, -100, -300, -100
-            pin: 3, input, "~{Inhibit}", -400, 0, -300, 0
-            pin: 4, output, "Vo_Adj", 400, 0, 300, 0
-            pin: 5, power, "VO", 400, -100, 300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "VI", "power_input", -400, -100, -300, -100
+            pin: 3, "~{Inhibit}", "input", -400, 0, -300, 0
+            pin: 4, "Vo_Adj", "output", 400, 0, 300, 0
+            pin: 5, "VO", "power_output", 400, -100, 300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Module:Texas_EUS_R-PDSS-T5_THT"
             description: "1.5A non-isolated switching regulator power module, 7-36V input voltage, 2.5-12.6V output voltage, EUS-5"
@@ -1271,15 +1271,15 @@ def PTN78020W_EUKNegative7():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -200, 800, 400
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, power, "VI", -500, -100, -400, -100
-            pin: 3, input, "~{Inhibit}", -500, 0, -400, 0
-            pin: 4, input, "VO_Adj", 500, 100, 400, 100
-            pin: 5, power, "VO_Sense", 500, 0, 400, 0
-            pin: 6, power, "VO", 500, -100, 400, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "VI", "power_input", -500, -100, -400, -100
+            pin: 3, "~{Inhibit}", "input", -500, 0, -400, 0
+            pin: 4, "VO_Adj", "input", 500, 100, 400, 100
+            pin: 5, "VO_Sense", "power_output", 500, 0, 400, 0
+            pin: 6, "VO", "power_output", 500, -100, 400, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Module:Texas_EUK_R-PDSS-T7_THT"
             description: "6A non-isolated switching regulator power module, 7-36V input voltage, 2.5-12.6V output voltage, EUK-7"
@@ -1292,15 +1292,15 @@ def PTN78060W_EUWNegative7():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -200, 800, 400
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, power, "VI", -500, -100, -400, -100
-            pin: 3, input, "~{Inhibit}", -500, 0, -400, 0
-            pin: 4, input, "VO_Adj", 500, 100, 400, 100
-            pin: 5, power, "VO_Sense", 500, 0, 400, 0
-            pin: 6, power, "VO", 500, -100, 400, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "VI", "power_input", -500, -100, -400, -100
+            pin: 3, "~{Inhibit}", "input", -500, 0, -400, 0
+            pin: 4, "VO_Adj", "input", 500, 100, 400, 100
+            pin: 5, "VO_Sense", "power_output", 500, 0, 400, 0
+            pin: 6, "VO", "power_output", 500, -100, 400, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Module:Texas_EUW_R-PDSS-T7_THT"
             description: "3A non-isolated switching regulator power module, 7-36V input voltage, 2.5-12.6V output voltage, EUW-7"
@@ -1313,12 +1313,12 @@ def RNegative78B1_2Negative2_0():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -75, 400, 275
-            pin: 1, power, "IN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, power, "OUT", 300, 0, 200, 0
-            label: params.refdes, -150, -125, anchor="center", vanchor="center"
+            pin: 1, "IN", "power_input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "power_output", 300, 0, 200, 0
+            label: params.refdes, -150, -125, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT"
             description: "2A Step-Down DC/DC-Regulator, 4.75-32V input, 1.2V fixed Output Voltage, LM78xx replacement, -40°C to +85°C, SIP3"
@@ -1331,12 +1331,12 @@ def RNegative78E5_0Negative0_5():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -75, 400, 275
-            pin: 1, power, "IN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, power, "OUT", 300, 0, 200, 0
-            label: params.refdes, -150, -125, anchor="center", vanchor="center"
+            pin: 1, "IN", "power_input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "power_output", 300, 0, 200, 0
+            label: params.refdes, -150, -125, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_RECOM_R-78E-0.5_THT"
             description: "500mA Step-Down DC/DC-Regulator, 7-28V input, 5V fixed Output Voltage, LM78xx replacement, -40°C to +85°C, SIP3"
@@ -1349,12 +1349,12 @@ def RNegative78HB24Negative0_3():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -75, 400, 275
-            pin: 1, power, "IN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, power, "OUT", 300, 0, 200, 0
-            label: params.refdes, -150, -125, anchor="center", vanchor="center"
+            pin: 1, "IN", "power_input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "power_output", 300, 0, 200, 0
+            label: params.refdes, -150, -125, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_RECOM_R-78HB-0.5_THT"
             description: "300mA Step-Down DC/DC-Regulator, 36-72V input, 24V fixed Output Voltage, LM78xx replacement, -40°C to +85°C, SIP3"
@@ -1367,13 +1367,13 @@ def RNegative78S3_3Negative0_1():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -175, 400, 375
-            pin: 1, power, "IN", -300, 0, -200, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, power, "OUT", 300, 0, 200, 0
-            pin: 4, input, "CTRL", -300, -100, -200, -100
-            label: params.refdes, -150, -225, anchor="center", vanchor="center"
+            pin: 1, "IN", "power_input", -300, 0, -200, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "power_output", 300, 0, 200, 0
+            pin: 4, "CTRL", "input", -300, -100, -200, -100
+            label: params.refdes, -150, -225, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_RECOM_R-78S-0.1_THT"
             description: "100mA Step-Up DC/DC-Regulator, 0.65-3.15V input, 3.3V fixed Output Voltage, LM78xx replacement, -40°C to +85°C, SIP4"
@@ -1386,7 +1386,7 @@ def RPA60Negative2405SFW():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -1394,13 +1394,13 @@ def RPA60Negative2405SFW():
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "+VIN", -500, -200, -400, -200
-            pin: 2, power, "-VIN", -500, 200, -400, 200
-            pin: 3, input, "CTRL", -500, 0, -400, 0
-            pin: 4, input, "Trim", 500, 0, 400, 0
-            pin: 5, power, "-VOUT", 500, 200, 400, 200
-            pin: 6, power, "+VOUT", 500, -200, 400, -200
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "+VIN", "power_input", -500, -200, -400, -200
+            pin: 2, "-VIN", "power_input", -500, 200, -400, 200
+            pin: 3, "CTRL", "input", -500, 0, -400, 0
+            pin: 4, "Trim", "input", 500, 0, 400, 0
+            pin: 5, "-VOUT", "power_output", 500, 200, 400, 200
+            pin: 6, "+VOUT", "power_output", 500, -200, 400, -200
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_RECOM_RPA60-xxxxSFW"
             description: "Isolated 60W 4:1 input DC/DC converter module, 9-36V input voltage, 5V output voltage, DIP"
@@ -1413,17 +1413,17 @@ def RPM5_0Negative6_0():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, power, "+VIN", -400, -300, -300, -300
-            pin: 2, input, "CTRL", -400, -100, -300, -100
-            pin: 3, "SEQ", -400, 0, -300, 0
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, power, "+VOUT", 400, -300, 300, -300
-            pin: 6, input, "Sense", 400, -100, 300, -100
-            pin: 7, input, "Trim", 400, 0, 300, 0
-            pin: 8, output, "PGood", 400, 200, 300, 200
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "+VIN", "power_input", -400, -300, -300, -300
+            pin: 2, "CTRL", "input", -400, -100, -300, -100
+            pin: 3, "SEQ", "passive", -400, 0, -300, 0
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "+VOUT", "power_output", 400, -300, 300, -300
+            pin: 6, "Sense", "input", 400, -100, 300, -100
+            pin: 7, "Trim", "input", 400, 0, 300, 0
+            pin: 8, "PGood", "output", 400, 200, 300, 200
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_RECOM_RPMx.x-x.0"
             description: "6A non-isolated switching regulator power module, 4-15V input voltage, 5.0V output voltage, DOSA"
@@ -1436,16 +1436,16 @@ def RPMH3_3Negative1_5():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, power, "+VIN", -400, -300, -300, -300
-            pin: 2, input, "CTRL", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 500, 0, 400
-            pin: 4, power, "+VOUT", 400, -300, 300, -300
-            pin: 5, input, "Sense", 400, -100, 300, -100
-            pin: 6, input, "Trim", 400, 0, 300, 0
-            pin: 7, output, "PGood", 400, 200, 300, 200
-            label: params.refdes, -250, -525, anchor="center", vanchor="center"
+            pin: 1, "+VIN", "power_input", -400, -300, -300, -300
+            pin: 2, "CTRL", "input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 500, 0, 400
+            pin: 4, "+VOUT", "power_output", 400, -300, 300, -300
+            pin: 5, "Sense", "input", 400, -100, 300, -100
+            pin: 6, "Trim", "input", 400, 0, 300, 0
+            pin: 7, "PGood", "output", 400, 200, 300, 200
+            label: params.refdes, -250, -525, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_RECOM_RPMx.x-x.0"
             description: "1.5A non-isolated switching regulator power module, 5-60V input voltage, 3.3V output voltage"
@@ -1458,16 +1458,16 @@ def TC7662AxPA():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 2, "CAP+", 400, -100, 300, -100
-            pin: 3, power, "GND", 0, 500, 0, 400
-            pin: 4, "CAP-", 400, 300, 300, 300
-            pin: 5, power, "VOUT", 400, -300, 300, -300
-            pin: 6, "NC", -400, 200, -300, 200
-            pin: 7, "OSC", -400, 0, -300, 0
-            pin: 8, power, "VDD", 0, -500, 0, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 2, "CAP+", "passive", 400, -100, 300, -100
+            pin: 3, "GND", "power_reference", 0, 500, 0, 400
+            pin: 4, "CAP-", "passive", 400, 300, 300, 300
+            pin: 5, "VOUT", "power_output", 400, -300, 300, -300
+            pin: 6, "NC", "passive", -400, 200, -300, 200
+            pin: 7, "OSC", "passive", -400, 0, -300, 0
+            pin: 8, "VDD", "power_input", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Charge Pump DC-to-DC Converter, 3 - 18V, 40mA, DIP-8"
@@ -1480,17 +1480,17 @@ def TC7662Bx0A():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "BOOST", -400, -300, -300, -300
-            pin: 2, "CAP+", 400, -100, 300, -100
-            pin: 3, power, "GND", 0, 500, 0, 400
-            pin: 4, "CAP-", 400, 300, 300, 300
-            pin: 5, power, "VOUT", 400, -300, 300, -300
-            pin: 6, input, "LV", -400, 200, -300, 200
-            pin: 7, "OSC", -400, 0, -300, 0
-            pin: 8, power, "V+", 0, -500, 0, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "BOOST", "input", -400, -300, -300, -300
+            pin: 2, "CAP+", "passive", 400, -100, 300, -100
+            pin: 3, "GND", "power_reference", 0, 500, 0, 400
+            pin: 4, "CAP-", "passive", 400, 300, 300, 300
+            pin: 5, "VOUT", "power_output", 400, -300, 300, -300
+            pin: 6, "LV", "input", -400, 200, -300, 200
+            pin: 7, "OSC", "passive", -400, 0, -300, 0
+            pin: 8, "V+", "power_input", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Charge Pump DC-to-DC Converter, 1.5 - 15V, 100mA, SOIC-8"
@@ -1503,17 +1503,17 @@ def TC7662BxPA():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "BOOST", -400, -300, -300, -300
-            pin: 2, "CAP+", 400, -100, 300, -100
-            pin: 3, power, "GND", 0, 500, 0, 400
-            pin: 4, "CAP-", 400, 300, 300, 300
-            pin: 5, power, "VOUT", 400, -300, 300, -300
-            pin: 6, input, "LV", -400, 200, -300, 200
-            pin: 7, "OSC", -400, 0, -300, 0
-            pin: 8, power, "V+", 0, -500, 0, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "BOOST", "input", -400, -300, -300, -300
+            pin: 2, "CAP+", "passive", 400, -100, 300, -100
+            pin: 3, "GND", "power_reference", 0, 500, 0, 400
+            pin: 4, "CAP-", "passive", 400, 300, 300, 300
+            pin: 5, "VOUT", "power_output", 400, -300, 300, -300
+            pin: 6, "LV", "input", -400, 200, -300, 200
+            pin: 7, "OSC", "passive", -400, 0, -300, 0
+            pin: 8, "V+", "power_input", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Charge Pump DC-to-DC Converter, 1.5 - 15V, 100mA, DIP-8"
@@ -1526,17 +1526,17 @@ def TDU1Negative0511():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 4, power, "+Vin", -400, -100, -300, -100
-            pin: 5, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 4, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 5, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TDU1-xxxx_THT"
             description: "1W DC/DC converter unregulated, 4.5-5.5V input, 5V output voltage, 200mA output, 1.5kVDC isolation, DIP-8"
@@ -1549,17 +1549,17 @@ def TEA1Negative0505HI():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 5, power, "-Vout", 400, 100, 300, 100
-            pin: 7, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 5, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 7, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEA1-xxxxHI_THT"
             description: "1W DC/DC converter unregulated, 4.5-5.5V input, 5V output voltage, 200mA output, 4kVDC isolation, SIP-7"
@@ -1572,18 +1572,18 @@ def TEC3Negative2410UI():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, input, "Remote", -400, 0, -300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -270, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "Remote", "input", -400, 0, -300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -270, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEC3-24xxUI_THT"
             description: "3W DC/DC industrial converter regulated, 9-75V input, 3.3V fixed output voltage, 700mA output, 2.0kVDC isolation, SIP-8"
@@ -1596,19 +1596,19 @@ def TEC3Negative2421UI():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, input, "Remote", -400, 0, -300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "Com", 400, 0, 300, 0
-            pin: 8, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -270, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "Remote", "input", -400, 0, -300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "Com", "power_output", 400, 0, 300, 0
+            pin: 8, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -270, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEC3-24xxUI_THT"
             description: "3W DC/DC industrial converter regulated, 9-75V input, ±5V fixed output voltage, 300mA each output, 2.0kVDC isolation, SIP-8"
@@ -1621,7 +1621,7 @@ def TEL12Negative1211():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: -50, -300, -50, -250
             line: -50, -200, -50, -150
@@ -1635,11 +1635,11 @@ def TEL12Negative1211():
             line: 0, 50, 0, 100
             line: 0, 200, 0, 150
             line: 0, 300, 0, 250
-            pin: 1, power, "VIN-", -500, 200, -400, 200
-            pin: 9, power, "VOUT+", 500, -200, 400, -200
-            pin: 10, power, "VOUT-", 500, 200, 400, 200
-            pin: 16, power, "VIN+", -500, -200, -400, -200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "VIN-", "power_input", -500, 200, -400, 200
+            pin: 9, "VOUT+", "power_output", 500, -200, 400, -200
+            pin: 10, "VOUT-", "power_output", 500, 200, 400, 200
+            pin: 16, "VIN+", "power_input", -500, -200, -400, -200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEL12-xxxx_THT"
             description: "2.4A Isolated DC/DC Converter Module, fixed 5.1V Output Voltage, 9-18V Input Voltage, 12W"
@@ -1652,7 +1652,7 @@ def TEL12Negative1222():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: -50, -300, -50, -250
             line: -50, -200, -50, -150
@@ -1666,12 +1666,12 @@ def TEL12Negative1222():
             line: 0, 50, 0, 100
             line: 0, 200, 0, 150
             line: 0, 300, 0, 250
-            pin: 1, power, "VIN-", -500, 200, -400, 200
-            pin: 8, "COMMON", 500, 0, 400, 0
-            pin: 9, power, "VOUT+", 500, -200, 400, -200
-            pin: 10, power, "VOUT-", 500, 200, 400, 200
-            pin: 16, power, "VIN+", -500, -200, -400, -200
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "VIN-", "power_input", -500, 200, -400, 200
+            pin: 8, "COMMON", "passive", 500, 0, 400, 0
+            pin: 9, "VOUT+", "power_output", 500, -200, 400, -200
+            pin: 10, "VOUT-", "power_output", 500, 200, 400, 200
+            pin: 16, "VIN+", "power_input", -500, -200, -400, -200
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEL12-xxxx_THT"
             description: "0.5A Isolated DC/DC Converter Module, fixed ±12V Output Voltage, 9-18V Input Voltage, 12W"
@@ -1684,18 +1684,18 @@ def TEN10Negative11010WIRH():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, input, "Remote", -400, 0, -300, 0
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 14, power, "+Vout", 400, -100, 300, -100
-            pin: 16, power, "-Vout", 400, 100, 300, 100
-            pin: 22, power, "+Vin", -400, -100, -300, -100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "Remote", "input", -400, 0, -300, 0
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 14, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 16, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 22, "+Vin", "power_input", -400, -100, -300, -100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEN10-110xxWIRH_THT"
             description: "10W DC/DC railway converter regulated, 36-160V input, 3.3V fixed output voltage, 2.5A output, 3.0kVAC isolation, DIP-24"
@@ -1708,19 +1708,19 @@ def TEN10Negative11021WIRH():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, input, "Remote", -400, 0, -300, 0
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 9, power, "Com", 400, 0, 300, 0
-            pin: 11, power, "-Vout", 400, 100, 300, 100
-            pin: 14, power, "+Vout", 400, -100, 300, -100
-            pin: 22, power, "+Vin", -400, -100, -300, -100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "Remote", "input", -400, 0, -300, 0
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 9, "Com", "power_output", 400, 0, 300, 0
+            pin: 11, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 14, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 22, "+Vin", "power_input", -400, -100, -300, -100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEN10-110xxWIRH_THT"
             description: "10W DC/DC railway converter regulated, 36-160V input, ±5V fixed output voltage, 1A each output, 3.0kVAC isolation, DIP-24"
@@ -1733,19 +1733,19 @@ def TEN20Negative11011WIRH():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 3, input, "Remote", -400, 0, -300, 0
-            pin: 4, power, "+Vout", 400, -100, 300, -100
-            pin: 5, power, "-Vout", 400, 100, 300, 100
-            pin: 6, input, "Trim", 400, 0, 300, 0
-            label: params.refdes, -270, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 3, "Remote", "input", -400, 0, -300, 0
+            pin: 4, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 5, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 6, "Trim", "input", 400, 0, 300, 0
+            label: params.refdes, -270, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEN20-110xxWIRH_THT"
             description: "20W DC/DC railway converter regulated, 36-160V input, 5.1V fixed output voltage, 4A output, 3.0kVAC isolation, 1”x1.6”"
@@ -1758,19 +1758,19 @@ def TEN20Negative11021WIRH():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 3, input, "Remote", -400, 0, -300, 0
-            pin: 4, power, "+Vout", 400, -100, 300, -100
-            pin: 5, power, "Com", 400, 0, 300, 0
-            pin: 6, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -270, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 3, "Remote", "input", -400, 0, -300, 0
+            pin: 4, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 5, "Com", "power_output", 400, 0, 300, 0
+            pin: 6, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -270, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEN20-110xxWIRH_THT"
             description: "20W DC/DC railway converter regulated, 36-160V input, ±5V fixed output voltage, 2A each output, 3.0kVAC isolation, 1”x1.6”"
@@ -1783,7 +1783,7 @@ def TEN20Negative2411WIN():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: -50, -300, -50, -250
             line: -50, -200, -50, -150
@@ -1797,13 +1797,13 @@ def TEN20Negative2411WIN():
             line: 0, 50, 0, 100
             line: 0, 200, 0, 150
             line: 0, 300, 0, 250
-            pin: 1, power, "VIN+", -500, -200, -400, -200
-            pin: 2, power, "VIN-", -500, 200, -400, 200
-            pin: 3, power, "VOUT+", 500, -200, 400, -200
-            pin: 4, "TRIM", 500, 0, 400, 0
-            pin: 5, power, "VOUT-", 500, 200, 400, 200
-            pin: 6, input, "ON/~{OFF}", -500, 0, -400, 0
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "VIN+", "power_input", -500, -200, -400, -200
+            pin: 2, "VIN-", "power_input", -500, 200, -400, 200
+            pin: 3, "VOUT+", "power_output", 500, -200, 400, -200
+            pin: 4, "TRIM", "passive", 500, 0, 400, 0
+            pin: 5, "VOUT-", "power_output", 500, 200, 400, 200
+            pin: 6, "ON/~{OFF}", "input", -500, 0, -400, 0
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEN20-xxxx_THT"
             description: "4A Isolated DC/DC Converter Module, fixed 5V Output Voltage, 9-36V Input Voltage"
@@ -1816,7 +1816,7 @@ def TEN20Negative2421WIN():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -1830,13 +1830,13 @@ def TEN20Negative2421WIN():
             line: 50, 100, 50, 50
             line: 50, 200, 50, 150
             line: 50, 300, 50, 250
-            pin: 1, power, "VIN+", -500, -200, -400, -200
-            pin: 2, power, "VIN-", -500, 200, -400, 200
-            pin: 3, power, "VOUT+", 500, -200, 400, -200
-            pin: 4, power, "CM", 500, 0, 400, 0
-            pin: 5, power, "VOUT-", 500, 200, 400, 200
-            pin: 6, input, "ON/~{OFF}", -500, 0, -400, 0
-            label: params.refdes, -400, -350, anchor="center", vanchor="center"
+            pin: 1, "VIN+", "power_input", -500, -200, -400, -200
+            pin: 2, "VIN-", "power_input", -500, 200, -400, 200
+            pin: 3, "VOUT+", "power_output", 500, -200, 400, -200
+            pin: 4, "CM", "power_output", 500, 0, 400, 0
+            pin: 5, "VOUT-", "power_output", 500, 200, 400, 200
+            pin: 6, "ON/~{OFF}", "input", -500, 0, -400, 0
+            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEN20-xxxx_THT"
             description: "2A Isolated DC/DC Dual Supply Converter Module, fixed ±5V Output Voltage, 9-36V Input Voltage"
@@ -1849,7 +1849,7 @@ def TEP150Negative7211UIR():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
             line: 0, -500, 0, -450
             line: 0, -400, 0, -350
@@ -1861,19 +1861,19 @@ def TEP150Negative7211UIR():
             line: 0, 200, 0, 250
             line: 0, 300, 0, 350
             line: 0, 400, 0, 450
-            pin: 1, power, "-Vin", -500, 400, -400, 400
-            pin: 2, "BUS", -500, -100, -400, -100
-            pin: 3, input, "Remote", -500, 0, -400, 0
-            pin: 4, power, "+Vin", -500, -400, -400, -400
-            pin: 5, power, "-Vout", 500, 400, 400, 400
-            pin: 6, input, "-Sense", 500, 300, 400, 300
-            pin: 7, "Trim", 500, 0, 400, 0
-            pin: 8, input, "+Sense", 500, -300, 400, -300
-            pin: 9, power, "+Vout", 500, -400, 400, -400
-            pin: 10, "UVLO", -500, 200, -400, 200
-            pin: 11, output, "Pulse_Out", -500, -200, -400, -200
-            pin: 12, "Case", -500, 300, -400, 300
-            label: params.refdes, -380, -550, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -500, 400, -400, 400
+            pin: 2, "BUS", "passive", -500, -100, -400, -100
+            pin: 3, "Remote", "input", -500, 0, -400, 0
+            pin: 4, "+Vin", "power_input", -500, -400, -400, -400
+            pin: 5, "-Vout", "power_output", 500, 400, 400, 400
+            pin: 6, "-Sense", "input", 500, 300, 400, 300
+            pin: 7, "Trim", "passive", 500, 0, 400, 0
+            pin: 8, "+Sense", "input", 500, -300, 400, -300
+            pin: 9, "+Vout", "power_output", 500, -400, 400, -400
+            pin: 10, "UVLO", "passive", -500, 200, -400, 200
+            pin: 11, "Pulse_Out", "output", -500, -200, -400, -200
+            pin: 12, "Case", "passive", -500, 300, -400, 300
+            label: params.refdes, -380, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TEP150-721xUIR_THT"
             description: "150W DC/DC railway converter regulated, 14-160V input, 5V fixed output voltage, 30A output, 3.0kVAC isolation, Half-Brick"
@@ -1886,17 +1886,17 @@ def TES1Negative0510():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 4, power, "-Vout", 400, 100, 300, 100
-            pin: 5, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 4, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 5, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TES1-051x_121x_241x_Single_SMD"
             description: "1W DC/DC converter unregulated, 4.5-5.5V input, 3.3V output voltage, 300mA output, 1.5kVDC isolation, SMD-8"
@@ -1909,18 +1909,18 @@ def TES1Negative0521():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 4, power, "Com", 400, 0, 300, 0
-            pin: 5, power, "-Vout", 400, 100, 300, 100
-            pin: 7, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 4, "Com", "power_output", 400, 0, 300, 0
+            pin: 5, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 7, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TES1-052x_122x_242x_Dual_SMD"
             description: "1W DC/DC converter unregulated, 4.5-5.5V input, ±5V output voltage, 100mA each output, 1.5kVDC isolation, SMD-10"
@@ -1933,17 +1933,17 @@ def THB10Negative1211():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 3, power, "+Vout", 400, -100, 300, -100
-            pin: 5, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 3, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 5, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_THB10-xxxx_Single_THT"
             description: "10W DC/DC converter regulated, 9-18V input, 5.1V fixed output voltage, 1600mA output, reinforced 4.2kVAC isolation, 2\"x1\""
@@ -1956,18 +1956,18 @@ def THB10Negative1222():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 3, power, "+Vout", 400, -100, 300, -100
-            pin: 4, power, "Com", 400, 0, 300, 0
-            pin: 5, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 3, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 4, "Com", "power_output", 400, 0, 300, 0
+            pin: 5, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_THB10-xxxx_Dual_THT"
             description: "10W DC/DC converter regulated, 9-18V input, ±12V fixed output voltage, 417mA each output, reinforced 4.2kVAC isolation, 2\"x1\""
@@ -1980,19 +1980,19 @@ def THL40Negative2411WI():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 3, power, "+Vout", 400, -100, 300, -100
-            pin: 4, "Trim", 400, 0, 300, 0
-            pin: 5, power, "-Vout", 400, 100, 300, 100
-            pin: 6, input, "Remote", -400, 0, -300, 0
-            label: params.refdes, -270, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 3, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 4, "Trim", "passive", 400, 0, 300, 0
+            pin: 5, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 6, "Remote", "input", -400, 0, -300, 0
+            label: params.refdes, -270, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_THL40-xxxxWI_THT"
             description: "40W DC/DC industrial converter regulated, 9-36V input, 5V fixed output voltage, 8A output, 1.5kVDC isolation, 1\"x1\""
@@ -2005,19 +2005,19 @@ def THL40Negative2422WI():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 3, power, "+Vout", 400, -100, 300, -100
-            pin: 4, "Com", 400, 0, 300, 0
-            pin: 5, power, "-Vout", 400, 100, 300, 100
-            pin: 6, input, "Remote", -400, 0, -300, 0
-            label: params.refdes, -270, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 3, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 4, "Com", "passive", 400, 0, 300, 0
+            pin: 5, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 6, "Remote", "input", -400, 0, -300, 0
+            label: params.refdes, -270, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_THL40-xxxxWI_THT"
             description: "40W DC/DC industrial converter regulated, 9-36V input, ±12V fixed output voltage, 1.7A each output, 1.5kVDC isolation, 1”x1”"
@@ -2030,7 +2030,7 @@ def THN10Negative3610UIR():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -2038,14 +2038,14 @@ def THN10Negative3610UIR():
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "BUS", -400, -100, -300, -100
-            pin: 2, power, "+Vin", -400, -200, -300, -200
-            pin: 3, power, "-Vin", -400, 200, -300, 200
-            pin: 4, input, "Remote", -400, 100, -300, 100
-            pin: 5, power, "+Vout", 400, -200, 300, -200
-            pin: 6, "Trim", 400, 0, 300, 0
-            pin: 7, power, "-Vout", 400, 200, 300, 200
-            label: params.refdes, -280, -350, anchor="center", vanchor="center"
+            pin: 1, "BUS", "power_input", -400, -100, -300, -100
+            pin: 2, "+Vin", "power_input", -400, -200, -300, -200
+            pin: 3, "-Vin", "power_input", -400, 200, -300, 200
+            pin: 4, "Remote", "input", -400, 100, -300, 100
+            pin: 5, "+Vout", "power_output", 400, -200, 300, -200
+            pin: 6, "Trim", "passive", 400, 0, 300, 0
+            pin: 7, "-Vout", "power_output", 400, 200, 300, 200
+            label: params.refdes, -280, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_THN10-xxxxUIR_THT"
             description: "10W DC/DC railway converter regulated, 9-75V input, 3.3V fixed output voltage, 3A output, 3.0kVDC isolation, 1\"x1\""
@@ -2058,7 +2058,7 @@ def THN10Negative3621UIR():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             line: 0, -300, 0, -250
             line: 0, -200, 0, -150
@@ -2066,14 +2066,14 @@ def THN10Negative3621UIR():
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
             line: 0, 200, 0, 250
-            pin: 1, power, "BUS", -400, -100, -300, -100
-            pin: 2, power, "+Vin", -400, -200, -300, -200
-            pin: 3, power, "-Vin", -400, 200, -300, 200
-            pin: 4, input, "Remote", -400, 100, -300, 100
-            pin: 5, power, "+Vout", 400, -200, 300, -200
-            pin: 6, power, "Com", 400, 0, 300, 0
-            pin: 7, power, "-Vout", 400, 200, 300, 200
-            label: params.refdes, -280, -350, anchor="center", vanchor="center"
+            pin: 1, "BUS", "power_input", -400, -100, -300, -100
+            pin: 2, "+Vin", "power_input", -400, -200, -300, -200
+            pin: 3, "-Vin", "power_input", -400, 200, -300, 200
+            pin: 4, "Remote", "input", -400, 100, -300, 100
+            pin: 5, "+Vout", "power_output", 400, -200, 300, -200
+            pin: 6, "Com", "power_output", 400, 0, 300, 0
+            pin: 7, "-Vout", "power_output", 400, 200, 300, 200
+            label: params.refdes, -280, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_THN10-xxxxUIR_THT"
             description: "10W DC/DC railway converter regulated, 9-75V input, ±5V fixed output voltage, 1A each output, 3.0kVDC isolation, 1\"x1\""
@@ -2086,18 +2086,18 @@ def TMANegative0505D():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 4, power, "-Vout", 400, 100, 300, 100
-            pin: 5, power, "Com", 400, 0, 300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 4, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 5, "Com", "power_output", 400, 0, 300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TMA-05xxD_12xxD_Dual_THT"
             description: "1W DC/DC converter unregulated, 4.5-5.5V input, ±5V output voltage, 100mA each output, 1.0kVDC isolation, SIP-7"
@@ -2110,17 +2110,17 @@ def TMANegative0505S():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 4, power, "-Vout", 400, 100, 300, 100
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 4, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TMA-05xxS_12xxS_Single_THT"
             description: "1W DC/DC converter unregulated, 4.5-5.5V input, 5V output voltage, 200mA output, 1.0kVDC isolation, SIP-7"
@@ -2133,18 +2133,18 @@ def TMR10Negative2410WIR():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, input, "Remote", -400, 0, -300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "Remote", "input", -400, 0, -300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TMR10-24xxWIR_48xxWIR_72xxWIR_THT"
             description: "10W DC/DC railway converter regulated, 9-36V input, 3.3V fixed output voltage, 2.5A output, 3.0kVDC isolation, SIP-8"
@@ -2157,19 +2157,19 @@ def TMR10Negative2421WIR():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, input, "Remote", -400, 0, -300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "Com", 400, 0, 300, 0
-            pin: 8, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "Remote", "input", -400, 0, -300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "Com", "power_output", 400, 0, 300, 0
+            pin: 8, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TMR10-24xxWIR_48xxWIR_72xxWIR_THT"
             description: "10W DC/DC railway converter regulated, 9-36V input, ±5V fixed output voltage, 1A each output, 3.0kVDC isolation, SIP-8"
@@ -2182,18 +2182,18 @@ def TMR2Negative2410WI():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, input, "Remote", -400, 0, -300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 9, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "Remote", "input", -400, 0, -300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 9, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TMR2-xxxxWI_THT"
             description: "2W DC/DC converter regulated, 9-36V input, 3.3V fixed output voltage, 500mA output, 1.5kVDC isolation, SIP-9"
@@ -2206,19 +2206,19 @@ def TMR2Negative2421WI():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, input, "Remote", -400, 0, -300, 0
-            pin: 6, power, "+Vout", 400, -100, 300, -100
-            pin: 7, power, "Com", 400, 0, 300, 0
-            pin: 9, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "Remote", "input", -400, 0, -300, 0
+            pin: 6, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 7, "Com", "power_output", 400, 0, 300, 0
+            pin: 9, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TMR2-xxxxWI_THT"
             description: "2W DC/DC converter regulated, 9-36V input, ±5V fixed output voltage, 200mA each output, 1.5kVDC isolation, SIP-9"
@@ -2231,18 +2231,18 @@ def TMV0505D():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 5, power, "-Vout", 400, 100, 300, 100
-            pin: 6, power, "Com", 400, 0, 300, 0
-            pin: 7, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 5, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 6, "Com", "power_output", 400, 0, 300, 0
+            pin: 7, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TMV-051xD_121xD_Dual_THT"
             description: "1W DC/DC converter unregulated, 4.5-5.5V input, ±5V output voltage, 100mA each output, 3.0kVDC isolation, SIP-7"
@@ -2255,25 +2255,25 @@ def TPS43060RTE():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -700, 800, 1400
-            pin: 1, "RT/CLK", -500, 400, -400, 400
-            pin: 2, "SS", -500, 300, -400, 300
-            pin: 3, "COMP", -500, 200, -400, 200
-            pin: 4, input, "FB", 500, 500, 400, 500
-            pin: 5, input, "ISNS–", -500, -600, -400, -600
-            pin: 6, input, "ISNS+", -500, -500, -400, -500
-            pin: 7, power, "VIN", -500, -400, -400, -400
-            pin: 8, output, "LDRV", 500, 300, 400, 300
-            pin: 9, power, "PGND", 100, 800, 100, 700
-            pin: 10, power, "VCC", 500, -200, 400, -200
-            pin: 11, input, "BOOT", 500, -600, 400, -600
-            pin: 12, input, "SW", 500, 200, 400, 200
-            pin: 13, input, "HDRV", 500, 400, 400, 400
-            pin: 14, output, "PGOOD", 500, 0, 400, 0
-            pin: 15, "EN", -500, -200, -400, -200
-            pin: 16, power, "AGND", 0, 800, 0, 700
-            label: params.refdes, -350, -750, anchor="center", vanchor="center"
+            pin: 1, "RT/CLK", "passive", -500, 400, -400, 400
+            pin: 2, "SS", "passive", -500, 300, -400, 300
+            pin: 3, "COMP", "passive", -500, 200, -400, 200
+            pin: 4, "FB", "input", 500, 500, 400, 500
+            pin: 5, "ISNS–", "input", -500, -600, -400, -600
+            pin: 6, "ISNS+", "input", -500, -500, -400, -500
+            pin: 7, "VIN", "power_input", -500, -400, -400, -400
+            pin: 8, "LDRV", "output", 500, 300, 400, 300
+            pin: 9, "PGND", "power_input", 100, 800, 100, 700
+            pin: 10, "VCC", "power_output", 500, -200, 400, -200
+            pin: 11, "BOOT", "input", 500, -600, 400, -600
+            pin: 12, "SW", "input", 500, 200, 400, 200
+            pin: 13, "HDRV", "input", 500, 400, 400, 400
+            pin: 14, "PGOOD", "open_collector", 500, 0, 400, 0
+            pin: 15, "EN", "passive", -500, -200, -400, -200
+            pin: 16, "AGND", "power_reference", 0, 800, 0, 700
+            label: params.refdes, -350, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_S-PWQFN-N16_EP1.2x0.8mm_ThermalVias"
             description: "Low Quiescent Current Synchronous Boost DC-DC Controller, 7.5V Gate Driver,  Input 4.5 to 38V, Output Vin to 58V, WQFN-16"
@@ -2286,19 +2286,19 @@ def TPS54240DGQ():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, input, "BOOT", 500, -100, 400, -100
-            pin: 2, power, "VIN", -500, -300, -400, -300
-            pin: 3, input, "EN", -500, -100, -400, -100
-            pin: 4, "SS/TR", -500, 100, -400, 100
-            pin: 5, "RT/CLK", -500, 200, -400, 200
-            pin: 6, output, "PWRGD", 500, 300, 400, 300
-            pin: 7, input, "VSENSE", 500, 100, 400, 100
-            pin: 8, "COMP", -500, 300, -400, 300
-            pin: 9, power, "GND", 0, 500, 0, 400
-            pin: 10, power, "PH", 500, -300, 400, -300
-            label: params.refdes, 140, 470, anchor="center", vanchor="center"
+            pin: 1, "BOOT", "input", 500, -100, 400, -100
+            pin: 2, "VIN", "power_input", -500, -300, -400, -300
+            pin: 3, "EN", "input", -500, -100, -400, -100
+            pin: 4, "SS/TR", "passive", -500, 100, -400, 100
+            pin: 5, "RT/CLK", "passive", -500, 200, -400, 200
+            pin: 6, "PWRGD", "open_collector", 500, 300, 400, 300
+            pin: 7, "VSENSE", "input", 500, 100, 400, 100
+            pin: 8, "COMP", "passive", -500, 300, -400, 300
+            pin: 9, "GND", "power_reference", 0, 500, 0, 400
+            pin: 10, "PH", "power_output", 500, -300, 400, -300
+            label: params.refdes, 140, 470, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:HVSSOP-10-1EP_3x3mm_P0.5mm_EP1.57x1.88mm_ThermalVias"
             description: "3.5-V to 42-V 2.5A Step-Down DC DC Converter, SSOP-10"
@@ -2312,14 +2312,14 @@ def TPS61022():
         pins: 7
         display: create graphic (params):
             rect: -300, -200, 600, 400
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, input, "SW", 200, -300, 200, -200
-            pin: 3, power, "VOUT", 400, 0, 300, 0
-            pin: 4, input, "FB", 400, 100, 300, 100
-            pin: 5, input, "EN", -400, 0, -300, 0
-            pin: 6, input, "MODE", -400, 100, -300, 100
-            pin: 7, power, "VIN", -200, -300, -200, -200
-            label: params.refdes, 0, -300, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "SW", "input", 200, -300, 200, -200
+            pin: 3, "VOUT", "power_output", 400, 0, 300, 0
+            pin: 4, "FB", "input", 400, 100, 300, 100
+            pin: 5, "EN", "input", -400, 0, -300, 0
+            pin: 6, "MODE", "input", -400, 100, -300, 100
+            pin: 7, "VIN", "power_input", -200, -300, -200, -200
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_RWU0007A_VQFN-7_2x2mm_P0.5mm"
             description: "8A Boost Converter, 0.5-5.5 V input, 2.2-5.5V output, Texas RWU0007A VQFN-7"
@@ -2332,16 +2332,16 @@ def TPS82130():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "EN", -400, 0, -300, 0
-            pin: 2, power, "VIN", -400, -200, -300, -200
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "VOUT", 400, -200, 300, -200
-            pin: 6, input, "FB", 400, 0, 300, 0
-            pin: 7, output, "PG", -400, 100, -300, 100
-            pin: 8, input, "SS/TR", -400, 200, -300, 200
-            label: params.refdes, 50, -450, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -400, 0, -300, 0
+            pin: 2, "VIN", "power_input", -400, -200, -300, -200
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "VOUT", "power_output", 400, -200, 300, -200
+            pin: 6, "FB", "input", 400, 0, 300, 0
+            pin: 7, "PG", "open_collector", -400, 100, -300, 100
+            pin: 8, "SS/TR", "input", -400, 200, -300, 200
+            label: params.refdes, 50, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_LGA:Texas_SIL0008D_MicroSiP-8-1EP_2.8x3mm_P0.65mm_EP1.1x1.9mm_ThermalVias"
             description: "17V Input 3A Step-Down Converter MicroSiP Module with Integrated Inductor, μSiL-8"
@@ -2354,17 +2354,17 @@ def TPSM53602RDA():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, power, "VIN", -400, -300, -300, -300
-            pin: 2, input, "EN", -400, 100, -300, 100
-            pin: 6, output, "PGOOD", 400, 100, 300, 100
-            pin: 7, power, "VOUT", 400, -300, 300, -300
-            pin: 9, input, "FB", 400, 0, 300, 0
-            pin: 12, power, "AGND", -100, 500, -100, 400
-            pin: 13, output, "V5V", 400, -100, 300, -100
-            pin: 15, power, "PGND", 0, 500, 0, 400
-            label: params.refdes, 0, -600, anchor="center", vanchor="center"
+            pin: 1, "VIN", "power_input", -400, -300, -300, -300
+            pin: 2, "EN", "input", -400, 100, -300, 100
+            pin: 6, "PGOOD", "open_collector", 400, 100, 300, 100
+            pin: 7, "VOUT", "power_output", 400, -300, 300, -300
+            pin: 9, "FB", "input", 400, 0, 300, 0
+            pin: 12, "AGND", "power_reference", -100, 500, -100, 400
+            pin: 13, "V5V", "output", 400, -100, 300, -100
+            pin: 15, "PGND", "power_input", 0, 500, 0, 400
+            label: params.refdes, 0, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_B3QFN-14-1EP_5x5.5mm_P0.65mm_ThermalVia"
             description: "36-V, 2A input, stepdown, DC/DC converter, Texas B3QFN-14"
@@ -2377,17 +2377,17 @@ def TRI1Negative0511():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 2, power, "-Vin", -400, 100, -300, 100
-            pin: 6, power, "-Vout", 400, 100, 300, 100
-            pin: 7, power, "+Vout", 400, -100, 300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 6, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 7, "+Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TRI1-xxxx_THT"
             description: "1W DC/DC industrial converter unregulated, 4.5-5.5V input, 5V output voltage, 200mA output, 3.0kVDC isolation, SIP-7"
@@ -2400,17 +2400,17 @@ def TRI1Negative0511SM():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 8, power, "+Vout", 400, -100, 300, -100
-            pin: 9, power, "-Vout", 400, 100, 300, 100
-            pin: 14, power, "+Vin", -400, -100, -300, -100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 8, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 9, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 14, "+Vin", "power_input", -400, -100, -300, -100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TRI1-xxxxSM_SMD"
             description: "1W DC/DC industrial converter unregulated, 4.5-5.5V input, 5V output voltage, 200mA output, 3kVAC isolation, SMD-14"
@@ -2423,18 +2423,18 @@ def TRI1Negative0522SM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 6, power, "Com", 400, 0, 300, 0
-            pin: 7, power, "-Vout", 400, 100, 300, 100
-            pin: 8, power, "+Vout", 400, -100, 300, -100
-            pin: 14, power, "+Vin", -400, -100, -300, -100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 6, "Com", "power_output", 400, 0, 300, 0
+            pin: 7, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 8, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 14, "+Vin", "power_input", -400, -100, -300, -100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TRI1-xxxxSM_SMD"
             description: "1W DC/DC industrial converter unregulated, 4.5-5.5V input, ±12V output voltage, 42mA each output, 3kVAC isolation, SMD-14"
@@ -2447,17 +2447,17 @@ def TRI10Negative1210():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 12, power, "-Vout", 400, 100, 300, 100
-            pin: 13, power, "+Vout", 400, -100, 300, -100
-            pin: 23, power, "-Vin", -400, 100, -300, 100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 12, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 13, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 23, "-Vin", "power_input", -400, 100, -300, 100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TRI10_Single_THT"
             description: "10W DC/DC industrial converter regulated, 9-18V input, 3.3V fixed output voltage, 2.7A output, 5.0kVAC isolation, DIP-24"
@@ -2470,18 +2470,18 @@ def TRI10Negative1222():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "+Vin", -400, -100, -300, -100
-            pin: 11, power, "Com", 400, 0, 300, 0
-            pin: 13, power, "-Vout", 400, 100, 300, 100
-            pin: 15, power, "+Vout", 400, -100, 300, -100
-            pin: 23, power, "-Vin", -400, 100, -300, 100
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 11, "Com", "power_output", 400, 0, 300, 0
+            pin: 13, "-Vout", "power_output", 400, 100, 300, 100
+            pin: 15, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 23, "-Vin", "power_input", -400, 100, -300, 100
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TRI10_Dual_THT"
             description: "10W DC/DC industrial converter regulated, 9-18V input, ±12V fixed output voltage, 416mA each output, 5.0kVAC isolation, DIP-24"
@@ -2494,17 +2494,17 @@ def TRN3Negative0510():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, power, "+Vout", 400, -100, 300, -100
-            pin: 5, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -270, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 5, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -270, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TRN3-xx1x_Single_THT"
             description: "3W DC/DC converter regulated, 4.5-13.2V input, 3.3V fixed output voltage, 700mA output, 1.6kVDC isolation, SIP-5"
@@ -2517,18 +2517,18 @@ def TRN3Negative0521():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: 0, -200, 0, -150
             line: 0, -100, 0, -50
             line: 0, 0, 0, 50
             line: 0, 100, 0, 150
-            pin: 1, power, "-Vin", -400, 100, -300, 100
-            pin: 2, power, "+Vin", -400, -100, -300, -100
-            pin: 3, power, "+Vout", 400, -100, 300, -100
-            pin: 4, power, "Com", 400, 0, 300, 0
-            pin: 5, power, "-Vout", 400, 100, 300, 100
-            label: params.refdes, -270, -250, anchor="center", vanchor="center"
+            pin: 1, "-Vin", "power_input", -400, 100, -300, 100
+            pin: 2, "+Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "+Vout", "power_output", 400, -100, 300, -100
+            pin: 4, "Com", "power_output", 400, 0, 300, 0
+            pin: 5, "-Vout", "power_output", 400, 100, 300, 100
+            label: params.refdes, -270, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TRN3-xx2x_Dual_THT"
             description: "3W DC/DC converter regulated, 4.5-13.2V input, ±5V fixed output voltage, 300mA each output, 1.6kVDC isolation, SIP-5"
@@ -2541,14 +2541,14 @@ def TSR0_5Negative24120SM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "Vin", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "Vout", 400, -100, 300, -100
-            pin: 6, "Trim", 400, 0, 300, 0
-            pin: 10, input, "Remote", -400, 0, -300, 0
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "Trim", "passive", 400, 0, 300, 0
+            pin: 10, "Remote", "input", -400, 0, -300, 0
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TSR0.5-24xxSM_241xxSM_SMD"
             description: "0.5A step-down regulator, fixed 12V output voltage, 15-32V input voltage, LM78xx replacement, SMD-10"
@@ -2561,14 +2561,14 @@ def TSR0_5Negative24150SM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "Vin", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "Vout", 400, -100, 300, -100
-            pin: 6, "Trim", 400, 0, 300, 0
-            pin: 10, input, "Remote", -400, 0, -300, 0
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "Trim", "passive", 400, 0, 300, 0
+            pin: 10, "Remote", "input", -400, 0, -300, 0
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TSR0.5-24xxSM_241xxSM_SMD"
             description: "0.5A step-down regulator, fixed 15V output voltage, 18-32V input voltage, LM78xx replacement, SMD-10"
@@ -2581,14 +2581,14 @@ def TSR0_5Negative2415SM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "Vin", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "Vout", 400, -100, 300, -100
-            pin: 6, "Trim", 400, 0, 300, 0
-            pin: 10, input, "Remote", -400, 0, -300, 0
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "Trim", "passive", 400, 0, 300, 0
+            pin: 10, "Remote", "input", -400, 0, -300, 0
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TSR0.5-24xxSM_241xxSM_SMD"
             description: "0.5A step-down regulator, fixed 1.5V output voltage, 4.75-32V input voltage, LM78xx replacement, SMD-10"
@@ -2601,14 +2601,14 @@ def TSR0_5Negative2418SM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "Vin", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "Vout", 400, -100, 300, -100
-            pin: 6, "Trim", 400, 0, 300, 0
-            pin: 10, input, "Remote", -400, 0, -300, 0
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "Trim", "passive", 400, 0, 300, 0
+            pin: 10, "Remote", "input", -400, 0, -300, 0
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TSR0.5-24xxSM_241xxSM_SMD"
             description: "0.5A step-down regulator, fixed 1.8V output voltage, 4.75-32V input voltage, LM78xx replacement, SMD-10"
@@ -2621,14 +2621,14 @@ def TSR0_5Negative2425SM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "Vin", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "Vout", 400, -100, 300, -100
-            pin: 6, "Trim", 400, 0, 300, 0
-            pin: 10, input, "Remote", -400, 0, -300, 0
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "Trim", "passive", 400, 0, 300, 0
+            pin: 10, "Remote", "input", -400, 0, -300, 0
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TSR0.5-24xxSM_241xxSM_SMD"
             description: "0.5A step-down regulator, fixed 2.5V output voltage, 4.75-32V input voltage, LM78xx replacement, SMD-10"
@@ -2641,14 +2641,14 @@ def TSR0_5Negative2433SM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "Vin", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "Vout", 400, -100, 300, -100
-            pin: 6, "Trim", 400, 0, 300, 0
-            pin: 10, input, "Remote", -400, 0, -300, 0
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "Trim", "passive", 400, 0, 300, 0
+            pin: 10, "Remote", "input", -400, 0, -300, 0
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TSR0.5-24xxSM_241xxSM_SMD"
             description: "0.5A step-down regulator, fixed 3.3V output voltage, 4.75-32V input voltage, LM78xx replacement, SMD-10"
@@ -2661,14 +2661,14 @@ def TSR0_5Negative2450SM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "Vin", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "Vout", 400, -100, 300, -100
-            pin: 6, "Trim", 400, 0, 300, 0
-            pin: 10, input, "Remote", -400, 0, -300, 0
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "Trim", "passive", 400, 0, 300, 0
+            pin: 10, "Remote", "input", -400, 0, -300, 0
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TSR0.5-24xxSM_241xxSM_SMD"
             description: "0.5A step-down regulator, fixed 5V output voltage, 6.5-32V input voltage, LM78xx replacement, SMD-10"
@@ -2681,14 +2681,14 @@ def TSR0_5Negative2465SM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "Vin", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "Vout", 400, -100, 300, -100
-            pin: 6, "Trim", 400, 0, 300, 0
-            pin: 10, input, "Remote", -400, 0, -300, 0
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "Trim", "passive", 400, 0, 300, 0
+            pin: 10, "Remote", "input", -400, 0, -300, 0
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TSR0.5-24xxSM_241xxSM_SMD"
             description: "0.5A step-down regulator, fixed 6.5V output voltage, 8-32V input voltage, LM78xx replacement, SMD-10"
@@ -2701,14 +2701,14 @@ def TSR0_5Negative2490SM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, power, "Vin", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 400, 0, 300
-            pin: 4, power, "Vout", 400, -100, 300, -100
-            pin: 6, "Trim", 400, 0, 300, 0
-            pin: 10, input, "Remote", -400, 0, -300, 0
-            label: params.refdes, -280, -250, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 400, 0, 300
+            pin: 4, "Vout", "power_output", 400, -100, 300, -100
+            pin: 6, "Trim", "passive", 400, 0, 300, 0
+            pin: 10, "Remote", "input", -400, 0, -300, 0
+            label: params.refdes, -280, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TSR0.5-24xxSM_241xxSM_SMD"
             description: "0.5A step-down regulator, fixed 9V output voltage, 11-32V input voltage, LM78xx replacement, SMD-10"
@@ -2721,12 +2721,12 @@ def TSR_1Negative2450():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 300
-            pin: 1, power, "Vin", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 200, 0, 100
-            pin: 3, power, "Vout", 400, -100, 300, -100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "Vin", "power_input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 200, 0, 100
+            pin: 3, "Vout", "power_output", 400, -100, 300, -100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Converter_DCDC:Converter_DCDC_TRACO_TSR-1_THT"
             description: "1A step-down regulator module, fixed 5V output voltage, 5-36V input voltage, -40°C to +85°C temperature range, TO-220 compatible LM78xx replacement"

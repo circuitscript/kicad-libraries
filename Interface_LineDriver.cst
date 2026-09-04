@@ -5,23 +5,23 @@ def DS7820():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -300, 1400, 700
-            pin: 1, input, "INPUT", -800, -200, -700, -200
-            pin: 2, input, "TERMINATION", -800, -100, -700, -100
-            pin: 3, input, "INPUT", -800, 0, -700, 0
-            pin: 4, input, "STROBE", -800, 100, -700, 100
-            pin: 5, input, "RESPONSE_TIME", -800, 200, -700, 200
-            pin: 6, input, "OUTPUT", -800, 300, -700, 300
-            pin: 7, power, "GND", 0, 500, 0, 400
-            pin: 8, output, "OUTPUT", 800, 300, 700, 300
-            pin: 9, input, "RESPONSE_TIME", 800, 200, 700, 200
-            pin: 10, input, "STROBE", 800, 100, 700, 100
-            pin: 11, input, "INPUT", 800, 0, 700, 0
-            pin: 12, input, "TERMINATION", 800, -100, 700, -100
-            pin: 13, input, "INPUT", 800, -200, 700, -200
-            pin: 14, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, -650, -350, anchor="center", vanchor="center"
+            pin: 1, "INPUT", "input", -800, -200, -700, -200
+            pin: 2, "TERMINATION", "input", -800, -100, -700, -100
+            pin: 3, "INPUT", "input", -800, 0, -700, 0
+            pin: 4, "STROBE", "input", -800, 100, -700, 100
+            pin: 5, "RESPONSE_TIME", "input", -800, 200, -700, 200
+            pin: 6, "OUTPUT", "input", -800, 300, -700, 300
+            pin: 7, "GND", "power_reference", 0, 500, 0, 400
+            pin: 8, "OUTPUT", "output", 800, 300, 700, 300
+            pin: 9, "RESPONSE_TIME", "input", 800, 200, 700, 200
+            pin: 10, "STROBE", "input", 800, 100, 700, 100
+            pin: 11, "INPUT", "input", 800, 0, 700, 0
+            pin: 12, "TERMINATION", "input", 800, -100, 700, -100
+            pin: 13, "INPUT", "input", 800, -200, 700, -200
+            pin: 14, "VCC", "power_input", 0, -400, 0, -300
+            label: params.refdes, -650, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "Dual line receiver, VDD +5V, DIP-14"
@@ -34,23 +34,23 @@ def DS7830():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -300, 1600, 700
-            pin: 1, input, "A_1", -900, -200, -800, -200
-            pin: 2, input, "A_2", -900, -100, -800, -100
-            pin: 3, input, "A_3", -900, 0, -800, 0
-            pin: 4, input, "A_4", -900, 100, -800, 100
-            pin: 5, input, "A_AND_OUTPUT", -900, 200, -800, 200
-            pin: 6, input, "A_NAND_OUTPUT", -900, 300, -800, 300
-            pin: 7, power, "GND", 0, 500, 0, 400
-            pin: 8, input, "B_NAND_OUTPUT", 900, 300, 800, 300
-            pin: 9, input, "B_AND_OUTPUT", 900, 200, 800, 200
-            pin: 10, input, "B_4", 900, 100, 800, 100
-            pin: 11, input, "B_3", 900, 0, 800, 0
-            pin: 12, input, "B_2", 900, -100, 800, -100
-            pin: 13, input, "B_1", 900, -200, 800, -200
-            pin: 14, power, "VCC", 0, -400, 0, -300
-            label: params.refdes, -730, -370, anchor="center", vanchor="center"
+            pin: 1, "A_1", "input", -900, -200, -800, -200
+            pin: 2, "A_2", "input", -900, -100, -800, -100
+            pin: 3, "A_3", "input", -900, 0, -800, 0
+            pin: 4, "A_4", "input", -900, 100, -800, 100
+            pin: 5, "A_AND_OUTPUT", "input", -900, 200, -800, 200
+            pin: 6, "A_NAND_OUTPUT", "input", -900, 300, -800, 300
+            pin: 7, "GND", "power_reference", 0, 500, 0, 400
+            pin: 8, "B_NAND_OUTPUT", "input", 900, 300, 800, 300
+            pin: 9, "B_AND_OUTPUT", "input", 900, 200, 800, 200
+            pin: 10, "B_4", "input", 900, 100, 800, 100
+            pin: 11, "B_3", "input", 900, 0, 800, 0
+            pin: 12, "B_2", "input", 900, -100, 800, -100
+            pin: 13, "B_1", "input", 900, -200, 800, -200
+            pin: 14, "VCC", "power_input", 0, -400, 0, -300
+            label: params.refdes, -730, -370, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "Dual differential line driver and dual four-input NAND or dual four-input AND function, VDD +5V, DIP-14"
@@ -63,9 +63,9 @@ def DS89C21():
     return create component:
         pins: 8
         display: create graphic (params):
-            label: "D", -50, 200, anchor="center", vanchor="center"
-            label: "R", 50, -200, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "D", -50, 200, anchor="middle", vanchor="middle"
+            label: "R", 50, -200, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -300, -500, 600, 1000
             line: -200, 200, -100, 200
             line: -100, -200, -150, -200
@@ -75,15 +75,15 @@ def DS89C21():
             path: "M", 100, -150, "L", 150, -150, "L", 150, -100, "L", 200, -100
             path: "M", 150, 100, "L", 0, 100, "L", 0, 150
             path: "M", 150, 300, "L", 0, 300, "L", 0, 250
-            pin: 1, power, "VCC", 0, -600, 0, -500
-            pin: 2, output, "RO", -400, -200, -300, -200
-            pin: 3, input, "DI", -400, 200, -300, 200
-            pin: 4, power, "GND", 0, 600, 0, 500
-            pin: 5, output, "~{DO}", 400, 300, 300, 300
-            pin: 6, output, "DO", 400, 100, 300, 100
-            pin: 7, input, "~{RI}", 400, -100, 300, -100
-            pin: 8, input, "RI", 400, -300, 300, -300
-            label: params.refdes, -300, -550, anchor="center", vanchor="center"
+            pin: 1, "VCC", "power_input", 0, -600, 0, -500
+            pin: 2, "RO", "output", -400, -200, -300, -200
+            pin: 3, "DI", "input", -400, 200, -300, 200
+            pin: 4, "GND", "power_reference", 0, 600, 0, 500
+            pin: 5, "~{DO}", "output", 400, 300, 300, 300
+            pin: 6, "DO", "output", 400, 100, 300, 100
+            pin: 7, "~{RI}", "input", 400, -100, 300, -100
+            pin: 8, "RI", "input", 400, -300, 300, -300
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Differential CMOS Line Driver and Receiver Pair, SOIC-8"
@@ -97,17 +97,17 @@ def EL7242C():
         unit:
             pins: 3
             display: create graphic (params):
-                pin: 1, input, "IN1", -600, -100, -500, -100
-                pin: 2, input, "IN", -600, 100, -500, 100
-                pin: 7, output, "OUT", 700, 0, 600, 0
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 1, "IN1", "input", -600, -100, -500, -100, display_name=false
+                pin: 2, "IN", "input", -600, 100, -500, 100, display_name=false
+                pin: 7, "OUT", "output", 700, 0, 600, 0, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         unit:
             pins: 3
             display: create graphic (params):
-                pin: 3, input, "IN1", -600, -100, -500, -100
-                pin: 4, input, "IN", -600, 100, -500, 100
-                pin: 6, output, "OUT", 700, 0, 600, 0
-                label: params.refdes, 0, -150, anchor="center", vanchor="center"
+                pin: 3, "IN1", "input", -600, -100, -500, -100, display_name=false
+                pin: 4, "IN", "input", -600, 100, -500, 100, display_name=false
+                pin: 6, "OUT", "output", 700, 0, 600, 0, display_name=false
+                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Translateur TTL->VMOS. Double driver VMOS"
@@ -121,43 +121,43 @@ def MC3486N():
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 1, input, "E-", -500, -100, -250, -100
-                pin: 2, input, "E+", -500, 100, -250, 100
-                pin: 3, io, "OUT", 500, 0, 250, 0
-                pin: 4, input, "ENABLE", 0, 300, 0, 200
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 1, "E-", "input", -500, -100, -250, -100, display_name=false
+                pin: 2, "E+", "input", -500, 100, -250, 100, display_name=false
+                pin: 3, "OUT", "io", 500, 0, 250, 0, display_name=false
+                pin: 4, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 4, input, "ENABLE", 0, 300, 0, 200
-                pin: 5, io, "OUT", 500, 0, 250, 0
-                pin: 6, input, "E+", -500, 100, -250, 100
-                pin: 7, input, "E-", -500, -100, -250, -100
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 4, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 5, "OUT", "io", 500, 0, 250, 0, display_name=false
+                pin: 6, "E+", "input", -500, 100, -250, 100, display_name=false
+                pin: 7, "E-", "input", -500, -100, -250, -100, display_name=false
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 9, input, "E-", -500, -100, -250, -100
-                pin: 10, input, "E+", -500, 100, -250, 100
-                pin: 11, io, "OUT", 500, 0, 250, 0
-                pin: 12, input, "ENABLE", 0, 300, 0, 200
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 9, "E-", "input", -500, -100, -250, -100, display_name=false
+                pin: 10, "E+", "input", -500, 100, -250, 100, display_name=false
+                pin: 11, "OUT", "io", 500, 0, 250, 0, display_name=false
+                pin: 12, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 12, input, "ENABLE", 0, 300, 0, 200
-                pin: 13, io, "OUT", 500, 0, 250, 0
-                pin: 14, input, "E+", -500, 100, -250, 100
-                pin: 15, input, "E-", -500, -100, -250, -100
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 12, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 13, "OUT", "io", 500, 0, 250, 0, display_name=false
+                pin: 14, "E+", "input", -500, 100, -250, 100, display_name=false
+                pin: 15, "E-", "input", -500, -100, -250, -100, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "Quadruple differential line receiver, SOIC-16"
@@ -171,43 +171,43 @@ def MC3487DX():
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 1, input, "INPUT", -500, 0, -250, 0
-                pin: 2, io, "OUT+", 500, 100, 200, 100
-                pin: 3, io, "OUT-", 500, -100, 200, -100
-                pin: 4, input, "ENABLE", 0, 300, 0, 200
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 1, "INPUT", "input", -500, 0, -250, 0, display_name=false
+                pin: 2, "OUT+", "io", 500, 100, 200, 100, display_name=false
+                pin: 3, "OUT-", "io", 500, -100, 200, -100, display_name=false
+                pin: 4, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 4, input, "ENABLE", 0, 300, 0, 200
-                pin: 5, io, "OUT-", 500, -100, 200, -100
-                pin: 6, io, "OUT+", 500, 100, 200, 100
-                pin: 7, input, "INPUT", -500, 0, -250, 0
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 4, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 5, "OUT-", "io", 500, -100, 200, -100, display_name=false
+                pin: 6, "OUT+", "io", 500, 100, 200, 100, display_name=false
+                pin: 7, "INPUT", "input", -500, 0, -250, 0, display_name=false
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 9, input, "INPUT", -500, 0, -250, 0
-                pin: 10, io, "OUT+", 500, 100, 200, 100
-                pin: 11, io, "OUT-", 500, -100, 200, -100
-                pin: 12, input, "ENABLE", 0, 300, 0, 200
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 9, "INPUT", "input", -500, 0, -250, 0, display_name=false
+                pin: 10, "OUT+", "io", 500, 100, 200, 100, display_name=false
+                pin: 11, "OUT-", "io", 500, -100, 200, -100, display_name=false
+                pin: 12, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 12, input, "ENABLE", 0, 300, 0, 200
-                pin: 13, io, "OUT-", 500, -100, 200, -100
-                pin: 14, io, "OUT+", 500, 100, 200, 100
-                pin: 15, input, "INPUT", -500, 0, -250, 0
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 12, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 13, "OUT-", "io", 500, -100, 200, -100, display_name=false
+                pin: 14, "OUT+", "io", 500, 100, 200, 100, display_name=false
+                pin: 15, "INPUT", "input", -500, 0, -250, 0, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "Four independent differential line drivers, SOIC-16"
@@ -221,43 +221,43 @@ def MC3487N():
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 1, input, "INPUT", -500, 0, -250, 0
-                pin: 2, io, "OUT+", 500, 100, 200, 100
-                pin: 3, io, "OUT-", 500, -100, 200, -100
-                pin: 4, input, "ENABLE", 0, 300, 0, 200
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 1, "INPUT", "input", -500, 0, -250, 0, display_name=false
+                pin: 2, "OUT+", "io", 500, 100, 200, 100, display_name=false
+                pin: 3, "OUT-", "io", 500, -100, 200, -100, display_name=false
+                pin: 4, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 4, input, "ENABLE", 0, 300, 0, 200
-                pin: 5, io, "OUT-", 500, -100, 200, -100
-                pin: 6, io, "OUT+", 500, 100, 200, 100
-                pin: 7, input, "INPUT", -500, 0, -250, 0
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 4, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 5, "OUT-", "io", 500, -100, 200, -100, display_name=false
+                pin: 6, "OUT+", "io", 500, 100, 200, 100, display_name=false
+                pin: 7, "INPUT", "input", -500, 0, -250, 0, display_name=false
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 9, input, "INPUT", -500, 0, -250, 0
-                pin: 10, io, "OUT+", 500, 100, 200, 100
-                pin: 11, io, "OUT-", 500, -100, 200, -100
-                pin: 12, input, "ENABLE", 0, 300, 0, 200
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 9, "INPUT", "input", -500, 0, -250, 0, display_name=false
+                pin: 10, "OUT+", "io", 500, 100, 200, 100, display_name=false
+                pin: 11, "OUT-", "io", 500, -100, 200, -100, display_name=false
+                pin: 12, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 6
             display: create graphic (params):
-                pin: 8, power, "GND", -100, 300, -100, 150
-                pin: 12, input, "ENABLE", 0, 300, 0, 200
-                pin: 13, io, "OUT-", 500, -100, 200, -100
-                pin: 14, io, "OUT+", 500, 100, 200, 100
-                pin: 15, input, "INPUT", -500, 0, -250, 0
-                pin: 16, power, "VCC", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
+                pin: 12, "ENABLE", "input", 0, 300, 0, 200, display_name=false
+                pin: 13, "OUT-", "io", 500, -100, 200, -100, display_name=false
+                pin: 14, "OUT+", "io", 500, 100, 200, 100, display_name=false
+                pin: 15, "INPUT", "input", -500, 0, -250, 0, display_name=false
+                pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-16_W7.62mm"
             description: "Four independent differential line drivers, DIP-16"
@@ -271,21 +271,21 @@ def UA9637():
         unit:
             pins: 5
             display: create graphic (params):
-                pin: 1, power, "VCC", 0, -300, 0, -200
-                pin: 2, output, "OUT", 500, 0, 200, 0
-                pin: 4, power, "GND", 0, 300, 0, 200
-                pin: 7, input, "IN-", -500, 100, -200, 100
-                pin: 8, input, "IN+", -500, -100, -200, -100
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 1, "VCC", "power_input", 0, -300, 0, -200, display_name=false
+                pin: 2, "OUT", "output", 500, 0, 200, 0, display_name=false
+                pin: 4, "GND", "power_reference", 0, 300, 0, 200, display_name=false
+                pin: 7, "IN-", "input", -500, 100, -200, 100, display_name=false
+                pin: 8, "IN+", "input", -500, -100, -200, -100, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         unit:
             pins: 5
             display: create graphic (params):
-                pin: 1, power, "VCC", 0, -300, 0, -200
-                pin: 3, output, "OUT", 500, 0, 200, 0
-                pin: 4, power, "GND", 0, 300, 0, 200
-                pin: 5, input, "IN-", -500, 100, -200, 100
-                pin: 6, input, "IN+", -500, -100, -200, -100
-                label: params.refdes, 0, -350, anchor="center", vanchor="center"
+                pin: 1, "VCC", "power_input", 0, -300, 0, -200, display_name=false
+                pin: 3, "OUT", "output", 500, 0, 200, 0, display_name=false
+                pin: 4, "GND", "power_reference", 0, 300, 0, 200, display_name=false
+                pin: 5, "IN-", "input", -500, 100, -200, 100, display_name=false
+                pin: 6, "IN+", "input", -500, -100, -200, -100, display_name=false
+                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Dual differential line receiver, DIP-8"
@@ -299,21 +299,21 @@ def UA9638CD():
         unit:
             pins: 5
             display: create graphic (params):
-                pin: 1, power, "VCC", -100, -400, -100, -300
-                pin: 2, input, "IN", -600, 0, -300, 0
-                pin: 4, power, "GND", -100, 400, -100, 300
-                pin: 7, output, "OUTA", 600, 200, 300, 200
-                pin: 8, output, "OUTB", 600, -200, 300, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 1, "VCC", "power_input", -100, -400, -100, -300, display_name=false
+                pin: 2, "IN", "input", -600, 0, -300, 0, display_name=false
+                pin: 4, "GND", "power_reference", -100, 400, -100, 300, display_name=false
+                pin: 7, "OUTA", "output", 600, 200, 300, 200, display_name=false
+                pin: 8, "OUTB", "output", 600, -200, 300, -200, display_name=false
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         unit:
             pins: 5
             display: create graphic (params):
-                pin: 1, power, "VCC", -100, -400, -100, -300
-                pin: 3, input, "IN", -600, 0, -300, 0
-                pin: 4, power, "GND", -100, 400, -100, 300
-                pin: 5, output, "OUTA", 600, 200, 300, 200
-                pin: 6, output, "OUTB", 600, -200, 300, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 1, "VCC", "power_input", -100, -400, -100, -300, display_name=false
+                pin: 3, "IN", "input", -600, 0, -300, 0, display_name=false
+                pin: 4, "GND", "power_reference", -100, 400, -100, 300, display_name=false
+                pin: 5, "OUTA", "output", 600, 200, 300, 200, display_name=false
+                pin: 6, "OUTB", "output", 600, -200, 300, -200, display_name=false
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Dual high-speed differential line driver, SOIC-8"
@@ -327,21 +327,21 @@ def UA9638CP():
         unit:
             pins: 5
             display: create graphic (params):
-                pin: 1, power, "VCC", -100, -400, -100, -300
-                pin: 2, input, "IN", -600, 0, -300, 0
-                pin: 4, power, "GND", -100, 400, -100, 300
-                pin: 7, output, "OUTA", 600, 200, 300, 200
-                pin: 8, output, "OUTB", 600, -200, 300, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 1, "VCC", "power_input", -100, -400, -100, -300, display_name=false
+                pin: 2, "IN", "input", -600, 0, -300, 0, display_name=false
+                pin: 4, "GND", "power_reference", -100, 400, -100, 300, display_name=false
+                pin: 7, "OUTA", "output", 600, 200, 300, 200, display_name=false
+                pin: 8, "OUTB", "output", 600, -200, 300, -200, display_name=false
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         unit:
             pins: 5
             display: create graphic (params):
-                pin: 1, power, "VCC", -100, -400, -100, -300
-                pin: 3, input, "IN", -600, 0, -300, 0
-                pin: 4, power, "GND", -100, 400, -100, 300
-                pin: 5, output, "OUTA", 600, 200, 300, 200
-                pin: 6, output, "OUTB", 600, -200, 300, -200
-                label: params.refdes, 0, -450, anchor="center", vanchor="center"
+                pin: 1, "VCC", "power_input", -100, -400, -100, -300, display_name=false
+                pin: 3, "IN", "input", -600, 0, -300, 0, display_name=false
+                pin: 4, "GND", "power_reference", -100, 400, -100, 300, display_name=false
+                pin: 5, "OUTA", "output", 600, 200, 300, 200, display_name=false
+                pin: 6, "OUTB", "output", 600, -200, 300, -200, display_name=false
+                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Dual high-speed differential line driver, DIP-8"

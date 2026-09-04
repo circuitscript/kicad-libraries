@@ -5,19 +5,19 @@ def ICSNegative43434():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            lineWidth: 15
+            line_width: 15
             line: -200, -50, -200, 50
-            lineWidth: 10
+            line_width: 10
             circle: -150, 0, 50
-            pin: 1, input, "WS", 400, -100, 300, -100
-            pin: 2, input, "LR", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, input, "SCK", 400, 0, 300, 0
-            pin: 5, power, "VDD", 0, -300, 0, -200
-            pin: 6, output, "SD", 400, 100, 300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "WS", "input", 400, -100, 300, -100
+            pin: 2, "LR", "input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "SCK", "input", 400, 0, 300, 0
+            pin: 5, "VDD", "power_input", 0, -300, 0, -200
+            pin: 6, "SD", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor_Audio:InvenSense_ICS-43434-6_3.5x2.65mm"
             description: "TDK InvenSense MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"
@@ -30,18 +30,18 @@ def IM69D120():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            lineWidth: 15
+            line_width: 15
             line: -200, -50, -200, 50
-            lineWidth: 10
+            line_width: 10
             circle: -150, 0, 50
-            pin: 1, output, "DATA", 400, 100, 300, 100
-            pin: 2, power, "VDD", 0, -300, 0, -200
-            pin: 3, input, "CLOCK", 400, 0, 300, 0
-            pin: 4, input, "SELECT", 400, -100, 300, -100
-            pin: 5, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "DATA", "output", 400, 100, 300, 100
+            pin: 2, "VDD", "power_input", 0, -300, 0, -200
+            pin: 3, "CLOCK", "input", 400, 0, 300, 0
+            pin: 4, "SELECT", "input", 400, -100, 300, -100
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor_Audio:Infineon_PG-LLGA-5-1"
             description: "High performance digital XENSIV MEMS microphone, -26 dBFS Sensitivity, LLGA-5"
@@ -54,17 +54,17 @@ def IM73A135V01():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            lineWidth: 15
+            line_width: 15
             line: -200, -50, -200, 50
-            lineWidth: 10
+            line_width: 10
             circle: -150, 0, 50
-            pin: 1, output, "OUT+", 400, -100, 300, -100
-            pin: 2, power, "V_{DD}", 0, -300, 0, -200
-            pin: 3, output, "OUT-", 400, 0, 300, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            label: params.refdes, 200, -250, anchor="center", vanchor="center"
+            pin: 1, "OUT+", "output", 400, -100, 300, -100
+            pin: 2, "V_{DD}", "power_input", 0, -300, 0, -200
+            pin: 3, "OUT-", "output", 400, 0, 300, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, 200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor_Audio:Infineon_PG-LLGA-5-2"
             description: "IP57 Water and Dust Resistant, Differential MEMS Microphone, 135dBSPL AOP, 73dB SNR, PG-LLGA-5-2"
@@ -77,18 +77,18 @@ def MP45DT02():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            lineWidth: 15
+            line_width: 15
             line: -200, -50, -200, 50
-            lineWidth: 10
+            line_width: 10
             circle: -150, 0, 50
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, input, "LR", 400, -100, 300, -100
-            pin: 4, input, "CLK", 400, 0, 300, 0
-            pin: 5, output, "DOUT", 400, 100, 300, 100
-            pin: 6, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "LR", "input", 400, -100, 300, -100
+            pin: 4, "CLK", "input", 400, 0, 300, 0
+            pin: 5, "DOUT", "output", 400, 100, 300, 100
+            pin: 6, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor_Audio:ST_HLGA-6_3.76x4.72mm_P1.65mm"
             description: "MEMS Omnidirectional Digital Microphone, HLGA-6"
@@ -101,18 +101,18 @@ def SPH0641LU4HNegative1():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            lineWidth: 15
+            line_width: 15
             line: -200, -50, -200, 50
-            lineWidth: 10
+            line_width: 10
             circle: -150, 0, 50
-            pin: 1, output, "DATA", 400, 100, 300, 100
-            pin: 2, input, "SEL", 400, -100, 300, -100
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, input, "CLOCK", 400, 0, 300, 0
-            pin: 5, power, "VDD", 0, -300, 0, -200
-            label: params.refdes, 200, -250, anchor="center", vanchor="center"
+            pin: 1, "DATA", "output", 400, 100, 300, 100
+            pin: 2, "SEL", "input", 400, -100, 300, -100
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "CLOCK", "input", 400, 0, 300, 0
+            pin: 5, "VDD", "power_input", 0, -300, 0, -200
+            label: params.refdes, 200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor_Audio:Knowles_LGA-5_3.5x2.65mm"
             description: "Digital MEMS Microphone, LGA-5"
@@ -125,19 +125,19 @@ def SPH0645LM4H():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            lineWidth: 15
+            line_width: 15
             line: -200, -50, -200, 50
-            lineWidth: 10
+            line_width: 10
             circle: -150, 0, 50
-            pin: 1, input, "WS", 400, -100, 300, -100
-            pin: 2, input, "SEL", -400, -100, -300, -100
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 4, input, "BCLK", 400, 0, 300, 0
-            pin: 5, power, "VDD", 0, -300, 0, -200
-            pin: 6, output, "DATA", 400, 100, 300, 100
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "WS", "input", 400, -100, 300, -100
+            pin: 2, "SEL", "input", -400, -100, -300, -100
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 4, "BCLK", "input", 400, 0, 300, 0
+            pin: 5, "VDD", "power_input", 0, -300, 0, -200
+            pin: 6, "DATA", "output", 400, 100, 300, 100
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm"
             description: "Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"
@@ -150,17 +150,17 @@ def SPM0687LR5HNegative1():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            lineWidth: 15
+            line_width: 15
             line: -200, -50, -200, 50
-            lineWidth: 10
+            line_width: 10
             circle: -150, 0, 50
-            pin: 1, output, "OUT+", 400, -100, 300, -100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 5, power, "Vdd", 0, -300, 0, -200
-            pin: 6, output, "OUT-", 400, 100, 300, 100
-            label: params.refdes, 200, -250, anchor="center", vanchor="center"
+            pin: 1, "OUT+", "output", 400, -100, 300, -100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "Vdd", "power_input", 0, -300, 0, -200
+            pin: 6, "OUT-", "output", 400, 100, 300, 100
+            label: params.refdes, 200, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Sensor_Audio:Knowles_LGA-6_4.72x3.76mm"
             description: "Differential/Single-Ended Analog MEMS Microphone, LGA-6"

@@ -5,14 +5,14 @@ def _0850BM14E0016():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, "UBP", 400, -100, 300, -100
-            pin: 2, "RX/TX", -400, 100, -300, 100
-            pin: 3, "RF_N", -400, 0, -300, 0
-            pin: 4, "RF_P", -400, -100, -300, -100
-            pin: 5, power, "GND", 100, 300, 100, 200
-            label: params.refdes, -250, 250, anchor="center", vanchor="center"
+            pin: 1, "UBP", "passive", 400, -100, 300, -100
+            pin: 2, "RX/TX", "passive", -400, 100, -300, 100
+            pin: 3, "RF_N", "passive", -400, 0, -300, 0
+            pin: 4, "RF_P", "passive", -400, -100, -300, -100
+            pin: 5, "GND", "power_reference", 100, 300, 100, 200
+            label: params.refdes, -250, 250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Converter:Balun_Johanson_1.6x0.8mm"
             description: "Sub-GHz Impedance Matched Balun + LPF integrated Passive"
@@ -25,15 +25,15 @@ def _0900FM15K0039():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, "RFO", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, "RFI_N", -400, 0, -300, 0
-            pin: 4, "RFI_P", -400, 100, -300, 100
-            pin: 6, "SW_RFI", 400, 0, 300, 0
-            pin: 8, "SW_RFO", 400, -100, 300, -100
-            label: params.refdes, -250, 250, anchor="center", vanchor="center"
+            pin: 1, "RFO", "passive", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "RFI_N", "passive", -400, 0, -300, 0
+            pin: 4, "RFI_P", "passive", -400, 100, -300, 100
+            pin: 6, "SW_RFI", "passive", 400, 0, 300, 0
+            pin: 8, "SW_RFO", "passive", 400, -100, 300, -100
+            label: params.refdes, -250, 250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Converter:Balun_Johanson_0900FM15K0039"
             description: "868MHz/915MHz Sub-GHz Impedance Matched Filter integrated passive for Semtech SX1261, SX1262, LLCC68"
@@ -46,7 +46,7 @@ def _1FP45Negative0R():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -150, 800, 300
             rect: -190, -20, 80, 10
             rect: -190, 10, 80, 10
@@ -75,11 +75,11 @@ def _1FP45Negative0R():
             arc: 15, 100.063, 15, 180.241, 359.759
             arc: 45, -99.937, 15, 180.241, 359.759
             arc: 45, 100.063, 15, 180.241, 359.759
-            pin: 1, "P", -500, -100, -400, -100
-            pin: 2, "P'", 500, -100, 400, -100
-            pin: 3, "N", -500, 100, -400, 100
-            pin: 4, "N'", 500, 100, 400, 100
-            label: params.refdes, 0, -300, anchor="center", vanchor="center"
+            pin: 1, "P", "passive", -500, -100, -400, -100
+            pin: 2, "P'", "passive", 500, -100, 400, -100
+            pin: 3, "N", "passive", -500, 100, -400, 100
+            pin: 4, "N'", "passive", 500, 100, 400, 100
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "Filter:Filter_FILTERCON_1FPxx"
             description: "0.5A, 250VAC, 50/60Hz line filter"
@@ -92,7 +92,7 @@ def B39162B8813P810():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             line: -60, 30, -50, 30
             path: "M", -60, 50, "L", -80, 50, "L", -80, 0, "L", 90, 0
@@ -105,7 +105,7 @@ def B39162B8813P810():
             pin: 2, -300, 100, -200, 100
             pin: 3, 300, 100, 200, 100
             pin: 4, 300, -100, 200, -100
-            label: params.refdes, 100, 250, anchor="center", vanchor="center"
+            label: params.refdes, 100, 250, anchor="middle", vanchor="middle"
         params:
             footprint: "Filter:Filter_1109-5_1.1x0.9mm"
             description: "1582.47MHz SAW filter, SMD 1109"
@@ -148,11 +148,11 @@ def BNX025():
             arc: -175, -99.913, 20, 180.249, 359.751
             arc: -135, -99.913, 20, 180.249, 359.751
             arc: -95, -99.913, 20, 180.249, 359.751
-            pin: 1, "B", -400, -100, -300, -100
-            pin: 2, "CB", 400, -100, 300, -100
-            pin: 3, "PSG", -400, 100, -300, 100
-            pin: 4, "CG", 400, 100, 300, 100
-            label: params.refdes, -250, -200, anchor="center", vanchor="center"
+            pin: 1, "B", "passive", -400, -100, -300, -100
+            pin: 2, "CB", "passive", 400, -100, 300, -100
+            pin: 3, "PSG", "passive", -400, 100, -300, 100
+            pin: 4, "CG", "passive", 400, 100, 300, 100
+            label: params.refdes, -250, -200, anchor="middle", vanchor="middle"
         params:
             footprint: "Filter:Filter_Murata_BNX025"
             description: "EMI Filter SMD, Murata BNX025"
@@ -183,7 +183,7 @@ def Choke_CommonMode_FerriteCore_1234():
             line: 100, 80, 100, 100
             circle: -110, -50, 10
             circle: -110, 50, 10
-            lineWidth: 10
+            line_width: 10
             arc: -80, -80.087, 20, 0.249, 179.751
             arc: -80, 80.087, 20, 180.249, 359.751
             arc: -40, -80.087, 20, 0.249, 179.751
@@ -194,11 +194,11 @@ def Choke_CommonMode_FerriteCore_1234():
             arc: 40, 80.087, 20, 180.249, 359.751
             arc: 80, -80.087, 20, 0.249, 179.751
             arc: 80, 80.087, 20, 180.249, 359.751
-            pin: 1, "1", -200, -100, -100, -100
-            pin: 2, "2", 200, -100, 100, -100
-            pin: 3, "3", -200, 100, -100, 100
-            pin: 4, "4", 200, 100, 100, 100
-            label: params.refdes, 0, -175, anchor="center", vanchor="center"
+            pin: 1, "1", "passive", -200, -100, -100, -100, display_name=false
+            pin: 2, "2", "passive", 200, -100, 100, -100, display_name=false
+            pin: 3, "3", "passive", -200, 100, -100, 100, display_name=false
+            pin: 4, "4", "passive", 200, 100, 100, 100, display_name=false
+            label: params.refdes, 0, -175, anchor="middle", vanchor="middle"
         params:
             description: "Generic common-mode choke, ferrite core, 1234 pin order"
             value: "Choke_CommonMode_FerriteCore_1234"
@@ -227,7 +227,7 @@ def Choke_CommonMode_FerriteCore_1243():
             line: 100, 80, 100, 100
             circle: -110, -50, 10
             circle: -110, 50, 10
-            lineWidth: 10
+            line_width: 10
             arc: -80, -80.087, 20, 0.249, 179.751
             arc: -80, 80.087, 20, 180.249, 359.751
             arc: -40, -80.087, 20, 0.249, 179.751
@@ -238,11 +238,11 @@ def Choke_CommonMode_FerriteCore_1243():
             arc: 40, 80.087, 20, 180.249, 359.751
             arc: 80, -80.087, 20, 0.249, 179.751
             arc: 80, 80.087, 20, 180.249, 359.751
-            pin: 1, "1", -200, -100, -100, -100
-            pin: 2, "2", 200, -100, 100, -100
-            pin: 3, "3", 200, 100, 100, 100
-            pin: 4, "4", -200, 100, -100, 100
-            label: params.refdes, 0, -175, anchor="center", vanchor="center"
+            pin: 1, "1", "passive", -200, -100, -100, -100, display_name=false
+            pin: 2, "2", "passive", 200, -100, 100, -100, display_name=false
+            pin: 3, "3", "passive", 200, 100, 100, 100, display_name=false
+            pin: 4, "4", "passive", -200, 100, -100, 100, display_name=false
+            label: params.refdes, 0, -175, anchor="middle", vanchor="middle"
         params:
             description: "Generic common-mode choke, ferrite core, 1243 pin order"
             value: "Choke_CommonMode_FerriteCore_1243"
@@ -271,7 +271,7 @@ def Choke_CommonMode_FerriteCore_1324():
             line: 100, 80, 100, 100
             circle: -110, -50, 10
             circle: -110, 50, 10
-            lineWidth: 10
+            line_width: 10
             arc: -80, -80.087, 20, 0.249, 179.751
             arc: -80, 80.087, 20, 180.249, 359.751
             arc: -40, -80.087, 20, 0.249, 179.751
@@ -282,11 +282,11 @@ def Choke_CommonMode_FerriteCore_1324():
             arc: 40, 80.087, 20, 180.249, 359.751
             arc: 80, -80.087, 20, 0.249, 179.751
             arc: 80, 80.087, 20, 180.249, 359.751
-            pin: 1, "1", -200, -100, -100, -100
-            pin: 2, "2", -200, 100, -100, 100
-            pin: 3, "3", 200, -100, 100, -100
-            pin: 4, "4", 200, 100, 100, 100
-            label: params.refdes, 0, -175, anchor="center", vanchor="center"
+            pin: 1, "1", "passive", -200, -100, -100, -100, display_name=false
+            pin: 2, "2", "passive", -200, 100, -100, 100, display_name=false
+            pin: 3, "3", "passive", 200, -100, 100, -100, display_name=false
+            pin: 4, "4", "passive", 200, 100, 100, 100, display_name=false
+            label: params.refdes, 0, -175, anchor="middle", vanchor="middle"
         params:
             description: "Generic common-mode choke, ferrite core, 1324 pin order"
             value: "Choke_CommonMode_FerriteCore_1324"
@@ -315,7 +315,7 @@ def Choke_CommonMode_FerriteCore_1342():
             line: 100, 80, 100, 100
             circle: -110, -50, 10
             circle: -110, 50, 10
-            lineWidth: 10
+            line_width: 10
             arc: -80, -80.087, 20, 0.249, 179.751
             arc: -80, 80.087, 20, 180.249, 359.751
             arc: -40, -80.087, 20, 0.249, 179.751
@@ -326,11 +326,11 @@ def Choke_CommonMode_FerriteCore_1342():
             arc: 40, 80.087, 20, 180.249, 359.751
             arc: 80, -80.087, 20, 0.249, 179.751
             arc: 80, 80.087, 20, 180.249, 359.751
-            pin: 1, "1", -200, -100, -100, -100
-            pin: 2, "2", 200, 100, 100, 100
-            pin: 3, "3", 200, -100, 100, -100
-            pin: 4, "4", -200, 100, -100, 100
-            label: params.refdes, 0, -175, anchor="center", vanchor="center"
+            pin: 1, "1", "passive", -200, -100, -100, -100, display_name=false
+            pin: 2, "2", "passive", 200, 100, 100, 100, display_name=false
+            pin: 3, "3", "passive", 200, -100, 100, -100, display_name=false
+            pin: 4, "4", "passive", -200, 100, -100, 100, display_name=false
+            label: params.refdes, 0, -175, anchor="middle", vanchor="middle"
         params:
             description: "Generic common-mode choke, ferrite core, 1342 pin order"
             value: "Choke_CommonMode_FerriteCore_1342"
@@ -359,7 +359,7 @@ def Choke_CommonMode_FerriteCore_1423():
             line: 100, 80, 100, 100
             circle: -110, -50, 10
             circle: -110, 50, 10
-            lineWidth: 10
+            line_width: 10
             arc: -80, -80.087, 20, 0.249, 179.751
             arc: -80, 80.087, 20, 180.249, 359.751
             arc: -40, -80.087, 20, 0.249, 179.751
@@ -370,11 +370,11 @@ def Choke_CommonMode_FerriteCore_1423():
             arc: 40, 80.087, 20, 180.249, 359.751
             arc: 80, -80.087, 20, 0.249, 179.751
             arc: 80, 80.087, 20, 180.249, 359.751
-            pin: 1, "1", -200, -100, -100, -100
-            pin: 2, "2", -200, 100, -100, 100
-            pin: 3, "3", 200, 100, 100, 100
-            pin: 4, "4", 200, -100, 100, -100
-            label: params.refdes, 0, -175, anchor="center", vanchor="center"
+            pin: 1, "1", "passive", -200, -100, -100, -100, display_name=false
+            pin: 2, "2", "passive", -200, 100, -100, 100, display_name=false
+            pin: 3, "3", "passive", 200, 100, 100, 100, display_name=false
+            pin: 4, "4", "passive", 200, -100, 100, -100, display_name=false
+            label: params.refdes, 0, -175, anchor="middle", vanchor="middle"
         params:
             description: "Generic common-mode choke, ferrite core, 1423 pin order"
             value: "Choke_CommonMode_FerriteCore_1423"
@@ -403,11 +403,11 @@ def Choke_CommonMode_PulseElectronics_PH9455x105NL():
             arc: 40, 80.087, 20, 180.249, 359.751
             arc: 80, -80.087, 20, 0.249, 179.751
             arc: 80, 80.087, 20, 180.249, 359.751
-            pin: 1, "1", -200, -100, -100, -100
-            pin: 2, "2", -200, 100, -100, 100
-            pin: 3, "3", 200, 100, 100, 100
-            pin: 4, "4", 200, -100, 100, -100
-            label: params.refdes, 0, -200, anchor="center", vanchor="center"
+            pin: 1, "1", "passive", -200, -100, -100, -100, display_name=false
+            pin: 2, "2", "passive", -200, 100, -100, 100, display_name=false
+            pin: 3, "3", "passive", 200, 100, 100, 100, display_name=false
+            pin: 4, "4", "passive", 200, -100, 100, -100, display_name=false
+            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
         params:
             footprint: "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x105NL_1"
             description: "Common mode choke, 22A, 380VAC, 1mH, 2.1 mOhm, PH9455x105NL"
@@ -438,11 +438,11 @@ def Choke_Schaffner_RN102Negative0_3Negative02Negative22M():
             arc: 40, 80.087, 20, 180.249, 359.751
             arc: 80, -80.087, 20, 0.249, 179.751
             arc: 80, 80.087, 20, 180.249, 359.751
-            pin: 1, "1", -200, -100, -100, -100
-            pin: 2, "2", 200, -100, 100, -100
-            pin: 3, "3", -200, 100, -100, 100
-            pin: 4, "4", 200, 100, 100, 100
-            label: params.refdes, 0, -200, anchor="center", vanchor="center"
+            pin: 1, "1", "passive", -200, -100, -100, -100, display_name=false
+            pin: 2, "2", "passive", 200, -100, 100, -100, display_name=false
+            pin: 3, "3", "passive", -200, 100, -100, 100, display_name=false
+            pin: 4, "4", "passive", 200, 100, 100, 100, display_name=false
+            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
         params:
             footprint: "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
             description: "Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102"
@@ -477,7 +477,7 @@ def Choke_Wurth_WENegativeCNSW_744232090():
             pin: 2, 200, -100, 100, -100
             pin: 3, 200, 100, 100, 100
             pin: 4, -200, 100, -100, 100
-            label: params.refdes, 0, -200, anchor="center", vanchor="center"
+            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
         params:
             footprint: "Inductor_SMD:L_CommonMode_Wurth_WE-CNSW-1206"
             description: "Common mode choke, 370 mA, 125VDC, USB2.0, 111 nH"
@@ -490,7 +490,7 @@ def FN405Negative0_5Negative02():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -150, 600, 300
             rect: -190, -20, 80, 10
             rect: -190, 10, 80, 10
@@ -517,12 +517,12 @@ def FN405Negative0_5Negative02():
             arc: 15, 100.063, 15, 180.241, 359.759
             arc: 45, -99.937, 15, 180.241, 359.759
             arc: 45, 100.063, 15, 180.241, 359.759
-            pin: 1, "N", -400, 100, -300, 100
-            pin: 2, "N'", 400, 100, 300, 100
-            pin: 3, "E", 400, 0, 300, 0
-            pin: 4, "P'", 400, -100, 300, -100
-            pin: 5, "P", -400, -100, -300, -100
-            label: params.refdes, 0, -300, anchor="center", vanchor="center"
+            pin: 1, "N", "passive", -400, 100, -300, 100
+            pin: 2, "N'", "passive", 400, 100, 300, 100
+            pin: 3, "E", "passive", 400, 0, 300, 0
+            pin: 4, "P'", "passive", 400, -100, 300, -100
+            pin: 5, "P", "passive", -400, -100, -300, -100
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "Filter:Filter_Schaffner_FN405"
             description: "0.5A, 250VAC, 50/60Hz line filter"
@@ -535,14 +535,14 @@ def FN406Negative0_5Negative02():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -150, 400, 300
-            pin: 1, "P", -300, -100, -200, -100
-            pin: 2, "N", -300, 100, -200, 100
-            pin: 3, "PE", -300, 0, -200, 0
-            pin: 4, "N'", 300, 100, 200, 100
-            pin: 5, "P'", 300, -100, 200, -100
-            label: params.refdes, 0, -300, anchor="center", vanchor="center"
+            pin: 1, "P", "passive", -300, -100, -200, -100
+            pin: 2, "N", "passive", -300, 100, -200, 100
+            pin: 3, "PE", "passive", -300, 0, -200, 0
+            pin: 4, "N'", "passive", 300, 100, 200, 100
+            pin: 5, "P'", "passive", 300, -100, 200, -100
+            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "Filter:Filter_Schaffner_FN406"
             description: "0.5A ultra compact EMI Filter"
@@ -555,17 +555,17 @@ def LTC1065xN8():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, input, "V_{IN}", -400, -200, -300, -200
-            pin: 2, power, "GND", -100, 400, -100, 300
-            pin: 3, power, "V-", 100, 400, 100, 300
-            pin: 4, output, "CLK_{OUT}", 400, 0, 300, 0
-            pin: 5, input, "CLK_{IN}", -400, 0, -300, 0
-            pin: 6, power, "V+", 0, -400, 0, -300
-            pin: 7, output, "V_{OUT}", 400, -200, 300, -200
-            pin: 8, input, "Vos_ADJ", -400, 100, -300, 100
-            label: params.refdes, -310, -340, anchor="center", vanchor="center"
+            pin: 1, "V_{IN}", "input", -400, -200, -300, -200
+            pin: 2, "GND", "power_reference", -100, 400, -100, 300
+            pin: 3, "V-", "power_input", 100, 400, 100, 300
+            pin: 4, "CLK_{OUT}", "output", 400, 0, 300, 0
+            pin: 5, "CLK_{IN}", "input", -400, 0, -300, 0
+            pin: 6, "V+", "power_input", 0, -400, 0, -300
+            pin: 7, "V_{OUT}", "output", 400, -200, 300, -200
+            pin: 8, "Vos_ADJ", "input", -400, 100, -300, 100
+            label: params.refdes, -310, -340, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "5th-Order Active Low Pass Filter, 0.0003 to 50kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, Low DC offset, 8V Max dual supply, DIP-8"
@@ -578,18 +578,18 @@ def LTC1065xSW():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, "NC", -200, 400, -200, 300
-            pin: 2, input, "V_{IN}", -400, -200, -300, -200
-            pin: 3, power, "GND", -100, 400, -100, 300
-            pin: 5, power, "V-", 100, 400, 100, 300
-            pin: 8, output, "CLK_{OUT}", 400, 0, 300, 0
-            pin: 9, input, "CLK_{IN}", -400, 0, -300, 0
-            pin: 12, power, "V+", 0, -400, 0, -300
-            pin: 14, output, "V_{OUT}", 400, -200, 300, -200
-            pin: 16, input, "Vos_ADJ", -400, 100, -300, 100
-            label: params.refdes, -320, -340, anchor="center", vanchor="center"
+            pin: 1, "NC", "passive", -200, 400, -200, 300
+            pin: 2, "V_{IN}", "input", -400, -200, -300, -200
+            pin: 3, "GND", "power_reference", -100, 400, -100, 300
+            pin: 5, "V-", "power_input", 100, 400, 100, 300
+            pin: 8, "CLK_{OUT}", "output", 400, 0, 300, 0
+            pin: 9, "CLK_{IN}", "input", -400, 0, -300, 0
+            pin: 12, "V+", "power_input", 0, -400, 0, -300
+            pin: 14, "V_{OUT}", "output", 400, -200, 300, -200
+            pin: 16, "Vos_ADJ", "input", -400, 100, -300, 100
+            label: params.refdes, -320, -340, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "5th-Order Active Low Pass Filter, 0.0003 to 50kHz, Bessel Response, Clock Tunable, 100:1 Clock to Cutoff Frequency, Low DC offset, 8V Max dual supply, SOIC-16"
@@ -602,25 +602,25 @@ def LTC1562xxG():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -600, 600, 1200
-            pin: 1, input, "INV_B", -400, -300, -300, -300
-            pin: 2, output, "V1_B", -400, -200, -300, -200
-            pin: 3, output, "V2_B", -400, -100, -300, -100
-            pin: 5, power, "V+", 0, -700, 0, -600
-            pin: 6, input, "SHDN", -400, 500, -300, 500
-            pin: 8, output, "V2_A", -400, 100, -300, 100
-            pin: 9, output, "V1_A", -400, 200, -300, 200
-            pin: 10, input, "INV_A", -400, 300, -300, 300
-            pin: 11, input, "INV_D", 400, 300, 300, 300
-            pin: 12, output, "V1_D", 400, 200, 300, 200
-            pin: 13, output, "V2_D", 400, 100, 300, 100
-            pin: 15, power, "AGND", 100, 700, 100, 600
-            pin: 16, power, "V-", 0, 700, 0, 600
-            pin: 18, output, "V2_C", 400, -100, 300, -100
-            pin: 19, output, "V1_C", 400, -200, 300, -200
-            pin: 20, input, "INV_C", 400, -300, 300, -300
-            label: params.refdes, -300, -700, anchor="center", vanchor="center"
+            pin: 1, "INV_B", "input", -400, -300, -300, -300
+            pin: 2, "V1_B", "output", -400, -200, -300, -200
+            pin: 3, "V2_B", "output", -400, -100, -300, -100
+            pin: 5, "V+", "power_input", 0, -700, 0, -600
+            pin: 6, "SHDN", "input", -400, 500, -300, 500
+            pin: 8, "V2_A", "output", -400, 100, -300, 100
+            pin: 9, "V1_A", "output", -400, 200, -300, 200
+            pin: 10, "INV_A", "input", -400, 300, -300, 300
+            pin: 11, "INV_D", "input", 400, 300, 300, 300
+            pin: 12, "V1_D", "output", 400, 200, 300, 200
+            pin: 13, "V2_D", "output", 400, 100, 300, 100
+            pin: 15, "AGND", "power_reference", 100, 700, 100, 600
+            pin: 16, "V-", "power_input", 0, 700, 0, 600
+            pin: 18, "V2_C", "output", 400, -100, 300, -100
+            pin: 19, "V1_C", "output", 400, -200, 300, -200
+            pin: 20, "INV_C", "input", 400, -300, 300, -300
+            label: params.refdes, -300, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
             description: "Active RC Quad Universal Filter, 10kHz to 150kHz, Low Noise, Low Distortion, SSOP-20"
@@ -633,17 +633,17 @@ def MAX7400xSA():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 700
-            pin: 1, "COM", 400, 200, 300, 200
-            pin: 2, input, "IN", -400, 0, -300, 0
-            pin: 3, power, "GND", 0, 500, 0, 400
-            pin: 4, power, "V_{DD}", 0, -400, 0, -300
-            pin: 5, output, "OUT", 400, 0, 300, 0
-            pin: 6, "OS", 400, 300, 300, 300
-            pin: 7, input, "~{SHDN}", -400, -200, -300, -200
-            pin: 8, input, "CLK", -400, 200, -300, 200
-            label: params.refdes, -280, -350, anchor="center", vanchor="center"
+            pin: 1, "COM", "passive", 400, 200, 300, 200
+            pin: 2, "IN", "input", -400, 0, -300, 0
+            pin: 3, "GND", "power_reference", 0, 500, 0, 400
+            pin: 4, "V_{DD}", "power_input", 0, -400, 0, -300
+            pin: 5, "OUT", "output", 400, 0, 300, 0
+            pin: 6, "OS", "passive", 400, 300, 300, 300
+            pin: 7, "~{SHDN}", "input", -400, -200, -300, -200
+            pin: 8, "CLK", "input", -400, 200, -300, 200
+            label: params.refdes, -280, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "8th-Order Active Low Pass Filter, 0.001 to 10kHz, Elliptic Response, 1.5 Transition Ratio, Clock Tunable, 100:1 Clock to Cutoff Frequency, 5V Max supply, SOIC-8"
@@ -656,7 +656,7 @@ def P300PL104M275xC222():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -220, -162.5, 440, 187.5
             rect: -190, -70, 80, 10
             rect: -190, -35, 80, 10
@@ -672,13 +672,13 @@ def P300PL104M275xC222():
             circle: -150, -100, 10
             circle: 0, 0, 10
             circle: 150, -100, 10
-            label: "Cy", -70, -40, anchor="center", vanchor="center"
-            label: "Cx", 60, -130, anchor="center", vanchor="center"
-            label: "Cy", 70, -40, anchor="center", vanchor="center"
-            pin: 1, "1", -300, -100, -200, -100
-            pin: 2, "2", 300, -100, 200, -100
-            pin: 3, "3", 0, 100, 0, 0
-            label: params.refdes, 0, -290, anchor="center", vanchor="center"
+            label: "Cy", -70, -40, anchor="middle", vanchor="middle"
+            label: "Cx", 60, -130, anchor="middle", vanchor="middle"
+            label: "Cy", 70, -40, anchor="middle", vanchor="middle"
+            pin: 1, "1", "passive", -300, -100, -200, -100, display_name=false
+            pin: 2, "2", "passive", 300, -100, 200, -100, display_name=false
+            pin: 3, "3", "passive", 0, 100, 0, 0, display_name=false
+            label: params.refdes, 0, -290, anchor="middle", vanchor="middle"
         params:
             footprint: "Filter:Filter_KEMET_PZB300_24.0x12.5mm_P10.0mm"
             description: "EMI suppression capacitor PZB300 series, metallized paper, X2 and Y2 classes, 275 VAC, Cx 0.10uF, Cy 2.2nF, legacy P/N: PZB300MC11xxx"
@@ -691,7 +691,7 @@ def SF14Negative1575F5UUA1():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             line: -60, 30, -50, 30
             path: "M", -60, 50, "L", -80, 50, "L", -80, 0, "L", 90, 0
@@ -704,7 +704,7 @@ def SF14Negative1575F5UUA1():
             pin: 2, -300, 100, -200, 100
             pin: 3, 300, 100, 200, 100
             pin: 4, 300, -100, 200, -100
-            label: params.refdes, 100, 250, anchor="center", vanchor="center"
+            label: params.refdes, 100, 250, anchor="middle", vanchor="middle"
         params:
             footprint: "Filter:Filter_1411-5_1.4x1.1mm"
             description: "1575MHz SAW filter, SMD 1411"

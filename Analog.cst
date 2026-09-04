@@ -5,25 +5,25 @@ def AD5593R():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -350, -550, 700, 1000
-            pin: 1, input, "~{RESET}", -500, 100, -350, 100
-            pin: 2, input, "A0", -500, 300, -350, 300
-            pin: 3, power, "V_{DD}", -100, -700, -100, -550
-            pin: 4, io, "IO0", 500, -400, 350, -400
-            pin: 5, io, "IO1", 500, -300, 350, -300
-            pin: 6, io, "IO2", 500, -200, 350, -200
-            pin: 7, io, "IO3", 500, -100, 350, -100
-            pin: 8, "V_{REF}", -500, -100, -350, -100
-            pin: 9, power, "V_{LOGIC}", 100, -700, 100, -550
-            pin: 10, io, "IO4", 500, 0, 350, 0
-            pin: 11, io, "IO5", 500, 100, 350, 100
-            pin: 12, io, "IO6", 500, 200, 350, 200
-            pin: 13, io, "IO7", 500, 300, 350, 300
-            pin: 14, power, "GND", 0, 600, 0, 450
-            pin: 15, io, "SDA", -500, -400, -350, -400
-            pin: 16, input, "SCL", -500, -300, -350, -300
-            label: params.refdes, -350, -600, anchor="center", vanchor="center"
+            pin: 1, "~{RESET}", "input", -500, 100, -350, 100
+            pin: 2, "A0", "input", -500, 300, -350, 300
+            pin: 3, "V_{DD}", "power_input", -100, -700, -100, -550
+            pin: 4, "IO0", "io", 500, -400, 350, -400
+            pin: 5, "IO1", "io", 500, -300, 350, -300
+            pin: 6, "IO2", "io", 500, -200, 350, -200
+            pin: 7, "IO3", "io", 500, -100, 350, -100
+            pin: 8, "V_{REF}", "passive", -500, -100, -350, -100
+            pin: 9, "V_{LOGIC}", "power_input", 100, -700, 100, -550
+            pin: 10, "IO4", "io", 500, 0, 350, 0
+            pin: 11, "IO5", "io", 500, 100, 350, 100
+            pin: 12, "IO6", "io", 500, 200, 350, 200
+            pin: 13, "IO7", "io", 500, 300, 350, 300
+            pin: 14, "GND", "power_reference", 0, 600, 0, 450
+            pin: 15, "SDA", "io", -500, -400, -350, -400
+            pin: 16, "SCL", "input", -500, -300, -350, -300
+            label: params.refdes, -350, -600, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "8-channel 12bits configurable ADC/DAC/GPIO Internal Reference, I2C interface Integrated temperature sensor,Single Supply, TSSOP-16"
@@ -36,36 +36,36 @@ def AD630ARZ():
     return create component:
         pins: 20
         display: create graphic (params):
-            label: "R_{in}A", -440, -625, anchor="center", vanchor="center"
-            label: "R_{in}B", -440, -230, anchor="center", vanchor="center"
-            label: "CHA+", -430, -525, anchor="center", vanchor="center"
-            label: "CHA-", -430, -430, anchor="center", vanchor="center"
-            label: "CHB+", -425, -125, anchor="center", vanchor="center"
-            label: "CHB-", -420, -30, anchor="center", vanchor="center"
-            label: "SEL_B", -415, 175, anchor="center", vanchor="center"
-            label: "SEL_A", -415, 275, anchor="center", vanchor="center"
-            label: "2k5", -325, -600, anchor="center", vanchor="center"
-            label: "2k5", -325, -200, anchor="center", vanchor="center"
-            label: "+", -175, -500, anchor="center", vanchor="center"
-            label: "-", -175, -400, anchor="center", vanchor="center"
-            label: "+", -175, -100, anchor="center", vanchor="center"
-            label: "-", -175, 0, anchor="center", vanchor="center"
-            label: "-", -175, 200, anchor="center", vanchor="center"
-            label: "+", -175, 295, anchor="center", vanchor="center"
-            label: "A", -145, -450, anchor="center", vanchor="center"
-            label: "B", -145, -50, anchor="center", vanchor="center"
-            label: "-", 175, -255, anchor="center", vanchor="center"
-            label: "+", 175, -155, anchor="center", vanchor="center"
-            label: "10k", 300, -100, anchor="center", vanchor="center"
-            label: "10k", 375, 0, anchor="center", vanchor="center"
-            label: "5k", 375, 100, anchor="center", vanchor="center"
-            label: "COMP", 420, -530, anchor="center", vanchor="center"
-            label: "V_{OUT}", 430, -230, anchor="center", vanchor="center"
-            label: "B/~{A}", 440, 270, anchor="center", vanchor="center"
-            label: "R_{B}", 460, -30, anchor="center", vanchor="center"
-            label: "R_{A}", 460, 70, anchor="center", vanchor="center"
-            label: "R_{F}", 460, 170, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "R_{in}A", -440, -625, anchor="middle", vanchor="middle"
+            label: "R_{in}B", -440, -230, anchor="middle", vanchor="middle"
+            label: "CHA+", -430, -525, anchor="middle", vanchor="middle"
+            label: "CHA-", -430, -430, anchor="middle", vanchor="middle"
+            label: "CHB+", -425, -125, anchor="middle", vanchor="middle"
+            label: "CHB-", -420, -30, anchor="middle", vanchor="middle"
+            label: "SEL_B", -415, 175, anchor="middle", vanchor="middle"
+            label: "SEL_A", -415, 275, anchor="middle", vanchor="middle"
+            label: "2k5", -325, -600, anchor="middle", vanchor="middle"
+            label: "2k5", -325, -200, anchor="middle", vanchor="middle"
+            label: "+", -175, -500, anchor="middle", vanchor="middle"
+            label: "-", -175, -400, anchor="middle", vanchor="middle"
+            label: "+", -175, -100, anchor="middle", vanchor="middle"
+            label: "-", -175, 0, anchor="middle", vanchor="middle"
+            label: "-", -175, 200, anchor="middle", vanchor="middle"
+            label: "+", -175, 295, anchor="middle", vanchor="middle"
+            label: "A", -145, -450, anchor="middle", vanchor="middle"
+            label: "B", -145, -50, anchor="middle", vanchor="middle"
+            label: "-", 175, -255, anchor="middle", vanchor="middle"
+            label: "+", 175, -155, anchor="middle", vanchor="middle"
+            label: "10k", 300, -100, anchor="middle", vanchor="middle"
+            label: "10k", 375, 0, anchor="middle", vanchor="middle"
+            label: "5k", 375, 100, anchor="middle", vanchor="middle"
+            label: "COMP", 420, -530, anchor="middle", vanchor="middle"
+            label: "V_{OUT}", 430, -230, anchor="middle", vanchor="middle"
+            label: "B/~{A}", 440, 270, anchor="middle", vanchor="middle"
+            label: "R_{B}", 460, -30, anchor="middle", vanchor="middle"
+            label: "R_{A}", 460, 70, anchor="middle", vanchor="middle"
+            label: "R_{F}", 460, 170, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -500, -700, 1000, 1400
             line: -500, -600, -375, -600
             line: -500, -400, -200, -400
@@ -143,27 +143,27 @@ def AD630ARZ():
             circle: 300, 0, 5
             circle: 300, 100, 5
             circle: 325, -200, 5
-            pin: 1, input, "R_{in}A", -600, -600, -500, -600
-            pin: 2, input, "CHA+", -600, -500, -500, -500
-            pin: 3, "DIFF_OFF_ADJ1", -600, 500, -500, 500
-            pin: 4, "DIFF_OFF_ADJ2", -600, 600, -500, 600
-            pin: 5, "CM_OFF_ADJ1", 600, 500, 500, 500
-            pin: 6, "CM_OFF_ADJ2", 600, 600, 500, 600
-            pin: 7, output, "B/~{A}", 600, 300, 500, 300
-            pin: 8, power, "-V_{S}", 0, 800, 0, 700
-            pin: 9, input, "SEL_B", -600, 200, -500, 200
-            pin: 10, input, "SEL_A", -600, 300, -500, 300
-            pin: 11, power, "+V_{S}", 0, -800, 0, -700
-            pin: 12, "COMP", 600, -500, 500, -500
-            pin: 13, output, "V_{OUT}", 600, -200, 500, -200
-            pin: 14, output, "R_{B}", 600, 0, 500, 0
-            pin: 15, output, "R_{F}", 600, 200, 500, 200
-            pin: 16, output, "R_{A}", 600, 100, 500, 100
-            pin: 17, input, "R_{in}B", -600, -200, -500, -200
-            pin: 18, input, "CHB+", -600, -100, -500, -100
-            pin: 19, input, "CHB-", -600, 0, -500, 0
-            pin: 20, input, "CHA-", -600, -400, -500, -400
-            label: params.refdes, -350, -750, anchor="center", vanchor="center"
+            pin: 1, "R_{in}A", "input", -600, -600, -500, -600
+            pin: 2, "CHA+", "input", -600, -500, -500, -500
+            pin: 3, "DIFF_OFF_ADJ1", "passive", -600, 500, -500, 500
+            pin: 4, "DIFF_OFF_ADJ2", "passive", -600, 600, -500, 600
+            pin: 5, "CM_OFF_ADJ1", "passive", 600, 500, 500, 500
+            pin: 6, "CM_OFF_ADJ2", "passive", 600, 600, 500, 600
+            pin: 7, "B/~{A}", "open_collector", 600, 300, 500, 300
+            pin: 8, "-V_{S}", "power_input", 0, 800, 0, 700
+            pin: 9, "SEL_B", "input", -600, 200, -500, 200
+            pin: 10, "SEL_A", "input", -600, 300, -500, 300
+            pin: 11, "+V_{S}", "power_input", 0, -800, 0, -700
+            pin: 12, "COMP", "passive", 600, -500, 500, -500
+            pin: 13, "V_{OUT}", "output", 600, -200, 500, -200
+            pin: 14, "R_{B}", "output", 600, 0, 500, 0
+            pin: 15, "R_{F}", "output", 600, 200, 500, 200
+            pin: 16, "R_{A}", "output", 600, 100, 500, 100
+            pin: 17, "R_{in}B", "input", -600, -200, -500, -200
+            pin: 18, "CHB+", "input", -600, -100, -500, -100
+            pin: 19, "CHB-", "input", -600, 0, -500, 0
+            pin: 20, "CHA-", "input", -600, -400, -500, -400
+            label: params.refdes, -350, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "High precision Balanced Modulator/Demodulator, 2 MHz, SOIC-20W"
@@ -176,21 +176,21 @@ def AD637xQ():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, input, "BUFF_IN", 500, 300, 400, 300
-            pin: 3, power, "COM", -200, 600, -200, 500
-            pin: 4, input, "OUTPUT_OFFSET", -500, 200, -400, 200
-            pin: 5, input, "CS", -500, -200, -400, -200
-            pin: 6, input, "DEN_INPUT", 500, 0, 400, 0
-            pin: 7, "dB_OUTPUT", 500, 100, 400, 100
-            pin: 8, "C_{AV}", 500, -400, 400, -400
-            pin: 9, output, "RMS_OUT", 500, -100, 400, -100
-            pin: 10, power, "-V_{S}", -100, 600, -100, 500
-            pin: 11, power, "+V_{S}", -100, -600, -100, -500
-            pin: 13, input, "V_{IN}", -500, 0, -400, 0
-            pin: 14, output, "BUFF_OUT", 500, 400, 400, 400
-            label: params.refdes, -250, -550, anchor="center", vanchor="center"
+            pin: 1, "BUFF_IN", "input", 500, 300, 400, 300
+            pin: 3, "COM", "power_input", -200, 600, -200, 500
+            pin: 4, "OUTPUT_OFFSET", "input", -500, 200, -400, 200
+            pin: 5, "CS", "input", -500, -200, -400, -200
+            pin: 6, "DEN_INPUT", "input", 500, 0, 400, 0
+            pin: 7, "dB_OUTPUT", "passive", 500, 100, 400, 100
+            pin: 8, "C_{AV}", "passive", 500, -400, 400, -400
+            pin: 9, "RMS_OUT", "output", 500, -100, 400, -100
+            pin: 10, "-V_{S}", "power_input", -100, 600, -100, 500
+            pin: 11, "+V_{S}", "power_input", -100, -600, -100, -500
+            pin: 13, "V_{IN}", "input", -500, 0, -400, 0
+            pin: 14, "BUFF_OUT", "output", 500, 400, 400, 400
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "High Precision, Wideband RMS-to-DC Converter, DIP-14"
@@ -203,21 +203,21 @@ def AD637xRZ():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, input, "BUFF_IN", 500, 300, 400, 300
-            pin: 3, power, "COM", -200, 600, -200, 500
-            pin: 4, input, "OUTPUT_OFFSET", -500, 200, -400, 200
-            pin: 5, input, "CS", -500, -200, -400, -200
-            pin: 6, input, "DEN_INPUT", 500, 0, 400, 0
-            pin: 7, "dB_OUTPUT", 500, 100, 400, 100
-            pin: 10, "C_{AV}", 500, -400, 400, -400
-            pin: 11, output, "RMS_OUT", 500, -100, 400, -100
-            pin: 12, power, "-V_{S}", -100, 600, -100, 500
-            pin: 13, power, "+V_{S}", -100, -600, -100, -500
-            pin: 15, input, "V_{IN}", -500, 0, -400, 0
-            pin: 16, output, "BUFF_OUT", 500, 400, 400, 400
-            label: params.refdes, -250, -550, anchor="center", vanchor="center"
+            pin: 1, "BUFF_IN", "input", 500, 300, 400, 300
+            pin: 3, "COM", "power_input", -200, 600, -200, 500
+            pin: 4, "OUTPUT_OFFSET", "input", -500, 200, -400, 200
+            pin: 5, "CS", "input", -500, -200, -400, -200
+            pin: 6, "DEN_INPUT", "input", 500, 0, 400, 0
+            pin: 7, "dB_OUTPUT", "passive", 500, 100, 400, 100
+            pin: 10, "C_{AV}", "passive", 500, -400, 400, -400
+            pin: 11, "RMS_OUT", "output", 500, -100, 400, -100
+            pin: 12, "-V_{S}", "power_input", -100, 600, -100, 500
+            pin: 13, "+V_{S}", "power_input", -100, -600, -100, -500
+            pin: 15, "V_{IN}", "input", -500, 0, -400, 0
+            pin: 16, "BUFF_OUT", "output", 500, 400, 400, 400
+            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "High Precision, Wideband RMS-to-DC Converter, SOIC-16"
@@ -230,17 +230,17 @@ def AD654JN():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, output, "F_{OUT}", 400, 200, 300, 200
-            pin: 2, power, "COM", 0, 400, 0, 300
-            pin: 3, input, "R_{T}", -400, 100, -300, 100
-            pin: 4, input, "+V_{IN}", -400, -100, -300, -100
-            pin: 5, power, "-V_{S}", -100, 400, -100, 300
-            pin: 6, "C_{T}1", 400, -200, 300, -200
-            pin: 7, "C_{T}2", 400, 100, 300, 100
-            pin: 8, power, "+V_{S}", -100, -400, -100, -300
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "F_{OUT}", "open_collector", 400, 200, 300, 200
+            pin: 2, "COM", "power_input", 0, 400, 0, 300
+            pin: 3, "R_{T}", "input", -400, 100, -300, 100
+            pin: 4, "+V_{IN}", "input", -400, -100, -300, -100
+            pin: 5, "-V_{S}", "power_input", -100, 400, -100, 300
+            pin: 6, "C_{T}1", "passive", 400, -200, 300, -200
+            pin: 7, "C_{T}2", "passive", 400, 100, 300, 100
+            pin: 8, "+V_{S}", "power_input", -100, -400, -100, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Low Cost Monolithic Voltage-to-Frequency Converter, DIP-8"
@@ -253,17 +253,17 @@ def AD654JR():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, output, "F_{OUT}", 400, 200, 300, 200
-            pin: 2, power, "COM", 0, 400, 0, 300
-            pin: 3, input, "R_{T}", -400, 100, -300, 100
-            pin: 4, input, "+V_{IN}", -400, -100, -300, -100
-            pin: 5, power, "-V_{S}", -100, 400, -100, 300
-            pin: 6, "C_{T}1", 400, -200, 300, -200
-            pin: 7, "C_{T}2", 400, 100, 300, 100
-            pin: 8, power, "+V_{S}", -100, -400, -100, -300
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "F_{OUT}", "open_collector", 400, 200, 300, 200
+            pin: 2, "COM", "power_input", 0, 400, 0, 300
+            pin: 3, "R_{T}", "input", -400, 100, -300, 100
+            pin: 4, "+V_{IN}", "input", -400, -100, -300, -100
+            pin: 5, "-V_{S}", "power_input", -100, 400, -100, 300
+            pin: 6, "C_{T}1", "passive", 400, -200, 300, -200
+            pin: 7, "C_{T}2", "passive", 400, 100, 300, 100
+            pin: 8, "+V_{S}", "power_input", -100, -400, -100, -300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Low Cost Monolithic Voltage-to-Frequency Converter, SOIC-8"
@@ -276,19 +276,19 @@ def LF398H():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
             line: 0, 100, 100, 200
             line: 100, -200, 0, -100
-            pin: 1, "V^{+}", -100, -300, -100, -150
-            pin: 2, "Adj", 100, -300, 100, -200
-            pin: 3, input, "I", -300, -100, -200, -100
-            pin: 4, "V^{-}", -100, 300, -100, 150
-            pin: 5, output, 300, 0, 200, 0
-            pin: 6, "C_{h}", 100, 300, 100, 200
-            pin: 7, "T", -300, 100, -200, 100
-            pin: 8, input, "Hold", -300, 0, -200, 0
-            label: params.refdes, 200, -150, anchor="center", vanchor="center"
+            pin: 1, "V^{+}", "passive", -100, -300, -100, -150
+            pin: 2, "Adj", "passive", 100, -300, 100, -200
+            pin: 3, "I", "input", -300, -100, -200, -100
+            pin: 4, "V^{-}", "passive", -100, 300, -100, 150
+            pin: 5, "", "output", 300, 0, 200, 0, display_name=false
+            pin: 6, "C_{h}", "passive", 100, 300, 100, 200
+            pin: 7, "T", "passive", -300, 100, -200, 100
+            pin: 8, "Hold", "input", -300, 0, -200, 0
+            label: params.refdes, 200, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-99-8"
             description: "Sample And Hold Unity Gain Follower, TO-99-8"
@@ -301,19 +301,19 @@ def LF398_DIP8():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
             line: 0, 100, 100, 200
             line: 100, -200, 0, -100
-            pin: 1, "V^{+}", -100, -300, -100, -150
-            pin: 2, "Adj", 100, -300, 100, -200
-            pin: 3, input, "I", -300, -100, -200, -100
-            pin: 4, "V^{-}", -100, 300, -100, 150
-            pin: 5, output, 300, 0, 200, 0
-            pin: 6, "C_{h}", 100, 300, 100, 200
-            pin: 7, "T", -300, 100, -200, 100
-            pin: 8, input, "Hold", -300, 0, -200, 0
-            label: params.refdes, 200, -150, anchor="center", vanchor="center"
+            pin: 1, "V^{+}", "passive", -100, -300, -100, -150
+            pin: 2, "Adj", "passive", 100, -300, 100, -200
+            pin: 3, "I", "input", -300, -100, -200, -100
+            pin: 4, "V^{-}", "passive", -100, 300, -100, 150
+            pin: 5, "", "output", 300, 0, 200, 0, display_name=false
+            pin: 6, "C_{h}", "passive", 100, 300, 100, 200
+            pin: 7, "T", "passive", -300, 100, -200, 100
+            pin: 8, "Hold", "input", -300, 0, -200, 0
+            label: params.refdes, 200, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Sample And Hold Unity Gain Follower, DIP-8"
@@ -326,19 +326,19 @@ def LF398_SOIC14():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -200, -200, "L", 200, 0, "L", -200, 200, "L", -200, -200
             line: 0, 100, 100, 200
             line: 100, -200, 0, -100
-            pin: 1, input, "I", -300, -100, -200, -100
-            pin: 3, "V^{-}", -100, 300, -100, 150
-            pin: 7, output, 300, 0, 200, 0
-            pin: 8, "C_{h}", 100, 300, 100, 200
-            pin: 10, "T", -300, 100, -200, 100
-            pin: 11, input, "Hold", -300, 0, -200, 0
-            pin: 12, "V^{+}", -100, -300, -100, -150
-            pin: 14, "Adj", 100, -300, 100, -200
-            label: params.refdes, 200, -150, anchor="center", vanchor="center"
+            pin: 1, "I", "input", -300, -100, -200, -100
+            pin: 3, "V^{-}", "passive", -100, 300, -100, 150
+            pin: 7, "", "output", 300, 0, 200, 0, display_name=false
+            pin: 8, "C_{h}", "passive", 100, 300, 100, 200
+            pin: 10, "T", "passive", -300, 100, -200, 100
+            pin: 11, "Hold", "input", -300, 0, -200, 0
+            pin: 12, "V^{+}", "passive", -100, -300, -100, -150
+            pin: 14, "Adj", "passive", 100, -300, 100, -200
+            label: params.refdes, 200, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "Sample And Hold Unity Gain Follower, SOIC-14"
@@ -351,17 +351,17 @@ def LM331N():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 700
-            pin: 1, output, "IOUT", -500, 100, -400, 100
-            pin: 2, output, "IREF", 500, 100, 400, 100
-            pin: 3, output, "FOUT", 500, -200, 400, -200
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, input, "RC", -500, -100, -400, -100
-            pin: 6, input, "THRESH", -500, 0, -400, 0
-            pin: 7, input, "COMPIN", -500, -200, -400, -200
-            pin: 8, power, "VS", 0, -500, 0, -400
-            label: params.refdes, -360, -480, anchor="center", vanchor="center"
+            pin: 1, "IOUT", "output", -500, 100, -400, 100
+            pin: 2, "IREF", "output", 500, 100, 400, 100
+            pin: 3, "FOUT", "open_collector", 500, -200, 400, -200
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "RC", "input", -500, -100, -400, -100
+            pin: 6, "THRESH", "input", -500, 0, -400, 0
+            pin: 7, "COMPIN", "input", -500, -200, -400, -200
+            pin: 8, "VS", "power_input", 0, -500, 0, -400
+            label: params.refdes, -360, -480, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Precision Voltage-to-Frequency Converter, 1 Hz - 100 kHz, 0.9..1.1 kHz/V Gain, PDIP-8"
@@ -374,17 +374,17 @@ def LTC1966():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "GND", 100, 400, 100, 300
-            pin: 2, input, "IN1", -400, -100, -300, -100
-            pin: 3, input, "IN2", -400, 0, -300, 0
-            pin: 4, power, "V_{SS}", 0, 400, 0, 300
-            pin: 5, output, "V_{OUT}", 400, -100, 300, -100
-            pin: 6, input, "OUT_RTN", 400, 0, 300, 0
-            pin: 7, power, "V_{DD}", 0, -400, 0, -300
-            pin: 8, "~{ENABLE}", -400, 100, -300, 100
-            label: params.refdes, 250, -450, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 100, 400, 100, 300
+            pin: 2, "IN1", "input", -400, -100, -300, -100
+            pin: 3, "IN2", "input", -400, 0, -300, 0
+            pin: 4, "V_{SS}", "power_input", 0, 400, 0, 300
+            pin: 5, "V_{OUT}", "output", 400, -100, 300, -100
+            pin: 6, "OUT_RTN", "input", 400, 0, 300, 0
+            pin: 7, "V_{DD}", "power_input", 0, -400, 0, -300
+            pin: 8, "~{ENABLE}", "passive", -400, 100, -300, 100
+            label: params.refdes, 250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Precision Micropower True RMS-to-DC Converter, MSOP-8"
@@ -397,16 +397,16 @@ def LTC1967():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, input, "IN1", -400, -100, -300, -100
-            pin: 3, input, "IN2", -400, 0, -300, 0
-            pin: 5, output, "V_{OUT}", 400, -100, 300, -100
-            pin: 6, input, "OUT_RTN", 400, 0, 300, 0
-            pin: 7, power, "V^{+}", 0, -400, 0, -300
-            pin: 8, "~{ENABLE}", -400, 100, -300, 100
-            label: params.refdes, 250, -550, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "IN1", "input", -400, -100, -300, -100
+            pin: 3, "IN2", "input", -400, 0, -300, 0
+            pin: 5, "V_{OUT}", "output", 400, -100, 300, -100
+            pin: 6, "OUT_RTN", "input", 400, 0, 300, 0
+            pin: 7, "V^{+}", "power_input", 0, -400, 0, -300
+            pin: 8, "~{ENABLE}", "passive", -400, 100, -300, 100
+            label: params.refdes, 250, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Precision Extended Bandwidth True RMS-to-DC Converter, MSOP-8"
@@ -419,25 +419,25 @@ def MLX90314xDF():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, io, "IO1", 500, -300, 400, -300
-            pin: 2, io, "IO2", 500, -200, 400, -200
-            pin: 3, input, "TSTB", -500, -400, -400, -400
-            pin: 4, "FLT", -500, 400, -400, 400
-            pin: 5, output, "OFC", 500, 400, 400, 400
-            pin: 6, input, "VBN", -500, 100, -400, 100
-            pin: 7, input, "VBP", -500, 0, -400, 0
-            pin: 8, input, "TMP", -500, 200, -400, 200
-            pin: 9, power, "V_{DD}", -100, -600, -100, -500
-            pin: 10, output, "FET", 0, -600, 0, -500
-            pin: 11, power, "V_{DD1}", 100, -600, 100, -500
-            pin: 12, output, "VMO", 500, 0, 400, 0
-            pin: 13, output, "CMO", 500, 100, 400, 100
-            pin: 14, input, "CMN", 500, 200, 400, 200
-            pin: 15, power, "GND", 0, 600, 0, 500
-            pin: 16, io, "COMS", 500, -400, 400, -400
-            label: params.refdes, -350, -550, anchor="center", vanchor="center"
+            pin: 1, "IO1", "io", 500, -300, 400, -300
+            pin: 2, "IO2", "io", 500, -200, 400, -200
+            pin: 3, "TSTB", "input", -500, -400, -400, -400
+            pin: 4, "FLT", "passive", -500, 400, -400, 400
+            pin: 5, "OFC", "output", 500, 400, 400, 400
+            pin: 6, "VBN", "input", -500, 100, -400, 100
+            pin: 7, "VBP", "input", -500, 0, -400, 0
+            pin: 8, "TMP", "input", -500, 200, -400, 200
+            pin: 9, "V_{DD}", "power_input", -100, -600, -100, -500
+            pin: 10, "FET", "output", 0, -600, 0, -500
+            pin: 11, "V_{DD1}", "power_input", 100, -600, 100, -500
+            pin: 12, "VMO", "output", 500, 0, 400, 0
+            pin: 13, "CMO", "output", 500, 100, 400, 100
+            pin: 14, "CMN", "input", 500, 200, 400, 200
+            pin: 15, "GND", "power_reference", 0, 600, 0, 500
+            pin: 16, "COMS", "io", 500, -400, 400, -400
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Programmable Sensor Interface (Signal Conditioner), SOIC-16W"
@@ -450,23 +450,23 @@ def MLX90320xFR():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, input, "INM", -500, -200, -400, -200
-            pin: 2, power, "ANAGND", -100, 600, -100, 500
-            pin: 3, input, "INP", -500, -300, -400, -300
-            pin: 4, power, "SUB", 100, 600, 100, 500
-            pin: 5, "TMP", -500, 0, -400, 0
-            pin: 6, power, "DIGGND", 0, 600, 0, 500
-            pin: 7, "TEST1", 500, 300, 400, 300
-            pin: 8, "TESTOUT", 500, 200, 400, 200
-            pin: 9, "TESTIN1", 500, 0, 400, 0
-            pin: 10, "TESTIN2", 500, 100, 400, 100
-            pin: 11, output, "FLT", 500, -200, 400, -200
-            pin: 12, io, "OUT", 500, -400, 400, -400
-            pin: 13, "TEST2", 500, 400, 400, 400
-            pin: 14, power, "VDD", 0, -600, 0, -500
-            label: params.refdes, -350, -550, anchor="center", vanchor="center"
+            pin: 1, "INM", "input", -500, -200, -400, -200
+            pin: 2, "ANAGND", "power_input", -100, 600, -100, 500
+            pin: 3, "INP", "input", -500, -300, -400, -300
+            pin: 4, "SUB", "power_input", 100, 600, 100, 500
+            pin: 5, "TMP", "passive", -500, 0, -400, 0
+            pin: 6, "DIGGND", "power_input", 0, 600, 0, 500
+            pin: 7, "TEST1", "passive", 500, 300, 400, 300
+            pin: 8, "TESTOUT", "passive", 500, 200, 400, 200
+            pin: 9, "TESTIN1", "passive", 500, 0, 400, 0
+            pin: 10, "TESTIN2", "passive", 500, 100, 400, 100
+            pin: 11, "FLT", "output", 500, -200, 400, -200
+            pin: 12, "OUT", "io", 500, -400, 400, -400
+            pin: 13, "TEST2", "passive", 500, 400, 400, 400
+            pin: 14, "VDD", "power_input", 0, -600, 0, -500
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-14_5.3x6.2mm_P0.65mm"
             description: "Programmable Automotive Sensor Interface (Signal Conditioner), SSOP-14"
@@ -489,19 +489,19 @@ def MPY634KP():
             path: "M", 150, -50, "L", 125, -50, "L", 125, -150, "L", 100, -150
             path: "M", 150, 50, "L", 125, 50, "L", 125, 125, "L", 100, 125
             path: "M", 150, 50, "L", 125, 50, "L", 125, 125, "L", 100, 125
-            label: "+", -230, -95, anchor="center", vanchor="center"
-            label: "-", -230, -10, anchor="center", vanchor="center"
-            label: "+", -230, 205, anchor="center", vanchor="center"
-            label: "-", -230, 290, anchor="center", vanchor="center"
-            label: "+", -225, -395, anchor="center", vanchor="center"
-            label: "-", -225, -310, anchor="center", vanchor="center"
-            label: "V-I", -175, -50, anchor="center", vanchor="center"
-            label: "V-I", -175, 250, anchor="center", vanchor="center"
-            label: "V-I", -170, -350, anchor="center", vanchor="center"
-            label: "+", 175, -40, anchor="center", vanchor="center"
-            label: "-", 175, 40, anchor="center", vanchor="center"
-            label: "A", 220, 0, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "+", -230, -95, anchor="middle", vanchor="middle"
+            label: "-", -230, -10, anchor="middle", vanchor="middle"
+            label: "+", -230, 205, anchor="middle", vanchor="middle"
+            label: "-", -230, 290, anchor="middle", vanchor="middle"
+            label: "+", -225, -395, anchor="middle", vanchor="middle"
+            label: "-", -225, -310, anchor="middle", vanchor="middle"
+            label: "V-I", -175, -50, anchor="middle", vanchor="middle"
+            label: "V-I", -175, 250, anchor="middle", vanchor="middle"
+            label: "V-I", -170, -350, anchor="middle", vanchor="middle"
+            label: "+", 175, -40, anchor="middle", vanchor="middle"
+            label: "-", 175, 40, anchor="middle", vanchor="middle"
+            label: "A", 220, 0, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -400, -500, 800, 900
             rect: -50, -300, 150, 300
             rect: -50, 50, 150, 150
@@ -515,21 +515,21 @@ def MPY634KP():
             path: "M", -250, 175, "L", -250, 325, "L", -100, 250, "L", -250, 175
             path: "M", -245, -425, "L", -245, -275, "L", -95, -350, "L", -245, -425
             path: "M", 150, -75, "L", 150, 75, "L", 280, 0, "L", 150, -75
-            label: "MULTIPLIER", 0, -150, anchor="center", vanchor="center"
-            label: "0.75", 0, 125, anchor="center", vanchor="center"
-            label: "CORE", 50, -150, anchor="center", vanchor="center"
-            label: "ATTEN", 50, 125, anchor="center", vanchor="center"
-            pin: 1, input, "X_{1}", -500, -400, -400, -400
-            pin: 2, input, "X_{2}", -500, -300, -400, -300
-            pin: 4, "SF", 500, 200, 400, 200
-            pin: 6, input, "Y_{1}", -500, -100, -400, -100
-            pin: 7, input, "Y_{2}", -500, 0, -400, 0
-            pin: 8, power, "-V_{S}", 0, 500, 0, 400
-            pin: 10, input, "Z_{2}", -500, 300, -400, 300
-            pin: 11, input, "Z_{1}", -500, 200, -400, 200
-            pin: 12, output, "V_{O}", 500, 0, 400, 0
-            pin: 14, power, "+V_{S}", 0, -600, 0, -500
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            label: "MULTIPLIER", 0, -150, anchor="middle", vanchor="middle"
+            label: "0.75", 0, 125, anchor="middle", vanchor="middle"
+            label: "CORE", 50, -150, anchor="middle", vanchor="middle"
+            label: "ATTEN", 50, 125, anchor="middle", vanchor="middle"
+            pin: 1, "X_{1}", "input", -500, -400, -400, -400
+            pin: 2, "X_{2}", "input", -500, -300, -400, -300
+            pin: 4, "SF", "passive", 500, 200, 400, 200
+            pin: 6, "Y_{1}", "input", -500, -100, -400, -100
+            pin: 7, "Y_{2}", "input", -500, 0, -400, 0
+            pin: 8, "-V_{S}", "power_input", 0, 500, 0, 400
+            pin: 10, "Z_{2}", "input", -500, 300, -400, 300
+            pin: 11, "Z_{1}", "input", -500, 200, -400, 200
+            pin: 12, "V_{O}", "output", 500, 0, 400, 0
+            pin: 14, "+V_{S}", "power_input", 0, -600, 0, -500
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "Wide Bandwidth Precision Analog Multiplier, DIP-14"
@@ -552,19 +552,19 @@ def MPY634KU():
             path: "M", 150, -50, "L", 125, -50, "L", 125, -150, "L", 100, -150
             path: "M", 150, 50, "L", 125, 50, "L", 125, 125, "L", 100, 125
             path: "M", 150, 50, "L", 125, 50, "L", 125, 125, "L", 100, 125
-            label: "+", -230, -95, anchor="center", vanchor="center"
-            label: "-", -230, -10, anchor="center", vanchor="center"
-            label: "+", -230, 205, anchor="center", vanchor="center"
-            label: "-", -230, 290, anchor="center", vanchor="center"
-            label: "+", -225, -395, anchor="center", vanchor="center"
-            label: "-", -225, -310, anchor="center", vanchor="center"
-            label: "V-I", -175, -50, anchor="center", vanchor="center"
-            label: "V-I", -175, 250, anchor="center", vanchor="center"
-            label: "V-I", -170, -350, anchor="center", vanchor="center"
-            label: "+", 175, -40, anchor="center", vanchor="center"
-            label: "-", 175, 40, anchor="center", vanchor="center"
-            label: "A", 220, 0, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "+", -230, -95, anchor="middle", vanchor="middle"
+            label: "-", -230, -10, anchor="middle", vanchor="middle"
+            label: "+", -230, 205, anchor="middle", vanchor="middle"
+            label: "-", -230, 290, anchor="middle", vanchor="middle"
+            label: "+", -225, -395, anchor="middle", vanchor="middle"
+            label: "-", -225, -310, anchor="middle", vanchor="middle"
+            label: "V-I", -175, -50, anchor="middle", vanchor="middle"
+            label: "V-I", -175, 250, anchor="middle", vanchor="middle"
+            label: "V-I", -170, -350, anchor="middle", vanchor="middle"
+            label: "+", 175, -40, anchor="middle", vanchor="middle"
+            label: "-", 175, 40, anchor="middle", vanchor="middle"
+            label: "A", 220, 0, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -400, -500, 800, 900
             rect: -50, -300, 150, 300
             rect: -50, 50, 150, 150
@@ -578,21 +578,21 @@ def MPY634KU():
             path: "M", -250, 175, "L", -250, 325, "L", -100, 250, "L", -250, 175
             path: "M", -245, -425, "L", -245, -275, "L", -95, -350, "L", -245, -425
             path: "M", 150, -75, "L", 150, 75, "L", 280, 0, "L", 150, -75
-            label: "MULTIPLIER", 0, -150, anchor="center", vanchor="center"
-            label: "0.75", 0, 125, anchor="center", vanchor="center"
-            label: "CORE", 50, -150, anchor="center", vanchor="center"
-            label: "ATTEN", 50, 125, anchor="center", vanchor="center"
-            pin: 1, input, "X_{1}", -500, -400, -400, -400
-            pin: 2, input, "X_{2}", -500, -300, -400, -300
-            pin: 4, "SF", 500, 200, 400, 200
-            pin: 6, input, "Y_{1}", -500, -100, -400, -100
-            pin: 7, input, "Y_{2}", -500, 0, -400, 0
-            pin: 10, power, "-V_{S}", 0, 500, 0, 400
-            pin: 12, input, "Z_{2}", -500, 300, -400, 300
-            pin: 13, input, "Z_{1}", -500, 200, -400, 200
-            pin: 14, output, "V_{O}", 500, 0, 400, 0
-            pin: 16, power, "+V_{S}", 0, -600, 0, -500
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            label: "MULTIPLIER", 0, -150, anchor="middle", vanchor="middle"
+            label: "0.75", 0, 125, anchor="middle", vanchor="middle"
+            label: "CORE", 50, -150, anchor="middle", vanchor="middle"
+            label: "ATTEN", 50, 125, anchor="middle", vanchor="middle"
+            pin: 1, "X_{1}", "input", -500, -400, -400, -400
+            pin: 2, "X_{2}", "input", -500, -300, -400, -300
+            pin: 4, "SF", "passive", 500, 200, 400, 200
+            pin: 6, "Y_{1}", "input", -500, -100, -400, -100
+            pin: 7, "Y_{2}", "input", -500, 0, -400, 0
+            pin: 10, "-V_{S}", "power_input", 0, 500, 0, 400
+            pin: 12, "Z_{2}", "input", -500, 300, -400, 300
+            pin: 13, "Z_{1}", "input", -500, 200, -400, 200
+            pin: 14, "V_{O}", "output", 500, 0, 400, 0
+            pin: 16, "+V_{S}", "power_input", 0, -600, 0, -500
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Wide Bandwidth Precision Analog Multiplier, SOIC-16W"
@@ -605,19 +605,19 @@ def PGA112():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 700, 600
-            pin: 1, power, "AV_{DD}", -100, -400, -100, -300
-            pin: 2, input, "CH1", -500, 200, -400, 200
-            pin: 3, input, "CH0/V_{CAL}", -500, 100, -400, 100
-            pin: 4, input, "V_{REF}", -500, -200, -400, -200
-            pin: 5, output, "V_{OUT}", 400, 200, 300, 200
-            pin: 6, power, "GND", 0, 400, 0, 300
-            pin: 7, input, "SCLK", 400, -200, 300, -200
-            pin: 8, io, "DIO", 400, -100, 300, -100
-            pin: 9, input, "~{CS}", 400, 0, 300, 0
-            pin: 10, power, "DV_{DD}", 0, -400, 0, -300
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "AV_{DD}", "power_input", -100, -400, -100, -300
+            pin: 2, "CH1", "input", -500, 200, -400, 200
+            pin: 3, "CH0/V_{CAL}", "input", -500, 100, -400, 100
+            pin: 4, "V_{REF}", "input", -500, -200, -400, -200
+            pin: 5, "V_{OUT}", "output", 400, 200, 300, 200
+            pin: 6, "GND", "power_reference", 0, 400, 0, 300
+            pin: 7, "SCLK", "input", 400, -200, 300, -200
+            pin: 8, "DIO", "io", 400, -100, 300, -100
+            pin: 9, "~{CS}", "input", 400, 0, 300, 0
+            pin: 10, "DV_{DD}", "power_input", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
             description: "Zero-Drift Programmable Gain Amplifier With Mux, x1/x2/x4/x8/x16/x32/x64/x128 gains, VSSOP-10"
@@ -630,7 +630,7 @@ def PGA281AxPW():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -230, -135, 275, 175
             path: "M", -670, 0, "L", -630, 0, "L", -630, 300, "L", -50, 300
             line: -670, 100, -630, 100
@@ -658,38 +658,38 @@ def PGA281AxPW():
             line: 440, -50, 440, -190
             path: "M", 510, 100, "L", 380, 100, "L", 320, 30
             circle: 310, 20, 14.142
-            lineWidth: 10
+            line_width: 10
             rect: -800, -500, 1500, 1000
             path: "M", -440, 20, "L", -440, 260, "L", -215, 140, "L", -440, 20
             path: "M", -435, -370, "L", -435, -130, "L", -210, -250, "L", -435, -370
             path: "M", 180, -160, "L", 180, 70, "L", 405, -50, "L", 180, -160
-            label: "+", -400, 100, anchor="center", vanchor="center"
-            label: "-", -400, 195, anchor="center", vanchor="center"
-            label: "+", -395, -295, anchor="center", vanchor="center"
-            label: "-", -395, -200, anchor="center", vanchor="center"
-            label: "A_{2}", -330, 140, anchor="center", vanchor="center"
-            label: "A_{1}", -325, -250, anchor="center", vanchor="center"
-            label: "Gain", -90, -50, anchor="center", vanchor="center"
-            label: "+", 220, -95, anchor="center", vanchor="center"
-            label: "-", 220, 5, anchor="center", vanchor="center"
-            label: "A_{3}", 290, -50, anchor="center", vanchor="center"
-            pin: 1, power, "DVDD", 0, -600, 0, -500
-            pin: 2, output, "EF", 800, 300, 700, 300
-            pin: 3, input, "G4", -900, 400, -800, 400
-            pin: 4, input, "G3", -900, 300, -800, 300
-            pin: 5, input, "G2", -900, 200, -800, 200
-            pin: 6, input, "G1", -900, 100, -800, 100
-            pin: 7, input, "G0", -900, 0, -800, 0
-            pin: 8, output, "VON", 800, 100, 700, 100
-            pin: 9, output, "VOP", 800, -200, 700, -200
-            pin: 10, input, "VOCM", 800, -400, 700, -400
-            pin: 11, power, "VSOP", 300, -600, 300, -500
-            pin: 12, power, "VSON", 300, 600, 300, 500
-            pin: 13, power, "VSP", -300, -600, -300, -500
-            pin: 14, input, "INP", -900, -300, -800, -300
-            pin: 15, input, "INN", -900, -200, -800, -200
-            pin: 16, power, "VSN", -300, 600, -300, 500
-            label: params.refdes, -750, 550, anchor="center", vanchor="center"
+            label: "+", -400, 100, anchor="middle", vanchor="middle"
+            label: "-", -400, 195, anchor="middle", vanchor="middle"
+            label: "+", -395, -295, anchor="middle", vanchor="middle"
+            label: "-", -395, -200, anchor="middle", vanchor="middle"
+            label: "A_{2}", -330, 140, anchor="middle", vanchor="middle"
+            label: "A_{1}", -325, -250, anchor="middle", vanchor="middle"
+            label: "Gain", -90, -50, anchor="middle", vanchor="middle"
+            label: "+", 220, -95, anchor="middle", vanchor="middle"
+            label: "-", 220, 5, anchor="middle", vanchor="middle"
+            label: "A_{3}", 290, -50, anchor="middle", vanchor="middle"
+            pin: 1, "DVDD", "power_input", 0, -600, 0, -500
+            pin: 2, "EF", "output", 800, 300, 700, 300
+            pin: 3, "G4", "input", -900, 400, -800, 400
+            pin: 4, "G3", "input", -900, 300, -800, 300
+            pin: 5, "G2", "input", -900, 200, -800, 200
+            pin: 6, "G1", "input", -900, 100, -800, 100
+            pin: 7, "G0", "input", -900, 0, -800, 0
+            pin: 8, "VON", "output", 800, 100, 700, 100
+            pin: 9, "VOP", "output", 800, -200, 700, -200
+            pin: 10, "VOCM", "input", 800, -400, 700, -400
+            pin: 11, "VSOP", "power_input", 300, -600, 300, -500
+            pin: 12, "VSON", "power_input", 300, 600, 300, 500
+            pin: 13, "VSP", "power_input", -300, -600, -300, -500
+            pin: 14, "INP", "input", -900, -300, -800, -300
+            pin: 15, "INN", "input", -900, -200, -800, -200
+            pin: 16, "VSN", "power_input", -300, 600, -300, 500
+            label: params.refdes, -750, 550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Zero-Drift Programmable Gain Amplifier, 1/8...128 gain, 1V/V or 1,125V/V scaling factor, TSSOP-16"

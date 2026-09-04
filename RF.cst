@@ -5,15 +5,15 @@ def _0900PC15J0013():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 500
-            pin: 1, "LNA_N", -400, -100, -300, -100
-            pin: 2, "LNA_P", -400, -200, -300, -200
-            pin: 3, "TRX", -400, 0, -300, 0
-            pin: 4, "PA", -400, 100, -300, 100
-            pin: 5, power, "GND", 0, 300, 0, 200
-            pin: 7, "ANT", 400, -200, 300, -200
-            label: params.refdes, -275, -350, anchor="center", vanchor="center"
+            pin: 1, "LNA_N", "passive", -400, -100, -300, -100
+            pin: 2, "LNA_P", "passive", -400, -200, -300, -200
+            pin: 3, "TRX", "passive", -400, 0, -300, 0
+            pin: 4, "PA", "passive", -400, 100, -300, 100
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            pin: 7, "ANT", "passive", 400, -200, 300, -200
+            label: params.refdes, -275, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Converter:Balun_Johanson_0900PC15J0013"
             description: "868/915MHz Impedance Matched, Multi-Function, Integrated Ceramic Passive Component for Texas Instruments CC112x, CC117x & CC12xx Chipsets"
@@ -26,19 +26,19 @@ def ADCNegative10Negative1R():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -250, 500, 500
-            lineWidth: 20
+            line_width: 20
             line: -250, -100, 250, -100
-            lineWidth: 10
+            line_width: 10
             line: 250, 100, 200, 50
             line: 250, 100, 200, 150
             path: "M", 250, 100, "L", 150, 100, "L", 150, 0, "L", -150, 0, "L", -150, 100
-            pin: 1, input, "IN", -400, -100, -250, -100
-            pin: 2, power, "GND", -200, 400, -200, 250
-            pin: 3, output, "CPL", 400, 100, 250, 100
-            pin: 6, output, "OUT", 400, -100, 250, -100
-            label: params.refdes, -250, -300, anchor="center", vanchor="center"
+            pin: 1, "IN", "input", -400, -100, -250, -100
+            pin: 2, "GND", "power_reference", -200, 400, -200, 250
+            pin: 3, "CPL", "output", 400, 100, 250, 100
+            pin: 6, "OUT", "output", 400, -100, 250, -100
+            label: params.refdes, -250, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_CD542_LandPatternPL-094"
             description: "Directional Coupler, 5 to 900 MHz, 10 dB Coupling, 50 Ohm, Mini-Circuits CD542"
@@ -53,15 +53,15 @@ def ADCHNegative80():
         display: create graphic (params):
             rect: 100, -100, 50, 0
             line: -100, -100, -150, -100
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             arc: -75, -99.893, 25, 180.244, 359.756
             arc: -25, -99.893, 25, 180.244, 359.756
             arc: 25, -99.893, 25, 180.244, 359.756
             arc: 75, -99.893, 25, 180.244, 359.756
-            pin: 2, "RF&DC", -400, 0, -300, 0
-            pin: 5, "DC", 400, 0, 300, 0
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 2, "RF&DC", "passive", -400, 0, -300, 0
+            pin: 5, "DC", "passive", 400, 0, 300, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_CD542_H2.84mm"
             description: "50-10000MHz, RF Choke, Mini-Circuits CD542"
@@ -74,7 +74,7 @@ def ADCHNegative80A():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: 100, -100, 50, 0
             line: -100, -100, -150, -100
@@ -82,9 +82,9 @@ def ADCHNegative80A():
             arc: -25, -99.893, 25, 180.244, 359.756
             arc: 25, -99.893, 25, 180.244, 359.756
             arc: 75, -99.893, 25, 180.244, 359.756
-            pin: 3, "DC", 400, 0, 300, 0
-            pin: 6, "RF&DC", -400, 0, -300, 0
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 3, "DC", "passive", 400, 0, 300, 0
+            pin: 6, "RF&DC", "passive", -400, 0, -300, 0
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_CD542_H2.84mm"
             description: "50-10000MHz, RF Choke, Mini-Circuits CD542"
@@ -97,21 +97,21 @@ def ADL5904():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "RFIN", -400, 100, -300, 100
-            pin: 3, output, "VCAL", 400, -100, 300, -100
-            pin: 4, "DECL", -400, 300, -300, 300
-            pin: 5, power, "VPOS", 0, -500, 0, -400
-            pin: 9, "CRMS", -400, 200, -300, 200
-            pin: 10, output, "VRMS", 400, 100, 300, 100
-            pin: 11, power, "GND", 0, 500, 0, 400
-            pin: 12, output, "Q", 400, -300, 300, -300
-            pin: 13, output, "~{Q}", 400, -200, 300, -200
-            pin: 14, input, "ENBL", -400, -300, -300, -300
-            pin: 15, input, "RST", -400, -200, -300, -200
-            pin: 16, input, "VIN-", -400, -100, -300, -100
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "RFIN", "input", -400, 100, -300, 100
+            pin: 3, "VCAL", "output", 400, -100, 300, -100
+            pin: 4, "DECL", "passive", -400, 300, -300, 300
+            pin: 5, "VPOS", "power_input", 0, -500, 0, -400
+            pin: 9, "CRMS", "passive", -400, 200, -300, 200
+            pin: 10, "VRMS", "output", 400, 100, 300, 100
+            pin: 11, "GND", "power_reference", 0, 500, 0, 400
+            pin: 12, "Q", "output", 400, -300, 300, -300
+            pin: 13, "~{Q}", "output", 400, -200, 300, -200
+            pin: 14, "ENBL", "input", -400, -300, -300, -300
+            pin: 15, "RST", "input", -400, -200, -300, -200
+            pin: 16, "VIN-", "input", -400, -100, -300, -100
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm"
             description: "DC to 6 GHz, 45 dB TruPwr Detector with Envelope Threshold Detection, LFCSP-16"
@@ -124,16 +124,16 @@ def ADPNegative2Negative1W():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -250, 500, 500
-            lineWidth: 20
+            line_width: 20
             path: "M", -200, 0, "L", 0, 0, "L", 200, -200
             line: 0, 0, 200, 200
-            pin: 1, "SUM", -400, 0, -200, 0
-            pin: 3, "PORT1", 400, -200, 200, -200
-            pin: 4, "PORT2", 400, 200, 200, 200
-            pin: 6, "GND", -200, 400, -200, 250
-            label: params.refdes, -250, -300, anchor="center", vanchor="center"
+            pin: 1, "SUM", "passive", -400, 0, -200, 0
+            pin: 3, "PORT1", "passive", 400, -200, 200, -200
+            pin: 4, "PORT2", "passive", 400, 200, 200, 200
+            pin: 6, "GND", "passive", -200, 400, -200, 250
+            label: params.refdes, -250, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_CD636_LandPatternPL-035"
             description: "Power splitter combiner, 1 to 650 MHz, 2 way 0-degree, 50 ohm, Mini-Circuits CD636"
@@ -146,13 +146,13 @@ def AMKNegative2Negative13():
     return create component:
         pins: 3
         display: create graphic (params):
-            label: "2x", 0, -150, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "2x", 0, -150, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -250, -250, 500, 500
-            pin: 1, power, "GND", 0, 400, 0, 250
-            pin: 3, input, "F_IN", -400, 0, -250, 0
-            pin: 6, output, "2F_OUT", 400, 0, 250, 0
-            label: params.refdes, -250, -300, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 250
+            pin: 3, "F_IN", "input", -400, 0, -250, 0
+            pin: 6, "2F_OUT", "output", 400, 0, 250, 0
+            label: params.refdes, -250, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_CD542_LandPatternPL-052"
             description: "2x Frequency Multiplier, output 20 to 1000 MHz, 50 Ohm, Mini-Circuits CD542"
@@ -165,33 +165,33 @@ def AX5043():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -800, 800, 1600
-            pin: 1, power, "VDD_ANA", 100, -900, 100, -800
-            pin: 2, power, "GND", 0, 900, 0, 800
-            pin: 3, io, "ANTP", 500, 200, 400, 200
-            pin: 4, io, "ANTN", 500, 100, 400, 100
-            pin: 5, output, "ANTP1", 500, 0, 400, 0
-            pin: 7, power, "VDD_ANA", 200, -900, 200, -800
-            pin: 8, input, "FILT", -500, 400, -400, 400
-            pin: 9, "L2", -500, 500, -400, 500
-            pin: 10, "L1", -500, 600, -400, 600
-            pin: 11, io, "DATA", 500, 600, 400, 600
-            pin: 12, io, "DCLK", 500, 500, 400, 500
-            pin: 13, io, "SYSCLK", 500, 400, 400, 400
-            pin: 14, input, "SEL", -500, 200, -400, 200
-            pin: 15, input, "CLK", -500, -100, -400, -100
-            pin: 16, output, "MISO", -500, 0, -400, 0
-            pin: 17, input, "MOSI", -500, 100, -400, 100
-            pin: 19, output, "IRQ", 500, -200, 400, -200
-            pin: 20, io, "PWRAMP", 500, -300, 400, -300
-            pin: 21, io, "ANTSEL", 500, -400, 400, -400
-            pin: 23, power, "VDD_IO", 0, -900, 0, -800
-            pin: 25, input, "GPADC1", -500, -400, -400, -400
-            pin: 26, input, "GPADC2", -500, -300, -400, -300
-            pin: 27, input, "CLK16N", -500, -700, -400, -700
-            pin: 28, input, "CLK16P", -500, -600, -400, -600
-            label: params.refdes, -350, -850, anchor="center", vanchor="center"
+            pin: 1, "VDD_ANA", "power_output", 100, -900, 100, -800
+            pin: 2, "GND", "power_reference", 0, 900, 0, 800
+            pin: 3, "ANTP", "io", 500, 200, 400, 200
+            pin: 4, "ANTN", "io", 500, 100, 400, 100
+            pin: 5, "ANTP1", "output", 500, 0, 400, 0
+            pin: 7, "VDD_ANA", "power_output", 200, -900, 200, -800
+            pin: 8, "FILT", "input", -500, 400, -400, 400
+            pin: 9, "L2", "passive", -500, 500, -400, 500
+            pin: 10, "L1", "passive", -500, 600, -400, 600
+            pin: 11, "DATA", "io", 500, 600, 400, 600
+            pin: 12, "DCLK", "io", 500, 500, 400, 500
+            pin: 13, "SYSCLK", "io", 500, 400, 400, 400
+            pin: 14, "SEL", "input", -500, 200, -400, 200
+            pin: 15, "CLK", "input", -500, -100, -400, -100
+            pin: 16, "MISO", "output", -500, 0, -400, 0
+            pin: 17, "MOSI", "input", -500, 100, -400, 100
+            pin: 19, "IRQ", "output", 500, -200, 400, -200
+            pin: 20, "PWRAMP", "io", 500, -300, 400, -300
+            pin: 21, "ANTSEL", "io", 500, -400, 400, -400
+            pin: 23, "VDD_IO", "power_input", 0, -900, 0, -800
+            pin: 25, "GPADC1", "input", -500, -400, -400, -400
+            pin: 26, "GPADC2", "input", -500, -300, -400, -300
+            pin: 27, "CLK16N", "input", -500, -700, -400, -700
+            pin: 28, "CLK16P", "input", -500, -600, -400, -600
+            label: params.refdes, -350, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm"
             description: "Advanced High Performance ASK and FSK Narrow-band Transceiver for 27 - 1050 MHz Range"
@@ -204,37 +204,37 @@ def CC1000():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -950, -550, 1900, 1100
-            pin: 1, power, "AVDD", 0, -700, 0, -550
-            pin: 2, power, "AGND", -100, 700, -100, 550
-            pin: 3, "RF_IN", 1100, -400, 950, -400
-            pin: 4, "RF_OUT", 1100, -200, 950, -200
-            pin: 5, power, "AVDD", 100, -700, 100, -550
-            pin: 6, power, "AGND", 0, 700, 0, 550
-            pin: 7, power, "AGND", 100, 700, 100, 550
-            pin: 8, power, "AGND", 200, 700, 200, 550
-            pin: 9, power, "AVDD", 200, -700, 200, -550
-            pin: 10, "L1", 1100, 0, 950, 0
-            pin: 11, "L2", 1100, 200, 950, 200
-            pin: 12, "CHP_OUT", 1100, 400, 950, 400
-            pin: 13, "R_BIAS", 1100, 500, 950, 500
-            pin: 14, power, "AGND", 300, 700, 300, 550
-            pin: 15, power, "AVDD", 300, -700, 300, -550
-            pin: 16, power, "AGND", 400, 700, 400, 550
-            pin: 17, "XOSC_Q2", -1100, 400, -950, 400
-            pin: 18, "XOSC_Q1", -1100, 300, -950, 300
-            pin: 19, power, "AGND", 500, 700, 500, 550
-            pin: 20, power, "DGND", -400, 700, -400, 550
-            pin: 21, power, "DVDD", -300, -700, -300, -550
-            pin: 22, power, "DGND", -300, 700, -300, 550
-            pin: 23, io, "DIO", -1100, -100, -950, -100
-            pin: 24, output, "DCLK", -1100, 0, -950, 0
-            pin: 25, input, "PCLK", -1100, -300, -950, -300
-            pin: 26, io, "PDATA", -1100, -400, -950, -400
-            pin: 27, input, "PALE", -1100, -200, -950, -200
-            pin: 28, "RSSI/IF", -1100, 100, -950, 100
-            label: params.refdes, -950, -700, anchor="center", vanchor="center"
+            pin: 1, "AVDD", "power_input", 0, -700, 0, -550
+            pin: 2, "AGND", "power_reference", -100, 700, -100, 550
+            pin: 3, "RF_IN", "passive", 1100, -400, 950, -400
+            pin: 4, "RF_OUT", "passive", 1100, -200, 950, -200
+            pin: 5, "AVDD", "power_input", 100, -700, 100, -550
+            pin: 6, "AGND", "power_reference", 0, 700, 0, 550
+            pin: 7, "AGND", "power_reference", 100, 700, 100, 550
+            pin: 8, "AGND", "power_reference", 200, 700, 200, 550
+            pin: 9, "AVDD", "power_input", 200, -700, 200, -550
+            pin: 10, "L1", "passive", 1100, 0, 950, 0
+            pin: 11, "L2", "passive", 1100, 200, 950, 200
+            pin: 12, "CHP_OUT", "passive", 1100, 400, 950, 400
+            pin: 13, "R_BIAS", "passive", 1100, 500, 950, 500
+            pin: 14, "AGND", "power_reference", 300, 700, 300, 550
+            pin: 15, "AVDD", "power_input", 300, -700, 300, -550
+            pin: 16, "AGND", "power_reference", 400, 700, 400, 550
+            pin: 17, "XOSC_Q2", "passive", -1100, 400, -950, 400
+            pin: 18, "XOSC_Q1", "passive", -1100, 300, -950, 300
+            pin: 19, "AGND", "power_reference", 500, 700, 500, 550
+            pin: 20, "DGND", "power_reference", -400, 700, -400, 550
+            pin: 21, "DVDD", "power_input", -300, -700, -300, -550
+            pin: 22, "DGND", "power_reference", -300, 700, -300, 550
+            pin: 23, "DIO", "io", -1100, -100, -950, -100
+            pin: 24, "DCLK", "output", -1100, 0, -950, 0
+            pin: 25, "PCLK", "input", -1100, -300, -950, -300
+            pin: 26, "PDATA", "io", -1100, -400, -950, -400
+            pin: 27, "PALE", "input", -1100, -200, -950, -200
+            pin: 28, "RSSI/IF", "passive", -1100, 100, -950, 100
+            label: params.refdes, -950, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
             description: "Single Chip Low Power RF Transceiver, TSSOP-28"
@@ -247,41 +247,41 @@ def CC1200():
     return create component:
         pins: 32
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -550, -1100, 1100, 2200
-            pin: 1, power, "VDD_GUARD", 700, -800, 550, -800
-            pin: 2, input, "~{RESET}", -700, -1000, -550, -1000
-            pin: 3, io, "GPIO3", -700, -100, -550, -100
-            pin: 4, io, "GPIO2", -700, -200, -550, -200
-            pin: 5, power, "DVDD", 700, -1000, 550, -1000
-            pin: 6, power, "DCPL", 700, 100, 550, 100
-            pin: 7, input, "SI", -700, -600, -550, -600
-            pin: 8, input, "SCLK", -700, -700, -550, -700
-            pin: 9, io, "SO(GPIO1)", -700, -500, -550, -500
-            pin: 10, io, "GPIO0", -700, -300, -550, -300
-            pin: 11, input, "~{CS}", -700, -800, -550, -800
-            pin: 12, power, "DVDD", 700, -900, 550, -900
-            pin: 13, power, "AVDD_IF", 700, -600, 550, -600
-            pin: 14, "RBIAS", -700, 500, -550, 500
-            pin: 15, power, "AVDD_RF", 700, -500, 550, -500
-            pin: 17, "PA", 700, 1000, 550, 1000
-            pin: 18, "TRX_SW", 700, 800, 550, 800
-            pin: 19, "LNA_P", 700, 600, 550, 600
-            pin: 20, "LNA_N", 700, 700, 550, 700
-            pin: 21, power, "DCPL_VCO", 700, 200, 550, 200
-            pin: 22, power, "AVDD_SYNTH1", 700, -200, 550, -200
-            pin: 23, "LPF0", -700, 700, -550, 700
-            pin: 24, "LPF1", -700, 800, -550, 800
-            pin: 25, power, "AVDD_PFD_CHP", 700, -400, 550, -400
-            pin: 26, power, "DCPL_PFD_CHP", 700, 300, 550, 300
-            pin: 27, power, "AVDD_SYNTH2", 700, -100, 550, -100
-            pin: 28, power, "AVDD_XOSC", 700, -300, 550, -300
-            pin: 29, power, "DCPL_XOSC", 700, 400, 550, 400
-            pin: 30, "XOSC_Q1", -700, 100, -550, 100
-            pin: 31, "XOSC_Q2", -700, 200, -550, 200
-            pin: 32, input, "EXT_XOSC", -700, 300, -550, 300
-            pin: 33, power, "GND_EP", -700, 1000, -550, 1000
-            label: params.refdes, -500, -1150, anchor="center", vanchor="center"
+            pin: 1, "VDD_GUARD", "power_input", 700, -800, 550, -800
+            pin: 2, "~{RESET}", "input", -700, -1000, -550, -1000
+            pin: 3, "GPIO3", "io", -700, -100, -550, -100
+            pin: 4, "GPIO2", "io", -700, -200, -550, -200
+            pin: 5, "DVDD", "power_input", 700, -1000, 550, -1000
+            pin: 6, "DCPL", "power_output", 700, 100, 550, 100
+            pin: 7, "SI", "input", -700, -600, -550, -600
+            pin: 8, "SCLK", "input", -700, -700, -550, -700
+            pin: 9, "SO(GPIO1)", "io", -700, -500, -550, -500
+            pin: 10, "GPIO0", "io", -700, -300, -550, -300
+            pin: 11, "~{CS}", "input", -700, -800, -550, -800
+            pin: 12, "DVDD", "power_input", 700, -900, 550, -900
+            pin: 13, "AVDD_IF", "power_input", 700, -600, 550, -600
+            pin: 14, "RBIAS", "passive", -700, 500, -550, 500
+            pin: 15, "AVDD_RF", "power_input", 700, -500, 550, -500
+            pin: 17, "PA", "passive", 700, 1000, 550, 1000
+            pin: 18, "TRX_SW", "passive", 700, 800, 550, 800
+            pin: 19, "LNA_P", "passive", 700, 600, 550, 600
+            pin: 20, "LNA_N", "passive", 700, 700, 550, 700
+            pin: 21, "DCPL_VCO", "power_output", 700, 200, 550, 200
+            pin: 22, "AVDD_SYNTH1", "power_input", 700, -200, 550, -200
+            pin: 23, "LPF0", "passive", -700, 700, -550, 700
+            pin: 24, "LPF1", "passive", -700, 800, -550, 800
+            pin: 25, "AVDD_PFD_CHP", "power_input", 700, -400, 550, -400
+            pin: 26, "DCPL_PFD_CHP", "power_output", 700, 300, 550, 300
+            pin: 27, "AVDD_SYNTH2", "power_input", 700, -100, 550, -100
+            pin: 28, "AVDD_XOSC", "power_input", 700, -300, 550, -300
+            pin: 29, "DCPL_XOSC", "power_output", 700, 400, 550, 400
+            pin: 30, "XOSC_Q1", "passive", -700, 100, -550, 100
+            pin: 31, "XOSC_Q2", "passive", -700, 200, -550, 200
+            pin: 32, "EXT_XOSC", "input", -700, 300, -550, 300
+            pin: 33, "GND_EP", "power_reference", -700, 1000, -550, 1000
+            label: params.refdes, -500, -1150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm"
             description: "Low-Power, High-Performance RF Transceiver, QFN-32"
@@ -294,25 +294,25 @@ def CC2500():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -500, 1400, 1000
-            pin: 1, input, "SCLK", -800, -400, -700, -400
-            pin: 2, io, "SO(GDO1)", -800, -300, -700, -300
-            pin: 3, io, "GDO2", 800, -400, 700, -400
-            pin: 4, power, "DVDD", -100, -600, -100, -500
-            pin: 5, power, "DCOUPL", 800, 400, 700, 400
-            pin: 6, io, "GDO0(ATEST)", 800, -300, 700, -300
-            pin: 7, input, "~{CS}", -800, -200, -700, -200
-            pin: 8, "XOSC_Q1", -800, 100, -700, 100
-            pin: 9, power, "AVDD", 100, -600, 100, -500
-            pin: 10, "XOSC_Q2", -800, 200, -700, 200
-            pin: 12, "RF_P", 800, 0, 700, 0
-            pin: 13, "RF_N", 800, 100, 700, 100
-            pin: 16, power, "GND", 0, 600, 0, 500
-            pin: 17, "RBIAS", -800, 400, -700, 400
-            pin: 18, power, "VDD_GUARD", 0, -600, 0, -500
-            pin: 20, input, "SI", -800, -100, -700, -100
-            label: params.refdes, -650, -550, anchor="center", vanchor="center"
+            pin: 1, "SCLK", "input", -800, -400, -700, -400
+            pin: 2, "SO(GDO1)", "io", -800, -300, -700, -300
+            pin: 3, "GDO2", "io", 800, -400, 700, -400
+            pin: 4, "DVDD", "power_input", -100, -600, -100, -500
+            pin: 5, "DCOUPL", "power_output", 800, 400, 700, 400
+            pin: 6, "GDO0(ATEST)", "io", 800, -300, 700, -300
+            pin: 7, "~{CS}", "input", -800, -200, -700, -200
+            pin: 8, "XOSC_Q1", "passive", -800, 100, -700, 100
+            pin: 9, "AVDD", "power_input", 100, -600, 100, -500
+            pin: 10, "XOSC_Q2", "passive", -800, 200, -700, 200
+            pin: 12, "RF_P", "passive", 800, 0, 700, 0
+            pin: 13, "RF_N", "passive", 800, 100, 700, 100
+            pin: 16, "GND", "power_reference", 0, 600, 0, 500
+            pin: 17, "RBIAS", "passive", -800, 400, -700, 400
+            pin: 18, "VDD_GUARD", "power_input", 0, -600, 0, -500
+            pin: 20, "SI", "input", -800, -100, -700, -100
+            label: params.refdes, -650, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_RGP0020H_VQFN-20-1EP_4x4mm_P0.5mm_EP2.4x2.4mm"
             description: "Single Chip Low Power RF Transceiver, QFN-20"
@@ -325,7 +325,7 @@ def DC4759J5020AHFNegative1():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: -150, -50, 150, -50
             line: -150, 50, 150, 50
@@ -339,12 +339,12 @@ def DC4759J5020AHFNegative1():
             line: 90, 30, 110, 50
             line: 100, -50, 80, -30
             line: 110, 50, 90, 70
-            pin: 1, output, "Direct", 400, -100, 300, -100
-            pin: 2, output, "Isolated", -400, 100, -300, 100
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 5, output, "Coupled", 400, 100, 300, 100
-            pin: 6, input, "Input", -400, -100, -300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "Direct", "output", 400, -100, 300, -100
+            pin: 2, "Isolated", "output", -400, 100, -300, 100
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "Coupled", "output", 400, 100, 300, 100
+            pin: 6, "Input", "input", -400, -100, -300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Converter:Anaren_0805_2012Metric-6"
             description: "4.7-5.9GHz 20dB Directional Coupler, Configuration 1, Anaren 0805"
@@ -357,7 +357,7 @@ def DC4759J5020AHFNegative2():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: -150, -50, 150, -50
             line: -150, 50, 150, 50
@@ -371,12 +371,12 @@ def DC4759J5020AHFNegative2():
             line: 90, 30, 110, 50
             line: 100, -50, 80, -30
             line: 110, 50, 90, 70
-            pin: 1, input, "Input", -400, -100, -300, -100
-            pin: 2, output, "Coupled", 400, 100, 300, 100
-            pin: 3, power, "GND", 0, 300, 0, 200
-            pin: 5, output, "Isolated", -400, 100, -300, 100
-            pin: 6, output, "Direct", 400, -100, 300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "Input", "input", -400, -100, -300, -100
+            pin: 2, "Coupled", "output", 400, 100, 300, 100
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "Isolated", "output", -400, 100, -300, 100
+            pin: 6, "Direct", "output", 400, -100, 300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Converter:Anaren_0805_2012Metric-6"
             description: "4.7-5.9GHz 20dB Directional Coupler, Configuration 2, Anaren 0805"
@@ -389,53 +389,53 @@ def DW1000():
     return create component:
         pins: 44
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -1300, 1600, 2600
-            pin: 3, input, "EXTCLK/XTAL1", -900, 1100, -800, 1100
-            pin: 4, input, "XTAL2", -900, 1200, -800, 1200
-            pin: 5, io, "VREF", 900, 1100, 800, 1100
-            pin: 6, power, "VDDMS", 900, 1000, 800, 1000
-            pin: 7, power, "VDDIF", 900, 900, 800, 900
-            pin: 8, io, "CLKTUNE", 900, 300, 800, 300
-            pin: 9, power, "VDDCLK", 900, 200, 800, 200
-            pin: 10, power, "VDDSYN", 900, 800, 800, 800
-            pin: 11, power, "VDDVCO", 900, 500, 800, 500
-            pin: 12, io, "VCOTUNE", 900, 600, 800, 600
-            pin: 15, power, "VDDLNA", 300, -1400, 300, -1300
-            pin: 16, io, "RF_P", 900, -100, 800, -100
-            pin: 17, io, "RF_N", 900, 0, 800, 0
-            pin: 18, power, "VDDPA1", 0, -1400, 0, -1300
-            pin: 19, power, "VDDPA2", 100, -1400, 100, -1300
-            pin: 20, power, "VDDREG", 900, -600, 800, -600
-            pin: 21, output, "EXTON", 900, -800, 800, -800
-            pin: 22, input, "FORCEON", -900, 700, -800, 700
-            pin: 23, input, "WAKEUP", -900, 800, -800, 800
-            pin: 24, input, "~{SPICS}", -900, 500, -800, 500
-            pin: 25, power, "VDDAON", -200, -1400, -200, -1300
-            pin: 26, power, "VDDLDOD", -600, -1400, -600, -1300
-            pin: 27, io, "~{RST}", -900, 900, -800, 900
-            pin: 28, power, "VDDIOA", -400, -1400, -400, -1300
-            pin: 29, io, "SYNC/GPIO7", -900, -100, -800, -100
-            pin: 30, io, "GPIO6/EXTRXE/SPIPHA", -900, -200, -800, -200
-            pin: 31, power, "VDDIO", 900, -400, 800, -400
-            pin: 32, power, "VSSIO", -100, 1400, -100, 1300
-            pin: 33, io, "GPIO5/EXTTXE/SPIPOL", -900, -300, -800, -300
-            pin: 34, io, "GPIO4/EXTPA", -900, -400, -800, -400
-            pin: 35, io, "GPIO3/TXLED", -900, -500, -800, -500
-            pin: 36, io, "GPIO2/RXLED", -900, -600, -800, -600
-            pin: 37, io, "GPIO1/SFDLED", -900, -700, -800, -700
-            pin: 38, io, "GPIO0/RXOKLED", -900, -800, -800, -800
-            pin: 39, input, "SPIMOSI", -900, 400, -800, 400
-            pin: 40, output, "SPIMISO", -900, 300, -800, 300
-            pin: 41, input, "SPICLK", -900, 200, -800, 200
-            pin: 42, power, "VDDIO", 900, -300, 800, -300
-            pin: 44, power, "VDDDIG", 900, -500, 800, -500
-            pin: 45, io, "IRQ/GPIO8", -900, 0, -800, 0
-            pin: 46, input, "TESTMODE", 900, 1200, 800, 1200
-            pin: 47, power, "VDDBATT", 700, -1400, 700, -1300
-            pin: 48, power, "VDDLDOA", 500, -1400, 500, -1300
-            pin: 49, power, "GND", 100, 1400, 100, 1300
-            label: params.refdes, -800, -1350, anchor="center", vanchor="center"
+            pin: 3, "EXTCLK/XTAL1", "input", -900, 1100, -800, 1100
+            pin: 4, "XTAL2", "input", -900, 1200, -800, 1200
+            pin: 5, "VREF", "io", 900, 1100, 800, 1100
+            pin: 6, "VDDMS", "power_output", 900, 1000, 800, 1000
+            pin: 7, "VDDIF", "power_output", 900, 900, 800, 900
+            pin: 8, "CLKTUNE", "io", 900, 300, 800, 300
+            pin: 9, "VDDCLK", "power_output", 900, 200, 800, 200
+            pin: 10, "VDDSYN", "power_output", 900, 800, 800, 800
+            pin: 11, "VDDVCO", "power_output", 900, 500, 800, 500
+            pin: 12, "VCOTUNE", "io", 900, 600, 800, 600
+            pin: 15, "VDDLNA", "power_input", 300, -1400, 300, -1300
+            pin: 16, "RF_P", "io", 900, -100, 800, -100
+            pin: 17, "RF_N", "io", 900, 0, 800, 0
+            pin: 18, "VDDPA1", "power_input", 0, -1400, 0, -1300
+            pin: 19, "VDDPA2", "power_input", 100, -1400, 100, -1300
+            pin: 20, "VDDREG", "power_output", 900, -600, 800, -600
+            pin: 21, "EXTON", "output", 900, -800, 800, -800
+            pin: 22, "FORCEON", "input", -900, 700, -800, 700
+            pin: 23, "WAKEUP", "input", -900, 800, -800, 800
+            pin: 24, "~{SPICS}", "input", -900, 500, -800, 500
+            pin: 25, "VDDAON", "power_input", -200, -1400, -200, -1300
+            pin: 26, "VDDLDOD", "power_input", -600, -1400, -600, -1300
+            pin: 27, "~{RST}", "io", -900, 900, -800, 900
+            pin: 28, "VDDIOA", "power_input", -400, -1400, -400, -1300
+            pin: 29, "SYNC/GPIO7", "io", -900, -100, -800, -100
+            pin: 30, "GPIO6/EXTRXE/SPIPHA", "io", -900, -200, -800, -200
+            pin: 31, "VDDIO", "power_output", 900, -400, 800, -400
+            pin: 32, "VSSIO", "power_reference", -100, 1400, -100, 1300
+            pin: 33, "GPIO5/EXTTXE/SPIPOL", "io", -900, -300, -800, -300
+            pin: 34, "GPIO4/EXTPA", "io", -900, -400, -800, -400
+            pin: 35, "GPIO3/TXLED", "io", -900, -500, -800, -500
+            pin: 36, "GPIO2/RXLED", "io", -900, -600, -800, -600
+            pin: 37, "GPIO1/SFDLED", "io", -900, -700, -800, -700
+            pin: 38, "GPIO0/RXOKLED", "io", -900, -800, -800, -800
+            pin: 39, "SPIMOSI", "input", -900, 400, -800, 400
+            pin: 40, "SPIMISO", "output", -900, 300, -800, 300
+            pin: 41, "SPICLK", "input", -900, 200, -800, 200
+            pin: 42, "VDDIO", "power_output", 900, -300, 800, -300
+            pin: 44, "VDDDIG", "power_output", 900, -500, 800, -500
+            pin: 45, "IRQ/GPIO8", "io", -900, 0, -800, 0
+            pin: 46, "TESTMODE", "input", 900, 1200, 800, 1200
+            pin: 47, "VDDBATT", "power_input", 700, -1400, 700, -1300
+            pin: 48, "VDDLDOA", "power_input", 500, -1400, 500, -1300
+            pin: 49, "GND", "power_reference", 100, 1400, 100, 1300
+            label: params.refdes, -800, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-48-1EP_6x6mm_P0.4mm_EP4.2x4.2mm"
             description: "Ultra Wideband transceiver, 6.8Mbps data rates, 3.5GHz to 6.5GHz, QFN-48"
@@ -449,13 +449,13 @@ def F115():
         pins: 6
         display: create graphic (params):
             rect: -400, -300, 800, 600
-            pin: 1, output, "PAOUT", 500, -200, 400, -200
-            pin: 2, power, "VSS", 0, 400, 0, 300
-            pin: 3, power, "VDD", 0, -400, 0, -300
-            pin: 4, output, "XTLOUT", -500, 200, -400, 200
-            pin: 5, input, "XTLIN", -500, 0, -400, 0
-            pin: 6, input, "ASK", -500, -200, -400, -200
-            label: params.refdes, -350, -450, anchor="center", vanchor="center"
+            pin: 1, "PAOUT", "output", 500, -200, 400, -200
+            pin: 2, "VSS", "power_reference", 0, 400, 0, 300
+            pin: 3, "VDD", "power_input", 0, -400, 0, -300
+            pin: 4, "XTLOUT", "output", -500, 200, -400, 200
+            pin: 5, "XTLIN", "input", -500, 0, -400, 0
+            pin: 6, "ASK", "input", -500, -200, -400, -200
+            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Synoxo 300-450MHz ASK/OOK Transmitter, +10dBm, 10kbps, Sleep/Wake Function, 1.8-3.6V, SOT-23-6"
@@ -468,23 +468,23 @@ def HMC394LP4():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, input, "A0", -500, 0, -400, 0
-            pin: 2, input, "A1", -500, 100, -400, 100
-            pin: 3, input, "A2", -500, 200, -400, 200
-            pin: 4, input, "A3", -500, 300, -400, 300
-            pin: 5, input, "A4", -500, 400, -400, 400
-            pin: 6, power, "GND", 0, 600, 0, 500
-            pin: 7, power, "VCC", -200, -600, -200, -500
-            pin: 8, power, "VCC", -100, -600, -100, -500
-            pin: 13, input, "~{IN}", -500, -200, -400, -200
-            pin: 14, input, "IN", -500, -400, -400, -400
-            pin: 16, output, "OUT", 500, -400, 400, -400
-            pin: 17, output, "~{OUT}", 500, -200, 400, -200
-            pin: 23, power, "VCC", 100, -600, 100, -500
-            pin: 24, power, "VCC", 200, -600, 200, -500
-            label: params.refdes, -400, -550, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -500, 0, -400, 0
+            pin: 2, "A1", "input", -500, 100, -400, 100
+            pin: 3, "A2", "input", -500, 200, -400, 200
+            pin: 4, "A3", "input", -500, 300, -400, 300
+            pin: 5, "A4", "input", -500, 400, -400, 400
+            pin: 6, "GND", "power_reference", 0, 600, 0, 500
+            pin: 7, "VCC", "power_input", -200, -600, -200, -500
+            pin: 8, "VCC", "power_input", -100, -600, -100, -500
+            pin: 13, "~{IN}", "input", -500, -200, -400, -200
+            pin: 14, "IN", "input", -500, -400, -400, -400
+            pin: 16, "OUT", "output", 500, -400, 400, -400
+            pin: 17, "~{OUT}", "output", 500, -200, 400, -200
+            pin: 23, "VCC", "power_input", 100, -600, 100, -500
+            pin: 24, "VCC", "power_input", 200, -600, 200, -500
+            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.8x2.8mm"
             description: "GaAs HBT Programmable 5-bit Counter, DC - 2.2 GHz, QFN-24-1EP"
@@ -497,18 +497,18 @@ def HMC431():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             arc: -235, -110.107, 25, 0.244, 179.756
             arc: -185, -109.893, 25, 180.244, 359.756
             arc: -135, -110.107, 25, 0.244, 179.756
             arc: -85, -109.893, 25, 180.244, 359.756
-            pin: 1, "NC", -400, 100, -300, 100
-            pin: 15, power, "GND", 0, 300, 0, 200
-            pin: 16, output, "RFOUT", 400, 0, 300, 0
-            pin: 20, power, "VCC", 0, -300, 0, -200
-            pin: 22, input, "VTUNE", -400, 0, -300, 0
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "NC", "passive", -400, 100, -300, 100
+            pin: 15, "GND", "power_reference", 0, 300, 0, 200
+            pin: 16, "RFOUT", "output", 400, 0, 300, 0
+            pin: 20, "VCC", "power_input", 0, -300, 0, -200
+            pin: 22, "VTUNE", "input", -400, 0, -300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.8x2.8mm"
             description: "5.5-6.1GHz VCO, QFN-24"
@@ -521,13 +521,13 @@ def LATNegative3():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -250, 500, 500
             path: "M", 0, 225, "L", 0, 175, "L", -50, 125, "L", 50, 75, "L", -50, 25, "L", 50, -25, "L", -50, -75, "L", 50, -125, "L", 0, -175, "L", 0, -225
-            pin: 1, power, "GND", -200, 400, -200, 250
-            pin: 2, output, "OUT", 400, 0, 250, 0
-            pin: 4, input, "IN", -400, 0, -250, 0
-            label: params.refdes, -250, -300, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -200, 400, -200, 250
+            pin: 2, "OUT", "output", 400, 0, 250, 0
+            pin: 4, "IN", "input", -400, 0, -250, 0
+            label: params.refdes, -250, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_MMM168_LandPatternPL-225"
             description: "Attenuator, 3dB, 0.5W, DC to 2500 MHz, 50 Ohm, Mini-Circuits MMM168"
@@ -540,16 +540,16 @@ def LRPSNegative2Negative1():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -250, 500, 500
-            lineWidth: 20
+            line_width: 20
             path: "M", -200, 0, "L", 0, 0, "L", 200, -200
             line: 0, 0, 200, 200
-            pin: 1, "GND", -200, 400, -200, 250
-            pin: 3, "PORT2", 400, 200, 200, 200
-            pin: 4, "PORT1", 400, -200, 200, -200
-            pin: 6, "SUM", -400, 0, -200, 0
-            label: params.refdes, -250, -300, anchor="center", vanchor="center"
+            pin: 1, "GND", "passive", -200, 400, -200, 250
+            pin: 3, "PORT2", "passive", 400, 200, 200, 200
+            pin: 4, "PORT1", "passive", 400, -200, 200, -200
+            pin: 6, "SUM", "passive", -400, 0, -200, 0
+            label: params.refdes, -250, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_QQQ130_LandPattern_PL-236_ClockwisePinNumbering"
             description: "Power Splitter/Combiner, 5 to 500 MHz, 50 Ohm"
@@ -562,15 +562,15 @@ def LTC5507ES6():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, input, "~{SHDN}", 400, 100, 300, 100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "V_{OUT}", 400, -100, 300, -100
-            pin: 4, power, "V_{CC}", 0, -300, 0, -200
-            pin: 5, "PCAP", -400, -100, -300, -100
-            pin: 6, input, "RF_{IN}", -400, 100, -300, 100
-            label: params.refdes, -270, -250, anchor="center", vanchor="center"
+            pin: 1, "~{SHDN}", "input", 400, 100, 300, 100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "V_{OUT}", "output", 400, -100, 300, -100
+            pin: 4, "V_{CC}", "power_input", 0, -300, 0, -200
+            pin: 5, "PCAP", "passive", -400, -100, -300, -100
+            pin: 6, "RF_{IN}", "input", -400, 100, -300, 100
+            label: params.refdes, -270, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:TSOT-23-6"
             description: "100kHz to 1GHz RF Power Detector, 2.7..6V supply, TSOT-23-6"
@@ -583,14 +583,14 @@ def MAADSS0008():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 500
-            pin: 1, "RF1", -400, -100, -300, -100
-            pin: 2, "GND", 0, 400, 0, 300
-            pin: 3, "RF2", 400, -100, 300, -100
-            pin: 4, input, "V1", -400, 100, -300, 100
-            pin: 5, input, "V2", -400, 200, -300, 200
-            label: params.refdes, -300, -250, anchor="center", vanchor="center"
+            pin: 1, "RF1", "passive", -400, -100, -300, -100
+            pin: 2, "GND", "passive", 0, 400, 0, 300
+            pin: 3, "RF2", "passive", 400, -100, 300, -100
+            pin: 4, "V1", "input", -400, 100, -300, 100
+            pin: 5, "V2", "input", -400, 200, -300, 200
+            label: params.refdes, -300, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "0-2GHz, 15dB step attenuator, SOT-23-5"
@@ -603,13 +603,13 @@ def MAAVSS0004():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
-            pin: 1, input, "VC", -300, 100, -200, 100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 8, "RF2", 300, -100, 200, -100
-            pin: 14, "RF1", -300, -100, -200, -100
-            label: params.refdes, 0, -350, anchor="center", vanchor="center"
+            pin: 1, "VC", "input", -300, 100, -200, 100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 8, "RF2", "passive", 300, -100, 200, -100
+            pin: 14, "RF1", "passive", -300, -100, -200, -100
+            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "DC-2GHz, 35dB, Voltage Variable Absorptive Attenuator, SOIC-14"
@@ -622,17 +622,17 @@ def MC12080():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -350, 500, 700
-            pin: 1, input, "IN", -400, -100, -250, -100
-            pin: 2, power, "VCC", 0, -500, 0, -350
-            pin: 3, input, "SW1", 400, -200, 250, -200
-            pin: 4, output, "OUT", 400, 200, 250, 200
-            pin: 5, power, "GND", 0, 500, 0, 350
-            pin: 6, input, "SW2", 400, -100, 250, -100
-            pin: 7, input, "SW3", 400, 0, 250, 0
-            pin: 8, input, "~{IN}", -400, 100, -250, 100
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "IN", "input", -400, -100, -250, -100
+            pin: 2, "VCC", "power_input", 0, -500, 0, -350
+            pin: 3, "SW1", "input", 400, -200, 250, -200
+            pin: 4, "OUT", "output", 400, 200, 250, 200
+            pin: 5, "GND", "power_reference", 0, 500, 0, 350
+            pin: 6, "SW2", "input", 400, -100, 250, -100
+            pin: 7, "SW3", "input", 400, 0, 250, 0
+            pin: 8, "~{IN}", "input", -400, 100, -250, 100
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "1.1 GHz Prescaler, divide by 10 20 40 80, SOIC-8"
@@ -645,17 +645,17 @@ def MC12093D():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -350, 500, 700
-            pin: 1, input, "IN", -400, -100, -250, -100
-            pin: 2, power, "VCC", 0, -500, 0, -350
-            pin: 3, input, "SW2", 400, 0, 250, 0
-            pin: 4, output, "OUT", 400, 200, 250, 200
-            pin: 5, power, "GND", 0, 500, 0, 350
-            pin: 6, input, "SW1", 400, -100, 250, -100
-            pin: 7, input, "SB", 400, -200, 250, -200
-            pin: 8, input, "~{IN}", -400, 100, -250, 100
-            label: params.refdes, -200, -400, anchor="center", vanchor="center"
+            pin: 1, "IN", "input", -400, -100, -250, -100
+            pin: 2, "VCC", "power_input", 0, -500, 0, -350
+            pin: 3, "SW2", "input", 400, 0, 250, 0
+            pin: 4, "OUT", "output", 400, 200, 250, 200
+            pin: 5, "GND", "power_reference", 0, 500, 0, 350
+            pin: 6, "SW1", "input", 400, -100, 250, -100
+            pin: 7, "SB", "input", 400, -200, 250, -200
+            pin: 8, "~{IN}", "input", -400, 100, -250, 100
+            label: params.refdes, -200, -400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "/2, /4, /8, 1.1 GHz Low Power Prescaler with Stand‐By Mode, SOIC-8"
@@ -668,19 +668,19 @@ def MICRF112YMM():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 300, -600, "L", -300, -600, "L", -300, 600, "L", 300, 600, "L", 300, -600
-            pin: 1, input, "ASK", -400, -300, -300, -300
-            pin: 2, input, "XTLIN", -400, -100, -300, -100
-            pin: 3, output, "XTLOUT", -400, 0, -300, 0
-            pin: 4, power, "VSS", -100, 700, -100, 600
-            pin: 5, "XTAL_MOD", -400, 200, -300, 200
-            pin: 6, input, "FSK", -400, -400, -300, -400
-            pin: 7, input, "EN", 400, -400, 300, -400
-            pin: 8, power, "VSSPA", 100, 700, 100, 600
-            pin: 9, output, "PAOUT", 400, -100, 300, -100
-            pin: 10, power, "VDD", 0, -700, 0, -600
-            label: params.refdes, -300, -650, anchor="center", vanchor="center"
+            pin: 1, "ASK", "input", -400, -300, -300, -300
+            pin: 2, "XTLIN", "input", -400, -100, -300, -100
+            pin: 3, "XTLOUT", "output", -400, 0, -300, 0
+            pin: 4, "VSS", "power_reference", -100, 700, -100, 600
+            pin: 5, "XTAL_MOD", "passive", -400, 200, -300, 200
+            pin: 6, "FSK", "input", -400, -400, -300, -400
+            pin: 7, "EN", "input", 400, -400, 300, -400
+            pin: 8, "VSSPA", "power_reference", 100, 700, 100, 600
+            pin: 9, "PAOUT", "output", 400, -100, 300, -100
+            pin: 10, "VDD", "power_input", 0, -700, 0, -600
+            label: params.refdes, -300, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "ASK/FSK Transmitter, 1.8-3.6V, 300-450MHz, +10dBm, MSOP-10"
@@ -694,21 +694,21 @@ def MICRF220AYQS():
         pins: 14
         display: create graphic (params):
             path: "M", -300, -600, "L", 300, -600, "L", 300, 600, "L", -300, 600, "L", -300, -600
-            pin: 1, input, "RO1", -400, -300, -300, -300
-            pin: 2, power, "GNDRF", -100, 700, -100, 600
-            pin: 3, input, "ANT", -400, -500, -300, -500
-            pin: 5, power, "VDD", 0, -700, 0, -600
-            pin: 6, input, "SQ", -400, 300, -300, 300
-            pin: 7, input, "SEL0", 400, -100, 300, -100
-            pin: 8, input, "~{SHDN}", 400, 300, 300, 300
-            pin: 9, power, "GND", 100, 700, 100, 600
-            pin: 10, output, "DO", 400, -500, 300, -500
-            pin: 11, input, "SEL1", 400, 0, 300, 0
-            pin: 12, input, "CTH", -400, 0, -300, 0
-            pin: 13, input, "CAGC", -400, 100, -300, 100
-            pin: 14, output, "RSSI", 400, -300, 300, -300
-            pin: 16, output, "RO2", -400, -200, -300, -200
-            label: params.refdes, -300, -650, anchor="center", vanchor="center"
+            pin: 1, "RO1", "input", -400, -300, -300, -300
+            pin: 2, "GNDRF", "power_reference", -100, 700, -100, 600
+            pin: 3, "ANT", "input", -400, -500, -300, -500
+            pin: 5, "VDD", "power_input", 0, -700, 0, -600
+            pin: 6, "SQ", "input", -400, 300, -300, 300
+            pin: 7, "SEL0", "input", 400, -100, 300, -100
+            pin: 8, "~{SHDN}", "input", 400, 300, 300, 300
+            pin: 9, "GND", "power_reference", 100, 700, 100, 600
+            pin: 10, "DO", "output", 400, -500, 300, -500
+            pin: 11, "SEL1", "input", 400, 0, 300, 0
+            pin: 12, "CTH", "input", -400, 0, -300, 0
+            pin: 13, "CAGC", "input", -400, 100, -300, 100
+            pin: 14, "RSSI", "output", 400, -300, 300, -300
+            pin: 16, "RO2", "output", -400, -200, -300, -200
+            label: params.refdes, -300, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:QSOP-16_3.9x4.9mm_P0.635mm"
             description: "ASK Receiver 3.0-3.6V, 300-450MHz, -110dBm, QSOP-16"
@@ -721,33 +721,33 @@ def MRF89XA():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -900, 800, 1800
-            pin: 1, power, "GND", 0, 1000, 0, 900
-            pin: 3, power, "VCORS", -500, 200, -400, 200
-            pin: 4, "VCOTN", -500, 300, -400, 300
-            pin: 5, "VCOTP", -500, 400, -400, 400
-            pin: 6, "PLLN", -500, -400, -400, -400
-            pin: 7, "PLLP", -500, -300, -400, -300
-            pin: 10, "OSC1", -500, -100, -400, -100
-            pin: 11, "OSC2", -500, 0, -400, 0
-            pin: 13, input, "RST/TEST8", 500, 600, 400, 600
-            pin: 14, input, "~{CSCON}", 500, -600, 400, -600
-            pin: 15, input, "~{CSDAT}", 500, -700, 400, -700
-            pin: 16, output, "SDO", 500, -300, 400, -300
-            pin: 17, input, "SDI", 500, -400, 400, -400
-            pin: 18, input, "SCK", 500, -500, 400, -500
-            pin: 19, output, "CLKOUT", 500, 400, 400, 400
-            pin: 20, io, "DATA", 500, 300, 400, 300
-            pin: 21, output, "IRQ0", 500, -100, 400, -100
-            pin: 22, output, "IRQ1", 500, 0, 400, 0
-            pin: 23, output, "PLOCK", 500, 200, 400, 200
-            pin: 26, power, "V_{DD}", 0, -1000, 0, -900
-            pin: 27, power, "AVRS", -500, 600, -400, 600
-            pin: 28, power, "DVRS", -500, 700, -400, 700
-            pin: 29, power, "PARS", -500, -600, -400, -600
-            pin: 31, io, "RFIO", -500, -700, -400, -700
-            label: params.refdes, -350, -950, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 3, "VCORS", "power_output", -500, 200, -400, 200
+            pin: 4, "VCOTN", "passive", -500, 300, -400, 300
+            pin: 5, "VCOTP", "passive", -500, 400, -400, 400
+            pin: 6, "PLLN", "passive", -500, -400, -400, -400
+            pin: 7, "PLLP", "passive", -500, -300, -400, -300
+            pin: 10, "OSC1", "passive", -500, -100, -400, -100
+            pin: 11, "OSC2", "passive", -500, 0, -400, 0
+            pin: 13, "RST/TEST8", "input", 500, 600, 400, 600
+            pin: 14, "~{CSCON}", "input", 500, -600, 400, -600
+            pin: 15, "~{CSDAT}", "input", 500, -700, 400, -700
+            pin: 16, "SDO", "output", 500, -300, 400, -300
+            pin: 17, "SDI", "input", 500, -400, 400, -400
+            pin: 18, "SCK", "input", 500, -500, 400, -500
+            pin: 19, "CLKOUT", "output", 500, 400, 400, 400
+            pin: 20, "DATA", "io", 500, 300, 400, 300
+            pin: 21, "IRQ0", "output", 500, -100, 400, -100
+            pin: 22, "IRQ1", "output", 500, 0, 400, 0
+            pin: 23, "PLOCK", "output", 500, 200, 400, 200
+            pin: 26, "V_{DD}", "power_input", 0, -1000, 0, -900
+            pin: 27, "AVRS", "power_output", -500, 600, -400, 600
+            pin: 28, "DVRS", "power_output", -500, 700, -400, 700
+            pin: 29, "PARS", "power_output", -500, -600, -400, -600
+            pin: 31, "RFIO", "io", -500, -700, -400, -700
+            label: params.refdes, -350, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "Ultra Low-Power, Integrated ISM Band Sub-GHz Transceiver, QFN-32"
@@ -760,36 +760,36 @@ def NRF24L01():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -450, -650, 900, 1300
             rect: 450, 550, 0, 0
-            lineWidth: 10
+            line_width: 10
             line: 0, -175, 0, -50
             circle: 0, -200, 25
             arc: -0.003, -199.997, 111.805, 243.437, 26.563
             arc: 1.289, -201.289, 78.259, 250.372, 19.628
             arc: 1.649, -201.649, 48.379, 268.046, 1.954
-            pin: 1, input, "CE", -600, 0, -450, 0
-            pin: 2, input, "CSN", -600, -200, -450, -200
-            pin: 3, input, "SCK", -600, -300, -450, -300
-            pin: 4, input, "MOSI", -600, -500, -450, -500
-            pin: 5, output, "MISO", -600, -400, -450, -400
-            pin: 6, output, "IRQ", -600, 100, -450, 100
-            pin: 7, power, "VDD", -100, -800, -100, -650
-            pin: 8, power, "VSS", -100, 800, -100, 650
-            pin: 9, "XC2", 600, 500, 450, 500
-            pin: 10, "XC1", 600, 300, 450, 300
-            pin: 11, power, "VDD_PA", 600, -500, 450, -500
-            pin: 12, "ANT1", 600, -300, 450, -300
-            pin: 13, "ANT2", 600, -100, 450, -100
-            pin: 14, power, "VSS", 0, 800, 0, 650
-            pin: 15, power, "VDD", 0, -800, 0, -650
-            pin: 16, "IREF", -600, 300, -450, 300
-            pin: 17, power, "VSS", 100, 800, 100, 650
-            pin: 18, power, "VDD", 100, -800, 100, -650
-            pin: 19, power, "DVDD", -600, 500, -450, 500
-            pin: 20, power, "VSS", 200, 800, 200, 650
-            label: params.refdes, -450, -700, anchor="center", vanchor="center"
+            pin: 1, "CE", "input", -600, 0, -450, 0
+            pin: 2, "CSN", "input", -600, -200, -450, -200
+            pin: 3, "SCK", "input", -600, -300, -450, -300
+            pin: 4, "MOSI", "input", -600, -500, -450, -500
+            pin: 5, "MISO", "output", -600, -400, -450, -400
+            pin: 6, "IRQ", "output", -600, 100, -450, 100
+            pin: 7, "VDD", "power_input", -100, -800, -100, -650
+            pin: 8, "VSS", "power_reference", -100, 800, -100, 650
+            pin: 9, "XC2", "passive", 600, 500, 450, 500
+            pin: 10, "XC1", "passive", 600, 300, 450, 300
+            pin: 11, "VDD_PA", "power_output", 600, -500, 450, -500
+            pin: 12, "ANT1", "passive", 600, -300, 450, -300
+            pin: 13, "ANT2", "passive", 600, -100, 450, -100
+            pin: 14, "VSS", "power_reference", 0, 800, 0, 650
+            pin: 15, "VDD", "power_input", 0, -800, 0, -650
+            pin: 16, "IREF", "passive", -600, 300, -450, 300
+            pin: 17, "VSS", "power_reference", 100, 800, 100, 650
+            pin: 18, "VDD", "power_input", 100, -800, 100, -650
+            pin: 19, "DVDD", "power_output", -600, 500, -450, 500
+            pin: 20, "VSS", "power_reference", 200, 800, 200, 650
+            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
             description: "Ultra low power 2.4GHz RF Transceiver, QFN-20"
@@ -802,22 +802,22 @@ def NRF24L01_Breakout():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -350, -450, 700, 900
             line: 175, -75, 175, 50
             circle: 175, -100, 25
             arc: 174.997, -99.997, 111.805, 243.437, 26.563
             arc: 176.302, -101.302, 78.251, 250.359, 19.641
             arc: 176.649, -101.649, 48.379, 268.046, 1.954
-            pin: 1, power, "GND", 0, 600, 0, 450
-            pin: 2, power, "VCC", 0, -600, 0, -450
-            pin: 3, input, "CE", -500, 200, -350, 200
-            pin: 4, input, "~{CSN}", -500, 0, -350, 0
-            pin: 5, input, "SCK", -500, -100, -350, -100
-            pin: 6, input, "MOSI", -500, -300, -350, -300
-            pin: 7, output, "MISO", -500, -200, -350, -200
-            pin: 8, output, "IRQ", -500, 300, -350, 300
-            label: params.refdes, -350, -500, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 600, 0, 450
+            pin: 2, "VCC", "power_input", 0, -600, 0, -450
+            pin: 3, "CE", "input", -500, 200, -350, 200
+            pin: 4, "~{CSN}", "input", -500, 0, -350, 0
+            pin: 5, "SCK", "input", -500, -100, -350, -100
+            pin: 6, "MOSI", "input", -500, -300, -350, -300
+            pin: 7, "MISO", "output", -500, -200, -350, -200
+            pin: 8, "IRQ", "output", -500, 300, -350, 300
+            label: params.refdes, -350, -500, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:nRF24L01_Breakout"
             description: "Ultra low power 2.4GHz RF Transceiver, Carrier PCB"
@@ -830,7 +830,7 @@ def PAT1220NegativeCNegative0DB():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: -155, -50, -155, -100
             line: -155, 120, 155, 120
@@ -846,7 +846,7 @@ def PAT1220NegativeCNegative0DB():
             pin: 1, -400, -100, -300, -100
             pin: 2, 400, -100, 300, -100
             pin: 3, 0, 300, 0, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Converter:RF_Attenuator_Susumu_PAT1220"
             description: "10GHz RF Attenuator, 50ohm Matched Impedance, 0dB Attenuation, PAT1220"
@@ -859,16 +859,16 @@ def PD4859J5050S2HF():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             line: -100, 0, 0, 0
             line: 0, 0, 100, -50
             line: 0, 0, 100, 50
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, input, "Input", -400, 0, -300, 0
-            pin: 4, output, "Output1", 400, -100, 300, -100
-            pin: 6, output, "Output2", 400, 100, 300, 100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "Input", "input", -400, 0, -300, 0
+            pin: 4, "Output1", "output", 400, -100, 300, -100
+            pin: 6, "Output2", "output", 400, 100, 300, 100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Converter:Anaren_0805_2012Metric-6"
             description: "4.8-5.9GHz Wilkinson Power Divider, Anaren 0805"
@@ -881,13 +881,13 @@ def RMKNegative3Negative451():
     return create component:
         pins: 3
         display: create graphic (params):
-            label: "3x", 0, -150, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "3x", 0, -150, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -250, -250, 500, 500
-            pin: 1, input, "F_IN", -400, 0, -250, 0
-            pin: 2, power, "GND", -200, 400, -200, 250
-            pin: 4, output, "3F_OUT", 400, 0, 250, 0
-            label: params.refdes, -250, -300, anchor="center", vanchor="center"
+            pin: 1, "F_IN", "input", -400, 0, -250, 0
+            pin: 2, "GND", "power_reference", -200, 400, -200, 250
+            pin: 4, "3F_OUT", "output", 400, 0, 250, 0
+            label: params.refdes, -250, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_TT1224_LandPatternPL-258_ClockwisePinNumbering"
             description: "3x Frequency Multiplier, output 300 to 450 MHz, 50 Ohm, Mini-Circuits TT1224"
@@ -900,13 +900,13 @@ def RMKNegative5Negative51():
     return create component:
         pins: 3
         display: create graphic (params):
-            label: "5x", 0, -150, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "5x", 0, -150, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -250, -250, 500, 500
-            pin: 1, input, "F_IN", -400, 0, -250, 0
-            pin: 2, power, "GND", -200, 400, -200, 250
-            pin: 4, output, "5F_OUT", 400, 0, 250, 0
-            label: params.refdes, -250, -300, anchor="center", vanchor="center"
+            pin: 1, "F_IN", "input", -400, 0, -250, 0
+            pin: 2, "GND", "power_reference", -200, 400, -200, 250
+            pin: 4, "5F_OUT", "output", 400, 0, 250, 0
+            label: params.refdes, -250, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_TT1224_LandPatternPL-258_ClockwisePinNumbering"
             description: "5x Frequency Multiplier, Output 37.5 to 52.5 MHz, 50 Ohm, Mini-Circuits TT1224"
@@ -919,21 +919,21 @@ def SE5004L():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -500, 1000, 1000
-            pin: 1, power, "GND", 0, 600, 0, 500
-            pin: 3, input, "RFIN", -600, 300, -500, 300
-            pin: 5, input, "VREF", -600, 100, -500, 100
-            pin: 6, "SP1", -600, -200, -500, -200
-            pin: 7, "SP2", -600, -100, -500, -100
-            pin: 8, power, "VCC2", -100, -600, -100, -500
-            pin: 9, power, "VCC3", 200, -600, 200, -500
-            pin: 10, output, "DET", 600, 0, 500, 0
-            pin: 13, output, "RFOUT", 600, 300, 500, 300
-            pin: 18, power, "VCC3", 300, -600, 300, -500
-            pin: 19, power, "VCC2", 0, -600, 0, -500
-            pin: 20, power, "VCC1", -300, -600, -300, -500
-            label: params.refdes, -450, -550, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "RFIN", "input", -600, 300, -500, 300
+            pin: 5, "VREF", "input", -600, 100, -500, 100
+            pin: 6, "SP1", "passive", -600, -200, -500, -200
+            pin: 7, "SP2", "passive", -600, -100, -500, -100
+            pin: 8, "VCC2", "power_input", -100, -600, -100, -500
+            pin: 9, "VCC3", "power_input", 200, -600, 200, -500
+            pin: 10, "DET", "output", 600, 0, 500, 0
+            pin: 13, "RFOUT", "output", 600, 300, 500, 300
+            pin: 18, "VCC3", "power_input", 300, -600, 300, -500
+            pin: 19, "VCC2", "power_input", 0, -600, 0, -500
+            pin: 20, "VCC1", "power_input", -300, -600, -300, -500
+            label: params.refdes, -450, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
             description: "5 GHz, 26dBm Power Amplifier with Power Detector, QFN-20"
@@ -946,31 +946,31 @@ def SX1231IMLTRT():
     return create component:
         pins: 22
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -700, 1200, 1400
-            pin: 1, power, "VBAT1", -100, -800, -100, -700
-            pin: 2, power, "VR_ANA", 700, 300, 600, 300
-            pin: 3, power, "VR_DIG", 700, 400, 600, 400
-            pin: 4, input, "XTA", 700, 0, 600, 0
-            pin: 5, input, "XTB", 700, 100, 600, 100
-            pin: 6, input, "RESET", -700, 600, -600, 600
-            pin: 7, io, "DIO0", -700, -100, -600, -100
-            pin: 8, io, "DIO1/DCLK", -700, 0, -600, 0
-            pin: 9, io, "DIO2/DATA", -700, 100, -600, 100
-            pin: 10, io, "DIO3", -700, 200, -600, 200
-            pin: 11, io, "DIO4", -700, 300, -600, 300
-            pin: 12, io, "DIO5", -700, 400, -600, 400
-            pin: 13, power, "VBAT2", 100, -800, 100, -700
-            pin: 14, power, "GND", 0, 800, 0, 700
-            pin: 15, input, "SCK", -700, -600, -600, -600
-            pin: 16, output, "MISO", -700, -500, -600, -500
-            pin: 17, input, "MOSI", -700, -400, -600, -400
-            pin: 18, input, "NSS", -700, -300, -600, -300
-            pin: 19, output, "RXTX", 700, -200, 600, -200
-            pin: 21, io, "RFIO", 700, -400, 600, -400
-            pin: 23, output, "PA_BOOST", 700, -600, 600, -600
-            pin: 24, power, "VR_PA", 700, 500, 600, 500
-            label: params.refdes, -500, -750, anchor="center", vanchor="center"
+            pin: 1, "VBAT1", "power_input", -100, -800, -100, -700
+            pin: 2, "VR_ANA", "power_output", 700, 300, 600, 300
+            pin: 3, "VR_DIG", "power_output", 700, 400, 600, 400
+            pin: 4, "XTA", "input", 700, 0, 600, 0
+            pin: 5, "XTB", "input", 700, 100, 600, 100
+            pin: 6, "RESET", "input", -700, 600, -600, 600
+            pin: 7, "DIO0", "io", -700, -100, -600, -100
+            pin: 8, "DIO1/DCLK", "io", -700, 0, -600, 0
+            pin: 9, "DIO2/DATA", "io", -700, 100, -600, 100
+            pin: 10, "DIO3", "io", -700, 200, -600, 200
+            pin: 11, "DIO4", "io", -700, 300, -600, 300
+            pin: 12, "DIO5", "io", -700, 400, -600, 400
+            pin: 13, "VBAT2", "power_input", 100, -800, 100, -700
+            pin: 14, "GND", "power_reference", 0, 800, 0, 700
+            pin: 15, "SCK", "input", -700, -600, -600, -600
+            pin: 16, "MISO", "output", -700, -500, -600, -500
+            pin: 17, "MOSI", "input", -700, -400, -600, -400
+            pin: 18, "NSS", "input", -700, -300, -600, -300
+            pin: 19, "RXTX", "output", 700, -200, 600, -200
+            pin: 21, "RFIO", "io", 700, -400, 600, -400
+            pin: 23, "PA_BOOST", "output", 700, -600, 600, -600
+            pin: 24, "VR_PA", "power_output", 700, 500, 600, 500
+            label: params.refdes, -500, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-24-1EP_5x5mm_P0.65mm_EP3.25x3.25mm"
             description: "Low Power Integrated UHF Transceiver, QFN-24"
@@ -983,30 +983,30 @@ def SX1262IMLTRT():
     return create component:
         pins: 21
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, power, "VDD_IN", -200, -1100, -200, -1000
-            pin: 2, power, "GND", 0, 1100, 0, 1000
-            pin: 3, io, "XTA", -600, -600, -500, -600
-            pin: 4, io, "XTB", -600, -500, -500, -500
-            pin: 6, io, "DIO3", -600, 100, -500, 100
-            pin: 7, power, "VREG", 600, -600, 500, -600
-            pin: 9, power, "DCC_SW", 600, -500, 500, -500
-            pin: 10, power, "VBAT", -100, -1100, -100, -1000
-            pin: 11, power, "VBAT_IO", 200, -1100, 200, -1000
-            pin: 12, io, "DIO2", -600, 0, -500, 0
-            pin: 13, io, "DIO1", -600, -100, -500, -100
-            pin: 14, output, "BUSY", 600, 800, 500, 800
-            pin: 15, input, "~{RESET}", -600, -400, -500, -400
-            pin: 16, io, "MISO", -600, 600, -500, 600
-            pin: 17, input, "MOSI", -600, 700, -500, 700
-            pin: 18, input, "SCK", -600, 500, -500, 500
-            pin: 19, input, "NSS", -600, 800, -500, 800
-            pin: 21, input, "RFI_P", 600, 200, 500, 200
-            pin: 22, input, "RFI_N", 600, 100, 500, 100
-            pin: 23, output, "RFO", 600, 0, 500, 0
-            pin: 24, power, "VR_PA", 600, -300, 500, -300
-            label: params.refdes, 550, -950, anchor="center", vanchor="center"
+            pin: 1, "VDD_IN", "power_input", -200, -1100, -200, -1000
+            pin: 2, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 3, "XTA", "io", -600, -600, -500, -600
+            pin: 4, "XTB", "io", -600, -500, -500, -500
+            pin: 6, "DIO3", "io", -600, 100, -500, 100
+            pin: 7, "VREG", "power_output", 600, -600, 500, -600
+            pin: 9, "DCC_SW", "power_output", 600, -500, 500, -500
+            pin: 10, "VBAT", "power_input", -100, -1100, -100, -1000
+            pin: 11, "VBAT_IO", "power_input", 200, -1100, 200, -1000
+            pin: 12, "DIO2", "io", -600, 0, -500, 0
+            pin: 13, "DIO1", "io", -600, -100, -500, -100
+            pin: 14, "BUSY", "output", 600, 800, 500, 800
+            pin: 15, "~{RESET}", "input", -600, -400, -500, -400
+            pin: 16, "MISO", "io", -600, 600, -500, 600
+            pin: 17, "MOSI", "input", -600, 700, -500, 700
+            pin: 18, "SCK", "input", -600, 500, -500, 500
+            pin: 19, "NSS", "input", -600, 800, -500, 800
+            pin: 21, "RFI_P", "input", 600, 200, 500, 200
+            pin: 22, "RFI_N", "input", 600, 100, 500, 100
+            pin: 23, "RFO", "output", 600, 0, 500, 0
+            pin: 24, "VR_PA", "power_output", 600, -300, 500, -300
+            label: params.refdes, 550, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
             description: "150 MHz to 960 MHz Low Power Long Range Transceiver, 22dBm output power, spreading factor from 5 to 12, LoRA, QFN-24"
@@ -1019,33 +1019,33 @@ def SX1272():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, power, "VBAT1", -200, -1100, -200, -1000
-            pin: 2, power, "VR_ANA", 100, -1100, 100, -1000
-            pin: 3, power, "VR_DIG", 200, -1100, 200, -1000
-            pin: 4, io, "XTA", -600, -600, -500, -600
-            pin: 5, io, "XTB", -600, -500, -500, -500
-            pin: 6, input, "~{RESET}", -600, -400, -500, -400
-            pin: 9, io, "DIO0", -600, -200, -500, -200
-            pin: 10, io, "DIO1", -600, -100, -500, -100
-            pin: 11, io, "DIO2", -600, 0, -500, 0
-            pin: 12, io, "DIO3", -600, 100, -500, 100
-            pin: 13, io, "DIO4", -600, 200, -500, 200
-            pin: 14, io, "DIO5", -600, 300, -500, 300
-            pin: 15, power, "VBAT2", -100, -1100, -100, -1000
-            pin: 16, power, "GND", 0, 1100, 0, 1000
-            pin: 17, input, "SCK", -600, 500, -500, 500
-            pin: 18, output, "MISO", -600, 600, -500, 600
-            pin: 19, input, "MOSI", -600, 700, -500, 700
-            pin: 20, input, "NSS", -600, 800, -500, 800
-            pin: 21, output, "RF_MOD", 600, 700, 500, 700
-            pin: 23, output, "RXTX", 600, 600, 500, 600
-            pin: 24, output, "RFO", 600, 0, 500, 0
-            pin: 25, input, "RFI", 600, 100, 500, 100
-            pin: 27, power, "PA_BOOST", 600, -400, 500, -400
-            pin: 28, power, "VR_PA", 600, -300, 500, -300
-            label: params.refdes, 550, -950, anchor="center", vanchor="center"
+            pin: 1, "VBAT1", "power_input", -200, -1100, -200, -1000
+            pin: 2, "VR_ANA", "power_input", 100, -1100, 100, -1000
+            pin: 3, "VR_DIG", "power_input", 200, -1100, 200, -1000
+            pin: 4, "XTA", "io", -600, -600, -500, -600
+            pin: 5, "XTB", "io", -600, -500, -500, -500
+            pin: 6, "~{RESET}", "input", -600, -400, -500, -400
+            pin: 9, "DIO0", "io", -600, -200, -500, -200
+            pin: 10, "DIO1", "io", -600, -100, -500, -100
+            pin: 11, "DIO2", "io", -600, 0, -500, 0
+            pin: 12, "DIO3", "io", -600, 100, -500, 100
+            pin: 13, "DIO4", "io", -600, 200, -500, 200
+            pin: 14, "DIO5", "io", -600, 300, -500, 300
+            pin: 15, "VBAT2", "power_input", -100, -1100, -100, -1000
+            pin: 16, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 17, "SCK", "input", -600, 500, -500, 500
+            pin: 18, "MISO", "output", -600, 600, -500, 600
+            pin: 19, "MOSI", "input", -600, 700, -500, 700
+            pin: 20, "NSS", "input", -600, 800, -500, 800
+            pin: 21, "RF_MOD", "output", 600, 700, 500, 700
+            pin: 23, "RXTX", "output", 600, 600, 500, 600
+            pin: 24, "RFO", "output", 600, 0, 500, 0
+            pin: 25, "RFI", "input", 600, 100, 500, 100
+            pin: 27, "PA_BOOST", "power_output", 600, -400, 500, -400
+            pin: 28, "VR_PA", "power_output", 600, -300, 500, -300
+            label: params.refdes, 550, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.8x4.8mm"
             description: "860 MHz to 1020 MHz Low Power Long Range Transceiver, spreading factor from 6 to 12, LoRA, QFN-28"
@@ -1058,35 +1058,35 @@ def SX1276():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, input, "RFI_LF", 600, 100, 500, 100
-            pin: 2, power, "VR_ANA", 100, -1100, 100, -1000
-            pin: 3, power, "VBAT_ANA", -200, -1100, -200, -1000
-            pin: 4, power, "VR_DIG", 200, -1100, 200, -1000
-            pin: 5, io, "XTA", -600, -600, -500, -600
-            pin: 6, io, "XTB", -600, -500, -500, -500
-            pin: 7, input, "~{RESET}", -600, -400, -500, -400
-            pin: 8, io, "DIO0", -600, -200, -500, -200
-            pin: 9, io, "DIO1", -600, -100, -500, -100
-            pin: 10, io, "DIO2", -600, 0, -500, 0
-            pin: 11, io, "DIO3", -600, 100, -500, 100
-            pin: 12, io, "DIO4", -600, 200, -500, 200
-            pin: 13, io, "DIO5", -600, 300, -500, 300
-            pin: 14, power, "VBAT_DIG", -100, -1100, -100, -1000
-            pin: 15, power, "GND", 0, 1100, 0, 1000
-            pin: 16, input, "SCK", -600, 500, -500, 500
-            pin: 17, output, "MISO", -600, 600, -500, 600
-            pin: 18, input, "MOSI", -600, 700, -500, 700
-            pin: 19, input, "NSS", -600, 800, -500, 800
-            pin: 20, output, "RXTX/RF_MOD", 600, 600, 500, 600
-            pin: 21, input, "RFI_HF", 600, 300, 500, 300
-            pin: 22, output, "RFO_HF", 600, 200, 500, 200
-            pin: 24, power, "VBAT_RF", 0, -1100, 0, -1000
-            pin: 25, power, "VR_PA", 600, -300, 500, -300
-            pin: 27, power, "PA_BOOST", 600, -400, 500, -400
-            pin: 28, output, "RFO_LF", 600, 0, 500, 0
-            label: params.refdes, 550, -950, anchor="center", vanchor="center"
+            pin: 1, "RFI_LF", "input", 600, 100, 500, 100
+            pin: 2, "VR_ANA", "power_input", 100, -1100, 100, -1000
+            pin: 3, "VBAT_ANA", "power_input", -200, -1100, -200, -1000
+            pin: 4, "VR_DIG", "power_input", 200, -1100, 200, -1000
+            pin: 5, "XTA", "io", -600, -600, -500, -600
+            pin: 6, "XTB", "io", -600, -500, -500, -500
+            pin: 7, "~{RESET}", "input", -600, -400, -500, -400
+            pin: 8, "DIO0", "io", -600, -200, -500, -200
+            pin: 9, "DIO1", "io", -600, -100, -500, -100
+            pin: 10, "DIO2", "io", -600, 0, -500, 0
+            pin: 11, "DIO3", "io", -600, 100, -500, 100
+            pin: 12, "DIO4", "io", -600, 200, -500, 200
+            pin: 13, "DIO5", "io", -600, 300, -500, 300
+            pin: 14, "VBAT_DIG", "power_input", -100, -1100, -100, -1000
+            pin: 15, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 16, "SCK", "input", -600, 500, -500, 500
+            pin: 17, "MISO", "output", -600, 600, -500, 600
+            pin: 18, "MOSI", "input", -600, 700, -500, 700
+            pin: 19, "NSS", "input", -600, 800, -500, 800
+            pin: 20, "RXTX/RF_MOD", "output", 600, 600, 500, 600
+            pin: 21, "RFI_HF", "input", 600, 300, 500, 300
+            pin: 22, "RFO_HF", "output", 600, 200, 500, 200
+            pin: 24, "VBAT_RF", "power_input", 0, -1100, 0, -1000
+            pin: 25, "VR_PA", "power_output", 600, -300, 500, -300
+            pin: 27, "PA_BOOST", "power_output", 600, -400, 500, -400
+            pin: 28, "RFO_LF", "output", 600, 0, 500, 0
+            label: params.refdes, 550, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.8x4.8mm"
             description: "137 MHz to 1020 MHz Low Power Long Range Transceiver, spreading factor from 6 to 12, LoRA, QFN-28"
@@ -1099,33 +1099,33 @@ def SX1278():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            pin: 1, input, "RFI_LF", 600, 100, 500, 100
-            pin: 2, power, "VR_ANA", 100, -1100, 100, -1000
-            pin: 3, power, "VBAT_ANA", -200, -1100, -200, -1000
-            pin: 4, power, "VR_DIG", 200, -1100, 200, -1000
-            pin: 5, io, "XTA", -600, -600, -500, -600
-            pin: 6, io, "XTB", -600, -500, -500, -500
-            pin: 7, input, "~{RESET}", -600, -400, -500, -400
-            pin: 8, io, "DIO0", -600, -200, -500, -200
-            pin: 9, io, "DIO1", -600, -100, -500, -100
-            pin: 10, io, "DIO2", -600, 0, -500, 0
-            pin: 11, io, "DIO3", -600, 100, -500, 100
-            pin: 12, io, "DIO4", -600, 200, -500, 200
-            pin: 13, io, "DIO5", -600, 300, -500, 300
-            pin: 14, power, "VBAT_DIG", -100, -1100, -100, -1000
-            pin: 15, power, "GND", 0, 1100, 0, 1000
-            pin: 16, input, "SCK", -600, 500, -500, 500
-            pin: 17, output, "MISO", -600, 600, -500, 600
-            pin: 18, input, "MOSI", -600, 700, -500, 700
-            pin: 19, input, "NSS", -600, 800, -500, 800
-            pin: 20, output, "RXTX/RF_MOD", 600, 600, 500, 600
-            pin: 24, power, "VBAT_RF", 0, -1100, 0, -1000
-            pin: 25, power, "VR_PA", 600, -300, 500, -300
-            pin: 27, power, "PA_BOOST", 600, -400, 500, -400
-            pin: 28, output, "RFO_LF", 600, 0, 500, 0
-            label: params.refdes, 550, -950, anchor="center", vanchor="center"
+            pin: 1, "RFI_LF", "input", 600, 100, 500, 100
+            pin: 2, "VR_ANA", "power_input", 100, -1100, 100, -1000
+            pin: 3, "VBAT_ANA", "power_input", -200, -1100, -200, -1000
+            pin: 4, "VR_DIG", "power_input", 200, -1100, 200, -1000
+            pin: 5, "XTA", "io", -600, -600, -500, -600
+            pin: 6, "XTB", "io", -600, -500, -500, -500
+            pin: 7, "~{RESET}", "input", -600, -400, -500, -400
+            pin: 8, "DIO0", "io", -600, -200, -500, -200
+            pin: 9, "DIO1", "io", -600, -100, -500, -100
+            pin: 10, "DIO2", "io", -600, 0, -500, 0
+            pin: 11, "DIO3", "io", -600, 100, -500, 100
+            pin: 12, "DIO4", "io", -600, 200, -500, 200
+            pin: 13, "DIO5", "io", -600, 300, -500, 300
+            pin: 14, "VBAT_DIG", "power_input", -100, -1100, -100, -1000
+            pin: 15, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 16, "SCK", "input", -600, 500, -500, 500
+            pin: 17, "MISO", "output", -600, 600, -500, 600
+            pin: 18, "MOSI", "input", -600, 700, -500, 700
+            pin: 19, "NSS", "input", -600, 800, -500, 800
+            pin: 20, "RXTX/RF_MOD", "output", 600, 600, 500, 600
+            pin: 24, "VBAT_RF", "power_input", 0, -1100, 0, -1000
+            pin: 25, "VR_PA", "power_output", 600, -300, 500, -300
+            pin: 27, "PA_BOOST", "power_output", 600, -400, 500, -400
+            pin: 28, "RFO_LF", "output", 600, 0, 500, 0
+            label: params.refdes, 550, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.8x4.8mm"
             description: "137 MHz to 525 MHz Low Power Long Range Transceiver, spreading factor from 6 to 12, LoRA, QFN-28"
@@ -1138,17 +1138,17 @@ def SYPDNegative2():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -250, 500, 500
-            lineWidth: 5
+            line_width: 5
             line: -125, 150, 125, -150
             line: 150, 125, -125, -150
             circle: 0, 0, 200
-            pin: 1, input, "RF1", -400, 0, -200, 0
-            pin: 2, input, "RF2", 400, 0, 200, 0
-            pin: 3, output, "DC", 0, 400, 0, 200
-            pin: 4, power, "GND", -200, 400, -200, 250
-            label: params.refdes, -250, -300, anchor="center", vanchor="center"
+            pin: 1, "RF1", "input", -400, 0, -200, 0
+            pin: 2, "RF2", "input", 400, 0, 200, 0
+            pin: 3, "DC", "output", 0, 400, 0, 200
+            pin: 4, "GND", "power_reference", -200, 400, -200, 250
+            label: params.refdes, -250, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_TTT167_LandPatternPL-079"
             description: "Phase Detector, 10 to 200 MHz, 50 Ohm, Mini-Cicuits TTT167"
@@ -1161,19 +1161,19 @@ def Si4012NegativeC1001xT():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, input, "XTAL", -400, 300, -300, 300
-            pin: 2, power, "GND", 0, 600, 0, 500
-            pin: 3, output, "TXM", 400, -200, 300, -200
-            pin: 4, output, "TXP", 400, -300, 300, -300
-            pin: 5, power, "VDD", 0, -600, 0, -500
-            pin: 6, output, "LED", 400, 300, 300, 300
-            pin: 7, output, "~{IRQ}", -400, 0, -300, 0
-            pin: 8, input, "SDN", -400, 100, -300, 100
-            pin: 9, input, "SCL", -400, -300, -300, -300
-            pin: 10, io, "SDA", -400, -200, -300, -200
-            label: params.refdes, -260, -560, anchor="center", vanchor="center"
+            pin: 1, "XTAL", "input", -400, 300, -300, 300
+            pin: 2, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "TXM", "output", 400, -200, 300, -200
+            pin: 4, "TXP", "output", 400, -300, 300, -300
+            pin: 5, "VDD", "power_input", 0, -600, 0, -500
+            pin: 6, "LED", "output", 400, 300, 300, 300
+            pin: 7, "~{IRQ}", "open_collector", -400, 0, -300, 0
+            pin: 8, "SDN", "input", -400, 100, -300, 100
+            pin: 9, "SCL", "input", -400, -300, -300, -300
+            pin: 10, "SDA", "io", -400, -200, -300, -200
+            label: params.refdes, -260, -560, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "Crystal-Less FSK/OOK RF Transmitter, -13dBm to +10dBm, 27-960 MHz, MSOP-10"
@@ -1188,26 +1188,26 @@ def Si4460():
         display: create graphic (params):
             rect: -300, -600, 600, 1200
             rect: 400, 600, 0, 0
-            pin: 1, input, "SDN", -400, -500, -300, -500
-            pin: 2, input, "RXp", 400, -100, 300, -100
-            pin: 3, input, "RXn", 400, 0, 300, 0
-            pin: 4, output, "TX", 400, -500, 300, -500
-            pin: 6, power, "VDD", 0, -700, 0, -600
-            pin: 7, output, "TXRAMP", 400, -300, 300, -300
-            pin: 8, power, "VDD", 100, -700, 100, -600
-            pin: 9, io, "GPIO0", 400, 200, 300, 200
-            pin: 10, io, "GPIO1", 400, 300, 300, 300
-            pin: 11, output, "~{IRQ}", -400, 500, -300, 500
-            pin: 12, input, "SCLK", -400, 100, -300, 100
-            pin: 13, output, "SDO", -400, 300, -300, 300
-            pin: 14, input, "SDI", -400, 200, -300, 200
-            pin: 15, input, "~{SEL}", -400, 400, -300, 400
-            pin: 16, "XOUT", -400, -100, -300, -100
-            pin: 17, input, "XIN", -400, -300, -300, -300
-            pin: 18, power, "GND", 0, 700, 0, 600
-            pin: 19, io, "GPIO2", 400, 400, 300, 400
-            pin: 20, io, "GPIO3", 400, 500, 300, 500
-            label: params.refdes, -250, -650, anchor="center", vanchor="center"
+            pin: 1, "SDN", "input", -400, -500, -300, -500
+            pin: 2, "RXp", "input", 400, -100, 300, -100
+            pin: 3, "RXn", "input", 400, 0, 300, 0
+            pin: 4, "TX", "output", 400, -500, 300, -500
+            pin: 6, "VDD", "power_input", 0, -700, 0, -600
+            pin: 7, "TXRAMP", "output", 400, -300, 300, -300
+            pin: 8, "VDD", "power_input", 100, -700, 100, -600
+            pin: 9, "GPIO0", "io", 400, 200, 300, 200
+            pin: 10, "GPIO1", "io", 400, 300, 300, 300
+            pin: 11, "~{IRQ}", "open_collector", -400, 500, -300, 500
+            pin: 12, "SCLK", "input", -400, 100, -300, 100
+            pin: 13, "SDO", "output", -400, 300, -300, 300
+            pin: 14, "SDI", "input", -400, 200, -300, 200
+            pin: 15, "~{SEL}", "input", -400, 400, -300, 400
+            pin: 16, "XOUT", "passive", -400, -100, -300, -100
+            pin: 17, "XIN", "input", -400, -300, -300, -300
+            pin: 18, "GND", "power_reference", 0, 700, 0, 600
+            pin: 19, "GPIO2", "io", 400, 400, 300, 400
+            pin: 20, "GPIO3", "io", 400, 500, 300, 500
+            label: params.refdes, -250, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm_ThermalVias"
             description: "High-Performance, Low-Current Sub-GHz Transceiver, +13dBm, Major bands 142-1050 MHz, QFN-20"
@@ -1220,17 +1220,17 @@ def TCPNegative2Negative10X():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -250, 500, 500
-            lineWidth: 20
+            line_width: 20
             path: "M", -200, 0, "L", 0, 0, "L", 200, -200
             line: 0, 0, 200, 200
-            pin: 1, "GND", -200, 400, -200, 250
-            pin: 3, "PORT1", 400, -200, 200, -200
-            pin: 4, "PORT2", 400, 200, 200, 200
-            pin: 5, "CON", -400, -100, -250, -100
-            pin: 6, "SUM", -400, 0, -200, 0
-            label: params.refdes, -250, -300, anchor="center", vanchor="center"
+            pin: 1, "GND", "passive", -200, 400, -200, 250
+            pin: 3, "PORT1", "passive", 400, -200, 200, -200
+            pin: 4, "PORT2", "passive", 400, 200, 200, 200
+            pin: 5, "CON", "passive", -400, -100, -250, -100
+            pin: 6, "SUM", "passive", -400, 0, -200, 0
+            label: params.refdes, -250, -300, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Mini-Circuits:Mini-Circuits_DB1627"
             description: "Power splitter combiner, 5 to 1000 MHz, 2 way 0-degree, 50 ohm, Mini-Circuits DB1627"

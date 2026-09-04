@@ -5,54 +5,54 @@ def FE310NegativeG000():
     return create component:
         pins: 45
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -1000, -1100, 2000, 2200
-            pin: 1, io, "QSPI_DQ_3", -1100, 100, -1000, 100
-            pin: 2, io, "QSPI_DQ_2", -1100, 0, -1000, 0
-            pin: 3, io, "QSPI_DQ_1", -1100, -100, -1000, -100
-            pin: 4, io, "QSPI_DQ_0", -1100, -200, -1000, -200
-            pin: 5, output, "~{QSPI_CS}", -1100, 200, -1000, 200
-            pin: 6, power, "VDD", 0, -1200, 0, -1100
-            pin: 7, power, "PLL_AVDD", 400, -1200, 400, -1100
-            pin: 8, power, "PLL_AVSS", 200, 1200, 200, 1100
-            pin: 9, input, "XTAL_XI", -1100, -1000, -1000, -1000
-            pin: 10, output, "XTAL_XO", -1100, -900, -1000, -900
-            pin: 11, power, "IVDD", 100, -1200, 100, -1100
-            pin: 12, power, "OTP_AIVDD", 300, -1200, 300, -1100
-            pin: 13, input, "JTAG_TCK", -1100, -700, -1000, -700
-            pin: 14, output, "JTAG_TDO", -1100, -600, -1000, -600
-            pin: 15, input, "JTAG_TMS", -1100, -500, -1000, -500
-            pin: 16, input, "JTAG_TDI", -1100, -400, -1000, -400
-            pin: 17, output, "AON_PMU_OUT_1", -1100, 600, -1000, 600
-            pin: 18, input, "~{AON_PMU_DWAKEUP}", -1100, 700, -1000, 700
-            pin: 19, power, "AON_IVDD", -200, -1200, -200, -1100
-            pin: 20, input, "AON_PSD_LFALTCLK", -1100, 900, -1000, 900
-            pin: 21, input, "AON_PSD_LFCLKSEL", -1100, 1000, -1000, 1000
-            pin: 22, output, "AON_PMU_OUT_0", -1100, 500, -1000, 500
-            pin: 23, power, "AON_VDD", -300, -1200, -300, -1100
-            pin: 24, input, "~{AON_ERST}", -1100, 800, -1000, 800
-            pin: 25, io, "GPIO_0", 1100, -900, 1000, -900
-            pin: 26, io, "GPIO_1", 1100, -800, 1000, -800
-            pin: 27, io, "GPIO_2", 1100, -700, 1000, -700
-            pin: 28, io, "GPIO_3", 1100, -600, 1000, -600
-            pin: 29, io, "GPIO_4", 1100, -500, 1000, -500
-            pin: 31, io, "GPIO_5", 1100, -400, 1000, -400
-            pin: 33, io, "GPIO_9", 1100, -300, 1000, -300
-            pin: 34, io, "GPIO_10", 1100, -200, 1000, -200
-            pin: 35, io, "GPIO_11", 1100, -100, 1000, -100
-            pin: 36, io, "GPIO_12", 1100, 0, 1000, 0
-            pin: 37, io, "GPIO_13", 1100, 100, 1000, 100
-            pin: 38, io, "GPIO_16", 1100, 200, 1000, 200
-            pin: 39, io, "GPIO_17", 1100, 300, 1000, 300
-            pin: 40, io, "GPIO_18", 1100, 400, 1000, 400
-            pin: 41, io, "GPIO_19", 1100, 500, 1000, 500
-            pin: 42, io, "GPIO_20", 1100, 600, 1000, 600
-            pin: 43, io, "GPIO_21", 1100, 700, 1000, 700
-            pin: 44, io, "GPIO_22", 1100, 800, 1000, 800
-            pin: 45, io, "GPIO_23", 1100, 900, 1000, 900
-            pin: 48, output, "QSPI_SCK", -1100, 300, -1000, 300
-            pin: 49, power, "GND", 0, 1200, 0, 1100
-            label: params.refdes, -1000, -1150, anchor="center", vanchor="center"
+            pin: 1, "QSPI_DQ_3", "io", -1100, 100, -1000, 100
+            pin: 2, "QSPI_DQ_2", "io", -1100, 0, -1000, 0
+            pin: 3, "QSPI_DQ_1", "io", -1100, -100, -1000, -100
+            pin: 4, "QSPI_DQ_0", "io", -1100, -200, -1000, -200
+            pin: 5, "~{QSPI_CS}", "output", -1100, 200, -1000, 200
+            pin: 6, "VDD", "power_input", 0, -1200, 0, -1100
+            pin: 7, "PLL_AVDD", "power_input", 400, -1200, 400, -1100
+            pin: 8, "PLL_AVSS", "power_input", 200, 1200, 200, 1100
+            pin: 9, "XTAL_XI", "input", -1100, -1000, -1000, -1000
+            pin: 10, "XTAL_XO", "output", -1100, -900, -1000, -900
+            pin: 11, "IVDD", "power_input", 100, -1200, 100, -1100
+            pin: 12, "OTP_AIVDD", "power_input", 300, -1200, 300, -1100
+            pin: 13, "JTAG_TCK", "input", -1100, -700, -1000, -700
+            pin: 14, "JTAG_TDO", "output", -1100, -600, -1000, -600
+            pin: 15, "JTAG_TMS", "input", -1100, -500, -1000, -500
+            pin: 16, "JTAG_TDI", "input", -1100, -400, -1000, -400
+            pin: 17, "AON_PMU_OUT_1", "output", -1100, 600, -1000, 600
+            pin: 18, "~{AON_PMU_DWAKEUP}", "input", -1100, 700, -1000, 700
+            pin: 19, "AON_IVDD", "power_input", -200, -1200, -200, -1100
+            pin: 20, "AON_PSD_LFALTCLK", "input", -1100, 900, -1000, 900
+            pin: 21, "AON_PSD_LFCLKSEL", "input", -1100, 1000, -1000, 1000
+            pin: 22, "AON_PMU_OUT_0", "output", -1100, 500, -1000, 500
+            pin: 23, "AON_VDD", "power_input", -300, -1200, -300, -1100
+            pin: 24, "~{AON_ERST}", "input", -1100, 800, -1000, 800
+            pin: 25, "GPIO_0", "io", 1100, -900, 1000, -900
+            pin: 26, "GPIO_1", "io", 1100, -800, 1000, -800
+            pin: 27, "GPIO_2", "io", 1100, -700, 1000, -700
+            pin: 28, "GPIO_3", "io", 1100, -600, 1000, -600
+            pin: 29, "GPIO_4", "io", 1100, -500, 1000, -500
+            pin: 31, "GPIO_5", "io", 1100, -400, 1000, -400
+            pin: 33, "GPIO_9", "io", 1100, -300, 1000, -300
+            pin: 34, "GPIO_10", "io", 1100, -200, 1000, -200
+            pin: 35, "GPIO_11", "io", 1100, -100, 1000, -100
+            pin: 36, "GPIO_12", "io", 1100, 0, 1000, 0
+            pin: 37, "GPIO_13", "io", 1100, 100, 1000, 100
+            pin: 38, "GPIO_16", "io", 1100, 200, 1000, 200
+            pin: 39, "GPIO_17", "io", 1100, 300, 1000, 300
+            pin: 40, "GPIO_18", "io", 1100, 400, 1000, 400
+            pin: 41, "GPIO_19", "io", 1100, 500, 1000, 500
+            pin: 42, "GPIO_20", "io", 1100, 600, 1000, 600
+            pin: 43, "GPIO_21", "io", 1100, 700, 1000, 700
+            pin: 44, "GPIO_22", "io", 1100, 800, 1000, 800
+            pin: 45, "GPIO_23", "io", 1100, 900, 1000, 900
+            pin: 48, "QSPI_SCK", "output", -1100, 300, -1000, 300
+            pin: 49, "GND", "power_reference", 0, 1200, 0, 1100
+            label: params.refdes, -1000, -1150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-48-1EP_6x6mm_P0.4mm_EP4.2x4.2mm_ThermalVias"
             description: "RISC-V MCU, 8KB OTP Program Memory, 8KB ROM, 16KB Instruction Cache, 16KB SRAM, 320MHz, 1.8 and 3.6V, 24 GPIO, QFN-48"
@@ -66,372 +66,372 @@ def FU540NegativeC000():
         unit:
             pins: 70
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -900, -1800, 1800, 3600
-                pin: 1, input, "CL_0_B2C_CLK", -1100, -1700, -900, -1700
-                pin: 2, input, "CL_0_B2C_D_0", -1100, -1600, -900, -1600
-                pin: 3, input, "CL_0_B2C_D_1", -1100, -1500, -900, -1500
-                pin: 4, input, "CL_0_B2C_D_2", -1100, -1400, -900, -1400
-                pin: 5, input, "CL_0_B2C_D_3", -1100, -1300, -900, -1300
-                pin: 6, input, "CL_0_B2C_D_4", -1100, -1200, -900, -1200
-                pin: 7, input, "CL_0_B2C_D_5", -1100, -1100, -900, -1100
-                pin: 8, input, "CL_0_B2C_D_6", -1100, -1000, -900, -1000
-                pin: 9, input, "CL_0_B2C_D_7", -1100, -900, -900, -900
-                pin: 10, input, "CL_0_B2C_D_8", -1100, -800, -900, -800
-                pin: 11, input, "CL_0_B2C_D_9", -1100, -700, -900, -700
-                pin: 12, input, "CL_0_B2C_D_10", -1100, -600, -900, -600
-                pin: 13, input, "CL_0_B2C_D_11", -1100, -500, -900, -500
-                pin: 14, input, "CL_0_B2C_D_12", -1100, -400, -900, -400
-                pin: 15, input, "CL_0_B2C_D_13", -1100, -300, -900, -300
-                pin: 16, input, "CL_0_B2C_D_14", -1100, -200, -900, -200
-                pin: 17, input, "CL_0_B2C_D_15", -1100, -100, -900, -100
-                pin: 18, input, "CL_0_B2C_D_16", -1100, 0, -900, 0
-                pin: 19, input, "CL_0_B2C_D_17", -1100, 100, -900, 100
-                pin: 20, input, "CL_0_B2C_D_18", -1100, 200, -900, 200
-                pin: 21, input, "CL_0_B2C_D_19", -1100, 300, -900, 300
-                pin: 22, input, "CL_0_B2C_D_20", -1100, 400, -900, 400
-                pin: 23, input, "CL_0_B2C_D_21", -1100, 500, -900, 500
-                pin: 24, input, "CL_0_B2C_D_22", -1100, 600, -900, 600
-                pin: 25, input, "CL_0_B2C_D_23", -1100, 700, -900, 700
-                pin: 26, input, "CL_0_B2C_D_24", -1100, 800, -900, 800
-                pin: 27, input, "CL_0_B2C_D_25", -1100, 900, -900, 900
-                pin: 28, input, "CL_0_B2C_D_26", -1100, 1000, -900, 1000
-                pin: 29, input, "CL_0_B2C_D_27", -1100, 1100, -900, 1100
-                pin: 30, input, "CL_0_B2C_D_28", -1100, 1200, -900, 1200
-                pin: 31, input, "CL_0_B2C_D_29", -1100, 1300, -900, 1300
-                pin: 32, input, "CL_0_B2C_D_30", -1100, 1400, -900, 1400
-                pin: 33, input, "CL_0_B2C_D_31", -1100, 1500, -900, 1500
-                pin: 34, input, "CL_0_B2C_RST", -1100, 1600, -900, 1600
-                pin: 35, input, "CL_0_B2C_SEND", -1100, 1700, -900, 1700
-                pin: 36, output, "CL_0_C2B_CLK", 1100, -1700, 900, -1700
-                pin: 37, output, "CL_0_C2B_D_0", 1100, -1600, 900, -1600
-                pin: 38, output, "CL_0_C2B_D_1", 1100, -1500, 900, -1500
-                pin: 39, output, "CL_0_C2B_D_2", 1100, -1400, 900, -1400
-                pin: 40, output, "CL_0_C2B_D_3", 1100, -1300, 900, -1300
-                pin: 41, output, "CL_0_C2B_D_4", 1100, -1200, 900, -1200
-                pin: 42, output, "CL_0_C2B_D_5", 1100, -1100, 900, -1100
-                pin: 43, output, "CL_0_C2B_D_6", 1100, -1000, 900, -1000
-                pin: 44, output, "CL_0_C2B_D_7", 1100, -900, 900, -900
-                pin: 45, output, "CL_0_C2B_D_8", 1100, -800, 900, -800
-                pin: 46, output, "CL_0_C2B_D_9", 1100, -700, 900, -700
-                pin: 47, output, "CL_0_C2B_D_10", 1100, -600, 900, -600
-                pin: 48, output, "CL_0_C2B_D_11", 1100, -500, 900, -500
-                pin: 49, output, "CL_0_C2B_D_12", 1100, -400, 900, -400
-                pin: 50, output, "CL_0_C2B_D_13", 1100, -300, 900, -300
-                pin: 51, output, "CL_0_C2B_D_14", 1100, -200, 900, -200
-                pin: 52, output, "CL_0_C2B_D_15", 1100, -100, 900, -100
-                pin: 53, output, "CL_0_C2B_D_16", 1100, 0, 900, 0
-                pin: 54, output, "CL_0_C2B_D_17", 1100, 100, 900, 100
-                pin: 55, output, "CL_0_C2B_D_18", 1100, 200, 900, 200
-                pin: 56, output, "CL_0_C2B_D_19", 1100, 300, 900, 300
-                pin: 57, output, "CL_0_C2B_D_20", 1100, 400, 900, 400
-                pin: 58, output, "CL_0_C2B_D_21", 1100, 500, 900, 500
-                pin: 59, output, "CL_0_C2B_D_22", 1100, 600, 900, 600
-                pin: 60, output, "CL_0_C2B_D_23", 1100, 700, 900, 700
-                pin: 61, output, "CL_0_C2B_D_24", 1100, 800, 900, 800
-                pin: 62, output, "CL_0_C2B_D_25", 1100, 900, 900, 900
-                pin: 63, output, "CL_0_C2B_D_26", 1100, 1000, 900, 1000
-                pin: 64, output, "CL_0_C2B_D_27", 1100, 1100, 900, 1100
-                pin: 65, output, "CL_0_C2B_D_28", 1100, 1200, 900, 1200
-                pin: 66, output, "CL_0_C2B_D_29", 1100, 1300, 900, 1300
-                pin: 67, output, "CL_0_C2B_D_30", 1100, 1400, 900, 1400
-                pin: 68, output, "CL_0_C2B_D_31", 1100, 1500, 900, 1500
-                pin: 69, output, "CL_0_C2B_RST", 1100, 1600, 900, 1600
-                pin: 70, output, "CL_0_C2B_SEND", 1100, 1700, 900, 1700
-                label: params.refdes, 0, -1750, anchor="center", vanchor="center"
+                pin: 1, "CL_0_B2C_CLK", "input", -1100, -1700, -900, -1700
+                pin: 2, "CL_0_B2C_D_0", "input", -1100, -1600, -900, -1600
+                pin: 3, "CL_0_B2C_D_1", "input", -1100, -1500, -900, -1500
+                pin: 4, "CL_0_B2C_D_2", "input", -1100, -1400, -900, -1400
+                pin: 5, "CL_0_B2C_D_3", "input", -1100, -1300, -900, -1300
+                pin: 6, "CL_0_B2C_D_4", "input", -1100, -1200, -900, -1200
+                pin: 7, "CL_0_B2C_D_5", "input", -1100, -1100, -900, -1100
+                pin: 8, "CL_0_B2C_D_6", "input", -1100, -1000, -900, -1000
+                pin: 9, "CL_0_B2C_D_7", "input", -1100, -900, -900, -900
+                pin: 10, "CL_0_B2C_D_8", "input", -1100, -800, -900, -800
+                pin: 11, "CL_0_B2C_D_9", "input", -1100, -700, -900, -700
+                pin: 12, "CL_0_B2C_D_10", "input", -1100, -600, -900, -600
+                pin: 13, "CL_0_B2C_D_11", "input", -1100, -500, -900, -500
+                pin: 14, "CL_0_B2C_D_12", "input", -1100, -400, -900, -400
+                pin: 15, "CL_0_B2C_D_13", "input", -1100, -300, -900, -300
+                pin: 16, "CL_0_B2C_D_14", "input", -1100, -200, -900, -200
+                pin: 17, "CL_0_B2C_D_15", "input", -1100, -100, -900, -100
+                pin: 18, "CL_0_B2C_D_16", "input", -1100, 0, -900, 0
+                pin: 19, "CL_0_B2C_D_17", "input", -1100, 100, -900, 100
+                pin: 20, "CL_0_B2C_D_18", "input", -1100, 200, -900, 200
+                pin: 21, "CL_0_B2C_D_19", "input", -1100, 300, -900, 300
+                pin: 22, "CL_0_B2C_D_20", "input", -1100, 400, -900, 400
+                pin: 23, "CL_0_B2C_D_21", "input", -1100, 500, -900, 500
+                pin: 24, "CL_0_B2C_D_22", "input", -1100, 600, -900, 600
+                pin: 25, "CL_0_B2C_D_23", "input", -1100, 700, -900, 700
+                pin: 26, "CL_0_B2C_D_24", "input", -1100, 800, -900, 800
+                pin: 27, "CL_0_B2C_D_25", "input", -1100, 900, -900, 900
+                pin: 28, "CL_0_B2C_D_26", "input", -1100, 1000, -900, 1000
+                pin: 29, "CL_0_B2C_D_27", "input", -1100, 1100, -900, 1100
+                pin: 30, "CL_0_B2C_D_28", "input", -1100, 1200, -900, 1200
+                pin: 31, "CL_0_B2C_D_29", "input", -1100, 1300, -900, 1300
+                pin: 32, "CL_0_B2C_D_30", "input", -1100, 1400, -900, 1400
+                pin: 33, "CL_0_B2C_D_31", "input", -1100, 1500, -900, 1500
+                pin: 34, "CL_0_B2C_RST", "input", -1100, 1600, -900, 1600
+                pin: 35, "CL_0_B2C_SEND", "input", -1100, 1700, -900, 1700
+                pin: 36, "CL_0_C2B_CLK", "output", 1100, -1700, 900, -1700
+                pin: 37, "CL_0_C2B_D_0", "output", 1100, -1600, 900, -1600
+                pin: 38, "CL_0_C2B_D_1", "output", 1100, -1500, 900, -1500
+                pin: 39, "CL_0_C2B_D_2", "output", 1100, -1400, 900, -1400
+                pin: 40, "CL_0_C2B_D_3", "output", 1100, -1300, 900, -1300
+                pin: 41, "CL_0_C2B_D_4", "output", 1100, -1200, 900, -1200
+                pin: 42, "CL_0_C2B_D_5", "output", 1100, -1100, 900, -1100
+                pin: 43, "CL_0_C2B_D_6", "output", 1100, -1000, 900, -1000
+                pin: 44, "CL_0_C2B_D_7", "output", 1100, -900, 900, -900
+                pin: 45, "CL_0_C2B_D_8", "output", 1100, -800, 900, -800
+                pin: 46, "CL_0_C2B_D_9", "output", 1100, -700, 900, -700
+                pin: 47, "CL_0_C2B_D_10", "output", 1100, -600, 900, -600
+                pin: 48, "CL_0_C2B_D_11", "output", 1100, -500, 900, -500
+                pin: 49, "CL_0_C2B_D_12", "output", 1100, -400, 900, -400
+                pin: 50, "CL_0_C2B_D_13", "output", 1100, -300, 900, -300
+                pin: 51, "CL_0_C2B_D_14", "output", 1100, -200, 900, -200
+                pin: 52, "CL_0_C2B_D_15", "output", 1100, -100, 900, -100
+                pin: 53, "CL_0_C2B_D_16", "output", 1100, 0, 900, 0
+                pin: 54, "CL_0_C2B_D_17", "output", 1100, 100, 900, 100
+                pin: 55, "CL_0_C2B_D_18", "output", 1100, 200, 900, 200
+                pin: 56, "CL_0_C2B_D_19", "output", 1100, 300, 900, 300
+                pin: 57, "CL_0_C2B_D_20", "output", 1100, 400, 900, 400
+                pin: 58, "CL_0_C2B_D_21", "output", 1100, 500, 900, 500
+                pin: 59, "CL_0_C2B_D_22", "output", 1100, 600, 900, 600
+                pin: 60, "CL_0_C2B_D_23", "output", 1100, 700, 900, 700
+                pin: 61, "CL_0_C2B_D_24", "output", 1100, 800, 900, 800
+                pin: 62, "CL_0_C2B_D_25", "output", 1100, 900, 900, 900
+                pin: 63, "CL_0_C2B_D_26", "output", 1100, 1000, 900, 1000
+                pin: 64, "CL_0_C2B_D_27", "output", 1100, 1100, 900, 1100
+                pin: 65, "CL_0_C2B_D_28", "output", 1100, 1200, 900, 1200
+                pin: 66, "CL_0_C2B_D_29", "output", 1100, 1300, 900, 1300
+                pin: 67, "CL_0_C2B_D_30", "output", 1100, 1400, 900, 1400
+                pin: 68, "CL_0_C2B_D_31", "output", 1100, 1500, 900, 1500
+                pin: 69, "CL_0_C2B_RST", "output", 1100, 1600, 900, 1600
+                pin: 70, "CL_0_C2B_SEND", "output", 1100, 1700, 900, 1700
+                label: params.refdes, 0, -1750, anchor="middle", vanchor="middle"
         unit:
             pins: 137
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -1100, -4800, 2200, 9600
-                pin: 1, output, "DDR_MEM_ADDR[15]", -1300, -2300, -1100, -2300
-                pin: 2, output, "DDR_MEM_ADDR[14]", -1300, -2200, -1100, -2200
-                pin: 3, output, "DDR_MEM_ADDR[13]", -1300, -2100, -1100, -2100
-                pin: 4, output, "DDR_MEM_ADDR[12]", -1300, -2000, -1100, -2000
-                pin: 5, output, "DDR_MEM_ADDR[11]", -1300, -1900, -1100, -1900
-                pin: 6, output, "DDR_MEM_ADDR[10]", -1300, -1800, -1100, -1800
-                pin: 7, output, "DDR_MEM_ADDR[9]", -1300, -1700, -1100, -1700
-                pin: 8, output, "DDR_MEM_ADDR[8]", -1300, -1600, -1100, -1600
-                pin: 9, output, "DDR_MEM_ADDR[7]", -1300, -1500, -1100, -1500
-                pin: 10, output, "DDR_MEM_ADDR[6]", -1300, -1400, -1100, -1400
-                pin: 11, output, "DDR_MEM_ADDR[5]", -1300, -1300, -1100, -1300
-                pin: 12, output, "DDR_MEM_ADDR[4]", -1300, -1200, -1100, -1200
-                pin: 13, output, "DDR_MEM_ADDR[3]", -1300, -1100, -1100, -1100
-                pin: 14, output, "DDR_MEM_ADDR[2]", -1300, -1000, -1100, -1000
-                pin: 15, output, "DDR_MEM_ADDR[1]", -1300, -900, -1100, -900
-                pin: 16, output, "DDR_MEM_ADDR[0]", -1300, -800, -1100, -800
-                pin: 17, output, "DDR_MEM_BANK[2]", -1300, -700, -1100, -700
-                pin: 18, output, "DDR_MEM_BANK[1]", -1300, -600, -1100, -600
-                pin: 19, output, "DDR_MEM_BANK[0]", -1300, -500, -1100, -500
-                pin: 20, output, "DDR_MEM_CAS_N", -1300, -400, -1100, -400
-                pin: 21, output, "DDR_MEM_RAS_N", -1300, -300, -1100, -300
-                pin: 22, output, "DDR_MEM_WE_N", -1300, -200, -1100, -200
-                pin: 23, output, "DDR_MEM_PARITY_IN", -1300, -100, -1100, -100
-                pin: 24, input, "DDR_MEM_ERROR_N", -1300, 0, -1100, 0
-                pin: 25, output, "DDR_MEM_ODT[0]", -1300, 100, -1100, 100
-                pin: 26, output, "DDR_MEM_ODT[1]", -1300, 200, -1100, 200
-                pin: 27, output, "DDR_MEM_CKE[0]", -1300, 300, -1100, 300
-                pin: 28, output, "DDR_MEM_CKE[1]", -1300, 400, -1100, 400
-                pin: 29, output, "DDR_MEM_CS_N[0]", -1300, 500, -1100, 500
-                pin: 30, output, "DDR_MEM_CS_N[1]", -1300, 600, -1100, 600
-                pin: 31, output, "DDR_MEM_RESET_N", -1300, 700, -1100, 700
-                pin: 32, output, "DDR_MEM_CLK", -1300, 1000, -1100, 1000
-                pin: 33, output, "DDR_MEM_CLK_N", -1300, 1100, -1100, 1100
-                pin: 34, io, "DDR_MEM_ECC_D[7]", -1300, 1300, -1100, 1300
-                pin: 35, io, "DDR_MEM_ECC_D[6]", -1300, 1400, -1100, 1400
-                pin: 36, io, "DDR_MEM_ECC_D[5]", -1300, 1500, -1100, 1500
-                pin: 37, io, "DDR_MEM_ECC_D[4]", -1300, 1600, -1100, 1600
-                pin: 38, io, "DDR_MEM_ECC_D[3]", -1300, 1700, -1100, 1700
-                pin: 39, io, "DDR_MEM_ECC_D[2]", -1300, 1800, -1100, 1800
-                pin: 40, io, "DDR_MEM_ECC_D[1]", -1300, 1900, -1100, 1900
-                pin: 41, io, "DDR_MEM_ECC_D[0]", -1300, 2000, -1100, 2000
-                pin: 42, io, "DDR_MEM_ECC_DQS_P", -1300, 2100, -1100, 2100
-                pin: 43, io, "DDR_MEM_ECC_DQS_M", -1300, 2200, -1100, 2200
-                pin: 44, io, "DDR_MEM_ECC_DM", -1300, 2300, -1100, 2300
-                pin: 45, "DDR_RSVD0", -1300, 2600, -1100, 2600
-                pin: 46, "DDR_RSVD1", -1300, 2700, -1100, 2700
-                pin: 47, "DDR_RSVD2", -1300, 2800, -1100, 2800
-                pin: 48, "DDR_RSVD3", -1300, 2900, -1100, 2900
-                pin: 49, "DDR_CAL_0", -1300, 4700, -1100, 4700
-                pin: 50, io, "DDR_MEM_D[7]", 1300, -4700, 1100, -4700
-                pin: 51, io, "DDR_MEM_D[6]", 1300, -4600, 1100, -4600
-                pin: 52, io, "DDR_MEM_D[5]", 1300, -4500, 1100, -4500
-                pin: 53, io, "DDR_MEM_D[4]", 1300, -4400, 1100, -4400
-                pin: 54, io, "DDR_MEM_D[3]", 1300, -4300, 1100, -4300
-                pin: 55, io, "DDR_MEM_D[2]", 1300, -4200, 1100, -4200
-                pin: 56, io, "DDR_MEM_D[1]", 1300, -4100, 1100, -4100
-                pin: 57, io, "DDR_MEM_D[0]", 1300, -4000, 1100, -4000
-                pin: 58, io, "DDR_MEM_DQS_P[0]", 1300, -3900, 1100, -3900
-                pin: 59, io, "DDR_MEM_DQS_M[0]", 1300, -3800, 1100, -3800
-                pin: 60, io, "DDR_MEM_DM[0]", 1300, -3700, 1100, -3700
-                pin: 61, io, "DDR_MEM_D[15]", 1300, -3500, 1100, -3500
-                pin: 62, io, "DDR_MEM_D[14]", 1300, -3400, 1100, -3400
-                pin: 63, io, "DDR_MEM_D[13]", 1300, -3300, 1100, -3300
-                pin: 64, io, "DDR_MEM_D[12]", 1300, -3200, 1100, -3200
-                pin: 65, io, "DDR_MEM_D[11]", 1300, -3100, 1100, -3100
-                pin: 66, io, "DDR_MEM_D[10]", 1300, -3000, 1100, -3000
-                pin: 67, io, "DDR_MEM_D[9]", 1300, -2900, 1100, -2900
-                pin: 68, io, "DDR_MEM_D[8]", 1300, -2800, 1100, -2800
-                pin: 69, io, "DDR_MEM_DQS_P[1]", 1300, -2700, 1100, -2700
-                pin: 70, io, "DDR_MEM_DQS_M[1]", 1300, -2600, 1100, -2600
-                pin: 71, io, "DDR_MEM_DM[1]", 1300, -2500, 1100, -2500
-                pin: 72, io, "DDR_MEM_D[23]", 1300, -2300, 1100, -2300
-                pin: 73, io, "DDR_MEM_D[22]", 1300, -2200, 1100, -2200
-                pin: 74, io, "DDR_MEM_D[21]", 1300, -2100, 1100, -2100
-                pin: 75, io, "DDR_MEM_D[20]", 1300, -2000, 1100, -2000
-                pin: 76, io, "DDR_MEM_D[19]", 1300, -1900, 1100, -1900
-                pin: 77, io, "DDR_MEM_D[18]", 1300, -1800, 1100, -1800
-                pin: 78, io, "DDR_MEM_D[17]", 1300, -1700, 1100, -1700
-                pin: 79, io, "DDR_MEM_D[16]", 1300, -1600, 1100, -1600
-                pin: 80, io, "DDR_MEM_DQS_P[2]", 1300, -1500, 1100, -1500
-                pin: 81, io, "DDR_MEM_DQS_M[2]", 1300, -1400, 1100, -1400
-                pin: 82, io, "DDR_MEM_DM[2]", 1300, -1300, 1100, -1300
-                pin: 83, io, "DDR_MEM_D[31]", 1300, -1100, 1100, -1100
-                pin: 84, io, "DDR_MEM_D[30]", 1300, -1000, 1100, -1000
-                pin: 85, io, "DDR_MEM_D[29]", 1300, -900, 1100, -900
-                pin: 86, io, "DDR_MEM_D[28]", 1300, -800, 1100, -800
-                pin: 87, io, "DDR_MEM_D[27]", 1300, -700, 1100, -700
-                pin: 88, io, "DDR_MEM_D[26]", 1300, -600, 1100, -600
-                pin: 89, io, "DDR_MEM_D[25]", 1300, -500, 1100, -500
-                pin: 90, io, "DDR_MEM_D[24]", 1300, -400, 1100, -400
-                pin: 91, io, "DDR_MEM_DQS_P[3]", 1300, -300, 1100, -300
-                pin: 92, io, "DDR_MEM_DQS_M[3]", 1300, -200, 1100, -200
-                pin: 93, io, "DDR_MEM_DM[3]", 1300, -100, 1100, -100
-                pin: 94, io, "DDR_MEM_D[39]", 1300, 100, 1100, 100
-                pin: 95, io, "DDR_MEM_D[38]", 1300, 200, 1100, 200
-                pin: 96, io, "DDR_MEM_D[37]", 1300, 300, 1100, 300
-                pin: 97, io, "DDR_MEM_D[36]", 1300, 400, 1100, 400
-                pin: 98, io, "DDR_MEM_D[35]", 1300, 500, 1100, 500
-                pin: 99, io, "DDR_MEM_D[34]", 1300, 600, 1100, 600
-                pin: 100, io, "DDR_MEM_D[33]", 1300, 700, 1100, 700
-                pin: 101, io, "DDR_MEM_D[32]", 1300, 800, 1100, 800
-                pin: 102, io, "DDR_MEM_DQS_P[4]", 1300, 900, 1100, 900
-                pin: 103, io, "DDR_MEM_DQS_M[4]", 1300, 1000, 1100, 1000
-                pin: 104, io, "DDR_MEM_DM[4]", 1300, 1100, 1100, 1100
-                pin: 105, io, "DDR_MEM_D[47]", 1300, 1300, 1100, 1300
-                pin: 106, io, "DDR_MEM_D[46]", 1300, 1400, 1100, 1400
-                pin: 107, io, "DDR_MEM_D[45]", 1300, 1500, 1100, 1500
-                pin: 108, io, "DDR_MEM_D[44]", 1300, 1600, 1100, 1600
-                pin: 109, io, "DDR_MEM_D[43]", 1300, 1700, 1100, 1700
-                pin: 110, io, "DDR_MEM_D[42]", 1300, 1800, 1100, 1800
-                pin: 111, io, "DDR_MEM_D[41]", 1300, 1900, 1100, 1900
-                pin: 112, io, "DDR_MEM_D[40]", 1300, 2000, 1100, 2000
-                pin: 113, io, "DDR_MEM_DQS_P[5]", 1300, 2100, 1100, 2100
-                pin: 114, io, "DDR_MEM_DQS_M[5]", 1300, 2200, 1100, 2200
-                pin: 115, io, "DDR_MEM_DM[5]", 1300, 2300, 1100, 2300
-                pin: 116, io, "DDR_MEM_D[55]", 1300, 2500, 1100, 2500
-                pin: 117, io, "DDR_MEM_D[54]", 1300, 2600, 1100, 2600
-                pin: 118, io, "DDR_MEM_D[53]", 1300, 2700, 1100, 2700
-                pin: 119, io, "DDR_MEM_D[52]", 1300, 2800, 1100, 2800
-                pin: 120, io, "DDR_MEM_D[51]", 1300, 2900, 1100, 2900
-                pin: 121, io, "DDR_MEM_D[50]", 1300, 3000, 1100, 3000
-                pin: 122, io, "DDR_MEM_D[49]", 1300, 3100, 1100, 3100
-                pin: 123, io, "DDR_MEM_D[48]", 1300, 3200, 1100, 3200
-                pin: 124, io, "DDR_MEM_DQS_P[6]", 1300, 3300, 1100, 3300
-                pin: 125, io, "DDR_MEM_DQS_M[6]", 1300, 3400, 1100, 3400
-                pin: 126, io, "DDR_MEM_DM[6]", 1300, 3500, 1100, 3500
-                pin: 127, io, "DDR_MEM_D[63]", 1300, 3700, 1100, 3700
-                pin: 128, io, "DDR_MEM_D[62]", 1300, 3800, 1100, 3800
-                pin: 129, io, "DDR_MEM_D[61]", 1300, 3900, 1100, 3900
-                pin: 130, io, "DDR_MEM_D[60]", 1300, 4000, 1100, 4000
-                pin: 131, io, "DDR_MEM_D[59]", 1300, 4100, 1100, 4100
-                pin: 132, io, "DDR_MEM_D[58]", 1300, 4200, 1100, 4200
-                pin: 133, io, "DDR_MEM_D[57]", 1300, 4300, 1100, 4300
-                pin: 134, io, "DDR_MEM_D[56]", 1300, 4400, 1100, 4400
-                pin: 135, io, "DDR_MEM_DQS_P[7]", 1300, 4500, 1100, 4500
-                pin: 136, io, "DDR_MEM_DQS_M[7]", 1300, 4600, 1100, 4600
-                pin: 137, io, "DDR_MEM_DM[7]", 1300, 4700, 1100, 4700
-                label: params.refdes, 0, -4750, anchor="center", vanchor="center"
+                pin: 1, "DDR_MEM_ADDR[15]", "output", -1300, -2300, -1100, -2300
+                pin: 2, "DDR_MEM_ADDR[14]", "output", -1300, -2200, -1100, -2200
+                pin: 3, "DDR_MEM_ADDR[13]", "output", -1300, -2100, -1100, -2100
+                pin: 4, "DDR_MEM_ADDR[12]", "output", -1300, -2000, -1100, -2000
+                pin: 5, "DDR_MEM_ADDR[11]", "output", -1300, -1900, -1100, -1900
+                pin: 6, "DDR_MEM_ADDR[10]", "output", -1300, -1800, -1100, -1800
+                pin: 7, "DDR_MEM_ADDR[9]", "output", -1300, -1700, -1100, -1700
+                pin: 8, "DDR_MEM_ADDR[8]", "output", -1300, -1600, -1100, -1600
+                pin: 9, "DDR_MEM_ADDR[7]", "output", -1300, -1500, -1100, -1500
+                pin: 10, "DDR_MEM_ADDR[6]", "output", -1300, -1400, -1100, -1400
+                pin: 11, "DDR_MEM_ADDR[5]", "output", -1300, -1300, -1100, -1300
+                pin: 12, "DDR_MEM_ADDR[4]", "output", -1300, -1200, -1100, -1200
+                pin: 13, "DDR_MEM_ADDR[3]", "output", -1300, -1100, -1100, -1100
+                pin: 14, "DDR_MEM_ADDR[2]", "output", -1300, -1000, -1100, -1000
+                pin: 15, "DDR_MEM_ADDR[1]", "output", -1300, -900, -1100, -900
+                pin: 16, "DDR_MEM_ADDR[0]", "output", -1300, -800, -1100, -800
+                pin: 17, "DDR_MEM_BANK[2]", "output", -1300, -700, -1100, -700
+                pin: 18, "DDR_MEM_BANK[1]", "output", -1300, -600, -1100, -600
+                pin: 19, "DDR_MEM_BANK[0]", "output", -1300, -500, -1100, -500
+                pin: 20, "DDR_MEM_CAS_N", "output", -1300, -400, -1100, -400
+                pin: 21, "DDR_MEM_RAS_N", "output", -1300, -300, -1100, -300
+                pin: 22, "DDR_MEM_WE_N", "output", -1300, -200, -1100, -200
+                pin: 23, "DDR_MEM_PARITY_IN", "output", -1300, -100, -1100, -100
+                pin: 24, "DDR_MEM_ERROR_N", "input", -1300, 0, -1100, 0
+                pin: 25, "DDR_MEM_ODT[0]", "output", -1300, 100, -1100, 100
+                pin: 26, "DDR_MEM_ODT[1]", "output", -1300, 200, -1100, 200
+                pin: 27, "DDR_MEM_CKE[0]", "output", -1300, 300, -1100, 300
+                pin: 28, "DDR_MEM_CKE[1]", "output", -1300, 400, -1100, 400
+                pin: 29, "DDR_MEM_CS_N[0]", "output", -1300, 500, -1100, 500
+                pin: 30, "DDR_MEM_CS_N[1]", "output", -1300, 600, -1100, 600
+                pin: 31, "DDR_MEM_RESET_N", "output", -1300, 700, -1100, 700
+                pin: 32, "DDR_MEM_CLK", "output", -1300, 1000, -1100, 1000
+                pin: 33, "DDR_MEM_CLK_N", "output", -1300, 1100, -1100, 1100
+                pin: 34, "DDR_MEM_ECC_D[7]", "io", -1300, 1300, -1100, 1300
+                pin: 35, "DDR_MEM_ECC_D[6]", "io", -1300, 1400, -1100, 1400
+                pin: 36, "DDR_MEM_ECC_D[5]", "io", -1300, 1500, -1100, 1500
+                pin: 37, "DDR_MEM_ECC_D[4]", "io", -1300, 1600, -1100, 1600
+                pin: 38, "DDR_MEM_ECC_D[3]", "io", -1300, 1700, -1100, 1700
+                pin: 39, "DDR_MEM_ECC_D[2]", "io", -1300, 1800, -1100, 1800
+                pin: 40, "DDR_MEM_ECC_D[1]", "io", -1300, 1900, -1100, 1900
+                pin: 41, "DDR_MEM_ECC_D[0]", "io", -1300, 2000, -1100, 2000
+                pin: 42, "DDR_MEM_ECC_DQS_P", "io", -1300, 2100, -1100, 2100
+                pin: 43, "DDR_MEM_ECC_DQS_M", "io", -1300, 2200, -1100, 2200
+                pin: 44, "DDR_MEM_ECC_DM", "io", -1300, 2300, -1100, 2300
+                pin: 45, "DDR_RSVD0", "passive", -1300, 2600, -1100, 2600
+                pin: 46, "DDR_RSVD1", "passive", -1300, 2700, -1100, 2700
+                pin: 47, "DDR_RSVD2", "passive", -1300, 2800, -1100, 2800
+                pin: 48, "DDR_RSVD3", "passive", -1300, 2900, -1100, 2900
+                pin: 49, "DDR_CAL_0", "passive", -1300, 4700, -1100, 4700
+                pin: 50, "DDR_MEM_D[7]", "io", 1300, -4700, 1100, -4700
+                pin: 51, "DDR_MEM_D[6]", "io", 1300, -4600, 1100, -4600
+                pin: 52, "DDR_MEM_D[5]", "io", 1300, -4500, 1100, -4500
+                pin: 53, "DDR_MEM_D[4]", "io", 1300, -4400, 1100, -4400
+                pin: 54, "DDR_MEM_D[3]", "io", 1300, -4300, 1100, -4300
+                pin: 55, "DDR_MEM_D[2]", "io", 1300, -4200, 1100, -4200
+                pin: 56, "DDR_MEM_D[1]", "io", 1300, -4100, 1100, -4100
+                pin: 57, "DDR_MEM_D[0]", "io", 1300, -4000, 1100, -4000
+                pin: 58, "DDR_MEM_DQS_P[0]", "io", 1300, -3900, 1100, -3900
+                pin: 59, "DDR_MEM_DQS_M[0]", "io", 1300, -3800, 1100, -3800
+                pin: 60, "DDR_MEM_DM[0]", "io", 1300, -3700, 1100, -3700
+                pin: 61, "DDR_MEM_D[15]", "io", 1300, -3500, 1100, -3500
+                pin: 62, "DDR_MEM_D[14]", "io", 1300, -3400, 1100, -3400
+                pin: 63, "DDR_MEM_D[13]", "io", 1300, -3300, 1100, -3300
+                pin: 64, "DDR_MEM_D[12]", "io", 1300, -3200, 1100, -3200
+                pin: 65, "DDR_MEM_D[11]", "io", 1300, -3100, 1100, -3100
+                pin: 66, "DDR_MEM_D[10]", "io", 1300, -3000, 1100, -3000
+                pin: 67, "DDR_MEM_D[9]", "io", 1300, -2900, 1100, -2900
+                pin: 68, "DDR_MEM_D[8]", "io", 1300, -2800, 1100, -2800
+                pin: 69, "DDR_MEM_DQS_P[1]", "io", 1300, -2700, 1100, -2700
+                pin: 70, "DDR_MEM_DQS_M[1]", "io", 1300, -2600, 1100, -2600
+                pin: 71, "DDR_MEM_DM[1]", "io", 1300, -2500, 1100, -2500
+                pin: 72, "DDR_MEM_D[23]", "io", 1300, -2300, 1100, -2300
+                pin: 73, "DDR_MEM_D[22]", "io", 1300, -2200, 1100, -2200
+                pin: 74, "DDR_MEM_D[21]", "io", 1300, -2100, 1100, -2100
+                pin: 75, "DDR_MEM_D[20]", "io", 1300, -2000, 1100, -2000
+                pin: 76, "DDR_MEM_D[19]", "io", 1300, -1900, 1100, -1900
+                pin: 77, "DDR_MEM_D[18]", "io", 1300, -1800, 1100, -1800
+                pin: 78, "DDR_MEM_D[17]", "io", 1300, -1700, 1100, -1700
+                pin: 79, "DDR_MEM_D[16]", "io", 1300, -1600, 1100, -1600
+                pin: 80, "DDR_MEM_DQS_P[2]", "io", 1300, -1500, 1100, -1500
+                pin: 81, "DDR_MEM_DQS_M[2]", "io", 1300, -1400, 1100, -1400
+                pin: 82, "DDR_MEM_DM[2]", "io", 1300, -1300, 1100, -1300
+                pin: 83, "DDR_MEM_D[31]", "io", 1300, -1100, 1100, -1100
+                pin: 84, "DDR_MEM_D[30]", "io", 1300, -1000, 1100, -1000
+                pin: 85, "DDR_MEM_D[29]", "io", 1300, -900, 1100, -900
+                pin: 86, "DDR_MEM_D[28]", "io", 1300, -800, 1100, -800
+                pin: 87, "DDR_MEM_D[27]", "io", 1300, -700, 1100, -700
+                pin: 88, "DDR_MEM_D[26]", "io", 1300, -600, 1100, -600
+                pin: 89, "DDR_MEM_D[25]", "io", 1300, -500, 1100, -500
+                pin: 90, "DDR_MEM_D[24]", "io", 1300, -400, 1100, -400
+                pin: 91, "DDR_MEM_DQS_P[3]", "io", 1300, -300, 1100, -300
+                pin: 92, "DDR_MEM_DQS_M[3]", "io", 1300, -200, 1100, -200
+                pin: 93, "DDR_MEM_DM[3]", "io", 1300, -100, 1100, -100
+                pin: 94, "DDR_MEM_D[39]", "io", 1300, 100, 1100, 100
+                pin: 95, "DDR_MEM_D[38]", "io", 1300, 200, 1100, 200
+                pin: 96, "DDR_MEM_D[37]", "io", 1300, 300, 1100, 300
+                pin: 97, "DDR_MEM_D[36]", "io", 1300, 400, 1100, 400
+                pin: 98, "DDR_MEM_D[35]", "io", 1300, 500, 1100, 500
+                pin: 99, "DDR_MEM_D[34]", "io", 1300, 600, 1100, 600
+                pin: 100, "DDR_MEM_D[33]", "io", 1300, 700, 1100, 700
+                pin: 101, "DDR_MEM_D[32]", "io", 1300, 800, 1100, 800
+                pin: 102, "DDR_MEM_DQS_P[4]", "io", 1300, 900, 1100, 900
+                pin: 103, "DDR_MEM_DQS_M[4]", "io", 1300, 1000, 1100, 1000
+                pin: 104, "DDR_MEM_DM[4]", "io", 1300, 1100, 1100, 1100
+                pin: 105, "DDR_MEM_D[47]", "io", 1300, 1300, 1100, 1300
+                pin: 106, "DDR_MEM_D[46]", "io", 1300, 1400, 1100, 1400
+                pin: 107, "DDR_MEM_D[45]", "io", 1300, 1500, 1100, 1500
+                pin: 108, "DDR_MEM_D[44]", "io", 1300, 1600, 1100, 1600
+                pin: 109, "DDR_MEM_D[43]", "io", 1300, 1700, 1100, 1700
+                pin: 110, "DDR_MEM_D[42]", "io", 1300, 1800, 1100, 1800
+                pin: 111, "DDR_MEM_D[41]", "io", 1300, 1900, 1100, 1900
+                pin: 112, "DDR_MEM_D[40]", "io", 1300, 2000, 1100, 2000
+                pin: 113, "DDR_MEM_DQS_P[5]", "io", 1300, 2100, 1100, 2100
+                pin: 114, "DDR_MEM_DQS_M[5]", "io", 1300, 2200, 1100, 2200
+                pin: 115, "DDR_MEM_DM[5]", "io", 1300, 2300, 1100, 2300
+                pin: 116, "DDR_MEM_D[55]", "io", 1300, 2500, 1100, 2500
+                pin: 117, "DDR_MEM_D[54]", "io", 1300, 2600, 1100, 2600
+                pin: 118, "DDR_MEM_D[53]", "io", 1300, 2700, 1100, 2700
+                pin: 119, "DDR_MEM_D[52]", "io", 1300, 2800, 1100, 2800
+                pin: 120, "DDR_MEM_D[51]", "io", 1300, 2900, 1100, 2900
+                pin: 121, "DDR_MEM_D[50]", "io", 1300, 3000, 1100, 3000
+                pin: 122, "DDR_MEM_D[49]", "io", 1300, 3100, 1100, 3100
+                pin: 123, "DDR_MEM_D[48]", "io", 1300, 3200, 1100, 3200
+                pin: 124, "DDR_MEM_DQS_P[6]", "io", 1300, 3300, 1100, 3300
+                pin: 125, "DDR_MEM_DQS_M[6]", "io", 1300, 3400, 1100, 3400
+                pin: 126, "DDR_MEM_DM[6]", "io", 1300, 3500, 1100, 3500
+                pin: 127, "DDR_MEM_D[63]", "io", 1300, 3700, 1100, 3700
+                pin: 128, "DDR_MEM_D[62]", "io", 1300, 3800, 1100, 3800
+                pin: 129, "DDR_MEM_D[61]", "io", 1300, 3900, 1100, 3900
+                pin: 130, "DDR_MEM_D[60]", "io", 1300, 4000, 1100, 4000
+                pin: 131, "DDR_MEM_D[59]", "io", 1300, 4100, 1100, 4100
+                pin: 132, "DDR_MEM_D[58]", "io", 1300, 4200, 1100, 4200
+                pin: 133, "DDR_MEM_D[57]", "io", 1300, 4300, 1100, 4300
+                pin: 134, "DDR_MEM_D[56]", "io", 1300, 4400, 1100, 4400
+                pin: 135, "DDR_MEM_DQS_P[7]", "io", 1300, 4500, 1100, 4500
+                pin: 136, "DDR_MEM_DQS_M[7]", "io", 1300, 4600, 1100, 4600
+                pin: 137, "DDR_MEM_DM[7]", "io", 1300, 4700, 1100, 4700
+                label: params.refdes, 0, -4750, anchor="middle", vanchor="middle"
         unit:
             pins: 27
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -1000, -900, 2000, 1800
-                pin: 1, input, "GEMGXL_0_GTX_CLK", -1200, -800, -1000, -800
-                pin: 2, input, "GEMGXL_0_RX_CLK", -1200, -700, -1000, -700
-                pin: 3, input, "GEMGXL_0_RXD_0", -1200, -600, -1000, -600
-                pin: 4, input, "GEMGXL_0_RXD_1", -1200, -500, -1000, -500
-                pin: 5, input, "GEMGXL_0_RXD_2", -1200, -400, -1000, -400
-                pin: 6, input, "GEMGXL_0_RXD_3", -1200, -300, -1000, -300
-                pin: 7, input, "GEMGXL_0_RXD_4", -1200, -200, -1000, -200
-                pin: 8, input, "GEMGXL_0_RXD_5", -1200, -100, -1000, -100
-                pin: 9, input, "GEMGXL_0_RXD_6", -1200, 0, -1000, 0
-                pin: 10, input, "GEMGXL_0_RXD_7", -1200, 100, -1000, 100
-                pin: 11, input, "GEMGXL_0_RX_DV", -1200, 200, -1000, 200
-                pin: 12, input, "GEMGXL_0_RX_ER", -1200, 300, -1000, 300
-                pin: 13, input, "GEMGXL_0_CRS", -1200, 400, -1000, 400
-                pin: 14, input, "GEMGXL_0_COL", -1200, 500, -1000, 500
-                pin: 15, output, "GEMGXL_0_MDC", -1200, 700, -1000, 700
-                pin: 16, io, "GEMGXL_0_MDIO", -1200, 800, -1000, 800
-                pin: 17, input, "GEMGXL_0_TX_CLK", 1200, -500, 1000, -500
-                pin: 18, output, "GEMGXL_0_TXD_0", 1200, -400, 1000, -400
-                pin: 19, output, "GEMGXL_0_TXD_1", 1200, -300, 1000, -300
-                pin: 20, output, "GEMGXL_0_TXD_2", 1200, -200, 1000, -200
-                pin: 21, output, "GEMGXL_0_TXD_3", 1200, -100, 1000, -100
-                pin: 22, output, "GEMGXL_0_TXD_4", 1200, 0, 1000, 0
-                pin: 23, output, "GEMGXL_0_TXD_5", 1200, 100, 1000, 100
-                pin: 24, output, "GEMGXL_0_TXD_6", 1200, 200, 1000, 200
-                pin: 25, output, "GEMGXL_0_TXD_7", 1200, 300, 1000, 300
-                pin: 26, output, "GEMGXL_0_TX_EN", 1200, 400, 1000, 400
-                pin: 27, output, "GEMGXL_0_TX_ER", 1200, 500, 1000, 500
-                label: params.refdes, 0, -850, anchor="center", vanchor="center"
+                pin: 1, "GEMGXL_0_GTX_CLK", "input", -1200, -800, -1000, -800
+                pin: 2, "GEMGXL_0_RX_CLK", "input", -1200, -700, -1000, -700
+                pin: 3, "GEMGXL_0_RXD_0", "input", -1200, -600, -1000, -600
+                pin: 4, "GEMGXL_0_RXD_1", "input", -1200, -500, -1000, -500
+                pin: 5, "GEMGXL_0_RXD_2", "input", -1200, -400, -1000, -400
+                pin: 6, "GEMGXL_0_RXD_3", "input", -1200, -300, -1000, -300
+                pin: 7, "GEMGXL_0_RXD_4", "input", -1200, -200, -1000, -200
+                pin: 8, "GEMGXL_0_RXD_5", "input", -1200, -100, -1000, -100
+                pin: 9, "GEMGXL_0_RXD_6", "input", -1200, 0, -1000, 0
+                pin: 10, "GEMGXL_0_RXD_7", "input", -1200, 100, -1000, 100
+                pin: 11, "GEMGXL_0_RX_DV", "input", -1200, 200, -1000, 200
+                pin: 12, "GEMGXL_0_RX_ER", "input", -1200, 300, -1000, 300
+                pin: 13, "GEMGXL_0_CRS", "input", -1200, 400, -1000, 400
+                pin: 14, "GEMGXL_0_COL", "input", -1200, 500, -1000, 500
+                pin: 15, "GEMGXL_0_MDC", "output", -1200, 700, -1000, 700
+                pin: 16, "GEMGXL_0_MDIO", "io", -1200, 800, -1000, 800
+                pin: 17, "GEMGXL_0_TX_CLK", "input", 1200, -500, 1000, -500
+                pin: 18, "GEMGXL_0_TXD_0", "output", 1200, -400, 1000, -400
+                pin: 19, "GEMGXL_0_TXD_1", "output", 1200, -300, 1000, -300
+                pin: 20, "GEMGXL_0_TXD_2", "output", 1200, -200, 1000, -200
+                pin: 21, "GEMGXL_0_TXD_3", "output", 1200, -100, 1000, -100
+                pin: 22, "GEMGXL_0_TXD_4", "output", 1200, 0, 1000, 0
+                pin: 23, "GEMGXL_0_TXD_5", "output", 1200, 100, 1000, 100
+                pin: 24, "GEMGXL_0_TXD_6", "output", 1200, 200, 1000, 200
+                pin: 25, "GEMGXL_0_TXD_7", "output", 1200, 300, 1000, 300
+                pin: 26, "GEMGXL_0_TX_EN", "output", 1200, 400, 1000, 400
+                pin: 27, "GEMGXL_0_TX_ER", "output", 1200, 500, 1000, 500
+                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
         unit:
             pins: 51
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -800, -1400, 1600, 2900
-                pin: 1, io, "GPIO_0_P_0", -1000, -1300, -800, -1300
-                pin: 2, io, "GPIO_0_P_1", -1000, -1200, -800, -1200
-                pin: 3, io, "GPIO_0_P_2", -1000, -1100, -800, -1100
-                pin: 4, io, "GPIO_0_P_3", -1000, -1000, -800, -1000
-                pin: 5, io, "GPIO_0_P_4", -1000, -900, -800, -900
-                pin: 6, io, "GPIO_0_P_5", -1000, -800, -800, -800
-                pin: 7, io, "GPIO_0_P_6", -1000, -700, -800, -700
-                pin: 8, io, "GPIO_0_P_7", -1000, -600, -800, -600
-                pin: 9, io, "GPIO_0_P_8", -1000, -500, -800, -500
-                pin: 10, io, "GPIO_0_P_9", -1000, -400, -800, -400
-                pin: 11, io, "GPIO_0_P_10", -1000, -300, -800, -300
-                pin: 12, io, "GPIO_0_P_11", -1000, -200, -800, -200
-                pin: 13, io, "GPIO_0_P_12", -1000, -100, -800, -100
-                pin: 14, io, "GPIO_0_P_13", -1000, 0, -800, 0
-                pin: 15, io, "GPIO_0_P_14", -1000, 100, -800, 100
-                pin: 16, io, "GPIO_0_P_15", -1000, 200, -800, 200
-                pin: 17, io, "I2C_0_SCL", -1000, 400, -800, 400
-                pin: 18, io, "I2C_0_SDA", -1000, 500, -800, 500
-                pin: 19, io, "PWM_0_P_0", -1000, 700, -800, 700
-                pin: 20, io, "PWM_0_P_1", -1000, 800, -800, 800
-                pin: 21, io, "PWM_0_P_2", -1000, 900, -800, 900
-                pin: 22, io, "PWM_0_P_3", -1000, 1000, -800, 1000
-                pin: 23, io, "PWM_1_P_0", -1000, 1100, -800, 1100
-                pin: 24, io, "PWM_1_P_1", -1000, 1200, -800, 1200
-                pin: 25, io, "PWM_1_P_2", -1000, 1300, -800, 1300
-                pin: 26, io, "PWM_1_P_3", -1000, 1400, -800, 1400
-                pin: 27, output, "UART_0_TXD", 1000, -1300, 800, -1300
-                pin: 28, input, "UART_0_RXD", 1000, -1200, 800, -1200
-                pin: 29, output, "UART_1_TXD", 1000, -1100, 800, -1100
-                pin: 30, input, "UART_1_RXD", 1000, -1000, 800, -1000
-                pin: 31, output, "QSPI_2_SCK", 1000, -800, 800, -800
-                pin: 32, io, "QSPI_2_DQ_0", 1000, -700, 800, -700
-                pin: 33, io, "QSPI_2_DQ_1", 1000, -600, 800, -600
-                pin: 34, io, "QSPI_2_DQ_2", 1000, -500, 800, -500
-                pin: 35, io, "QSPI_2_DQ_3", 1000, -400, 800, -400
-                pin: 36, output, "QSPI_2_CS_0", 1000, -300, 800, -300
-                pin: 37, output, "QSPI_0_SCK", 1000, -100, 800, -100
-                pin: 38, io, "QSPI_0_DQ_0", 1000, 0, 800, 0
-                pin: 39, io, "QSPI_0_DQ_1", 1000, 100, 800, 100
-                pin: 40, io, "QSPI_0_DQ_2", 1000, 200, 800, 200
-                pin: 41, io, "QSPI_0_DQ_3", 1000, 300, 800, 300
-                pin: 42, output, "QSPI_0_CS_0", 1000, 400, 800, 400
-                pin: 43, output, "QSPI_1_SCK", 1000, 600, 800, 600
-                pin: 44, io, "QSPI_1_DQ_0", 1000, 700, 800, 700
-                pin: 45, io, "QSPI_1_DQ_1", 1000, 800, 800, 800
-                pin: 46, io, "QSPI_1_DQ_2", 1000, 900, 800, 900
-                pin: 47, io, "QSPI_1_DQ_3", 1000, 1000, 800, 1000
-                pin: 48, output, "QSPI_1_CS_0", 1000, 1100, 800, 1100
-                pin: 49, output, "QSPI_1_CS_1", 1000, 1200, 800, 1200
-                pin: 50, output, "QSPI_1_CS_2", 1000, 1300, 800, 1300
-                pin: 51, output, "QSPI_1_CS_3", 1000, 1400, 800, 1400
-                label: params.refdes, 0, -1350, anchor="center", vanchor="center"
+                pin: 1, "GPIO_0_P_0", "io", -1000, -1300, -800, -1300
+                pin: 2, "GPIO_0_P_1", "io", -1000, -1200, -800, -1200
+                pin: 3, "GPIO_0_P_2", "io", -1000, -1100, -800, -1100
+                pin: 4, "GPIO_0_P_3", "io", -1000, -1000, -800, -1000
+                pin: 5, "GPIO_0_P_4", "io", -1000, -900, -800, -900
+                pin: 6, "GPIO_0_P_5", "io", -1000, -800, -800, -800
+                pin: 7, "GPIO_0_P_6", "io", -1000, -700, -800, -700
+                pin: 8, "GPIO_0_P_7", "io", -1000, -600, -800, -600
+                pin: 9, "GPIO_0_P_8", "io", -1000, -500, -800, -500
+                pin: 10, "GPIO_0_P_9", "io", -1000, -400, -800, -400
+                pin: 11, "GPIO_0_P_10", "io", -1000, -300, -800, -300
+                pin: 12, "GPIO_0_P_11", "io", -1000, -200, -800, -200
+                pin: 13, "GPIO_0_P_12", "io", -1000, -100, -800, -100
+                pin: 14, "GPIO_0_P_13", "io", -1000, 0, -800, 0
+                pin: 15, "GPIO_0_P_14", "io", -1000, 100, -800, 100
+                pin: 16, "GPIO_0_P_15", "io", -1000, 200, -800, 200
+                pin: 17, "I2C_0_SCL", "io", -1000, 400, -800, 400
+                pin: 18, "I2C_0_SDA", "io", -1000, 500, -800, 500
+                pin: 19, "PWM_0_P_0", "io", -1000, 700, -800, 700
+                pin: 20, "PWM_0_P_1", "io", -1000, 800, -800, 800
+                pin: 21, "PWM_0_P_2", "io", -1000, 900, -800, 900
+                pin: 22, "PWM_0_P_3", "io", -1000, 1000, -800, 1000
+                pin: 23, "PWM_1_P_0", "io", -1000, 1100, -800, 1100
+                pin: 24, "PWM_1_P_1", "io", -1000, 1200, -800, 1200
+                pin: 25, "PWM_1_P_2", "io", -1000, 1300, -800, 1300
+                pin: 26, "PWM_1_P_3", "io", -1000, 1400, -800, 1400
+                pin: 27, "UART_0_TXD", "output", 1000, -1300, 800, -1300
+                pin: 28, "UART_0_RXD", "input", 1000, -1200, 800, -1200
+                pin: 29, "UART_1_TXD", "output", 1000, -1100, 800, -1100
+                pin: 30, "UART_1_RXD", "input", 1000, -1000, 800, -1000
+                pin: 31, "QSPI_2_SCK", "output", 1000, -800, 800, -800
+                pin: 32, "QSPI_2_DQ_0", "io", 1000, -700, 800, -700
+                pin: 33, "QSPI_2_DQ_1", "io", 1000, -600, 800, -600
+                pin: 34, "QSPI_2_DQ_2", "io", 1000, -500, 800, -500
+                pin: 35, "QSPI_2_DQ_3", "io", 1000, -400, 800, -400
+                pin: 36, "QSPI_2_CS_0", "output", 1000, -300, 800, -300
+                pin: 37, "QSPI_0_SCK", "output", 1000, -100, 800, -100
+                pin: 38, "QSPI_0_DQ_0", "io", 1000, 0, 800, 0
+                pin: 39, "QSPI_0_DQ_1", "io", 1000, 100, 800, 100
+                pin: 40, "QSPI_0_DQ_2", "io", 1000, 200, 800, 200
+                pin: 41, "QSPI_0_DQ_3", "io", 1000, 300, 800, 300
+                pin: 42, "QSPI_0_CS_0", "output", 1000, 400, 800, 400
+                pin: 43, "QSPI_1_SCK", "output", 1000, 600, 800, 600
+                pin: 44, "QSPI_1_DQ_0", "io", 1000, 700, 800, 700
+                pin: 45, "QSPI_1_DQ_1", "io", 1000, 800, 800, 800
+                pin: 46, "QSPI_1_DQ_2", "io", 1000, 900, 800, 900
+                pin: 47, "QSPI_1_DQ_3", "io", 1000, 1000, 800, 1000
+                pin: 48, "QSPI_1_CS_0", "output", 1000, 1100, 800, 1100
+                pin: 49, "QSPI_1_CS_1", "output", 1000, 1200, 800, 1200
+                pin: 50, "QSPI_1_CS_2", "output", 1000, 1300, 800, 1300
+                pin: 51, "QSPI_1_CS_3", "output", 1000, 1400, 800, 1400
+                label: params.refdes, 0, -1350, anchor="middle", vanchor="middle"
         unit:
             pins: 32
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -900, -1300, 1800, 2600
-                pin: 1, "PRCI_RSVD0", -1100, -1200, -900, -1200
-                pin: 2, input, "PRCI_RTCXSEL", -1100, -1100, -900, -1100
-                pin: 3, "PRCI_RTCXALTCLKIN", -1100, -1000, -900, -1000
-                pin: 4, "PRCI_RSVD1", -1100, -800, -900, -800
-                pin: 5, "PRCI_RSVD2", -1100, -700, -900, -700
-                pin: 6, "PRCI_RSVD3", -1100, -500, -900, -500
-                pin: 7, "PRCI_RSVD4", -1100, -400, -900, -400
-                pin: 8, "PRCI_RSVD5", -1100, -300, -900, -300
-                pin: 9, "PRCI_RSVD6", -1100, -200, -900, -200
-                pin: 10, "PRCI_RSVD7", -1100, -100, -900, -100
-                pin: 11, "PRCI_RSVD8", -1100, 0, -900, 0
-                pin: 12, "PRCI_RSVD9", -1100, 100, -900, 100
-                pin: 13, "PRCI_RSVD10", -1100, 300, -900, 300
-                pin: 14, "PRCI_RSVD11", -1100, 400, -900, 400
-                pin: 15, "PRCI_RSVD12", -1100, 500, -900, 500
-                pin: 16, input, "PRCI_HFXSEL", -1100, 700, -900, 700
-                pin: 17, input, "PRCI_ERESET_N", -1100, 900, -900, 900
-                pin: 18, input, "PRCI_PORESET_N", -1100, 1200, -900, 1200
-                pin: 19, input, "JTAG_TCK", 1100, -1000, 900, -1000
-                pin: 20, input, "JTAG_TDI", 1100, -900, 900, -900
-                pin: 21, output, "JTAG_TDO", 1100, -800, 900, -800
-                pin: 22, input, "JTAG_TMS", 1100, -700, 900, -700
-                pin: 23, "PRCI_RSVD13", 1100, -500, 900, -500
-                pin: 24, "PRCI_RSVD14", 1100, -400, 900, -400
-                pin: 25, "PRCI_RSVD15", 1100, -300, 900, -300
-                pin: 26, input, "PRCI_HFXCLKIN", 1100, -100, 900, -100
-                pin: 27, "HFXOSCIN", 1100, 100, 900, 100
-                pin: 28, "HFXOSCOUT", 1100, 400, 900, 400
-                pin: 29, input, "MSEL_MSEL_0", 1100, 900, 900, 900
-                pin: 30, input, "MSEL_MSEL_1", 1100, 1000, 900, 1000
-                pin: 31, input, "MSEL_MSEL_2", 1100, 1100, 900, 1100
-                pin: 32, input, "MSEL_MSEL_3", 1100, 1200, 900, 1200
-                label: params.refdes, 0, -1250, anchor="center", vanchor="center"
+                pin: 1, "PRCI_RSVD0", "passive", -1100, -1200, -900, -1200
+                pin: 2, "PRCI_RTCXSEL", "input", -1100, -1100, -900, -1100
+                pin: 3, "PRCI_RTCXALTCLKIN", "passive", -1100, -1000, -900, -1000
+                pin: 4, "PRCI_RSVD1", "passive", -1100, -800, -900, -800
+                pin: 5, "PRCI_RSVD2", "passive", -1100, -700, -900, -700
+                pin: 6, "PRCI_RSVD3", "passive", -1100, -500, -900, -500
+                pin: 7, "PRCI_RSVD4", "passive", -1100, -400, -900, -400
+                pin: 8, "PRCI_RSVD5", "passive", -1100, -300, -900, -300
+                pin: 9, "PRCI_RSVD6", "passive", -1100, -200, -900, -200
+                pin: 10, "PRCI_RSVD7", "passive", -1100, -100, -900, -100
+                pin: 11, "PRCI_RSVD8", "passive", -1100, 0, -900, 0
+                pin: 12, "PRCI_RSVD9", "passive", -1100, 100, -900, 100
+                pin: 13, "PRCI_RSVD10", "passive", -1100, 300, -900, 300
+                pin: 14, "PRCI_RSVD11", "passive", -1100, 400, -900, 400
+                pin: 15, "PRCI_RSVD12", "passive", -1100, 500, -900, 500
+                pin: 16, "PRCI_HFXSEL", "input", -1100, 700, -900, 700
+                pin: 17, "PRCI_ERESET_N", "input", -1100, 900, -900, 900
+                pin: 18, "PRCI_PORESET_N", "input", -1100, 1200, -900, 1200
+                pin: 19, "JTAG_TCK", "input", 1100, -1000, 900, -1000
+                pin: 20, "JTAG_TDI", "input", 1100, -900, 900, -900
+                pin: 21, "JTAG_TDO", "output", 1100, -800, 900, -800
+                pin: 22, "JTAG_TMS", "input", 1100, -700, 900, -700
+                pin: 23, "PRCI_RSVD13", "passive", 1100, -500, 900, -500
+                pin: 24, "PRCI_RSVD14", "passive", 1100, -400, 900, -400
+                pin: 25, "PRCI_RSVD15", "passive", 1100, -300, 900, -300
+                pin: 26, "PRCI_HFXCLKIN", "input", 1100, -100, 900, -100
+                pin: 27, "HFXOSCIN", "passive", 1100, 100, 900, 100
+                pin: 28, "HFXOSCOUT", "passive", 1100, 400, 900, 400
+                pin: 29, "MSEL_MSEL_0", "input", 1100, 900, 900, 900
+                pin: 30, "MSEL_MSEL_1", "input", 1100, 1000, 900, 1000
+                pin: 31, "MSEL_MSEL_2", "input", 1100, 1100, 900, 1100
+                pin: 32, "MSEL_MSEL_3", "input", 1100, 1200, 900, 1200
+                label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
         unit:
             pins: 16
             display: create graphic (params):
-                lineWidth: 10
+                line_width: 10
                 rect: -800, -700, 1600, 1400
-                pin: 1, power, "IVDD", -600, -900, -600, -700
-                pin: 2, power, "IVSS", -600, 900, -600, 700
-                pin: 3, power, "GEMGXLPLL_AVDD", -400, -900, -400, -700
-                pin: 4, power, "GEMGXLPLL_AVSS", -400, 900, -400, 700
-                pin: 5, power, "GIVDD", -300, -900, -300, -700
-                pin: 6, power, "GIVSS", -300, 900, -300, 700
-                pin: 7, power, "VDD", -100, -900, -100, -700
-                pin: 8, power, "VSS", -100, 900, -100, 700
-                pin: 9, power, "DDR_VDDQ", 100, -900, 100, -700
-                pin: 10, power, "DDR_VDDQCK", 200, -900, 200, -700
-                pin: 11, power, "DDR_VDDPLL", 300, -900, 300, -700
-                pin: 12, power, "DDRPLL_AVDD", 400, -900, 400, -700
-                pin: 13, power, "DDRPLL_AVSS", 400, 900, 400, 700
-                pin: 14, power, "OTP_VDD", 600, -900, 600, -700
-                pin: 15, power, "COREPLL_AVDD", 700, -900, 700, -700
-                pin: 16, power, "COREPLL_AVSS", 700, 900, 700, 700
-                label: params.refdes, 0, -950, anchor="center", vanchor="center"
+                pin: 1, "IVDD", "power_input", -600, -900, -600, -700
+                pin: 2, "IVSS", "power_input", -600, 900, -600, 700
+                pin: 3, "GEMGXLPLL_AVDD", "power_input", -400, -900, -400, -700
+                pin: 4, "GEMGXLPLL_AVSS", "power_input", -400, 900, -400, 700
+                pin: 5, "GIVDD", "power_input", -300, -900, -300, -700
+                pin: 6, "GIVSS", "power_input", -300, 900, -300, 700
+                pin: 7, "VDD", "power_input", -100, -900, -100, -700
+                pin: 8, "VSS", "power_reference", -100, 900, -100, 700
+                pin: 9, "DDR_VDDQ", "power_input", 100, -900, 100, -700
+                pin: 10, "DDR_VDDQCK", "power_input", 200, -900, 200, -700
+                pin: 11, "DDR_VDDPLL", "power_input", 300, -900, 300, -700
+                pin: 12, "DDRPLL_AVDD", "power_input", 400, -900, 400, -700
+                pin: 13, "DDRPLL_AVSS", "power_input", 400, 900, 400, 700
+                pin: 14, "OTP_VDD", "power_input", 600, -900, 600, -700
+                pin: 15, "COREPLL_AVDD", "power_input", 700, -900, 700, -700
+                pin: 16, "COREPLL_AVSS", "power_input", 700, 900, 700, 700
+                label: params.refdes, 0, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:BGA-484_23.0x23.0mm_Layout22x22_P1.0mm"
             description: "64-bit RISC‑V SoC, BGA-484"

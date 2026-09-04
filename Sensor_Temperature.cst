@@ -5,16 +5,16 @@ def AD8494():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", -300, -300, "L", 300, 0, "L", -300, 300, "L", -300, -300
-            pin: 1, input, "-IN", -400, -100, -300, -100
-            pin: 2, input, "REF", 100, 300, 100, 100
-            pin: 3, power, "-Vs", -100, 300, -100, 200
-            pin: 5, "SENSE", 0, 300, 0, 150
-            pin: 6, output, 400, 0, 300, 0
-            pin: 7, power, "+Vs", -100, -300, -100, -200
-            pin: 8, input, "+IN", -400, 100, -300, 100
-            label: params.refdes, 200, -150, anchor="center", vanchor="center"
+            pin: 1, "-IN", "input", -400, -100, -300, -100
+            pin: 2, "REF", "input", 100, 300, 100, 100
+            pin: 3, "-Vs", "power_input", -100, 300, -100, 200
+            pin: 5, "SENSE", "passive", 0, 300, 0, 150
+            pin: 6, "", "output", 400, 0, 300, 0, display_name=false
+            pin: 7, "+Vs", "power_input", -100, -300, -100, -200
+            pin: 8, "+IN", "input", -400, 100, -300, 100
+            label: params.refdes, 200, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Precision Thermocouple Amplifiers with Cold Junction Compensation, J-Type Thermocouple, 0 to 50C, MSOP-8"
@@ -27,7 +27,7 @@ def BD1020HFV():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -30, 0, 50, 75
             line: -30, -125, -30, 0
@@ -39,11 +39,11 @@ def BD1020HFV():
             line: 20, -125, 20, 0
             circle: -5, 100, 50
             arc: -5, -124.893, 25, 180.244, 359.756
-            pin: 2, "PG", -400, 0, -300, 0
-            pin: 3, output, "OUT", 400, -100, 300, -100
-            pin: 4, power, "VDD", -400, -100, -300, -100
-            pin: 5, power, "GND", 400, 100, 300, 100
-            label: params.refdes, 0, -250, anchor="center", vanchor="center"
+            pin: 2, "PG", "passive", -400, 0, -300, 0
+            pin: 3, "OUT", "output", 400, -100, 300, -100
+            pin: 4, "VDD", "power_input", -400, -100, -300, -100
+            pin: 5, "GND", "power_reference", 400, 100, 300, 100
+            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:HVSOF5"
             description: "Analog Output Temperature Sensor"
@@ -56,7 +56,7 @@ def DS1621():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             rect: -155, 0, 50, 75
             line: -155, -125, -155, 0
@@ -68,15 +68,15 @@ def DS1621():
             line: -105, -125, -105, 0
             circle: -130, 100, 50
             arc: -130, -124.893, 25, 180.244, 359.756
-            pin: 1, io, "SDA", -500, -200, -400, -200
-            pin: 2, input, "SCL", -500, -100, -400, -100
-            pin: 3, output, "T_{OUT}", 500, 0, 400, 0
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, input, "A2", -500, 200, -400, 200
-            pin: 6, input, "A1", -500, 100, -400, 100
-            pin: 7, input, "A0", -500, 0, -400, 0
-            pin: 8, power, "V_{DD}", 0, -400, 0, -300
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -500, -200, -400, -200
+            pin: 2, "SCL", "input", -500, -100, -400, -100
+            pin: 3, "T_{OUT}", "output", 500, 0, 400, 0
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "A2", "input", -500, 200, -400, 200
+            pin: 6, "A1", "input", -500, 100, -400, 100
+            pin: 7, "A0", "input", -500, 0, -400, 0
+            pin: 8, "V_{DD}", "power_input", 0, -400, 0, -300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "1-Wire Digital Thermometer and Thermostat, DIP-8"
@@ -89,7 +89,7 @@ def DS1804():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -250, -200, 500, 400
             path: "M", -80, -100, "L", -10, -100, "L", 50, -30
             path: "M", 40, -60, "L", 50, -30, "L", 20, -40
@@ -100,15 +100,15 @@ def DS1804():
             path: "M", 120, 10, "L", 100, 0, "L", 120, -10
             line: 140, 150, 80, 150
             line: 150, 0, 120, 0
-            pin: 1, input, "~{INC}", -450, -100, -250, -100
-            pin: 2, input, "U/~{D}", -450, 0, -250, 0
-            pin: 3, "H", 450, -150, 250, -150
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, "W", 450, 0, 250, 0
-            pin: 6, "L", 450, 150, 250, 150
-            pin: 7, input, "~{CS}", -450, 100, -250, 100
-            pin: 8, power, "V_{CC}", 0, -300, 0, -200
-            label: params.refdes, 150, -250, anchor="center", vanchor="center"
+            pin: 1, "~{INC}", "input", -450, -100, -250, -100
+            pin: 2, "U/~{D}", "input", -450, 0, -250, 0
+            pin: 3, "H", "passive", 450, -150, 250, -150
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "W", "passive", 450, 0, 250, 0
+            pin: 6, "L", "passive", 450, 150, 250, 150
+            pin: 7, "~{CS}", "input", -450, 100, -250, 100
+            pin: 8, "V_{CC}", "power_input", 0, -300, 0, -200
+            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Nonvolatile Trimmer Potentiometer, DIP-8"
@@ -121,7 +121,7 @@ def DS1822Z():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             rect: -155, 0, 50, 75
             line: -155, -125, -155, 0
@@ -133,10 +133,10 @@ def DS1822Z():
             line: -105, -125, -105, 0
             circle: -130, 100, 50
             arc: -130, -124.893, 25, 180.244, 359.756
-            pin: 3, power, "V_{DD}", 0, -300, 0, -200
-            pin: 4, io, "DQ", 300, 0, 200, 0
-            pin: 5, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            pin: 3, "V_{DD}", "power_input", 0, -300, 0, -200
+            pin: 4, "DQ", "io", 300, 0, 200, 0
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Econo 1-Wire Digital Thermometer SOIC-8"
@@ -149,7 +149,7 @@ def DS18B20U():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             rect: -155, 0, 50, 75
             line: -155, -125, -155, 0
@@ -161,10 +161,10 @@ def DS18B20U():
             line: -105, -125, -105, 0
             circle: -130, 100, 50
             arc: -130, -124.893, 25, 180.244, 359.756
-            pin: 1, io, "DQ", 300, 0, 200, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 8, power, "V_{DD}", 0, -300, 0, -200
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            pin: 1, "DQ", "io", 300, 0, 200, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 8, "V_{DD}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Programmable Resolution 1-Wire Digital Thermometer MSOP-8"
@@ -177,14 +177,14 @@ def DS28EA00():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, io, "IO", -400, -100, -300, -100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 6, io, "PIOA", 400, 100, 300, 100
-            pin: 7, io, "PIOB", -400, 100, -300, 100
-            pin: 8, power, "V_{DD}", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "IO", "io", -400, -100, -300, -100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 6, "PIOA", "io", 400, 100, 300, 100
+            pin: 7, "PIOB", "io", -400, 100, -300, 100
+            pin: 8, "V_{DD}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "1-Wire Digital Thermometer with Sequence Detect and PIO"
@@ -197,7 +197,7 @@ def KTY81():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -40, -100, 80, 200
             line: -100, -85, -100, -110
             path: "M", -100, 145, "L", -100, 55, "L", -110, 85, "L", -90, 85, "L", -100, 55, "L", -100, 65
@@ -210,9 +210,9 @@ def KTY81():
             arc: -109.999, -85.001, 10.001, 90.004, 179.996
             arc: -110.001, -85.001, 10.001, 0.004, 89.996
             arc: -104.137, -121.593, 22.375, 31.207, 105.19
-            pin: 1, 0, -150, 0, -100
-            pin: 2, 0, 150, 0, 100
-            label: params.refdes, -175, 0, anchor="center", vanchor="center"
+            pin: 1, 0, -150, 0, -100, display_id=false
+            pin: 2, 0, 150, 0, 100, display_id=false
+            label: params.refdes, -175, 0, anchor="middle", vanchor="middle"
         params:
             description: "KTY81 series silicon temperature sensors"
             datasheet: "https://www.nxp.com/docs/en/data-sheet/KTY81_SER.pdf"
@@ -224,7 +224,7 @@ def KTY82():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -40, -100, 80, 200
             line: -100, -85, -100, -110
             path: "M", -100, 145, "L", -100, 55, "L", -110, 85, "L", -90, 85, "L", -100, 55, "L", -100, 65
@@ -237,9 +237,9 @@ def KTY82():
             arc: -109.999, -85.001, 10.001, 90.004, 179.996
             arc: -110.001, -85.001, 10.001, 0.004, 89.996
             arc: -104.137, -121.593, 22.375, 31.207, 105.19
-            pin: 1, 0, -150, 0, -100
-            pin: 2, 0, 150, 0, 100
-            label: params.refdes, -175, 0, anchor="center", vanchor="center"
+            pin: 1, 0, -150, 0, -100, display_id=false
+            pin: 2, 0, 150, 0, 100, display_id=false
+            label: params.refdes, -175, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "KTY82 series silicon temperature sensors, SOT-23"
@@ -253,10 +253,10 @@ def KTY83():
         pins: 2
         display: create graphic (params):
             line: -78, 56, -78, 32
-            lineWidth: 8
+            line_width: 8
             line: -50, -50, -50, 50
             line: 50, 0, -50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", 50, 50, "L", 50, -50, "L", -50, 0, "L", 50, 50
             arc: -104.513, 54.006, 7.168, 282.182, 24.688
             arc: -87.999, 32.001, 10.001, 180.004, 269.996
@@ -265,9 +265,9 @@ def KTY83():
             arc: -87.999, 56.999, 10.001, 90.004, 179.996
             arc: -88.001, 56.999, 10.001, 0.004, 89.996
             arc: -82.137, 20.407, 22.375, 31.207, 105.19
-            pin: 1, "K", -150, 0, -50, 0
-            pin: 2, "A", 150, 0, 50, 0
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -150, 0, -50, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 150, 0, 50, 0, display_name=false, display_id=false
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal"
             description: "KTY83 series silicon temperature sensors, polarized, SOD68"
@@ -281,10 +281,10 @@ def KTY85():
         pins: 2
         display: create graphic (params):
             line: -78, 56, -78, 32
-            lineWidth: 8
+            line_width: 8
             line: -50, -50, -50, 50
             line: 50, 0, -50, 0
-            lineWidth: 8
+            line_width: 8
             path: "M", 50, 50, "L", 50, -50, "L", -50, 0, "L", 50, 50
             arc: -104.513, 54.006, 7.168, 282.182, 24.688
             arc: -87.999, 32.001, 10.001, 180.004, 269.996
@@ -293,9 +293,9 @@ def KTY85():
             arc: -87.999, 56.999, 10.001, 90.004, 179.996
             arc: -88.001, 56.999, 10.001, 0.004, 89.996
             arc: -82.137, 20.407, 22.375, 31.207, 105.19
-            pin: 1, "K", -150, 0, -50, 0
-            pin: 2, "A", 150, 0, 50, 0
-            label: params.refdes, 0, -100, anchor="center", vanchor="center"
+            pin: 1, "K", "passive", -150, 0, -50, 0, display_name=false, display_id=false
+            pin: 2, "A", "passive", 150, 0, 50, 0, display_name=false, display_id=false
+            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Diode_SMD:D_MiniMELF"
             description: "KTY85 series silicon temperature sensors, polarized, SOD80"
@@ -308,7 +308,7 @@ def LM20BIM7():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -320,11 +320,11 @@ def LM20BIM7():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 2, "GND/DIE", 100, 300, 100, 200
-            pin: 3, output, "VO", 400, 0, 300, 0
-            pin: 4, power, "V+", 0, -300, 0, -200
-            pin: 5, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 2, "GND/DIE", "passive", 100, 300, 100, 200
+            pin: 3, "VO", "output", 400, 0, 300, 0
+            pin: 4, "V+", "power_input", 0, -300, 0, -200
+            pin: 5, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Precision Temperature Sensor, Accuracy at 30°C ±1.5°C to ±4°C Maximum, SC70"
@@ -337,7 +337,7 @@ def LM35NegativeD():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -349,10 +349,10 @@ def LM35NegativeD():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 1, output, "V_{OUT}", 400, 0, 300, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 8, power, "+V_{S}", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "V_{OUT}", "output", 400, 0, 300, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 8, "+V_{S}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Precision centigrade temperature sensor, SOIC-8"
@@ -365,7 +365,7 @@ def LM35NegativeLP():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -377,10 +377,10 @@ def LM35NegativeLP():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "+V_{S}", 0, -300, 0, -200
-            pin: 2, output, "V_{OUT}", 400, 0, 300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "+V_{S}", "power_input", 0, -300, 0, -200
+            pin: 2, "V_{OUT}", "output", 400, 0, 300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "Precision centigrade temperature sensor, TO-92"
@@ -393,7 +393,7 @@ def LM35NegativeNEB():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -405,10 +405,10 @@ def LM35NegativeNEB():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "+V_{S}", 0, -300, 0, -200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "V_{OUT}", 400, 0, 300, 0
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "+V_{S}", "power_input", 0, -300, 0, -200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "V_{OUT}", "output", 400, 0, 300, 0
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-220-3_Vertical"
             description: "Precision centigrade temperature sensor, TO-220"
@@ -421,7 +421,7 @@ def LM73():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -300, 1000, 600
             rect: 120, 0, 50, 75
             line: 120, -125, 120, 0
@@ -433,13 +433,13 @@ def LM73():
             line: 170, -125, 170, 0
             circle: 145, 100, 50
             arc: 145, -124.893, 25, 180.244, 359.756
-            pin: 1, input, "ADDR", 600, -100, 500, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, power, "V_{DD}", 0, -400, 0, -300
-            pin: 4, input, "SMBCLK", -600, 100, -500, 100
-            pin: 5, output, "~{ALERT}", 600, 100, 500, 100
-            pin: 6, io, "SMBDAT", -600, -100, -500, -100
-            label: params.refdes, -500, -450, anchor="center", vanchor="center"
+            pin: 1, "ADDR", "input", 600, -100, 500, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "V_{DD}", "power_input", 0, -400, 0, -300
+            pin: 4, "SMBCLK", "input", -600, 100, -500, 100
+            pin: 5, "~{ALERT}", "output", 600, 100, 500, 100
+            pin: 6, "SMBDAT", "io", -600, -100, -500, -100
+            label: params.refdes, -500, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "11 to 14 Bit digital temperature sensor with 2 wire interface, SOT23-6"
@@ -452,7 +452,7 @@ def LM74CIM():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             rect: -30, 0, 50, 75
             line: -30, -125, -30, 0
@@ -464,12 +464,12 @@ def LM74CIM():
             line: 20, -125, 20, 0
             circle: -5, 100, 50
             arc: -5, -124.893, 25, 180.244, 359.756
-            pin: 1, io, "SI/O", -400, -100, -300, -100
-            pin: 2, input, "SC", -400, 0, -300, 0
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 7, input, "~{CS}", -400, 100, -300, 100
-            pin: 8, power, "V^{+}", 0, -500, 0, -400
-            label: params.refdes, 180, -530, anchor="center", vanchor="center"
+            pin: 1, "SI/O", "io", -400, -100, -300, -100
+            pin: 2, "SC", "input", -400, 0, -300, 0
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 7, "~{CS}", "input", -400, 100, -300, 100
+            pin: 8, "V^{+}", "power_input", 0, -500, 0, -400
+            label: params.refdes, 180, -530, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "12-Bit plus sign digital temperature sensor with SPI/Microwire, SOIC-8"
@@ -482,7 +482,7 @@ def LM74CITP():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             rect: -30, 0, 50, 75
             line: -30, -125, -30, 0
@@ -494,12 +494,12 @@ def LM74CITP():
             line: 20, -125, 20, 0
             circle: -5, 100, 50
             arc: -5, -124.893, 25, 180.244, 359.756
-            pin: 1, io, "SI/O", -400, -100, -300, -100
-            pin: 2, input, "SC", -400, 0, -300, 0
-            pin: 3, input, "~{CS}", -400, 100, -300, 100
-            pin: 4, power, "V^{+}", 0, -500, 0, -400
-            pin: 5, power, "GND", 0, 500, 0, 400
-            label: params.refdes, 130, -550, anchor="center", vanchor="center"
+            pin: 1, "SI/O", "io", -400, -100, -300, -100
+            pin: 2, "SC", "input", -400, 0, -300, 0
+            pin: 3, "~{CS}", "input", -400, 100, -300, 100
+            pin: 4, "V^{+}", "power_input", 0, -500, 0, -400
+            pin: 5, "GND", "power_reference", 0, 500, 0, 400
+            label: params.refdes, 130, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Texas_DSBGA-5_1.5855x1.6365mm_Layout3x2_P0.5mm"
             description: "12-Bit plus sign digital temperature sensor with SPI/Microwire, DSBGA-5"
@@ -512,7 +512,7 @@ def LM75C():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -140, 0, 50, 75
             line: -140, -125, -140, 0
@@ -524,15 +524,15 @@ def LM75C():
             line: -90, -125, -90, 0
             circle: -115, 100, 50
             arc: -115, -124.893, 25, 180.244, 359.756
-            pin: 1, io, "SDA", 400, -100, 300, -100
-            pin: 2, input, "SCL", 400, 0, 300, 0
-            pin: 3, output, "O.S.", 400, 100, 300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, input, "A2", -400, 100, -300, 100
-            pin: 6, input, "A1", -400, 0, -300, 0
-            pin: 7, input, "A0", -400, -100, -300, -100
-            pin: 8, power, "+Vs", 0, -300, 0, -200
-            label: params.refdes, -260, -250, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", 400, -100, 300, -100
+            pin: 2, "SCL", "input", 400, 0, 300, 0
+            pin: 3, "O.S.", "open_collector", 400, 100, 300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "A2", "input", -400, 100, -300, 100
+            pin: 6, "A1", "input", -400, 0, -300, 0
+            pin: 7, "A0", "input", -400, -100, -300, -100
+            pin: 8, "+Vs", "power_input", 0, -300, 0, -200
+            label: params.refdes, -260, -250, anchor="middle", vanchor="middle"
         params:
             description: "Digital Temperature Sensor & Thermal Watchdog, SOIC-8 and VSSOP-8"
             datasheet: "http://www.ti.com/lit/ds/symlink/lm75b.pdf"
@@ -544,7 +544,7 @@ def LM92CIM():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
             rect: -30, 0, 50, 75
             line: -30, -125, -30, 0
@@ -556,15 +556,15 @@ def LM92CIM():
             line: 20, -125, 20, 0
             circle: -5, 100, 50
             arc: -5, -124.893, 25, 180.244, 359.756
-            pin: 1, io, "SDA", -400, -200, -300, -200
-            pin: 2, input, "SCL", -400, -100, -300, -100
-            pin: 3, output, "T_CRIT_A", 400, -200, 300, -200
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, output, "INT", 400, -100, 300, -100
-            pin: 6, input, "A1", -400, 200, -300, 200
-            pin: 7, input, "A0", -400, 100, -300, 100
-            pin: 8, power, "+Vs", 0, -500, 0, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -400, -200, -300, -200
+            pin: 2, "SCL", "input", -400, -100, -300, -100
+            pin: 3, "T_CRIT_A", "open_collector", 400, -200, 300, -200
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "INT", "open_collector", 400, -100, 300, -100
+            pin: 6, "A1", "input", -400, 200, -300, 200
+            pin: 7, "A0", "input", -400, 100, -300, 100
+            pin: 8, "+Vs", "power_input", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Digital Temperature Sensor and Thermal Window Comparator With Two-Wire (I2C) Interface, SOIC-8"
@@ -577,7 +577,7 @@ def LM94021():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -200, 700, 400
             rect: -150, 0, 50, 75
             line: -150, -125, -150, 0
@@ -589,12 +589,12 @@ def LM94021():
             line: -100, -125, -100, 0
             circle: -125, 100, 50
             arc: -125, -124.893, 25, 180.244, 359.756
-            pin: 1, input, "GS0", -500, -100, -400, -100
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "V_{DD}", 0, -300, 0, -200
-            pin: 5, input, "GS1", -500, 100, -400, 100
-            label: params.refdes, -275, -250, anchor="center", vanchor="center"
+            pin: 1, "GS0", "input", -500, -100, -400, -100
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "V_{DD}", "power_input", 0, -300, 0, -200
+            pin: 5, "GS1", "input", -500, 100, -400, 100
+            label: params.refdes, -275, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:Texas_R-PDSO-G5_DCK-5"
             description: "Analog, selectable coefficient -5.5/-8.2/-10.9/-13.6mV/°C, ±2C accuracy, 1.5-5.5V supply, -50C to +150C, SOT-323"
@@ -607,7 +607,7 @@ def LMT01DQX():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -155, 0, 50, 75
             line: -155, -125, -155, 0
             line: -155, -125, -130, -125
@@ -619,9 +619,9 @@ def LMT01DQX():
             circle: -130, 100, 50
             arc: -130, -124.893, 25, 180.244, 359.756
             rect: -200, -200, 400, 400
-            pin: 1, io, "VP", 0, -300, 0, -200
-            pin: 2, io, "VN", 0, 300, 0, 200
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            pin: 1, "VP", "io", 0, -300, 0, -200
+            pin: 2, "VN", "io", 0, 300, 0, 200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Texas_DQX002A"
             description: "0.5°C Accurate 2-Pin Digital Output Temperature Sensor With Pulse Count Interface. DQX (WSON-2) package"
@@ -634,7 +634,7 @@ def LMT01LPG():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -155, 0, 50, 75
             line: -155, -125, -155, 0
             line: -155, -125, -130, -125
@@ -646,9 +646,9 @@ def LMT01LPG():
             circle: -130, 100, 50
             arc: -130, -124.893, 25, 180.244, 359.756
             rect: -200, -200, 400, 400
-            pin: 1, io, "VN", 0, 300, 0, 200
-            pin: 2, io, "VP", 0, -300, 0, -200
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            pin: 1, "VN", "io", 0, 300, 0, 200
+            pin: 2, "VP", "io", 0, -300, 0, -200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92-2"
             description: "0.5°C Accurate 2-Pin Digital Output Temperature Sensor With Pulse Count Interface. TO-92-2 package"
@@ -661,7 +661,7 @@ def LMT84DCK():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -673,12 +673,12 @@ def LMT84DCK():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "GND", -100, 300, -100, 200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "V_{DD}", 0, -300, 0, -200
-            pin: 5, power, "GND", 100, 300, 100, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 300, -100, 200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "V_{DD}", "power_input", 0, -300, 0, -200
+            pin: 5, "GND", "power_reference", 100, 300, 100, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Analog temperature sensor, NTC, 0.4C accuracy, -5.5mV/C, -50C to +150C, 1.5 to 5.5V, SC-70-5"
@@ -691,7 +691,7 @@ def LMT85DCK():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -703,12 +703,12 @@ def LMT85DCK():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "V_{DD}", -100, -300, -100, -200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "V_{DD}", 0, -300, 0, -200
-            pin: 5, power, "GND", 100, 300, 100, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "V_{DD}", "power_input", -100, -300, -100, -200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "V_{DD}", "power_input", 0, -300, 0, -200
+            pin: 5, "GND", "power_reference", 100, 300, 100, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Analog temperature sensor, NTC, 0.3C accuracy, -8.2mV/C, -50C to +150C, 1.8 to 5.5V, SC-70-5"
@@ -721,7 +721,7 @@ def LMT86DCK():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -733,12 +733,12 @@ def LMT86DCK():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "GND", 100, 300, 100, 200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "V_{DD}", 0, -300, 0, -200
-            pin: 5, power, "V_{DD}", -100, -300, -100, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 100, 300, 100, 200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "V_{DD}", "power_input", 0, -300, 0, -200
+            pin: 5, "V_{DD}", "power_input", -100, -300, -100, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Analog temperature sensor, NTC, 0.25C accuracy, -10.9mV/C, -50C to +150C, 2.2 to 5.5V, SC-70-5"
@@ -751,7 +751,7 @@ def LMT87DCK():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -763,12 +763,12 @@ def LMT87DCK():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "V_{DD}", 100, -300, 100, -200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "OUT", 400, 0, 300, 0
-            pin: 4, power, "V_{DD}", 0, -300, 0, -200
-            pin: 5, power, "V_{DD}", -100, -300, -100, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "V_{DD}", "power_input", 100, -300, 100, -200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "OUT", "output", 400, 0, 300, 0
+            pin: 4, "V_{DD}", "power_input", 0, -300, 0, -200
+            pin: 5, "V_{DD}", "power_input", -100, -300, -100, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Analog temperature sensor, NTC, 0.3C accuracy, -13.6mV/C, -50C to +150C, 2.7 to 5.5V, SC-70-5"
@@ -781,56 +781,56 @@ def LTC2983():
     return create component:
         pins: 47
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -650, -1250, 1300, 2400
-            pin: 1, power, "GND", -400, 1300, -400, 1150
-            pin: 2, power, "V_{DD}", -200, -1400, -200, -1250
-            pin: 3, power, "GND", -300, 1300, -300, 1150
-            pin: 4, power, "V_{DD}", -100, -1400, -100, -1250
-            pin: 5, power, "GND", -200, 1300, -200, 1150
-            pin: 6, power, "V_{DD}", 0, -1400, 0, -1250
-            pin: 7, power, "GND", -100, 1300, -100, 1150
-            pin: 8, power, "V_{DD}", 100, -1400, 100, -1250
-            pin: 9, power, "GND", 0, 1300, 0, 1150
-            pin: 11, "V_{REF_BYP}", 800, -200, 650, -200
-            pin: 12, power, "GND", 100, 1300, 100, 1150
-            pin: 13, "V_{REFOUT}", 800, -500, 650, -500
-            pin: 14, "V_{REFP}", 800, -400, 650, -400
-            pin: 15, power, "GND", 200, 1300, 200, 1150
-            pin: 16, "CH1", -800, -1100, -650, -1100
-            pin: 17, "CH2", -800, -1000, -650, -1000
-            pin: 18, "CH3", -800, -900, -650, -900
-            pin: 19, "CH4", -800, -800, -650, -800
-            pin: 20, "CH5", -800, -700, -650, -700
-            pin: 21, "CH6", -800, -600, -650, -600
-            pin: 22, "CH7", -800, -500, -650, -500
-            pin: 23, "CH8", -800, -400, -650, -400
-            pin: 24, "CH9", -800, -300, -650, -300
-            pin: 25, "CH10", -800, -200, -650, -200
-            pin: 26, "CH11", -800, -100, -650, -100
-            pin: 27, "CH12", -800, 0, -650, 0
-            pin: 28, "CH13", -800, 100, -650, 100
-            pin: 29, "CH14", -800, 200, -650, 200
-            pin: 30, "CH15", -800, 300, -650, 300
-            pin: 31, "CH16", -800, 400, -650, 400
-            pin: 32, "CH17", -800, 500, -650, 500
-            pin: 33, "CH18", -800, 600, -650, 600
-            pin: 34, "CH19", -800, 700, -650, 700
-            pin: 35, "CH20", -800, 800, -650, 800
-            pin: 36, "COM", -800, 1000, -650, 1000
-            pin: 37, output, "INTERRUPT", 800, 300, 650, 300
-            pin: 38, input, "SCK", 800, 900, 650, 900
-            pin: 39, io, "SDO", 800, 700, 650, 700
-            pin: 40, input, "SDI", 800, 800, 650, 800
-            pin: 41, input, "~{CS}", 800, 1000, 650, 1000
-            pin: 42, input, "~{RESET}", 800, 500, 650, 500
-            pin: 43, "LDO", 800, 0, 650, 0
-            pin: 44, power, "GND", 300, 1300, 300, 1150
-            pin: 45, power, "V_{DD}", 200, -1400, 200, -1250
-            pin: 46, "Q3", 800, -700, 650, -700
-            pin: 47, "Q2", 800, -800, 650, -800
-            pin: 48, "Q1", 800, -1100, 650, -1100
-            label: params.refdes, -650, -1300, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -400, 1300, -400, 1150
+            pin: 2, "V_{DD}", "power_input", -200, -1400, -200, -1250
+            pin: 3, "GND", "power_reference", -300, 1300, -300, 1150
+            pin: 4, "V_{DD}", "power_input", -100, -1400, -100, -1250
+            pin: 5, "GND", "power_reference", -200, 1300, -200, 1150
+            pin: 6, "V_{DD}", "power_input", 0, -1400, 0, -1250
+            pin: 7, "GND", "power_reference", -100, 1300, -100, 1150
+            pin: 8, "V_{DD}", "power_input", 100, -1400, 100, -1250
+            pin: 9, "GND", "power_reference", 0, 1300, 0, 1150
+            pin: 11, "V_{REF_BYP}", "passive", 800, -200, 650, -200
+            pin: 12, "GND", "power_reference", 100, 1300, 100, 1150
+            pin: 13, "V_{REFOUT}", "passive", 800, -500, 650, -500
+            pin: 14, "V_{REFP}", "passive", 800, -400, 650, -400
+            pin: 15, "GND", "power_reference", 200, 1300, 200, 1150
+            pin: 16, "CH1", "passive", -800, -1100, -650, -1100
+            pin: 17, "CH2", "passive", -800, -1000, -650, -1000
+            pin: 18, "CH3", "passive", -800, -900, -650, -900
+            pin: 19, "CH4", "passive", -800, -800, -650, -800
+            pin: 20, "CH5", "passive", -800, -700, -650, -700
+            pin: 21, "CH6", "passive", -800, -600, -650, -600
+            pin: 22, "CH7", "passive", -800, -500, -650, -500
+            pin: 23, "CH8", "passive", -800, -400, -650, -400
+            pin: 24, "CH9", "passive", -800, -300, -650, -300
+            pin: 25, "CH10", "passive", -800, -200, -650, -200
+            pin: 26, "CH11", "passive", -800, -100, -650, -100
+            pin: 27, "CH12", "passive", -800, 0, -650, 0
+            pin: 28, "CH13", "passive", -800, 100, -650, 100
+            pin: 29, "CH14", "passive", -800, 200, -650, 200
+            pin: 30, "CH15", "passive", -800, 300, -650, 300
+            pin: 31, "CH16", "passive", -800, 400, -650, 400
+            pin: 32, "CH17", "passive", -800, 500, -650, 500
+            pin: 33, "CH18", "passive", -800, 600, -650, 600
+            pin: 34, "CH19", "passive", -800, 700, -650, 700
+            pin: 35, "CH20", "passive", -800, 800, -650, 800
+            pin: 36, "COM", "passive", -800, 1000, -650, 1000
+            pin: 37, "INTERRUPT", "output", 800, 300, 650, 300
+            pin: 38, "SCK", "input", 800, 900, 650, 900
+            pin: 39, "SDO", "io", 800, 700, 650, 700
+            pin: 40, "SDI", "input", 800, 800, 650, 800
+            pin: 41, "~{CS}", "input", 800, 1000, 650, 1000
+            pin: 42, "~{RESET}", "input", 800, 500, 650, 500
+            pin: 43, "LDO", "passive", 800, 0, 650, 0
+            pin: 44, "GND", "power_reference", 300, 1300, 300, 1150
+            pin: 45, "V_{DD}", "power_input", 200, -1400, 200, -1250
+            pin: 46, "Q3", "passive", 800, -700, 650, -700
+            pin: 47, "Q2", "passive", 800, -800, 650, -800
+            pin: 48, "Q1", "passive", 800, -1100, 650, -1100
+            label: params.refdes, -650, -1300, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_QFP:LQFP-48_7x7mm_P0.5mm"
             description: "Multi-Sensor Temperature Measurement System, High Accuracy, LQFP-48 (7x7mm)"
@@ -843,7 +843,7 @@ def MAX31820():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             rect: -155, 0, 50, 75
             line: -155, -125, -155, 0
@@ -855,10 +855,10 @@ def MAX31820():
             line: -105, -125, -105, 0
             circle: -130, 100, 50
             arc: -130, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, io, "DQ", 300, 0, 200, 0
-            pin: 3, power, "V_{DD}", 0, -300, 0, -200
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "DQ", "io", 300, 0, 200, 0
+            pin: 3, "V_{DD}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "1-Wire Ambient Temperature Sensor TO-92"
@@ -871,7 +871,7 @@ def MAX31820PAR():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -200, -200, 400, 400
             rect: -155, 0, 50, 75
             line: -155, -125, -155, 0
@@ -883,9 +883,9 @@ def MAX31820PAR():
             line: -105, -125, -105, 0
             circle: -130, 100, 50
             arc: -130, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, io, "DQ", 300, 0, 200, 0
-            label: params.refdes, -150, -250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "DQ", "io", 300, 0, 200, 0
+            label: params.refdes, -150, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "1-Wire, Parasite-Power, Ambient Temperature Sensor TO-92"
@@ -898,7 +898,7 @@ def MAX31826():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             rect: 70, 0, 50, 75
             line: 70, -125, 70, 0
@@ -910,14 +910,14 @@ def MAX31826():
             line: 120, -125, 120, 0
             circle: 95, 100, 50
             arc: 95, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "V_{DD}", 0, -400, 0, -300
-            pin: 2, io, "DQ", 400, 0, 300, 0
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, input, "AD0", -400, -200, -300, -200
-            pin: 6, input, "AD1", -400, -100, -300, -100
-            pin: 7, input, "AD2", -400, 0, -300, 0
-            pin: 8, input, "AD3", -400, 100, -300, 100
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "V_{DD}", "power_input", 0, -400, 0, -300
+            pin: 2, "DQ", "io", 400, 0, 300, 0
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "AD0", "input", -400, -200, -300, -200
+            pin: 6, "AD1", "input", -400, -100, -300, -100
+            pin: 7, "AD2", "input", -400, 0, -300, 0
+            pin: 8, "AD3", "input", -400, 100, -300, 100
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "1-Wire Digital Temperature Sensor with 1Kb Lockable EEPROM MSOP-8"
@@ -930,16 +930,16 @@ def MAX31855KASA():
     return create component:
         pins: 7
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 500
-            pin: 1, power, "GND", 0, 300, 0, 200
-            pin: 2, "T-", -400, 100, -300, 100
-            pin: 3, "T+", -400, -100, -300, -100
-            pin: 4, power, "V_{CC}", 0, -400, 0, -300
-            pin: 5, input, "SCK", 400, -200, 300, -200
-            pin: 6, input, "~{CS}", 400, 100, 300, 100
-            pin: 7, io, "SO", 400, -100, 300, -100
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 300, 0, 200
+            pin: 2, "T-", "passive", -400, 100, -300, 100
+            pin: 3, "T+", "passive", -400, -100, -300, -100
+            pin: 4, "V_{CC}", "power_input", 0, -400, 0, -300
+            pin: 5, "SCK", "input", 400, -200, 300, -200
+            pin: 6, "~{CS}", "input", 400, 100, 300, 100
+            pin: 7, "SO", "io", 400, -100, 300, -100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Cold Junction K-type Thermocouple Interface, SPI, SOIC-8"
@@ -952,7 +952,7 @@ def MAX31856():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
             rect: -30, 0, 50, 75
             line: -30, -125, -30, 0
@@ -964,20 +964,20 @@ def MAX31856():
             line: 20, -125, 20, 0
             circle: -5, 100, 50
             arc: -5, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "AGND", -100, 600, -100, 500
-            pin: 2, input, "BIAS", -500, 100, -400, 100
-            pin: 3, input, "T-", -500, 0, -400, 0
-            pin: 4, input, "T+", -500, -100, -400, -100
-            pin: 5, power, "AVDD", -100, -600, -100, -500
-            pin: 7, output, "~{DRDY}", 500, -300, 400, -300
-            pin: 8, power, "DVDD", 100, -600, 100, -500
-            pin: 9, input, "~{CS}", 500, 0, 400, 0
-            pin: 10, input, "SCK", 500, 100, 400, 100
-            pin: 11, output, "SDO", 500, 200, 400, 200
-            pin: 12, input, "SDI", 500, 300, 400, 300
-            pin: 13, output, "~{FAULT}", 500, -200, 400, -200
-            pin: 14, power, "DGND", 100, 600, 100, 500
-            label: params.refdes, -300, -550, anchor="center", vanchor="center"
+            pin: 1, "AGND", "power_reference", -100, 600, -100, 500
+            pin: 2, "BIAS", "input", -500, 100, -400, 100
+            pin: 3, "T-", "input", -500, 0, -400, 0
+            pin: 4, "T+", "input", -500, -100, -400, -100
+            pin: 5, "AVDD", "power_input", -100, -600, -100, -500
+            pin: 7, "~{DRDY}", "output", 500, -300, 400, -300
+            pin: 8, "DVDD", "power_input", 100, -600, 100, -500
+            pin: 9, "~{CS}", "input", 500, 0, 400, 0
+            pin: 10, "SCK", "input", 500, 100, 400, 100
+            pin: 11, "SDO", "output", 500, 200, 400, 200
+            pin: 12, "SDI", "input", 500, 300, 400, 300
+            pin: 13, "~{FAULT}", "output", 500, -200, 400, -200
+            pin: 14, "DGND", "power_reference", 100, 600, 100, 500
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
             description: "Precision Thermocouple to Digital Converter with Linearization, TSSOP-14"
@@ -990,27 +990,27 @@ def MAX31865xAP():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1300
-            pin: 1, output, "~{DRDY}", -600, -600, -500, -600
-            pin: 2, power, "DVDD", -100, -800, -100, -700
-            pin: 3, power, "VDD", 100, -800, 100, -700
-            pin: 4, power, "BIAS", 600, -600, 500, -600
-            pin: 5, input, "REFIN+", 600, -500, 500, -500
-            pin: 6, input, "REFIN-", 600, -300, 500, -300
-            pin: 7, "ISENSOR", 600, -200, 500, -200
-            pin: 8, "FORCE+", 600, 0, 500, 0
-            pin: 9, input, "FORCE2", 600, 100, 500, 100
-            pin: 10, input, "RTDIN+", 600, 200, 500, 200
-            pin: 11, input, "RTDIN-", 600, 400, 500, 400
-            pin: 12, power, "FORCE-", 600, 500, 500, 500
-            pin: 13, power, "GND", 100, 700, 100, 600
-            pin: 14, input, "SDI", -600, -500, -500, -500
-            pin: 15, input, "SCLK", -600, -400, -500, -400
-            pin: 16, input, "~{CS}", -600, -300, -500, -300
-            pin: 17, io, "SDO", -600, -200, -500, -200
-            pin: 18, power, "DGND", -100, 700, -100, 600
-            label: params.refdes, -450, -750, anchor="center", vanchor="center"
+            pin: 1, "~{DRDY}", "output", -600, -600, -500, -600
+            pin: 2, "DVDD", "power_input", -100, -800, -100, -700
+            pin: 3, "VDD", "power_input", 100, -800, 100, -700
+            pin: 4, "BIAS", "power_output", 600, -600, 500, -600
+            pin: 5, "REFIN+", "input", 600, -500, 500, -500
+            pin: 6, "REFIN-", "input", 600, -300, 500, -300
+            pin: 7, "ISENSOR", "passive", 600, -200, 500, -200
+            pin: 8, "FORCE+", "passive", 600, 0, 500, 0
+            pin: 9, "FORCE2", "input", 600, 100, 500, 100
+            pin: 10, "RTDIN+", "input", 600, 200, 500, 200
+            pin: 11, "RTDIN-", "input", 600, 400, 500, 400
+            pin: 12, "FORCE-", "power_output", 600, 500, 500, 500
+            pin: 13, "GND", "power_reference", 100, 700, 100, 600
+            pin: 14, "SDI", "input", -600, -500, -500, -500
+            pin: 15, "SCLK", "input", -600, -400, -500, -400
+            pin: 16, "~{CS}", "input", -600, -300, -500, -300
+            pin: 17, "SDO", "io", -600, -200, -500, -200
+            pin: 18, "DGND", "power_reference", -100, 700, -100, 600
+            label: params.refdes, -450, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
             description: "RTD-to-Digital Converter, SSOP-20"
@@ -1023,27 +1023,27 @@ def MAX31865xTP():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1300
-            pin: 1, power, "BIAS", 600, -600, 500, -600
-            pin: 2, input, "REFIN+", 600, -500, 500, -500
-            pin: 3, input, "REFIN-", 600, -300, 500, -300
-            pin: 4, "ISENSOR", 600, -200, 500, -200
-            pin: 5, "FORCE+", 600, 0, 500, 0
-            pin: 6, input, "FORCE2", 600, 100, 500, 100
-            pin: 7, input, "RTDIN+", 600, 200, 500, 200
-            pin: 8, input, "RTDIN-", 600, 400, 500, 400
-            pin: 9, power, "FORCE-", 600, 500, 500, 500
-            pin: 10, power, "GND", 100, 700, 100, 600
-            pin: 11, input, "SDI", -600, -500, -500, -500
-            pin: 12, input, "SCLK", -600, -400, -500, -400
-            pin: 13, input, "~{CS}", -600, -300, -500, -300
-            pin: 14, io, "SDO", -600, -200, -500, -200
-            pin: 15, power, "DGND", -100, 700, -100, 600
-            pin: 18, output, "~{DRDY}", -600, -600, -500, -600
-            pin: 19, power, "DVDD", -100, -800, -100, -700
-            pin: 20, power, "VDD", 100, -800, 100, -700
-            label: params.refdes, -450, -750, anchor="center", vanchor="center"
+            pin: 1, "BIAS", "power_output", 600, -600, 500, -600
+            pin: 2, "REFIN+", "input", 600, -500, 500, -500
+            pin: 3, "REFIN-", "input", 600, -300, 500, -300
+            pin: 4, "ISENSOR", "passive", 600, -200, 500, -200
+            pin: 5, "FORCE+", "passive", 600, 0, 500, 0
+            pin: 6, "FORCE2", "input", 600, 100, 500, 100
+            pin: 7, "RTDIN+", "input", 600, 200, 500, 200
+            pin: 8, "RTDIN-", "input", 600, 400, 500, 400
+            pin: 9, "FORCE-", "power_output", 600, 500, 500, 500
+            pin: 10, "GND", "power_reference", 100, 700, 100, 600
+            pin: 11, "SDI", "input", -600, -500, -500, -500
+            pin: 12, "SCLK", "input", -600, -400, -500, -400
+            pin: 13, "~{CS}", "input", -600, -300, -500, -300
+            pin: 14, "SDO", "io", -600, -200, -500, -200
+            pin: 15, "DGND", "power_reference", -100, 700, -100, 600
+            pin: 18, "~{DRDY}", "output", -600, -600, -500, -600
+            pin: 19, "DVDD", "power_input", -100, -800, -100, -700
+            pin: 20, "VDD", "power_input", 100, -800, 100, -700
+            label: params.refdes, -450, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:TQFN-20-1EP_5x5mm_P0.65mm_EP3.25x3.25mm"
             description: "RTD-to-Digital Converter, TQFN-20"
@@ -1056,19 +1056,19 @@ def MAX6654():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 2, power, "Vcc", 0, -500, 0, -400
-            pin: 3, input, "DXP", -400, 100, -300, 100
-            pin: 4, input, "DXN", -400, 200, -300, 200
-            pin: 6, input, "ADD1", -400, -200, -300, -200
-            pin: 7, power, "GND", 0, 500, 0, 400
-            pin: 10, input, "ADD0", -400, -300, -300, -300
-            pin: 11, output, "~{ALERT}", 400, 200, 300, 200
-            pin: 12, io, "SMBDATA", 400, -200, 300, -200
-            pin: 14, input, "SMBCLK", 400, -100, 300, -100
-            pin: 15, input, "~{STBY}", 400, -300, 300, -300
-            label: params.refdes, -300, -450, anchor="center", vanchor="center"
+            pin: 2, "Vcc", "power_input", 0, -500, 0, -400
+            pin: 3, "DXP", "input", -400, 100, -300, 100
+            pin: 4, "DXN", "input", -400, 200, -300, 200
+            pin: 6, "ADD1", "input", -400, -200, -300, -200
+            pin: 7, "GND", "power_reference", 0, 500, 0, 400
+            pin: 10, "ADD0", "input", -400, -300, -300, -300
+            pin: 11, "~{ALERT}", "open_collector", 400, 200, 300, 200
+            pin: 12, "SMBDATA", "io", 400, -200, 300, -200
+            pin: 14, "SMBCLK", "input", 400, -100, 300, -100
+            pin: 15, "~{STBY}", "input", 400, -300, 300, -300
+            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
             description: "Remote and Local Temperature Sensor, SSOP-16"
@@ -1081,7 +1081,7 @@ def MCP9501():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -300, 400, 600
             rect: -75, -135, 30, 65
             rect: -75, -15, 30, 65
@@ -1107,12 +1107,12 @@ def MCP9501():
             path: "M", 195, -135, "L", 195, -75, "L", 85, -75, "L", 85, -40
             circle: -60, -40, 7
             circle: -10, 40, 7
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, power, "GND", 100, 400, 100, 300
-            pin: 3, input, "Hyst", 200, -400, 200, -300
-            pin: 4, power, "VDD", 0, -400, 0, -300
-            pin: 5, output, "Out", 400, 0, 300, 0
-            label: params.refdes, -250, 0, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "GND", "power_reference", 100, 400, 100, 300
+            pin: 3, "Hyst", "input", 200, -400, 200, -300
+            pin: 4, "VDD", "power_input", 0, -400, 0, -300
+            pin: 5, "Out", "open_collector", 400, 0, 300, 0
+            label: params.refdes, -250, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Temperature Switch with Selectable Hysteresis, Open-Drain, Active-Low Output (Hot Option), SOT-23-5"
@@ -1125,7 +1125,7 @@ def MCP9502():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -100, -300, 400, 600
             rect: -75, -135, 30, 65
             rect: -75, -15, 30, 65
@@ -1151,12 +1151,12 @@ def MCP9502():
             path: "M", 195, -135, "L", 195, -75, "L", 85, -75, "L", 85, -40
             circle: -60, -40, 7
             circle: -10, 40, 7
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, power, "GND", 100, 400, 100, 300
-            pin: 3, input, "Hyst", 200, -400, 200, -300
-            pin: 4, power, "VDD", 0, -400, 0, -300
-            pin: 5, output, "Out", 400, 0, 300, 0
-            label: params.refdes, -250, 0, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "GND", "power_reference", 100, 400, 100, 300
+            pin: 3, "Hyst", "input", 200, -400, 200, -300
+            pin: 4, "VDD", "power_input", 0, -400, 0, -300
+            pin: 5, "Out", "output", 400, 0, 300, 0
+            label: params.refdes, -250, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Temperature Switch with Selectable Hysteresis, Push-Pull, Active-High Output (Hot Option), SOT-23-5"
@@ -1169,7 +1169,7 @@ def MCP9700AxNegativeELT():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -1181,10 +1181,10 @@ def MCP9700AxNegativeELT():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "V_{OUT}", 400, 0, 300, 0
-            pin: 4, power, "V_{DD}", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "V_{OUT}", "output", 400, 0, 300, 0
+            pin: 4, "V_{DD}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Low power, analog thermistor temperature sensor, ±2C accuracy, -40C to +125C, in SC-70-5"
@@ -1197,7 +1197,7 @@ def MCP9700xNegativeHTT():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -1209,10 +1209,10 @@ def MCP9700xNegativeHTT():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "V_{DD}", 0, -300, 0, -200
-            pin: 2, output, "V_{OUT}", 400, 0, 300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "V_{DD}", "power_input", 0, -300, 0, -200
+            pin: 2, "V_{OUT}", "output", 400, 0, 300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23"
             description: "Low power, analog thermistor temperature sensor, ±4C accuracy, -40C to +150C, in SOT-23-3"
@@ -1225,14 +1225,14 @@ def MCP9800AxNegativexOT():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, power, "V_{DD}", 0, -300, 0, -200
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "ALERT", 400, 0, 300, 0
-            pin: 4, input, "SCLK", -400, 0, -300, 0
-            pin: 5, io, "SDA", -400, -100, -300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "V_{DD}", "power_input", 0, -300, 0, -200
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "ALERT", "output", 400, 0, 300, 0
+            pin: 4, "SCLK", "input", -400, 0, -300, 0
+            pin: 5, "SDA", "io", -400, -100, -300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "2-Wire High-Accuracy Temperature Sensor, No Serial Bus time-out, SOT-23-5"
@@ -1245,18 +1245,18 @@ def MCP9804_DFN():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, io, "SDA", -400, -300, -300, -300
-            pin: 2, input, "SCL", -400, -200, -300, -200
-            pin: 3, output, "Alert", 400, 0, 300, 0
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, input, "A2", -400, 300, -300, 300
-            pin: 6, input, "A1", -400, 200, -300, 200
-            pin: 7, input, "A0", -400, 100, -300, 100
-            pin: 8, power, "V_{DD}", 0, -500, 0, -400
-            pin: 9, power, "EP/GND", 100, 500, 100, 400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -400, -300, -300, -300
+            pin: 2, "SCL", "input", -400, -200, -300, -200
+            pin: 3, "Alert", "output", 400, 0, 300, 0
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "A2", "input", -400, 300, -300, 300
+            pin: 6, "A1", "input", -400, 200, -300, 200
+            pin: 7, "A0", "input", -400, 100, -300, 100
+            pin: 8, "V_{DD}", "power_input", 0, -500, 0, -400
+            pin: 9, "EP/GND", "power_input", 100, 500, 100, 400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.7x1.4mm"
             description: "±0.25°C (±1°C) Typical (Maximum), Digital Temperature Sensor, DFN-8"
@@ -1269,17 +1269,17 @@ def MCP9804_MSOP():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, io, "SDA", -400, -300, -300, -300
-            pin: 2, input, "SCL", -400, -200, -300, -200
-            pin: 3, output, "Alert", 400, 0, 300, 0
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, input, "A2", -400, 300, -300, 300
-            pin: 6, input, "A1", -400, 200, -300, 200
-            pin: 7, input, "A0", -400, 100, -300, 100
-            pin: 8, power, "V_{DD}", 0, -500, 0, -400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -400, -300, -300, -300
+            pin: 2, "SCL", "input", -400, -200, -300, -200
+            pin: 3, "Alert", "output", 400, 0, 300, 0
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "A2", "input", -400, 300, -300, 300
+            pin: 6, "A1", "input", -400, 200, -300, 200
+            pin: 7, "A0", "input", -400, 100, -300, 100
+            pin: 8, "V_{DD}", "power_input", 0, -500, 0, -400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "±0.25°C (±1°C) Typical (Maximum), Digital Temperature Sensor, MSOP-8"
@@ -1292,18 +1292,18 @@ def MCP9844xNegativexMN():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -400, 600, 800
-            pin: 1, input, "A0", -400, 100, -300, 100
-            pin: 2, input, "A1", -400, 200, -300, 200
-            pin: 3, input, "A2", -400, 300, -300, 300
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, io, "SDA", -400, -300, -300, -300
-            pin: 6, input, "SCL", -400, -200, -300, -200
-            pin: 7, output, "Event", 400, 0, 300, 0
-            pin: 8, power, "V_{DD}", 0, -500, 0, -400
-            pin: 9, power, "EP/GND", 100, 500, 100, 400
-            label: params.refdes, -250, -450, anchor="center", vanchor="center"
+            pin: 1, "A0", "input", -400, 100, -300, 100
+            pin: 2, "A1", "input", -400, 200, -300, 200
+            pin: 3, "A2", "input", -400, 300, -300, 300
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "SDA", "io", -400, -300, -300, -300
+            pin: 6, "SCL", "input", -400, -200, -300, -200
+            pin: 7, "Event", "open_collector", 400, 0, 300, 0
+            pin: 8, "V_{DD}", "power_input", 0, -500, 0, -400
+            pin: 9, "EP/GND", "power_input", 100, 500, 100, 400
+            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.36x1.46mm"
             description: "±1°C Accurate, 1.8V Digital Temperature Sensor, I²C, DFN-8"
@@ -1316,17 +1316,17 @@ def PCT2075D():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, io, "SDA", 400, -100, 300, -100
-            pin: 2, input, "SCL", 400, 0, 300, 0
-            pin: 3, output, "OS", 400, 100, 300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, input, "A2", -400, 100, -300, 100
-            pin: 6, input, "A1", -400, 0, -300, 0
-            pin: 7, input, "A0", -400, -100, -300, -100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", 400, -100, 300, -100
+            pin: 2, "SCL", "input", 400, 0, 300, 0
+            pin: 3, "OS", "open_collector", 400, 100, 300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "A2", "input", -400, 100, -300, 100
+            pin: 6, "A1", "input", -400, 0, -300, 0
+            pin: 7, "A0", "input", -400, -100, -300, -100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
             description: "NXP I2C-bus Fm+ digital temperature sensor and thermal watchdog, SO-8"
@@ -1339,17 +1339,17 @@ def PCT2075DP():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, io, "SDA", 400, -100, 300, -100
-            pin: 2, input, "SCL", 400, 0, 300, 0
-            pin: 3, output, "OS", 400, 100, 300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, input, "A2", -400, 100, -300, 100
-            pin: 6, input, "A1", -400, 0, -300, 0
-            pin: 7, input, "A0", -400, -100, -300, -100
-            pin: 8, power, "VCC", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", 400, -100, 300, -100
+            pin: 2, "SCL", "input", 400, 0, 300, 0
+            pin: 3, "OS", "open_collector", 400, 100, 300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "A2", "input", -400, 100, -300, 100
+            pin: 6, "A1", "input", -400, 0, -300, 0
+            pin: 7, "A0", "input", -400, -100, -300, -100
+            pin: 8, "VCC", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TSSOP-8_3x3mm_P0.65mm"
             description: "NXP I2C-bus Fm+ digital temperature sensor and thermal watchdog, TSSOP-8"
@@ -1362,7 +1362,7 @@ def PT100():
     return create component:
         pins: 2
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -40, -100, 80, 200
             line: -100, -85, -100, -110
             path: "M", -100, 145, "L", -100, 55, "L", -110, 85, "L", -90, 85, "L", -100, 55, "L", -100, 65
@@ -1375,9 +1375,9 @@ def PT100():
             arc: -109.999, -85.001, 10.001, 90.004, 179.996
             arc: -110.001, -85.001, 10.001, 0.004, 89.996
             arc: -104.137, -121.593, 22.375, 31.207, 105.19
-            pin: 1, 0, -150, 0, -100
-            pin: 2, 0, 150, 0, 100
-            label: params.refdes, -175, 0, anchor="center", vanchor="center"
+            pin: 1, 0, -150, 0, -100, display_id=false
+            pin: 2, 0, 150, 0, 100, display_id=false
+            label: params.refdes, -175, 0, anchor="middle", vanchor="middle"
         params:
             description: "PT100 platinum temperature sensor (RTD)"
             datasheet: "https://www.heraeus.com/media/media/group/doc_group/products_1/hst/sot_to/de_15/to_92_d.pdf"
@@ -1389,7 +1389,7 @@ def Si7050NegativeA20():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: 120, 0, 50, 75
             line: 120, -125, 120, 0
@@ -1401,11 +1401,11 @@ def Si7050NegativeA20():
             line: 170, -125, 170, 0
             circle: 145, 100, 50
             arc: 145, -124.893, 25, 180.244, 359.756
-            pin: 1, io, "SDA", -400, 0, -300, 0
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 5, power, "VDD", 0, -300, 0, -200
-            pin: 6, input, "SCL", -400, -100, -300, -100
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -400, 0, -300, 0
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "VDD", "power_input", 0, -300, 0, -200
+            pin: 6, "SCL", "input", -400, -100, -300, -100
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:DFN-6-1EP_3x3mm_P1mm_EP1.65x2.55mm"
             description: "I2C Temperature Sensor, ±1.0ºC, DFN-6"
@@ -1418,7 +1418,7 @@ def TMP100():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             rect: 95, 50, 50, 75
             line: 95, -75, 95, 50
@@ -1430,13 +1430,13 @@ def TMP100():
             line: 145, -75, 145, 50
             circle: 120, 150, 50
             arc: 120, -74.893, 25, 180.244, 359.756
-            pin: 1, input, "SCL", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, input, "ADD1", -400, 200, -300, 200
-            pin: 4, power, "V+", 0, -400, 0, -300
-            pin: 5, input, "ADD0", -400, 100, -300, 100
-            pin: 6, io, "SDA", -400, -200, -300, -200
-            label: params.refdes, 400, -250, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "ADD1", "input", -400, 200, -300, 200
+            pin: 4, "V+", "power_input", 0, -400, 0, -300
+            pin: 5, "ADD0", "input", -400, 100, -300, 100
+            pin: 6, "SDA", "io", -400, -200, -300, -200
+            label: params.refdes, 400, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Temperature Sensor with I2C/SMBus Interface, SOT-23-6"
@@ -1449,7 +1449,7 @@ def TMP101():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             rect: 95, 50, 50, 75
             line: 95, -75, 95, 50
@@ -1461,13 +1461,13 @@ def TMP101():
             line: 145, -75, 145, 50
             circle: 120, 150, 50
             arc: 120, -74.893, 25, 180.244, 359.756
-            pin: 1, input, "SCL", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, output, "ALERT", 400, -200, 300, -200
-            pin: 4, power, "V+", 0, -400, 0, -300
-            pin: 5, input, "ADD0", -400, 100, -300, 100
-            pin: 6, io, "SDA", -400, -200, -300, -200
-            label: params.refdes, -100, -425, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "ALERT", "open_collector", 400, -200, 300, -200
+            pin: 4, "V+", "power_input", 0, -400, 0, -300
+            pin: 5, "ADD0", "input", -400, 100, -300, 100
+            pin: 6, "SDA", "io", -400, -200, -300, -200
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Digital Temperature Sensor with I2C/SMBus Interface, ±2°C, one-shot conversion, alert, SOT-23-6"
@@ -1480,7 +1480,7 @@ def TMP102xxDRL():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             rect: 95, 50, 50, 75
             line: 95, -75, 95, 50
@@ -1492,13 +1492,13 @@ def TMP102xxDRL():
             line: 145, -75, 145, 50
             circle: 120, 150, 50
             arc: 120, -74.893, 25, 180.244, 359.756
-            pin: 1, input, "SCL", -400, -100, -300, -100
-            pin: 2, power, "GND", 0, 400, 0, 300
-            pin: 3, output, "ALERT", 400, -200, 300, -200
-            pin: 4, input, "ADD0", -400, 100, -300, 100
-            pin: 5, power, "V+", 0, -400, 0, -300
-            pin: 6, io, "SDA", -400, -200, -300, -200
-            label: params.refdes, -100, -425, anchor="center", vanchor="center"
+            pin: 1, "SCL", "input", -400, -100, -300, -100
+            pin: 2, "GND", "power_reference", 0, 400, 0, 300
+            pin: 3, "ALERT", "open_collector", 400, -200, 300, -200
+            pin: 4, "ADD0", "input", -400, 100, -300, 100
+            pin: 5, "V+", "power_input", 0, -400, 0, -300
+            pin: 6, "SDA", "io", -400, -200, -300, -200
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-563"
             description: "Digital Temperature Sensor, ±3°C, low-Power, SMBus, 12 bit, Two-Wire Serial Interface, SOT-563"
@@ -1511,17 +1511,17 @@ def TMP1075D():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, io, "SDA", 400, -100, 300, -100
-            pin: 2, input, "SCL", 400, 0, 300, 0
-            pin: 3, output, "ALERT", 400, 100, 300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, input, "A2", -400, 100, -300, 100
-            pin: 6, input, "A1", -400, 0, -300, 0
-            pin: 7, input, "A0", -400, -100, -300, -100
-            pin: 8, power, "V+", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", 400, -100, 300, -100
+            pin: 2, "SCL", "input", 400, 0, 300, 0
+            pin: 3, "ALERT", "open_collector", 400, 100, 300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "A2", "input", -400, 100, -300, 100
+            pin: 6, "A1", "input", -400, 0, -300, 0
+            pin: 7, "A0", "input", -400, -100, -300, -100
+            pin: 8, "V+", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
             description: "I2C-bus digital temperature sensor and thermal watchdog, SO-8"
@@ -1534,17 +1534,17 @@ def TMP1075DGK():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, io, "SDA", 400, -100, 300, -100
-            pin: 2, input, "SCL", 400, 0, 300, 0
-            pin: 3, output, "ALERT", 400, 100, 300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, input, "A2", -400, 100, -300, 100
-            pin: 6, input, "A1", -400, 0, -300, 0
-            pin: 7, input, "A0", -400, -100, -300, -100
-            pin: 8, power, "V+", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", 400, -100, 300, -100
+            pin: 2, "SCL", "input", 400, 0, 300, 0
+            pin: 3, "ALERT", "open_collector", 400, 100, 300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "A2", "input", -400, 100, -300, 100
+            pin: 6, "A1", "input", -400, 0, -300, 0
+            pin: 7, "A0", "input", -400, -100, -300, -100
+            pin: 8, "V+", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
             description: "I2C-bus digital temperature sensor and thermal watchdog, VSSOP-8"
@@ -1557,18 +1557,18 @@ def TMP1075DSG():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
-            pin: 1, io, "SDA", 400, -100, 300, -100
-            pin: 2, input, "SCL", 400, 0, 300, 0
-            pin: 3, output, "ALERT", 400, 100, 300, 100
-            pin: 4, power, "GND", 0, 300, 0, 200
-            pin: 5, input, "A2", -400, 100, -300, 100
-            pin: 6, input, "A1", -400, 0, -300, 0
-            pin: 7, input, "A0", -400, -100, -300, -100
-            pin: 8, power, "V+", 0, -300, 0, -200
-            pin: 9, "EP", -100, 300, -100, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", 400, -100, 300, -100
+            pin: 2, "SCL", "input", 400, 0, 300, 0
+            pin: 3, "ALERT", "open_collector", 400, 100, 300, 100
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            pin: 5, "A2", "input", -400, 100, -300, 100
+            pin: 6, "A1", "input", -400, 0, -300, 0
+            pin: 7, "A0", "input", -400, -100, -300, -100
+            pin: 8, "V+", "power_input", 0, -300, 0, -200
+            pin: 9, "EP", "passive", -100, 300, -100, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias"
             description: "I2C-bus digital temperature sensor and thermal watchdog, WSON-8"
@@ -1581,7 +1581,7 @@ def TMP110D():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             rect: 95, 50, 50, 75
             line: 95, -75, 95, 50
@@ -1593,12 +1593,12 @@ def TMP110D():
             line: 145, -75, 145, 50
             circle: 120, 150, 50
             arc: 120, -74.893, 25, 180.244, 359.756
-            pin: 1, power, "GND", 0, 400, 0, 300
-            pin: 2, input, "SCL", -400, -100, -300, -100
-            pin: 3, input, "ADD0", -400, 100, -300, 100
-            pin: 4, io, "SDA", -400, -200, -300, -200
-            pin: 5, power, "V+", 0, -400, 0, -300
-            label: params.refdes, -100, -425, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 400, 0, 300
+            pin: 2, "SCL", "input", -400, -100, -300, -100
+            pin: 3, "ADD0", "input", -400, 100, -300, 100
+            pin: 4, "SDA", "io", -400, -200, -300, -200
+            pin: 5, "V+", "power_input", 0, -400, 0, -300
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SON:Texas_X2SON-5_0.8x0.8mm_P0.48mm"
             description: "Digital Temperature Sensor with I2C/SMBus Interface, +/-1° C accurate, address pin, X2SON"
@@ -1611,7 +1611,7 @@ def TMP114():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             rect: 95, 50, 50, 75
             line: 95, -75, 95, 50
@@ -1623,11 +1623,11 @@ def TMP114():
             line: 145, -75, 145, 50
             circle: 120, 150, 50
             arc: 120, -74.893, 25, 180.244, 359.756
-            pin: 1, io, "SDA", -400, -200, -300, -200
-            pin: 2, input, "SCL", -400, -100, -300, -100
-            pin: 3, power, "V+", 0, -400, 0, -300
-            pin: 4, power, "GND", 0, 400, 0, 300
-            label: params.refdes, 100, 400, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -400, -200, -300, -200
+            pin: 2, "SCL", "input", -400, -100, -300, -100
+            pin: 3, "V+", "power_input", 0, -400, 0, -300
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            label: params.refdes, 100, 400, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Texas_PicoStar_BGA-4_0.758x0.758mm_Layout2x2_P0.4mm"
             description: "Ultra-Small 0.76x0.76x0.15mm, 1.08..1.98V Supply, High Accuracy I2C 16-bit Digital Temperature Sensor, BGA-4"
@@ -1640,7 +1640,7 @@ def TMP117xxYBG():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             rect: 95, 50, 50, 75
             line: 95, -75, 95, 50
@@ -1652,13 +1652,13 @@ def TMP117xxYBG():
             line: 145, -75, 145, 50
             circle: 120, 150, 50
             arc: 120, -74.893, 25, 180.244, 359.756
-            pin: 1, io, "SDA", -400, -200, -300, -200
-            pin: 2, input, "SCL", -400, -100, -300, -100
-            pin: 3, input, "ADD0", -400, 100, -300, 100
-            pin: 4, power, "V+", 0, -400, 0, -300
-            pin: 5, power, "GND", 0, 400, 0, 300
-            pin: 6, output, "ALERT", 400, -200, 300, -200
-            label: params.refdes, -100, -425, anchor="center", vanchor="center"
+            pin: 1, "SDA", "io", -400, -200, -300, -200
+            pin: 2, "SCL", "input", -400, -100, -300, -100
+            pin: 3, "ADD0", "input", -400, 100, -300, 100
+            pin: 4, "V+", "power_input", 0, -400, 0, -300
+            pin: 5, "GND", "power_reference", 0, 400, 0, 300
+            pin: 6, "ALERT", "open_collector", 400, -200, 300, -200
+            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_BGA:Texas_DSBGA-6_0.95x1.488mm_Layout2x3_P0.4mm"
             description: "Digital Temperature Sensor with I2C/SMBus Interface, 16 bits, ±0.3°C, one-shot conversion, alert, nist traceable, EEPROM, DSBGA"
@@ -1671,7 +1671,7 @@ def TMP1826DGK():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             rect: 45, 0, 50, 75
             line: 45, -125, 45, 0
@@ -1683,15 +1683,15 @@ def TMP1826DGK():
             line: 95, -125, 95, 0
             circle: 70, 100, 50
             arc: 70, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "V+", 0, -400, 0, -300
-            pin: 2, io, "SDQ", -400, -200, -300, -200
-            pin: 3, input, "ADDR", -400, 100, -300, 100
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, output, "IO3", 400, 200, 300, 200
-            pin: 6, output, "IO0", 400, 0, 300, 0
-            pin: 7, output, "IO1", 400, 100, 300, 100
-            pin: 8, output, "~{ALERT}", 400, -200, 300, -200
-            label: params.refdes, -260, -360, anchor="center", vanchor="center"
+            pin: 1, "V+", "power_input", 0, -400, 0, -300
+            pin: 2, "SDQ", "io", -400, -200, -300, -200
+            pin: 3, "ADDR", "input", -400, 100, -300, 100
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "IO3", "open_collector", 400, 200, 300, 200
+            pin: 6, "IO0", "open_collector", 400, 0, 300, 0
+            pin: 7, "IO1", "open_collector", 400, 100, 300, 100
+            pin: 8, "~{ALERT}", "open_collector", 400, -200, 300, -200
+            label: params.refdes, -260, -360, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
             description: "1-Wire digital temperature sensor and thermal watchdog with EEPROM, VSSOP-8"
@@ -1704,7 +1704,7 @@ def TMP20AIDCK():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -1716,10 +1716,10 @@ def TMP20AIDCK():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "V_{OUT}", 400, 0, 300, 0
-            pin: 4, power, "V_{DD}", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "V_{OUT}", "output", 400, 0, 300, 0
+            pin: 4, "V_{DD}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Analog thermistor temperature sensor, ±2.5C accuracy, -55C to +130C, SC-70-5"
@@ -1732,7 +1732,7 @@ def TMP20AIDRL():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -1744,10 +1744,10 @@ def TMP20AIDRL():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 2, power, "GND", 0, 300, 0, 200
-            pin: 3, output, "V_{OUT}", 400, 0, 300, 0
-            pin: 4, power, "V_{DD}", 0, -300, 0, -200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 2, "GND", "power_reference", 0, 300, 0, 200
+            pin: 3, "V_{OUT}", "output", 400, 0, 300, 0
+            pin: 4, "V_{DD}", "power_input", 0, -300, 0, -200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-563"
             description: "Analog thermistor temperature sensor, ±2.5C accuracy, -55C to +130C, SOT-563-6"
@@ -1760,13 +1760,13 @@ def TMP36xS():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
-            pin: 1, output, "V_{OUT}", 500, 0, 400, 0
-            pin: 4, power, "GND", 0, 400, 0, 300
-            pin: 5, input, "~{SHUTDOWN}", -500, 0, -400, 0
-            pin: 8, power, "+Vs", 0, -400, 0, -300
-            label: params.refdes, -350, -350, anchor="center", vanchor="center"
+            pin: 1, "V_{OUT}", "output", 500, 0, 400, 0
+            pin: 4, "GND", "power_reference", 0, 400, 0, 300
+            pin: 5, "~{SHUTDOWN}", "input", -500, 0, -400, 0
+            pin: 8, "+Vs", "power_input", 0, -400, 0, -300
+            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Low Voltage Temperature Sensor, SOIC-8"
@@ -1779,17 +1779,17 @@ def TMP411():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
-            pin: 1, power, "V+", 0, -400, 0, -300
-            pin: 2, "D+", -400, 100, -300, 100
-            pin: 3, "D-", -400, 200, -300, 200
-            pin: 4, output, "~{THERM}", 400, 100, 300, 100
-            pin: 5, power, "GND", 0, 400, 0, 300
-            pin: 6, output, "~{ALERT}", 400, 200, 300, 200
-            pin: 7, io, "SDA", 400, -200, 300, -200
-            pin: 8, input, "SCL", 400, -100, 300, -100
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "V+", "power_input", 0, -400, 0, -300
+            pin: 2, "D+", "passive", -400, 100, -300, 100
+            pin: 3, "D-", "passive", -400, 200, -300, 200
+            pin: 4, "~{THERM}", "open_collector", 400, 100, 300, 100
+            pin: 5, "GND", "power_reference", 0, 400, 0, 300
+            pin: 6, "~{ALERT}", "open_collector", 400, 200, 300, 200
+            pin: 7, "SDA", "io", 400, -200, 300, -200
+            pin: 8, "SCL", "input", 400, -100, 300, -100
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             description: "- Remote and Local TEMPERATURE SENSOR"
             datasheet: "http://www.ti.com.cn/cn/lit/ds/symlink/tmp411.pdf"
@@ -1801,7 +1801,7 @@ def TMP461xxRUN():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
             rect: 100, -175, 50, 75
             line: 100, -300, 100, -175
@@ -1813,17 +1813,17 @@ def TMP461xxRUN():
             line: 150, -300, 150, -175
             circle: 125, -75, 50
             arc: 125, -299.893, 25, 180.244, 359.756
-            pin: 1, power, "V+", 0, -500, 0, -400
-            pin: 2, "D+", 500, -300, 400, -300
-            pin: 3, "D-", 500, 200, 400, 200
-            pin: 4, output, "~{THERM}", -500, 0, -400, 0
-            pin: 5, "A0", -500, 200, -400, 200
-            pin: 6, power, "GND", 0, 500, 0, 400
-            pin: 7, output, "~{ALERT/THERM2}", -500, 100, -400, 100
-            pin: 8, io, "SDA", -500, -300, -400, -300
-            pin: 9, input, "SCL", -500, -200, -400, -200
-            pin: 10, "A1", -500, 300, -400, 300
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 1, "V+", "power_input", 0, -500, 0, -400
+            pin: 2, "D+", "passive", 500, -300, 400, -300
+            pin: 3, "D-", "passive", 500, 200, 400, 200
+            pin: 4, "~{THERM}", "open_collector", -500, 0, -400, 0
+            pin: 5, "A0", "passive", -500, 200, -400, 200
+            pin: 6, "GND", "power_reference", 0, 500, 0, 400
+            pin: 7, "~{ALERT/THERM2}", "open_collector", -500, 100, -400, 100
+            pin: 8, "SDA", "io", -500, -300, -400, -300
+            pin: 9, "SCL", "input", -500, -200, -400, -200
+            pin: 10, "A1", "passive", -500, 300, -400, 300
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:Texas_RUN0010A_WQFN-10_2x2mm_P0.5mm"
             description: "Texas Instruments High-Accuracy Remote and Local Temperature Sensor with Pin-Programmable Bus Address, WQFN-10"
@@ -1836,7 +1836,7 @@ def TMP464xxRGT():
     return create component:
         pins: 12
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
             rect: 100, -175, 50, 75
             line: 100, -300, 100, -175
@@ -1848,19 +1848,19 @@ def TMP464xxRGT():
             line: 150, -300, 150, -175
             circle: 125, -75, 50
             arc: 125, -299.893, 25, 180.244, 359.756
-            pin: 3, "D4+", 500, 0, 400, 0
-            pin: 4, "D3+", 500, -100, 400, -100
-            pin: 5, "D2+", 500, -200, 400, -200
-            pin: 6, "D1+", 500, -300, 400, -300
-            pin: 7, "D-", 500, 200, 400, 200
-            pin: 8, power, "GND", 0, 500, 0, 400
-            pin: 9, "ADD", -500, 300, -400, 300
-            pin: 10, output, "~{THERM}", -500, 0, -400, 0
-            pin: 11, output, "~{THERM2}", -500, 100, -400, 100
-            pin: 12, io, "SDA", -500, -300, -400, -300
-            pin: 13, input, "SCL", -500, -200, -400, -200
-            pin: 14, power, "V+", 0, -500, 0, -400
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            pin: 3, "D4+", "passive", 500, 0, 400, 0
+            pin: 4, "D3+", "passive", 500, -100, 400, -100
+            pin: 5, "D2+", "passive", 500, -200, 400, -200
+            pin: 6, "D1+", "passive", 500, -300, 400, -300
+            pin: 7, "D-", "passive", 500, 200, 400, 200
+            pin: 8, "GND", "power_reference", 0, 500, 0, 400
+            pin: 9, "ADD", "passive", -500, 300, -400, 300
+            pin: 10, "~{THERM}", "open_collector", -500, 0, -400, 0
+            pin: 11, "~{THERM2}", "open_collector", -500, 100, -400, 100
+            pin: 12, "SDA", "io", -500, -300, -400, -300
+            pin: 13, "SCL", "input", -500, -200, -400, -200
+            pin: 14, "V+", "power_input", 0, -500, 0, -400
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm"
             description: "Texas Instruments 5-Channel (4-Remote and 1-Local), High-Accuracy Temperature Sensor with Pin-Programmable Bus Address, VQFN-16"
@@ -1873,7 +1873,7 @@ def TMP468xxRGT():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -600, 800, 1200
             rect: 100, -375, 50, 75
             line: 100, -500, 100, -375
@@ -1885,23 +1885,23 @@ def TMP468xxRGT():
             line: 150, -500, 150, -375
             circle: 125, -275, 50
             arc: 125, -499.893, 25, 180.244, 359.756
-            pin: 1, "D6+", 500, 300, 400, 300
-            pin: 2, "D5+", 500, 200, 400, 200
-            pin: 3, "D4+", 500, -200, 400, -200
-            pin: 4, "D3+", 500, -300, 400, -300
-            pin: 5, "D2+", 500, -400, 400, -400
-            pin: 6, "D1+", 500, -500, 400, -500
-            pin: 7, "D-", 500, 0, 400, 0
-            pin: 8, power, "GND", 0, 700, 0, 600
-            pin: 9, "ADD", -500, 100, -400, 100
-            pin: 10, output, "~{THERM}", -500, -200, -400, -200
-            pin: 11, output, "~{THERM2}", -500, -100, -400, -100
-            pin: 12, io, "SDA", -500, -500, -400, -500
-            pin: 13, input, "SCL", -500, -400, -400, -400
-            pin: 14, power, "V+", 0, -700, 0, -600
-            pin: 15, "D8+", 500, 500, 400, 500
-            pin: 16, "D7+", 500, 400, 400, 400
-            label: params.refdes, -400, -650, anchor="center", vanchor="center"
+            pin: 1, "D6+", "passive", 500, 300, 400, 300
+            pin: 2, "D5+", "passive", 500, 200, 400, 200
+            pin: 3, "D4+", "passive", 500, -200, 400, -200
+            pin: 4, "D3+", "passive", 500, -300, 400, -300
+            pin: 5, "D2+", "passive", 500, -400, 400, -400
+            pin: 6, "D1+", "passive", 500, -500, 400, -500
+            pin: 7, "D-", "passive", 500, 0, 400, 0
+            pin: 8, "GND", "power_reference", 0, 700, 0, 600
+            pin: 9, "ADD", "passive", -500, 100, -400, 100
+            pin: 10, "~{THERM}", "open_collector", -500, -200, -400, -200
+            pin: 11, "~{THERM2}", "open_collector", -500, -100, -400, -100
+            pin: 12, "SDA", "io", -500, -500, -400, -500
+            pin: 13, "SCL", "input", -500, -400, -400, -400
+            pin: 14, "V+", "power_input", 0, -700, 0, -600
+            pin: 15, "D8+", "passive", 500, 500, 400, 500
+            pin: 16, "D7+", "passive", 500, 400, 400, 400
+            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm"
             description: "Texas Instruments 9-Channel (8-Remote and 1-Local), High-Accuracy Temperature Sensor with Pin-Programmable Bus Address, VQFN-16"
@@ -1914,7 +1914,7 @@ def TSIC206NegativeSO8():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -1926,10 +1926,10 @@ def TSIC206NegativeSO8():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "V+", 0, -300, 0, -200
-            pin: 2, output, "Signal", 400, 0, 300, 0
-            pin: 4, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "V+", "power_input", 0, -300, 0, -200
+            pin: 2, "Signal", "output", 400, 0, 300, 0
+            pin: 4, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Digital temperature sensor, range -50 ... +150 °C, 0.5 K accuracy, SO-8"
@@ -1942,7 +1942,7 @@ def TSIC206NegativeTO92():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -200, 600, 400
             rect: -200, 0, 50, 75
             line: -200, -125, -200, 0
@@ -1954,10 +1954,10 @@ def TSIC206NegativeTO92():
             line: -150, -125, -150, 0
             circle: -175, 100, 50
             arc: -175, -124.893, 25, 180.244, 359.756
-            pin: 1, power, "V+", 0, -300, 0, -200
-            pin: 2, output, "Signal", 400, 0, 300, 0
-            pin: 3, power, "GND", 0, 300, 0, 200
-            label: params.refdes, -250, -250, anchor="center", vanchor="center"
+            pin: 1, "V+", "power_input", 0, -300, 0, -200
+            pin: 2, "Signal", "output", 400, 0, 300, 0
+            pin: 3, "GND", "power_reference", 0, 300, 0, 200
+            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "Digital temperature sensor, range -50 ... +150 °C, 0.5 K accuracy, TO-92"

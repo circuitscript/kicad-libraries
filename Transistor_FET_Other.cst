@@ -11,12 +11,12 @@ def BSP75N():
             line: 300, -105, 300, -300
             line: 300, 105, 300, 300
             path: "M", 300, 230, "L", -50, 230, "L", -50, 180
-            label: "Limit", -60, 140, anchor="center", vanchor="center"
-            label: "Temp & Current", -50, 100, anchor="center", vanchor="center"
+            label: "Limit", -60, 140, anchor="middle", vanchor="middle"
+            label: "Temp & Current", -50, 100, anchor="middle", vanchor="middle"
             rect: -200, 55, 300, 125
             line: -320, 0, -400, 0
             line: 300, 155, 100, 155
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             rect: -260, -100, 145, 130
             path: "M", -340, 95, "L", -335, 100, "L", -305, 100, "L", -300, 105
@@ -27,14 +27,14 @@ def BSP75N():
             line: 100, 0, -115, 0
             line: 100, 0, 210, 0
             line: 115, -40, 85, -40
-            lineWidth: 10
+            line_width: 10
             line: 210, -75, 210, 75
             line: 230, -90, 230, -50
             line: 230, -70, 300, -70
-            lineWidth: 10
+            line_width: 10
             line: 230, -20, 230, 20
             line: 230, 0, 300, 0
-            lineWidth: 10
+            line_width: 10
             line: 230, 50, 230, 90
             line: 230, 70, 300, 70
             path: "M", 240, 0, "L", 280, -15, "L", 280, 15, "L", 240, 0
@@ -48,19 +48,19 @@ def BSP75N():
             circle: -50, 0, 11
             circle: -50, 230, 11
             circle: 100, 0, 11
-            lineWidth: 10
+            line_width: 10
             circle: 265, 0, 111
             circle: 300, -150, 11
             circle: 300, -70, 11
             circle: 300, 70, 11
             circle: 300, 155, 11
             circle: 300, 230, 11
-            label: "dV/dt", -190, -60, anchor="center", vanchor="center"
-            label: "Limit", -190, -10, anchor="center", vanchor="center"
-            pin: 1, input, "IN", -500, 0, -400, 0
-            pin: 2, "DRAIN", 300, -400, 300, -300
-            pin: 3, "SOURCE", 300, 400, 300, 300
-            label: params.refdes, -400, -450, anchor="center", vanchor="center"
+            label: "dV/dt", -190, -60, anchor="middle", vanchor="middle"
+            label: "Limit", -190, -10, anchor="middle", vanchor="middle"
+            pin: 1, "IN", "input", -500, 0, -400, 0, display_name=false
+            pin: 2, "DRAIN", "passive", 300, -400, 300, -300, display_name=false
+            pin: 3, "SOURCE", "passive", 300, 400, 300, 300, display_name=false
+            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-223"
             description: "Self-Protected Low Side Driver with Temperature and Current Limit, SOT−223"
@@ -81,7 +81,7 @@ def BTS4140N():
             line: -285, 0, -205, 0
             path: "M", -245, 0, "L", -245, -150, "L", 105, -150
             line: -70, -150, -70, -70
-            lineWidth: 10
+            line_width: 10
             rect: -400, -200, 800, 400
             rect: -205, -70, 265, 140
             path: "M", -265, -120, "L", -260, -115, "L", -230, -115, "L", -225, -110
@@ -92,14 +92,14 @@ def BTS4140N():
             line: 105, 0, 60, 0
             line: 105, 0, 210, 0
             line: 120, -35, 90, -35
-            lineWidth: 10
+            line_width: 10
             line: 210, -75, 210, 75
             line: 230, -90, 230, -50
             line: 230, -70, 300, -70
-            lineWidth: 10
+            line_width: 10
             line: 230, -20, 230, 20
             line: 230, 0, 300, 0
-            lineWidth: 10
+            line_width: 10
             line: 230, 50, 230, 90
             line: 230, 70, 300, 70
             path: "M", 240, 0, "L", 280, -15, "L", 280, 15, "L", 240, 0
@@ -113,18 +113,18 @@ def BTS4140N():
             circle: -70, -150, 11
             circle: 105, -150, 11
             circle: 105, 0, 11
-            lineWidth: 10
+            line_width: 10
             circle: 265, 0, 111
             circle: 300, -150, 11
             circle: 300, -70, 11
             circle: 300, 70, 11
-            label: "1K", -330, 0, anchor="center", vanchor="center"
-            label: "Current Limit", -75, 25, anchor="center", vanchor="center"
-            label: "dV/dt, Temp &", -70, -20, anchor="center", vanchor="center"
-            pin: 1, input, "IN", -500, 0, -400, 0
-            pin: 2, "V_{bb}", 300, -300, 300, -200
-            pin: 3, "OUT", 300, 300, 300, 200
-            label: params.refdes, -400, -360, anchor="center", vanchor="center"
+            label: "1K", -330, 0, anchor="middle", vanchor="middle"
+            label: "Current Limit", -75, 25, anchor="middle", vanchor="middle"
+            label: "dV/dt, Temp &", -70, -20, anchor="middle", vanchor="middle"
+            pin: 1, "IN", "input", -500, 0, -400, 0, display_name=false
+            pin: 2, "V_{bb}", "passive", 300, -300, 300, -200, display_name=false
+            pin: 3, "OUT", "passive", 300, 300, 300, 200, display_name=false
+            label: params.refdes, -400, -360, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-223"
             description: "60V, 0.2A, 1ohm Rds, Self-Protected High Side Driver with Temperature and Current Limit, SOT−223"
@@ -137,10 +137,10 @@ def DN2540N3NegativeG():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: 10, -75, 10, 75
             line: 10, 0, -100, 0
-            lineWidth: 10
+            line_width: 10
             line: 30, -90, 30, 90
             path: "M", 30, 70, "L", 130, 70, "L", 130, -70, "L", 30, -70
             path: "M", 40, 0, "L", 80, -15, "L", 80, 15, "L", 40, 0
@@ -148,14 +148,14 @@ def DN2540N3NegativeG():
             path: "M", 100, 100, "L", 100, 0, "L", 30, 0
             path: "M", 110, -20, "L", 115, -15, "L", 145, -15, "L", 150, -10
             path: "M", 130, -15, "L", 115, 10, "L", 145, 10, "L", 130, -15
-            lineWidth: 10
+            line_width: 10
             circle: 65, 0, 110
             circle: 100, -70, 10
             circle: 100, 70, 10
-            pin: 1, "S", 100, 200, 100, 100
-            pin: 2, input, "G", -200, 0, -100, 0
-            pin: 3, "D", 100, -200, 100, -100
-            label: params.refdes, 200, -75, anchor="center", vanchor="center"
+            pin: 1, "S", "passive", 100, 200, 100, 100, display_name=false
+            pin: 2, "G", "input", -200, 0, -100, 0, display_name=false
+            pin: 3, "D", "passive", 100, -200, 100, -100, display_name=false
+            label: params.refdes, 200, -75, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-92_Inline"
             description: "150mA Ids, 400 Vds, Depletion-mode N-channel MOSFET, TO-92"
@@ -168,10 +168,10 @@ def DN2540N5NegativeG():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: 10, -75, 10, 75
             line: 10, 0, -100, 0
-            lineWidth: 10
+            line_width: 10
             line: 30, -90, 30, 90
             path: "M", 30, 70, "L", 130, 70, "L", 130, -70, "L", 30, -70
             path: "M", 40, 0, "L", 80, -15, "L", 80, 15, "L", 40, 0
@@ -179,14 +179,14 @@ def DN2540N5NegativeG():
             path: "M", 100, 100, "L", 100, 0, "L", 30, 0
             path: "M", 110, -20, "L", 115, -15, "L", 145, -15, "L", 150, -10
             path: "M", 130, -15, "L", 115, 10, "L", 145, 10, "L", 130, -15
-            lineWidth: 10
+            line_width: 10
             circle: 65, 0, 110
             circle: 100, -70, 10
             circle: 100, 70, 10
-            pin: 1, input, "G", -200, 0, -100, 0
-            pin: 2, "D", 100, -200, 100, -100
-            pin: 3, "S", 100, 200, 100, 100
-            label: params.refdes, 200, -75, anchor="center", vanchor="center"
+            pin: 1, "G", "input", -200, 0, -100, 0, display_name=false
+            pin: 2, "D", "passive", 100, -200, 100, -100, display_name=false
+            pin: 3, "S", "passive", 100, 200, 100, 100, display_name=false
+            label: params.refdes, 200, -75, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-220-3_Vertical"
             description: "150mA Ids, 400 Vds, Depletion-mode N-channel MOSFET, TO-220"
@@ -199,7 +199,7 @@ def NCV8402xST():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -300, 800, 600
             rect: -235, -20, 120, 40
             path: "M", -55, 230, "L", -300, 230, "L", -300, 0, "L", -240, 0
@@ -209,14 +209,14 @@ def NCV8402xST():
             line: 300, -105, 300, -300
             line: 300, 105, 300, 300
             path: "M", 300, 230, "L", -50, 230, "L", -50, 180
-            label: "Limit", -60, 135, anchor="center", vanchor="center"
-            label: "Temp & Current", -50, 90, anchor="center", vanchor="center"
+            label: "Limit", -60, 135, anchor="middle", vanchor="middle"
+            label: "Temp & Current", -50, 90, anchor="middle", vanchor="middle"
             rect: -200, 50, 300, 130
             line: -300, 0, -400, 0
-            lineWidth: 10
+            line_width: 10
             line: 210, -75, 210, 75
             line: 210, 0, 100, 0
-            lineWidth: 10
+            line_width: 10
             line: 230, -90, 230, -50
             line: 230, -20, 230, 20
             line: 230, 50, 230, 90
@@ -227,7 +227,7 @@ def NCV8402xST():
             line: 300, 155, 105, 155
             path: "M", 310, -20, "L", 315, -15, "L", 345, -15, "L", 350, -10
             path: "M", 330, -15, "L", 315, 10, "L", 345, 10, "L", 330, -15
-            lineWidth: 10
+            line_width: 10
             circle: 265, 0, 110
             circle: 300, -70, 10
             circle: 300, 70, 10
@@ -246,10 +246,10 @@ def NCV8402xST():
             circle: 300, -150, 11
             circle: 300, 155, 11
             circle: 300, 230, 11
-            pin: 1, input, "G", -500, 0, -400, 0
-            pin: 2, "D", 300, -400, 300, -300
-            pin: 3, "S", 300, 400, 300, 300
-            label: params.refdes, -390, -450, anchor="center", vanchor="center"
+            pin: 1, "G", "input", -500, 0, -400, 0, display_name=false
+            pin: 2, "D", "passive", 300, -400, 300, -300, display_name=false
+            pin: 3, "S", "passive", 300, 400, 300, 300, display_name=false
+            label: params.refdes, -390, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-223"
             description: "Self-Protected Low Side Driver with Temperature and Current Limit, SOT−223"
@@ -262,10 +262,10 @@ def Q_NMOS_Depletion_DGS():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: 10, -75, 10, 75
             line: 10, 0, -100, 0
-            lineWidth: 10
+            line_width: 10
             line: 30, -90, 30, 90
             path: "M", 30, 70, "L", 130, 70, "L", 130, -70, "L", 30, -70
             path: "M", 40, 0, "L", 80, -15, "L", 80, 15, "L", 40, 0
@@ -273,14 +273,14 @@ def Q_NMOS_Depletion_DGS():
             path: "M", 100, 100, "L", 100, 0, "L", 30, 0
             path: "M", 110, -20, "L", 115, -15, "L", 145, -15, "L", 150, -10
             path: "M", 130, -15, "L", 115, 10, "L", 145, 10, "L", 130, -15
-            lineWidth: 10
+            line_width: 10
             circle: 65, 0, 110
             circle: 100, -70, 10
             circle: 100, 70, 10
-            pin: 1, "D", 100, -200, 100, -100
-            pin: 2, input, "G", -200, 0, -100, 0
-            pin: 3, "S", 100, 200, 100, 100
-            label: params.refdes, 200, -75, anchor="center", vanchor="center"
+            pin: 1, "D", "passive", 100, -200, 100, -100, display_name=false
+            pin: 2, "G", "input", -200, 0, -100, 0, display_name=false
+            pin: 3, "S", "passive", 100, 200, 100, 100, display_name=false
+            label: params.refdes, 200, -75, anchor="middle", vanchor="middle"
         params:
             description: "Depletion-mode N-channel MOSFET, drain/gate/source"
             value: "Q_NMOS_Depletion_DGS"
@@ -291,10 +291,10 @@ def Q_NMOS_Depletion_DSG():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: 10, -75, 10, 75
             line: 10, 0, -100, 0
-            lineWidth: 10
+            line_width: 10
             line: 30, -90, 30, 90
             path: "M", 30, 70, "L", 130, 70, "L", 130, -70, "L", 30, -70
             path: "M", 40, 0, "L", 80, -15, "L", 80, 15, "L", 40, 0
@@ -302,14 +302,14 @@ def Q_NMOS_Depletion_DSG():
             path: "M", 100, 100, "L", 100, 0, "L", 30, 0
             path: "M", 110, -20, "L", 115, -15, "L", 145, -15, "L", 150, -10
             path: "M", 130, -15, "L", 115, 10, "L", 145, 10, "L", 130, -15
-            lineWidth: 10
+            line_width: 10
             circle: 65, 0, 110
             circle: 100, -70, 10
             circle: 100, 70, 10
-            pin: 1, "D", 100, -200, 100, -100
-            pin: 2, "S", 100, 200, 100, 100
-            pin: 3, input, "G", -200, 0, -100, 0
-            label: params.refdes, 200, -75, anchor="center", vanchor="center"
+            pin: 1, "D", "passive", 100, -200, 100, -100, display_name=false
+            pin: 2, "S", "passive", 100, 200, 100, 100, display_name=false
+            pin: 3, "G", "input", -200, 0, -100, 0, display_name=false
+            label: params.refdes, 200, -75, anchor="middle", vanchor="middle"
         params:
             description: "Depletion-mode N-channel MOSFET drain/source/gate"
             value: "Q_NMOS_Depletion_DSG"
@@ -320,10 +320,10 @@ def Q_NMOS_Depletion_GDS():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: 10, -75, 10, 75
             line: 10, 0, -100, 0
-            lineWidth: 10
+            line_width: 10
             line: 30, -90, 30, 90
             path: "M", 30, 70, "L", 130, 70, "L", 130, -70, "L", 30, -70
             path: "M", 40, 0, "L", 80, -15, "L", 80, 15, "L", 40, 0
@@ -331,14 +331,14 @@ def Q_NMOS_Depletion_GDS():
             path: "M", 100, 100, "L", 100, 0, "L", 30, 0
             path: "M", 110, -20, "L", 115, -15, "L", 145, -15, "L", 150, -10
             path: "M", 130, -15, "L", 115, 10, "L", 145, 10, "L", 130, -15
-            lineWidth: 10
+            line_width: 10
             circle: 65, 0, 110
             circle: 100, -70, 10
             circle: 100, 70, 10
-            pin: 1, input, "G", -200, 0, -100, 0
-            pin: 2, "D", 100, -200, 100, -100
-            pin: 3, "S", 100, 200, 100, 100
-            label: params.refdes, 200, -75, anchor="center", vanchor="center"
+            pin: 1, "G", "input", -200, 0, -100, 0, display_name=false
+            pin: 2, "D", "passive", 100, -200, 100, -100, display_name=false
+            pin: 3, "S", "passive", 100, 200, 100, 100, display_name=false
+            label: params.refdes, 200, -75, anchor="middle", vanchor="middle"
         params:
             description: "Depletion-mode N-channel MOSFET gate/drain/source"
             value: "Q_NMOS_Depletion_GDS"
@@ -349,10 +349,10 @@ def Q_NMOS_Depletion_GSD():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: 10, -75, 10, 75
             line: 10, 0, -100, 0
-            lineWidth: 10
+            line_width: 10
             line: 30, -90, 30, 90
             path: "M", 30, 70, "L", 130, 70, "L", 130, -70, "L", 30, -70
             path: "M", 40, 0, "L", 80, -15, "L", 80, 15, "L", 40, 0
@@ -360,14 +360,14 @@ def Q_NMOS_Depletion_GSD():
             path: "M", 100, 100, "L", 100, 0, "L", 30, 0
             path: "M", 110, -20, "L", 115, -15, "L", 145, -15, "L", 150, -10
             path: "M", 130, -15, "L", 115, 10, "L", 145, 10, "L", 130, -15
-            lineWidth: 10
+            line_width: 10
             circle: 65, 0, 110
             circle: 100, -70, 10
             circle: 100, 70, 10
-            pin: 1, input, "G", -200, 0, -100, 0
-            pin: 2, "S", 100, 200, 100, 100
-            pin: 3, "D", 100, -200, 100, -100
-            label: params.refdes, 200, -75, anchor="center", vanchor="center"
+            pin: 1, "G", "input", -200, 0, -100, 0, display_name=false
+            pin: 2, "S", "passive", 100, 200, 100, 100, display_name=false
+            pin: 3, "D", "passive", 100, -200, 100, -100, display_name=false
+            label: params.refdes, 200, -75, anchor="middle", vanchor="middle"
         params:
             description: "Depletion-mode N-channel MOSFET gate/source/drain"
             value: "Q_NMOS_Depletion_GSD"
@@ -378,10 +378,10 @@ def Q_NMOS_Depletion_SDG():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: 10, -75, 10, 75
             line: 10, 0, -100, 0
-            lineWidth: 10
+            line_width: 10
             line: 30, -90, 30, 90
             path: "M", 30, 70, "L", 130, 70, "L", 130, -70, "L", 30, -70
             path: "M", 40, 0, "L", 80, -15, "L", 80, 15, "L", 40, 0
@@ -389,14 +389,14 @@ def Q_NMOS_Depletion_SDG():
             path: "M", 100, 100, "L", 100, 0, "L", 30, 0
             path: "M", 110, -20, "L", 115, -15, "L", 145, -15, "L", 150, -10
             path: "M", 130, -15, "L", 115, 10, "L", 145, 10, "L", 130, -15
-            lineWidth: 10
+            line_width: 10
             circle: 65, 0, 110
             circle: 100, -70, 10
             circle: 100, 70, 10
-            pin: 1, "S", 100, 200, 100, 100
-            pin: 2, "D", 100, -200, 100, -100
-            pin: 3, input, "G", -200, 0, -100, 0
-            label: params.refdes, 200, -75, anchor="center", vanchor="center"
+            pin: 1, "S", "passive", 100, 200, 100, 100, display_name=false
+            pin: 2, "D", "passive", 100, -200, 100, -100, display_name=false
+            pin: 3, "G", "input", -200, 0, -100, 0, display_name=false
+            label: params.refdes, 200, -75, anchor="middle", vanchor="middle"
         params:
             description: "Depletion-mode N-channel MOSFET source/drain/gate"
             value: "Q_NMOS_Depletion_SDG"
@@ -407,10 +407,10 @@ def Q_NMOS_Depletion_SGD():
     return create component:
         pins: 3
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             line: 10, -75, 10, 75
             line: 10, 0, -100, 0
-            lineWidth: 10
+            line_width: 10
             line: 30, -90, 30, 90
             path: "M", 30, 70, "L", 130, 70, "L", 130, -70, "L", 30, -70
             path: "M", 40, 0, "L", 80, -15, "L", 80, 15, "L", 40, 0
@@ -418,14 +418,14 @@ def Q_NMOS_Depletion_SGD():
             path: "M", 100, 100, "L", 100, 0, "L", 30, 0
             path: "M", 110, -20, "L", 115, -15, "L", 145, -15, "L", 150, -10
             path: "M", 130, -15, "L", 115, 10, "L", 145, 10, "L", 130, -15
-            lineWidth: 10
+            line_width: 10
             circle: 65, 0, 110
             circle: 100, -70, 10
             circle: 100, 70, 10
-            pin: 1, "S", 100, 200, 100, 100
-            pin: 2, input, "G", -200, 0, -100, 0
-            pin: 3, "D", 100, -200, 100, -100
-            label: params.refdes, 200, -75, anchor="center", vanchor="center"
+            pin: 1, "S", "passive", 100, 200, 100, 100, display_name=false
+            pin: 2, "G", "input", -200, 0, -100, 0, display_name=false
+            pin: 3, "D", "passive", 100, -200, 100, -100, display_name=false
+            label: params.refdes, 200, -75, anchor="middle", vanchor="middle"
         params:
             description: "Depletion-mode N-channel MOSFET source/gate/drain"
             value: "Q_NMOS_Depletion_SGD"
@@ -438,7 +438,7 @@ def VNP35N07xxNegativeE():
         display: create graphic (params):
             line: 0, -105, 0, -200
             line: 0, 200, 0, 105
-            lineWidth: 10
+            line_width: 10
             rect: -600, -200, 725, 400
             rect: -440, -75, 230, 145
             line: -440, 0, -600, 0
@@ -449,7 +449,7 @@ def VNP35N07xxNegativeE():
             line: -210, 0, -90, 0
             path: "M", -180, 155, "L", -170, 135, "L", -160, 155, "L", -150, 175, "L", -140, 155
             path: "M", -140, 155, "L", -130, 135, "L", -120, 155, "L", -110, 175, "L", -100, 155
-            lineWidth: 10
+            line_width: 10
             line: -90, -75, -90, 75
             line: -70, -90, -70, -50
             line: -70, -20, -70, 20
@@ -463,7 +463,7 @@ def VNP35N07xxNegativeE():
             path: "M", 30, -15, "L", 15, 10, "L", 45, 10, "L", 30, -15
             circle: -370, 155, 10
             circle: -280, 155, 10
-            lineWidth: 10
+            line_width: 10
             circle: -35, 0, 110
             circle: 0, -70, 10
             circle: 0, 70, 10
@@ -474,11 +474,11 @@ def VNP35N07xxNegativeE():
             circle: 0, 155, 11
             label: "Gate
 Control
-& Logic", -325, 0, anchor="center", vanchor="center"
-            pin: 1, io, "INPUT", -700, 0, -600, 0
-            pin: 2, "DRAIN", 0, -300, 0, -200
-            pin: 3, "SOURCE", 0, 300, 0, 200
-            label: params.refdes, -700, -370, anchor="center", vanchor="center"
+& Logic", -325, 0, anchor="middle", vanchor="middle"
+            pin: 1, "INPUT", "io", -700, 0, -600, 0, display_name=false
+            pin: 2, "DRAIN", "passive", 0, -300, 0, -200, display_name=false
+            pin: 3, "SOURCE", "passive", 0, 300, 0, 200, display_name=false
+            label: params.refdes, -700, -370, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-220-3_Vertical"
             description: "Fully autoprotected Power MOSFET, OMNIFET, 35A Ilim, 70V Vclamp, 0.028 ohms Rds(on), diagnostic/fault feedback, TO-220"

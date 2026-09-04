@@ -5,14 +5,14 @@ def BUF602xD():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, power, "V+", -100, -300, -100, -150
-            pin: 4, input, "IN", -300, 0, -200, 0
-            pin: 5, power, "V-", -100, 300, -100, 150
-            pin: 6, output, "VREF", 0, 300, 0, 100
-            pin: 8, output, 300, 0, 200, 0
-            label: params.refdes, 250, -100, anchor="center", vanchor="center"
+            pin: 1, "V+", "power_input", -100, -300, -100, -150
+            pin: 4, "IN", "input", -300, 0, -200, 0
+            pin: 5, "V-", "power_input", -100, 300, -100, 150
+            pin: 6, "VREF", "output", 0, 300, 0, 100
+            pin: 8, "", "output", 300, 0, 200, 0, display_name=false
+            label: params.refdes, 250, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed, 1000 MHz, Closed-Loop Buffer, SOIC-8"
@@ -25,14 +25,14 @@ def BUF602xDBV():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, output, 300, 0, 200, 0
-            pin: 2, power, "V-", -100, 300, -100, 150
-            pin: 3, output, "VREF", 0, 300, 0, 100
-            pin: 4, input, "IN", -300, 0, -200, 0
-            pin: 5, power, "V+", -100, -300, -100, -150
-            label: params.refdes, 250, -100, anchor="center", vanchor="center"
+            pin: 1, "", "output", 300, 0, 200, 0, display_name=false
+            pin: 2, "V-", "power_input", -100, 300, -100, 150
+            pin: 3, "VREF", "output", 0, 300, 0, 100
+            pin: 4, "IN", "input", -300, 0, -200, 0
+            pin: 5, "V+", "power_input", -100, -300, -100, -150
+            label: params.refdes, 250, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "High-Speed, 1000 MHz, Closed-Loop Buffer, SOT23-5"
@@ -45,15 +45,15 @@ def BUF634AxDDA():
     return create component:
         pins: 6
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, input, "BW", 100, 300, 100, 50
-            pin: 3, input, "V_{IN}", -300, 0, -200, 0
-            pin: 4, power, "V-", -100, 300, -100, 150
-            pin: 6, output, 300, 0, 200, 0
-            pin: 7, power, "V+", -100, -300, -100, -150
-            pin: 9, power, "THPAD", 0, 300, 0, 100
-            label: params.refdes, 250, -100, anchor="center", vanchor="center"
+            pin: 1, "BW", "input", 100, 300, 100, 50
+            pin: 3, "V_{IN}", "input", -300, 0, -200, 0
+            pin: 4, "V-", "power_input", -100, 300, -100, 150
+            pin: 6, "", "output", 300, 0, 200, 0, display_name=false
+            pin: 7, "V+", "power_input", -100, -300, -100, -150
+            pin: 9, "THPAD", "power_input", 0, 300, 0, 100
+            label: params.refdes, 250, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:TI_SO-PowerPAD-8_ThermalVias"
             description: "250mA High-Speed Buffer, PowerPAD SOIC-8"
@@ -66,14 +66,14 @@ def BUF634U():
     return create component:
         pins: 5
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, input, "BW", 0, 300, 0, 100
-            pin: 3, input, "V_{IN}", -300, 0, -200, 0
-            pin: 4, power, "V-", -100, 300, -100, 150
-            pin: 6, output, 300, 0, 200, 0
-            pin: 7, power, "V+", -100, -300, -100, -150
-            label: params.refdes, 250, -100, anchor="center", vanchor="center"
+            pin: 1, "BW", "input", 0, 300, 0, 100
+            pin: 3, "V_{IN}", "input", -300, 0, -200, 0
+            pin: 4, "V-", "power_input", -100, 300, -100, 150
+            pin: 6, "", "output", 300, 0, 200, 0, display_name=false
+            pin: 7, "V+", "power_input", -100, -300, -100, -150
+            label: params.refdes, 250, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "250mA High-Speed Buffer, SOIC-8"
@@ -86,13 +86,13 @@ def EL2001CN():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, power, "V+", -100, -300, -100, -150
-            pin: 2, input, "IN", -300, 0, -200, 0
-            pin: 4, power, "V-", -100, 300, -100, 150
-            pin: 7, output, 300, 0, 200, 0
-            label: params.refdes, 300, -200, anchor="center", vanchor="center"
+            pin: 1, "V+", "power_input", -100, -300, -100, -150
+            pin: 2, "IN", "input", -300, 0, -200, 0
+            pin: 4, "V-", "power_input", -100, 300, -100, 150
+            pin: 7, "", "output", 300, 0, 200, 0, display_name=false
+            label: params.refdes, 300, -200, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Monolithic high slew rate, buffer amplifier, DIP-8"
@@ -105,17 +105,17 @@ def LH0002H():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 1, power, "V1+", -100, -300, -100, -150
-            pin: 2, power, "V2+", 0, -300, 0, -100
-            pin: 3, "E3", 100, -300, 100, -50
-            pin: 4, output, 300, 0, 200, 0
-            pin: 5, "E4", 100, 300, 100, 50
-            pin: 6, power, "V2-", 0, 300, 0, 100
-            pin: 7, power, "V1-", -100, 300, -100, 150
-            pin: 8, input, "IN", -300, 0, -200, 0
-            label: params.refdes, 250, -100, anchor="center", vanchor="center"
+            pin: 1, "V1+", "power_input", -100, -300, -100, -150
+            pin: 2, "V2+", "power_input", 0, -300, 0, -100
+            pin: 3, "E3", "passive", 100, -300, 100, -50
+            pin: 4, "", "output", 300, 0, 200, 0, display_name=false
+            pin: 5, "E4", "passive", 100, 300, 100, 50
+            pin: 6, "V2-", "power_input", 0, 300, 0, 100
+            pin: 7, "V1-", "power_input", -100, 300, -100, 150
+            pin: 8, "IN", "input", -300, 0, -200, 0
+            label: params.refdes, 250, -100, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-5-8"
             description: "Wide-Band, High Current, Unity Gain Buffer Amplifier, TO-5-8"
@@ -128,13 +128,13 @@ def LM6321H():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 2, power, "V+", -100, -300, -100, -150
-            pin: 4, output, 300, 0, 200, 0
-            pin: 6, power, "V-", -100, 300, -100, 150
-            pin: 8, input, "IN", -300, 0, -200, 0
-            label: params.refdes, 200, -150, anchor="center", vanchor="center"
+            pin: 2, "V+", "power_input", -100, -300, -100, -150
+            pin: 4, "", "output", 300, 0, 200, 0, display_name=false
+            pin: 6, "V-", "power_input", -100, 300, -100, 150
+            pin: 8, "IN", "input", -300, 0, -200, 0
+            label: params.refdes, 200, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_TO_SOT_THT:TO-5-8"
             description: "High Speed Buffer, TO-5-8"
@@ -147,13 +147,13 @@ def LM6321M():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 3, power, "V-", -100, 300, -100, 150
-            pin: 5, input, "IN", -300, 0, -200, 0
-            pin: 11, power, "V+", -100, -300, -100, -150
-            pin: 12, output, 300, 0, 200, 0
-            label: params.refdes, 200, -150, anchor="center", vanchor="center"
+            pin: 3, "V-", "power_input", -100, 300, -100, 150
+            pin: 5, "IN", "input", -300, 0, -200, 0
+            pin: 11, "V+", "power_input", -100, -300, -100, -150
+            pin: 12, "", "output", 300, 0, 200, 0, display_name=false
+            label: params.refdes, 200, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "High Speed Buffer, SOIC-14"
@@ -166,13 +166,13 @@ def LM6321N():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
-            pin: 2, power, "V+", -100, -300, -100, -150
-            pin: 4, output, 300, 0, 200, 0
-            pin: 6, power, "V-", -100, 300, -100, 150
-            pin: 8, input, "IN", -300, 0, -200, 0
-            label: params.refdes, 200, -150, anchor="center", vanchor="center"
+            pin: 2, "V+", "power_input", -100, -300, -100, -150
+            pin: 4, "", "output", 300, 0, 200, 0, display_name=false
+            pin: 6, "V-", "power_input", -100, 300, -100, 150
+            pin: 8, "IN", "input", -300, 0, -200, 0
+            label: params.refdes, 200, -150, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "High Speed Buffer, DIP-8"

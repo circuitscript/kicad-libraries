@@ -5,32 +5,32 @@ def AT86RF233NegativeZ():
     return create component:
         pins: 23
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, output, "DIG3", 600, -300, 500, -300
-            pin: 2, output, "DIG4", 600, -200, 500, -200
-            pin: 3, power, "AVSS", -100, 900, -100, 800
-            pin: 4, "RFP", 600, 200, 500, 200
-            pin: 5, "RFN", 600, 600, 500, 600
-            pin: 7, power, "DVSS", 0, 900, 0, 800
-            pin: 8, input, "~{RST}", -600, -700, -500, -700
-            pin: 9, output, "DIG1", 600, -500, 500, -500
-            pin: 10, output, "DIG2", 600, -400, 500, -400
-            pin: 11, input, "SLP_TR", -600, 200, -500, 200
-            pin: 13, power, "DVDD", 200, -900, 200, -800
-            pin: 15, power, "DEVDD", 0, -900, 0, -800
-            pin: 17, output, "CLKM", -600, 300, -500, 300
-            pin: 19, input, "SCLK", -600, -300, -500, -300
-            pin: 20, output, "MISO", -600, -100, -500, -100
-            pin: 22, input, "MOSI", -600, -200, -500, -200
-            pin: 23, input, "~{SEL}", -600, 0, -500, 0
-            pin: 24, output, "IRQ", -600, -500, -500, -500
-            pin: 25, "XTAL2", -600, 700, -500, 700
-            pin: 26, "XTAL1", -600, 500, -500, 500
-            pin: 28, power, "EVDD", -100, -900, -100, -800
-            pin: 29, power, "AVDD", 100, -900, 100, -800
-            pin: 33, power, "EPAD", 100, 900, 100, 800
-            label: params.refdes, -500, -900, anchor="center", vanchor="center"
+            pin: 1, "DIG3", "output", 600, -300, 500, -300
+            pin: 2, "DIG4", "output", 600, -200, 500, -200
+            pin: 3, "AVSS", "power_input", -100, 900, -100, 800
+            pin: 4, "RFP", "passive", 600, 200, 500, 200
+            pin: 5, "RFN", "passive", 600, 600, 500, 600
+            pin: 7, "DVSS", "power_input", 0, 900, 0, 800
+            pin: 8, "~{RST}", "input", -600, -700, -500, -700
+            pin: 9, "DIG1", "output", 600, -500, 500, -500
+            pin: 10, "DIG2", "output", 600, -400, 500, -400
+            pin: 11, "SLP_TR", "input", -600, 200, -500, 200
+            pin: 13, "DVDD", "power_input", 200, -900, 200, -800
+            pin: 15, "DEVDD", "power_input", 0, -900, 0, -800
+            pin: 17, "CLKM", "output", -600, 300, -500, 300
+            pin: 19, "SCLK", "input", -600, -300, -500, -300
+            pin: 20, "MISO", "output", -600, -100, -500, -100
+            pin: 22, "MOSI", "input", -600, -200, -500, -200
+            pin: 23, "~{SEL}", "input", -600, 0, -500, 0
+            pin: 24, "IRQ", "output", -600, -500, -500, -500
+            pin: 25, "XTAL2", "passive", -600, 700, -500, 700
+            pin: 26, "XTAL1", "passive", -600, 500, -500, 500
+            pin: 28, "EVDD", "power_input", -100, -900, -100, -800
+            pin: 29, "AVDD", "power_input", 100, -900, 100, -800
+            pin: 33, "EPAD", "power_input", 100, 900, 100, 800
+            label: params.refdes, -500, -900, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm"
             description: "ZigBee  transceiver, 2.4GHz, AES, SPI, 1.8 to 3.6V, QFN-32"
@@ -43,35 +43,35 @@ def CC2520():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -900, 1400, 1800
-            pin: 1, output, "SO", -800, -200, -700, -200
-            pin: 2, input, "SI", -800, -300, -700, -300
-            pin: 3, input, "~{CS}", -800, -500, -700, -500
-            pin: 4, io, "GPIO5", -800, 500, -700, 500
-            pin: 5, io, "GPIO4", -800, 400, -700, 400
-            pin: 6, io, "GPIO3", -800, 300, -700, 300
-            pin: 7, io, "GPIO2", -800, 200, -700, 200
-            pin: 8, power, "DVDD", -200, -1000, -200, -900
-            pin: 9, io, "GPIO1", -800, 100, -700, 100
-            pin: 10, io, "GPIO0", -800, 0, -700, 0
-            pin: 11, power, "AVDD5", 400, -1000, 400, -900
-            pin: 12, "XOSC_Q2", -800, 800, -700, 800
-            pin: 13, "XOSC_Q1", -800, 700, -700, 700
-            pin: 14, power, "AVDD3", 200, -1000, 200, -900
-            pin: 16, power, "AVDD2", 100, -1000, 100, -900
-            pin: 17, "RF_P", 800, 0, 700, 0
-            pin: 19, "RF_N", 800, 100, 700, 100
-            pin: 20, power, "AVDD1", 0, -1000, 0, -900
-            pin: 22, power, "AVDD4", 300, -1000, 300, -900
-            pin: 23, "RBIAS", 800, 800, 700, 800
-            pin: 24, power, "AVDD_GUARD", 500, -1000, 500, -900
-            pin: 25, input, "~{RESET}", -800, -800, -700, -800
-            pin: 26, input, "VREG_EN", -800, -700, -700, -700
-            pin: 27, "DCOUPL", 800, 600, 700, 600
-            pin: 28, input, "SCLK", -800, -400, -700, -400
-            pin: 29, power, "AGND", 0, 1000, 0, 900
-            label: params.refdes, 0, -50, anchor="center", vanchor="center"
+            pin: 1, "SO", "output", -800, -200, -700, -200
+            pin: 2, "SI", "input", -800, -300, -700, -300
+            pin: 3, "~{CS}", "input", -800, -500, -700, -500
+            pin: 4, "GPIO5", "io", -800, 500, -700, 500
+            pin: 5, "GPIO4", "io", -800, 400, -700, 400
+            pin: 6, "GPIO3", "io", -800, 300, -700, 300
+            pin: 7, "GPIO2", "io", -800, 200, -700, 200
+            pin: 8, "DVDD", "power_input", -200, -1000, -200, -900
+            pin: 9, "GPIO1", "io", -800, 100, -700, 100
+            pin: 10, "GPIO0", "io", -800, 0, -700, 0
+            pin: 11, "AVDD5", "power_input", 400, -1000, 400, -900
+            pin: 12, "XOSC_Q2", "passive", -800, 800, -700, 800
+            pin: 13, "XOSC_Q1", "passive", -800, 700, -700, 700
+            pin: 14, "AVDD3", "power_input", 200, -1000, 200, -900
+            pin: 16, "AVDD2", "power_input", 100, -1000, 100, -900
+            pin: 17, "RF_P", "passive", 800, 0, 700, 0
+            pin: 19, "RF_N", "passive", 800, 100, 700, 100
+            pin: 20, "AVDD1", "power_input", 0, -1000, 0, -900
+            pin: 22, "AVDD4", "power_input", 300, -1000, 300, -900
+            pin: 23, "RBIAS", "passive", 800, 800, 700, 800
+            pin: 24, "AVDD_GUARD", "power_input", 500, -1000, 500, -900
+            pin: 25, "~{RESET}", "input", -800, -800, -700, -800
+            pin: 26, "VREG_EN", "input", -800, -700, -700, -700
+            pin: 27, "DCOUPL", "passive", 800, 600, 700, 600
+            pin: 28, "SCLK", "input", -800, -400, -700, -400
+            pin: 29, "AGND", "power_reference", 0, 1000, 0, 900
+            label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm"
             description: "2.4 GHz ZigBee/IEEE 802.15.4 RF transceiver"
@@ -84,42 +84,42 @@ def MC13192():
     return create component:
         pins: 33
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -1000, 1500, 2100
-            pin: 1, input, "RFIN-", 1000, -800, 700, -800
-            pin: 2, input, "RFIN+", 1000, -500, 700, -500
-            pin: 3, input, "TINJ_P", 1000, -100, 700, -100
-            pin: 4, input, "TINJ_M", 1000, 0, 700, 0
-            pin: 5, output, "PAO_P", 1000, 200, 700, 200
-            pin: 6, output, "PAO_M", 1000, 400, 700, 400
-            pin: 7, input, "SM", 1000, 600, 700, 600
-            pin: 8, io, "GPIO4", -1100, -500, -800, -500
-            pin: 9, io, "GPIO3", -1100, -600, -800, -600
-            pin: 10, io, "GPIO2", -1100, -700, -800, -700
-            pin: 11, io, "GPIO1", -1100, -800, -800, -800
-            pin: 12, input, "RSTBi", -1100, 800, -800, 800
-            pin: 13, input, "RXTXENi", -1100, 700, -800, 700
-            pin: 14, input, "ATTNBi", -1100, 600, -800, 600
-            pin: 15, output, "CLKOo", -1100, 1000, -800, 1000
-            pin: 16, input, "SPICLKi", -1100, 300, -800, 300
-            pin: 17, input, "MOSIi", -1100, 200, -800, 200
-            pin: 18, io, "MISOo", -1100, 100, -800, 100
-            pin: 19, input, "CEBi", -1100, 0, -800, 0
-            pin: 20, output, "IRQBo", -1100, 400, -800, 400
-            pin: 21, power, "VDDD", -400, -1300, -400, -1000
-            pin: 22, power, "VDDIN", 300, -1300, 300, -1000
-            pin: 23, io, "GPIO5", -1100, -400, -800, -400
-            pin: 24, io, "GPIO6", -1100, -300, -800, -300
-            pin: 25, io, "GPIO7", -1100, -200, -800, -200
-            pin: 26, input, "XTALin", 1000, 800, 700, 800
-            pin: 27, output, "XTALout", 1000, 1000, 700, 1000
-            pin: 28, power, "VDDLO2", -300, -1300, -300, -1000
-            pin: 29, power, "VDDLO1", -200, -1300, -200, -1000
-            pin: 30, power, "VDDVCO", -500, -1300, -500, -1000
-            pin: 31, input, "VBATT", 400, -1300, 400, -1000
-            pin: 32, power, "VDDA", 0, -1300, 0, -1000
-            pin: 33, power, "GND", 0, 1400, 0, 1100
-            label: params.refdes, -750, -1050, anchor="center", vanchor="center"
+            pin: 1, "RFIN-", "input", 1000, -800, 700, -800
+            pin: 2, "RFIN+", "input", 1000, -500, 700, -500
+            pin: 3, "TINJ_P", "input", 1000, -100, 700, -100
+            pin: 4, "TINJ_M", "input", 1000, 0, 700, 0
+            pin: 5, "PAO_P", "open_collector", 1000, 200, 700, 200
+            pin: 6, "PAO_M", "open_collector", 1000, 400, 700, 400
+            pin: 7, "SM", "input", 1000, 600, 700, 600
+            pin: 8, "GPIO4", "io", -1100, -500, -800, -500
+            pin: 9, "GPIO3", "io", -1100, -600, -800, -600
+            pin: 10, "GPIO2", "io", -1100, -700, -800, -700
+            pin: 11, "GPIO1", "io", -1100, -800, -800, -800
+            pin: 12, "RSTBi", "input", -1100, 800, -800, 800
+            pin: 13, "RXTXENi", "input", -1100, 700, -800, 700
+            pin: 14, "ATTNBi", "input", -1100, 600, -800, 600
+            pin: 15, "CLKOo", "output", -1100, 1000, -800, 1000
+            pin: 16, "SPICLKi", "input", -1100, 300, -800, 300
+            pin: 17, "MOSIi", "input", -1100, 200, -800, 200
+            pin: 18, "MISOo", "io", -1100, 100, -800, 100
+            pin: 19, "CEBi", "input", -1100, 0, -800, 0
+            pin: 20, "IRQBo", "open_collector", -1100, 400, -800, 400
+            pin: 21, "VDDD", "power_output", -400, -1300, -400, -1000
+            pin: 22, "VDDIN", "power_input", 300, -1300, 300, -1000
+            pin: 23, "GPIO5", "io", -1100, -400, -800, -400
+            pin: 24, "GPIO6", "io", -1100, -300, -800, -300
+            pin: 25, "GPIO7", "io", -1100, -200, -800, -200
+            pin: 26, "XTALin", "input", 1000, 800, 700, 800
+            pin: 27, "XTALout", "output", 1000, 1000, 700, 1000
+            pin: 28, "VDDLO2", "power_input", -300, -1300, -300, -1000
+            pin: 29, "VDDLO1", "power_input", -200, -1300, -200, -1000
+            pin: 30, "VDDVCO", "power_output", -500, -1300, -500, -1000
+            pin: 31, "VBATT", "input", 400, -1300, 400, -1000
+            pin: 32, "VDDA", "power_output", 0, -1300, 0, -1000
+            pin: 33, "GND", "power_reference", 0, 1400, 0, 1100
+            label: params.refdes, -750, -1050, anchor="middle", vanchor="middle"
         params:
             description: "2.4 GHz, Low Power Transceiver for 802.15.4 (Zigbee controller)"
             datasheet: "https://www.nxp.com/products/no-longer-manufactured/2.4-ghz-low-power-transceiver-for-802.15.4:MC13192"
@@ -131,36 +131,36 @@ def TWENegativeLNegativeDPNegativeW():
     return create component:
         pins: 27
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -800, 1200, 1600
-            pin: 1, power, "GND", 0, 900, 0, 800
-            pin: 2, io, "DIO14/SCL", 700, 400, 600, 400
-            pin: 3, io, "DIO7/RX", 700, 200, 600, 200
-            pin: 4, io, "DIO5/PWM1", 700, -300, 600, -300
-            pin: 5, io, "DIO18/DO1", 700, -700, 600, -700
-            pin: 6, output, "DO0/PWM2", 700, -200, 600, -200
-            pin: 7, io, "DO1/PWM3", 700, -100, 600, -100
-            pin: 8, io, "DIO19/DO2", 700, -600, 600, -600
-            pin: 9, io, "DIO4/DO3", 700, -500, 600, -500
-            pin: 10, io, "DIO6/TX", 700, 300, 600, 300
-            pin: 11, io, "DIO8/PWM4", 700, 0, 600, 0
-            pin: 12, io, "DIO9/DO4", 700, -400, 600, -400
-            pin: 13, io, "DIO10/M1", -700, -700, -600, -700
-            pin: 15, io, "DIO12/DI1", -700, 0, -600, 0
-            pin: 16, io, "DIO13/DI2", -700, 100, -600, 100
-            pin: 17, io, "DIO11/DI3", -700, 200, -600, 200
-            pin: 18, io, "DIO16/DI4", -700, 300, -600, 300
-            pin: 19, io, "DIO15/SDA", 700, 500, 600, 500
-            pin: 20, io, "DIO17/BPS", -700, -200, -600, -200
-            pin: 21, input, "~{RESET}", -700, -300, -600, -300
-            pin: 22, input, "ADC1/AI1", -700, 400, -600, 400
-            pin: 23, io, "DIO0/AI2", -700, 500, -600, 500
-            pin: 24, input, "ADC2/AI3", -700, 600, -600, 600
-            pin: 25, io, "DIO1/AI4", -700, 700, -600, 700
-            pin: 26, io, "DIO2/M2", -700, -600, -600, -600
-            pin: 27, io, "DIO3/M3", -700, -500, -600, -500
-            pin: 28, power, "VCC", 0, -900, 0, -800
-            label: params.refdes, -450, -850, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 900, 0, 800
+            pin: 2, "DIO14/SCL", "io", 700, 400, 600, 400
+            pin: 3, "DIO7/RX", "io", 700, 200, 600, 200
+            pin: 4, "DIO5/PWM1", "io", 700, -300, 600, -300
+            pin: 5, "DIO18/DO1", "io", 700, -700, 600, -700
+            pin: 6, "DO0/PWM2", "output", 700, -200, 600, -200
+            pin: 7, "DO1/PWM3", "io", 700, -100, 600, -100
+            pin: 8, "DIO19/DO2", "io", 700, -600, 600, -600
+            pin: 9, "DIO4/DO3", "io", 700, -500, 600, -500
+            pin: 10, "DIO6/TX", "io", 700, 300, 600, 300
+            pin: 11, "DIO8/PWM4", "io", 700, 0, 600, 0
+            pin: 12, "DIO9/DO4", "io", 700, -400, 600, -400
+            pin: 13, "DIO10/M1", "io", -700, -700, -600, -700
+            pin: 15, "DIO12/DI1", "io", -700, 0, -600, 0
+            pin: 16, "DIO13/DI2", "io", -700, 100, -600, 100
+            pin: 17, "DIO11/DI3", "io", -700, 200, -600, 200
+            pin: 18, "DIO16/DI4", "io", -700, 300, -600, 300
+            pin: 19, "DIO15/SDA", "io", 700, 500, 600, 500
+            pin: 20, "DIO17/BPS", "io", -700, -200, -600, -200
+            pin: 21, "~{RESET}", "input", -700, -300, -600, -300
+            pin: 22, "ADC1/AI1", "input", -700, 400, -600, 400
+            pin: 23, "DIO0/AI2", "io", -700, 500, -600, 500
+            pin: 24, "ADC2/AI3", "input", -700, 600, -600, 600
+            pin: 25, "DIO1/AI4", "io", -700, 700, -600, 700
+            pin: 26, "DIO2/M2", "io", -700, -600, -600, -600
+            pin: 27, "DIO3/M3", "io", -700, -500, -600, -500
+            pin: 28, "VCC", "power_input", 0, -900, 0, -800
+            label: params.refdes, -450, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DIP:DIP-28_W15.24mm"
             description: "NXP JN5164/JN5169 breakout module, DIP"
@@ -173,36 +173,36 @@ def TWENegativeLNegativeWX():
     return create component:
         pins: 27
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -800, 1200, 1600
-            pin: 1, output, "DO0/PWM2", 700, -200, 600, -200
-            pin: 2, io, "DO1/PWM3", 700, -100, 600, -100
-            pin: 3, io, "DIO18/DO1", 700, -700, 600, -700
-            pin: 4, io, "DIO19/DO2", 700, -600, 600, -600
-            pin: 5, power, "VCC", 0, -900, 0, -800
-            pin: 6, io, "DIO4/DO3", 700, -500, 600, -500
-            pin: 7, io, "DIO5/PWM1", 700, -300, 600, -300
-            pin: 8, io, "DIO6/TX", 700, 300, 600, 300
-            pin: 9, io, "DIO7/RX", 700, 200, 600, 200
-            pin: 10, io, "DIO8/PWM4", 700, 0, 600, 0
-            pin: 11, io, "DIO9/DO4", 700, -400, 600, -400
-            pin: 12, io, "DIO10/M1", -700, -700, -600, -700
-            pin: 13, io, "DIO12/DI1", -700, 0, -600, 0
-            pin: 14, io, "DIO14/SCL", 700, 400, 600, 400
-            pin: 15, io, "DIO13/DI2", -700, 100, -600, 100
-            pin: 16, io, "DIO11/DI3", -700, 200, -600, 200
-            pin: 17, io, "DIO15/SDA", 700, 500, 600, 500
-            pin: 18, io, "DIO16/DI4", -700, 300, -600, 300
-            pin: 19, io, "DIO17/BPS", -700, -200, -600, -200
-            pin: 20, power, "GND", 0, 900, 0, 800
-            pin: 21, input, "~{RESET}", -700, -300, -600, -300
-            pin: 22, input, "ADC2/AI3", -700, 600, -600, 600
-            pin: 23, input, "ADC1/AI1", -700, 400, -600, 400
-            pin: 24, io, "DIO0/AI2", -700, 500, -600, 500
-            pin: 25, io, "DIO1/AI4", -700, 700, -600, 700
-            pin: 26, io, "DIO2/M2", -700, -600, -600, -600
-            pin: 27, io, "DIO3/M3", -700, -500, -600, -500
-            label: params.refdes, -450, -850, anchor="center", vanchor="center"
+            pin: 1, "DO0/PWM2", "output", 700, -200, 600, -200
+            pin: 2, "DO1/PWM3", "io", 700, -100, 600, -100
+            pin: 3, "DIO18/DO1", "io", 700, -700, 600, -700
+            pin: 4, "DIO19/DO2", "io", 700, -600, 600, -600
+            pin: 5, "VCC", "power_input", 0, -900, 0, -800
+            pin: 6, "DIO4/DO3", "io", 700, -500, 600, -500
+            pin: 7, "DIO5/PWM1", "io", 700, -300, 600, -300
+            pin: 8, "DIO6/TX", "io", 700, 300, 600, 300
+            pin: 9, "DIO7/RX", "io", 700, 200, 600, 200
+            pin: 10, "DIO8/PWM4", "io", 700, 0, 600, 0
+            pin: 11, "DIO9/DO4", "io", 700, -400, 600, -400
+            pin: 12, "DIO10/M1", "io", -700, -700, -600, -700
+            pin: 13, "DIO12/DI1", "io", -700, 0, -600, 0
+            pin: 14, "DIO14/SCL", "io", 700, 400, 600, 400
+            pin: 15, "DIO13/DI2", "io", -700, 100, -600, 100
+            pin: 16, "DIO11/DI3", "io", -700, 200, -600, 200
+            pin: 17, "DIO15/SDA", "io", 700, 500, 600, 500
+            pin: 18, "DIO16/DI4", "io", -700, 300, -600, 300
+            pin: 19, "DIO17/BPS", "io", -700, -200, -600, -200
+            pin: 20, "GND", "power_reference", 0, 900, 0, 800
+            pin: 21, "~{RESET}", "input", -700, -300, -600, -300
+            pin: 22, "ADC2/AI3", "input", -700, 600, -600, 600
+            pin: 23, "ADC1/AI1", "input", -700, 400, -600, 400
+            pin: 24, "DIO0/AI2", "io", -700, 500, -600, 500
+            pin: 25, "DIO1/AI4", "io", -700, 700, -600, 700
+            pin: 26, "DIO2/M2", "io", -700, -600, -600, -600
+            pin: 27, "DIO3/M3", "io", -700, -500, -600, -500
+            label: params.refdes, -450, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:MonoWireless_TWE-L-WX"
             description: "NXP JN5164/JN5169 breakout module, SMD"
@@ -215,38 +215,38 @@ def XBee_SMT():
     return create component:
         pins: 29
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -1000, -900, 2000, 1900
-            pin: 1, power, "GND", -200, 1100, -200, 1000
-            pin: 2, power, "VCC", 0, -1000, 0, -900
-            pin: 3, io, "DIO13/UART_TX", -1100, -800, -1000, -800
-            pin: 4, io, "DIO14/UART_RX/~{CONFIG}", -1100, -700, -1000, -700
-            pin: 5, io, "DIO12", 1100, -800, 1000, -800
-            pin: 6, io, "RESET/OD_OUT", -1100, 200, -1000, 200
-            pin: 7, io, "DIO10/RSSI/PWM0", 1100, -700, 1000, -700
-            pin: 8, io, "DIO11/PWM1", 1100, -600, 1000, -600
-            pin: 10, io, "DIO8/SLEEP_REQUEST", -1100, 300, -1000, 300
-            pin: 11, power, "GND", -100, 1100, -100, 1000
-            pin: 12, output, "DIO19/SPI_~{ATTN}", -1100, 500, -1000, 500
-            pin: 13, power, "GND", 0, 1100, 0, 1000
-            pin: 14, input, "DIO18/SPI_CLK", -1100, 600, -1000, 600
-            pin: 15, input, "DIO17/SPI_~{SSEL}", -1100, 700, -1000, 700
-            pin: 16, input, "DIO16/SPI_MOSI", -1100, 800, -1000, 800
-            pin: 17, output, "DIO15/SPI_MISO", -1100, 900, -1000, 900
-            pin: 22, power, "GND", 100, 1100, 100, 1000
-            pin: 24, io, "DIO4", 1100, -500, 1000, -500
-            pin: 25, io, "DIO7/~{CTS}", -1100, -600, -1000, -600
-            pin: 26, io, "DIO9/ON/~{SLEEP}", 1100, -400, 1000, -400
-            pin: 27, input, "VREF", 100, -1000, 100, -900
-            pin: 28, io, "DIO5/ASSOCIATE", 1100, -300, 1000, -300
-            pin: 29, io, "DIO6/~{RTS}", -1100, -500, -1000, -500
-            pin: 30, io, "DIO3/AD3", -1100, -300, -1000, -300
-            pin: 31, io, "DIO2/AD2", -1100, -200, -1000, -200
-            pin: 32, io, "DIO1/AD1", -1100, -100, -1000, -100
-            pin: 33, io, "DIO0/AD0", -1100, 0, -1000, 0
-            pin: 35, power, "GND", 200, 1100, 200, 1000
-            pin: 36, io, "RF", 1100, 0, 1000, 0
-            label: params.refdes, -960, -1030, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -200, 1100, -200, 1000
+            pin: 2, "VCC", "power_input", 0, -1000, 0, -900
+            pin: 3, "DIO13/UART_TX", "io", -1100, -800, -1000, -800
+            pin: 4, "DIO14/UART_RX/~{CONFIG}", "io", -1100, -700, -1000, -700
+            pin: 5, "DIO12", "io", 1100, -800, 1000, -800
+            pin: 6, "RESET/OD_OUT", "io", -1100, 200, -1000, 200
+            pin: 7, "DIO10/RSSI/PWM0", "io", 1100, -700, 1000, -700
+            pin: 8, "DIO11/PWM1", "io", 1100, -600, 1000, -600
+            pin: 10, "DIO8/SLEEP_REQUEST", "io", -1100, 300, -1000, 300
+            pin: 11, "GND", "power_reference", -100, 1100, -100, 1000
+            pin: 12, "DIO19/SPI_~{ATTN}", "output", -1100, 500, -1000, 500
+            pin: 13, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 14, "DIO18/SPI_CLK", "input", -1100, 600, -1000, 600
+            pin: 15, "DIO17/SPI_~{SSEL}", "input", -1100, 700, -1000, 700
+            pin: 16, "DIO16/SPI_MOSI", "input", -1100, 800, -1000, 800
+            pin: 17, "DIO15/SPI_MISO", "output", -1100, 900, -1000, 900
+            pin: 22, "GND", "power_reference", 100, 1100, 100, 1000
+            pin: 24, "DIO4", "io", 1100, -500, 1000, -500
+            pin: 25, "DIO7/~{CTS}", "io", -1100, -600, -1000, -600
+            pin: 26, "DIO9/ON/~{SLEEP}", "io", 1100, -400, 1000, -400
+            pin: 27, "VREF", "input", 100, -1000, 100, -900
+            pin: 28, "DIO5/ASSOCIATE", "io", 1100, -300, 1000, -300
+            pin: 29, "DIO6/~{RTS}", "io", -1100, -500, -1000, -500
+            pin: 30, "DIO3/AD3", "io", -1100, -300, -1000, -300
+            pin: 31, "DIO2/AD2", "io", -1100, -200, -1000, -200
+            pin: 32, "DIO1/AD1", "io", -1100, -100, -1000, -100
+            pin: 33, "DIO0/AD0", "io", -1100, 0, -1000, 0
+            pin: 35, "GND", "power_reference", 200, 1100, 200, 1000
+            pin: 36, "RF", "io", 1100, 0, 1000, 0
+            label: params.refdes, -960, -1030, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Digi_XBee_SMT"
             description: "Digi Xbee SMT RF module"

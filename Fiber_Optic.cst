@@ -5,8 +5,8 @@ def AFBRNegative1624Z():
     return create component:
         pins: 4
         display: create graphic (params):
-            label: "TX", 200, 0, anchor="center", vanchor="center"
-            lineWidth: 10
+            label: "TX", 200, 0, anchor="middle", vanchor="middle"
+            line_width: 10
             rect: -300, -300, 600, 600
             line: 250, -150, 150, -50
             line: 250, -150, 200, -150
@@ -15,11 +15,11 @@ def AFBRNegative1624Z():
             line: 250, 100, 200, 100
             line: 250, 100, 250, 150
             path: "M", 300, -200, "L", 100, -200, "L", 100, 50, "L", 100, 250, "L", 300, 250
-            pin: 1, power, "VCCT", 0, -400, 0, -300
-            pin: 3, power, "VEET", 0, 400, 0, 300
-            pin: 4, input, "Data_in", -400, 0, -300, 0
-            pin: 5, "HP", -100, 400, -100, 300
-            label: params.refdes, -300, -350, anchor="center", vanchor="center"
+            pin: 1, "VCCT", "power_input", 0, -400, 0, -300
+            pin: 3, "VEET", "power_input", 0, 400, 0, 300
+            pin: 4, "Data_in", "input", -400, 0, -300, 0
+            pin: 5, "HP", "passive", -100, 400, -100, 300
+            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
         params:
             description: "Versatile Link Fiber Optic Transmitter"
             datasheet: "https://docs.broadcom.com/docs/AV02-4369EN"
@@ -30,7 +30,7 @@ def AFBRNegative2624Z():
     return create component:
         pins: 4
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -300, 600, 600
             path: "M", -300, -200, "L", -100, -200, "L", -100, 200, "L", -300, 200
             line: -150, -150, -250, -50
@@ -39,11 +39,11 @@ def AFBRNegative2624Z():
             line: -150, 50, -250, 150
             line: -150, 50, -200, 50
             line: -150, 50, -150, 100
-            pin: 1, output, "Data_Out", 400, 0, 300, 0
-            pin: 2, power, "VEER", 0, 400, 0, 300
-            pin: 3, power, "VCCR", 0, -400, 0, -300
-            pin: 5, "HP", 100, 400, 100, 300
-            label: params.refdes, -250, -350, anchor="center", vanchor="center"
+            pin: 1, "Data_Out", "output", 400, 0, 300, 0
+            pin: 2, "VEER", "power_input", 0, 400, 0, 300
+            pin: 3, "VCCR", "power_input", 0, -400, 0, -300
+            pin: 5, "HP", "passive", 100, 400, 100, 300
+            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
         params:
             description: "Versatile Link Fiber Optic Receiver"
             datasheet: "https://docs.broadcom.com/docs/AV02-4369EN"

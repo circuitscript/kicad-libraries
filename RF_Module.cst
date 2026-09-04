@@ -5,19 +5,19 @@ def AST50147Negativexx():
     return create component:
         pins: 10
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, power, "VDD", 0, -500, 0, -400
-            pin: 3, power, "GND", -100, 500, -100, 400
-            pin: 4, output, "EVENT_NOTIF", 500, -100, 400, -100
-            pin: 6, output, "ANTN_USE", 500, 0, 400, 0
-            pin: 8, input, "WAKEUP", -500, 100, -400, 100
-            pin: 10, output, "TXD", -500, -200, -400, -200
-            pin: 12, input, "RXD", -500, -100, -400, -100
-            pin: 14, input, "RESET", -500, 200, -400, 200
-            pin: 15, power, "GND_RF", 0, 500, 0, 400
-            pin: 17, "ANTN_RF", 500, -300, 400, -300
-            label: params.refdes, -375, -450, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -500, 0, -400
+            pin: 3, "GND", "power_reference", -100, 500, -100, 400
+            pin: 4, "EVENT_NOTIF", "output", 500, -100, 400, -100
+            pin: 6, "ANTN_USE", "output", 500, 0, 400, 0
+            pin: 8, "WAKEUP", "input", -500, 100, -400, 100
+            pin: 10, "TXD", "output", -500, -200, -400, -200
+            pin: 12, "RXD", "input", -500, -100, -400, -100
+            pin: 14, "RESET", "input", -500, 200, -400, 200
+            pin: 15, "GND_RF", "power_reference", 0, 500, 0, 400
+            pin: 17, "ANTN_RF", "passive", 500, -300, 400, -300
+            label: params.refdes, -375, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Astrocast_AST50147-00"
             description: "L-band satellite communication Astronode S module"
@@ -30,33 +30,33 @@ def ATSAMR21G18NegativeMR210UA_NoRFPads():
     return create component:
         pins: 24
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1100, 800, 2100
-            pin: 1, power, "GND", 0, 1100, 0, 1000
-            pin: 3, power, "VCC", 0, -1200, 0, -1100
-            pin: 5, input, "~{RST}", -500, -1000, -400, -1000
-            pin: 6, io, "PA17", 500, 0, 400, 0
-            pin: 7, io, "PA18", 500, 100, 400, 100
-            pin: 8, io, "PA16", 500, -100, 400, -100
-            pin: 9, io, "PA19", 500, 200, 400, 200
-            pin: 10, io, "PA28", 500, 700, 400, 700
-            pin: 13, io, "PA07", 500, -700, 400, -700
-            pin: 14, io, "PA08", 500, -600, 400, -600
-            pin: 17, io, "PA13", 500, -400, 400, -400
-            pin: 18, io, "PA12", 500, -500, 400, -500
-            pin: 19, io, "PA24", 500, 500, 400, 500
-            pin: 20, io, "PA25", 500, 600, 400, 600
-            pin: 22, io, "PA15", 500, -200, 400, -200
-            pin: 23, io, "PA14", 500, -300, 400, -300
-            pin: 24, io, "PA4", 500, -1000, 400, -1000
-            pin: 25, io, "PA5", 500, -900, 400, -900
-            pin: 26, io, "PA6", 500, -800, 400, -800
-            pin: 30, io, "PA30", 500, 800, 400, 800
-            pin: 31, io, "PA31", 500, 900, 400, 900
-            pin: 33, io, "ATECC508_GPIO", -500, -800, -400, -800
-            pin: 36, io, "PA23", 500, 400, 400, 400
-            pin: 37, io, "PA22", 500, 300, 400, 300
-            label: params.refdes, -450, -1150, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 3, "VCC", "power_input", 0, -1200, 0, -1100
+            pin: 5, "~{RST}", "input", -500, -1000, -400, -1000
+            pin: 6, "PA17", "io", 500, 0, 400, 0
+            pin: 7, "PA18", "io", 500, 100, 400, 100
+            pin: 8, "PA16", "io", 500, -100, 400, -100
+            pin: 9, "PA19", "io", 500, 200, 400, 200
+            pin: 10, "PA28", "io", 500, 700, 400, 700
+            pin: 13, "PA07", "io", 500, -700, 400, -700
+            pin: 14, "PA08", "io", 500, -600, 400, -600
+            pin: 17, "PA13", "io", 500, -400, 400, -400
+            pin: 18, "PA12", "io", 500, -500, 400, -500
+            pin: 19, "PA24", "io", 500, 500, 400, 500
+            pin: 20, "PA25", "io", 500, 600, 400, 600
+            pin: 22, "PA15", "io", 500, -200, 400, -200
+            pin: 23, "PA14", "io", 500, -300, 400, -300
+            pin: 24, "PA4", "io", 500, -1000, 400, -1000
+            pin: 25, "PA5", "io", 500, -900, 400, -900
+            pin: 26, "PA6", "io", 500, -800, 400, -800
+            pin: 30, "PA30", "io", 500, 800, 400, 800
+            pin: 31, "PA31", "io", 500, 900, 400, 900
+            pin: 33, "ATECC508_GPIO", "io", -500, -800, -400, -800
+            pin: 36, "PA23", "io", 500, 400, 400, 400
+            pin: 37, "PA22", "io", 500, 300, 400, 300
+            label: params.refdes, -450, -1150, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Atmel_ATSAMR21G18-MR210UA_NoRFPads"
             description: "RF Module, ATSAMR21, Zigbee 802.15.4, external antenna, SMD"
@@ -69,34 +69,34 @@ def AXNegativeSIPNegativeSFEU():
     return create component:
         pins: 25
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -900, 1200, 1800
-            pin: 1, power, "GND", 0, 1000, 0, 900
-            pin: 3, "ANT", 700, -800, 600, -800
-            pin: 10, io, "GPIO11/PC6", 700, 500, 600, 500
-            pin: 11, io, "GPIO10/PC5", 700, 400, 600, 400
-            pin: 12, io, "GPIO8/PC4", 700, 200, 600, 200
-            pin: 13, io, "GPIO7/PC3", 700, 100, 600, 100
-            pin: 14, io, "GPIO6/PC2", 700, 0, 600, 0
-            pin: 15, io, "GPIO5/PC1", 700, -100, 600, -100
-            pin: 16, io, "GPIO4/PC0", 700, -200, 600, -200
-            pin: 17, output, "CPULED", -700, 300, -600, 300
-            pin: 18, output, "RADIOLED", -700, 400, -600, 400
-            pin: 19, io, "GPIO9/PB3", 700, 300, 600, 300
-            pin: 20, output, "UART_TX", -700, -600, -600, -600
-            pin: 21, input, "UART_RX", -700, -500, -600, -500
-            pin: 22, output, "RX_LED", -700, 0, -600, 0
-            pin: 23, output, "TX_LED", -700, 100, -600, 100
-            pin: 25, input, "~{RESET}", -700, -300, -600, -300
-            pin: 27, power, "VDD_IO", 0, -1000, 0, -900
-            pin: 28, io, "GPIO0/PA0", 700, -600, 600, -600
-            pin: 29, io, "GPIO1/PA1", 700, -500, 600, -500
-            pin: 30, io, "GPIO2/PA2", 700, -400, 600, -400
-            pin: 33, io, "GPIO3/PA5", 700, -300, 600, -300
-            pin: 34, io, "GPIO12/PA6", 700, 600, 600, 600
-            pin: 35, io, "GPIO13/PA7", 700, 700, 600, 700
-            pin: 36, io, "GPIO14/PC7", 700, 800, 600, 800
-            label: params.refdes, -550, -950, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 3, "ANT", "passive", 700, -800, 600, -800
+            pin: 10, "GPIO11/PC6", "io", 700, 500, 600, 500
+            pin: 11, "GPIO10/PC5", "io", 700, 400, 600, 400
+            pin: 12, "GPIO8/PC4", "io", 700, 200, 600, 200
+            pin: 13, "GPIO7/PC3", "io", 700, 100, 600, 100
+            pin: 14, "GPIO6/PC2", "io", 700, 0, 600, 0
+            pin: 15, "GPIO5/PC1", "io", 700, -100, 600, -100
+            pin: 16, "GPIO4/PC0", "io", 700, -200, 600, -200
+            pin: 17, "CPULED", "output", -700, 300, -600, 300
+            pin: 18, "RADIOLED", "output", -700, 400, -600, 400
+            pin: 19, "GPIO9/PB3", "io", 700, 300, 600, 300
+            pin: 20, "UART_TX", "output", -700, -600, -600, -600
+            pin: 21, "UART_RX", "input", -700, -500, -600, -500
+            pin: 22, "RX_LED", "output", -700, 0, -600, 0
+            pin: 23, "TX_LED", "output", -700, 100, -600, 100
+            pin: 25, "~{RESET}", "input", -700, -300, -600, -300
+            pin: 27, "VDD_IO", "power_input", 0, -1000, 0, -900
+            pin: 28, "GPIO0/PA0", "io", 700, -600, 600, -600
+            pin: 29, "GPIO1/PA1", "io", 700, -500, 600, -500
+            pin: 30, "GPIO2/PA2", "io", 700, -400, 600, -400
+            pin: 33, "GPIO3/PA5", "io", 700, -300, 600, -300
+            pin: 34, "GPIO12/PA6", "io", 700, 600, 600, 600
+            pin: 35, "GPIO13/PA7", "io", 700, 700, 600, 700
+            pin: 36, "GPIO14/PC7", "io", 700, 800, 600, 800
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:OnSemi_SIP-38-6EP-9x7mm_P0.65mm_EP1.2x1.2mm"
             description: "Ultra low power, Sigfox or custom, system in package transceiver, 868Mhz"
@@ -109,35 +109,35 @@ def AXNegativeSIPNegativeSFEUNegativeAPI():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -900, 1200, 1800
-            pin: 1, power, "GND", 0, 1000, 0, 900
-            pin: 3, "ANT", 700, -800, 600, -800
-            pin: 10, io, "GPIO11/PC6", 700, 500, 600, 500
-            pin: 11, io, "GPIO10/PC5", 700, 400, 600, 400
-            pin: 12, io, "GPIO8/PC4", 700, 200, 600, 200
-            pin: 13, io, "GPIO7/PC3", 700, 100, 600, 100
-            pin: 14, io, "GPIO6/PC2", 700, 0, 600, 0
-            pin: 15, io, "GPIO5/PC1", 700, -100, 600, -100
-            pin: 16, io, "GPIO4/PC0", 700, -200, 600, -200
-            pin: 17, output, "CPULED/PB0", -700, 300, -600, 300
-            pin: 18, output, "RADIOLED/PB1", -700, 400, -600, 400
-            pin: 19, io, "GPIO9/PB3", 700, 300, 600, 300
-            pin: 20, output, "UART_TX/PB4", -700, -600, -600, -600
-            pin: 21, input, "UART_RX/PB5", -700, -500, -600, -500
-            pin: 22, io, "DBG_DATA/PB6", -700, 0, -600, 0
-            pin: 23, input, "DBG_CLK/PB7", -700, 100, -600, 100
-            pin: 24, input, "DBG_EN", -700, -100, -600, -100
-            pin: 25, input, "~{RESET}", -700, -300, -600, -300
-            pin: 27, power, "VDD_IO", 0, -1000, 0, -900
-            pin: 28, io, "GPIO0/PA0", 700, -600, 600, -600
-            pin: 29, io, "GPIO1/PA1", 700, -500, 600, -500
-            pin: 30, io, "GPIO2/PA2", 700, -400, 600, -400
-            pin: 33, io, "GPIO3/PA5", 700, -300, 600, -300
-            pin: 34, io, "GPIO12/PA6", 700, 600, 600, 600
-            pin: 35, io, "GPIO13/PA7", 700, 700, 600, 700
-            pin: 36, io, "GPIO14/PC7", 700, 800, 600, 800
-            label: params.refdes, -550, -950, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 3, "ANT", "passive", 700, -800, 600, -800
+            pin: 10, "GPIO11/PC6", "io", 700, 500, 600, 500
+            pin: 11, "GPIO10/PC5", "io", 700, 400, 600, 400
+            pin: 12, "GPIO8/PC4", "io", 700, 200, 600, 200
+            pin: 13, "GPIO7/PC3", "io", 700, 100, 600, 100
+            pin: 14, "GPIO6/PC2", "io", 700, 0, 600, 0
+            pin: 15, "GPIO5/PC1", "io", 700, -100, 600, -100
+            pin: 16, "GPIO4/PC0", "io", 700, -200, 600, -200
+            pin: 17, "CPULED/PB0", "output", -700, 300, -600, 300
+            pin: 18, "RADIOLED/PB1", "output", -700, 400, -600, 400
+            pin: 19, "GPIO9/PB3", "io", 700, 300, 600, 300
+            pin: 20, "UART_TX/PB4", "output", -700, -600, -600, -600
+            pin: 21, "UART_RX/PB5", "input", -700, -500, -600, -500
+            pin: 22, "DBG_DATA/PB6", "io", -700, 0, -600, 0
+            pin: 23, "DBG_CLK/PB7", "input", -700, 100, -600, 100
+            pin: 24, "DBG_EN", "input", -700, -100, -600, -100
+            pin: 25, "~{RESET}", "input", -700, -300, -600, -300
+            pin: 27, "VDD_IO", "power_input", 0, -1000, 0, -900
+            pin: 28, "GPIO0/PA0", "io", 700, -600, 600, -600
+            pin: 29, "GPIO1/PA1", "io", 700, -500, 600, -500
+            pin: 30, "GPIO2/PA2", "io", 700, -400, 600, -400
+            pin: 33, "GPIO3/PA5", "io", 700, -300, 600, -300
+            pin: 34, "GPIO12/PA6", "io", 700, 600, 600, 600
+            pin: 35, "GPIO13/PA7", "io", 700, 700, 600, 700
+            pin: 36, "GPIO14/PC7", "io", 700, 800, 600, 800
+            label: params.refdes, -550, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "Package_DFN_QFN:OnSemi_SIP-38-6EP-9x7mm_P0.65mm_EP1.2x1.2mm"
             description: "Ultra low power, Sigfox or custom, programmable system in package, 868Mhz"
@@ -150,23 +150,23 @@ def AiNegativeThinkerNegativeRaNegative01():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 1, "ANT", 400, -400, 300, -400
-            pin: 2, power, "GND", 0, 600, 0, 500
-            pin: 3, power, "VDD", 0, -600, 0, -500
-            pin: 4, input, "~{RESET}", -400, 300, -300, 300
-            pin: 5, io, "DIO0", 400, -200, 300, -200
-            pin: 6, io, "DIO1", 400, -100, 300, -100
-            pin: 7, io, "DIO2", 400, 0, 300, 0
-            pin: 8, io, "DIO3", 400, 100, 300, 100
-            pin: 10, io, "DIO4", 400, 200, 300, 200
-            pin: 11, io, "DIO5", 400, 300, 300, 300
-            pin: 12, input, "SCK", -400, 0, -300, 0
-            pin: 13, output, "MISO", -400, -100, -300, -100
-            pin: 14, input, "MOSI", -400, -200, -300, -200
-            pin: 15, input, "~{NSS}", -400, 100, -300, 100
-            label: params.refdes, 100, -700, anchor="center", vanchor="center"
+            pin: 1, "ANT", "passive", 400, -400, 300, -400
+            pin: 2, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "VDD", "power_input", 0, -600, 0, -500
+            pin: 4, "~{RESET}", "input", -400, 300, -300, 300
+            pin: 5, "DIO0", "io", 400, -200, 300, -200
+            pin: 6, "DIO1", "io", 400, -100, 300, -100
+            pin: 7, "DIO2", "io", 400, 0, 300, 0
+            pin: 8, "DIO3", "io", 400, 100, 300, 100
+            pin: 10, "DIO4", "io", 400, 200, 300, 200
+            pin: 11, "DIO5", "io", 400, 300, 300, 300
+            pin: 12, "SCK", "input", -400, 0, -300, 0
+            pin: 13, "MISO", "output", -400, -100, -300, -100
+            pin: 14, "MOSI", "input", -400, -200, -300, -200
+            pin: 15, "~{NSS}", "input", -400, 100, -300, 100
+            label: params.refdes, 100, -700, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Ai-Thinker-Ra-01-LoRa"
             description: "Ai-Thinker Ra-01 410-525 MHz LoRa Module, SPI interface, external antenna"
@@ -179,22 +179,22 @@ def AiNegativeThinkerNegativeRaNegative02():
     return create component:
         pins: 13
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -500, 600, 1000
-            pin: 2, power, "GND", 0, 600, 0, 500
-            pin: 3, power, "VDD", 0, -700, 0, -500
-            pin: 4, input, "~{RESET}", -400, 300, -300, 300
-            pin: 5, io, "DIO0", 400, -200, 300, -200
-            pin: 6, io, "DIO1", 400, -100, 300, -100
-            pin: 7, io, "DIO2", 400, 0, 300, 0
-            pin: 8, io, "DIO3", 400, 100, 300, 100
-            pin: 10, io, "DIO4", 400, 200, 300, 200
-            pin: 11, io, "DIO5", 400, 300, 300, 300
-            pin: 12, input, "SCK", -400, 0, -300, 0
-            pin: 13, output, "MISO", -400, -100, -300, -100
-            pin: 14, input, "MOSI", -400, -200, -300, -200
-            pin: 15, input, "~{NSS}", -400, 100, -300, 100
-            label: params.refdes, 100, -750, anchor="center", vanchor="center"
+            pin: 2, "GND", "power_reference", 0, 600, 0, 500
+            pin: 3, "VDD", "power_input", 0, -700, 0, -500
+            pin: 4, "~{RESET}", "input", -400, 300, -300, 300
+            pin: 5, "DIO0", "io", 400, -200, 300, -200
+            pin: 6, "DIO1", "io", 400, -100, 300, -100
+            pin: 7, "DIO2", "io", 400, 0, 300, 0
+            pin: 8, "DIO3", "io", 400, 100, 300, 100
+            pin: 10, "DIO4", "io", 400, 200, 300, 200
+            pin: 11, "DIO5", "io", 400, 300, 300, 300
+            pin: 12, "SCK", "input", -400, 0, -300, 0
+            pin: 13, "MISO", "output", -400, -100, -300, -100
+            pin: 14, "MOSI", "input", -400, -200, -300, -200
+            pin: 15, "~{NSS}", "input", -400, 100, -300, 100
+            label: params.refdes, 100, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Ai-Thinker-Ra-01-LoRa"
             description: "Ai-Thinker Ra-02 410-525 MHz LoRa Module, SPI interface, U.FL antenna connector"
@@ -207,53 +207,53 @@ def CMWX1ZZABZNegative078():
     return create component:
         pins: 44
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -1400, 1600, 2800
-            pin: 1, io, "PA12/USB_DP", -900, 0, -800, 0
-            pin: 2, io, "PA11/USB_DM", -900, -100, -800, -100
-            pin: 3, power, "GND", 0, 1500, 0, 1400
-            pin: 4, power, "VDD_USB", -200, -1500, -200, -1400
-            pin: 5, power, "VDD_MCU", -100, -1500, -100, -1400
-            pin: 6, power, "VDD_RF", 0, -1500, 0, -1400
-            pin: 8, io, "DBG_SX1276_DIO2", 900, 800, 800, 800
-            pin: 9, io, "DBG_SX1276_DI03", 900, 900, 800, 900
-            pin: 10, io, "SX1276_DIO4", 900, 1000, 800, 1000
-            pin: 11, io, "DBG_SX1276_DIO5", 900, 1100, 800, 1100
-            pin: 12, io, "DBG_SX1276_DIO1", 900, 700, 800, 700
-            pin: 13, io, "DBG_SX1276_DIO0", 900, 600, 800, 600
-            pin: 14, io, "PB15/SPI2_MOSI", 900, 0, 800, 0
-            pin: 15, io, "PB14/SPI2_MISO", 900, -100, 800, -100
-            pin: 16, io, "PB13/SPI2_SCK", 900, -200, 800, -200
-            pin: 17, io, "PB12/SPI2_NSS", 900, -300, 800, -300
-            pin: 18, io, "PA10/USART1_RX", -900, -200, -800, -200
-            pin: 19, io, "PA9/USART1_TX", -900, -300, -800, -300
-            pin: 20, io, "PA8/MCO", -900, -400, -800, -400
-            pin: 21, io, "PA5/ADC5/DAC2", -900, -500, -800, -500
-            pin: 22, io, "PA4/ADC4/DAC1", -900, -600, -800, -600
-            pin: 23, io, "PA3/ADC3", -900, -700, -800, -700
-            pin: 24, io, "PA2/ADC2", -900, -800, -800, -800
-            pin: 26, "ANT", 900, 1300, 800, 1300
-            pin: 28, "DBG_CRF1", 900, 200, 800, 200
-            pin: 29, "DBG_CRF3", 900, 400, 800, 400
-            pin: 30, "DGB_CRF2", 900, 300, 800, 300
-            pin: 31, "~{STSAFE_RST}", -900, 1100, -800, 1100
-            pin: 32, power, "VREF+", 100, -1500, 100, -1400
-            pin: 33, io, "PA0/WKUP1", -900, -900, -800, -900
-            pin: 34, input, "~{MCU_RST}", -900, 400, -800, 400
-            pin: 35, io, "PB8/I2C1_SCL", 900, -500, 800, -500
-            pin: 36, io, "PB9/I2C1_SDA", 900, -400, 800, -400
-            pin: 37, io, "PB2/LPTIM1_OUT", 900, -900, 800, -900
-            pin: 38, io, "PB7/LPTIM1_IN2", 900, -600, 800, -600
-            pin: 39, io, "PB6/LPTIM1_ETR", 900, -700, 800, -700
-            pin: 40, io, "PB5/LPTIM1_IN1", 900, -800, 800, -800
-            pin: 41, io, "PA13/SWDIO", -900, 100, -800, 100
-            pin: 42, io, "PA14/SWCLK", -900, 200, -800, 200
-            pin: 43, input, "BOOT0", -900, 1300, -800, 1300
-            pin: 45, io, "PH1/OSC_OUT", -900, 900, -800, 900
-            pin: 46, io, "PH0/OSC_IN", -900, 800, -800, 800
-            pin: 47, output, "TCXO_OUT", -900, 600, -800, 600
-            pin: 48, power, "VDD_TCXO", 200, -1500, 200, -1400
-            label: params.refdes, -700, -1450, anchor="center", vanchor="center"
+            pin: 1, "PA12/USB_DP", "io", -900, 0, -800, 0
+            pin: 2, "PA11/USB_DM", "io", -900, -100, -800, -100
+            pin: 3, "GND", "power_reference", 0, 1500, 0, 1400
+            pin: 4, "VDD_USB", "power_input", -200, -1500, -200, -1400
+            pin: 5, "VDD_MCU", "power_input", -100, -1500, -100, -1400
+            pin: 6, "VDD_RF", "power_input", 0, -1500, 0, -1400
+            pin: 8, "DBG_SX1276_DIO2", "io", 900, 800, 800, 800
+            pin: 9, "DBG_SX1276_DI03", "io", 900, 900, 800, 900
+            pin: 10, "SX1276_DIO4", "io", 900, 1000, 800, 1000
+            pin: 11, "DBG_SX1276_DIO5", "io", 900, 1100, 800, 1100
+            pin: 12, "DBG_SX1276_DIO1", "io", 900, 700, 800, 700
+            pin: 13, "DBG_SX1276_DIO0", "io", 900, 600, 800, 600
+            pin: 14, "PB15/SPI2_MOSI", "io", 900, 0, 800, 0
+            pin: 15, "PB14/SPI2_MISO", "io", 900, -100, 800, -100
+            pin: 16, "PB13/SPI2_SCK", "io", 900, -200, 800, -200
+            pin: 17, "PB12/SPI2_NSS", "io", 900, -300, 800, -300
+            pin: 18, "PA10/USART1_RX", "io", -900, -200, -800, -200
+            pin: 19, "PA9/USART1_TX", "io", -900, -300, -800, -300
+            pin: 20, "PA8/MCO", "io", -900, -400, -800, -400
+            pin: 21, "PA5/ADC5/DAC2", "io", -900, -500, -800, -500
+            pin: 22, "PA4/ADC4/DAC1", "io", -900, -600, -800, -600
+            pin: 23, "PA3/ADC3", "io", -900, -700, -800, -700
+            pin: 24, "PA2/ADC2", "io", -900, -800, -800, -800
+            pin: 26, "ANT", "passive", 900, 1300, 800, 1300
+            pin: 28, "DBG_CRF1", "passive", 900, 200, 800, 200
+            pin: 29, "DBG_CRF3", "passive", 900, 400, 800, 400
+            pin: 30, "DGB_CRF2", "passive", 900, 300, 800, 300
+            pin: 31, "~{STSAFE_RST}", "passive", -900, 1100, -800, 1100
+            pin: 32, "VREF+", "power_input", 100, -1500, 100, -1400
+            pin: 33, "PA0/WKUP1", "io", -900, -900, -800, -900
+            pin: 34, "~{MCU_RST}", "input", -900, 400, -800, 400
+            pin: 35, "PB8/I2C1_SCL", "io", 900, -500, 800, -500
+            pin: 36, "PB9/I2C1_SDA", "io", 900, -400, 800, -400
+            pin: 37, "PB2/LPTIM1_OUT", "io", 900, -900, 800, -900
+            pin: 38, "PB7/LPTIM1_IN2", "io", 900, -600, 800, -600
+            pin: 39, "PB6/LPTIM1_ETR", "io", 900, -700, 800, -700
+            pin: 40, "PB5/LPTIM1_IN1", "io", 900, -800, 800, -800
+            pin: 41, "PA13/SWDIO", "io", -900, 100, -800, 100
+            pin: 42, "PA14/SWCLK", "io", -900, 200, -800, 200
+            pin: 43, "BOOT0", "input", -900, 1300, -800, 1300
+            pin: 45, "PH1/OSC_OUT", "io", -900, 900, -800, 900
+            pin: 46, "PH0/OSC_IN", "io", -900, 800, -800, 800
+            pin: 47, "TCXO_OUT", "output", -900, 600, -800, 600
+            pin: 48, "VDD_TCXO", "power_input", 200, -1500, 200, -1400
+            label: params.refdes, -700, -1450, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:CMWX1ZZABZ"
             description: "LoRa/SigFox Module, STM32L082 MCU, Murata CMWX1ZZABZ"
@@ -266,37 +266,37 @@ def D52MxxM8():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -900, 1000, 1800
-            pin: 1, io, "SWDIO", -600, -700, -500, -700
-            pin: 2, input, "SWDCLK", -600, -600, -500, -600
-            pin: 3, io, "P021/RESET", -600, -500, -500, -500
-            pin: 4, io, "P011", -600, -300, -500, -300
-            pin: 5, io, "P012", -600, -200, -500, -200
-            pin: 6, io, "P013", -600, -100, -500, -100
-            pin: 7, io, "P014", -600, 0, -500, 0
-            pin: 8, io, "P015", -600, 100, -500, 100
-            pin: 9, io, "P016", -600, 200, -500, 200
-            pin: 10, io, "P018", -600, 300, -500, 300
-            pin: 11, io, "P020", -600, 400, -500, 400
-            pin: 12, io, "P022", -600, 500, -500, 500
-            pin: 13, io, "P024", -600, 600, -500, 600
-            pin: 14, io, "P025", -600, 700, -500, 700
-            pin: 15, power, "VCC", 0, -1000, 0, -900
-            pin: 16, power, "VSS", 0, 1000, 0, 900
-            pin: 17, io, "P006", 600, -700, 500, -700
-            pin: 18, io, "P008", 600, -600, 500, -600
-            pin: 19, io, "NFC1/P009", 600, -300, 500, -300
-            pin: 20, io, "NFC2/P010", 600, -200, 500, -200
-            pin: 21, io, "AIN0/P002", 600, 0, 500, 0
-            pin: 22, io, "AIN1/P003", 600, 100, 500, 100
-            pin: 23, io, "AIN2/P004", 600, 200, 500, 200
-            pin: 24, io, "AIN3/P005", 600, 300, 500, 300
-            pin: 25, io, "AIN4/P028", 600, 400, 500, 400
-            pin: 26, io, "AIN5/P029", 600, 500, 500, 500
-            pin: 27, io, "AIN6/P030", 600, 600, 500, 600
-            pin: 28, io, "AIN7/P031", 600, 700, 500, 700
-            label: params.refdes, -450, -950, anchor="center", vanchor="center"
+            pin: 1, "SWDIO", "io", -600, -700, -500, -700
+            pin: 2, "SWDCLK", "input", -600, -600, -500, -600
+            pin: 3, "P021/RESET", "io", -600, -500, -500, -500
+            pin: 4, "P011", "io", -600, -300, -500, -300
+            pin: 5, "P012", "io", -600, -200, -500, -200
+            pin: 6, "P013", "io", -600, -100, -500, -100
+            pin: 7, "P014", "io", -600, 0, -500, 0
+            pin: 8, "P015", "io", -600, 100, -500, 100
+            pin: 9, "P016", "io", -600, 200, -500, 200
+            pin: 10, "P018", "io", -600, 300, -500, 300
+            pin: 11, "P020", "io", -600, 400, -500, 400
+            pin: 12, "P022", "io", -600, 500, -500, 500
+            pin: 13, "P024", "io", -600, 600, -500, 600
+            pin: 14, "P025", "io", -600, 700, -500, 700
+            pin: 15, "VCC", "power_input", 0, -1000, 0, -900
+            pin: 16, "VSS", "power_reference", 0, 1000, 0, 900
+            pin: 17, "P006", "io", 600, -700, 500, -700
+            pin: 18, "P008", "io", 600, -600, 500, -600
+            pin: 19, "NFC1/P009", "io", 600, -300, 500, -300
+            pin: 20, "NFC2/P010", "io", 600, -200, 500, -200
+            pin: 21, "AIN0/P002", "io", 600, 0, 500, 0
+            pin: 22, "AIN1/P003", "io", 600, 100, 500, 100
+            pin: 23, "AIN2/P004", "io", 600, 200, 500, 200
+            pin: 24, "AIN3/P005", "io", 600, 300, 500, 300
+            pin: 25, "AIN4/P028", "io", 600, 400, 500, 400
+            pin: 26, "AIN5/P029", "io", 600, 500, 500, 500
+            pin: 27, "AIN6/P030", "io", 600, 600, 500, 600
+            pin: 28, "AIN7/P031", "io", 600, 700, 500, 700
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Garmin_M8-35_9.8x14.0mm_Layout6x6_P1.5mm"
             description: "D52M Module, nRF52832 SoC, ARM Cortex-M4F, 64kB RAM, 512kB Flash, 1.7-3.6V, M8-35"
@@ -309,29 +309,29 @@ def DWM1000():
     return create component:
         pins: 20
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -1000, 1600, 2000
-            pin: 1, output, "EXTON", -900, -200, -800, -200
-            pin: 2, io, "WAKEUP", -900, -100, -800, -100
-            pin: 3, io, "~{RST}", -900, 0, -800, 0
-            pin: 4, io, "GPIO7", -900, 100, -800, 100
-            pin: 5, power, "VDDAON", 100, -1100, 100, -1000
-            pin: 6, power, "VDD3V3", 0, -1100, 0, -1000
-            pin: 7, power, "VDD3V3", -100, -1100, -100, -1000
-            pin: 8, power, "VSS", 0, 1100, 0, 1000
-            pin: 9, io, "GPIO6/EXTRXE/SPIHA", 900, 600, 800, 600
-            pin: 10, io, "GPIO5/EXTTXE/SPIPOL", 900, 500, 800, 500
-            pin: 11, io, "GPIO4/EXTPA", 900, 400, 800, 400
-            pin: 12, io, "GPIO3/TXLED", 900, 300, 800, 300
-            pin: 13, io, "GPIO2/RXLED", 900, 200, 800, 200
-            pin: 14, io, "GPIO1/SFDLED", 900, 100, 800, 100
-            pin: 15, io, "GPIO0/RXOKLED", 900, 0, 800, 0
-            pin: 17, input, "~{SPICS}", 900, -400, 800, -400
-            pin: 18, input, "SPIMOSI", 900, -500, 800, -500
-            pin: 19, output, "SPIMISO", 900, -600, 800, -600
-            pin: 20, input, "SPICLK", 900, -700, 800, -700
-            pin: 22, io, "IRQ/GPIO8", 900, -800, 800, -800
-            label: params.refdes, -700, -1050, anchor="center", vanchor="center"
+            pin: 1, "EXTON", "output", -900, -200, -800, -200
+            pin: 2, "WAKEUP", "io", -900, -100, -800, -100
+            pin: 3, "~{RST}", "io", -900, 0, -800, 0
+            pin: 4, "GPIO7", "io", -900, 100, -800, 100
+            pin: 5, "VDDAON", "power_input", 100, -1100, 100, -1000
+            pin: 6, "VDD3V3", "power_input", 0, -1100, 0, -1000
+            pin: 7, "VDD3V3", "power_input", -100, -1100, -100, -1000
+            pin: 8, "VSS", "power_reference", 0, 1100, 0, 1000
+            pin: 9, "GPIO6/EXTRXE/SPIHA", "io", 900, 600, 800, 600
+            pin: 10, "GPIO5/EXTTXE/SPIPOL", "io", 900, 500, 800, 500
+            pin: 11, "GPIO4/EXTPA", "io", 900, 400, 800, 400
+            pin: 12, "GPIO3/TXLED", "io", 900, 300, 800, 300
+            pin: 13, "GPIO2/RXLED", "io", 900, 200, 800, 200
+            pin: 14, "GPIO1/SFDLED", "io", 900, 100, 800, 100
+            pin: 15, "GPIO0/RXOKLED", "io", 900, 0, 800, 0
+            pin: 17, "~{SPICS}", "input", 900, -400, 800, -400
+            pin: 18, "SPIMOSI", "input", 900, -500, 800, -500
+            pin: 19, "SPIMISO", "output", 900, -600, 800, -600
+            pin: 20, "SPICLK", "input", 900, -700, 800, -700
+            pin: 22, "IRQ/GPIO8", "io", 900, -800, 800, -800
+            label: params.refdes, -700, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:DWM1000"
             description: "Ultra wide band RF module With ranging location capabilities"
@@ -344,40 +344,40 @@ def DWM1001():
     return create component:
         pins: 31
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -600, -900, 1200, 1800
-            pin: 1, power, "GND", 0, 1100, 0, 900
-            pin: 2, input, "SWD_CLK", -800, -200, -600, -200
-            pin: 3, io, "SWD_DIO", -800, -100, -600, -100
-            pin: 4, io, "GPIO_10", 800, -100, 600, -100
-            pin: 5, io, "GPIO_9", 800, -200, 600, -200
-            pin: 6, io, "GPIO_12", 800, 0, 600, 0
-            pin: 7, io, "GPIO_14", 800, 200, 600, 200
-            pin: 8, io, "GPIO_22", 800, 400, 600, 400
-            pin: 9, io, "GPIO_31", 800, 800, 600, 800
-            pin: 10, io, "GPIO_30", 800, 700, 600, 700
-            pin: 12, power, "VCC", 0, -1100, 0, -900
-            pin: 13, io, "GPIO_27", 800, 600, 600, 600
-            pin: 14, io, "I2C_SDA", -800, -500, -600, -500
-            pin: 15, output, "I2C_SCL", -800, -400, -600, -400
-            pin: 16, io, "GPIO_23", 800, 500, 600, 500
-            pin: 17, io, "GPIO_13", 800, 100, 600, 100
-            pin: 18, input, "UART_RX", -800, 100, -600, 100
-            pin: 19, output, "READY", 800, -800, 600, -800
-            pin: 20, output, "UART_TX", -800, 200, -600, 200
-            pin: 21, io, "GPIO_1", 800, -600, 600, -600
-            pin: 22, io, "GPIO_0", 800, -700, 600, -700
-            pin: 23, io, "GPIO_15", 800, 300, 600, 300
-            pin: 25, io, "GPIO_8", 800, -300, 600, -300
-            pin: 26, output, "SPIS_MISO", -800, 400, -600, 400
-            pin: 27, io, "SPIS_MOSI", -800, 500, -600, 500
-            pin: 28, input, "SPIS_CLK", -800, 600, -600, 600
-            pin: 29, input, "~{SPIS_CS}", -800, 700, -600, 700
-            pin: 30, io, "GPIO_3", 800, -400, 600, -400
-            pin: 31, io, "GPIO_2", 800, -500, 600, -500
-            pin: 32, input, "BT_WAKE_UP", -800, -800, -600, -800
-            pin: 33, input, "~{RESET}", -800, -700, -600, -700
-            label: params.refdes, -500, -1100, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1100, 0, 900
+            pin: 2, "SWD_CLK", "input", -800, -200, -600, -200
+            pin: 3, "SWD_DIO", "io", -800, -100, -600, -100
+            pin: 4, "GPIO_10", "io", 800, -100, 600, -100
+            pin: 5, "GPIO_9", "io", 800, -200, 600, -200
+            pin: 6, "GPIO_12", "io", 800, 0, 600, 0
+            pin: 7, "GPIO_14", "io", 800, 200, 600, 200
+            pin: 8, "GPIO_22", "io", 800, 400, 600, 400
+            pin: 9, "GPIO_31", "io", 800, 800, 600, 800
+            pin: 10, "GPIO_30", "io", 800, 700, 600, 700
+            pin: 12, "VCC", "power_input", 0, -1100, 0, -900
+            pin: 13, "GPIO_27", "io", 800, 600, 600, 600
+            pin: 14, "I2C_SDA", "io", -800, -500, -600, -500
+            pin: 15, "I2C_SCL", "output", -800, -400, -600, -400
+            pin: 16, "GPIO_23", "io", 800, 500, 600, 500
+            pin: 17, "GPIO_13", "io", 800, 100, 600, 100
+            pin: 18, "UART_RX", "input", -800, 100, -600, 100
+            pin: 19, "READY", "output", 800, -800, 600, -800
+            pin: 20, "UART_TX", "output", -800, 200, -600, 200
+            pin: 21, "GPIO_1", "io", 800, -600, 600, -600
+            pin: 22, "GPIO_0", "io", 800, -700, 600, -700
+            pin: 23, "GPIO_15", "io", 800, 300, 600, 300
+            pin: 25, "GPIO_8", "io", 800, -300, 600, -300
+            pin: 26, "SPIS_MISO", "output", -800, 400, -600, 400
+            pin: 27, "SPIS_MOSI", "io", -800, 500, -600, 500
+            pin: 28, "SPIS_CLK", "input", -800, 600, -600, 600
+            pin: 29, "~{SPIS_CS}", "input", -800, 700, -600, 700
+            pin: 30, "GPIO_3", "io", 800, -400, 600, -400
+            pin: 31, "GPIO_2", "io", 800, -500, 600, -500
+            pin: 32, "BT_WAKE_UP", "input", -800, -800, -600, -800
+            pin: 33, "~{RESET}", "input", -800, -700, -600, -700
+            label: params.refdes, -500, -1100, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:DecaWave_DWM1001"
             description: "Ultra wide band RF module With ranging location capabilities, I2C, UART, SPI, +2.8V to +3.6V VCC"
@@ -390,31 +390,31 @@ def E18NegativeMS1NegativePCB():
     return create component:
         pins: 22
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -700, 800, 1300
-            pin: 1, power, "GND", 0, 700, 0, 600
-            pin: 2, power, "VDD", 0, -800, 0, -700
-            pin: 3, io, "P2.2", 500, 500, 400, 500
-            pin: 4, io, "P2.1", 500, 400, 400, 400
-            pin: 5, io, "P2.0", 500, 300, 400, 300
-            pin: 6, io, "P1.7", 500, 100, 400, 100
-            pin: 7, io, "P1.6", 500, 0, 400, 0
-            pin: 10, io, "P1.5", 500, -100, 400, -100
-            pin: 11, io, "P1.4", 500, -200, 400, -200
-            pin: 12, io, "P1.3", 500, -300, 400, -300
-            pin: 13, io, "P1.2", 500, -400, 400, -400
-            pin: 14, io, "P1.1", 500, -500, 400, -500
-            pin: 15, io, "P1.0", 500, -600, 400, -600
-            pin: 16, io, "P0.7", -500, 300, -400, 300
-            pin: 17, io, "P0.6", -500, 200, -400, 200
-            pin: 18, io, "P0.5", -500, 100, -400, 100
-            pin: 19, io, "P0.4", -500, 0, -400, 0
-            pin: 20, io, "P0.3", -500, -100, -400, -100
-            pin: 21, io, "P0.2", -500, -200, -400, -200
-            pin: 22, io, "P0.1", -500, -300, -400, -300
-            pin: 23, io, "P0.0", -500, -400, -400, -400
-            pin: 24, input, "~{RESET}", -500, -600, -400, -600
-            label: params.refdes, -100, -850, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 700, 0, 600
+            pin: 2, "VDD", "power_input", 0, -800, 0, -700
+            pin: 3, "P2.2", "io", 500, 500, 400, 500
+            pin: 4, "P2.1", "io", 500, 400, 400, 400
+            pin: 5, "P2.0", "io", 500, 300, 400, 300
+            pin: 6, "P1.7", "io", 500, 100, 400, 100
+            pin: 7, "P1.6", "io", 500, 0, 400, 0
+            pin: 10, "P1.5", "io", 500, -100, 400, -100
+            pin: 11, "P1.4", "io", 500, -200, 400, -200
+            pin: 12, "P1.3", "io", 500, -300, 400, -300
+            pin: 13, "P1.2", "io", 500, -400, 400, -400
+            pin: 14, "P1.1", "io", 500, -500, 400, -500
+            pin: 15, "P1.0", "io", 500, -600, 400, -600
+            pin: 16, "P0.7", "io", -500, 300, -400, 300
+            pin: 17, "P0.6", "io", -500, 200, -400, 200
+            pin: 18, "P0.5", "io", -500, 100, -400, 100
+            pin: 19, "P0.4", "io", -500, 0, -400, 0
+            pin: 20, "P0.3", "io", -500, -100, -400, -100
+            pin: 21, "P0.2", "io", -500, -200, -400, -200
+            pin: 22, "P0.1", "io", -500, -300, -400, -300
+            pin: 23, "P0.0", "io", -500, -400, -400, -400
+            pin: 24, "~{RESET}", "input", -500, -600, -400, -600
+            label: params.refdes, -100, -850, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:E18-MS1-PCB"
             description: "Zigbee RF Module"
@@ -427,48 +427,48 @@ def E73Negative2G4M04SNegative52832():
     return create component:
         pins: 39
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -1500, 1600, 3000
-            pin: 0, power, "GND", 0, 1600, 0, 1500
-            pin: 3, "DEC2", -400, -1600, -400, -1500
-            pin: 4, "DEC3", -300, -1600, -300, -1500
-            pin: 5, io, "P0.25", 900, 800, 800, 800
-            pin: 6, io, "P0.26", 900, 900, 800, 900
-            pin: 7, io, "P0.27", 900, 1000, 800, 1000
-            pin: 8, io, "AIN4/P0.28", 900, 1100, 800, 1100
-            pin: 9, io, "AIN5/P0.29", 900, 1200, 800, 1200
-            pin: 10, io, "AIN6/P0.30", 900, 1300, 800, 1300
-            pin: 11, io, "AIN7/P0.31", 900, 1400, 800, 1400
-            pin: 12, "DEC4", -200, -1600, -200, -1500
-            pin: 13, power, "DCC", 200, -1600, 200, -1500
-            pin: 14, "DEC1", -500, -1600, -500, -1500
-            pin: 16, power, "VCC", 0, -1600, 0, -1500
-            pin: 17, io, "AIN0/P0.02", 900, -1400, 800, -1400
-            pin: 18, io, "AIN1/P0.03", 900, -1300, 800, -1300
-            pin: 19, io, "AIN2/P0.04", 900, -1200, 800, -1200
-            pin: 20, io, "AIN3/P0.05", 900, -1100, 800, -1100
-            pin: 21, io, "P0.06", 900, -1000, 800, -1000
-            pin: 22, io, "P0.07", 900, -900, 800, -900
-            pin: 23, io, "P0.08", 900, -800, 800, -800
-            pin: 24, io, "NFC1/P0.09", 900, -700, 800, -700
-            pin: 25, io, "NFC2/P0.10", 900, -600, 800, -600
-            pin: 26, io, "P0.11", 900, -500, 800, -500
-            pin: 27, io, "P0.12", 900, -400, 800, -400
-            pin: 28, io, "P0.13", 900, -300, 800, -300
-            pin: 29, io, "P0.14", 900, -200, 800, -200
-            pin: 30, io, "P0.15", 900, -100, 800, -100
-            pin: 31, io, "P0.16", 900, 0, 800, 0
-            pin: 32, io, "P0.17", 900, 100, 800, 100
-            pin: 33, io, "SWO/P0.18", 900, 200, 800, 200
-            pin: 34, io, "P0.19", 900, 300, 800, 300
-            pin: 35, io, "P0.20", 900, 400, 800, 400
-            pin: 36, io, "P0.21/~{RESET}", -900, 500, -800, 500
-            pin: 37, input, "SWDCLK", -900, 600, -800, 600
-            pin: 38, io, "SWDIO", -900, 700, -800, 700
-            pin: 39, io, "P0.22", 900, 500, 800, 500
-            pin: 40, io, "P0.23", 900, 600, 800, 600
-            pin: 41, io, "P0.24", 900, 700, 800, 700
-            label: params.refdes, 0, -50, anchor="center", vanchor="center"
+            pin: 0, "GND", "power_reference", 0, 1600, 0, 1500
+            pin: 3, "DEC2", "passive", -400, -1600, -400, -1500
+            pin: 4, "DEC3", "passive", -300, -1600, -300, -1500
+            pin: 5, "P0.25", "io", 900, 800, 800, 800
+            pin: 6, "P0.26", "io", 900, 900, 800, 900
+            pin: 7, "P0.27", "io", 900, 1000, 800, 1000
+            pin: 8, "AIN4/P0.28", "io", 900, 1100, 800, 1100
+            pin: 9, "AIN5/P0.29", "io", 900, 1200, 800, 1200
+            pin: 10, "AIN6/P0.30", "io", 900, 1300, 800, 1300
+            pin: 11, "AIN7/P0.31", "io", 900, 1400, 800, 1400
+            pin: 12, "DEC4", "passive", -200, -1600, -200, -1500
+            pin: 13, "DCC", "power_output", 200, -1600, 200, -1500
+            pin: 14, "DEC1", "passive", -500, -1600, -500, -1500
+            pin: 16, "VCC", "power_input", 0, -1600, 0, -1500
+            pin: 17, "AIN0/P0.02", "io", 900, -1400, 800, -1400
+            pin: 18, "AIN1/P0.03", "io", 900, -1300, 800, -1300
+            pin: 19, "AIN2/P0.04", "io", 900, -1200, 800, -1200
+            pin: 20, "AIN3/P0.05", "io", 900, -1100, 800, -1100
+            pin: 21, "P0.06", "io", 900, -1000, 800, -1000
+            pin: 22, "P0.07", "io", 900, -900, 800, -900
+            pin: 23, "P0.08", "io", 900, -800, 800, -800
+            pin: 24, "NFC1/P0.09", "io", 900, -700, 800, -700
+            pin: 25, "NFC2/P0.10", "io", 900, -600, 800, -600
+            pin: 26, "P0.11", "io", 900, -500, 800, -500
+            pin: 27, "P0.12", "io", 900, -400, 800, -400
+            pin: 28, "P0.13", "io", 900, -300, 800, -300
+            pin: 29, "P0.14", "io", 900, -200, 800, -200
+            pin: 30, "P0.15", "io", 900, -100, 800, -100
+            pin: 31, "P0.16", "io", 900, 0, 800, 0
+            pin: 32, "P0.17", "io", 900, 100, 800, 100
+            pin: 33, "SWO/P0.18", "io", 900, 200, 800, 200
+            pin: 34, "P0.19", "io", 900, 300, 800, 300
+            pin: 35, "P0.20", "io", 900, 400, 800, 400
+            pin: 36, "P0.21/~{RESET}", "io", -900, 500, -800, 500
+            pin: 37, "SWDCLK", "input", -900, 600, -800, 600
+            pin: 38, "SWDIO", "io", -900, 700, -800, 700
+            pin: 39, "P0.22", "io", 900, 500, 800, 500
+            pin: 40, "P0.23", "io", 900, 600, 800, 600
+            pin: 41, "P0.24", "io", 900, 700, 800, 700
+            label: params.refdes, 0, -50, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:E73-2G4M04S"
             description: "nRF52832 BLE5 Module"
@@ -481,25 +481,25 @@ def ESPNegative07():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1300
-            pin: 1, input, "~{RST}", -600, -600, -500, -600
-            pin: 2, input, "ADC", -600, -200, -500, -200
-            pin: 3, input, "EN", -600, -400, -500, -400
-            pin: 4, io, "GPIO16", 600, 400, 500, 400
-            pin: 5, io, "GPIO14", 600, 200, 500, 200
-            pin: 6, io, "GPIO12", 600, 0, 500, 0
-            pin: 7, io, "GPIO13", 600, 100, 500, 100
-            pin: 8, power, "VCC", 0, -800, 0, -700
-            pin: 9, power, "GND", 0, 700, 0, 600
-            pin: 10, io, "GPIO15", 600, 300, 500, 300
-            pin: 11, io, "GPIO2", 600, -400, 500, -400
-            pin: 12, io, "GPIO0", 600, -600, 500, -600
-            pin: 13, io, "GPIO4", 600, -200, 500, -200
-            pin: 14, io, "GPIO5", 600, -100, 500, -100
-            pin: 15, io, "GPIO3/RXD", 600, -300, 500, -300
-            pin: 16, io, "GPIO1/TXD", 600, -500, 500, -500
-            label: params.refdes, -500, -750, anchor="center", vanchor="center"
+            pin: 1, "~{RST}", "input", -600, -600, -500, -600
+            pin: 2, "ADC", "input", -600, -200, -500, -200
+            pin: 3, "EN", "input", -600, -400, -500, -400
+            pin: 4, "GPIO16", "io", 600, 400, 500, 400
+            pin: 5, "GPIO14", "io", 600, 200, 500, 200
+            pin: 6, "GPIO12", "io", 600, 0, 500, 0
+            pin: 7, "GPIO13", "io", 600, 100, 500, 100
+            pin: 8, "VCC", "power_input", 0, -800, 0, -700
+            pin: 9, "GND", "power_reference", 0, 700, 0, 600
+            pin: 10, "GPIO15", "io", 600, 300, 500, 300
+            pin: 11, "GPIO2", "io", 600, -400, 500, -400
+            pin: 12, "GPIO0", "io", 600, -600, 500, -600
+            pin: 13, "GPIO4", "io", 600, -200, 500, -200
+            pin: 14, "GPIO5", "io", 600, -100, 500, -100
+            pin: 15, "GPIO3/RXD", "io", 600, -300, 500, -300
+            pin: 16, "GPIO1/TXD", "io", 600, -500, 500, -500
+            label: params.refdes, -500, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP-07"
             description: "802.11 b/g/n Wi-Fi Module"
@@ -512,31 +512,31 @@ def ESPNegative12E():
     return create component:
         pins: 22
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1300
-            pin: 1, input, "~{RST}", -600, -600, -500, -600
-            pin: 2, input, "ADC", -600, -200, -500, -200
-            pin: 3, input, "EN", -600, -400, -500, -400
-            pin: 4, io, "GPIO16", 600, 400, 500, 400
-            pin: 5, io, "GPIO14", 600, 200, 500, 200
-            pin: 6, io, "GPIO12", 600, 0, 500, 0
-            pin: 7, io, "GPIO13", 600, 100, 500, 100
-            pin: 8, power, "VCC", 0, -800, 0, -700
-            pin: 9, input, "CS0", -600, 0, -500, 0
-            pin: 10, io, "MISO", -600, 100, -500, 100
-            pin: 11, io, "GPIO9", -600, 200, -500, 200
-            pin: 12, io, "GPIO10", -600, 300, -500, 300
-            pin: 13, io, "MOSI", -600, 400, -500, 400
-            pin: 14, io, "SCLK", -600, 500, -500, 500
-            pin: 15, power, "GND", 0, 700, 0, 600
-            pin: 16, io, "GPIO15", 600, 300, 500, 300
-            pin: 17, io, "GPIO2", 600, -400, 500, -400
-            pin: 18, io, "GPIO0", 600, -600, 500, -600
-            pin: 19, io, "GPIO4", 600, -200, 500, -200
-            pin: 20, io, "GPIO5", 600, -100, 500, -100
-            pin: 21, io, "GPIO3/RXD", 600, -300, 500, -300
-            pin: 22, io, "GPIO1/TXD", 600, -500, 500, -500
-            label: params.refdes, -500, -750, anchor="center", vanchor="center"
+            pin: 1, "~{RST}", "input", -600, -600, -500, -600
+            pin: 2, "ADC", "input", -600, -200, -500, -200
+            pin: 3, "EN", "input", -600, -400, -500, -400
+            pin: 4, "GPIO16", "io", 600, 400, 500, 400
+            pin: 5, "GPIO14", "io", 600, 200, 500, 200
+            pin: 6, "GPIO12", "io", 600, 0, 500, 0
+            pin: 7, "GPIO13", "io", 600, 100, 500, 100
+            pin: 8, "VCC", "power_input", 0, -800, 0, -700
+            pin: 9, "CS0", "input", -600, 0, -500, 0
+            pin: 10, "MISO", "io", -600, 100, -500, 100
+            pin: 11, "GPIO9", "io", -600, 200, -500, 200
+            pin: 12, "GPIO10", "io", -600, 300, -500, 300
+            pin: 13, "MOSI", "io", -600, 400, -500, 400
+            pin: 14, "SCLK", "io", -600, 500, -500, 500
+            pin: 15, "GND", "power_reference", 0, 700, 0, 600
+            pin: 16, "GPIO15", "io", 600, 300, 500, 300
+            pin: 17, "GPIO2", "io", 600, -400, 500, -400
+            pin: 18, "GPIO0", "io", 600, -600, 500, -600
+            pin: 19, "GPIO4", "io", 600, -200, 500, -200
+            pin: 20, "GPIO5", "io", 600, -100, 500, -100
+            pin: 21, "GPIO3/RXD", "io", 600, -300, 500, -300
+            pin: 22, "GPIO1/TXD", "io", 600, -500, 500, -500
+            label: params.refdes, -500, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP-12E"
             description: "802.11 b/g/n Wi-Fi Module"
@@ -549,25 +549,25 @@ def ESPNegativeWROOMNegative02():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, power, "VDD", 0, -600, 0, -500
-            pin: 2, input, "EN", -500, -400, -400, -400
-            pin: 3, io, "IO14", 500, 200, 400, 200
-            pin: 4, io, "IO12", 500, 0, 400, 0
-            pin: 5, io, "IO13", 500, 100, 400, 100
-            pin: 6, io, "IO15", 500, 300, 400, 300
-            pin: 7, io, "IO2", 500, -300, 400, -300
-            pin: 8, io, "IO0", 500, -400, 400, -400
-            pin: 9, power, "GND", 0, 600, 0, 500
-            pin: 10, io, "IO4", 500, -200, 400, -200
-            pin: 11, io, "RXD", -500, 100, -400, 100
-            pin: 12, io, "TXD", -500, 200, -400, 200
-            pin: 14, io, "IO5", 500, -100, 400, -100
-            pin: 15, input, "RST", -500, -300, -400, -300
-            pin: 16, input, "TOUT", -500, -100, -400, -100
-            pin: 17, io, "IO16", 500, 400, 400, 400
-            label: params.refdes, -300, -550, anchor="center", vanchor="center"
+            pin: 1, "VDD", "power_input", 0, -600, 0, -500
+            pin: 2, "EN", "input", -500, -400, -400, -400
+            pin: 3, "IO14", "io", 500, 200, 400, 200
+            pin: 4, "IO12", "io", 500, 0, 400, 0
+            pin: 5, "IO13", "io", 500, 100, 400, 100
+            pin: 6, "IO15", "io", 500, 300, 400, 300
+            pin: 7, "IO2", "io", 500, -300, 400, -300
+            pin: 8, "IO0", "io", 500, -400, 400, -400
+            pin: 9, "GND", "power_reference", 0, 600, 0, 500
+            pin: 10, "IO4", "io", 500, -200, 400, -200
+            pin: 11, "RXD", "io", -500, 100, -400, 100
+            pin: 12, "TXD", "io", -500, 200, -400, 200
+            pin: 14, "IO5", "io", 500, -100, 400, -100
+            pin: 15, "RST", "input", -500, -300, -400, -300
+            pin: 16, "TOUT", "input", -500, -100, -400, -100
+            pin: 17, "IO16", "io", 500, 400, 400, 400
+            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP-WROOM-02"
             description: "Wi-Fi Module, ESP8266EX SoC, 32-bit, 802.11b/g/n, WPA/WPA2, 2.7-3.6V, SMD"
@@ -580,28 +580,28 @@ def ESP32NegativeC3NegativeDevKitMNegative1():
     return create component:
         pins: 19
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -600, 1000, 1200
-            pin: 1, power, "GND", 0, 700, 0, 600
-            pin: 2, power, "3V3", 600, -500, 500, -500
-            pin: 4, io, "IO2", -600, -100, -500, -100
-            pin: 5, io, "IO3", -600, 0, -500, 0
-            pin: 7, input, "RST", -600, 500, -500, 500
-            pin: 9, io, "IO0", -600, -300, -500, -300
-            pin: 10, io, "IO1", -600, -200, -500, -200
-            pin: 11, io, "IO10", 600, 300, 500, 300
-            pin: 13, "5V", 0, -700, 0, -600
-            pin: 17, io, "IO19", 600, 500, 500, 500
-            pin: 18, io, "IO18", 600, 400, 500, 400
-            pin: 20, io, "IO4", 600, -300, 500, -300
-            pin: 21, io, "IO5", 600, -200, 500, -200
-            pin: 22, io, "IO6", 600, -100, 500, -100
-            pin: 23, io, "IO7", 600, 0, 500, 0
-            pin: 25, io, "IO8", 600, 100, 500, 100
-            pin: 26, io, "IO9", 600, 200, 500, 200
-            pin: 28, input, "RX", -600, 200, -500, 200
-            pin: 29, output, "TX", -600, 300, -500, 300
-            label: params.refdes, 300, -650, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 700, 0, 600
+            pin: 2, "3V3", "power_output", 600, -500, 500, -500
+            pin: 4, "IO2", "io", -600, -100, -500, -100
+            pin: 5, "IO3", "io", -600, 0, -500, 0
+            pin: 7, "RST", "input", -600, 500, -500, 500
+            pin: 9, "IO0", "io", -600, -300, -500, -300
+            pin: 10, "IO1", "io", -600, -200, -500, -200
+            pin: 11, "IO10", "io", 600, 300, 500, 300
+            pin: 13, "5V", "passive", 0, -700, 0, -600
+            pin: 17, "IO19", "io", 600, 500, 500, 500
+            pin: 18, "IO18", "io", 600, 400, 500, 400
+            pin: 20, "IO4", "io", 600, -300, 500, -300
+            pin: 21, "IO5", "io", 600, -200, 500, -200
+            pin: 22, "IO6", "io", 600, -100, 500, -100
+            pin: 23, "IO7", "io", 600, 0, 500, 0
+            pin: 25, "IO8", "io", 600, 100, 500, 100
+            pin: 26, "IO9", "io", 600, 200, 500, 200
+            pin: 28, "RX", "input", -600, 200, -500, 200
+            pin: 29, "TX", "output", -600, 300, -500, 300
+            label: params.refdes, 300, -650, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-C3-DevKitM-1"
             description: "Development board featuring ESP32-C3-MINI-1 module"
@@ -614,27 +614,27 @@ def ESP32NegativeC3NegativeWROOMNegative02():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "3V3", 0, -900, 0, -800
-            pin: 2, input, "EN", -600, -700, -500, -700
-            pin: 3, io, "IO4", -600, -100, -500, -100
-            pin: 4, io, "IO5", -600, 0, -500, 0
-            pin: 5, io, "IO6", -600, 100, -500, 100
-            pin: 6, io, "IO7", -600, 200, -500, 200
-            pin: 7, io, "IO8", -600, 300, -500, 300
-            pin: 8, io, "IO9", -600, 400, -500, 400
-            pin: 9, power, "GND", 0, 900, 0, 800
-            pin: 10, io, "IO10", -600, 500, -500, 500
-            pin: 11, io, "IO20/RXD", 600, -700, 500, -700
-            pin: 12, io, "IO21/TXD", 600, -600, 500, -600
-            pin: 13, io, "IO18", -600, 600, -500, 600
-            pin: 14, io, "IO19", -600, 700, -500, 700
-            pin: 15, io, "IO3", -600, -200, -500, -200
-            pin: 16, io, "IO2", -600, -300, -500, -300
-            pin: 17, io, "IO1", -600, -400, -500, -400
-            pin: 18, io, "IO0", -600, -500, -500, -500
-            label: params.refdes, -480, -840, anchor="center", vanchor="center"
+            pin: 1, "3V3", "power_input", 0, -900, 0, -800
+            pin: 2, "EN", "input", -600, -700, -500, -700
+            pin: 3, "IO4", "io", -600, -100, -500, -100
+            pin: 4, "IO5", "io", -600, 0, -500, 0
+            pin: 5, "IO6", "io", -600, 100, -500, 100
+            pin: 6, "IO7", "io", -600, 200, -500, 200
+            pin: 7, "IO8", "io", -600, 300, -500, 300
+            pin: 8, "IO9", "io", -600, 400, -500, 400
+            pin: 9, "GND", "power_reference", 0, 900, 0, 800
+            pin: 10, "IO10", "io", -600, 500, -500, 500
+            pin: 11, "IO20/RXD", "io", 600, -700, 500, -700
+            pin: 12, "IO21/TXD", "io", 600, -600, 500, -600
+            pin: 13, "IO18", "io", -600, 600, -500, 600
+            pin: 14, "IO19", "io", -600, 700, -500, 700
+            pin: 15, "IO3", "io", -600, -200, -500, -200
+            pin: 16, "IO2", "io", -600, -300, -500, -300
+            pin: 17, "IO1", "io", -600, -400, -500, -400
+            pin: 18, "IO0", "io", -600, -500, -500, -500
+            label: params.refdes, -480, -840, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-C3-WROOM-02"
             description: "802.11 b/g/n Wi­Fi and Bluetooth 5 module, ESP32­C3 SoC, RISC­V microprocessor, On-board antenna"
@@ -647,27 +647,27 @@ def ESP32NegativeC3NegativeWROOMNegative02U():
     return create component:
         pins: 18
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "3V3", 0, -900, 0, -800
-            pin: 2, input, "EN", -600, -700, -500, -700
-            pin: 3, io, "IO4", -600, -100, -500, -100
-            pin: 4, io, "IO5", -600, 0, -500, 0
-            pin: 5, io, "IO6", -600, 100, -500, 100
-            pin: 6, io, "IO7", -600, 200, -500, 200
-            pin: 7, io, "IO8", -600, 300, -500, 300
-            pin: 8, io, "IO9", -600, 400, -500, 400
-            pin: 9, power, "GND", 0, 900, 0, 800
-            pin: 10, io, "IO10", -600, 500, -500, 500
-            pin: 11, io, "IO20/RXD", 600, -700, 500, -700
-            pin: 12, io, "IO21/TXD", 600, -600, 500, -600
-            pin: 13, io, "IO18", -600, 600, -500, 600
-            pin: 14, io, "IO19", -600, 700, -500, 700
-            pin: 15, io, "IO3", -600, -200, -500, -200
-            pin: 16, io, "IO2", -600, -300, -500, -300
-            pin: 17, io, "IO1", -600, -400, -500, -400
-            pin: 18, io, "IO0", -600, -500, -500, -500
-            label: params.refdes, -480, -840, anchor="center", vanchor="center"
+            pin: 1, "3V3", "power_input", 0, -900, 0, -800
+            pin: 2, "EN", "input", -600, -700, -500, -700
+            pin: 3, "IO4", "io", -600, -100, -500, -100
+            pin: 4, "IO5", "io", -600, 0, -500, 0
+            pin: 5, "IO6", "io", -600, 100, -500, 100
+            pin: 6, "IO7", "io", -600, 200, -500, 200
+            pin: 7, "IO8", "io", -600, 300, -500, 300
+            pin: 8, "IO9", "io", -600, 400, -500, 400
+            pin: 9, "GND", "power_reference", 0, 900, 0, 800
+            pin: 10, "IO10", "io", -600, 500, -500, 500
+            pin: 11, "IO20/RXD", "io", 600, -700, 500, -700
+            pin: 12, "IO21/TXD", "io", 600, -600, 500, -600
+            pin: 13, "IO18", "io", -600, 600, -500, 600
+            pin: 14, "IO19", "io", -600, 700, -500, 700
+            pin: 15, "IO3", "io", -600, -200, -500, -200
+            pin: 16, "IO2", "io", -600, -300, -500, -300
+            pin: 17, "IO1", "io", -600, -400, -500, -400
+            pin: 18, "IO0", "io", -600, -500, -500, -500
+            label: params.refdes, -480, -840, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-C3-WROOM-02U"
             description: "802.11 b/g/n Wi­Fi and Bluetooth 5 module, ESP32­C3 SoC, RISC­V microprocessor, On-board antenna"
@@ -680,34 +680,34 @@ def ESP32NegativeC6NegativeMININegative1():
     return create component:
         pins: 25
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -900, 1000, 1800
-            pin: 1, power, "GND", 0, 1000, 0, 900
-            pin: 3, power, "3V3", 0, -1000, 0, -900
-            pin: 5, io, "IO2", -600, -400, -500, -400
-            pin: 6, io, "IO3", -600, -300, -500, -300
-            pin: 8, input, "EN", -600, -800, -500, -800
-            pin: 9, io, "IO4", -600, -200, -500, -200
-            pin: 10, io, "IO5", -600, -100, -500, -100
-            pin: 12, io, "IO0", -600, -600, -500, -600
-            pin: 13, io, "IO1", -600, -500, -500, -500
-            pin: 15, io, "IO6", -600, 0, -500, 0
-            pin: 16, io, "IO7", -600, 100, -500, 100
-            pin: 17, io, "IO12", 600, -500, 500, -500
-            pin: 18, io, "IO13", 600, -400, 500, -400
-            pin: 19, io, "IO14", 600, -300, 500, -300
-            pin: 20, io, "IO15", 600, -200, 500, -200
-            pin: 22, io, "IO8", -600, 200, -500, 200
-            pin: 23, io, "IO9", -600, 300, -500, 300
-            pin: 24, io, "IO18", 600, 0, 500, 0
-            pin: 25, io, "IO19", 600, 100, 500, 100
-            pin: 26, io, "IO20", 600, 200, 500, 200
-            pin: 27, io, "IO21", 600, 300, 500, 300
-            pin: 28, io, "IO22", 600, 400, 500, 400
-            pin: 29, io, "IO23", 600, 500, 500, 500
-            pin: 30, io, "RXD0", 600, -700, 500, -700
-            pin: 31, io, "TXD0", 600, -800, 500, -800
-            label: params.refdes, -450, -950, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1000, 0, 900
+            pin: 3, "3V3", "power_input", 0, -1000, 0, -900
+            pin: 5, "IO2", "io", -600, -400, -500, -400
+            pin: 6, "IO3", "io", -600, -300, -500, -300
+            pin: 8, "EN", "input", -600, -800, -500, -800
+            pin: 9, "IO4", "io", -600, -200, -500, -200
+            pin: 10, "IO5", "io", -600, -100, -500, -100
+            pin: 12, "IO0", "io", -600, -600, -500, -600
+            pin: 13, "IO1", "io", -600, -500, -500, -500
+            pin: 15, "IO6", "io", -600, 0, -500, 0
+            pin: 16, "IO7", "io", -600, 100, -500, 100
+            pin: 17, "IO12", "io", 600, -500, 500, -500
+            pin: 18, "IO13", "io", 600, -400, 500, -400
+            pin: 19, "IO14", "io", 600, -300, 500, -300
+            pin: 20, "IO15", "io", 600, -200, 500, -200
+            pin: 22, "IO8", "io", -600, 200, -500, 200
+            pin: 23, "IO9", "io", -600, 300, -500, 300
+            pin: 24, "IO18", "io", 600, 0, 500, 0
+            pin: 25, "IO19", "io", 600, 100, 500, 100
+            pin: 26, "IO20", "io", 600, 200, 500, 200
+            pin: 27, "IO21", "io", 600, 300, 500, 300
+            pin: 28, "IO22", "io", 600, 400, 500, 400
+            pin: 29, "IO23", "io", 600, 500, 500, 500
+            pin: 30, "RXD0", "io", 600, -700, 500, -700
+            pin: 31, "TXD0", "io", 600, -800, 500, -800
+            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-C6-MINI-1"
             description: "RF Module, ESP32-C6 SoC, Wi-Fi 802.11b/g/n/ax, Bluetooth, BLE, Zigbee, Thread, 32-bit, 3.3V, SMD, onboard antenna"
@@ -720,49 +720,49 @@ def ESP32NegativeS2NegativeWROVER():
     return create component:
         pins: 40
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1100, 1000, 2100
-            pin: 1, power, "GND", 0, 1100, 0, 1000
-            pin: 2, power, "3V3", 0, -1200, 0, -1100
-            pin: 3, io, "IO00", -600, -900, -500, -900
-            pin: 4, io, "IO01", -600, -800, -500, -800
-            pin: 5, io, "IO02", -600, -700, -500, -700
-            pin: 6, io, "IO03", -600, -600, -500, -600
-            pin: 7, io, "IO04", -600, -500, -500, -500
-            pin: 8, io, "IO05", -600, -400, -500, -400
-            pin: 9, io, "IO06", -600, -300, -500, -300
-            pin: 10, io, "IO07", -600, -200, -500, -200
-            pin: 11, io, "IO08", -600, -100, -500, -100
-            pin: 12, io, "IO09", -600, 0, -500, 0
-            pin: 13, io, "IO10", -600, 100, -500, 100
-            pin: 14, io, "IO11", -600, 200, -500, 200
-            pin: 15, io, "IO12", -600, 300, -500, 300
-            pin: 16, io, "IO13", -600, 400, -500, 400
-            pin: 17, io, "IO14", -600, 500, -500, 500
-            pin: 18, io, "IO15", -600, 600, -500, 600
-            pin: 19, io, "IO16", -600, 700, -500, 700
-            pin: 20, io, "IO17", -600, 800, -500, 800
-            pin: 21, io, "IO18", -600, 900, -500, 900
-            pin: 22, io, "USB_D-", 600, 700, 500, 700
-            pin: 23, io, "USB_D+", 600, 600, 500, 600
-            pin: 24, io, "IO21", 600, 500, 500, 500
-            pin: 25, io, "IO26", 600, 400, 500, 400
-            pin: 27, io, "IO33", 600, 300, 500, 300
-            pin: 28, io, "IO34", 600, 200, 500, 200
-            pin: 29, io, "IO35", 600, 100, 500, 100
-            pin: 30, io, "IO36", 600, 0, 500, 0
-            pin: 31, io, "IO37", 600, -100, 500, -100
-            pin: 32, io, "IO38", 600, -200, 500, -200
-            pin: 33, io, "IO39", 600, -300, 500, -300
-            pin: 34, io, "IO40", 600, -400, 500, -400
-            pin: 35, io, "IO41", 600, -500, 500, -500
-            pin: 36, io, "IO42", 600, -600, 500, -600
-            pin: 37, io, "TXD0", 600, -700, 500, -700
-            pin: 38, io, "RXD0", 600, -800, 500, -800
-            pin: 39, io, "IO45", 600, -900, 500, -900
-            pin: 40, input, "IO46", 600, -1000, 500, -1000
-            pin: 41, input, "EN", -600, -1000, -500, -1000
-            label: params.refdes, -500, -1150, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 2, "3V3", "power_input", 0, -1200, 0, -1100
+            pin: 3, "IO00", "io", -600, -900, -500, -900
+            pin: 4, "IO01", "io", -600, -800, -500, -800
+            pin: 5, "IO02", "io", -600, -700, -500, -700
+            pin: 6, "IO03", "io", -600, -600, -500, -600
+            pin: 7, "IO04", "io", -600, -500, -500, -500
+            pin: 8, "IO05", "io", -600, -400, -500, -400
+            pin: 9, "IO06", "io", -600, -300, -500, -300
+            pin: 10, "IO07", "io", -600, -200, -500, -200
+            pin: 11, "IO08", "io", -600, -100, -500, -100
+            pin: 12, "IO09", "io", -600, 0, -500, 0
+            pin: 13, "IO10", "io", -600, 100, -500, 100
+            pin: 14, "IO11", "io", -600, 200, -500, 200
+            pin: 15, "IO12", "io", -600, 300, -500, 300
+            pin: 16, "IO13", "io", -600, 400, -500, 400
+            pin: 17, "IO14", "io", -600, 500, -500, 500
+            pin: 18, "IO15", "io", -600, 600, -500, 600
+            pin: 19, "IO16", "io", -600, 700, -500, 700
+            pin: 20, "IO17", "io", -600, 800, -500, 800
+            pin: 21, "IO18", "io", -600, 900, -500, 900
+            pin: 22, "USB_D-", "io", 600, 700, 500, 700
+            pin: 23, "USB_D+", "io", 600, 600, 500, 600
+            pin: 24, "IO21", "io", 600, 500, 500, 500
+            pin: 25, "IO26", "io", 600, 400, 500, 400
+            pin: 27, "IO33", "io", 600, 300, 500, 300
+            pin: 28, "IO34", "io", 600, 200, 500, 200
+            pin: 29, "IO35", "io", 600, 100, 500, 100
+            pin: 30, "IO36", "io", 600, 0, 500, 0
+            pin: 31, "IO37", "io", 600, -100, 500, -100
+            pin: 32, "IO38", "io", 600, -200, 500, -200
+            pin: 33, "IO39", "io", 600, -300, 500, -300
+            pin: 34, "IO40", "io", 600, -400, 500, -400
+            pin: 35, "IO41", "io", 600, -500, 500, -500
+            pin: 36, "IO42", "io", 600, -600, 500, -600
+            pin: 37, "TXD0", "io", 600, -700, 500, -700
+            pin: 38, "RXD0", "io", 600, -800, 500, -800
+            pin: 39, "IO45", "io", 600, -900, 500, -900
+            pin: 40, "IO46", "input", 600, -1000, 500, -1000
+            pin: 41, "EN", "input", -600, -1000, -500, -1000
+            label: params.refdes, -500, -1150, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-S2-WROVER"
             description: "RF Module, ESP32-D0WDQ6 SoC, Wi-Fi 802.11b/g/n, 32-bit, 2.7-3.6V, onboard antenna, SMD"
@@ -775,51 +775,51 @@ def ESP32NegativeS3NegativeMININegative1():
     return create component:
         pins: 42
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1100, 1000, 2200
-            pin: 1, power, "GND", 0, 1200, 0, 1100
-            pin: 3, power, "3V3", 0, -1200, 0, -1100
-            pin: 4, io, "IO0", -600, -800, -500, -800
-            pin: 5, io, "IO1", -600, -700, -500, -700
-            pin: 6, io, "IO2", -600, -600, -500, -600
-            pin: 7, io, "IO3", -600, -500, -500, -500
-            pin: 8, io, "IO4", -600, -400, -500, -400
-            pin: 9, io, "IO5", -600, -300, -500, -300
-            pin: 10, io, "IO6", -600, -200, -500, -200
-            pin: 11, io, "IO7", -600, -100, -500, -100
-            pin: 12, io, "IO8", -600, 0, -500, 0
-            pin: 13, io, "IO9", -600, 100, -500, 100
-            pin: 14, io, "IO10", -600, 200, -500, 200
-            pin: 15, io, "IO11", -600, 300, -500, 300
-            pin: 16, io, "IO12", -600, 400, -500, 400
-            pin: 17, io, "IO13", -600, 500, -500, 500
-            pin: 18, io, "IO14", -600, 600, -500, 600
-            pin: 19, io, "IO15", -600, 700, -500, 700
-            pin: 20, io, "IO16", -600, 800, -500, 800
-            pin: 21, io, "IO17", -600, 900, -500, 900
-            pin: 22, io, "IO18", -600, 1000, -500, 1000
-            pin: 23, io, "USB_D-", 600, -700, 500, -700
-            pin: 24, io, "USB_D+", 600, -600, 500, -600
-            pin: 25, io, "IO21", 600, -500, 500, -500
-            pin: 26, io, "IO26", 600, -400, 500, -400
-            pin: 27, io, "IO47", 600, 900, 500, 900
-            pin: 28, io, "IO33", 600, -300, 500, -300
-            pin: 29, io, "IO34", 600, -200, 500, -200
-            pin: 30, io, "IO48", 600, 1000, 500, 1000
-            pin: 31, io, "IO35", 600, -100, 500, -100
-            pin: 32, io, "IO36", 600, 0, 500, 0
-            pin: 33, io, "IO37", 600, 100, 500, 100
-            pin: 34, io, "IO38", 600, 200, 500, 200
-            pin: 35, io, "IO39", 600, 300, 500, 300
-            pin: 36, io, "IO40", 600, 400, 500, 400
-            pin: 37, io, "IO41", 600, 500, 500, 500
-            pin: 38, io, "IO42", 600, 600, 500, 600
-            pin: 39, io, "TXD0", 600, -1000, 500, -1000
-            pin: 40, io, "RXD0", 600, -900, 500, -900
-            pin: 41, io, "IO45", 600, 700, 500, 700
-            pin: 44, io, "IO46", 600, 800, 500, 800
-            pin: 45, input, "EN", -600, -1000, -500, -1000
-            label: params.refdes, -450, -1150, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1200, 0, 1100
+            pin: 3, "3V3", "power_input", 0, -1200, 0, -1100
+            pin: 4, "IO0", "io", -600, -800, -500, -800
+            pin: 5, "IO1", "io", -600, -700, -500, -700
+            pin: 6, "IO2", "io", -600, -600, -500, -600
+            pin: 7, "IO3", "io", -600, -500, -500, -500
+            pin: 8, "IO4", "io", -600, -400, -500, -400
+            pin: 9, "IO5", "io", -600, -300, -500, -300
+            pin: 10, "IO6", "io", -600, -200, -500, -200
+            pin: 11, "IO7", "io", -600, -100, -500, -100
+            pin: 12, "IO8", "io", -600, 0, -500, 0
+            pin: 13, "IO9", "io", -600, 100, -500, 100
+            pin: 14, "IO10", "io", -600, 200, -500, 200
+            pin: 15, "IO11", "io", -600, 300, -500, 300
+            pin: 16, "IO12", "io", -600, 400, -500, 400
+            pin: 17, "IO13", "io", -600, 500, -500, 500
+            pin: 18, "IO14", "io", -600, 600, -500, 600
+            pin: 19, "IO15", "io", -600, 700, -500, 700
+            pin: 20, "IO16", "io", -600, 800, -500, 800
+            pin: 21, "IO17", "io", -600, 900, -500, 900
+            pin: 22, "IO18", "io", -600, 1000, -500, 1000
+            pin: 23, "USB_D-", "io", 600, -700, 500, -700
+            pin: 24, "USB_D+", "io", 600, -600, 500, -600
+            pin: 25, "IO21", "io", 600, -500, 500, -500
+            pin: 26, "IO26", "io", 600, -400, 500, -400
+            pin: 27, "IO47", "io", 600, 900, 500, 900
+            pin: 28, "IO33", "io", 600, -300, 500, -300
+            pin: 29, "IO34", "io", 600, -200, 500, -200
+            pin: 30, "IO48", "io", 600, 1000, 500, 1000
+            pin: 31, "IO35", "io", 600, -100, 500, -100
+            pin: 32, "IO36", "io", 600, 0, 500, 0
+            pin: 33, "IO37", "io", 600, 100, 500, 100
+            pin: 34, "IO38", "io", 600, 200, 500, 200
+            pin: 35, "IO39", "io", 600, 300, 500, 300
+            pin: 36, "IO40", "io", 600, 400, 500, 400
+            pin: 37, "IO41", "io", 600, 500, 500, 500
+            pin: 38, "IO42", "io", 600, 600, 500, 600
+            pin: 39, "TXD0", "io", 600, -1000, 500, -1000
+            pin: 40, "RXD0", "io", 600, -900, 500, -900
+            pin: 41, "IO45", "io", 600, 700, 500, 700
+            pin: 44, "IO46", "io", 600, 800, 500, 800
+            pin: 45, "EN", "input", -600, -1000, -500, -1000
+            label: params.refdes, -450, -1150, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-S2-MINI-1"
             description: "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, SMD, onboard antenna"
@@ -832,50 +832,50 @@ def ESP32NegativeS3NegativeWROOMNegative1():
     return create component:
         pins: 39
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1000, 1000, 2000
-            label: "PSRAM", 200, -100, anchor="center", vanchor="center"
+            label: "PSRAM", 200, -100, anchor="middle", vanchor="middle"
             path: "M", 300, 50, "L", 250, 50, "L", 250, -250, "L", 300, -250
-            pin: 1, power, "GND", 0, 1100, 0, 1000
-            pin: 2, power, "3V3", 0, -1100, 0, -1000
-            pin: 3, input, "EN", -600, -900, -500, -900
-            pin: 4, io, "IO4", -600, -300, -500, -300
-            pin: 5, io, "IO5", -600, -200, -500, -200
-            pin: 6, io, "IO6", -600, -100, -500, -100
-            pin: 7, io, "IO7", -600, 0, -500, 0
-            pin: 8, io, "IO15", -600, 800, -500, 800
-            pin: 9, io, "IO16", -600, 900, -500, 900
-            pin: 10, io, "IO17", 600, -700, 500, -700
-            pin: 11, io, "IO18", 600, -600, 500, -600
-            pin: 12, io, "IO8", -600, 100, -500, 100
-            pin: 13, io, "USB_D-", 600, -500, 500, -500
-            pin: 14, io, "USB_D+", 600, -400, 500, -400
-            pin: 15, io, "IO3", -600, -400, -500, -400
-            pin: 16, io, "IO46", 600, 700, 500, 700
-            pin: 17, io, "IO9", -600, 200, -500, 200
-            pin: 18, io, "IO10", -600, 300, -500, 300
-            pin: 19, io, "IO11", -600, 400, -500, 400
-            pin: 20, io, "IO12", -600, 500, -500, 500
-            pin: 21, io, "IO13", -600, 600, -500, 600
-            pin: 22, io, "IO14", -600, 700, -500, 700
-            pin: 23, io, "IO21", 600, -300, 500, -300
-            pin: 24, io, "IO47", 600, 800, 500, 800
-            pin: 25, io, "IO48", 600, 900, 500, 900
-            pin: 26, io, "IO45", 600, 600, 500, 600
-            pin: 27, io, "IO0", -600, -700, -500, -700
-            pin: 28, io, "IO35", 600, -200, 500, -200
-            pin: 29, io, "IO36", 600, -100, 500, -100
-            pin: 30, io, "IO37", 600, 0, 500, 0
-            pin: 31, io, "IO38", 600, 100, 500, 100
-            pin: 32, io, "IO39", 600, 200, 500, 200
-            pin: 33, io, "IO40", 600, 300, 500, 300
-            pin: 34, io, "IO41", 600, 400, 500, 400
-            pin: 35, io, "IO42", 600, 500, 500, 500
-            pin: 36, io, "RXD0", 600, -800, 500, -800
-            pin: 37, io, "TXD0", 600, -900, 500, -900
-            pin: 38, io, "IO2", -600, -500, -500, -500
-            pin: 39, io, "IO1", -600, -600, -500, -600
-            label: params.refdes, -500, -1050, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 2, "3V3", "power_input", 0, -1100, 0, -1000
+            pin: 3, "EN", "input", -600, -900, -500, -900
+            pin: 4, "IO4", "io", -600, -300, -500, -300
+            pin: 5, "IO5", "io", -600, -200, -500, -200
+            pin: 6, "IO6", "io", -600, -100, -500, -100
+            pin: 7, "IO7", "io", -600, 0, -500, 0
+            pin: 8, "IO15", "io", -600, 800, -500, 800
+            pin: 9, "IO16", "io", -600, 900, -500, 900
+            pin: 10, "IO17", "io", 600, -700, 500, -700
+            pin: 11, "IO18", "io", 600, -600, 500, -600
+            pin: 12, "IO8", "io", -600, 100, -500, 100
+            pin: 13, "USB_D-", "io", 600, -500, 500, -500
+            pin: 14, "USB_D+", "io", 600, -400, 500, -400
+            pin: 15, "IO3", "io", -600, -400, -500, -400
+            pin: 16, "IO46", "io", 600, 700, 500, 700
+            pin: 17, "IO9", "io", -600, 200, -500, 200
+            pin: 18, "IO10", "io", -600, 300, -500, 300
+            pin: 19, "IO11", "io", -600, 400, -500, 400
+            pin: 20, "IO12", "io", -600, 500, -500, 500
+            pin: 21, "IO13", "io", -600, 600, -500, 600
+            pin: 22, "IO14", "io", -600, 700, -500, 700
+            pin: 23, "IO21", "io", 600, -300, 500, -300
+            pin: 24, "IO47", "io", 600, 800, 500, 800
+            pin: 25, "IO48", "io", 600, 900, 500, 900
+            pin: 26, "IO45", "io", 600, 600, 500, 600
+            pin: 27, "IO0", "io", -600, -700, -500, -700
+            pin: 28, "IO35", "io", 600, -200, 500, -200
+            pin: 29, "IO36", "io", 600, -100, 500, -100
+            pin: 30, "IO37", "io", 600, 0, 500, 0
+            pin: 31, "IO38", "io", 600, 100, 500, 100
+            pin: 32, "IO39", "io", 600, 200, 500, 200
+            pin: 33, "IO40", "io", 600, 300, 500, 300
+            pin: 34, "IO41", "io", 600, 400, 500, 400
+            pin: 35, "IO42", "io", 600, 500, 500, 500
+            pin: 36, "RXD0", "io", 600, -800, 500, -800
+            pin: 37, "TXD0", "io", 600, -900, 500, -900
+            pin: 38, "IO2", "io", -600, -500, -500, -500
+            pin: 39, "IO1", "io", -600, -600, -500, -600
+            label: params.refdes, -500, -1050, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-S3-WROOM-1"
             description: "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"
@@ -888,45 +888,45 @@ def ESP32NegativeS3NegativeWROOMNegative2():
     return create component:
         pins: 36
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -1800, 800, 3600
-            pin: 1, power, "GND", 0, 1900, 0, 1800
-            pin: 2, power, "3V3", 0, -1900, 0, -1800
-            pin: 3, input, "EN", -500, -1600, -400, -1600
-            pin: 4, io, "IO4", 500, -1200, 400, -1200
-            pin: 5, io, "IO5", 500, -1100, 400, -1100
-            pin: 6, io, "IO6", 500, -1000, 400, -1000
-            pin: 7, io, "IO7", 500, -900, 400, -900
-            pin: 8, io, "IO15", 500, -100, 400, -100
-            pin: 9, io, "IO16", 500, 0, 400, 0
-            pin: 10, io, "IO17", 500, 100, 400, 100
-            pin: 11, io, "IO18", 500, 200, 400, 200
-            pin: 12, io, "IO8", 500, -800, 400, -800
-            pin: 13, io, "USB_D-/IO19", 500, 300, 400, 300
-            pin: 14, io, "USB_D+/IO20", 500, 400, 400, 400
-            pin: 15, io, "IO3", 500, -1300, 400, -1300
-            pin: 16, io, "IO46", 500, 1400, 400, 1400
-            pin: 17, io, "IO9", 500, -700, 400, -700
-            pin: 18, io, "IO10", 500, -600, 400, -600
-            pin: 19, io, "IO11", 500, -500, 400, -500
-            pin: 20, io, "IO12", 500, -400, 400, -400
-            pin: 21, io, "IO13", 500, -300, 400, -300
-            pin: 22, io, "IO14", 500, -200, 400, -200
-            pin: 23, io, "IO21", 500, 500, 400, 500
-            pin: 24, io, "IO47", 500, 1500, 400, 1500
-            pin: 25, io, "IO48", 500, 1600, 400, 1600
-            pin: 26, io, "IO45", 500, 1300, 400, 1300
-            pin: 27, io, "IO0", 500, -1600, 400, -1600
-            pin: 31, io, "IO38", 500, 600, 400, 600
-            pin: 32, io, "MTCK/IO39", 500, 700, 400, 700
-            pin: 33, io, "MTDO/IO40", 500, 800, 400, 800
-            pin: 34, io, "MTDI/IO41", 500, 900, 400, 900
-            pin: 35, io, "MTMS/IO42", 500, 1000, 400, 1000
-            pin: 36, io, "RXD0/IO44", 500, 1200, 400, 1200
-            pin: 37, io, "TXD0/IO43", 500, 1100, 400, 1100
-            pin: 38, io, "IO2", 500, -1400, 400, -1400
-            pin: 39, io, "IO1", 500, -1500, 400, -1500
-            label: params.refdes, -400, -1800, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1900, 0, 1800
+            pin: 2, "3V3", "power_input", 0, -1900, 0, -1800
+            pin: 3, "EN", "input", -500, -1600, -400, -1600
+            pin: 4, "IO4", "io", 500, -1200, 400, -1200
+            pin: 5, "IO5", "io", 500, -1100, 400, -1100
+            pin: 6, "IO6", "io", 500, -1000, 400, -1000
+            pin: 7, "IO7", "io", 500, -900, 400, -900
+            pin: 8, "IO15", "io", 500, -100, 400, -100
+            pin: 9, "IO16", "io", 500, 0, 400, 0
+            pin: 10, "IO17", "io", 500, 100, 400, 100
+            pin: 11, "IO18", "io", 500, 200, 400, 200
+            pin: 12, "IO8", "io", 500, -800, 400, -800
+            pin: 13, "USB_D-/IO19", "io", 500, 300, 400, 300
+            pin: 14, "USB_D+/IO20", "io", 500, 400, 400, 400
+            pin: 15, "IO3", "io", 500, -1300, 400, -1300
+            pin: 16, "IO46", "io", 500, 1400, 400, 1400
+            pin: 17, "IO9", "io", 500, -700, 400, -700
+            pin: 18, "IO10", "io", 500, -600, 400, -600
+            pin: 19, "IO11", "io", 500, -500, 400, -500
+            pin: 20, "IO12", "io", 500, -400, 400, -400
+            pin: 21, "IO13", "io", 500, -300, 400, -300
+            pin: 22, "IO14", "io", 500, -200, 400, -200
+            pin: 23, "IO21", "io", 500, 500, 400, 500
+            pin: 24, "IO47", "io", 500, 1500, 400, 1500
+            pin: 25, "IO48", "io", 500, 1600, 400, 1600
+            pin: 26, "IO45", "io", 500, 1300, 400, 1300
+            pin: 27, "IO0", "io", 500, -1600, 400, -1600
+            pin: 31, "IO38", "io", 500, 600, 400, 600
+            pin: 32, "MTCK/IO39", "io", 500, 700, 400, 700
+            pin: 33, "MTDO/IO40", "io", 500, 800, 400, 800
+            pin: 34, "MTDI/IO41", "io", 500, 900, 400, 900
+            pin: 35, "MTMS/IO42", "io", 500, 1000, 400, 1000
+            pin: 36, "RXD0/IO44", "io", 500, 1200, 400, 1200
+            pin: 37, "TXD0/IO43", "io", 500, 1100, 400, 1100
+            pin: 38, "IO2", "io", 500, -1400, 400, -1400
+            pin: 39, "IO1", "io", 500, -1500, 400, -1500
+            label: params.refdes, -400, -1800, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-S3-WROOM-2"
             description: "RF Module, 2.4 GHz, Wi­-Fi, Bluetooth, BLE, ESP32­-S3R8V"
@@ -939,44 +939,44 @@ def ESP32NegativeWROOMNegative32():
     return create component:
         pins: 35
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1300, 1000, 2600
-            pin: 1, power, "GND", 0, 1400, 0, 1300
-            pin: 2, power, "VDD", 0, -1400, 0, -1300
-            pin: 3, input, "EN", -600, -1200, -500, -1200
-            pin: 4, input, "SENSOR_VP", -600, -1000, -500, -1000
-            pin: 5, input, "SENSOR_VN", -600, -900, -500, -900
-            pin: 6, input, "IO34", 600, 1000, 500, 1000
-            pin: 7, input, "IO35", 600, 1100, 500, 1100
-            pin: 8, io, "IO32", 600, 800, 500, 800
-            pin: 9, io, "IO33", 600, 900, 500, 900
-            pin: 10, io, "IO25", 600, 500, 500, 500
-            pin: 11, io, "IO26", 600, 600, 500, 600
-            pin: 12, io, "IO27", 600, 700, 500, 700
-            pin: 13, io, "IO14", 600, -400, 500, -400
-            pin: 14, io, "IO12", 600, -600, 500, -600
-            pin: 16, io, "IO13", 600, -500, 500, -500
-            pin: 17, io, "SHD/SD2", -600, 200, -500, 200
-            pin: 18, io, "SWP/SD3", -600, 300, -500, 300
-            pin: 19, io, "SCS/CMD", -600, 500, -500, 500
-            pin: 20, io, "SCK/CLK", -600, 400, -500, 400
-            pin: 21, io, "SDO/SD0", -600, 0, -500, 0
-            pin: 22, io, "SDI/SD1", -600, 100, -500, 100
-            pin: 23, io, "IO15", 600, -300, 500, -300
-            pin: 24, io, "IO2", 600, -1000, 500, -1000
-            pin: 25, io, "IO0", 600, -1200, 500, -1200
-            pin: 26, io, "IO4", 600, -800, 500, -800
-            pin: 27, io, "IO16", 600, -200, 500, -200
-            pin: 28, io, "IO17", 600, -100, 500, -100
-            pin: 29, io, "IO5", 600, -700, 500, -700
-            pin: 30, io, "IO18", 600, 0, 500, 0
-            pin: 31, io, "IO19", 600, 100, 500, 100
-            pin: 33, io, "IO21", 600, 200, 500, 200
-            pin: 34, io, "RXD0/IO3", 600, -900, 500, -900
-            pin: 35, io, "TXD0/IO1", 600, -1100, 500, -1100
-            pin: 36, io, "IO22", 600, 300, 500, 300
-            pin: 37, io, "IO23", 600, 400, 500, 400
-            label: params.refdes, -500, -1350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1400, 0, 1300
+            pin: 2, "VDD", "power_input", 0, -1400, 0, -1300
+            pin: 3, "EN", "input", -600, -1200, -500, -1200
+            pin: 4, "SENSOR_VP", "input", -600, -1000, -500, -1000
+            pin: 5, "SENSOR_VN", "input", -600, -900, -500, -900
+            pin: 6, "IO34", "input", 600, 1000, 500, 1000
+            pin: 7, "IO35", "input", 600, 1100, 500, 1100
+            pin: 8, "IO32", "io", 600, 800, 500, 800
+            pin: 9, "IO33", "io", 600, 900, 500, 900
+            pin: 10, "IO25", "io", 600, 500, 500, 500
+            pin: 11, "IO26", "io", 600, 600, 500, 600
+            pin: 12, "IO27", "io", 600, 700, 500, 700
+            pin: 13, "IO14", "io", 600, -400, 500, -400
+            pin: 14, "IO12", "io", 600, -600, 500, -600
+            pin: 16, "IO13", "io", 600, -500, 500, -500
+            pin: 17, "SHD/SD2", "io", -600, 200, -500, 200
+            pin: 18, "SWP/SD3", "io", -600, 300, -500, 300
+            pin: 19, "SCS/CMD", "io", -600, 500, -500, 500
+            pin: 20, "SCK/CLK", "io", -600, 400, -500, 400
+            pin: 21, "SDO/SD0", "io", -600, 0, -500, 0
+            pin: 22, "SDI/SD1", "io", -600, 100, -500, 100
+            pin: 23, "IO15", "io", 600, -300, 500, -300
+            pin: 24, "IO2", "io", 600, -1000, 500, -1000
+            pin: 25, "IO0", "io", 600, -1200, 500, -1200
+            pin: 26, "IO4", "io", 600, -800, 500, -800
+            pin: 27, "IO16", "io", 600, -200, 500, -200
+            pin: 28, "IO17", "io", 600, -100, 500, -100
+            pin: 29, "IO5", "io", 600, -700, 500, -700
+            pin: 30, "IO18", "io", 600, 0, 500, 0
+            pin: 31, "IO19", "io", 600, 100, 500, 100
+            pin: 33, "IO21", "io", 600, 200, 500, 200
+            pin: 34, "RXD0/IO3", "io", 600, -900, 500, -900
+            pin: 35, "TXD0/IO1", "io", 600, -1100, 500, -1100
+            pin: 36, "IO22", "io", 600, 300, 500, 300
+            pin: 37, "IO23", "io", 600, 400, 500, 400
+            label: params.refdes, -500, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-WROOM-32"
             description: "RF Module, ESP32-D0WDQ6 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
@@ -989,38 +989,38 @@ def ESP32NegativeWROOMNegative32E():
     return create component:
         pins: 29
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1300, 1000, 2600
-            pin: 1, power, "GND", 0, 1400, 0, 1300
-            pin: 2, power, "VDD", 0, -1400, 0, -1300
-            pin: 3, input, "EN", -600, -1200, -500, -1200
-            pin: 4, input, "SENSOR_VP", -600, -1000, -500, -1000
-            pin: 5, input, "SENSOR_VN", -600, -900, -500, -900
-            pin: 6, input, "IO34", 600, 1000, 500, 1000
-            pin: 7, input, "IO35", 600, 1100, 500, 1100
-            pin: 8, io, "IO32", 600, 800, 500, 800
-            pin: 9, io, "IO33", 600, 900, 500, 900
-            pin: 10, io, "IO25", 600, 500, 500, 500
-            pin: 11, io, "IO26", 600, 600, 500, 600
-            pin: 12, io, "IO27", 600, 700, 500, 700
-            pin: 13, io, "IO14", 600, -400, 500, -400
-            pin: 14, io, "IO12", 600, -600, 500, -600
-            pin: 16, io, "IO13", 600, -500, 500, -500
-            pin: 23, io, "IO15", 600, -300, 500, -300
-            pin: 24, io, "IO2", 600, -1000, 500, -1000
-            pin: 25, io, "IO0", 600, -1200, 500, -1200
-            pin: 26, io, "IO4", 600, -800, 500, -800
-            pin: 27, io, "IO16", 600, -200, 500, -200
-            pin: 28, io, "IO17", 600, -100, 500, -100
-            pin: 29, io, "IO5", 600, -700, 500, -700
-            pin: 30, io, "IO18", 600, 0, 500, 0
-            pin: 31, io, "IO19", 600, 100, 500, 100
-            pin: 33, io, "IO21", 600, 200, 500, 200
-            pin: 34, io, "RXD0/IO3", 600, -900, 500, -900
-            pin: 35, io, "TXD0/IO1", 600, -1100, 500, -1100
-            pin: 36, io, "IO22", 600, 300, 500, 300
-            pin: 37, io, "IO23", 600, 400, 500, 400
-            label: params.refdes, -500, -1350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1400, 0, 1300
+            pin: 2, "VDD", "power_input", 0, -1400, 0, -1300
+            pin: 3, "EN", "input", -600, -1200, -500, -1200
+            pin: 4, "SENSOR_VP", "input", -600, -1000, -500, -1000
+            pin: 5, "SENSOR_VN", "input", -600, -900, -500, -900
+            pin: 6, "IO34", "input", 600, 1000, 500, 1000
+            pin: 7, "IO35", "input", 600, 1100, 500, 1100
+            pin: 8, "IO32", "io", 600, 800, 500, 800
+            pin: 9, "IO33", "io", 600, 900, 500, 900
+            pin: 10, "IO25", "io", 600, 500, 500, 500
+            pin: 11, "IO26", "io", 600, 600, 500, 600
+            pin: 12, "IO27", "io", 600, 700, 500, 700
+            pin: 13, "IO14", "io", 600, -400, 500, -400
+            pin: 14, "IO12", "io", 600, -600, 500, -600
+            pin: 16, "IO13", "io", 600, -500, 500, -500
+            pin: 23, "IO15", "io", 600, -300, 500, -300
+            pin: 24, "IO2", "io", 600, -1000, 500, -1000
+            pin: 25, "IO0", "io", 600, -1200, 500, -1200
+            pin: 26, "IO4", "io", 600, -800, 500, -800
+            pin: 27, "IO16", "io", 600, -200, 500, -200
+            pin: 28, "IO17", "io", 600, -100, 500, -100
+            pin: 29, "IO5", "io", 600, -700, 500, -700
+            pin: 30, "IO18", "io", 600, 0, 500, 0
+            pin: 31, "IO19", "io", 600, 100, 500, 100
+            pin: 33, "IO21", "io", 600, 200, 500, 200
+            pin: 34, "RXD0/IO3", "io", 600, -900, 500, -900
+            pin: 35, "TXD0/IO1", "io", 600, -1100, 500, -1100
+            pin: 36, "IO22", "io", 600, 300, 500, 300
+            pin: 37, "IO23", "io", 600, 400, 500, 400
+            label: params.refdes, -500, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-WROOM-32D"
             description: "RF Module, ESP32-D0WD-V3 SoC, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
@@ -1033,37 +1033,37 @@ def ESP32NegativeWROOMNegative32ENegativeR2():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1300, 1000, 2600
-            pin: 1, power, "GND", 0, 1400, 0, 1300
-            pin: 2, power, "VDD", 0, -1400, 0, -1300
-            pin: 3, input, "EN", -600, -1200, -500, -1200
-            pin: 4, input, "SENSOR_VP", -600, -1000, -500, -1000
-            pin: 5, input, "SENSOR_VN", -600, -900, -500, -900
-            pin: 6, input, "IO34", 600, 1000, 500, 1000
-            pin: 7, input, "IO35", 600, 1100, 500, 1100
-            pin: 8, io, "IO32", 600, 800, 500, 800
-            pin: 9, io, "IO33", 600, 900, 500, 900
-            pin: 10, io, "IO25", 600, 500, 500, 500
-            pin: 11, io, "IO26", 600, 600, 500, 600
-            pin: 12, io, "IO27", 600, 700, 500, 700
-            pin: 13, io, "IO14", 600, -400, 500, -400
-            pin: 14, io, "IO12", 600, -600, 500, -600
-            pin: 16, io, "IO13", 600, -500, 500, -500
-            pin: 23, io, "IO15", 600, -300, 500, -300
-            pin: 24, io, "IO2", 600, -1000, 500, -1000
-            pin: 25, io, "IO0", 600, -1200, 500, -1200
-            pin: 26, io, "IO4", 600, -800, 500, -800
-            pin: 28, io, "IO17", 600, -100, 500, -100
-            pin: 29, io, "IO5", 600, -700, 500, -700
-            pin: 30, io, "IO18", 600, 0, 500, 0
-            pin: 31, io, "IO19", 600, 100, 500, 100
-            pin: 33, io, "IO21", 600, 200, 500, 200
-            pin: 34, io, "RXD0/IO3", 600, -900, 500, -900
-            pin: 35, io, "TXD0/IO1", 600, -1100, 500, -1100
-            pin: 36, io, "IO22", 600, 300, 500, 300
-            pin: 37, io, "IO23", 600, 400, 500, 400
-            label: params.refdes, -500, -1350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1400, 0, 1300
+            pin: 2, "VDD", "power_input", 0, -1400, 0, -1300
+            pin: 3, "EN", "input", -600, -1200, -500, -1200
+            pin: 4, "SENSOR_VP", "input", -600, -1000, -500, -1000
+            pin: 5, "SENSOR_VN", "input", -600, -900, -500, -900
+            pin: 6, "IO34", "input", 600, 1000, 500, 1000
+            pin: 7, "IO35", "input", 600, 1100, 500, 1100
+            pin: 8, "IO32", "io", 600, 800, 500, 800
+            pin: 9, "IO33", "io", 600, 900, 500, 900
+            pin: 10, "IO25", "io", 600, 500, 500, 500
+            pin: 11, "IO26", "io", 600, 600, 500, 600
+            pin: 12, "IO27", "io", 600, 700, 500, 700
+            pin: 13, "IO14", "io", 600, -400, 500, -400
+            pin: 14, "IO12", "io", 600, -600, 500, -600
+            pin: 16, "IO13", "io", 600, -500, 500, -500
+            pin: 23, "IO15", "io", 600, -300, 500, -300
+            pin: 24, "IO2", "io", 600, -1000, 500, -1000
+            pin: 25, "IO0", "io", 600, -1200, 500, -1200
+            pin: 26, "IO4", "io", 600, -800, 500, -800
+            pin: 28, "IO17", "io", 600, -100, 500, -100
+            pin: 29, "IO5", "io", 600, -700, 500, -700
+            pin: 30, "IO18", "io", 600, 0, 500, 0
+            pin: 31, "IO19", "io", 600, 100, 500, 100
+            pin: 33, "IO21", "io", 600, 200, 500, 200
+            pin: 34, "RXD0/IO3", "io", 600, -900, 500, -900
+            pin: 35, "TXD0/IO1", "io", 600, -1100, 500, -1100
+            pin: 36, "IO22", "io", 600, 300, 500, 300
+            pin: 37, "IO23", "io", 600, 400, 500, 400
+            label: params.refdes, -500, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-WROOM-32D"
             description: "RF Module, ESP32-D0WDR2-V3 SoC, with 2MB PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
@@ -1076,44 +1076,44 @@ def ESP32NegativeWROOMNegative32U():
     return create component:
         pins: 35
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -1300, 1000, 2600
-            pin: 1, power, "GND", 0, 1400, 0, 1300
-            pin: 2, power, "VDD", 0, -1400, 0, -1300
-            pin: 3, input, "EN", -600, -1200, -500, -1200
-            pin: 4, input, "SENSOR_VP", -600, -1000, -500, -1000
-            pin: 5, input, "SENSOR_VN", -600, -900, -500, -900
-            pin: 6, input, "IO34", 600, 1000, 500, 1000
-            pin: 7, input, "IO35", 600, 1100, 500, 1100
-            pin: 8, io, "IO32", 600, 800, 500, 800
-            pin: 9, io, "IO33", 600, 900, 500, 900
-            pin: 10, io, "IO25", 600, 500, 500, 500
-            pin: 11, io, "IO26", 600, 600, 500, 600
-            pin: 12, io, "IO27", 600, 700, 500, 700
-            pin: 13, io, "IO14", 600, -400, 500, -400
-            pin: 14, io, "IO12", 600, -600, 500, -600
-            pin: 16, io, "IO13", 600, -500, 500, -500
-            pin: 17, io, "SHD/SD2", -600, 200, -500, 200
-            pin: 18, io, "SWP/SD3", -600, 300, -500, 300
-            pin: 19, io, "SCS/CMD", -600, 500, -500, 500
-            pin: 20, io, "SCK/CLK", -600, 400, -500, 400
-            pin: 21, io, "SDO/SD0", -600, 0, -500, 0
-            pin: 22, io, "SDI/SD1", -600, 100, -500, 100
-            pin: 23, io, "IO15", 600, -300, 500, -300
-            pin: 24, io, "IO2", 600, -1000, 500, -1000
-            pin: 25, io, "IO0", 600, -1200, 500, -1200
-            pin: 26, io, "IO4", 600, -800, 500, -800
-            pin: 27, io, "IO16", 600, -200, 500, -200
-            pin: 28, io, "IO17", 600, -100, 500, -100
-            pin: 29, io, "IO5", 600, -700, 500, -700
-            pin: 30, io, "IO18", 600, 0, 500, 0
-            pin: 31, io, "IO19", 600, 100, 500, 100
-            pin: 33, io, "IO21", 600, 200, 500, 200
-            pin: 34, io, "RXD0/IO3", 600, -900, 500, -900
-            pin: 35, io, "TXD0/IO1", 600, -1100, 500, -1100
-            pin: 36, io, "IO22", 600, 300, 500, 300
-            pin: 37, io, "IO23", 600, 400, 500, 400
-            label: params.refdes, -500, -1350, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1400, 0, 1300
+            pin: 2, "VDD", "power_input", 0, -1400, 0, -1300
+            pin: 3, "EN", "input", -600, -1200, -500, -1200
+            pin: 4, "SENSOR_VP", "input", -600, -1000, -500, -1000
+            pin: 5, "SENSOR_VN", "input", -600, -900, -500, -900
+            pin: 6, "IO34", "input", 600, 1000, 500, 1000
+            pin: 7, "IO35", "input", 600, 1100, 500, 1100
+            pin: 8, "IO32", "io", 600, 800, 500, 800
+            pin: 9, "IO33", "io", 600, 900, 500, 900
+            pin: 10, "IO25", "io", 600, 500, 500, 500
+            pin: 11, "IO26", "io", 600, 600, 500, 600
+            pin: 12, "IO27", "io", 600, 700, 500, 700
+            pin: 13, "IO14", "io", 600, -400, 500, -400
+            pin: 14, "IO12", "io", 600, -600, 500, -600
+            pin: 16, "IO13", "io", 600, -500, 500, -500
+            pin: 17, "SHD/SD2", "io", -600, 200, -500, 200
+            pin: 18, "SWP/SD3", "io", -600, 300, -500, 300
+            pin: 19, "SCS/CMD", "io", -600, 500, -500, 500
+            pin: 20, "SCK/CLK", "io", -600, 400, -500, 400
+            pin: 21, "SDO/SD0", "io", -600, 0, -500, 0
+            pin: 22, "SDI/SD1", "io", -600, 100, -500, 100
+            pin: 23, "IO15", "io", 600, -300, 500, -300
+            pin: 24, "IO2", "io", 600, -1000, 500, -1000
+            pin: 25, "IO0", "io", 600, -1200, 500, -1200
+            pin: 26, "IO4", "io", 600, -800, 500, -800
+            pin: 27, "IO16", "io", 600, -200, 500, -200
+            pin: 28, "IO17", "io", 600, -100, 500, -100
+            pin: 29, "IO5", "io", 600, -700, 500, -700
+            pin: 30, "IO18", "io", 600, 0, 500, 0
+            pin: 31, "IO19", "io", 600, 100, 500, 100
+            pin: 33, "IO21", "io", 600, 200, 500, 200
+            pin: 34, "RXD0/IO3", "io", 600, -900, 500, -900
+            pin: 35, "TXD0/IO1", "io", 600, -1100, 500, -1100
+            pin: 36, "IO22", "io", 600, 300, 500, 300
+            pin: 37, "IO23", "io", 600, 400, 500, 400
+            label: params.refdes, -500, -1350, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ESP32-WROOM-32U"
             description: "RF Module, ESP32-D0WD SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, external antenna, SMD"
@@ -1127,27 +1127,27 @@ def HTNegativeCT62():
         pins: 20
         display: create graphic (params):
             rect: -600, -600, 1200, 1200
-            pin: 1, io, "2.4G_Ant", 700, -500, 600, -500
-            pin: 2, power, "GND", 0, 700, 0, 600
-            pin: 3, io, "GPIO7", -700, 300, -600, 300
-            pin: 4, io, "GPIO6", -700, 200, -600, 200
-            pin: 5, io, "GPIO5", -700, 100, -600, 100
-            pin: 6, io, "GPIO4", -700, 0, -600, 0
-            pin: 7, io, "GPIO3", -700, -100, -600, -100
-            pin: 8, io, "GPIO2", -700, -200, -600, -200
-            pin: 9, io, "GPIO1", -700, -300, -600, -300
-            pin: 10, io, "GPIO0", -700, -400, -600, -400
-            pin: 11, input, "EN", -700, 500, -600, 500
-            pin: 12, power, "VDD", 0, -700, 0, -600
-            pin: 14, io, "GPIO10", 700, 0, 600, 0
-            pin: 15, io, "GPIO9", 700, -100, 600, -100
-            pin: 16, io, "GPIO8", 700, -200, 600, -200
-            pin: 17, io, "GPIO18_DN", 700, 200, 600, 200
-            pin: 18, io, "GPIO19_DP", 700, 300, 600, 300
-            pin: 19, io, "GPIO20_RXD", 700, 400, 600, 400
-            pin: 20, io, "GPIO21_TXD", 700, 500, 600, 500
-            pin: 22, io, "LoRa_Ant", 700, -400, 600, -400
-            label: params.refdes, 0, 0, anchor="center", vanchor="center"
+            pin: 1, "2.4G_Ant", "io", 700, -500, 600, -500
+            pin: 2, "GND", "power_reference", 0, 700, 0, 600
+            pin: 3, "GPIO7", "io", -700, 300, -600, 300
+            pin: 4, "GPIO6", "io", -700, 200, -600, 200
+            pin: 5, "GPIO5", "io", -700, 100, -600, 100
+            pin: 6, "GPIO4", "io", -700, 0, -600, 0
+            pin: 7, "GPIO3", "io", -700, -100, -600, -100
+            pin: 8, "GPIO2", "io", -700, -200, -600, -200
+            pin: 9, "GPIO1", "io", -700, -300, -600, -300
+            pin: 10, "GPIO0", "io", -700, -400, -600, -400
+            pin: 11, "EN", "input", -700, 500, -600, 500
+            pin: 12, "VDD", "power_input", 0, -700, 0, -600
+            pin: 14, "GPIO10", "io", 700, 0, 600, 0
+            pin: 15, "GPIO9", "io", 700, -100, 600, -100
+            pin: 16, "GPIO8", "io", 700, -200, 600, -200
+            pin: 17, "GPIO18_DN", "io", 700, 200, 600, 200
+            pin: 18, "GPIO19_DP", "io", 700, 300, 600, 300
+            pin: 19, "GPIO20_RXD", "io", 700, 400, 600, 400
+            pin: 20, "GPIO21_TXD", "io", 700, 500, 600, 500
+            pin: 22, "LoRa_Ant", "io", 700, -400, 600, -400
+            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Heltec_HT-CT62"
             description: "LoRa/LoRaWAN node module with ESP32-C3 and SX1262"
@@ -1160,20 +1160,20 @@ def Jadak_Thingmagic_M6eNegativeNano():
     return create component:
         pins: 11
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -500, 800, 1000
-            pin: 1, power, "GND", 0, 600, 0, 500
-            pin: 10, power, "Vout", 500, -100, 400, -100
-            pin: 11, input, "EN", -500, 300, -400, 300
-            pin: 12, io, "GPIO1", 500, 100, 400, 100
-            pin: 13, io, "GPIO2", 500, 200, 400, 200
-            pin: 14, io, "GPIO3", 500, 300, 400, 300
-            pin: 15, io, "GPIO4", 500, 400, 400, 400
-            pin: 16, power, "Vin", 0, -600, 0, -500
-            pin: 20, output, "UART_TX", -500, 0, -400, 0
-            pin: 21, input, "UART_RX", -500, -100, -400, -100
-            pin: 39, io, "RF", 500, -300, 400, -300
-            label: params.refdes, -350, -550, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 600, 0, 500
+            pin: 10, "Vout", "power_output", 500, -100, 400, -100
+            pin: 11, "EN", "input", -500, 300, -400, 300
+            pin: 12, "GPIO1", "io", 500, 100, 400, 100
+            pin: 13, "GPIO2", "io", 500, 200, 400, 200
+            pin: 14, "GPIO3", "io", 500, 300, 400, 300
+            pin: 15, "GPIO4", "io", 500, 400, 400, 400
+            pin: 16, "Vin", "power_input", 0, -600, 0, -500
+            pin: 20, "UART_TX", "output", -500, 0, -400, 0
+            pin: 21, "UART_RX", "input", -500, -100, -400, -100
+            pin: 39, "RF", "io", 500, -300, 400, -300
+            label: params.refdes, -350, -550, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Jadak_Thingmagic_M6e-Nano"
             description: "RFID UHF module, 1 antenna port, 27dBm, edge pin connections"
@@ -1186,47 +1186,47 @@ def MDBT42QNegative512K():
     return create component:
         pins: 38
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -1500, 1400, 3000
-            pin: 1, power, "GND", 0, 1600, 0, 1500
-            pin: 2, io, "P0.25", 800, 800, 700, 800
-            pin: 3, io, "P0.26", 800, 900, 700, 900
-            pin: 4, io, "P0.27", 800, 1000, 700, 1000
-            pin: 5, io, "AIN4/P0.28", 800, 1100, 700, 1100
-            pin: 6, io, "AIN5/P0.29", 800, 1200, 700, 1200
-            pin: 7, io, "AIN6/P0.30", 800, 1300, 700, 1300
-            pin: 8, io, "AIN7/P0.31", 800, 1400, 700, 1400
-            pin: 9, power, "DEC4", -100, -1600, -100, -1500
-            pin: 10, power, "DCC", 0, -1600, 0, -1500
-            pin: 11, power, "VDD", 100, -1600, 100, -1500
-            pin: 13, io, "P0.00/XL1", -800, -900, -700, -900
-            pin: 14, io, "P0.01/XL2", -800, -700, -700, -700
-            pin: 15, io, "AIN0/P0.02", 800, -1400, 700, -1400
-            pin: 16, io, "AIN1/P0.03", 800, -1300, 700, -1300
-            pin: 17, io, "AIN2/P0.04", 800, -1200, 700, -1200
-            pin: 18, io, "AIN3/P0.05", 800, -1100, 700, -1100
-            pin: 19, io, "P0.06", 800, -1000, 700, -1000
-            pin: 20, io, "P0.07", 800, -900, 700, -900
-            pin: 21, io, "P0.08", 800, -800, 700, -800
-            pin: 22, io, "NFC1/P0.09", 800, -700, 700, -700
-            pin: 23, io, "NFC2/P0.10", 800, -600, 700, -600
-            pin: 25, io, "P0.11", 800, -500, 700, -500
-            pin: 26, io, "P0.12", 800, -400, 700, -400
-            pin: 27, io, "P0.13", 800, -300, 700, -300
-            pin: 28, io, "TRACEDATA3/P0.14", 800, -200, 700, -200
-            pin: 29, io, "TRACEDATA2/P0.15", 800, -100, 700, -100
-            pin: 30, io, "TRACEDATA1/P0.16", 800, 0, 700, 0
-            pin: 31, io, "P0.17", 800, 100, 700, 100
-            pin: 32, io, "TRACEDATA0/P0.18", 800, 200, 700, 200
-            pin: 33, io, "P0.19", 800, 300, 700, 300
-            pin: 34, io, "TRACECLK/P0.20", 800, 400, 700, 400
-            pin: 35, io, "P0.21/~{RESET}", -800, 600, -700, 600
-            pin: 36, input, "SWDCLK", -800, 700, -700, 700
-            pin: 37, io, "SWDIO", -800, 800, -700, 800
-            pin: 38, io, "P0.22", 800, 500, 700, 500
-            pin: 40, io, "P0.24", 800, 700, 700, 700
-            pin: 41, io, "P0.23", 800, 600, 700, 600
-            label: params.refdes, -700, -1600, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1600, 0, 1500
+            pin: 2, "P0.25", "io", 800, 800, 700, 800
+            pin: 3, "P0.26", "io", 800, 900, 700, 900
+            pin: 4, "P0.27", "io", 800, 1000, 700, 1000
+            pin: 5, "AIN4/P0.28", "io", 800, 1100, 700, 1100
+            pin: 6, "AIN5/P0.29", "io", 800, 1200, 700, 1200
+            pin: 7, "AIN6/P0.30", "io", 800, 1300, 700, 1300
+            pin: 8, "AIN7/P0.31", "io", 800, 1400, 700, 1400
+            pin: 9, "DEC4", "power_output", -100, -1600, -100, -1500
+            pin: 10, "DCC", "power_output", 0, -1600, 0, -1500
+            pin: 11, "VDD", "power_input", 100, -1600, 100, -1500
+            pin: 13, "P0.00/XL1", "io", -800, -900, -700, -900
+            pin: 14, "P0.01/XL2", "io", -800, -700, -700, -700
+            pin: 15, "AIN0/P0.02", "io", 800, -1400, 700, -1400
+            pin: 16, "AIN1/P0.03", "io", 800, -1300, 700, -1300
+            pin: 17, "AIN2/P0.04", "io", 800, -1200, 700, -1200
+            pin: 18, "AIN3/P0.05", "io", 800, -1100, 700, -1100
+            pin: 19, "P0.06", "io", 800, -1000, 700, -1000
+            pin: 20, "P0.07", "io", 800, -900, 700, -900
+            pin: 21, "P0.08", "io", 800, -800, 700, -800
+            pin: 22, "NFC1/P0.09", "io", 800, -700, 700, -700
+            pin: 23, "NFC2/P0.10", "io", 800, -600, 700, -600
+            pin: 25, "P0.11", "io", 800, -500, 700, -500
+            pin: 26, "P0.12", "io", 800, -400, 700, -400
+            pin: 27, "P0.13", "io", 800, -300, 700, -300
+            pin: 28, "TRACEDATA3/P0.14", "io", 800, -200, 700, -200
+            pin: 29, "TRACEDATA2/P0.15", "io", 800, -100, 700, -100
+            pin: 30, "TRACEDATA1/P0.16", "io", 800, 0, 700, 0
+            pin: 31, "P0.17", "io", 800, 100, 700, 100
+            pin: 32, "TRACEDATA0/P0.18", "io", 800, 200, 700, 200
+            pin: 33, "P0.19", "io", 800, 300, 700, 300
+            pin: 34, "TRACECLK/P0.20", "io", 800, 400, 700, 400
+            pin: 35, "P0.21/~{RESET}", "io", -800, 600, -700, 600
+            pin: 36, "SWDCLK", "input", -800, 700, -700, 700
+            pin: 37, "SWDIO", "io", -800, 800, -700, 800
+            pin: 38, "P0.22", "io", 800, 500, 700, 500
+            pin: 40, "P0.24", "io", 800, 700, 700, 700
+            pin: 41, "P0.23", "io", 800, 600, 700, 600
+            label: params.refdes, -700, -1600, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Raytac_MDBT42Q"
             description: "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52832 module, ceramic antenna"
@@ -1239,66 +1239,66 @@ def MDBT50QNegative1MV2():
     return create component:
         pins: 57
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -1700, 1400, 3400
-            pin: 1, power, "GND", 0, 1800, 0, 1700
-            pin: 3, io, "P1.10", -800, 1100, -700, 1100
-            pin: 4, io, "P1.11", -800, 1200, -700, 1200
-            pin: 5, io, "P1.12", -800, 1300, -700, 1300
-            pin: 6, io, "P1.13", -800, 1400, -700, 1400
-            pin: 7, io, "P1.14", -800, 1500, -700, 1500
-            pin: 8, io, "P1.15", -800, 1600, -700, 1600
-            pin: 9, io, "P0.03", -800, -1200, -700, -1200
-            pin: 10, io, "P0.29", -800, -800, -700, -800
-            pin: 11, io, "P0.02", -800, -1300, -700, -1300
-            pin: 12, io, "P0.31", -800, -600, -700, -600
-            pin: 13, io, "P0.28", -800, -900, -700, -900
-            pin: 14, io, "P0.30", -800, -700, -700, -700
-            pin: 16, io, "P0.27", 800, 800, 700, 800
-            pin: 17, io, "P0.00", 800, -1400, 700, -1400
-            pin: 18, io, "P0.01", 800, -1300, 700, -1300
-            pin: 19, io, "P0.26", 800, 700, 700, 700
-            pin: 20, io, "P0.04", -800, -1100, -700, -1100
-            pin: 21, io, "P0.05", -800, -1000, -700, -1000
-            pin: 22, io, "P0.06", 800, -1100, 700, -1100
-            pin: 23, io, "P0.07", 800, 1400, 700, 1400
-            pin: 24, io, "P0.08", 800, -1000, 700, -1000
-            pin: 25, io, "P1.08", -800, 1000, -700, 1000
-            pin: 26, io, "P1.09", 800, 1300, 700, 1300
-            pin: 27, io, "P0.11", 800, 1200, 700, 1200
-            pin: 28, power, "VDD", -100, -1800, -100, -1700
-            pin: 29, io, "P0.12", 800, 1100, 700, 1100
-            pin: 30, power, "VDDH", 0, -1800, 0, -1700
-            pin: 31, power, "DCCH", 200, -1800, 200, -1700
-            pin: 32, power, "VBUS", 100, -1800, 100, -1700
-            pin: 34, io, "D-", -800, 0, -700, 0
-            pin: 35, io, "D+", -800, 100, -700, 100
-            pin: 36, io, "P0.14", 800, -700, 700, -700
-            pin: 37, io, "P0.13", 800, -800, 700, -800
-            pin: 38, io, "P0.16", 800, -500, 700, -500
-            pin: 39, io, "P0.15", 800, -600, 700, -600
-            pin: 40, io, "P0.18", 800, -200, 700, -200
-            pin: 41, io, "P0.17", 800, -400, 700, -400
-            pin: 42, io, "P0.19", 800, 0, 700, 0
-            pin: 43, io, "P0.21", 800, 200, 700, 200
-            pin: 44, io, "P0.20", 800, 100, 700, 100
-            pin: 45, io, "P0.23", 800, 400, 700, 400
-            pin: 46, io, "P0.22", 800, 300, 700, 300
-            pin: 47, io, "P1.00", 800, 1000, 700, 1000
-            pin: 48, io, "P0.24", 800, 500, 700, 500
-            pin: 49, io, "P0.25", 800, 600, 700, 600
-            pin: 50, io, "P1.02", -800, 400, -700, 400
-            pin: 51, io, "SWDIO", -800, -1600, -700, -1600
-            pin: 52, io, "P0.09", -800, -400, -700, -400
-            pin: 53, input, "SWDCLK", -800, -1500, -700, -1500
-            pin: 54, io, "P0.10", -800, -300, -700, -300
-            pin: 56, io, "P1.04", -800, 600, -700, 600
-            pin: 57, io, "P1.06", -800, 800, -700, 800
-            pin: 58, io, "P1.07", -800, 900, -700, 900
-            pin: 59, io, "P1.05", -800, 700, -700, 700
-            pin: 60, io, "P1.03", -800, 500, -700, 500
-            pin: 61, io, "P1.01", -800, 300, -700, 300
-            label: params.refdes, 0, 0, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1800, 0, 1700
+            pin: 3, "P1.10", "io", -800, 1100, -700, 1100
+            pin: 4, "P1.11", "io", -800, 1200, -700, 1200
+            pin: 5, "P1.12", "io", -800, 1300, -700, 1300
+            pin: 6, "P1.13", "io", -800, 1400, -700, 1400
+            pin: 7, "P1.14", "io", -800, 1500, -700, 1500
+            pin: 8, "P1.15", "io", -800, 1600, -700, 1600
+            pin: 9, "P0.03", "io", -800, -1200, -700, -1200
+            pin: 10, "P0.29", "io", -800, -800, -700, -800
+            pin: 11, "P0.02", "io", -800, -1300, -700, -1300
+            pin: 12, "P0.31", "io", -800, -600, -700, -600
+            pin: 13, "P0.28", "io", -800, -900, -700, -900
+            pin: 14, "P0.30", "io", -800, -700, -700, -700
+            pin: 16, "P0.27", "io", 800, 800, 700, 800
+            pin: 17, "P0.00", "io", 800, -1400, 700, -1400
+            pin: 18, "P0.01", "io", 800, -1300, 700, -1300
+            pin: 19, "P0.26", "io", 800, 700, 700, 700
+            pin: 20, "P0.04", "io", -800, -1100, -700, -1100
+            pin: 21, "P0.05", "io", -800, -1000, -700, -1000
+            pin: 22, "P0.06", "io", 800, -1100, 700, -1100
+            pin: 23, "P0.07", "io", 800, 1400, 700, 1400
+            pin: 24, "P0.08", "io", 800, -1000, 700, -1000
+            pin: 25, "P1.08", "io", -800, 1000, -700, 1000
+            pin: 26, "P1.09", "io", 800, 1300, 700, 1300
+            pin: 27, "P0.11", "io", 800, 1200, 700, 1200
+            pin: 28, "VDD", "power_input", -100, -1800, -100, -1700
+            pin: 29, "P0.12", "io", 800, 1100, 700, 1100
+            pin: 30, "VDDH", "power_input", 0, -1800, 0, -1700
+            pin: 31, "DCCH", "power_output", 200, -1800, 200, -1700
+            pin: 32, "VBUS", "power_input", 100, -1800, 100, -1700
+            pin: 34, "D-", "io", -800, 0, -700, 0
+            pin: 35, "D+", "io", -800, 100, -700, 100
+            pin: 36, "P0.14", "io", 800, -700, 700, -700
+            pin: 37, "P0.13", "io", 800, -800, 700, -800
+            pin: 38, "P0.16", "io", 800, -500, 700, -500
+            pin: 39, "P0.15", "io", 800, -600, 700, -600
+            pin: 40, "P0.18", "io", 800, -200, 700, -200
+            pin: 41, "P0.17", "io", 800, -400, 700, -400
+            pin: 42, "P0.19", "io", 800, 0, 700, 0
+            pin: 43, "P0.21", "io", 800, 200, 700, 200
+            pin: 44, "P0.20", "io", 800, 100, 700, 100
+            pin: 45, "P0.23", "io", 800, 400, 700, 400
+            pin: 46, "P0.22", "io", 800, 300, 700, 300
+            pin: 47, "P1.00", "io", 800, 1000, 700, 1000
+            pin: 48, "P0.24", "io", 800, 500, 700, 500
+            pin: 49, "P0.25", "io", 800, 600, 700, 600
+            pin: 50, "P1.02", "io", -800, 400, -700, 400
+            pin: 51, "SWDIO", "io", -800, -1600, -700, -1600
+            pin: 52, "P0.09", "io", -800, -400, -700, -400
+            pin: 53, "SWDCLK", "input", -800, -1500, -700, -1500
+            pin: 54, "P0.10", "io", -800, -300, -700, -300
+            pin: 56, "P1.04", "io", -800, 600, -700, 600
+            pin: 57, "P1.06", "io", -800, 800, -700, 800
+            pin: 58, "P1.07", "io", -800, 900, -700, 900
+            pin: 59, "P1.05", "io", -800, 700, -700, 700
+            pin: 60, "P1.03", "io", -800, 500, -700, 500
+            pin: 61, "P1.01", "io", -800, 300, -700, 300
+            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Raytac_MDBT50Q"
             description: "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52840 module"
@@ -1311,59 +1311,59 @@ def MDBT50QNegative512K():
     return create component:
         pins: 50
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -1700, 1400, 3400
-            pin: 1, power, "GND", 0, 1800, 0, 1700
-            pin: 3, io, "P0.25", -800, 600, -700, 600
-            pin: 5, io, "P0.23", -800, 500, -700, 500
-            pin: 6, io, "P1.05", -800, 1300, -700, 1300
-            pin: 7, io, "P1.03", -800, 1100, -700, 1100
-            pin: 8, io, "P0.19", -800, 400, -700, 400
-            pin: 9, io, "P0.03", -800, -1200, -700, -1200
-            pin: 10, io, "P0.29", -800, -800, -700, -800
-            pin: 11, io, "P0.02", -800, -1300, -700, -1300
-            pin: 12, io, "P0.31", -800, -600, -700, -600
-            pin: 13, io, "P0.28", -800, -900, -700, -900
-            pin: 14, io, "P0.30", -800, -700, -700, -700
-            pin: 16, io, "P0.27", 800, 800, 700, 800
-            pin: 17, io, "P0.00", 800, -1400, 700, -1400
-            pin: 18, io, "P0.01", 800, -1300, 700, -1300
-            pin: 19, io, "P0.26", 800, 700, 700, 700
-            pin: 20, io, "P0.04", -800, -1100, -700, -1100
-            pin: 21, io, "P0.05", -800, -1000, -700, -1000
-            pin: 22, io, "P0.06", 800, -1100, 700, -1100
-            pin: 23, io, "P0.07", 800, 1400, 700, 1400
-            pin: 24, io, "P0.08", 800, -1000, 700, -1000
-            pin: 25, io, "P1.08", -800, 1600, -700, 1600
-            pin: 26, io, "P1.09", 800, 1300, 700, 1300
-            pin: 27, io, "P0.11", 800, 1200, 700, 1200
-            pin: 28, power, "VDD", -100, -1800, -100, -1700
-            pin: 29, io, "P0.12", 800, 1100, 700, 1100
-            pin: 30, power, "VDDH", 0, -1800, 0, -1700
-            pin: 32, power, "VBUS", 100, -1800, 100, -1700
-            pin: 34, io, "D-", -800, 0, -700, 0
-            pin: 35, io, "D+", -800, 100, -700, 100
-            pin: 36, io, "P0.14", 800, -700, 700, -700
-            pin: 37, io, "P0.13", 800, -800, 700, -800
-            pin: 38, io, "P0.16", 800, -500, 700, -500
-            pin: 39, io, "P0.15", 800, -600, 700, -600
-            pin: 40, io, "P0.18", 800, -200, 700, -200
-            pin: 41, io, "P0.17", 800, -400, 700, -400
-            pin: 43, io, "P0.21", 800, 200, 700, 200
-            pin: 44, io, "P0.20", 800, 100, 700, 100
-            pin: 46, io, "P0.22", 800, 300, 700, 300
-            pin: 47, io, "P1.00", 800, 1000, 700, 1000
-            pin: 48, io, "P0.24", 800, 500, 700, 500
-            pin: 50, io, "P1.02", -800, 1000, -700, 1000
-            pin: 51, io, "SWDIO", -800, -1600, -700, -1600
-            pin: 52, io, "P0.09", -800, -400, -700, -400
-            pin: 53, input, "SWDCLK", -800, -1500, -700, -1500
-            pin: 54, io, "P0.10", -800, -300, -700, -300
-            pin: 56, io, "P1.04", -800, 1200, -700, 1200
-            pin: 57, io, "P1.06", -800, 1400, -700, 1400
-            pin: 58, io, "P1.07", -800, 1500, -700, 1500
-            pin: 61, io, "P1.01", -800, 900, -700, 900
-            label: params.refdes, 0, 0, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 1800, 0, 1700
+            pin: 3, "P0.25", "io", -800, 600, -700, 600
+            pin: 5, "P0.23", "io", -800, 500, -700, 500
+            pin: 6, "P1.05", "io", -800, 1300, -700, 1300
+            pin: 7, "P1.03", "io", -800, 1100, -700, 1100
+            pin: 8, "P0.19", "io", -800, 400, -700, 400
+            pin: 9, "P0.03", "io", -800, -1200, -700, -1200
+            pin: 10, "P0.29", "io", -800, -800, -700, -800
+            pin: 11, "P0.02", "io", -800, -1300, -700, -1300
+            pin: 12, "P0.31", "io", -800, -600, -700, -600
+            pin: 13, "P0.28", "io", -800, -900, -700, -900
+            pin: 14, "P0.30", "io", -800, -700, -700, -700
+            pin: 16, "P0.27", "io", 800, 800, 700, 800
+            pin: 17, "P0.00", "io", 800, -1400, 700, -1400
+            pin: 18, "P0.01", "io", 800, -1300, 700, -1300
+            pin: 19, "P0.26", "io", 800, 700, 700, 700
+            pin: 20, "P0.04", "io", -800, -1100, -700, -1100
+            pin: 21, "P0.05", "io", -800, -1000, -700, -1000
+            pin: 22, "P0.06", "io", 800, -1100, 700, -1100
+            pin: 23, "P0.07", "io", 800, 1400, 700, 1400
+            pin: 24, "P0.08", "io", 800, -1000, 700, -1000
+            pin: 25, "P1.08", "io", -800, 1600, -700, 1600
+            pin: 26, "P1.09", "io", 800, 1300, 700, 1300
+            pin: 27, "P0.11", "io", 800, 1200, 700, 1200
+            pin: 28, "VDD", "power_input", -100, -1800, -100, -1700
+            pin: 29, "P0.12", "io", 800, 1100, 700, 1100
+            pin: 30, "VDDH", "power_input", 0, -1800, 0, -1700
+            pin: 32, "VBUS", "power_input", 100, -1800, 100, -1700
+            pin: 34, "D-", "io", -800, 0, -700, 0
+            pin: 35, "D+", "io", -800, 100, -700, 100
+            pin: 36, "P0.14", "io", 800, -700, 700, -700
+            pin: 37, "P0.13", "io", 800, -800, 700, -800
+            pin: 38, "P0.16", "io", 800, -500, 700, -500
+            pin: 39, "P0.15", "io", 800, -600, 700, -600
+            pin: 40, "P0.18", "io", 800, -200, 700, -200
+            pin: 41, "P0.17", "io", 800, -400, 700, -400
+            pin: 43, "P0.21", "io", 800, 200, 700, 200
+            pin: 44, "P0.20", "io", 800, 100, 700, 100
+            pin: 46, "P0.22", "io", 800, 300, 700, 300
+            pin: 47, "P1.00", "io", 800, 1000, 700, 1000
+            pin: 48, "P0.24", "io", 800, 500, 700, 500
+            pin: 50, "P1.02", "io", -800, 1000, -700, 1000
+            pin: 51, "SWDIO", "io", -800, -1600, -700, -1600
+            pin: 52, "P0.09", "io", -800, -400, -700, -400
+            pin: 53, "SWDCLK", "input", -800, -1500, -700, -1500
+            pin: 54, "P0.10", "io", -800, -300, -700, -300
+            pin: 56, "P1.04", "io", -800, 1200, -700, 1200
+            pin: 57, "P1.06", "io", -800, 1400, -700, 1400
+            pin: 58, "P1.07", "io", -800, 1500, -700, 1500
+            pin: 61, "P1.01", "io", -800, 900, -700, 900
+            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Raytac_MDBT50Q"
             description: "Multiprotocol BLE/ANT/2.4 GHz/802.15.4 Cortex-M4F SoC, nRF52833 module"
@@ -1376,37 +1376,37 @@ def MM002():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -1100, -800, 2200, 1500
-            pin: 1, power, "GND", -200, 800, -200, 700
-            pin: 2, input, "~{RST}", -1200, -600, -1100, -600
-            pin: 3, io, "PB9-IO/I2C-SDA", 1200, -100, 1100, -100
-            pin: 4, io, "PB8-IO/I2C-SCL", 1200, -200, 1100, -200
-            pin: 5, input, "BOOT", -1200, -700, -1100, -700
-            pin: 6, io, "PB7-IO/UART1-RX", -1200, 500, -1100, 500
-            pin: 7, io, "PB6-IO/UART1-TX", -1200, 400, -1100, 400
-            pin: 8, input, "PB4-IO/NJTRST", -1200, 0, -1100, 0
-            pin: 9, io, "PB3-IO/JTDO", -1200, -200, -1100, -200
-            pin: 10, io, "PA15-IO/JTDI", -1200, -100, -1100, -100
-            pin: 11, io, "PA14-IO/JTCK/SWCLK", -1200, -400, -1100, -400
-            pin: 12, io, "PA13-IO/JTMS/SWDAT", -1200, -300, -1100, -300
-            pin: 13, io, "PA12-IO/UART1-RTS/USB-DP", -1200, 300, -1100, 300
-            pin: 14, io, "PA11-IO/UART1-CTS/USB-DM", -1200, 200, -1100, 200
-            pin: 15, power, "GND", -100, 800, -100, 700
-            pin: 16, power, "GND", 0, 800, 0, 700
-            pin: 17, io, "ANT", 1200, 600, 1100, 600
-            pin: 18, power, "GND", 100, 800, 100, 700
-            pin: 19, io, "PA7-IO/SPI-MOSI", 1200, 400, 1100, 400
-            pin: 20, io, "PA5-IO/SPI-SCK", 1200, 200, 1100, 200
-            pin: 21, io, "PA6-IO/SPI-MISO", 1200, 300, 1100, 300
-            pin: 22, io, "PA4-IO/SPI-NSS", 1200, 100, 1100, 100
-            pin: 23, io, "PA3-IO/ADC/UART2-RX", 1200, -400, 1100, -400
-            pin: 24, io, "PA2-IO/ADC/UART2-TX", 1200, -500, 1100, -500
-            pin: 25, io, "PA0-IO/ADC/UART2-CTS/WKUP", 1200, -700, 1100, -700
-            pin: 26, io, "PA1-IO/ADC/UART2-RTS", 1200, -600, 1100, -600
-            pin: 27, power, "VCC", -600, -900, -600, -800
-            pin: 28, power, "GND", 200, 800, 200, 700
-            label: params.refdes, -1050, -850, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -200, 800, -200, 700
+            pin: 2, "~{RST}", "input", -1200, -600, -1100, -600
+            pin: 3, "PB9-IO/I2C-SDA", "io", 1200, -100, 1100, -100
+            pin: 4, "PB8-IO/I2C-SCL", "io", 1200, -200, 1100, -200
+            pin: 5, "BOOT", "input", -1200, -700, -1100, -700
+            pin: 6, "PB7-IO/UART1-RX", "io", -1200, 500, -1100, 500
+            pin: 7, "PB6-IO/UART1-TX", "io", -1200, 400, -1100, 400
+            pin: 8, "PB4-IO/NJTRST", "input", -1200, 0, -1100, 0
+            pin: 9, "PB3-IO/JTDO", "io", -1200, -200, -1100, -200
+            pin: 10, "PA15-IO/JTDI", "io", -1200, -100, -1100, -100
+            pin: 11, "PA14-IO/JTCK/SWCLK", "io", -1200, -400, -1100, -400
+            pin: 12, "PA13-IO/JTMS/SWDAT", "io", -1200, -300, -1100, -300
+            pin: 13, "PA12-IO/UART1-RTS/USB-DP", "io", -1200, 300, -1100, 300
+            pin: 14, "PA11-IO/UART1-CTS/USB-DM", "io", -1200, 200, -1100, 200
+            pin: 15, "GND", "power_reference", -100, 800, -100, 700
+            pin: 16, "GND", "power_reference", 0, 800, 0, 700
+            pin: 17, "ANT", "io", 1200, 600, 1100, 600
+            pin: 18, "GND", "power_reference", 100, 800, 100, 700
+            pin: 19, "PA7-IO/SPI-MOSI", "io", 1200, 400, 1100, 400
+            pin: 20, "PA5-IO/SPI-SCK", "io", 1200, 200, 1100, 200
+            pin: 21, "PA6-IO/SPI-MISO", "io", 1200, 300, 1100, 300
+            pin: 22, "PA4-IO/SPI-NSS", "io", 1200, 100, 1100, 100
+            pin: 23, "PA3-IO/ADC/UART2-RX", "io", 1200, -400, 1100, -400
+            pin: 24, "PA2-IO/ADC/UART2-TX", "io", 1200, -500, 1100, -500
+            pin: 25, "PA0-IO/ADC/UART2-CTS/WKUP", "io", 1200, -700, 1100, -700
+            pin: 26, "PA1-IO/ADC/UART2-RTS", "io", 1200, -600, 1100, -600
+            pin: 27, "VCC", "power_input", -600, -900, -600, -800
+            pin: 28, "GND", "power_reference", 200, 800, 200, 700
+            label: params.refdes, -1050, -850, anchor="middle", vanchor="middle"
         params:
             description: "NEMEUS Modem dual-mode LoRa/SIGFOX"
             datasheet: "http://www.nemeus.fr/resources/uploads/2015/04/MM002-xx-EU_datasheet_v0.11.pdf"
@@ -1418,76 +1418,76 @@ def Particle_P1():
     return create component:
         pins: 67
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -1000, -1800, 2000, 3600
-            pin: 1, power, "GND", -900, 1900, -900, 1800
-            pin: 2, power, "VBAT_WL", 200, -1900, 200, -1800
-            pin: 3, power, "VBAT_WL", 300, -1900, 300, -1800
-            pin: 4, power, "GND", -800, 1900, -800, 1800
-            pin: 5, power, "VDDIO_3V3_WL", 0, -1900, 0, -1800
-            pin: 6, power, "GND", -700, 1900, -700, 1800
-            pin: 7, power, "WL_REG_ON", -500, -1900, -500, -1800
-            pin: 13, power, "GND", -600, 1900, -600, 1800
-            pin: 15, power, "GND", -500, 1900, -500, 1800
-            pin: 16, input, "WL_JTAG_TDI", 1100, -100, 1000, -100
-            pin: 17, input, "WL_JTAG_TCK", 1100, 0, 1000, 0
-            pin: 18, input, "WL_JTAG_~{TRST}", 1100, 100, 1000, 100
-            pin: 19, input, "WL_JTAG_TMS", 1100, 200, 1000, 200
-            pin: 20, input, "WL_JTAG_TDO", 1100, 300, 1000, 300
-            pin: 21, io, "MICRO_SPI1_MISO/PA6", -1100, 0, -1000, 0
-            pin: 22, io, "MICRO_SPI1_SCK/PA5", -1100, 100, -1000, 100
-            pin: 23, io, "MICRO_SPI1_MOSI/PA7", -1100, 200, -1000, 200
-            pin: 24, io, "MICRO_SPI1_SS/PA4", -1100, 300, -1000, 300
-            pin: 25, power, "GND", -400, 1900, -400, 1800
-            pin: 26, power, "VDD_3V3", -300, -1900, -300, -1800
-            pin: 27, power, "VDD_3V3", -200, -1900, -200, -1800
-            pin: 28, power, "GND", -300, 1900, -300, 1800
-            pin: 29, io, "MICRO_UART2_RTS/PA1", -1100, 800, -1000, 800
-            pin: 30, io, "MICRO_UART2_CTS/PA0", -1100, 900, -1000, 900
-            pin: 31, io, "MICRO_UART2_RXD/PA3", -1100, 1000, -1000, 1000
-            pin: 32, io, "MICRO_UART2_TXD/PA2", -1100, 1100, -1000, 1100
-            pin: 33, io, "TESTMODE", 1100, 1100, 1000, 1100
-            pin: 34, input, "MICRO_~{RST}", 1100, 1300, 1000, 1300
-            pin: 35, io, "MICRO_I2C1_SCL/PB6", -1100, 500, -1000, 500
-            pin: 36, io, "MICRO_I2C1_SDA/PB7", -1100, 600, -1000, 600
-            pin: 37, power, "GND", -200, 1900, -200, 1800
-            pin: 38, power, "VBAT_MICRO", 500, -1900, 500, -1800
-            pin: 39, power, "GND", -100, 1900, -100, 1800
-            pin: 40, io, "MICRO_GPIO_1/PB0", -1100, -1200, -1000, -1200
-            pin: 41, io, "MICRO_GPIO_2/PB1", -1100, -1100, -1000, -1100
-            pin: 42, io, "MICRO_GPIO_3/PC0", -1100, -1000, -1000, -1000
-            pin: 43, io, "MICRO_GPIO_5/PC3", -1100, -900, -1000, -900
-            pin: 44, io, "MICRO_GPIO_6/PC4", -1100, -800, -1000, -800
-            pin: 45, io, "MICRO_GPIO_7/PB5", -1100, -700, -1000, -700
-            pin: 46, io, "MICRO_GPIO_8/PC7", -1100, -600, -1000, -600
-            pin: 47, io, "MICRO_GPIO_9/PC13", -1100, -500, -1000, -500
-            pin: 48, io, "MICRO_GPIO_12/PC1", -1100, -400, -1000, -400
-            pin: 49, io, "MICRO_GPIO_13/PC2", -1100, -300, -1000, -300
-            pin: 50, io, "MICRO_GPIO_14/PC5", -1100, -200, -1000, -200
-            pin: 51, io, "MICRO_JTAG_~{TRST}/PB4", 1100, -700, 1000, -700
-            pin: 52, io, "MICRO_JTAG_TDO/PB3", 1100, -600, 1000, -600
-            pin: 53, io, "MICRO_JTAG_TDI/PA15", 1100, -500, 1000, -500
-            pin: 54, io, "MICRO_JTAG_TMS/PA13", 1100, -400, 1000, -400
-            pin: 55, io, "MICRO_JTAG_TCK/PA14", 1100, -300, 1000, -300
-            pin: 56, input, "BTCX_STATUS", 1100, 500, 1000, 500
-            pin: 57, input, "BTCX_RF_ACTIVE", 1100, 600, 1000, 600
-            pin: 58, output, "BTCX_TXCONF", 1100, 700, 1000, 700
-            pin: 59, power, "GND", 0, 1900, 0, 1800
-            pin: 60, input, "WL_SLEEP_CLK", 1100, 900, 1000, 900
-            pin: 61, io, "MICRO_UART1_RTS/PA12", 1100, -1200, 1000, -1200
-            pin: 62, io, "MICRO_UART1_CTS/PA11", 1100, -1100, 1000, -1100
-            pin: 63, io, "MICRO_UART1_RXD/PA10", 1100, -1000, 1000, -1000
-            pin: 64, io, "MICRO_UART1_TXD/PA9", 1100, -900, 1000, -900
-            pin: 65, power, "GND", 100, 1900, 100, 1800
-            pin: 66, power, "GND", 200, 1900, 200, 1800
-            pin: 67, power, "GND", 300, 1900, 300, 1800
-            pin: 68, power, "GND", 400, 1900, 400, 1800
-            pin: 69, power, "GND", 500, 1900, 500, 1800
-            pin: 70, power, "GND", 600, 1900, 600, 1800
-            pin: 71, power, "GND", 700, 1900, 700, 1800
-            pin: 72, power, "GND", 800, 1900, 800, 1800
-            pin: 73, power, "GND", 900, 1900, 900, 1800
-            label: params.refdes, -950, -1850, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -900, 1900, -900, 1800
+            pin: 2, "VBAT_WL", "power_input", 200, -1900, 200, -1800
+            pin: 3, "VBAT_WL", "power_input", 300, -1900, 300, -1800
+            pin: 4, "GND", "power_reference", -800, 1900, -800, 1800
+            pin: 5, "VDDIO_3V3_WL", "power_input", 0, -1900, 0, -1800
+            pin: 6, "GND", "power_reference", -700, 1900, -700, 1800
+            pin: 7, "WL_REG_ON", "power_input", -500, -1900, -500, -1800
+            pin: 13, "GND", "power_reference", -600, 1900, -600, 1800
+            pin: 15, "GND", "power_reference", -500, 1900, -500, 1800
+            pin: 16, "WL_JTAG_TDI", "input", 1100, -100, 1000, -100
+            pin: 17, "WL_JTAG_TCK", "input", 1100, 0, 1000, 0
+            pin: 18, "WL_JTAG_~{TRST}", "input", 1100, 100, 1000, 100
+            pin: 19, "WL_JTAG_TMS", "input", 1100, 200, 1000, 200
+            pin: 20, "WL_JTAG_TDO", "input", 1100, 300, 1000, 300
+            pin: 21, "MICRO_SPI1_MISO/PA6", "io", -1100, 0, -1000, 0
+            pin: 22, "MICRO_SPI1_SCK/PA5", "io", -1100, 100, -1000, 100
+            pin: 23, "MICRO_SPI1_MOSI/PA7", "io", -1100, 200, -1000, 200
+            pin: 24, "MICRO_SPI1_SS/PA4", "io", -1100, 300, -1000, 300
+            pin: 25, "GND", "power_reference", -400, 1900, -400, 1800
+            pin: 26, "VDD_3V3", "power_input", -300, -1900, -300, -1800
+            pin: 27, "VDD_3V3", "power_input", -200, -1900, -200, -1800
+            pin: 28, "GND", "power_reference", -300, 1900, -300, 1800
+            pin: 29, "MICRO_UART2_RTS/PA1", "io", -1100, 800, -1000, 800
+            pin: 30, "MICRO_UART2_CTS/PA0", "io", -1100, 900, -1000, 900
+            pin: 31, "MICRO_UART2_RXD/PA3", "io", -1100, 1000, -1000, 1000
+            pin: 32, "MICRO_UART2_TXD/PA2", "io", -1100, 1100, -1000, 1100
+            pin: 33, "TESTMODE", "io", 1100, 1100, 1000, 1100
+            pin: 34, "MICRO_~{RST}", "input", 1100, 1300, 1000, 1300
+            pin: 35, "MICRO_I2C1_SCL/PB6", "io", -1100, 500, -1000, 500
+            pin: 36, "MICRO_I2C1_SDA/PB7", "io", -1100, 600, -1000, 600
+            pin: 37, "GND", "power_reference", -200, 1900, -200, 1800
+            pin: 38, "VBAT_MICRO", "power_input", 500, -1900, 500, -1800
+            pin: 39, "GND", "power_reference", -100, 1900, -100, 1800
+            pin: 40, "MICRO_GPIO_1/PB0", "io", -1100, -1200, -1000, -1200
+            pin: 41, "MICRO_GPIO_2/PB1", "io", -1100, -1100, -1000, -1100
+            pin: 42, "MICRO_GPIO_3/PC0", "io", -1100, -1000, -1000, -1000
+            pin: 43, "MICRO_GPIO_5/PC3", "io", -1100, -900, -1000, -900
+            pin: 44, "MICRO_GPIO_6/PC4", "io", -1100, -800, -1000, -800
+            pin: 45, "MICRO_GPIO_7/PB5", "io", -1100, -700, -1000, -700
+            pin: 46, "MICRO_GPIO_8/PC7", "io", -1100, -600, -1000, -600
+            pin: 47, "MICRO_GPIO_9/PC13", "io", -1100, -500, -1000, -500
+            pin: 48, "MICRO_GPIO_12/PC1", "io", -1100, -400, -1000, -400
+            pin: 49, "MICRO_GPIO_13/PC2", "io", -1100, -300, -1000, -300
+            pin: 50, "MICRO_GPIO_14/PC5", "io", -1100, -200, -1000, -200
+            pin: 51, "MICRO_JTAG_~{TRST}/PB4", "io", 1100, -700, 1000, -700
+            pin: 52, "MICRO_JTAG_TDO/PB3", "io", 1100, -600, 1000, -600
+            pin: 53, "MICRO_JTAG_TDI/PA15", "io", 1100, -500, 1000, -500
+            pin: 54, "MICRO_JTAG_TMS/PA13", "io", 1100, -400, 1000, -400
+            pin: 55, "MICRO_JTAG_TCK/PA14", "io", 1100, -300, 1000, -300
+            pin: 56, "BTCX_STATUS", "input", 1100, 500, 1000, 500
+            pin: 57, "BTCX_RF_ACTIVE", "input", 1100, 600, 1000, 600
+            pin: 58, "BTCX_TXCONF", "output", 1100, 700, 1000, 700
+            pin: 59, "GND", "power_reference", 0, 1900, 0, 1800
+            pin: 60, "WL_SLEEP_CLK", "input", 1100, 900, 1000, 900
+            pin: 61, "MICRO_UART1_RTS/PA12", "io", 1100, -1200, 1000, -1200
+            pin: 62, "MICRO_UART1_CTS/PA11", "io", 1100, -1100, 1000, -1100
+            pin: 63, "MICRO_UART1_RXD/PA10", "io", 1100, -1000, 1000, -1000
+            pin: 64, "MICRO_UART1_TXD/PA9", "io", 1100, -900, 1000, -900
+            pin: 65, "GND", "power_reference", 100, 1900, 100, 1800
+            pin: 66, "GND", "power_reference", 200, 1900, 200, 1800
+            pin: 67, "GND", "power_reference", 300, 1900, 300, 1800
+            pin: 68, "GND", "power_reference", 400, 1900, 400, 1800
+            pin: 69, "GND", "power_reference", 500, 1900, 500, 1800
+            pin: 70, "GND", "power_reference", 600, 1900, 600, 1800
+            pin: 71, "GND", "power_reference", 700, 1900, 700, 1800
+            pin: 72, "GND", "power_reference", 800, 1900, 800, 1800
+            pin: 73, "GND", "power_reference", 900, 1900, 900, 1800
+            label: params.refdes, -950, -1850, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:Particle_P1"
             description: "Wi-Fi module, 1MB flash, 128KB RAM"
@@ -1500,37 +1500,37 @@ def RAK3172NegativexxNegative8NegativeSMNegativexI():
     return create component:
         pins: 28
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -1000, 1400, 2000
-            pin: 1, io, "UART2_RX/PA3", 800, -300, 700, -300
-            pin: 2, io, "UART2_TX/PA2", 800, -400, 700, -400
-            pin: 3, io, "PA15/PIN_A4", 800, 900, 700, 900
-            pin: 4, io, "PB6/UART1_TX", -800, -200, -700, -200
-            pin: 5, io, "PB7/UART1_RX", -800, -100, -700, -100
-            pin: 6, io, "PA1", 800, -500, 700, -500
-            pin: 7, io, "PA13/SWDIO", 800, 700, 700, 700
-            pin: 8, io, "PA14/SWCLK", 800, 800, 700, 800
-            pin: 9, io, "PA12/SCL", 800, 600, 700, 600
-            pin: 10, io, "PA11/SDA", 800, 500, 700, 500
-            pin: 11, power, "GND", 0, 1100, 0, 1000
-            pin: 12, "RF", 800, -900, 700, -900
-            pin: 13, io, "PA7/SPI1_MOSI", 800, 100, 700, 100
-            pin: 14, io, "PA6/SPI1_MISO", 800, 0, 700, 0
-            pin: 15, io, "PA5/SPI1_CLK", 800, -100, 700, -100
-            pin: 16, io, "PA4/~{SPI1_SS}", 800, -200, 700, -200
-            pin: 19, io, "PA8", 800, 200, 700, 200
-            pin: 20, io, "PA9", 800, 300, 700, 300
-            pin: 21, input, "BOOT0", -800, -800, -700, -800
-            pin: 22, "~{RST}", -800, -900, -700, -900
-            pin: 24, power, "VDD", 0, -1100, 0, -1000
-            pin: 25, io, "PA10/PIN_A3", 800, 400, 700, 400
-            pin: 26, io, "PB2/PIN_A2", -800, -600, -700, -600
-            pin: 27, io, "PB12", -800, 0, -700, 0
-            pin: 29, io, "PA0", 800, -600, 700, -600
-            pin: 30, io, "PB5", -800, -300, -700, -300
-            pin: 31, io, "PB4/PIN_A1", -800, -400, -700, -400
-            pin: 32, io, "PB3/PIN_A0", -800, -500, -700, -500
-            label: params.refdes, -700, -1030, anchor="center", vanchor="center"
+            pin: 1, "UART2_RX/PA3", "io", 800, -300, 700, -300
+            pin: 2, "UART2_TX/PA2", "io", 800, -400, 700, -400
+            pin: 3, "PA15/PIN_A4", "io", 800, 900, 700, 900
+            pin: 4, "PB6/UART1_TX", "io", -800, -200, -700, -200
+            pin: 5, "PB7/UART1_RX", "io", -800, -100, -700, -100
+            pin: 6, "PA1", "io", 800, -500, 700, -500
+            pin: 7, "PA13/SWDIO", "io", 800, 700, 700, 700
+            pin: 8, "PA14/SWCLK", "io", 800, 800, 700, 800
+            pin: 9, "PA12/SCL", "io", 800, 600, 700, 600
+            pin: 10, "PA11/SDA", "io", 800, 500, 700, 500
+            pin: 11, "GND", "power_reference", 0, 1100, 0, 1000
+            pin: 12, "RF", "passive", 800, -900, 700, -900
+            pin: 13, "PA7/SPI1_MOSI", "io", 800, 100, 700, 100
+            pin: 14, "PA6/SPI1_MISO", "io", 800, 0, 700, 0
+            pin: 15, "PA5/SPI1_CLK", "io", 800, -100, 700, -100
+            pin: 16, "PA4/~{SPI1_SS}", "io", 800, -200, 700, -200
+            pin: 19, "PA8", "io", 800, 200, 700, 200
+            pin: 20, "PA9", "io", 800, 300, 700, 300
+            pin: 21, "BOOT0", "input", -800, -800, -700, -800
+            pin: 22, "~{RST}", "passive", -800, -900, -700, -900
+            pin: 24, "VDD", "power_input", 0, -1100, 0, -1000
+            pin: 25, "PA10/PIN_A3", "io", 800, 400, 700, 400
+            pin: 26, "PB2/PIN_A2", "io", -800, -600, -700, -600
+            pin: 27, "PB12", "io", -800, 0, -700, 0
+            pin: 29, "PA0", "io", 800, -600, 700, -600
+            pin: 30, "PB5", "io", -800, -300, -700, -300
+            pin: 31, "PB4/PIN_A1", "io", -800, -400, -700, -400
+            pin: 32, "PB3/PIN_A0", "io", -800, -500, -700, -500
+            label: params.refdes, -700, -1030, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:RAK3172"
             description: "LoRa Module, STM32WLE5, RU864/IN865/EU868, RAKwireless"
@@ -1543,26 +1543,26 @@ def RAK4200():
     return create component:
         pins: 17
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -700, -800, 1400, 1600
-            pin: 1, io, "PA3/UART2_RX", -800, -400, -700, -400
-            pin: 2, io, "PA2/UART2_TX", -800, -500, -700, -500
-            pin: 3, io, "PA1/UART2_DE", -800, -600, -700, -600
-            pin: 4, io, "PA9/UART1_TX", -800, 0, -700, 0
-            pin: 5, io, "PA10/UART1_RX", -800, 100, -700, 100
-            pin: 6, io, "PA12/UART1_DE", -800, 200, -700, 200
-            pin: 7, io, "PA13/SWDIO", -800, 300, -700, 300
-            pin: 8, io, "PA14/SWCLK", -800, 400, -700, 400
-            pin: 9, io, "I2C_SCL/PB6", 800, -600, 700, -600
-            pin: 10, io, "I2C_SDA/PB7", 800, -500, 700, -500
-            pin: 11, power, "GND", 0, 900, 0, 800
-            pin: 12, "RF", 800, 600, 700, 600
-            pin: 15, io, "PA5/SPI_CLK", -800, -300, -700, -300
-            pin: 16, io, "PA6/SPI_MISO", -800, -200, -700, -200
-            pin: 17, io, "PA7/SPI_MOSI", -800, -100, -700, -100
-            pin: 18, io, "~{MCU_NRESET}", -800, 600, -700, 600
-            pin: 20, power, "VDD", 0, -900, 0, -800
-            label: params.refdes, 0, -1100, anchor="center", vanchor="center"
+            pin: 1, "PA3/UART2_RX", "io", -800, -400, -700, -400
+            pin: 2, "PA2/UART2_TX", "io", -800, -500, -700, -500
+            pin: 3, "PA1/UART2_DE", "io", -800, -600, -700, -600
+            pin: 4, "PA9/UART1_TX", "io", -800, 0, -700, 0
+            pin: 5, "PA10/UART1_RX", "io", -800, 100, -700, 100
+            pin: 6, "PA12/UART1_DE", "io", -800, 200, -700, 200
+            pin: 7, "PA13/SWDIO", "io", -800, 300, -700, 300
+            pin: 8, "PA14/SWCLK", "io", -800, 400, -700, 400
+            pin: 9, "I2C_SCL/PB6", "io", 800, -600, 700, -600
+            pin: 10, "I2C_SDA/PB7", "io", 800, -500, 700, -500
+            pin: 11, "GND", "power_reference", 0, 900, 0, 800
+            pin: 12, "RF", "passive", 800, 600, 700, 600
+            pin: 15, "PA5/SPI_CLK", "io", -800, -300, -700, -300
+            pin: 16, "PA6/SPI_MISO", "io", -800, -200, -700, -200
+            pin: 17, "PA7/SPI_MOSI", "io", -800, -100, -700, -100
+            pin: 18, "~{MCU_NRESET}", "io", -800, 600, -700, 600
+            pin: 20, "VDD", "power_input", 0, -900, 0, -800
+            label: params.refdes, 0, -1100, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:RAK4200"
             description: "LoRa Module, STM32L071,  RAKwireless"
@@ -1575,35 +1575,35 @@ def RAK811NegativeHFNegativeEU868():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "GND", 0, 900, 0, 800
-            pin: 2, io, "PB12", 600, 100, 500, 100
-            pin: 3, io, "PB14", 600, 200, 500, 200
-            pin: 4, io, "PB15", 600, 300, 500, 300
-            pin: 5, io, "PA8", -600, -400, -500, -400
-            pin: 6, io, "PA9/USART1_TX", -600, -300, -500, -300
-            pin: 7, io, "PA10/USART1_RX", -600, -200, -500, -200
-            pin: 8, io, "PA12", -600, -100, -500, -100
-            pin: 9, io, "PB4", 600, -500, 500, -500
-            pin: 10, io, "PA13", -600, 0, -500, 0
-            pin: 11, power, "VCC", 0, -900, 0, -800
-            pin: 13, io, "PA14", -600, 100, -500, 100
-            pin: 14, io, "PA15", -600, 200, -500, 200
-            pin: 15, io, "PB3", 600, -600, 500, -600
-            pin: 16, io, "PB5", 600, -400, 500, -400
-            pin: 17, input, "BOOT0", -600, 700, -500, 700
-            pin: 18, io, "PB8", 600, -300, 500, -300
-            pin: 19, io, "PB9", 600, -200, 500, -200
-            pin: 20, io, "PA2", -600, -500, -500, -500
-            pin: 22, io, "PA1", -600, -600, -500, -600
-            pin: 23, io, "PA0", -600, -700, -500, -700
-            pin: 24, input, "~{RST}", -600, 500, -500, 500
-            pin: 25, io, "PB10", 600, -100, 500, -100
-            pin: 26, io, "PB11", 600, 0, 500, 0
-            pin: 27, io, "PB2", 600, -700, 500, -700
-            pin: 33, "RF_OUT", 600, 500, 500, 500
-            label: params.refdes, 0, -1250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 900, 0, 800
+            pin: 2, "PB12", "io", 600, 100, 500, 100
+            pin: 3, "PB14", "io", 600, 200, 500, 200
+            pin: 4, "PB15", "io", 600, 300, 500, 300
+            pin: 5, "PA8", "io", -600, -400, -500, -400
+            pin: 6, "PA9/USART1_TX", "io", -600, -300, -500, -300
+            pin: 7, "PA10/USART1_RX", "io", -600, -200, -500, -200
+            pin: 8, "PA12", "io", -600, -100, -500, -100
+            pin: 9, "PB4", "io", 600, -500, 500, -500
+            pin: 10, "PA13", "io", -600, 0, -500, 0
+            pin: 11, "VCC", "power_input", 0, -900, 0, -800
+            pin: 13, "PA14", "io", -600, 100, -500, 100
+            pin: 14, "PA15", "io", -600, 200, -500, 200
+            pin: 15, "PB3", "io", 600, -600, 500, -600
+            pin: 16, "PB5", "io", 600, -400, 500, -400
+            pin: 17, "BOOT0", "input", -600, 700, -500, 700
+            pin: 18, "PB8", "io", 600, -300, 500, -300
+            pin: 19, "PB9", "io", 600, -200, 500, -200
+            pin: 20, "PA2", "io", -600, -500, -500, -500
+            pin: 22, "PA1", "io", -600, -600, -500, -600
+            pin: 23, "PA0", "io", -600, -700, -500, -700
+            pin: 24, "~{RST}", "input", -600, 500, -500, 500
+            pin: 25, "PB10", "io", 600, -100, 500, -100
+            pin: 26, "PB11", "io", 600, 0, 500, 0
+            pin: 27, "PB2", "io", 600, -700, 500, -700
+            pin: 33, "RF_OUT", "passive", 600, 500, 500, 500
+            label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:RAK811"
             description: "LoRa Module, STM32L151, EU868, RAKwireless"
@@ -1616,35 +1616,35 @@ def RAK811NegativeLFNegativeEU433():
     return create component:
         pins: 26
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -800, 1000, 1600
-            pin: 1, power, "GND", 0, 900, 0, 800
-            pin: 2, io, "PB12", 600, -100, 500, -100
-            pin: 3, io, "PB14", 600, 100, 500, 100
-            pin: 4, io, "PB15", 600, 200, 500, 200
-            pin: 5, io, "PB13", 600, 0, 500, 0
-            pin: 6, io, "PA9/USART1_TX", -600, -300, -500, -300
-            pin: 7, io, "PA10/USART1_RX", -600, -200, -500, -200
-            pin: 8, io, "PA12", -600, 0, -500, 0
-            pin: 9, io, "PA11", -600, -100, -500, -100
-            pin: 10, io, "PA13", -600, 100, -500, 100
-            pin: 11, power, "VCC", 0, -900, 0, -800
-            pin: 13, io, "PA14", -600, 200, -500, 200
-            pin: 14, io, "PA15", -600, 300, -500, 300
-            pin: 15, io, "PA3", -600, -400, -500, -400
-            pin: 16, io, "PB5", 600, -600, 500, -600
-            pin: 17, input, "BOOT0", -600, 700, -500, 700
-            pin: 18, io, "PB6", 600, -500, 500, -500
-            pin: 19, io, "PB7", 600, -400, 500, -400
-            pin: 20, io, "PA2", -600, -500, -500, -500
-            pin: 22, io, "PA1", -600, -600, -500, -600
-            pin: 23, io, "PA0", -600, -700, -500, -700
-            pin: 24, input, "~{RST}", -600, 500, -500, 500
-            pin: 25, io, "PB10", 600, -300, 500, -300
-            pin: 26, io, "PB11", 600, -200, 500, -200
-            pin: 27, io, "PB2", 600, -700, 500, -700
-            pin: 33, "RF_OUT", 600, 500, 500, 500
-            label: params.refdes, 0, -1250, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", 0, 900, 0, 800
+            pin: 2, "PB12", "io", 600, -100, 500, -100
+            pin: 3, "PB14", "io", 600, 100, 500, 100
+            pin: 4, "PB15", "io", 600, 200, 500, 200
+            pin: 5, "PB13", "io", 600, 0, 500, 0
+            pin: 6, "PA9/USART1_TX", "io", -600, -300, -500, -300
+            pin: 7, "PA10/USART1_RX", "io", -600, -200, -500, -200
+            pin: 8, "PA12", "io", -600, 0, -500, 0
+            pin: 9, "PA11", "io", -600, -100, -500, -100
+            pin: 10, "PA13", "io", -600, 100, -500, 100
+            pin: 11, "VCC", "power_input", 0, -900, 0, -800
+            pin: 13, "PA14", "io", -600, 200, -500, 200
+            pin: 14, "PA15", "io", -600, 300, -500, 300
+            pin: 15, "PA3", "io", -600, -400, -500, -400
+            pin: 16, "PB5", "io", 600, -600, 500, -600
+            pin: 17, "BOOT0", "input", -600, 700, -500, 700
+            pin: 18, "PB6", "io", 600, -500, 500, -500
+            pin: 19, "PB7", "io", 600, -400, 500, -400
+            pin: 20, "PA2", "io", -600, -500, -500, -500
+            pin: 22, "PA1", "io", -600, -600, -500, -600
+            pin: 23, "PA0", "io", -600, -700, -500, -700
+            pin: 24, "~{RST}", "input", -600, 500, -500, 500
+            pin: 25, "PB10", "io", 600, -300, 500, -300
+            pin: 26, "PB11", "io", 600, -200, 500, -200
+            pin: 27, "PB2", "io", 600, -700, 500, -700
+            pin: 33, "RF_OUT", "passive", 600, 500, 500, 500
+            label: params.refdes, 0, -1250, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:RAK811"
             description: "LoRa Module, STM32L151, EU433, RAKwireless"
@@ -1657,23 +1657,23 @@ def RFM69HW():
     return create component:
         pins: 14
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 800
-            pin: 1, input, "RESET", -500, 200, -400, 200
-            pin: 2, io, "DIO0", 500, -200, 400, -200
-            pin: 3, io, "DIO1", 500, -100, 400, -100
-            pin: 4, io, "DIO2", 500, 0, 400, 0
-            pin: 5, io, "DIO3", 500, 100, 400, 100
-            pin: 6, io, "DIO4", 500, 200, 400, 200
-            pin: 7, io, "DIO5", 500, 300, 400, 300
-            pin: 8, power, "3.3V", 0, -500, 0, -400
-            pin: 9, power, "GND", 100, 500, 100, 400
-            pin: 10, output, "ANA", 500, -300, 400, -300
-            pin: 12, input, "SCK", -500, -300, -400, -300
-            pin: 13, output, "MISO", -500, -200, -400, -200
-            pin: 14, input, "MOSI", -500, -100, -400, -100
-            pin: 15, input, "NSS", -500, 0, -400, 0
-            label: params.refdes, -150, -450, anchor="center", vanchor="center"
+            pin: 1, "RESET", "input", -500, 200, -400, 200
+            pin: 2, "DIO0", "io", 500, -200, 400, -200
+            pin: 3, "DIO1", "io", 500, -100, 400, -100
+            pin: 4, "DIO2", "io", 500, 0, 400, 0
+            pin: 5, "DIO3", "io", 500, 100, 400, 100
+            pin: 6, "DIO4", "io", 500, 200, 400, 200
+            pin: 7, "DIO5", "io", 500, 300, 400, 300
+            pin: 8, "3.3V", "power_input", 0, -500, 0, -400
+            pin: 9, "GND", "power_reference", 100, 500, 100, 400
+            pin: 10, "ANA", "output", 500, -300, 400, -300
+            pin: 12, "SCK", "input", -500, -300, -400, -300
+            pin: 13, "MISO", "output", -500, -200, -400, -200
+            pin: 14, "MOSI", "input", -500, -100, -400, -100
+            pin: 15, "NSS", "input", -500, 0, -400, 0
+            label: params.refdes, -150, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:HOPERF_RFM69HW"
             description: "ISM Radio Transceiver Module, SPI interface"
@@ -1686,25 +1686,25 @@ def RFM95WNegative868S2():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -400, -400, 800, 900
-            pin: 1, power, "GND", -100, 600, -100, 500
-            pin: 2, output, "MISO", -500, -100, -400, -100
-            pin: 3, input, "MOSI", -500, -200, -400, -200
-            pin: 4, input, "SCK", -500, -300, -400, -300
-            pin: 5, input, "NSS", -500, 0, -400, 0
-            pin: 6, io, "RESET", -500, 200, -400, 200
-            pin: 7, io, "DIO5", 500, -100, 400, -100
-            pin: 8, power, "GND", 0, 600, 0, 500
-            pin: 9, io, "ANT", 500, -300, 400, -300
-            pin: 10, power, "GND", 100, 600, 100, 500
-            pin: 11, io, "DIO3", 500, 100, 400, 100
-            pin: 12, io, "DIO4", 500, 0, 400, 0
-            pin: 13, power, "3.3V", 0, -500, 0, -400
-            pin: 14, io, "DIO0", 500, 400, 400, 400
-            pin: 15, io, "DIO1", 500, 300, 400, 300
-            pin: 16, io, "DIO2", 500, 200, 400, 200
-            label: params.refdes, -410, -460, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -100, 600, -100, 500
+            pin: 2, "MISO", "output", -500, -100, -400, -100
+            pin: 3, "MOSI", "input", -500, -200, -400, -200
+            pin: 4, "SCK", "input", -500, -300, -400, -300
+            pin: 5, "NSS", "input", -500, 0, -400, 0
+            pin: 6, "RESET", "io", -500, 200, -400, 200
+            pin: 7, "DIO5", "io", 500, -100, 400, -100
+            pin: 8, "GND", "power_reference", 0, 600, 0, 500
+            pin: 9, "ANT", "io", 500, -300, 400, -300
+            pin: 10, "GND", "power_reference", 100, 600, 100, 500
+            pin: 11, "DIO3", "io", 500, 100, 400, 100
+            pin: 12, "DIO4", "io", 500, 0, 400, 0
+            pin: 13, "3.3V", "power_input", 0, -500, 0, -400
+            pin: 14, "DIO0", "io", 500, 400, 400, 400
+            pin: 15, "DIO1", "io", 500, 300, 400, 300
+            pin: 16, "DIO2", "io", 500, 200, 400, 200
+            label: params.refdes, -410, -460, anchor="middle", vanchor="middle"
         params:
             description: "Low power long range transceiver module, SPI and parallel interface, 868 MHz, spreading factor 6 to12, bandwidth 7.8 to 500kHz, -111 to -148 dBm, SMD-16, DIP-16"
             datasheet: "https://www.hoperf.com/data/upload/portal/20181127/5bfcbea20e9ef.pdf"
@@ -1717,87 +1717,87 @@ def STM32WB5MMG():
         pins: 80
         display: create graphic (params):
             rect: -400, -2300, 800, 4600
-            pin: 1, io, "PA2", 500, -1600, 400, -1600
-            pin: 2, io, "PA1", 500, -1700, 400, -1700
-            pin: 3, io, "PA0", 500, -1800, 400, -1800
-            pin: 4, input, "VREF", -200, -2400, -200, -2300
-            pin: 5, power, "VSS", 0, 2400, 0, 2300
-            pin: 6, power, "VDDA", -100, -2400, -100, -2300
-            pin: 7, io, "PC3", -500, 1200, -400, 1200
-            pin: 8, io, "PC2", -500, 1100, -400, 1100
-            pin: 9, io, "PC1", -500, 1000, -400, 1000
-            pin: 10, input, "NRST", 500, 2000, 400, 2000
-            pin: 11, io, "PB9", 500, 800, 400, 800
-            pin: 12, io, "PC0", -500, 900, -400, 900
-            pin: 13, io, "PH3-BOOT0", -500, -1800, -400, -1800
-            pin: 14, io, "PB8", 500, 700, 400, 700
-            pin: 15, power, "VBAT", 0, -2400, 0, -2300
-            pin: 16, power, "VSSSMPS", 100, 2400, 100, 2300
-            pin: 17, power, "VDDSMPS", 100, -2400, 100, -2300
-            pin: 18, io, "PB7", 500, 600, 400, 600
-            pin: 19, io, "PB5", 500, 400, 400, 400
-            pin: 20, io, "PB4", 500, 300, 400, 300
-            pin: 21, io, "PB3", 500, 200, 400, 200
-            pin: 22, io, "PC10", -500, 1900, -400, 1900
-            pin: 23, io, "PC11", -500, 2000, -400, 2000
-            pin: 24, io, "PC12", -500, 2100, -400, 2100
-            pin: 25, io, "PA13", 500, -500, 400, -500
-            pin: 26, io, "PA14", 500, -400, 400, -400
-            pin: 27, io, "PA15", 500, -300, 400, -300
-            pin: 28, io, "PA10", 500, -800, 400, -800
-            pin: 29, io, "PA12", 500, -600, 400, -600
-            pin: 30, io, "PA11", 500, -700, 400, -700
-            pin: 32, power, "VDDUSB", 200, -2400, 200, -2300
-            pin: 33, io, "PD0", -500, -800, -400, -800
-            pin: 34, io, "PD1", -500, -700, -400, -700
-            pin: 35, io, "PB13", 500, 1200, 400, 1200
-            pin: 36, io, "PC6", -500, 1500, -400, 1500
-            pin: 37, io, "PB14", 500, 1300, 400, 1300
-            pin: 38, io, "PB15", 500, 1400, 400, 1400
-            pin: 39, io, "PB6", 500, 500, 400, 500
-            pin: 40, io, "PC13", -500, 2200, -400, 2200
-            pin: 41, io, "PB12", 500, 1100, 400, 1100
-            pin: 42, io, "PE4", -500, -1400, -400, -1400
-            pin: 43, io, "PB1", 500, 0, 400, 0
-            pin: 44, io, "PB0", 500, -100, 400, -100
-            pin: 45, io, "PC5", -500, 1400, -400, 1400
-            pin: 46, io, "PB11", 500, 1000, 400, 1000
-            pin: 47, io, "PB10", 500, 900, 400, 900
-            pin: 48, io, "PB2", 500, 100, 400, 100
-            pin: 49, io, "PC4", -500, 1300, -400, 1300
-            pin: 50, io, "PA8", 500, -1000, 400, -1000
-            pin: 51, io, "PA9", 500, -900, 400, -900
-            pin: 52, io, "PA7", 500, -1100, 400, -1100
-            pin: 53, io, "PA6", 500, -1200, 400, -1200
-            pin: 54, io, "PA5", 500, -1300, 400, -1300
-            pin: 55, io, "PA4", 500, -1400, 400, -1400
-            pin: 56, io, "PA3", 500, -1500, 400, -1500
-            pin: 58, "ANT_IN", 500, 1600, 400, 1600
-            pin: 59, "RF_OUT", 500, 1700, 400, 1700
-            pin: 61, io, "PH0", -500, -1600, -400, -1600
-            pin: 62, io, "PH1", -500, -1700, -400, -1700
-            pin: 63, io, "PD14", -500, 600, -400, 600
-            pin: 64, io, "PE1", -500, -1100, -400, -1100
-            pin: 65, io, "PD13", -500, 500, -400, 500
-            pin: 66, io, "PD12", -500, 400, -400, 400
-            pin: 67, io, "PD7", -500, -100, -400, -100
-            pin: 68, io, "PD2", -500, -600, -400, -600
-            pin: 69, io, "PC9", -500, 1800, -400, 1800
-            pin: 70, io, "PD3", -500, -500, -400, -500
-            pin: 71, io, "PC7", -500, 1600, -400, 1600
-            pin: 72, io, "PE3", -500, -1300, -400, -1300
-            pin: 73, io, "PD4", -500, -400, -400, -400
-            pin: 74, io, "PD9", -500, 100, -400, 100
-            pin: 75, io, "PD8", -500, 0, -400, 0
-            pin: 76, io, "PD15", -500, 700, -400, 700
-            pin: 77, io, "PD10", -500, 200, -400, 200
-            pin: 78, io, "PE2", -500, -1200, -400, -1200
-            pin: 79, io, "PE0", -500, -1000, -400, -1000
-            pin: 80, io, "PD5", -500, -300, -400, -300
-            pin: 81, io, "PD6", -500, -200, -400, -200
-            pin: 82, io, "PD11", -500, 300, -400, 300
-            pin: 83, io, "PC8", -500, 1700, -400, 1700
-            label: params.refdes, 300, -2350, anchor="center", vanchor="center"
+            pin: 1, "PA2", "io", 500, -1600, 400, -1600
+            pin: 2, "PA1", "io", 500, -1700, 400, -1700
+            pin: 3, "PA0", "io", 500, -1800, 400, -1800
+            pin: 4, "VREF", "input", -200, -2400, -200, -2300
+            pin: 5, "VSS", "power_reference", 0, 2400, 0, 2300
+            pin: 6, "VDDA", "power_input", -100, -2400, -100, -2300
+            pin: 7, "PC3", "io", -500, 1200, -400, 1200
+            pin: 8, "PC2", "io", -500, 1100, -400, 1100
+            pin: 9, "PC1", "io", -500, 1000, -400, 1000
+            pin: 10, "NRST", "input", 500, 2000, 400, 2000
+            pin: 11, "PB9", "io", 500, 800, 400, 800
+            pin: 12, "PC0", "io", -500, 900, -400, 900
+            pin: 13, "PH3-BOOT0", "io", -500, -1800, -400, -1800
+            pin: 14, "PB8", "io", 500, 700, 400, 700
+            pin: 15, "VBAT", "power_input", 0, -2400, 0, -2300
+            pin: 16, "VSSSMPS", "power_reference", 100, 2400, 100, 2300
+            pin: 17, "VDDSMPS", "power_input", 100, -2400, 100, -2300
+            pin: 18, "PB7", "io", 500, 600, 400, 600
+            pin: 19, "PB5", "io", 500, 400, 400, 400
+            pin: 20, "PB4", "io", 500, 300, 400, 300
+            pin: 21, "PB3", "io", 500, 200, 400, 200
+            pin: 22, "PC10", "io", -500, 1900, -400, 1900
+            pin: 23, "PC11", "io", -500, 2000, -400, 2000
+            pin: 24, "PC12", "io", -500, 2100, -400, 2100
+            pin: 25, "PA13", "io", 500, -500, 400, -500
+            pin: 26, "PA14", "io", 500, -400, 400, -400
+            pin: 27, "PA15", "io", 500, -300, 400, -300
+            pin: 28, "PA10", "io", 500, -800, 400, -800
+            pin: 29, "PA12", "io", 500, -600, 400, -600
+            pin: 30, "PA11", "io", 500, -700, 400, -700
+            pin: 32, "VDDUSB", "power_input", 200, -2400, 200, -2300
+            pin: 33, "PD0", "io", -500, -800, -400, -800
+            pin: 34, "PD1", "io", -500, -700, -400, -700
+            pin: 35, "PB13", "io", 500, 1200, 400, 1200
+            pin: 36, "PC6", "io", -500, 1500, -400, 1500
+            pin: 37, "PB14", "io", 500, 1300, 400, 1300
+            pin: 38, "PB15", "io", 500, 1400, 400, 1400
+            pin: 39, "PB6", "io", 500, 500, 400, 500
+            pin: 40, "PC13", "io", -500, 2200, -400, 2200
+            pin: 41, "PB12", "io", 500, 1100, 400, 1100
+            pin: 42, "PE4", "io", -500, -1400, -400, -1400
+            pin: 43, "PB1", "io", 500, 0, 400, 0
+            pin: 44, "PB0", "io", 500, -100, 400, -100
+            pin: 45, "PC5", "io", -500, 1400, -400, 1400
+            pin: 46, "PB11", "io", 500, 1000, 400, 1000
+            pin: 47, "PB10", "io", 500, 900, 400, 900
+            pin: 48, "PB2", "io", 500, 100, 400, 100
+            pin: 49, "PC4", "io", -500, 1300, -400, 1300
+            pin: 50, "PA8", "io", 500, -1000, 400, -1000
+            pin: 51, "PA9", "io", 500, -900, 400, -900
+            pin: 52, "PA7", "io", 500, -1100, 400, -1100
+            pin: 53, "PA6", "io", 500, -1200, 400, -1200
+            pin: 54, "PA5", "io", 500, -1300, 400, -1300
+            pin: 55, "PA4", "io", 500, -1400, 400, -1400
+            pin: 56, "PA3", "io", 500, -1500, 400, -1500
+            pin: 58, "ANT_IN", "passive", 500, 1600, 400, 1600
+            pin: 59, "RF_OUT", "passive", 500, 1700, 400, 1700
+            pin: 61, "PH0", "io", -500, -1600, -400, -1600
+            pin: 62, "PH1", "io", -500, -1700, -400, -1700
+            pin: 63, "PD14", "io", -500, 600, -400, 600
+            pin: 64, "PE1", "io", -500, -1100, -400, -1100
+            pin: 65, "PD13", "io", -500, 500, -400, 500
+            pin: 66, "PD12", "io", -500, 400, -400, 400
+            pin: 67, "PD7", "io", -500, -100, -400, -100
+            pin: 68, "PD2", "io", -500, -600, -400, -600
+            pin: 69, "PC9", "io", -500, 1800, -400, 1800
+            pin: 70, "PD3", "io", -500, -500, -400, -500
+            pin: 71, "PC7", "io", -500, 1600, -400, 1600
+            pin: 72, "PE3", "io", -500, -1300, -400, -1300
+            pin: 73, "PD4", "io", -500, -400, -400, -400
+            pin: 74, "PD9", "io", -500, 100, -400, 100
+            pin: 75, "PD8", "io", -500, 0, -400, 0
+            pin: 76, "PD15", "io", -500, 700, -400, 700
+            pin: 77, "PD10", "io", -500, 200, -400, 200
+            pin: 78, "PE2", "io", -500, -1200, -400, -1200
+            pin: 79, "PE0", "io", -500, -1000, -400, -1000
+            pin: 80, "PD5", "io", -500, -300, -400, -300
+            pin: 81, "PD6", "io", -500, -200, -400, -200
+            pin: 82, "PD11", "io", -500, 300, -400, 300
+            pin: 83, "PC8", "io", -500, 1700, -400, 1700
+            label: params.refdes, 300, -2350, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:ST-SiP-LGA-86-11x7.3mm"
             description: "ST Microelectronics STM32WB55VG ARM Cortex Bluetooth Low Energy 5.0, Zigbee and 802.15.4 module, 1 MB Flash, 256kb RAM, Fully integrated BOM"
@@ -1810,18 +1810,18 @@ def TD1205():
     return create component:
         pins: 9
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -400, 1000, 700
-            pin: 1, power, "BAT-", -200, 400, -200, 300
-            pin: 2, power, "BAT+", -200, -500, -200, -400
-            pin: 3, power, "VDD", -100, -500, -100, -400
-            pin: 4, power, "GND", -100, 400, -100, 300
-            pin: 5, input, "~{RST}", 600, -100, 500, -100
-            pin: 6, io, "UART-TX", 600, 100, 500, 100
-            pin: 7, io, "UART-RX", 600, 200, 500, 200
-            pin: 8, io, "DB2-SWDIO", 600, -300, 500, -300
-            pin: 9, io, "DB3-SWCLK", 600, -200, 500, -200
-            label: params.refdes, -450, -450, anchor="center", vanchor="center"
+            pin: 1, "BAT-", "power_input", -200, 400, -200, 300
+            pin: 2, "BAT+", "power_input", -200, -500, -200, -400
+            pin: 3, "VDD", "power_input", -100, -500, -100, -400
+            pin: 4, "GND", "power_reference", -100, 400, -100, 300
+            pin: 5, "~{RST}", "input", 600, -100, 500, -100
+            pin: 6, "UART-TX", "io", 600, 100, 500, 100
+            pin: 7, "UART-RX", "io", 600, 200, 500, 200
+            pin: 8, "DB2-SWDIO", "io", 600, -300, 500, -300
+            pin: 9, "DB3-SWCLK", "io", 600, -200, 500, -200
+            label: params.refdes, -450, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:TD1205"
             description: "High-Performance, Low-Current SIGFOX™ Gateway And GPS Receiver With Integrated Antennas"
@@ -1834,34 +1834,34 @@ def TD1208():
     return create component:
         pins: 25
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -500, -700, 1000, 1500
-            pin: 1, power, "GND", -300, 900, -300, 800
-            pin: 2, power, "GND", -200, 900, -200, 800
-            pin: 3, "Reserved", -600, -500, -500, -500
-            pin: 4, io, "USR4", 600, -100, 500, -100
-            pin: 5, io, "DB3-SWCLK", -600, -200, -500, -200
-            pin: 6, io, "DB2-SWDIO", -600, -300, -500, -300
-            pin: 7, io, "SDA", -600, 400, -500, 400
-            pin: 8, io, "SCL", -600, 500, -500, 500
-            pin: 9, power, "VDD", 0, -800, 0, -700
-            pin: 10, io, "USR2", 600, -300, 500, -300
-            pin: 11, power, "GND", -100, 900, -100, 800
-            pin: 12, power, "GND", 0, 900, 0, 800
-            pin: 13, io, "USR3", 600, -200, 500, -200
-            pin: 14, input, "~{RST}", -600, -100, -500, -100
-            pin: 15, io, "DAC0", 600, 100, 500, 100
-            pin: 16, io, "USR0", 600, -500, 500, -500
-            pin: 17, io, "USR1", 600, -400, 500, -400
-            pin: 18, io, "UART-TX", -600, 100, -500, 100
-            pin: 19, io, "UART-RX", -600, 200, -500, 200
-            pin: 20, io, "ADC0", 600, 0, 500, 0
-            pin: 21, io, "TIM2", 600, 200, 500, 200
-            pin: 22, power, "GND", 100, 900, 100, 800
-            pin: 23, power, "RF_GND", 200, 900, 200, 800
-            pin: 24, io, "RF", 600, 400, 500, 400
-            pin: 25, power, "RF_GND", 300, 900, 300, 800
-            label: params.refdes, -450, -750, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -300, 900, -300, 800
+            pin: 2, "GND", "power_reference", -200, 900, -200, 800
+            pin: 3, "Reserved", "any", -600, -500, -500, -500
+            pin: 4, "USR4", "io", 600, -100, 500, -100
+            pin: 5, "DB3-SWCLK", "io", -600, -200, -500, -200
+            pin: 6, "DB2-SWDIO", "io", -600, -300, -500, -300
+            pin: 7, "SDA", "io", -600, 400, -500, 400
+            pin: 8, "SCL", "io", -600, 500, -500, 500
+            pin: 9, "VDD", "power_input", 0, -800, 0, -700
+            pin: 10, "USR2", "io", 600, -300, 500, -300
+            pin: 11, "GND", "power_reference", -100, 900, -100, 800
+            pin: 12, "GND", "power_reference", 0, 900, 0, 800
+            pin: 13, "USR3", "io", 600, -200, 500, -200
+            pin: 14, "~{RST}", "input", -600, -100, -500, -100
+            pin: 15, "DAC0", "io", 600, 100, 500, 100
+            pin: 16, "USR0", "io", 600, -500, 500, -500
+            pin: 17, "USR1", "io", 600, -400, 500, -400
+            pin: 18, "UART-TX", "io", -600, 100, -500, 100
+            pin: 19, "UART-RX", "io", -600, 200, -500, 200
+            pin: 20, "ADC0", "io", 600, 0, 500, 0
+            pin: 21, "TIM2", "io", 600, 200, 500, 200
+            pin: 22, "GND", "power_reference", 100, 900, 100, 800
+            pin: 23, "RF_GND", "power_input", 200, 900, 200, 800
+            pin: 24, "RF", "io", 600, 400, 500, 400
+            pin: 25, "RF_GND", "power_input", 300, 900, 300, 800
+            label: params.refdes, -450, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:TD1208"
             description: "High-Performance, Low-Current SIGFOX™ Gateway"
@@ -1874,17 +1874,17 @@ def TRNegative52DA():
     return create component:
         pins: 8
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -1000, -400, 2000, 800
-            pin: 1, io, "RA0/AN0/C12IN0", -1100, -100, -1000, -100
-            pin: 2, io, "RC2/VOUT", -1100, 0, -1000, 0
-            pin: 3, power, "VIN", 0, -500, 0, -400
-            pin: 4, power, "GND", 0, 500, 0, 400
-            pin: 5, io, "RC5/RC7/RX/SDO", 1100, -200, 1000, -200
-            pin: 6, io, "RC4/SDI/SDA", 1100, -100, 1000, -100
-            pin: 7, io, "RC3/SCK/SCL", 1100, 0, 1000, 0
-            pin: 8, io, "RA5/RB4/RC6/AN4/AN11/TX/~{SS}/C2OUT/CCP3", 1100, 100, 1000, 100
-            label: params.refdes, -1000, -450, anchor="center", vanchor="center"
+            pin: 1, "RA0/AN0/C12IN0", "io", -1100, -100, -1000, -100
+            pin: 2, "RC2/VOUT", "io", -1100, 0, -1000, 0
+            pin: 3, "VIN", "power_input", 0, -500, 0, -400
+            pin: 4, "GND", "power_reference", 0, 500, 0, 400
+            pin: 5, "RC5/RC7/RX/SDO", "io", 1100, -200, 1000, -200
+            pin: 6, "RC4/SDI/SDA", "io", 1100, -100, 1000, -100
+            pin: 7, "RC3/SCK/SCL", "io", 1100, 0, 1000, 0
+            pin: 8, "RA5/RB4/RC6/AN4/AN11/TX/~{SS}/C2OUT/CCP3", "io", 1100, 100, 1000, 100
+            label: params.refdes, -1000, -450, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:IQRF_TRx2DA_KON-SIM-01"
             description: "IQRF common transceiver with PCB antenna, FSK modulation"
@@ -1897,25 +1897,25 @@ def WEMOS_C3_mini():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -700, 600, 1400
-            pin: 1, input, "EN", -400, -500, -300, -500
-            pin: 2, io, "D3", 400, -100, 300, -100
-            pin: 3, io, "D2", 400, -200, 300, -200
-            pin: 4, io, "D1", 400, -300, 300, -300
-            pin: 5, io, "D0", 400, -400, 300, -400
-            pin: 6, io, "D4", 400, 0, 300, 0
-            pin: 7, io, "D5", 400, 100, 300, 100
-            pin: 8, power, "3V3", 400, -500, 300, -500
-            pin: 9, power, "VBus", 0, -800, 0, -700
-            pin: 10, power, "GND", 0, 800, 0, 700
-            pin: 11, io, "D6", 400, 200, 300, 200
-            pin: 12, io, "D7", 400, 300, 300, 300
-            pin: 13, io, "D8", 400, 400, 300, 400
-            pin: 14, io, "D10", 400, 500, 300, 500
-            pin: 15, input, "RX", -400, -100, -300, -100
-            pin: 16, output, "TX", -400, 0, -300, 0
-            label: params.refdes, 150, -750, anchor="center", vanchor="center"
+            pin: 1, "EN", "input", -400, -500, -300, -500
+            pin: 2, "D3", "io", 400, -100, 300, -100
+            pin: 3, "D2", "io", 400, -200, 300, -200
+            pin: 4, "D1", "io", 400, -300, 300, -300
+            pin: 5, "D0", "io", 400, -400, 300, -400
+            pin: 6, "D4", "io", 400, 0, 300, 0
+            pin: 7, "D5", "io", 400, 100, 300, 100
+            pin: 8, "3V3", "power_output", 400, -500, 300, -500
+            pin: 9, "VBus", "power_input", 0, -800, 0, -700
+            pin: 10, "GND", "power_reference", 0, 800, 0, 700
+            pin: 11, "D6", "io", 400, 200, 300, 200
+            pin: 12, "D7", "io", 400, 300, 300, 300
+            pin: 13, "D8", "io", 400, 400, 300, 400
+            pin: 14, "D10", "io", 400, 500, 300, 500
+            pin: 15, "RX", "input", -400, -100, -300, -100
+            pin: 16, "TX", "output", -400, 0, -300, 0
+            label: params.refdes, 150, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:WEMOS_C3_mini"
             description: "32-bit microcontroller module with WiFi"
@@ -1928,25 +1928,25 @@ def WEMOS_D1_mini():
     return create component:
         pins: 16
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -300, -700, 600, 1400
-            pin: 1, input, "~{RST}", -400, -400, -300, -400
-            pin: 2, input, "A0", 400, -500, 300, -500
-            pin: 3, io, "D0", 400, -400, 300, -400
-            pin: 4, io, "SCK/D5", 400, 100, 300, 100
-            pin: 5, io, "MISO/D6", 400, 200, 300, 200
-            pin: 6, io, "MOSI/D7", 400, 300, 300, 300
-            pin: 7, io, "CS/D8", 400, 400, 300, 400
-            pin: 8, power, "3V3", 100, -800, 100, -700
-            pin: 9, power, "5V", -100, -800, -100, -700
-            pin: 10, power, "GND", 0, 800, 0, 700
-            pin: 11, io, "D4", 400, 0, 300, 0
-            pin: 12, io, "D3", 400, -100, 300, -100
-            pin: 13, io, "SDA/D2", 400, -200, 300, -200
-            pin: 14, io, "SCL/D1", 400, -300, 300, -300
-            pin: 15, input, "RX", -400, -100, -300, -100
-            pin: 16, output, "TX", -400, 0, -300, 0
-            label: params.refdes, 150, -750, anchor="center", vanchor="center"
+            pin: 1, "~{RST}", "input", -400, -400, -300, -400
+            pin: 2, "A0", "input", 400, -500, 300, -500
+            pin: 3, "D0", "io", 400, -400, 300, -400
+            pin: 4, "SCK/D5", "io", 400, 100, 300, 100
+            pin: 5, "MISO/D6", "io", 400, 200, 300, 200
+            pin: 6, "MOSI/D7", "io", 400, 300, 300, 300
+            pin: 7, "CS/D8", "io", 400, 400, 300, 400
+            pin: 8, "3V3", "power_output", 100, -800, 100, -700
+            pin: 9, "5V", "power_input", -100, -800, -100, -700
+            pin: 10, "GND", "power_reference", 0, 800, 0, 700
+            pin: 11, "D4", "io", 400, 0, 300, 0
+            pin: 12, "D3", "io", 400, -100, 300, -100
+            pin: 13, "SDA/D2", "io", 400, -200, 300, -200
+            pin: 14, "SCL/D1", "io", 400, -300, 300, -300
+            pin: 15, "RX", "input", -400, -100, -300, -100
+            pin: 16, "TX", "output", -400, 0, -300, 0
+            label: params.refdes, 150, -750, anchor="middle", vanchor="middle"
         params:
             footprint: "RF_Module:WEMOS_D1_mini_light"
             description: "32-bit microcontroller module with WiFi"
@@ -1959,39 +1959,39 @@ def iM880A():
     return create component:
         pins: 30
         display: create graphic (params):
-            lineWidth: 10
+            line_width: 10
             rect: -800, -800, 1700, 1600
-            pin: 1, power, "GND", -300, 900, -300, 800
-            pin: 2, io, "P1-IO/JTCK/SWCLK", -900, -400, -800, -400
-            pin: 3, io, "P2-IO/JTMS/SWDIO", -900, -300, -800, -300
-            pin: 4, io, "P3-IO/JTDO", -900, -200, -800, -200
-            pin: 5, io, "P4-IO/JTDI", -900, -100, -800, -100
-            pin: 6, power, "GND", -200, 900, -200, 800
-            pin: 7, input, "~{RST}", -900, 0, -800, 0
-            pin: 8, io, "P5-IO/UART-CTS", -900, 200, -800, 200
-            pin: 9, io, "P6-IO/UART-RTS", -900, 300, -800, 300
-            pin: 11, power, "GND", -100, 900, -100, 800
-            pin: 12, io, "P7-IO/SPI-MISO", 1000, -500, 900, -500
-            pin: 13, io, "P8-IO/SPI-MOSI", 1000, -400, 900, -400
-            pin: 14, io, "P9-IO/SPI-CLK", 1000, -300, 900, -300
-            pin: 15, io, "P10-IO/SPI-NSS", 1000, -200, 900, -200
-            pin: 16, power, "GND", 0, 900, 0, 800
-            pin: 17, power, "VDD", 0, -900, 0, -800
-            pin: 18, io, "RxD-IO/UART-RX", -900, 400, -800, 400
-            pin: 19, io, "TxD-IO/UART-TX", -900, 500, -800, 500
-            pin: 20, io, "P11-IO", 1000, -100, 900, -100
-            pin: 21, io, "P12-IO/I2C-SCL", 1000, 0, 900, 0
-            pin: 22, power, "GND", 100, 900, 100, 800
-            pin: 23, io, "P13-IO/I2C-SDA", 1000, 100, 900, 100
-            pin: 24, io, "P14-IO/ADC", 1000, 200, 900, 200
-            pin: 25, io, "P15-IO/WKUP", 1000, 300, 900, 300
-            pin: 26, input, "BOOT", -900, -600, -800, -600
-            pin: 27, power, "GND", 200, 900, 200, 800
-            pin: 29, io, "P17-IO/ADC", 1000, 400, 900, 400
-            pin: 30, power, "GND", 300, 900, 300, 800
-            pin: 31, io, "RF", 1000, 600, 900, 600
-            pin: 32, power, "GND", 400, 900, 400, 800
-            label: params.refdes, -750, -850, anchor="center", vanchor="center"
+            pin: 1, "GND", "power_reference", -300, 900, -300, 800
+            pin: 2, "P1-IO/JTCK/SWCLK", "io", -900, -400, -800, -400
+            pin: 3, "P2-IO/JTMS/SWDIO", "io", -900, -300, -800, -300
+            pin: 4, "P3-IO/JTDO", "io", -900, -200, -800, -200
+            pin: 5, "P4-IO/JTDI", "io", -900, -100, -800, -100
+            pin: 6, "GND", "power_reference", -200, 900, -200, 800
+            pin: 7, "~{RST}", "input", -900, 0, -800, 0
+            pin: 8, "P5-IO/UART-CTS", "io", -900, 200, -800, 200
+            pin: 9, "P6-IO/UART-RTS", "io", -900, 300, -800, 300
+            pin: 11, "GND", "power_reference", -100, 900, -100, 800
+            pin: 12, "P7-IO/SPI-MISO", "io", 1000, -500, 900, -500
+            pin: 13, "P8-IO/SPI-MOSI", "io", 1000, -400, 900, -400
+            pin: 14, "P9-IO/SPI-CLK", "io", 1000, -300, 900, -300
+            pin: 15, "P10-IO/SPI-NSS", "io", 1000, -200, 900, -200
+            pin: 16, "GND", "power_reference", 0, 900, 0, 800
+            pin: 17, "VDD", "power_input", 0, -900, 0, -800
+            pin: 18, "RxD-IO/UART-RX", "io", -900, 400, -800, 400
+            pin: 19, "TxD-IO/UART-TX", "io", -900, 500, -800, 500
+            pin: 20, "P11-IO", "io", 1000, -100, 900, -100
+            pin: 21, "P12-IO/I2C-SCL", "io", 1000, 0, 900, 0
+            pin: 22, "GND", "power_reference", 100, 900, 100, 800
+            pin: 23, "P13-IO/I2C-SDA", "io", 1000, 100, 900, 100
+            pin: 24, "P14-IO/ADC", "io", 1000, 200, 900, 200
+            pin: 25, "P15-IO/WKUP", "io", 1000, 300, 900, 300
+            pin: 26, "BOOT", "input", -900, -600, -800, -600
+            pin: 27, "GND", "power_reference", 200, 900, 200, 800
+            pin: 29, "P17-IO/ADC", "io", 1000, 400, 900, 400
+            pin: 30, "GND", "power_reference", 300, 900, 300, 800
+            pin: 31, "RF", "io", 1000, 600, 900, 600
+            pin: 32, "GND", "power_reference", 400, 900, 400, 800
+            label: params.refdes, -750, -850, anchor="middle", vanchor="middle"
         params:
             description: "IMST Long Range Radio Module"
             datasheet: "http://www.wireless-solutions.de/images/stories/downloads/Radio%20Modules/iM880A/General_Information/iM880A_Datasheet_V1_1.pdf"
