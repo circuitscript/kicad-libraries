@@ -33,7 +33,7 @@ def BC66():
             pin: 39, "TXD_DBG", "output", -600, 0, -500, 0
             pin: 42, "VBAT_BB", "power_input", -100, -1100, -100, -1000
             pin: 43, "VBAT_RF", "power_input", 0, -1100, 0, -1000
-            label: params.refdes, -450, -1050, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -1050, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:Quectel_BC66"
             description: "Quectel NB-IoT Global, AT Command Set"
@@ -65,7 +65,7 @@ def BC95():
             pin: 42, "USIM_GND", "power_input", 0, 700, 0, 600
             pin: 45, "VBAT", "power_input", 100, -700, 100, -600
             pin: 53, "RF_ANT", "passive", 600, -300, 500, -300
-            label: params.refdes, -450, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -650, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:Quectel_BC95"
             description: "NB-IoT, GSM Quad-Band Communication Module, GPRS, Audio Engine, AT Command Set"
@@ -134,7 +134,7 @@ def BG95NegativeM1():
             pin: 87, "GPIO20", "io", 800, 1800, 700, 1800
             pin: 88, "GPIO21", "io", 800, 1900, 700, 1900
             pin: 96, "PON_TRIG", "input", -800, 1200, -700, 1200
-            label: params.refdes, -690, -2060, anchor="middle", vanchor="middle"
+            label: params.refdes, -690, -2060, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:Quectel_BG95"
             description: "NB-IoT, Cat M1 Communication Module, AT Command Set"
@@ -204,7 +204,7 @@ def BG95NegativeMF():
             pin: 87, "GPIO20", "io", 800, 1800, 700, 1800
             pin: 88, "GPIO21", "io", 800, 1900, 700, 1900
             pin: 96, "PON_TRIG", "input", -800, 1200, -700, 1200
-            label: params.refdes, -690, -2060, anchor="middle", vanchor="middle"
+            label: params.refdes, -690, -2060, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:Quectel_BG95"
             description: "NB-IoT, Cat M1 Cat NB2 Wifi Communication Module, AT Command Set"
@@ -257,7 +257,7 @@ def LENANegativeR8001():
             pin: 59, "ANT_DET", "input", 800, -1000, 650, -1000
             pin: 97, "RFCTRL1", "output", 800, -800, 650, -800
             pin: 98, "RFCTRL2", "output", 800, -700, 650, -700
-            label: params.refdes, -650, -1300, anchor="middle", vanchor="middle"
+            label: params.refdes, -650, -1300, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:ublox_LENA-R8_LGA-100"
             description: "Ublox HSPA GSM Quad-Band Communication Module, AT Command Set, AT Command Set, Worldwide , LGA-100"
@@ -304,7 +304,7 @@ def M95():
             pin: 33, "VBAT", "power_input", -100, -1200, -100, -1100
             pin: 35, "GND", "power_reference", 0, 1200, 0, 1100
             pin: 39, "RF_ANT", "passive", -600, -1000, -500, -1000
-            label: params.refdes, -500, -1150, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -1150, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:Quectel_M95"
             description: "Quectel quad-band GSM/GPRS module in LCC package"
@@ -354,7 +354,7 @@ def SARANegativeU201():
             pin: 51, "VCC", "power_input", -100, -1100, -100, -1000
             pin: 56, "ANT", "passive", 600, -900, 500, -900
             pin: 62, "ANT_DET", "input", 600, -800, 500, -800
-            label: params.refdes, 400, -1050, anchor="middle", vanchor="middle"
+            label: params.refdes, 400, -1050, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:ublox_SARA_LGA-96"
             description: "Ublox HSPA GSM Quad-Band Communication Module, AT Command Set, AT Command Set, Worldwide , LGA-96"
@@ -370,7 +370,7 @@ def SE150A4():
             display: create graphic (params):
                 line_width: 10
                 rect: -650, -550, 1300, 1100
-                label: "POWER", -440, -480, anchor="middle", vanchor="middle"
+                label: "POWER", -440, -480, anchor="center", vanchor="center"
                 pin: 1, "VBAT_BB", "passive", -100, -700, -100, -550
                 pin: 3, "GND", "power_reference", 0, 700, 0, 550
                 pin: 111, "LDO5_1V8", "power_output", 800, -300, 650, -300
@@ -386,7 +386,7 @@ def SE150A4():
                 pin: 195, "LDO16_2V85", "power_output", 800, 100, 650, 100
                 pin: 196, "VREF_BATT_THERM", "io", -800, 100, -650, 100
                 pin: 197, "CHG_RED_LED", "input", -800, -100, -650, -100
-                label: params.refdes, 0, -750, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -750, anchor="center", vanchor="center"
         unit:
             pins: 20
             display: create graphic (params):
@@ -394,9 +394,9 @@ def SE150A4():
                 rect: -450, -650, 900, 1300
                 path: "M", -450, -150, "L", 50, -150, "L", 50, -650
                 line: 50, -150, 50, 700
-                label: "USB", -250, -600, anchor="middle", vanchor="middle"
-                label: "UARTs", -250, -100, anchor="middle", vanchor="middle"
-                label: "SD Card", 225, -600, anchor="middle", vanchor="middle"
+                label: "USB", -250, -600, anchor="center", vanchor="center"
+                label: "UARTs", -250, -100, anchor="center", vanchor="center"
+                label: "SD Card", 225, -600, anchor="center", vanchor="center"
                 pin: 13, "USB_DM", "io", -600, -400, -450, -400
                 pin: 14, "USB_DP", "io", -600, -500, -450, -500
                 pin: 16, "USB_ID", "input", -600, -300, -450, -300
@@ -417,13 +417,13 @@ def SE150A4():
                 pin: 93, "UART2_RXD", "input", -600, 600, -450, 600
                 pin: 94, "UART2_TXD", "output", -600, 500, -450, 500
                 pin: 141, "USB_VBUS", "power_input", 0, -800, 0, -650
-                label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -850, anchor="center", vanchor="center"
         unit:
             pins: 10
             display: create graphic (params):
                 line_width: 10
                 rect: -550, -400, 1100, 800
-                label: "SIM Cards", 0, 0, anchor="middle", vanchor="middle"
+                label: "SIM Cards", 0, 0, anchor="center", vanchor="center"
                 pin: 17, "USIM2_DET", "input", 700, -100, 550, -100
                 pin: 18, "USIM2_RST", "output", 700, 0, 550, 0
                 pin: 19, "USIM2_CLK", "output", 700, 300, 550, 300
@@ -434,7 +434,7 @@ def SE150A4():
                 pin: 24, "USIM1_CLK", "output", -700, 300, -550, 300
                 pin: 25, "USIM1_DATA", "io", -700, 200, -550, 200
                 pin: 26, "USIM1_VDD", "power_output", -700, -300, -550, -300
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 41
             display: create graphic (params):
@@ -443,11 +443,11 @@ def SE150A4():
                 line: -750, 50, 750, 50
                 path: "M", 50, 50, "L", 50, 650, "L", -750, 650
                 label: "Touch panel
-interface", -200, 450, anchor="middle", vanchor="middle"
+interface", -200, 450, anchor="center", vanchor="center"
                 label: "Camera 
-interface", 0, -150, anchor="middle", vanchor="middle"
+interface", 0, -150, anchor="center", vanchor="center"
                 label: "Display 
-interface", 200, 1250, anchor="middle", vanchor="middle"
+interface", 200, 1250, anchor="center", vanchor="center"
                 pin: 29, "PWM", "output", 900, 1300, 750, 1300
                 pin: 30, "~{TP_INT}", "input", -900, 500, -750, 500
                 pin: 31, "~{TP_RST}", "output", -900, 600, -750, 600
@@ -489,7 +489,7 @@ interface", 200, 1250, anchor="middle", vanchor="middle"
                 pin: 157, "MIPI_CSI0_LN2_M", "input", -900, -800, -750, -800
                 pin: 158, "MIPI_CSI0_LN3_M", "input", -900, -600, -750, -600
                 pin: 159, "MIPI_CSI0_LN3_P", "input", -900, -700, -750, -700
-                label: params.refdes, 0, -1350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -1350, anchor="center", vanchor="center"
         unit:
             pins: 32
             display: create graphic (params):
@@ -501,12 +501,12 @@ interface", 200, 1250, anchor="middle", vanchor="middle"
                 line: -550, 700, 125, 700
                 line: 125, 1000, 125, -1000
                 label: "A/D
-Converter", -110, 550, anchor="middle", vanchor="middle"
-                label: "Keypad", -100, -650, anchor="middle", vanchor="middle"
-                label: "Vibrator", -50, 800, anchor="middle", vanchor="middle"
+Converter", -110, 550, anchor="center", vanchor="center"
+                label: "Keypad", -100, -650, anchor="center", vanchor="center"
+                label: "Vibrator", -50, 800, anchor="center", vanchor="center"
                 label: "Sensor
-interface", 0, 60, anchor="middle", vanchor="middle"
-                label: "GPIOs", 175, 0, anchor="middle", vanchor="middle"
+interface", 0, 60, anchor="center", vanchor="center"
+                label: "GPIOs", 175, 0, anchor="center", vanchor="center"
                 pin: 28, "~{VIB_DRV}", "output", -700, 800, -550, 800
                 pin: 33, "GPIO_61", "io", 700, 200, 550, 200
                 pin: 90, "GPIO_94", "io", 700, 700, 550, 700
@@ -539,14 +539,14 @@ interface", 0, 60, anchor="middle", vanchor="middle"
                 pin: 128, "ADC", "input", -700, 500, -550, 500
                 pin: 179, "~{RESET}", "input", -700, -500, -550, -500
                 pin: 183, "ADC2", "input", -700, 600, -550, 600
-                label: params.refdes, 0, -950, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -950, anchor="center", vanchor="center"
         unit:
             pins: 16
             display: create graphic (params):
                 line_width: 10
                 rect: -550, -550, 1100, 1100
                 label: "Audio
-interface", 0, -50, anchor="middle", vanchor="middle"
+interface", 0, -50, anchor="center", vanchor="center"
                 pin: 4, "MIC1P", "input", -700, 200, -550, 200
                 pin: 5, "GND_MIC", "power_reference", -700, 500, -550, 500
                 pin: 6, "MIC2P", "input", -700, 300, -550, 300
@@ -563,18 +563,18 @@ interface", 0, -50, anchor="middle", vanchor="middle"
                 pin: 152, "MIC3P", "input", -700, 400, -550, 400
                 pin: 194, "MIC_BIAS1", "output", -700, 0, -550, 0
                 pin: 210, "MIC_BIAS2", "output", -700, 100, -550, 100
-                label: params.refdes, 0, -550, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -550, anchor="center", vanchor="center"
         unit:
             pins: 4
             display: create graphic (params):
                 line_width: 10
                 rect: -300, -400, 550, 800
-                label: "RF Interface", -250, 0, anchor="middle", vanchor="middle"
+                label: "RF Interface", -250, 0, anchor="center", vanchor="center"
                 pin: 77, "ANT-WIFI/BT", "passive", 400, 300, 250, 300
                 pin: 87, "ANT_TRX", "passive", 400, -300, 250, -300
                 pin: 121, "ANT_GNSS", "passive", 400, 100, 250, 100
                 pin: 131, "ANT_DRX", "passive", 400, -100, 250, -100
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:Telit_SE150A4"
             description: "GSM, WCDMA,LTE, multi-mode and multi-band wireless smart module, 3.4V to 4.4V power supply, 40.5 x 40.5 x 2.8mm"
@@ -620,7 +620,7 @@ def SIM7020E():
             pin: 40, "VDD_EXT", "power_output", -200, -1100, -200, -1000
             pin: 41, "NETLIGHT", "output", 800, 600, 700, 600
             pin: 42, "STATUS", "output", 800, 500, 700, 500
-            label: params.refdes, -600, -1050, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -1050, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:SIMCom_SIM800C"
             description: "NB-IoT B1/B3/B5/B8/B20/B28, AT Command Set"
@@ -667,7 +667,7 @@ def SIM800C():
             pin: 40, "VDD_EXT", "power_output", -200, -1100, -200, -1000
             pin: 41, "NETLIGHT", "output", 800, 600, 700, 600
             pin: 42, "STATUS", "output", 800, 500, 700, 500
-            label: params.refdes, -600, -1050, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -1050, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:SIMCom_SIM800C"
             description: "GSM Quad-Band Communication Module, GPRS, Audio Engine, AT Command Set, Bluetooth is Optional"
@@ -730,7 +730,7 @@ def SIM900():
             pin: 66, "STATUS", "output", -700, 400, -600, 400
             pin: 67, "GPIO11", "io", 700, 400, 600, 400
             pin: 68, "GPIO12", "io", 700, 500, 600, 500
-            label: params.refdes, -600, -1550, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -1550, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:SIMCom_SIM900"
             description: "GSM Quad-Band Communication Module, GPRS, Audio Engine, AT Command Set"
@@ -782,7 +782,7 @@ def UL865():
             pin: 44, "RXD_AUX/SPI_MISO", "io", -900, 600, -750, 600
             pin: 45, "TXD_AUX/SPI_MOSI", "io", -900, 700, -750, 700
             pin: 47, "~{RESET}", "input", -900, -1500, -750, -1500
-            label: params.refdes, -750, -1700, anchor="middle", vanchor="middle"
+            label: params.refdes, -750, -1700, anchor="center", vanchor="center"
         params:
             footprint: "RF_GSM:Telit_xL865"
             description: "Telit 3G Module (GSM/GPRS/UMTS/HSPA), 3.8V, Digital voice and SMS, I2S, USB 2.0, UART, SPI. Manufacturer package"

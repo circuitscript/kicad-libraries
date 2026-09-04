@@ -46,7 +46,7 @@ def _16450():
             pin: 38, "~{DCD}", "input", 1000, -1100, 850, -1100
             pin: 39, "~{RI}", "input", 1000, -1200, 850, -1200
             pin: 40, "VCC", "power_input", 0, -1700, 0, -1550
-            label: params.refdes, -850, -1600, anchor="middle", vanchor="middle"
+            label: params.refdes, -850, -1600, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "PC16450, Universal Asynchronous Receiver/Transmitter, PDIP-40"
@@ -100,7 +100,7 @@ def _16550():
             pin: 38, "~{DCD}", "input", 1000, -1100, 850, -1100
             pin: 39, "~{RI}", "input", 1000, -1200, 850, -1200
             pin: 40, "VCC", "power_input", 0, -1700, 0, -1550
-            label: params.refdes, -850, -1600, anchor="middle", vanchor="middle"
+            label: params.refdes, -850, -1600, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "PC16550D, Universal Asynchronous Receiver/Transmitter with FIFOs, PDIP-40"
@@ -155,7 +155,7 @@ def _68C681():
             pin: 38, "IP5", "input", -900, -300, -600, -300
             pin: 39, "IP4", "input", -900, -400, -600, -400
             pin: 40, "VCC", "power_input", 0, -1700, 0, -1400
-            label: params.refdes, -50, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, -50, -100, anchor="center", vanchor="center"
         params:
             description: "CMOS Dual Channel UART"
             datasheet: "https://www.elektronik.ropla.eu/pdf/stock/exa/xr68c681.pdf"
@@ -198,7 +198,7 @@ def _8252():
             pin: 26, "DR", "output", 700, -600, 550, -600
             pin: 27, "VCC", "power_input", 0, -1100, 0, -950
             pin: 28, "CS0", "input", -700, 500, -550, 500
-            label: params.refdes, -550, -1000, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1000, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-28_W15.24mm"
             description: "Universal Asynchronous Receiver/Transmitter, PDIP-28"
@@ -210,8 +210,8 @@ def ADM101E():
     return create component:
         pins: 10
         display: create graphic (params):
-            label: "LOGIC", -450, 900, anchor="middle", vanchor="middle"
-            label: "RS232", 450, 900, anchor="middle", vanchor="middle"
+            label: "LOGIC", -450, 900, anchor="center", vanchor="center"
+            label: "RS232", 450, 900, anchor="center", vanchor="center"
             line_width: 10
             rect: -600, -1000, 1200, 2000
             path: "M", -150, 25, "L", -150, 175, "L", 0, 100, "L", -150, 25
@@ -232,7 +232,7 @@ def ADM101E():
             pin: 8, "SD", "input", -800, -100, -600, -100
             pin: 9, "C1+", "passive", -800, -900, -600, -900
             pin: 10, "VCC", "power_input", 0, -1200, 0, -1000
-            label: params.refdes, -550, -1050, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1050, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "Single RS232 driver/receiver, 5V supply, 460kb/s"
@@ -270,7 +270,7 @@ def ADM1491EBR():
             pin: 11, "B", "input", 400, -100, 300, -100
             pin: 12, "A", "input", 400, -300, 300, -300
             pin: 13, "VCC", "power_input", 0, -600, 0, -500
-            label: params.refdes, -300, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "RS-485, RS-422 full duplex 16Mbps transceiver, SOIC-14"
@@ -325,8 +325,8 @@ def ADM205():
             circle: 65, -400, 25
             circle: 65, -200, 25
             circle: 65, 0, 25
-            label: "LOGIC", -580, 1200, anchor="middle", vanchor="middle"
-            label: "RS232", 580, 1200, anchor="middle", vanchor="middle"
+            label: "LOGIC", -580, 1200, anchor="center", vanchor="center"
+            label: "RS232", 580, 1200, anchor="center", vanchor="center"
             pin: 1, "T4OUT", "output", 800, -200, 600, -200
             pin: 2, "T3OUT", "output", 800, -400, 600, -400
             pin: 3, "T1OUT", "output", 800, -800, 600, -800
@@ -351,7 +351,7 @@ def ADM205():
             pin: 22, "T5IN", "input", -800, 0, -600, 0
             pin: 23, "R3OUT", "io", -800, 600, -600, 600
             pin: 24, "R3IN", "input", 800, 600, 600, 600
-            label: params.refdes, -580, -1280, anchor="middle", vanchor="middle"
+            label: params.refdes, -580, -1280, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-24_W15.24mm"
             description: "0.1 μF, 5V powered CMOS RS-232 120kb/s transceiver with 5 drivers and 5 receivers (tx/rx: 5/5), shutdown / enable pins, DIP-24 (600 mil)"
@@ -394,8 +394,8 @@ def ADM206():
             circle: 65, -100, 25
             circle: 65, 100, 25
             circle: 65, 300, 25
-            label: "LOGIC", -580, 1100, anchor="middle", vanchor="middle"
-            label: "RS232", 580, 1100, anchor="middle", vanchor="middle"
+            label: "LOGIC", -580, 1100, anchor="center", vanchor="center"
+            label: "RS232", 580, 1100, anchor="center", vanchor="center"
             pin: 1, "T3OUT", "output", 800, 100, 600, 100
             pin: 2, "T1OUT", "output", 800, -300, 600, -300
             pin: 3, "T2OUT", "output", 800, -100, 600, -100
@@ -420,7 +420,7 @@ def ADM206():
             pin: 22, "R2OUT", "io", -800, 700, -600, 700
             pin: 23, "R2IN", "input", 800, 700, 600, 700
             pin: 24, "T4OUT", "output", 800, 300, 600, 300
-            label: params.refdes, -580, -1280, anchor="middle", vanchor="middle"
+            label: params.refdes, -580, -1280, anchor="center", vanchor="center"
         params:
             description: "0.1 μF, 5V powered CMOS RS-232 120kb/s transceiver with 4 drivers and 3 receivers (tx/rx: 4/3), shutdown / enable pins, DIP-24 (300 mil) / SOIC-24 / SSOP-24"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADM206_207_208_211_213.pdf"
@@ -466,8 +466,8 @@ def ADM207():
             circle: 65, 0, 25
             circle: 65, 200, 25
             circle: 65, 400, 25
-            label: "LOGIC", -580, 1200, anchor="middle", vanchor="middle"
-            label: "RS232", 580, 1200, anchor="middle", vanchor="middle"
+            label: "LOGIC", -580, 1200, anchor="center", vanchor="center"
+            label: "RS232", 580, 1200, anchor="center", vanchor="center"
             pin: 1, "T3OUT", "output", 800, 0, 600, 0
             pin: 2, "T1OUT", "output", 800, -400, 600, -400
             pin: 3, "T2OUT", "output", 800, -200, 600, -200
@@ -492,7 +492,7 @@ def ADM207():
             pin: 22, "R2OUT", "output", -800, 800, -600, 800
             pin: 23, "R2IN", "input", 800, 800, 600, 800
             pin: 24, "T4OUT", "output", 800, 200, 600, 200
-            label: params.refdes, -580, -1380, anchor="middle", vanchor="middle"
+            label: params.refdes, -580, -1380, anchor="center", vanchor="center"
         params:
             description: "0.1 μF, 5V powered CMOS RS-232 120kb/s transceiver with 5 drivers and 3 receivers (tx/rx: 5/3), DIP-24 (300 mil) / SOIC-24 / SSOP-24"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADM206_207_208_211_213.pdf"
@@ -538,8 +538,8 @@ def ADM208():
             circle: 65, -200, 25
             circle: 65, 0, 25
             circle: 65, 200, 25
-            label: "LOGIC", -580, 1200, anchor="middle", vanchor="middle"
-            label: "RS232", 580, 1200, anchor="middle", vanchor="middle"
+            label: "LOGIC", -580, 1200, anchor="center", vanchor="center"
+            label: "RS232", 580, 1200, anchor="center", vanchor="center"
             pin: 1, "T2OUT", "output", 800, -200, 600, -200
             pin: 2, "T1OUT", "output", 800, -400, 600, -400
             pin: 3, "R2IN", "input", 800, 600, 600, 600
@@ -564,7 +564,7 @@ def ADM208():
             pin: 22, "R3OUT", "output", -800, 800, -600, 800
             pin: 23, "R3IN", "input", 800, 800, 600, 800
             pin: 24, "T3OUT", "output", 800, 0, 600, 0
-            label: params.refdes, -580, -1380, anchor="middle", vanchor="middle"
+            label: params.refdes, -580, -1380, anchor="center", vanchor="center"
         params:
             description: "0.1 μF, 5V powered CMOS RS-232 120kb/s transceiver with 4 drivers and 4 receivers (tx/rx: 4/4), DIP-24 (300 mil) / SOIC-24 / SSOP-24"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADM206_207_208_211_213.pdf"
@@ -610,8 +610,8 @@ def ADM209():
             circle: 65, -400, 25
             circle: 65, -200, 25
             circle: 65, 0, 25
-            label: "LOGIC", -580, 1200, anchor="middle", vanchor="middle"
-            label: "RS232", 580, 1200, anchor="middle", vanchor="middle"
+            label: "LOGIC", -580, 1200, anchor="center", vanchor="center"
+            label: "RS232", 580, 1200, anchor="center", vanchor="center"
             pin: 1, "R1OUT", "io", -800, 200, -600, 200
             pin: 2, "R1IN", "input", 800, 200, 600, 200
             pin: 3, "GND", "power_reference", 0, 1500, 0, 1300
@@ -635,7 +635,7 @@ def ADM209():
             pin: 22, "R2OUT", "io", -800, 400, -600, 400
             pin: 23, "T2IN", "input", -800, -200, -600, -200
             pin: 24, "T1IN", "input", -800, -400, -600, -400
-            label: params.refdes, -560, -1280, anchor="middle", vanchor="middle"
+            label: params.refdes, -560, -1280, anchor="center", vanchor="center"
         params:
             description: "0.1 μF, 5V powered CMOS RS-232 120kb/s transceiver with 3 drivers and 5 receivers (tx/rx: 3/5), enable pin, external 9 V to 13.2 V supply, DIP-24 (300 mil) / SOIC-24 / SSOP-24"
             datasheet: "https://www.analog.com/media/en/technical-documentation/obsolete-data-sheets/17659925ADM205.PDF"
@@ -685,8 +685,8 @@ def ADM211():
             circle: 65, -300, 25
             circle: 65, -100, 25
             circle: 65, 100, 25
-            label: "LOGIC", -580, 1300, anchor="middle", vanchor="middle"
-            label: "RS232", 580, 1300, anchor="middle", vanchor="middle"
+            label: "LOGIC", -580, 1300, anchor="center", vanchor="center"
+            label: "RS232", 580, 1300, anchor="center", vanchor="center"
             pin: 1, "T3OUT", "output", 800, -100, 600, -100
             pin: 2, "T1OUT", "output", 800, -500, 600, -500
             pin: 3, "T2OUT", "output", 800, -300, 600, -300
@@ -715,7 +715,7 @@ def ADM211():
             pin: 26, "R3OUT", "io", -800, 700, -600, 700
             pin: 27, "R3IN", "input", 800, 700, 600, 700
             pin: 28, "T4OUT", "output", 800, 100, 600, 100
-            label: params.refdes, -580, -1480, anchor="middle", vanchor="middle"
+            label: params.refdes, -580, -1480, anchor="center", vanchor="center"
         params:
             description: "0.1 μF, 5V powered CMOS RS-232 120kb/s transceiver with 4 drivers and 5 receivers (tx/rx: 4/5), shutdown / enable pins, SOIC-28 / SSOP-28"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADM206_207_208_211_213.pdf"
@@ -765,8 +765,8 @@ def ADM213():
             circle: 65, -300, 25
             circle: 65, -100, 25
             circle: 65, 100, 25
-            label: "LOGIC", -580, 1300, anchor="middle", vanchor="middle"
-            label: "RS232", 580, 1300, anchor="middle", vanchor="middle"
+            label: "LOGIC", -580, 1300, anchor="center", vanchor="center"
+            label: "RS232", 580, 1300, anchor="center", vanchor="center"
             pin: 1, "T3OUT", "output", 800, -100, 600, -100
             pin: 2, "T1OUT", "output", 800, -500, 600, -500
             pin: 3, "T2OUT", "output", 800, -300, 600, -300
@@ -795,7 +795,7 @@ def ADM213():
             pin: 26, "R3OUT", "io", -800, 700, -600, 700
             pin: 27, "R3IN", "input", 800, 700, 600, 700
             pin: 28, "T4OUT", "output", 800, 100, 600, 100
-            label: params.refdes, -580, -1480, anchor="middle", vanchor="middle"
+            label: params.refdes, -580, -1480, anchor="center", vanchor="center"
         params:
             description: "0.1 μF, 5V powered CMOS RS-232 120kb/s transceiver with 4 drivers and 5 receivers (tx/rx: 4/5; 2 receivers active in shutdown), shutdown / enable pins, SOIC-28 / SSOP-28"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADM206_207_208_211_213.pdf"
@@ -807,8 +807,8 @@ def ADM242():
     return create component:
         pins: 18
         display: create graphic (params):
-            label: "LOGIC", -450, 900, anchor="middle", vanchor="middle"
-            label: "RS232", 450, 900, anchor="middle", vanchor="middle"
+            label: "LOGIC", -450, 900, anchor="center", vanchor="center"
+            label: "RS232", 450, 900, anchor="center", vanchor="center"
             line_width: 10
             rect: -600, -1000, 1200, 2000
             path: "M", -150, 25, "L", -150, 175, "L", 0, 100, "L", -150, 25
@@ -845,7 +845,7 @@ def ADM242():
             pin: 16, "GND", "power_reference", 0, 1200, 0, 1000
             pin: 17, "VCC", "power_input", 0, -1200, 0, -1000
             pin: 18, "~{SHDN}", "input", -800, -100, -600, -100
-            label: params.refdes, -550, -1050, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1050, anchor="center", vanchor="center"
         params:
             description: "Dual RS232 driver/receiver, 5V supply, 200kb/s, separate shutdown/enable pins"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ADM222_232A_242.pdf"
@@ -904,7 +904,7 @@ def ADM2481xRW():
             pin: 13, "B", "io", 600, 0, 500, 0
             pin: 15, "GND2", "power_reference", 200, 700, 200, 600
             pin: 16, "VDD2", "power_input", 200, -700, 200, -600
-            label: params.refdes, -500, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Isolated RS485/RS422 Transceiver, Half-Duplex, 500kbps, SOIC-16W"
@@ -965,7 +965,7 @@ def ADM2483xRW():
             pin: 13, "B", "io", 600, 0, 500, 0
             pin: 15, "GND2", "power_reference", 200, 700, 200, 600
             pin: 16, "VDD2", "power_input", 200, -700, 200, -600
-            label: params.refdes, -500, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Isolated RS485/RS422 Transceiver, Half-Duplex, 500kbps, SOIC-16W"
@@ -1043,7 +1043,7 @@ def ADM2484E():
             pin: 14, "A", "input", 600, 200, 500, 200
             pin: 15, "GND2", "power_reference", 600, -400, 500, -400
             pin: 16, "VDD2", "power_input", 600, -500, 500, -500
-            label: params.refdes, 0, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Isolated RS485/RS422 Transceiver, Half-/Full-Duplex, 500kbps,SOIC-16W"
@@ -1136,12 +1136,12 @@ def ADM2587E():
             arc: 20.039, -20, 10, 90.226, 269.774
             arc: 20.039, 0, 10, 90.226, 269.774
             arc: 20.039, 20, 10, 90.226, 269.774
-            label: "DECODE", -175, -300, anchor="middle", vanchor="middle"
-            label: "ENCODE", -175, -100, anchor="middle", vanchor="middle"
-            label: "ENCODE", -175, 0, anchor="middle", vanchor="middle"
-            label: "ISOLATED DC-DC", -5, -600, anchor="middle", vanchor="middle"
-            label: "ENCODE", 175, -300, anchor="middle", vanchor="middle"
-            label: "DECODE", 175, 0, anchor="middle", vanchor="middle"
+            label: "DECODE", -175, -300, anchor="center", vanchor="center"
+            label: "ENCODE", -175, -100, anchor="center", vanchor="center"
+            label: "ENCODE", -175, 0, anchor="center", vanchor="center"
+            label: "ISOLATED DC-DC", -5, -600, anchor="center", vanchor="center"
+            label: "ENCODE", 175, -300, anchor="center", vanchor="center"
+            label: "DECODE", 175, 0, anchor="center", vanchor="center"
             line_width: 10
             rect: -500, -700, 1000, 1300
             rect: -275, -325, 200, 50
@@ -1168,7 +1168,7 @@ def ADM2587E():
             pin: 18, "A", "input", 600, -300, 500, -300
             pin: 19, "Visoin", "power_input", 600, -500, 500, -500
             pin: 20, "GND2", "power_reference", 600, 500, 500, 500
-            label: params.refdes, 0, -850, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -850, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "Isolated RS485/RS422 Transceiver,Integrated Isolated DC-DC Converter, 500kbps,SO-20"
@@ -1181,8 +1181,8 @@ def ADM2682E():
     return create component:
         pins: 13
         display: create graphic (params):
-            label: "D", 320, 50, anchor="middle", vanchor="middle"
-            label: "R", 335, 250, anchor="middle", vanchor="middle"
+            label: "D", 320, 50, anchor="center", vanchor="center"
+            label: "R", 335, 250, anchor="center", vanchor="center"
             path: "M", -365, 300, "L", -300, 300, "L", -300, 235
             path: "M", 235, 100, "L", 320, 100, "L", 320, 80
             path: "M", 295, 250, "L", 270, 250, "L", 270, 200, "L", 235, 200
@@ -1274,15 +1274,15 @@ def ADM2682E():
             arc: 20.039, 180, 10, 90.226, 269.774
             arc: 20.039, 200, 10, 90.226, 269.774
             arc: 20.039, 220, 10, 90.226, 269.774
-            label: "OSCILLATOR", -195, -325, anchor="middle", vanchor="middle"
-            label: "ENCODE", -150, 0, anchor="middle", vanchor="middle"
-            label: "ENCODE", -150, 100, anchor="middle", vanchor="middle"
-            label: "DECODE", -150, 200, anchor="middle", vanchor="middle"
-            label: "DECODE", 150, 0, anchor="middle", vanchor="middle"
-            label: "DECODE", 150, 100, anchor="middle", vanchor="middle"
-            label: "ENCODE", 150, 200, anchor="middle", vanchor="middle"
-            label: "RECTIFIER", 190, -325, anchor="middle", vanchor="middle"
-            label: "REGULATOR", 190, -225, anchor="middle", vanchor="middle"
+            label: "OSCILLATOR", -195, -325, anchor="center", vanchor="center"
+            label: "ENCODE", -150, 0, anchor="center", vanchor="center"
+            label: "ENCODE", -150, 100, anchor="center", vanchor="center"
+            label: "DECODE", -150, 200, anchor="center", vanchor="center"
+            label: "DECODE", 150, 0, anchor="center", vanchor="center"
+            label: "DECODE", 150, 100, anchor="center", vanchor="center"
+            label: "ENCODE", 150, 200, anchor="center", vanchor="center"
+            label: "RECTIFIER", 190, -325, anchor="center", vanchor="center"
+            label: "REGULATOR", 190, -225, anchor="center", vanchor="center"
             line_width: 10
             rect: -500, -500, 1000, 1000
             rect: -315, -350, 240, 50
@@ -1309,7 +1309,7 @@ def ADM2682E():
             pin: 13, "B", "input", 600, 300, 500, 300
             pin: 14, "A", "input", 600, 200, 500, 200
             pin: 15, "VISOIN", "power_input", 600, -100, 500, -100
-            label: params.refdes, -450, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x12.8mm_P1.27mm"
             description: "Isolated RS485/RS422 Transceiver, Integrated Isolated DC-DC Converter, 16Mbps, SOIC-16W"
@@ -1342,7 +1342,7 @@ def ADM3490ExR():
             pin: 6, "Z", "output", 400, 100, 300, 100
             pin: 7, "B", "input", 400, -100, 300, -100
             pin: 8, "A", "input", 400, -300, 300, -300
-            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "RS-485, RS-422 full duplex 12 Mbps transceiver, SOIC-8"
@@ -1355,8 +1355,8 @@ def AZ75232M():
     return create component:
         pins: 20
         display: create graphic (params):
-            label: "RS232", -275, 950, anchor="middle", vanchor="middle"
-            label: "LOGIC", 300, 950, anchor="middle", vanchor="middle"
+            label: "RS232", -275, 950, anchor="center", vanchor="center"
+            label: "LOGIC", 300, 950, anchor="center", vanchor="center"
             line_width: 10
             rect: -400, -1000, 800, 2000
             line: -200, 700, -75, 700
@@ -1411,7 +1411,7 @@ def AZ75232M():
             pin: 18, "RY2", "output", 500, -500, 400, -500
             pin: 19, "RY1", "output", 500, -700, 400, -700
             pin: 20, "V_{CC}", "power_input", 100, -1100, 100, -1000
-            label: params.refdes, 600, -1150, anchor="middle", vanchor="middle"
+            label: params.refdes, 600, -1150, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
             description: "RS232 interface IC, 3 drivers, 5 receivers, 3.3V/5V Vcc supply, bipolar Vdd/Vss supply, 120kb/s, SOIC-20"
@@ -1435,7 +1435,7 @@ def ISL3280ExHZ():
             pin: 3, "RO", "output", 400, 0, 300, 0
             pin: 4, "B", "input", -400, 100, -300, 100
             pin: 5, "A", "input", -400, -100, -300, -100
-            label: params.refdes, 100, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "RS485, RS422, 20Mbps Transceiver, 3.0V to 5.5V, SOT-23-5"
@@ -1461,7 +1461,7 @@ def ISL3281ExHZ():
             pin: 4, "B", "input", -400, 100, -300, 100
             pin: 5, "RE", "input", 400, 100, 300, 100
             pin: 6, "A", "input", -400, -100, -300, -100
-            label: params.refdes, 100, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "RS485, RS422, 20Mbps Transceiver, 3.0V to 5.5V, SOT-23-6"
@@ -1489,7 +1489,7 @@ def ISL3282ExRHZ():
             pin: 6, "VL", "power_input", -100, -400, -100, -300
             pin: 7, "~{RE}", "input", 400, 100, 300, 100
             pin: 8, "B", "input", -400, 100, -300, 100
-            label: params.refdes, 100, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:TDFN-8-1EP_3x2mm_P0.5mm_EP1.80x1.65mm"
             description: "RS485, RS422, 20Mbps Transceiver, 3.0V to 5.5V, TDFN-8"
@@ -1515,7 +1515,7 @@ def ISL3283ExHZ():
             pin: 4, "B", "input", -400, 100, -300, 100
             pin: 5, "~{RE}", "input", 400, 100, 300, 100
             pin: 6, "A", "input", -400, -100, -300, -100
-            label: params.refdes, 100, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "RS485, RS422, 20Mbps Transceiver, 3.0V to 5.5V, SOT-23-6"
@@ -1540,7 +1540,7 @@ def ISL3284ExHZ():
             pin: 4, "B", "input", -400, 100, -300, 100
             pin: 5, "VL", "power_input", -100, -400, -100, -300
             pin: 6, "A", "input", -400, -100, -300, -100
-            label: params.refdes, 100, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "RS485, RS422, 20Mbps Transceiver, 3.0V to 5.5V, SOT-23-6"
@@ -1561,7 +1561,7 @@ def ISL3295xxH():
             pin: 4, "Z", "output", 400, -100, 300, -100
             pin: 5, "GND", "power_reference", 0, 400, 0, 300
             pin: 6, "Y", "output", 400, 100, 300, 100
-            label: params.refdes, -200, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "RS485, RS422, 20Mbps Transceiver, 3.0V to 7V, Low-Power, SOT-23"
@@ -1583,7 +1583,7 @@ def ISL3298xxRT():
             pin: 6, "Y", "output", 400, 100, 300, 100
             pin: 7, "Z", "output", 400, -100, 300, -100
             pin: 8, "VCC", "power_input", 100, -400, 100, -300
-            label: params.refdes, -300, -500, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -500, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:TDFN-8-1EP_3x2mm_P0.5mm_EP1.80x1.65mm"
             description: "RS485, RS422, 20Mbps Transceiver, 3.0V to 7V, Low-Power, TDFN-8"
@@ -1596,8 +1596,8 @@ def ISL83491():
     return create component:
         pins: 12
         display: create graphic (params):
-            label: "D", -50, 200, anchor="middle", vanchor="middle"
-            label: "R", 50, -300, anchor="middle", vanchor="middle"
+            label: "D", -50, 200, anchor="center", vanchor="center"
+            label: "R", 50, -300, anchor="center", vanchor="center"
             line_width: 10
             rect: -350, -550, 700, 1100
             line: -200, 200, -150, 200
@@ -1624,7 +1624,7 @@ def ISL83491():
             pin: 12, "A", "input", 500, -400, 350, -400
             pin: 13, "VCC", "power_input", -200, -700, -200, -550
             pin: 14, "VCC", "power_input", -100, -700, -100, -550
-            label: params.refdes, -300, 600, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, 600, anchor="center", vanchor="center"
         params:
             description: "10Mbps RS485/RS422 transceiver, full duplex, receiver/driver enable, low power shutdown"
             datasheet: "http://www.intersil.com/content/dam/Intersil/documents/isl8/isl83483-85-88-90-91.pdf"
@@ -1655,7 +1655,7 @@ def ISO1500():
             pin: 10, "VCC2", "power_input", 400, -300, 300, -300
             pin: 12, "A", "io", 400, 0, 300, 0
             pin: 13, "B", "io", 400, -100, 300, -100
-            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
             description: "Half duplex RS-485/RS-422 transceiver, 3-kVRMS Isolated, SSOP-16"
@@ -1679,7 +1679,7 @@ def ISO3082DW():
             line: -100, -600, -100, 600
             line: 0, -600, 0, 600
             path: "M", 50, -390, "L", 50, -210, "L", 190, -300, "L", 50, -390
-            label: "GALVANIC ISOLATION", -50, -20, anchor="middle", vanchor="middle"
+            label: "GALVANIC ISOLATION", -50, -20, anchor="center", vanchor="center"
             path: "M", -350, 200, "L", -220, 200, "L", -220, 190
             line: -290, -100, -340, -100
             line: -290, 100, -390, 100
@@ -1726,7 +1726,7 @@ def ISO3082DW():
             pin: 13, "B", "io", 600, -100, 500, -100
             pin: 15, "GND2", "power_reference", 400, 700, 400, 600
             pin: 16, "Vcc2", "power_input", 300, -700, 300, -600
-            label: params.refdes, 0, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "200 kbps, Isolated 5-V Half-Duplex RS-485 transceiver, SOIC-16"
@@ -1739,8 +1739,8 @@ def LT1080():
     return create component:
         pins: 17
         display: create graphic (params):
-            label: "LOGIC", -450, 900, anchor="middle", vanchor="middle"
-            label: "RS232", 450, 900, anchor="middle", vanchor="middle"
+            label: "LOGIC", -450, 900, anchor="center", vanchor="center"
+            label: "RS232", 450, 900, anchor="center", vanchor="center"
             line_width: 10
             rect: -600, -1000, 1200, 2000
             path: "M", -150, 25, "L", -150, 175, "L", 0, 100, "L", -150, 25
@@ -1776,7 +1776,7 @@ def LT1080():
             pin: 16, "GND", "power_reference", 0, 1200, 0, 1000
             pin: 17, "VCC", "power_input", 0, -1200, 0, -1000
             pin: 18, "ON/~{OFF}", "input", -800, -100, -600, -100
-            label: params.refdes, -550, -1050, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1050, anchor="center", vanchor="center"
         params:
             description: "Dual RS232 driver/receiver, 5V supply, 120kb/s"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/10801fe.pdf"
@@ -1813,7 +1813,7 @@ def LT1791xN8():
             pin: 11, "B", "input", 400, -100, 300, -100
             pin: 12, "A", "input", 400, -300, 300, -300
             pin: 14, "VCC", "power_input", 0, -600, 0, -500
-            label: params.refdes, -275, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -275, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "RS-485, RS-422 Full duplex 250kbps transceiver, DIP-14"
@@ -1853,7 +1853,7 @@ def LTC2850xDD():
             pin: 6, "A", "io", 400, -300, 300, -300
             pin: 7, "B", "io", 400, -100, 300, -100
             pin: 8, "VCC", "power_input", 0, -600, 0, -500
-            label: params.refdes, -275, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -275, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.5mm_EP1.66x2.38mm"
             description: "RS-485, RS-422 Half duplex 20Mbps transceiver, DFN-8"
@@ -1893,7 +1893,7 @@ def LTC2850xS8():
             pin: 6, "A", "io", 400, -300, 300, -300
             pin: 7, "B", "io", 400, -100, 300, -100
             pin: 8, "VCC", "power_input", 0, -600, 0, -500
-            label: params.refdes, -275, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -275, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "RS-485, RS-422 Half-duplex 20Mbps transceiver, SOIC-8"
@@ -1926,7 +1926,7 @@ def LTC2851xDD():
             pin: 6, "Z", "output", 400, 100, 300, 100
             pin: 7, "B", "input", 400, -100, 300, -100
             pin: 8, "A", "input", 400, -300, 300, -300
-            label: params.refdes, -275, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -275, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.5mm_EP1.66x2.38mm"
             description: "RS-485, RS-422 Full duplex 20Mbps transceiver, DFN-8"
@@ -1959,7 +1959,7 @@ def LTC2851xMS8():
             pin: 6, "Z", "output", 400, 100, 300, 100
             pin: 7, "B", "input", 400, -100, 300, -100
             pin: 8, "A", "input", 400, -300, 300, -300
-            label: params.refdes, -275, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -275, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "RS-485, RS-422 Full duplex 20Mbps transceiver, MSOP-8"
@@ -1995,7 +1995,7 @@ def LTC2851xS8():
             pin: 6, "Z", "output", 400, 100, 300, 100
             pin: 7, "B", "input", 400, -100, 300, -100
             pin: 8, "A", "input", 400, -300, 300, -300
-            label: params.refdes, -275, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -275, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "RS-485, RS-422 Full duplex 20Mbps transceiver, SOIC-8"
@@ -2033,7 +2033,7 @@ def LTC2852xDD():
             pin: 8, "B", "input", 400, -100, 300, -100
             pin: 9, "A", "input", 400, -300, 300, -300
             pin: 10, "VCC", "power_input", 0, -600, 0, -500
-            label: params.refdes, -275, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -275, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm"
             description: "RS-485, RS-422 Full duplex 20Mbps transceiver, DFN-10"
@@ -2071,7 +2071,7 @@ def LTC2852xMS():
             pin: 8, "B", "input", 400, -100, 300, -100
             pin: 9, "A", "input", 400, -300, 300, -300
             pin: 10, "VCC", "power_input", 0, -600, 0, -500
-            label: params.refdes, -275, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -275, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "RS-485, RS-422 Full duplex 20Mbps transceiver, MSOP-10"
@@ -2109,7 +2109,7 @@ def LTC2852xS():
             pin: 11, "B", "input", 400, -100, 300, -100
             pin: 12, "A", "input", 400, -300, 300, -300
             pin: 14, "VCC", "power_input", 0, -600, 0, -500
-            label: params.refdes, -275, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -275, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "RS-485, RS-422 Full duplex 20Mbps transceiver, SOIC-14"
@@ -2149,7 +2149,7 @@ def LTC2861():
             pin: 14, "~{B}", "input", -500, -200, -400, -200
             pin: 15, "A", "input", -500, -400, -400, -400
             pin: 16, "VCC", "power_input", 0, -700, 0, -600
-            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
             description: "20Mbps RS485 transceiver with tntegrated switchable termination"
@@ -2162,8 +2162,8 @@ def MAX13432EESD():
     return create component:
         pins: 12
         display: create graphic (params):
-            label: "D", -50, 200, anchor="middle", vanchor="middle"
-            label: "R", 50, -300, anchor="middle", vanchor="middle"
+            label: "D", -50, 200, anchor="center", vanchor="center"
+            label: "R", 50, -300, anchor="center", vanchor="center"
             line_width: 10
             rect: -400, -600, 800, 1200
             line: -200, 200, -150, 200
@@ -2190,7 +2190,7 @@ def MAX13432EESD():
             pin: 11, "~{B}", "input", 500, -200, 400, -200
             pin: 12, "A", "input", 500, -400, 400, -400
             pin: 14, "VCC", "power_input", 0, -700, 0, -600
-            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "RS485 transceiver, full duplex, dual supply, receiver/driver enable, 500kbps, SOIC-14 package"
@@ -2203,8 +2203,8 @@ def MAX13432EETD():
     return create component:
         pins: 13
         display: create graphic (params):
-            label: "D", -50, 200, anchor="middle", vanchor="middle"
-            label: "R", 50, -300, anchor="middle", vanchor="middle"
+            label: "D", -50, 200, anchor="center", vanchor="center"
+            label: "R", 50, -300, anchor="center", vanchor="center"
             line_width: 10
             rect: -400, -700, 800, 1300
             line: -200, 200, -150, 200
@@ -2232,7 +2232,7 @@ def MAX13432EETD():
             pin: 12, "A", "input", 500, -400, 400, -400
             pin: 14, "VCC", "power_input", 0, -800, 0, -700
             pin: 15, "EP", "power_input", -100, 700, -100, 600
-            label: params.refdes, -400, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm"
             description: "RS485 transceiver, full duplex, dual supply, receiver/driver enable, 500kbps, DFN-14 package"
@@ -2271,7 +2271,7 @@ def MAX14783ExS():
             pin: 6, "A", "io", 400, 200, 300, 200
             pin: 7, "B", "io", 400, -100, 300, -100
             pin: 8, "VCC", "power_input", 0, -500, 0, -400
-            label: params.refdes, -240, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -240, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed 3.3V/5V RS-485/RS-422 Transceiver with ±35kV HBM ESD Protection, SOIC8"
@@ -2334,7 +2334,7 @@ def MAX14830():
             pin: 46, "AGND", "power_reference", 0, 1900, 0, 1800
             pin: 47, "VA", "power_input", -100, -1900, -100, -1800
             pin: 48, "V18", "power_output", 100, -1900, 100, -1800
-            label: params.refdes, -450, -1850, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -1850, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:TQFN-48-1EP_7x7mm_P0.5mm_EP5.1x5.1mm"
             description: "Quad UART with I2C/SPI interface, 128 Word FIFOs, IrDA SIR built-in support, TQFN-48"
@@ -2347,8 +2347,8 @@ def MAX232():
     return create component:
         pins: 16
         display: create graphic (params):
-            label: "LOGIC", -450, 900, anchor="middle", vanchor="middle"
-            label: "RS232", 450, 900, anchor="middle", vanchor="middle"
+            label: "LOGIC", -450, 900, anchor="center", vanchor="center"
+            label: "RS232", 450, 900, anchor="center", vanchor="center"
             line_width: 10
             rect: -600, -1000, 1200, 2000
             path: "M", -150, 25, "L", -150, 175, "L", 0, 100, "L", -150, 25
@@ -2383,7 +2383,7 @@ def MAX232():
             pin: 14, "T1OUT", "output", 800, 100, 600, 100
             pin: 15, "GND", "power_reference", 0, 1200, 0, 1000
             pin: 16, "VCC", "power_input", 0, -1200, 0, -1000
-            label: params.refdes, -100, -1125, anchor="middle", vanchor="middle"
+            label: params.refdes, -100, -1125, anchor="center", vanchor="center"
         params:
             description: "Dual RS232 driver/receiver, 5V supply, 120kb/s, 0C-70C"
             datasheet: "http://www.ti.com/lit/ds/symlink/max232.pdf"
@@ -2395,8 +2395,8 @@ def MAX238xWGPositive():
     return create component:
         pins: 24
         display: create graphic (params):
-            label: "LOGIC", -450, 1400, anchor="middle", vanchor="middle"
-            label: "RS232", 450, 1400, anchor="middle", vanchor="middle"
+            label: "LOGIC", -450, 1400, anchor="center", vanchor="center"
+            label: "RS232", 450, 1400, anchor="center", vanchor="center"
             line_width: 10
             rect: -600, -1500, 1200, 3000
             path: "M", -150, -475, "L", -150, -325, "L", 0, -400, "L", -150, -475
@@ -2455,7 +2455,7 @@ def MAX238xWGPositive():
             pin: 22, "R1OUT", "output", -800, 800, -600, 800
             pin: 23, "R1IN", "input", 800, 800, 600, 800
             pin: 24, "T1OUT", "output", 800, 0, 600, 0
-            label: params.refdes, -270, -1620, anchor="middle", vanchor="middle"
+            label: params.refdes, -270, -1620, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm"
             description: "Quad RS232 driver/receiver, 5V supply, 120kb/s, SOIC-24W"
@@ -2478,7 +2478,7 @@ def MAX3051():
             pin: 6, "CANL", "io", 500, 100, 400, 100
             pin: 7, "CANH", "io", 500, -100, 400, -100
             pin: 8, "RS", "input", -500, 200, -400, 200
-            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -350, anchor="center", vanchor="center"
         params:
             description: "High-Speed CAN Transceiver, 1Mbps, 3.3V supply"
             datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX3051.pdf"
@@ -2526,7 +2526,7 @@ def MAX3218():
             pin: 16, "C1-", "passive", -600, -500, -500, -500
             pin: 18, "C1+", "passive", -600, -800, -500, -800
             pin: 19, "V+", "power_output", 600, -600, 500, -600
-            label: params.refdes, -400, -950, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -950, anchor="center", vanchor="center"
         params:
             description: "Dual RS-232 Transceiver, 1.8V to 4.25V, AutoShutdown, DIP-20/SSOP-20"
             datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX3218.pdf"
@@ -2564,7 +2564,7 @@ def MAX3221():
             pin: 14, "GND", "power_reference", 0, 900, 0, 800
             pin: 15, "VCC", "power_input", 0, -900, 0, -800
             pin: 16, "~{FORCEOFF}", "input", 600, 700, 500, 700
-            label: params.refdes, -400, -850, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -850, anchor="center", vanchor="center"
         params:
             description: "RS232 transceiver with 15kV ESD protection"
             datasheet: "http://www.ti.com/lit/ds/symlink/max3221.pdf"
@@ -2576,8 +2576,8 @@ def MAX3226():
     return create component:
         pins: 16
         display: create graphic (params):
-            label: "LOGIC", -450, 900, anchor="middle", vanchor="middle"
-            label: "RS232", 450, 900, anchor="middle", vanchor="middle"
+            label: "LOGIC", -450, 900, anchor="center", vanchor="center"
+            label: "RS232", 450, 900, anchor="center", vanchor="center"
             line_width: 10
             rect: -600, -1000, 1200, 2000
             path: "M", -150, 25, "L", -150, 175, "L", 0, 100, "L", -150, 25
@@ -2604,7 +2604,7 @@ def MAX3226():
             pin: 14, "GND", "power_reference", 0, 1200, 0, 1000
             pin: 15, "VCC", "power_input", 0, -1200, 0, -1000
             pin: 16, "~{FORCEOFF}", "input", -800, 800, -600, 800
-            label: params.refdes, -550, -1050, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1050, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SSOP-16_5.3x6.2mm_P0.65mm"
             description: "Single RS232 driver/receiver, 3.0V to 5V supply, 250kb/s, AutoShutdown Plus, SSOP-16 package"
@@ -2632,7 +2632,7 @@ def MAX3284E():
             pin: 4, "B", "input", -300, 100, -200, 100
             pin: 5, "VL", "power_input", 100, -400, 100, -300
             pin: 6, "A", "input", -300, -100, -200, -100
-            label: params.refdes, -150, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -150, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "±15kV ESD-Protected 52Mbps, 3V to 5.5V RS-485/RS-422 True Fail-Safe Receivers, SOT23"
@@ -2671,7 +2671,7 @@ def MAX489E():
             pin: 11, "B", "input", 400, 0, 300, 0
             pin: 12, "A", "input", 400, -100, 300, -100
             pin: 14, "VCC", "power_input", 0, -500, 0, -400
-            label: params.refdes, -240, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -240, -450, anchor="center", vanchor="center"
         params:
             description: "Full duplex RS-485/RS-422, 0.25 Mbps, ±15kV electro-static discharge (ESD) protection, slew-rate limited, no low-power shutdown, with with receiver/driver enable, 32 receiver drive capability, 0 to +70 degree Celsius, DIP-14 and SOIC-14"
             datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX1487E-MAX491E.pdf"
@@ -2709,7 +2709,7 @@ def MC6850():
             pin: 22, "D0", "io", -500, -1100, -400, -1100
             pin: 23, "~{DCD}", "input", -500, 900, -400, 900
             pin: 24, "~{CTS}", "input", -500, 1000, -400, 1000
-            label: params.refdes, -290, -1250, anchor="middle", vanchor="middle"
+            label: params.refdes, -290, -1250, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-24_W15.24mm"
             description: "Asynchronous Communications Interface Adapter 1MHz, DIP-40"
@@ -2740,7 +2740,7 @@ def SC16IS740():
             pin: 14, "~{RESET}", "input", -500, -500, -400, -500
             pin: 15, "XTAL1", "input", -500, 400, -400, 400
             pin: 16, "XTAL2", "output", -500, 500, -400, 500
-            label: params.refdes, -350, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Single UART with I2C/SPI interface, 64 bytes of transmit and receive FIFOs, IrDA SIR built-in support, TSSOP-16"
@@ -2779,7 +2779,7 @@ def SC16IS750xBS():
             pin: 22, "~{CTS}", "input", 600, 500, 500, 500
             pin: 23, "TX", "output", 600, 700, 500, 700
             pin: 24, "RX", "input", 600, 400, 500, 400
-            label: params.refdes, -450, -850, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -850, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:HVQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
             description: "Single UART with I2C/SPI interface, 64 bytes of transmit and receive FIFOs, IrDA SIR built-in support, HVQFN-24"
@@ -2818,7 +2818,7 @@ def SC16IS750xPW():
             pin: 22, "GPIO6/~{CD}", "io", 600, 100, 500, 100
             pin: 23, "GPIO7/~{RI}", "io", 600, 200, 500, 200
             pin: 24, "~{RTS}", "output", 600, 600, 500, 600
-            label: params.refdes, -450, -850, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -850, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
             description: "Single UART with I2C/SPI interface, 64 bytes of transmit and receive FIFOs, IrDA SIR built-in support, TSSOP-24"
@@ -2861,7 +2861,7 @@ def SC16IS752IBS():
             pin: 30, "~{RTSA}", "output", 600, 300, 500, 300
             pin: 31, "~{CTSA}", "input", 600, 400, 500, 400
             pin: 32, "TXA", "output", 600, 100, 500, 100
-            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -950, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:VQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "Dual UART with I2C/SPI interface, 64 bytes of transmit and receive FIFOs, IrDA SIR built-in support, HVQFN-32"
@@ -2904,7 +2904,7 @@ def SC16IS752IPW():
             pin: 26, "GPIO5/~{DTRA}", "io", 600, -600, 500, -600
             pin: 27, "GPIO6/~{CDA}", "io", 600, -700, 500, -700
             pin: 28, "GPIO7/~{RIA}", "io", 600, -800, 500, -800
-            label: params.refdes, -450, -950, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -950, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
             description: "Dual UART with I2C/SPI interface, 64 bytes of transmit and receive FIFOs, IrDA SIR built-in support, TSSOP-28"
@@ -2943,7 +2943,7 @@ def SN65HVD11HD():
             pin: 6, "A", "io", 400, 100, 300, 100
             pin: 7, "B", "io", 400, -100, 300, -100
             pin: 8, "VCC", "power_input", 0, -500, 0, -400
-            label: params.refdes, -300, -500, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -500, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "3.3V, RS-485 Transceiver, SOIC-8"
@@ -2966,7 +2966,7 @@ def SN75LBC176D():
             pin: 6, "A", "io", 300, 200, 200, 200
             pin: 7, "B", "io", 300, 100, 200, 100
             pin: 8, "VCC", "power_input", 0, -400, 0, -300
-            label: params.refdes, -170, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -170, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Differential bus transceiver, SOIC-8"
@@ -2989,7 +2989,7 @@ def SN75LBC176P():
             pin: 6, "A", "io", 300, 200, 200, 200
             pin: 7, "B", "io", 300, 100, 200, 100
             pin: 8, "VCC", "power_input", 0, -400, 0, -300
-            label: params.refdes, -170, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -170, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Differential bus transceiver, DIP-8"
@@ -3031,7 +3031,7 @@ def STR485():
             pin: 8, "A", "io", 400, -300, 300, -300
             pin: 9, "B", "io", 400, -100, 300, -100
             pin: 10, "VCC", "power_input", -100, -600, -100, -500
-            label: params.refdes, -275, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -275, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.646x3.1mm"
             description: "RS-485, RS-422, half duplex transceiver, selectable speed 250 kbps or up to 20 Mbps, DFN-10 (VSON-10)"
@@ -3066,7 +3066,7 @@ def THVD1451D():
             pin: 6, "Z", "output", 400, 100, 300, 100
             pin: 7, "B", "input", 400, -100, 300, -100
             pin: 8, "A", "input", 400, -300, 300, -300
-            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "RS485 transceiver, 3.3-V to 5-V, 18-kV IEC ESD Protection, SOIC-8"
@@ -3107,7 +3107,7 @@ def THVD8000():
             pin: 6, "A", "io", 400, -300, 300, -300
             pin: 7, "B", "io", 400, -100, 300, -100
             pin: 8, "VCC", "power_input", 0, -600, 0, -500
-            label: params.refdes, -275, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -275, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-8"
             description: "RS-485 500 kbps Transceiver with OOK Modulation for Power Line Communication, 3V-5.5V supply, -7 to +12V common mode range, SOT-23-8"
@@ -3162,7 +3162,7 @@ def Z8530():
             pin: 38, "D4", "input", -800, -800, -650, -800
             pin: 39, "D2", "input", -800, -1000, -650, -1000
             pin: 40, "D0", "input", -800, -1200, -650, -1200
-            label: params.refdes, -650, -1400, anchor="middle", vanchor="middle"
+            label: params.refdes, -650, -1400, anchor="center", vanchor="center"
         params:
             description: "SCC Serial Communication Controller, DIP-40"
             value: "Z8530"

@@ -7,7 +7,7 @@ def _0():
         display: create graphic (params):
             path: "M", -50, 0, "L", 0, 50, "L", 50, 0, "L", -50, 0
             pin: 1, "", "power_input", 0, 0, 0, 0, display_name=false, display_id=false
-            label: params.refdes, 0, 200, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, 200, anchor="center", vanchor="center"
         params:
             description: "0V reference potential for simulation"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Circuit_elements__device"
@@ -27,7 +27,7 @@ def BSOURCE():
             line: 0, -40, 0, -80
             pin: 1, "N+", "passive", 0, -200, 0, -100, display_name=false, display_id=false
             pin: 2, "N-", "passive", 0, 200, 0, 100, display_name=false, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Arbitrary behavioral voltage or current source for simulation only"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Non_linear_Dependent_Sources"
@@ -45,7 +45,7 @@ def D():
             line: 50, 0, -50, 0
             pin: 1, "K", "passive", -150, 0, -50, 0, display_name=false
             pin: 2, "A", "passive", 150, 0, 50, 0, display_name=false
-            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -100, anchor="center", vanchor="center"
         params:
             description: "Diode for simulation or PCB"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_DIODEs"
@@ -67,12 +67,12 @@ def ESOURCE():
             line: 20, 60, -20, 60
             line_width: 10
             circle: -200, 0, 100
-            label: "V", -200, 0, anchor="middle", vanchor="middle"
+            label: "V", -200, 0, anchor="center", vanchor="center"
             pin: 1, "N+", "passive", 0, -200, 0, -100, display_name=false, display_id=false
             pin: 2, "N-", "passive", 0, 200, 0, 100, display_name=false, display_id=false
             pin: 3, "C+", "input", -200, -200, -200, -100, display_name=false, display_id=false
             pin: 4, "C-", "input", -200, 200, -200, 100, display_name=false, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage-controlled voltage source symbol for simulation only"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Exxxx__Linear_Voltage_Controlled"
@@ -92,12 +92,12 @@ def GSOURCE():
             line_width: 10
             path: "M", 0, -100, "L", -100, 0, "L", 0, 100, "L", 100, 0, "L", 0, -100
             circle: -200, 0, 100
-            label: "V", -200, 0, anchor="middle", vanchor="middle"
+            label: "V", -200, 0, anchor="center", vanchor="center"
             pin: 1, "N+", "passive", 0, -200, 0, -100, display_name=false, display_id=false
             pin: 2, "N-", "passive", 0, 200, 0, 100, display_name=false, display_id=false
             pin: 3, "C+", "input", -200, -200, -200, -100, display_name=false, display_id=false
             pin: 4, "C-", "input", -200, 200, -200, 100, display_name=false, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage-controlled current source symbol for simulation only"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Gxxxx__Linear_Voltage_Controlled"
@@ -124,7 +124,7 @@ def IAM():
             arc: 50, -0.043, 10, 0.249, 179.751
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Current source, AM"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -139,7 +139,7 @@ def IBIS_DEVICE():
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
             pin: 1, "REF", "power_input", 0, 200, 0, 100
             pin: 2, "", "input", -300, 0, -200, 0, display_name=false
-            label: params.refdes, 250, -25, anchor="middle", vanchor="middle"
+            label: params.refdes, 250, -25, anchor="center", vanchor="center"
         params:
             description: "Device model for IBIS files. Pin 3 can be used to monitor the die potential"
             datasheet: "https://ibis.org"
@@ -155,7 +155,7 @@ def IBIS_DEVICE_DIFF():
             pin: 1, "REF", "power_input", 0, 200, 0, 100
             pin: 2, "+", "input", -300, -100, -200, -100
             pin: 3, "-", "input", -300, 100, -200, 100
-            label: params.refdes, 250, -25, anchor="middle", vanchor="middle"
+            label: params.refdes, 250, -25, anchor="center", vanchor="center"
         params:
             description: "Device model for IBIS files. Pin 3 can be used to monitor the die potential"
             datasheet: "https://ibis.org"
@@ -170,7 +170,7 @@ def IBIS_DRIVER():
             path: "M", 200, 0, "L", -200, -200, "L", -200, 200, "L", 200, 0
             pin: 1, "REF", "power_input", 0, 200, 0, 100
             pin: 2, "", "io", 300, 0, 200, 0, display_name=false
-            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             description: "Driver model for IBIS files."
             datasheet: "https://ibis.org"
@@ -188,7 +188,7 @@ def IBIS_DRIVER_DIFF():
             pin: 1, "REF", "power_input", 0, 200, 0, 100
             pin: 2, "+", "io", 300, -100, 150, -100
             pin: 3, "-", "io", 300, 100, 150, 100
-            label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             description: "Driver model for IBIS files. Pin 3 can be used to monitor the die potential."
             datasheet: "https://ibis.org"
@@ -210,7 +210,7 @@ def IDC():
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Current source, DC"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -232,7 +232,7 @@ def IEXP():
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Current source, exponential"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -251,7 +251,7 @@ def IPULSE():
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Current source, pulse"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -270,7 +270,7 @@ def IPWL():
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Current source, piece-wise linear"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -300,7 +300,7 @@ def ISFFM():
             arc: 70, 9.957, 10, 0.249, 179.751
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Current source, single-frequency FM"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -320,7 +320,7 @@ def ISIN():
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Current source, sinusoidal"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -339,7 +339,7 @@ def ITRNOISE():
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Current source, transient noise"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Transient_noise_source"
@@ -358,7 +358,7 @@ def ITRRANDOM():
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Current source, random noise"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Random_voltage_source"
@@ -380,7 +380,7 @@ def NJFET():
             pin: 1, "D", "passive", 100, -200, 100, -100, display_id=false
             pin: 2, "G", "input", -200, 0, 10, 0, display_id=false
             pin: 3, "S", "passive", 100, 200, 100, 100, display_id=false
-            label: params.refdes, 200, -50, anchor="middle", vanchor="middle"
+            label: params.refdes, 200, -50, anchor="center", vanchor="center"
         params:
             description: "N-JFET transistor, for simulation only"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_JFETs"
@@ -412,7 +412,7 @@ def NMOS():
             pin: 1, "D", "passive", 100, -200, 100, -100, display_id=false
             pin: 2, "G", "input", -200, 0, -100, 0, display_id=false
             pin: 3, "S", "passive", 100, 200, 100, 100, display_id=false
-            label: params.refdes, 200, -50, anchor="middle", vanchor="middle"
+            label: params.refdes, 200, -50, anchor="center", vanchor="center"
         params:
             description: "N-MOSFET transistor, drain/source/gate"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
@@ -442,7 +442,7 @@ def NMOS_Substrate():
             pin: 2, "G", "input", -150, 0, -50, 0, display_id=false
             pin: 3, "S", "passive", 100, 200, 100, 100, display_id=false
             pin: 4, "Bulk", "input", 200, 200, 200, 100, display_id=false
-            label: params.refdes, 275, -50, anchor="middle", vanchor="middle"
+            label: params.refdes, 275, -50, anchor="center", vanchor="center"
         params:
             description: "N-channel MOSFET symbol with substrate (bulk) pin"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
@@ -469,7 +469,7 @@ def NPN():
             pin: 1, "C", "open_collector", 100, -200, 100, -100, display_id=false
             pin: 2, "B", "input", -200, 0, -100, 0, display_id=false
             pin: 3, "E", "open_emitter", 100, 200, 100, 100, display_id=false
-            label: params.refdes, -100, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -100, -300, anchor="center", vanchor="center"
         params:
             description: "Bipolar transistor symbol for simulation only, substrate tied to the emitter"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_BJTs"
@@ -498,7 +498,7 @@ def NPN_Substrate():
             pin: 2, "B", "input", -200, 0, -100, 0, display_id=false
             pin: 3, "E", "open_emitter", 100, 200, 100, 100, display_id=false
             pin: 4, "Substrate", "passive", 300, 0, 200, 0, display_id=false
-            label: params.refdes, 175, -175, anchor="middle", vanchor="middle"
+            label: params.refdes, 175, -175, anchor="center", vanchor="center"
         params:
             description: "Bipolar transistor symbol for simulation only, with substrate pin"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_BJTs"
@@ -517,7 +517,7 @@ def OPAMP():
             pin: 3, "V+", "power_input", -100, -300, -100, -150
             pin: 4, "V-", "power_input", -100, 300, -100, 150
             pin: 5, "", "output", 300, 0, 200, 0, display_name=false
-            label: params.refdes, 150, -125, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -125, anchor="center", vanchor="center"
         params:
             description: "Operational amplifier, single"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec__SUBCKT_Subcircuits"
@@ -539,7 +539,7 @@ def PJFET():
             pin: 1, "D", "passive", 100, -200, 100, -100, display_id=false
             pin: 2, "G", "input", -200, 0, 10, 0, display_id=false
             pin: 3, "S", "passive", 100, 200, 100, 100, display_id=false
-            label: params.refdes, 200, -50, anchor="middle", vanchor="middle"
+            label: params.refdes, 200, -50, anchor="center", vanchor="center"
         params:
             description: "P-JFET transistor, for simulation only"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_JFETs"
@@ -572,7 +572,7 @@ def PMOS():
             pin: 1, "D", "passive", 100, -200, 100, -100, display_id=false
             pin: 2, "G", "input", -200, 0, -100, 0, display_id=false
             pin: 3, "S", "passive", 100, 200, 100, 100, display_id=false
-            label: params.refdes, 200, -50, anchor="middle", vanchor="middle"
+            label: params.refdes, 200, -50, anchor="center", vanchor="center"
         params:
             description: "P-MOSFET transistor, drain/source/gate"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
@@ -602,7 +602,7 @@ def PMOS_Substrate():
             pin: 2, "G", "input", -150, 0, -50, 0, display_id=false
             pin: 3, "S", "passive", 100, 200, 100, 100, display_id=false
             pin: 4, "Bulk", "input", 200, 200, 200, 100, display_id=false
-            label: params.refdes, 250, -50, anchor="middle", vanchor="middle"
+            label: params.refdes, 250, -50, anchor="center", vanchor="center"
         params:
             description: "P-channel MOSFET symbol with substrate (bulk) pin"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
@@ -626,7 +626,7 @@ def PNP():
             pin: 1, "C", "open_collector", 100, -200, 100, -100, display_id=false
             pin: 2, "B", "input", -200, 0, -100, 0, display_id=false
             pin: 3, "E", "open_emitter", 100, 200, 100, 100, display_id=false
-            label: params.refdes, -100, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -100, -300, anchor="center", vanchor="center"
         params:
             description: "Bipolar transistor symbol for simulation only, substrate tied to the emitter"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_BJTs"
@@ -654,7 +654,7 @@ def PNP_Substrate():
             pin: 2, "B", "input", -200, 0, -100, 0, display_id=false
             pin: 3, "E", "open_emitter", 100, 200, 100, 100, display_id=false
             pin: 4, "Substrate", "passive", 300, 0, 200, 0, display_id=false
-            label: params.refdes, 175, -175, anchor="middle", vanchor="middle"
+            label: params.refdes, 175, -175, anchor="center", vanchor="center"
         params:
             description: "Bipolar transistor symbol for simulation only, with substrate pin"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_BJTs"
@@ -675,12 +675,12 @@ def SWITCH():
             line: -100, 0, 35, 0
             line_width: 10
             circle: -200, 0, 100
-            label: "V", -200, 0, anchor="middle", vanchor="middle"
+            label: "V", -200, 0, anchor="center", vanchor="center"
             pin: 1, "N+", "passive", 0, -200, 0, -100, display_name=false, display_id=false
             pin: 2, "N-", "passive", 0, 200, 0, 100, display_name=false, display_id=false
             pin: 3, "C+", "input", -200, -200, -200, -100, display_name=false, display_id=false
             pin: 4, "C-", "input", -200, 200, -200, 100, display_name=false, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage controlled switch symbol for simulation only"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Switches"
@@ -705,7 +705,7 @@ def TLINE():
             pin: 2, -200, 100, -200, 50, display_id=false
             pin: 3, 300, 0, 200, 0, display_id=false
             pin: 4, 200, 100, 200, 50, display_id=false
-            label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -300, anchor="center", vanchor="center"
         params:
             description: "Lossless transmission line, for simulation only"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Lossless_Transmission_Lines"
@@ -718,7 +718,7 @@ def VAM():
         pins: 2
         display: create graphic (params):
             arc: -10, -19.957, 10, 180.249, 359.751
-            label: "+", 0, -75, anchor="middle", vanchor="middle"
+            label: "+", 0, -75, anchor="center", vanchor="center"
             line: -20, -20, -20, 0
             line: 0, -20, 0, 20
             line: 20, 20, 20, 0
@@ -731,7 +731,7 @@ def VAM():
             arc: 50, -0.043, 10, 0.249, 179.751
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage source, AM"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -747,12 +747,12 @@ def VDC():
             line: -30, 10, -50, 10
             line: 10, 10, -10, 10
             line: 50, 10, 30, 10
-            label: "+", 0, -75, anchor="middle", vanchor="middle"
+            label: "+", 0, -75, anchor="center", vanchor="center"
             line_width: 10
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage source, DC"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -768,12 +768,12 @@ def VEXP():
             line: 50, 30, 70, 30
             arc: 23.779, 40.65, 74.544, 188.214, 251.398
             arc: 60.998, -29.999, 60.998, 100.388, 180.001
-            label: "+", 0, -75, anchor="middle", vanchor="middle"
+            label: "+", 0, -75, anchor="center", vanchor="center"
             line_width: 10
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage source, exponential"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -785,7 +785,7 @@ def VOLTMETER_DIFF():
     return create component:
         pins: 3
         display: create graphic (params):
-            label: "V", 0, 0, anchor="middle", vanchor="middle"
+            label: "V", 0, 0, anchor="center", vanchor="center"
             line: 10, -150, 30, -150
             line: 20, -160, 20, -140
             line_width: 10
@@ -793,7 +793,7 @@ def VOLTMETER_DIFF():
             pin: 1, "+", "passive", 0, -200, 0, -100, display_name=false, display_id=false
             pin: 2, "-", "passive", 0, 200, 0, 100, display_name=false, display_id=false
             pin: 3, "out", "output", 200, 0, 100, 0, display_name=false, display_id=false
-            label: params.refdes, -400, 0, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, 0, anchor="center", vanchor="center"
         params:
             description: "Differential voltmeter for simulation. The sensed differential voltage can be measured on the third terminal as a single-ended voltage"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec__SUBCKT_Subcircuits"
@@ -806,12 +806,12 @@ def VPULSE():
         pins: 2
         display: create graphic (params):
             path: "M", -80, 30, "L", -55, 30, "L", -45, -30, "L", -5, -30, "L", 5, 30, "L", 45, 30, "L", 55, -30, "L", 80, -30
-            label: "+", 0, -75, anchor="middle", vanchor="middle"
+            label: "+", 0, -75, anchor="center", vanchor="center"
             line_width: 10
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage source, pulse"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -824,12 +824,12 @@ def VPWL():
         pins: 2
         display: create graphic (params):
             path: "M", -70, 40, "L", -30, -40, "L", -10, 0, "L", 30, 0, "L", 50, -50
-            label: "+", 0, -75, anchor="middle", vanchor="middle"
+            label: "+", 0, -75, anchor="center", vanchor="center"
             line_width: 10
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage source, piece-wise linear"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -841,7 +841,7 @@ def VSFFM():
     return create component:
         pins: 2
         display: create graphic (params):
-            label: "+", 0, -75, anchor="middle", vanchor="middle"
+            label: "+", 0, -75, anchor="center", vanchor="center"
             line: -80, -10, -80, 0
             line: -60, 10, -60, -10
             line: -40, 0, -40, 10
@@ -858,7 +858,7 @@ def VSFFM():
             arc: 70, 9.957, 10, 0.249, 179.751
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage source, single-frequency FM"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -872,12 +872,12 @@ def VSIN():
         display: create graphic (params):
             arc: -25, 0.107, 25, 180.244, 359.756
             arc: 25, -0.107, 25, 0.244, 179.756
-            label: "+", 0, -75, anchor="middle", vanchor="middle"
+            label: "+", 0, -75, anchor="center", vanchor="center"
             line_width: 10
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage source, sinusoidal"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
@@ -889,13 +889,13 @@ def VTRNOISE():
     return create component:
         pins: 2
         display: create graphic (params):
-            label: "+", 0, -75, anchor="middle", vanchor="middle"
+            label: "+", 0, -75, anchor="center", vanchor="center"
             path: "M", -80, 30, "L", -65, -45, "L", -65, 10, "L", -60, -20, "L", -55, 45, "L", -35, -40, "L", -30, 30, "L", -20, -10, "L", -15, 20, "L", -10, -15, "L", -5, 35, "L", 15, -55, "L", 20, 55, "L", 25, -30, "L", 40, 15, "L", 50, -55, "L", 60, 20, "L", 70, -15, "L", 80, 35
             line_width: 10
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage source, transient noise"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Transient_noise_source"
@@ -907,13 +907,13 @@ def VTRRANDOM():
     return create component:
         pins: 2
         display: create graphic (params):
-            label: "+", 0, -75, anchor="middle", vanchor="middle"
+            label: "+", 0, -75, anchor="center", vanchor="center"
             path: "M", -80, 30, "L", -65, -45, "L", -65, 10, "L", -60, -20, "L", -55, 45, "L", -35, -40, "L", -30, 30, "L", -20, -10, "L", -15, 20, "L", -10, -15, "L", -5, 35, "L", 15, -55, "L", 20, 55, "L", 25, -30, "L", 40, 15, "L", 50, -55, "L", 60, 20, "L", 70, -15, "L", 80, 35
             line_width: 10
             circle: 0, 0, 100
             pin: 1, 0, -200, 0, -100, display_id=false
             pin: 2, 0, 200, 0, 100, display_id=false
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Voltage source, random noise"
             datasheet: "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#subsec_Random_voltage_source"

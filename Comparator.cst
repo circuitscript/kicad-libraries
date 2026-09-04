@@ -16,7 +16,7 @@ def AD8561():
             pin: 6, "GND", "power_reference", 0, 300, 0, 100
             pin: 7, "Q", "output", 300, 100, 200, 100
             pin: 8, "~{Q}", "output", 300, -100, 200, -100
-            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -250, anchor="center", vanchor="center"
         params:
             description: "Ultrafast 7 ns Single Supply Comparator, DIP-8/SOIC-8/TSSOP-8"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ad8561.pdf"
@@ -42,7 +42,7 @@ def ADCMP350():
             pin: 2, "GND", "power_reference", 0, 300, 0, 150
             pin: 3, "", "open_collector", 500, 0, 300, 0, display_name=false
             pin: 4, "VCC", "power_input", 0, -300, 0, -150
-            label: params.refdes, 125, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 125, -200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:Analog_KS-4"
             description: "Single-input comparator, internal 0.6V reference, Active-Low Open-Drain output, KS-4"
@@ -67,7 +67,7 @@ def ADCMP356():
             pin: 2, "GND", "power_reference", 0, 300, 0, 150
             pin: 3, "", "output", 500, 0, 300, 0, display_name=false
             pin: 4, "VCC", "power_input", 0, -300, 0, -150
-            label: params.refdes, 125, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 125, -200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:Analog_KS-4"
             description: "Single-input comparator, internal 0.6V reference, Active-High Push-Pull output, KS-4"
@@ -88,7 +88,7 @@ def LM2901():
                 pin: 2, "", "open_collector", 300, 0, 200, 0, display_name=false
                 pin: 4, "-", "input", -300, 100, -200, 100
                 pin: 5, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -99,7 +99,7 @@ def LM2901():
                 pin: 1, "", "open_collector", 300, 0, 200, 0, display_name=false
                 pin: 6, "-", "input", -300, 100, -200, 100
                 pin: 7, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -110,7 +110,7 @@ def LM2901():
                 pin: 10, "-", "input", -300, 100, -200, 100
                 pin: 11, "+", "input", -300, -100, -200, -100
                 pin: 13, "", "open_collector", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -121,13 +121,13 @@ def LM2901():
                 pin: 8, "-", "input", -300, 100, -200, 100
                 pin: 9, "+", "input", -300, -100, -200, -100
                 pin: 14, "", "open_collector", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 3, "V+", "power_input", -100, -300, -100, -150
                 pin: 12, "V-", "power_input", -100, 300, -100, 150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             description: "Quad Differential Comparators, DIP-14/SOIC-14/TSSOP-14"
             datasheet: "https://www.st.com/resource/en/datasheet/lm2901.pdf"
@@ -147,7 +147,7 @@ def LM2903():
                 pin: 1, "", "open_collector", 300, 0, 200, 0, display_name=false
                 pin: 2, "-", "input", -300, 100, -200, 100
                 pin: 3, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -158,13 +158,13 @@ def LM2903():
                 pin: 5, "+", "input", -300, -100, -200, -100
                 pin: 6, "-", "input", -300, 100, -200, 100
                 pin: 7, "", "open_collector", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 4, "V-", "power_input", -100, 300, -100, 150
                 pin: 8, "V+", "power_input", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             description: "Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/SOP-8/TSSOP-8/VSSOP-8"
             datasheet: "http://www.ti.com/lit/ds/symlink/lm393.pdf"
@@ -188,7 +188,7 @@ def LM311():
             pin: 6, "STRB", "input", 100, -300, 100, -50
             pin: 7, "", "open_collector", 300, 0, 200, 0, display_name=false
             pin: 8, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -250, anchor="center", vanchor="center"
         params:
             description: "Voltage Comparator, DIP-8/SOIC-8"
             datasheet: "https://www.st.com/resource/en/datasheet/lm311.pdf"
@@ -209,7 +209,7 @@ def LM319():
                 pin: 4, "+", "input", -300, -100, -200, -100
                 pin: 5, "-", "input", -300, 100, -200, 100
                 pin: 12, "", "open_collector", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 4
             display: create graphic (params):
@@ -221,13 +221,13 @@ def LM319():
                 pin: 8, "GND", "passive", 0, 300, 0, 100
                 pin: 9, "+", "input", -300, -100, -200, -100
                 pin: 10, "-", "input", -300, 100, -200, 100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 6, "V-", "power_input", -100, 300, -100, 150
                 pin: 11, "V+", "power_input", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             description: "High Speed Dual Comparator, DIP-14/SOIC-14"
             datasheet: "http://www.ti.com/lit/ds/symlink/lm319-n.pdf"
@@ -248,7 +248,7 @@ def LM319H():
                 pin: 2, "GND", "passive", 0, 300, 0, 100
                 pin: 3, "+", "input", -300, -100, -200, -100
                 pin: 4, "-", "input", -300, 100, -200, 100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 4
             display: create graphic (params):
@@ -260,13 +260,13 @@ def LM319H():
                 pin: 7, "GND", "passive", 0, 300, 0, 100
                 pin: 8, "+", "input", -300, -100, -200, -100
                 pin: 9, "-", "input", -300, 100, -200, 100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 5, "V-", "power_input", -100, 300, -100, 150
                 pin: 10, "V+", "power_input", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_THT:TO-100-10"
             description: "High Speed Dual Comparator, TO-100-10"
@@ -287,7 +287,7 @@ def LM339():
                 pin: 2, "", "open_collector", 300, 0, 200, 0, display_name=false
                 pin: 4, "-", "input", -300, 100, -200, 100
                 pin: 5, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -298,7 +298,7 @@ def LM339():
                 pin: 1, "", "open_collector", 300, 0, 200, 0, display_name=false
                 pin: 6, "-", "input", -300, 100, -200, 100
                 pin: 7, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -309,7 +309,7 @@ def LM339():
                 pin: 10, "-", "input", -300, 100, -200, 100
                 pin: 11, "+", "input", -300, -100, -200, -100
                 pin: 13, "", "open_collector", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -320,13 +320,13 @@ def LM339():
                 pin: 8, "-", "input", -300, 100, -200, 100
                 pin: 9, "+", "input", -300, -100, -200, -100
                 pin: 14, "", "open_collector", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 3, "V+", "power_input", -100, -300, -100, -150
                 pin: 12, "V-", "power_input", -100, 300, -100, 150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             description: "Quad Differential Comparators, SOIC-14/TSSOP-14"
             datasheet: "https://www.st.com/resource/en/datasheet/lm139.pdf"
@@ -345,7 +345,7 @@ def LM397():
             pin: 3, "+", "input", -300, -100, -200, -100
             pin: 4, "", "open_collector", 300, 0, 200, 0, display_name=false
             pin: 5, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, 50, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, -200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Single General-Purpose Voltage Comparator with Open-Collector Output, SOT-23-5"
@@ -368,7 +368,7 @@ def LMH7324():
                 pin: 30, "+", "input", -300, -100, -200, -100
                 pin: 31, "-", "input", -300, 100, -200, 100
                 pin: 32, "VCCI", "power_input", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 7
             display: create graphic (params):
@@ -381,7 +381,7 @@ def LMH7324():
                 pin: 9, "VCCI", "power_input", -100, -300, -100, -150
                 pin: 10, "-", "input", -300, 100, -200, 100
                 pin: 11, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 7
             display: create graphic (params):
@@ -394,7 +394,7 @@ def LMH7324():
                 pin: 17, "VCCO", "power_input", 0, -300, 0, -100
                 pin: 18, "~{Q}", "output", 300, 100, 200, 100
                 pin: 19, "Q", "output", 300, -100, 200, -100
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 7
             display: create graphic (params):
@@ -407,12 +407,12 @@ def LMH7324():
                 pin: 25, "VCCI", "power_input", -100, -300, -100, -150
                 pin: 26, "-", "input", -300, 100, -200, 100
                 pin: 27, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 1
             display: create graphic (params):
                 pin: 33, "VEE/EP", "power_input", 0, 100, 0, 0
-                label: params.refdes, 0, 50, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, 50, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:WQFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm"
             description: "Quad 700 ps High Speed Comparator with RSPECL Outputs, WQFN-32"
@@ -434,7 +434,7 @@ def LMV331():
             pin: 3, "-", "input", -300, 100, -200, 100
             pin: 4, "", "open_collector", 300, 0, 200, 0, display_name=false
             pin: 5, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, 50, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, -200, anchor="center", vanchor="center"
         params:
             description: "Single General-Purpose Low-Voltage Comparator, SOT-23-5/SC-70-5"
             datasheet: "http://www.ti.com/lit/ds/symlink/lmv331.pdf"
@@ -454,7 +454,7 @@ def LMV393():
                 pin: 1, "", "open_collector", 300, 0, 200, 0, display_name=false
                 pin: 2, "-", "input", -300, 100, -200, 100
                 pin: 3, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -465,13 +465,13 @@ def LMV393():
                 pin: 5, "+", "input", -300, -100, -200, -100
                 pin: 6, "-", "input", -300, 100, -200, 100
                 pin: 7, "", "open_collector", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 4, "V-", "power_input", -100, 300, -100, 150
                 pin: 8, "V+", "power_input", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             description: "Dual General-Purpose Low-Voltage Comparator, SOIC-8/TSSOP-8/VSSOP-8"
             datasheet: "http://www.ti.com/lit/ds/symlink/lmv331.pdf"
@@ -490,7 +490,7 @@ def LMV7271():
             pin: 3, "-", "input", -300, 100, -200, 100
             pin: 4, "", "output", 300, 0, 200, 0, display_name=false
             pin: 5, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, 50, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, -200, anchor="center", vanchor="center"
         params:
             description: "Single, 1.8V Low Power, Rail-to-Rail Input, Push-Pull Output Comparator, SOT-23-5/SC-70-5"
             datasheet: "http://www.ti.com/lit/ds/symlink/lmv7271.pdf"
@@ -508,7 +508,7 @@ def LMV7272():
                 pin: 1, "+", "input", -300, -100, -200, -100
                 pin: 2, "-", "input", -300, 100, -200, 100
                 pin: 3, "", "output", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -517,13 +517,13 @@ def LMV7272():
                 pin: 1, "+", "input", -300, -100, -200, -100
                 pin: 2, "-", "input", -300, 100, -200, 100
                 pin: 3, "", "output", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 1, "V+", "power_input", -100, -300, -100, -150
                 pin: 2, "V-", "power_input", -100, 300, -100, 150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_BGA:Texas_DSBGA-8_1.5195x1.5195mm_Layout3x3_P0.5mm"
             description: "Dual, 1.8V Low Power, Rail-to-Rail Input, Push-Pull Output Comparator, DSBGA-8"
@@ -547,7 +547,7 @@ def LT1016():
             pin: 6, "GND", "power_reference", 0, 300, 0, 100
             pin: 7, "Q", "output", 300, 100, 200, 100
             pin: 8, "~{Q}", "output", 300, -100, 200, -100
-            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -250, anchor="center", vanchor="center"
         params:
             description: "Single UltraFast Precision 10ns Comparator, DIP-8/SOIC-8"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/lt1016.pdf"
@@ -570,7 +570,7 @@ def LT1711xMS8():
             pin: 6, "GND", "power_reference", 0, 300, 0, 100
             pin: 7, "Q", "output", 300, 100, 200, 100
             pin: 8, "~{Q}", "output", 300, -100, 200, -100
-            label: params.refdes, -200, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -300, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Single ultrafast 4.5 ns rail-to-rail comparator, MSOP-8"
@@ -593,7 +593,7 @@ def LTC6752xMS8Negative2():
             pin: 6, "VEE", "power_input", -100, 300, -100, 150
             pin: 7, "", "output", 300, 0, 200, 0, display_name=false
             pin: 8, "VDD", "power_input", 0, -300, 0, -100
-            label: params.refdes, 150, 200, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, 200, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Single 280Mhz 2.9ns Comparator, Rail-to-Rail Inputs, CMOS Output, MSOP-8"
@@ -613,7 +613,7 @@ def LTC6752xS5():
             pin: 3, "+", "input", -300, -100, -200, -100
             pin: 4, "-", "input", -300, 100, -200, 100
             pin: 5, "VCC", "power_input", -100, -300, -100, -150
-            label: params.refdes, 150, 200, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, 200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:TSOT-23-5"
             description: "Single 280Mhz 2.9ns Comparator, Rail-to-Rail Inputs, CMOS Output, TSOT-23-5"
@@ -634,7 +634,7 @@ def LTC6752xSC6Negative1():
             pin: 4, "-", "input", -300, 100, -200, 100
             pin: 5, "~{LE}", "input", 0, 300, 0, 100
             pin: 6, "VCC", "power_input", -100, -300, -100, -150
-            label: params.refdes, 150, 200, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, 200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "Single 280Mhz 2.9ns Comparator, Rail-to-Rail Inputs, CMOS Output, SC-70"
@@ -655,7 +655,7 @@ def LTC6752xSC6Negative4():
             pin: 4, "-", "input", -300, 100, -200, 100
             pin: 5, "VDD", "power_input", 0, -300, 0, -100
             pin: 6, "VCC", "power_input", -100, -300, -100, -150
-            label: params.refdes, 150, 200, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, 200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "Single 280Mhz 2.9ns Comparator, Rail-to-Rail Inputs, CMOS Output, SC-70"
@@ -679,7 +679,7 @@ def LTC6752xUDNegative3():
             pin: 8, "~{LE}", "input", 0, 300, 0, 100
             pin: 10, "~{Q}", "output", 300, 100, 200, 100
             pin: 12, "Q", "output", 300, -100, 200, -100
-            label: params.refdes, 150, 200, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, 200, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:QFN-12-1EP_3x3mm_P0.5mm_EP1.65x1.65mm"
             description: "Single 280Mhz 2.9ns Comparator, Rail-to-Rail Inputs, CMOS Output, QFN-12"
@@ -700,7 +700,7 @@ def LTC6754xSC6():
             pin: 4, "-", "input", -300, 100, -200, 100
             pin: 5, "VCC", "power_input", -100, -300, -100, -150
             pin: 6, "~{Q}", "output", 300, 100, 200, 100
-            label: params.refdes, 50, 300, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, 300, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "Single High Speed Rail-to-Rail Input Comparator with LVDS Compatible Outputs, SC-70-6"
@@ -724,7 +724,7 @@ def LTC6754xUD():
             pin: 8, "~{LE}", "input", 0, 300, 0, 100
             pin: 10, "~{Q}", "output", 300, 100, 200, 100
             pin: 12, "Q", "output", 300, -100, 200, -100
-            label: params.refdes, 50, 300, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, 300, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:QFN-12-1EP_3x3mm_P0.5mm_EP1.65x1.65mm"
             description: "Single High Speed Rail-to-Rail Input Comparator with LVDS Compatible Outputs, QFN-12"
@@ -746,7 +746,7 @@ def MAX941xPA():
             pin: 5, "~{LATCH}", "input", 0, -300, 0, -100
             pin: 6, "V-", "power_input", -100, 300, -100, 150
             pin: 7, "", "output", 300, 0, 200, 0, display_name=false
-            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "High-Speed, Low-Power, 3V/5V, Rail-to-Rail, Single-Supply Comparator, PDIP-8"
@@ -768,7 +768,7 @@ def MAX941xSA():
             pin: 5, "~{LATCH}", "input", 0, -300, 0, -100
             pin: 6, "V-", "power_input", -100, 300, -100, 150
             pin: 7, "", "output", 300, 0, 200, 0, display_name=false
-            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed, Low-Power, 3V/5V, Rail-to-Rail, Single-Supply Comparator, SOIC-8"
@@ -790,7 +790,7 @@ def MAX941xUA():
             pin: 5, "~{LATCH}", "input", 0, -300, 0, -100
             pin: 6, "V-", "power_input", -100, 300, -100, 150
             pin: 7, "", "output", 300, 0, 200, 0, display_name=false
-            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "High-Speed, Low-Power, 3V/5V, Rail-to-Rail, Single-Supply Comparator, MSOP-8"
@@ -810,7 +810,7 @@ def MCP6561NegativeOT():
             pin: 3, "+", "input", -300, -100, -200, -100
             pin: 4, "-", "input", -300, 100, -200, 100
             pin: 5, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, -50, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, -50, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Single 1.8V Low-Power Push-Pull Output Comparator, SOT-23-5"
@@ -830,7 +830,7 @@ def MCP6561R():
             pin: 3, "+", "input", -300, -100, -200, -100
             pin: 4, "-", "input", -300, 100, -200, 100
             pin: 5, "V-", "power_input", -100, 300, -100, 150
-            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Single 1.8V Low-Power Push-Pull Output Comparator, SOT-23-5"
@@ -850,7 +850,7 @@ def MCP6561U():
             pin: 3, "-", "input", -300, 100, -200, 100
             pin: 4, "", "output", 300, 0, 200, 0, display_name=false
             pin: 5, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Single 1.8V Low-Power Push-Pull Output Comparator, SOT-23-5"
@@ -870,7 +870,7 @@ def MCP6561xNegativeLT():
             pin: 3, "+", "input", -300, -100, -200, -100
             pin: 4, "-", "input", -300, 100, -200, 100
             pin: 5, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, -50, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, -50, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Single 1.8V Low-Power Push-Pull Output Comparator, SC-70-5"
@@ -889,7 +889,7 @@ def MCP6562():
                 pin: 1, "", "output", 300, 0, 200, 0, display_name=false
                 pin: 2, "-", "input", -300, 100, -200, 100
                 pin: 3, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -898,13 +898,13 @@ def MCP6562():
                 pin: 5, "+", "input", -300, -100, -200, -100
                 pin: 6, "-", "input", -300, 100, -200, 100
                 pin: 7, "", "output", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 4, "V-", "power_input", -100, 300, -100, 150
                 pin: 8, "V+", "power_input", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             description: "Dual 1.8V Low-Power Push-Pull Output Comparator, SOIC-8/MSOP-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/MCP6561-1R-1U-2-4-1.8V-Low-Power-Push-Pull-Output-Comparator-DS20002139E.pdf"
@@ -925,7 +925,7 @@ def MCP6566():
             pin: 3, "+", "input", -300, -100, -200, -100
             pin: 4, "-", "input", -300, 100, -200, 100
             pin: 5, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -200, anchor="center", vanchor="center"
         params:
             description: "Single 1.8V Low-Power Open-Drain Output Comparator, SOT-23-5/SC-70"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/MCP6566-6R-6U-7-9-1.8V-Low-Power-Open-Drain-Output-Comparator-DS20002143G.pdf"
@@ -946,7 +946,7 @@ def MCP6566R():
             pin: 3, "+", "input", -300, -100, -200, -100
             pin: 4, "-", "input", -300, 100, -200, 100
             pin: 5, "V-", "power_input", -100, 300, -100, 150
-            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Single 1.8V Low-Power Open-Drain Output Comparator, SOT-23-5"
@@ -968,7 +968,7 @@ def MCP6566U():
             pin: 3, "-", "input", -300, 100, -200, 100
             pin: 4, "", "open_collector", 300, 0, 200, 0, display_name=false
             pin: 5, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, 0, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Single 1.8V Low-Power Open-Drain Output Comparator, SOT-23-5"
@@ -989,7 +989,7 @@ def MCP6567():
                 pin: 1, "", "open_collector", 300, 0, 200, 0, display_name=false
                 pin: 2, "-", "input", -300, 100, -200, 100
                 pin: 3, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -1000,13 +1000,13 @@ def MCP6567():
                 pin: 5, "+", "input", -300, -100, -200, -100
                 pin: 6, "-", "input", -300, 100, -200, 100
                 pin: 7, "", "open_collector", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 4, "V-", "power_input", -100, 300, -100, 150
                 pin: 8, "V+", "power_input", -100, -300, -100, -150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             description: "Dual 1.8V Low-Power Open-Drain Output Comparator, SOIC-8/MSOP-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/MCP6566-6R-6U-7-9-1.8V-Low-Power-Open-Drain-Output-Comparator-DS20002143G.pdf"
@@ -1026,7 +1026,7 @@ def MCP6569():
                 pin: 1, "", "open_collector", 300, 0, 200, 0, display_name=false
                 pin: 2, "-", "input", -300, 100, -200, 100
                 pin: 3, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -1037,7 +1037,7 @@ def MCP6569():
                 pin: 5, "+", "input", -300, -100, -200, -100
                 pin: 6, "-", "input", -300, 100, -200, 100
                 pin: 7, "", "open_collector", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -1048,7 +1048,7 @@ def MCP6569():
                 pin: 8, "", "open_collector", 300, 0, 200, 0, display_name=false
                 pin: 9, "-", "input", -300, 100, -200, 100
                 pin: 10, "+", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -1059,13 +1059,13 @@ def MCP6569():
                 pin: 12, "+", "input", -300, -100, -200, -100
                 pin: 13, "-", "input", -300, 100, -200, 100
                 pin: 14, "", "open_collector", 300, 0, 200, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 4, "V+", "power_input", -100, -300, -100, -150
                 pin: 11, "V-", "power_input", -100, 300, -100, 150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             description: "Quad 1.8V Low-Power Open-Drain Output Comparator, SOIC-14/TSSOP-14"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/MCP6566-6R-6U-7-9-1.8V-Low-Power-Open-Drain-Output-Comparator-DS20002143G.pdf"
@@ -1085,7 +1085,7 @@ def MCP65R41():
             pin: 4, "-", "input", -300, 100, -200, 100
             pin: 5, "Vref", "power_output", 0, -300, 0, -100
             pin: 6, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, 50, -150, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, -150, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "3 μA Comparator with Integrated Reference Voltage, SOT-23-6"
@@ -1108,7 +1108,7 @@ def MCP65R46():
             pin: 4, "-", "input", -300, 100, -200, 100
             pin: 5, "Vref", "power_output", 0, -300, 0, -100
             pin: 6, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, 50, -150, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, -150, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "3 μA Comparator with Integrated Reference Voltage, SOT-23-6"
@@ -1133,7 +1133,7 @@ def MIC845H():
             pin: 3, "+", "input", -200, 0, -100, 0
             pin: 4, "", "output", 400, 0, 300, 0, display_name=false
             pin: 5, "V+", "power_input", 0, -300, 0, -150
-            label: params.refdes, 150, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Micro-Power Comparator / Battery Monitor, Active-High Push-Pull Output, SC-70-5"
@@ -1160,7 +1160,7 @@ def MIC845N():
             pin: 3, "+", "input", -200, 0, -100, 0
             pin: 4, "", "open_collector", 400, 0, 300, 0, display_name=false
             pin: 5, "V+", "power_input", 0, -300, 0, -150
-            label: params.refdes, 150, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-353_SC-70-5"
             description: "Micro-Power Comparator / Battery Monitor, Active-High Open-Drain Output, SC-70-5"
@@ -1184,7 +1184,7 @@ def TL3116():
             pin: 6, "GND", "power_reference", 0, 300, 0, 100
             pin: 7, "Q", "output", 300, 100, 200, 100
             pin: 8, "~{Q}", "output", 300, -100, 200, -100
-            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -250, anchor="center", vanchor="center"
         params:
             description: "Single Ultra-Fast Low-Power Precision Comparators, SOIC-8/TSSOP-8"
             datasheet: "http://www.ti.com/lit/ds/symlink/tl3116.pdf"
@@ -1204,7 +1204,7 @@ def TLV3501AID():
             pin: 6, "", "output", 300, 0, 200, 0, display_name=false
             pin: 7, "V+", "power_input", -100, -300, -100, -150
             pin: 8, "SHDN", "input", 0, 300, 0, 100
-            label: params.refdes, 150, 200, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, 200, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "High-Speed Comparator, 4.5-ns, Rail-to-Rail, Push-Pull CMOS Output, SOIC-8"
@@ -1225,7 +1225,7 @@ def TLV3501AIDBV():
             pin: 4, "V+", "power_input", -100, -300, -100, -150
             pin: 5, "", "output", 300, 0, 200, 0, display_name=false
             pin: 6, "SHDN", "input", 0, 300, 0, 100
-            label: params.refdes, 150, 200, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, 200, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "High-Speed Comparator, 4.5-ns, Rail-to-Rail, Push-Pull CMOS Output, SOT-23-6"

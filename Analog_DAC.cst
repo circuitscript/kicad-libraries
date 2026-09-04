@@ -35,7 +35,7 @@ def AD390JD():
             pin: 26, "~{CS2}", "input", -700, 800, -550, 800
             pin: 27, "~{CS3}", "input", -700, 900, -550, 900
             pin: 28, "~{CS4}", "input", -700, 1000, -550, 1000
-            label: params.refdes, -550, -1200, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1200, anchor="center", vanchor="center"
         params:
             description: "Quad 12bit DAC, 4LSB Gain Error, DH-28"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD390MIL.pdf"
@@ -65,7 +65,7 @@ def AD558JN():
             pin: 14, "VSEL", "input", 500, 200, 350, 200
             pin: 15, "VSEN", "input", 500, 0, 350, 0
             pin: 16, "VOUT", "output", 500, -300, 350, -300
-            label: params.refdes, -350, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -700, anchor="center", vanchor="center"
         params:
             description: "Single 8-bit DAC, Internal Reference, Output Amp, Single Supply, DIP-16"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD558.pdf"
@@ -95,7 +95,7 @@ def AD558JP():
             pin: 18, "VSEL", "input", 500, 200, 350, 200
             pin: 19, "VSEN", "input", 500, 0, 350, 0
             pin: 20, "VOUT", "output", 500, -300, 350, -300
-            label: params.refdes, -350, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -700, anchor="center", vanchor="center"
         params:
             description: "Single 8-bit DAC, Internal Reference, Output Amp, Single Supply, PLCC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD558.pdf"
@@ -123,7 +123,7 @@ def AD5687BCPZ():
             pin: 13, "~{RESET}", "input", -400, 100, -300, 100
             pin: 14, "RSTSEL", "input", -400, 400, -300, 400
             pin: 15, "VREF", "power_input", 200, -600, 200, -500
-            label: params.refdes, 350, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, 350, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.854x1.854mm"
             description: "Dual, 12-Bit nanoDAC+ with SPI Interface, LFCSP-16"
@@ -152,7 +152,7 @@ def AD5687BRUZ():
             pin: 14, "SDIN", "input", -400, -300, -300, -300
             pin: 15, "~{RESET}", "input", -400, 100, -300, 100
             pin: 16, "RSTSEL", "input", -400, 400, -300, 400
-            label: params.refdes, 350, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, 350, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Dual, 12-Bit nanoDAC+ with SPI Interface, TSSOP-16"
@@ -177,7 +177,7 @@ def AD5691RxRM():
             pin: 8, "SDA", "io", -400, -100, -300, -100
             pin: 9, "VREF", "passive", 400, 100, 300, 100
             pin: 10, "VOUT", "output", 400, 0, 300, 0
-            label: params.refdes, 350, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 350, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "Tiny, 12-Bit, I2C, nanoDAC+, 2 ppm/°C Reference, MSOP-10"
@@ -206,7 +206,7 @@ def AD5697RBCPZ():
             pin: 13, "~{RESET}", "input", -400, -100, -300, -100
             pin: 14, "RSTSEL", "input", -400, 400, -300, 400
             pin: 15, "VREF", "power_input", 200, -600, 200, -500
-            label: params.refdes, 350, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, 350, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.854x1.854mm"
             description: "Dual, 12-Bit nanoDAC+ with 2 ppm/°C Reference, I2C Interface, LFCSP-16"
@@ -235,7 +235,7 @@ def AD5697RBRUZ():
             pin: 14, "A1", "input", -400, 100, -300, 100
             pin: 15, "~{RESET}", "input", -400, -100, -300, -100
             pin: 16, "RSTSEL", "input", -400, 400, -300, 400
-            label: params.refdes, 350, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, 350, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Dual, 12-Bit nanoDAC+ with 2 ppm/°C Reference, I2C Interface, TSSOP-16"
@@ -270,7 +270,7 @@ def AD5781xRUZ():
             pin: 18, "V_{SS}", "power_input", 300, 800, 300, 700
             pin: 19, "AGND", "power_reference", -200, 800, -200, 700
             pin: 20, "R_{FB}", "passive", 500, -300, 400, -300
-            label: params.refdes, -400, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -700, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "18Bit, ±0,5 LSB INL, Voltage Output DAC, TSSOP-20"
@@ -303,7 +303,7 @@ def AD7224KN():
             pin: 16, "~{LDAC}", "input", -700, 400, -550, 400
             pin: 17, "~{RST}", "input", -700, 700, -550, 700
             pin: 18, "VDD", "power_input", -100, -1000, -100, -850
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "8bit DAC, Dual or Single Supply, DIP-18"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7224.pdf"
@@ -335,7 +335,7 @@ def AD7224KP():
             pin: 18, "~{LDAC}", "input", -700, 400, -550, 400
             pin: 19, "~{RST}", "input", -700, 700, -550, 700
             pin: 20, "VDD", "power_input", -100, -1000, -100, -850
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "8bit DAC, Dual or Single Supply, PLCC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7224.pdf"
@@ -367,7 +367,7 @@ def AD7224KRNegative1():
             pin: 18, "~{LDAC}", "input", -700, 400, -550, 400
             pin: 19, "~{RST}", "input", -700, 700, -550, 700
             pin: 20, "VDD", "power_input", -100, -1000, -100, -850
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "8bit DAC, Dual or Single Supply, SOIC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7224.pdf"
@@ -399,7 +399,7 @@ def AD7224KRNegative18():
             pin: 16, "~{LDAC}", "input", -700, 400, -550, 400
             pin: 17, "~{RST}", "input", -700, 700, -550, 700
             pin: 18, "VDD", "power_input", -100, -1000, -100, -850
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "8bit DAC, Dual or Single Supply, SOIC-18"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7224.pdf"
@@ -437,7 +437,7 @@ def AD7225BRS():
             pin: 22, "VDD", "power_input", -200, -1000, -200, -850
             pin: 23, "VOUTD", "output", 700, -300, 550, -300
             pin: 24, "VOUTC", "output", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "Quad 8bit DAC, Separate Reference Voltage, SSOP-24"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7225.pdf"
@@ -475,7 +475,7 @@ def AD7225KN():
             pin: 22, "VDD", "power_input", -200, -1000, -200, -850
             pin: 23, "VOUTD", "output", 700, -300, 550, -300
             pin: 24, "VOUTC", "output", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "Quad 8bit DAC, Separate Reference Voltage, PDIP-24"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7225.pdf"
@@ -513,7 +513,7 @@ def AD7225KP():
             pin: 26, "VDD", "power_input", -200, -1000, -200, -850
             pin: 27, "VOUTD", "output", 700, -300, 550, -300
             pin: 28, "VOUTC", "output", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "Quad 8bit DAC, Separate Reference Voltage, PLCC-28"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7225.pdf"
@@ -551,7 +551,7 @@ def AD7225KR():
             pin: 22, "VDD", "power_input", -200, -1000, -200, -850
             pin: 23, "VOUTD", "output", 700, -300, 550, -300
             pin: 24, "VOUTC", "output", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "Quad 8bit DAC, Separate Reference Voltage, SOIC-24"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7225.pdf"
@@ -585,7 +585,7 @@ def AD7226BRSZ():
             pin: 18, "VDD", "power_input", -200, -1000, -200, -850
             pin: 19, "VOUTD", "output", 700, -300, 550, -300
             pin: 20, "VOUTC", "output", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "Quad 8bit DAC, 4 Channel, Single Reference Voltage, SSOP-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7226.pdf"
@@ -619,7 +619,7 @@ def AD7226KN():
             pin: 18, "VDD", "power_input", -200, -1000, -200, -850
             pin: 19, "VOUTD", "output", 700, -300, 550, -300
             pin: 20, "VOUTC", "output", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "Quad 8bit DAC, 4 Channel, Single Reference Voltage, DIP-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7226.pdf"
@@ -653,7 +653,7 @@ def AD7226KP():
             pin: 18, "VDD", "power_input", -200, -1000, -200, -850
             pin: 19, "VOUTD", "output", 700, -300, 550, -300
             pin: 20, "VOUTC", "output", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "Quad 8bit DAC, 4 Channel, Single Reference Voltage, PLCC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7226.pdf"
@@ -687,7 +687,7 @@ def AD7226KR():
             pin: 18, "VDD", "power_input", -200, -1000, -200, -850
             pin: 19, "VOUTD", "output", 700, -300, 550, -300
             pin: 20, "VOUTC", "output", 700, -400, 550, -400
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "Quad 8bit DAC, 4 Channel, Single Reference Voltage, SOIC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7226.pdf"
@@ -725,7 +725,7 @@ def AD7228ABN():
             pin: 22, "A2", "input", -700, 700, -550, 700
             pin: 23, "A1", "input", -700, 600, -550, 600
             pin: 24, "A0", "input", -700, 500, -550, 500
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "8bit DAC 8 Channel, Single Reference, DIP-24"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7228.pdf"
@@ -763,7 +763,7 @@ def AD7228ABP():
             pin: 26, "A2", "input", -700, 700, -550, 700
             pin: 27, "A1", "input", -700, 600, -550, 600
             pin: 28, "A0", "input", -700, 500, -550, 500
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "8bit DAC 8 Channel, Single Reference, PLCC-28"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7228.pdf"
@@ -801,7 +801,7 @@ def AD7228ABR():
             pin: 22, "A2", "input", -700, 700, -550, 700
             pin: 23, "A1", "input", -700, 600, -550, 600
             pin: 24, "A0", "input", -700, 500, -550, 500
-            label: params.refdes, -550, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -900, anchor="center", vanchor="center"
         params:
             description: "8bit DAC 8 Channel, Single Reference, SOIC-24"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7228.pdf"
@@ -831,7 +831,7 @@ def AD7304():
             pin: 14, "VDD", "power_input", 0, -600, 0, -500
             pin: 15, "VOUTD", "output", 500, -100, 400, -100
             pin: 16, "VOUTC", "output", 500, -200, 400, -200
-            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -550, anchor="center", vanchor="center"
         params:
             description: "3V/5V, Rail-to-Rail, Quad, 8-Bit DAC, SPI Interface, SOIC-16/TSSOP-16"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD7304_7305.pdf"
@@ -865,7 +865,7 @@ def AD7305():
             pin: 18, "VDD", "power_input", 0, -700, 0, -600
             pin: 19, "VOUTD", "output", 500, -200, 400, -200
             pin: 20, "VOUTC", "output", 500, -300, 400, -300
-            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -650, anchor="center", vanchor="center"
         params:
             description: "3V/5V, Rail-to-Rail, Quad, 8-Bit DAC, Parallel Interface, SOIC-20/TSSOP-20"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD7304_7305.pdf"
@@ -887,7 +887,7 @@ def AD7390():
             pin: 6, "Vout", "output", 600, 0, 500, 0
             pin: 7, "Vdd", "power_input", 0, -400, 0, -300
             pin: 8, "Vref", "input", -100, -400, -100, -300
-            label: params.refdes, 50, -425, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, -425, anchor="center", vanchor="center"
         params:
             description: "Serial-Input Micropower 12-Bit DAC, DIP-8/SOIC-8/TSSOP-8"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD7390_7391.pdf"
@@ -917,7 +917,7 @@ def AD7533JN():
             pin: 14, "VCC", "power_input", 0, -800, 0, -650
             pin: 15, "VREF", "passive", 600, 400, 450, 400
             pin: 16, "RFBACK", "passive", 600, -500, 450, -500
-            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -700, anchor="center", vanchor="center"
         params:
             description: "10bit Multiplying DAC, 1 Channel, DIP-16"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7533.pdf"
@@ -947,7 +947,7 @@ def AD7533JP():
             pin: 18, "VDD", "power_input", 0, -800, 0, -650
             pin: 19, "VREF", "passive", 600, 500, 450, 500
             pin: 20, "RFBACK", "passive", 600, -500, 450, -500
-            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -700, anchor="center", vanchor="center"
         params:
             description: "10bit Multiplying DAC, 1 Channel, PLCC-20"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7533.pdf"
@@ -977,7 +977,7 @@ def AD7533KR():
             pin: 14, "VCC", "power_input", 0, -800, 0, -650
             pin: 15, "VREF", "passive", 600, 400, 450, 400
             pin: 16, "RFBACK", "passive", 600, -500, 450, -500
-            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -700, anchor="center", vanchor="center"
         params:
             description: "10bit Multiplying DAC, 1 Channel, SOIC-16"
             datasheet: "https://www.analog.com/static/imported-files/data_sheets/AD7533.pdf"
@@ -1015,7 +1015,7 @@ def AD775():
             pin: 22, "VRBS", "input", -700, 500, -550, 500
             pin: 23, "VRB", "input", -700, 400, -550, 400
             pin: 24, "DGND", "power_reference", 200, 800, 200, 650
-            label: params.refdes, -550, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -700, anchor="center", vanchor="center"
         params:
             description: "DA Converter 8 bits - 20MHz, PDIP/SOIC-24"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD775.pdf"
@@ -1037,10 +1037,10 @@ def AD9106BCP():
             line: 200, 0, 300, 0
             line: 200, 200, 300, 200
             line: 200, 300, 300, 300
-            label: "DAC", 70, -650, anchor="middle", vanchor="middle"
-            label: "DAC", 70, -350, anchor="middle", vanchor="middle"
-            label: "DAC", 70, -50, anchor="middle", vanchor="middle"
-            label: "DAC", 70, 250, anchor="middle", vanchor="middle"
+            label: "DAC", 70, -650, anchor="center", vanchor="center"
+            label: "DAC", 70, -350, anchor="center", vanchor="center"
+            label: "DAC", 70, -50, anchor="center", vanchor="center"
+            label: "DAC", 70, 250, anchor="center", vanchor="center"
             path: "M", -50, -750, "L", 150, -750, "L", 250, -650, "L", 150, -550, "L", -50, -550, "L", -50, -750
             path: "M", -50, -450, "L", 150, -450, "L", 250, -350, "L", 150, -250, "L", -50, -250, "L", -50, -450
             path: "M", -50, -150, "L", 150, -150, "L", 250, -50, "L", 150, 50, "L", -50, 50, "L", -50, -150
@@ -1076,7 +1076,7 @@ def AD9106BCP():
             pin: 30, "IOUTN2", "output", 700, -300, 600, -300
             pin: 31, "IOUTP2", "output", 700, -400, 600, -400
             pin: 32, "~{TRIGGER}", "input", -700, 0, -600, 0
-            label: params.refdes, -550, -1150, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1150, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm"
             description: "Analog Devices Quad, Low Power, 12-Bit, 180 MSPS, Digital-to-Analog Converter and Waveform Generator"
@@ -1104,11 +1104,11 @@ def AD9142():
             line: 250, -1300, 300, -1300
             line: 250, -800, 300, -800
             line: 250, -700, 300, -700
-            label: "IFC", -250, -100, anchor="middle", vanchor="middle"
-            label: "PLL", 50, 1850, anchor="middle", vanchor="middle"
-            label: "DAC", 100, -1350, anchor="middle", vanchor="middle"
-            label: "DAC", 100, -750, anchor="middle", vanchor="middle"
-            label: "CTRL", 250, 800, anchor="middle", vanchor="middle"
+            label: "IFC", -250, -100, anchor="center", vanchor="center"
+            label: "PLL", 50, 1850, anchor="center", vanchor="center"
+            label: "DAC", 100, -1350, anchor="center", vanchor="center"
+            label: "DAC", 100, -750, anchor="center", vanchor="center"
+            label: "CTRL", 250, 800, anchor="center", vanchor="center"
             line_width: 10
             rect: -600, -2300, 1200, 4600
             pin: 1, "CVDD18", "power_input", 0, -2400, 0, -2300
@@ -1168,7 +1168,7 @@ def AD9142():
             pin: 69, "FSADJ", "input", 700, 0, 600, 0
             pin: 70, "REFIO", "input", 700, 100, 600, 100
             pin: 73, "AVSS", "power_input", 0, 2400, 0, 2300
-            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, 0, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-72-1EP_10x10mm_P0.5mm_EP6.15x6.15mm"
             description: "1.6GSPS 16bit dual-channel DAC, LFCSP-72"
@@ -1209,7 +1209,7 @@ def AD9744():
             pin: 26, "DGND", "power_reference", 0, 1000, 0, 900
             pin: 27, "DVDD", "power_input", -100, -1000, -100, -900
             pin: 28, "CLK", "input", -600, 800, -500, 800
-            label: params.refdes, -400, 950, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, 950, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
             description: "210MSPS 14bit DAC, TSSOP-28"
@@ -1240,7 +1240,7 @@ def ADS7830():
             pin: 14, "SCL", "input", 500, -300, 400, -300
             pin: 15, "SDA", "io", 500, -400, 400, -400
             pin: 16, "VDD", "power_input", 0, -600, 0, -500
-            label: params.refdes, -400, -540, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -540, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Single-supply, 8bit, 8 ch, SAR, 70kHz SR, 2.7 - 5 VDD, I2C, TSSOP-16"
@@ -1265,7 +1265,7 @@ def CS434xNegativexZZ():
             pin: 8, "AGND", "power_reference", 0, 400, 0, 300
             pin: 9, "VA", "power_input", 0, -400, 0, -300
             pin: 10, "AOUTR", "output", 500, -100, 400, -100
-            label: params.refdes, -400, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
             description: "24-Bit, 192-kHz Stereo D/A Converter, TSSOP-10"
@@ -1296,7 +1296,7 @@ def DAC08():
             pin: 14, "R+", "input", 600, 200, 450, 200
             pin: 15, "R-", "input", 600, 400, 450, 400
             pin: 16, "CMP", "input", -600, 500, -450, 500
-            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -700, anchor="center", vanchor="center"
         params:
             description: "DA Converter 8 bits"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/DAC08.pdf"
@@ -1316,7 +1316,7 @@ def DAC081C081CIMK():
             pin: 4, "SDA", "io", -400, 0, -300, 0
             pin: 5, "SCL", "input", -400, -100, -300, -100
             pin: 6, "ADR0", "input", -400, 100, -300, 100
-            label: params.refdes, 100, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "8-bit Micropower DAC with I2C-Compatible Interface, SOT-23-6"
@@ -1415,12 +1415,12 @@ def DAC1007LCN():
             path: "M", 750, -425, "L", 750, -375, "L", 775, -400, "L", 750, -425
             path: "M", 750, -325, "L", 750, -275, "L", 775, -300, "L", 750, -325
             path: "M", 750, -125, "L", 750, -75, "L", 725, -100, "L", 750, -125
-            label: "1st", -325, 400, anchor="middle", vanchor="middle"
+            label: "1st", -325, 400, anchor="center", vanchor="center"
             label: "BYTE
-STROBE", -250, 525, anchor="middle", vanchor="middle"
-            label: "2st", -175, 400, anchor="middle", vanchor="middle"
+STROBE", -250, 525, anchor="center", vanchor="center"
+            label: "2st", -175, 400, anchor="center", vanchor="center"
             label: "XFER
-STROBE", 100, 450, anchor="middle", vanchor="middle"
+STROBE", 100, 450, anchor="center", vanchor="center"
             pin: 1, "~{CS}", "input", -1100, 400, -1000, 400
             pin: 2, "~{WR}", "input", -1100, 500, -1000, 500
             pin: 3, "Byte1/~{Byte2}", "input", -1100, 600, -1000, 600
@@ -1441,7 +1441,7 @@ STROBE", 100, 450, anchor="middle", vanchor="middle"
             pin: 18, "DI3", "input", -1100, -400, -1000, -400
             pin: 19, "DI4", "input", -1100, -300, -1000, -300
             pin: 20, "VCC", "power_input", 0, -1100, 0, -1000
-            label: params.refdes, -975, -1050, anchor="middle", vanchor="middle"
+            label: params.refdes, -975, -1050, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-20_W7.62mm"
             description: "Double-Buffered D to A Converters, DIP-20"
@@ -1469,7 +1469,7 @@ def DAC1220E():
             pin: 14, "~{CS}", "input", -500, 100, -400, 100
             pin: 15, "SDIO", "io", -500, 200, -400, 200
             pin: 16, "SCLK", "input", -500, 300, -400, 300
-            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
             description: "20-Bit , Low-Power Digital-to-Analog Converter, SSOP-16"
@@ -1490,7 +1490,7 @@ def DAC5311xDCK():
             pin: 4, "AVDD/AVREF", "power_input", 0, -500, 0, -400
             pin: 5, "GND", "power_reference", 0, 500, 0, 400
             pin: 6, "VOUT", "output", 400, 0, 300, 0
-            label: params.refdes, -300, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-363_SC-70-6"
             description: "8-Bit, Single-Channel, Voltage Output, Serial Interface Digital-to-Analog Converters, SC-70"
@@ -1521,7 +1521,7 @@ def DAC5578xPW():
             pin: 14, "GND", "power_reference", 0, 600, 0, 500
             pin: 15, "SDA", "io", -400, 400, -300, 400
             pin: 16, "SCL", "input", -400, 300, -300, 300
-            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "8-Bit, Octal-Channel, Ultra-Low Glitch, Voltage Output, Two-Wire Interface Digital-to-Analog Converters, TSSOP-16"
@@ -1556,7 +1556,7 @@ def DAC5578xRGE():
             pin: 21, "TWOC", "input", -400, -100, -300, -100
             pin: 22, "~{LDAC}", "input", -400, -400, -300, -400
             pin: 25, "EP", "passive", -100, 600, -100, 500
-            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
             description: "8-Bit, Octal-Channel, Ultra-Low Glitch, Voltage Output, Two-Wire Interface Digital-to-Analog Converters, QFN-24"
@@ -1579,7 +1579,7 @@ def DAC7513_DCN():
             pin: 6, "DIN", "input", -600, -200, -450, -200
             pin: 7, "SCLK", "input", -600, 0, -450, 0
             pin: 8, "~{SYNC}", "input", -600, 200, -450, 200
-            label: params.refdes, -100, -475, anchor="middle", vanchor="middle"
+            label: params.refdes, -100, -475, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-8"
             description: "Low-Power, Rail-to-Rail Output, 12-Bit Serial Input DAC"
@@ -1604,7 +1604,7 @@ def DAC80502():
             pin: 8, "SDIN/SDA", "io", -500, 100, -400, 100
             pin: 9, "VOUTB", "output", 500, 200, 400, 200
             pin: 10, "VREFIO", "io", 500, -200, 400, -200
-            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SON:Texas_DRX_WSON-10_2.5x2.5mm_P0.5mm"
             description: "16-bit dual-channel voltage output DAC, 2.5V 5ppm/°C internal reference, WSON-10"
@@ -1636,7 +1636,7 @@ def DAC80504():
             pin: 15, "SDO/~{ALARM}", "output", 500, 300, 400, 300
             pin: 16, "VIO", "power_input", -100, -700, -100, -600
             pin: 17, "EP", "passive", -100, 700, -100, 600
-            label: params.refdes, -480, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -480, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:Texas_RTE0016D_WQFN-16-1EP_3x3mm_P0.5mm_EP0.8x0.8mm_ThermalVias"
             description: "16-bit quad-channel voltage output DAC, 2.5V 2ppm/°C internal reference, WQFN-16"
@@ -1667,7 +1667,7 @@ def DAC8165():
             pin: 14, "RSTSEL", "input", -500, 400, -400, 400
             pin: 15, "~{ENABLE}", "input", -500, 500, -400, 500
             pin: 16, "LDAC", "input", -500, -500, -400, -500
-            label: params.refdes, -350, -850, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -850, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "14-bit quad-channel voltage output DAC with 2.5V internal reference"
@@ -1680,7 +1680,7 @@ def DAC8501E():
     return create component:
         pins: 8
         display: create graphic (params):
-            label: "DAC", 25, 25, anchor="middle", vanchor="middle"
+            label: "DAC", 25, 25, anchor="center", vanchor="center"
             line: 150, 25, 250, 25
             path: "M", 150, 25, "L", 100, -50, "L", -75, -50, "L", -75, 100, "L", 100, 100, "L", 150, 25
             path: "M", 250, -25, "L", 200, -25, "L", 200, -150
@@ -1691,9 +1691,9 @@ def DAC8501E():
             path: "M", -100, -300, "L", -100, -275, "L", 25, -275, "L", 25, -50
             path: "M", 375, 0, "L", 485, 0, "L", 485, 100, "L", 500, 100
             path: "M", 500, -100, "L", 485, -100, "L", 485, -150, "L", 200, -150
-            label: "CTRL", -225, 200, anchor="middle", vanchor="middle"
-            label: "-", 275, -25, anchor="middle", vanchor="middle"
-            label: "+", 275, 25, anchor="middle", vanchor="middle"
+            label: "CTRL", -225, 200, anchor="center", vanchor="center"
+            label: "-", 275, -25, anchor="center", vanchor="center"
+            label: "+", 275, 25, anchor="center", vanchor="center"
             pin: 1, "V_{DD}", "power_input", 100, -400, 100, -300
             pin: 2, "V_{REF}", "input", -100, -400, -100, -300
             pin: 3, "V_{FB}", "input", 600, -100, 500, -100
@@ -1702,7 +1702,7 @@ def DAC8501E():
             pin: 6, "SCLK", "input", -600, -100, -500, -100
             pin: 7, "D_{IN}", "input", -600, 0, -500, 0
             pin: 8, "GND", "power_reference", 0, 400, 0, 300
-            label: params.refdes, 250, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, 250, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "16-bit DAC, Voltage Output, Rail-to-Rail Output, SPI interface, MSOP-8 3x3mm package"
@@ -1729,8 +1729,8 @@ def DAC8532xDGK():
             circle: 180, -50, 10
             circle: 205, -25, 10
             circle: 205, 15, 10
-            label: "DAC", -80, -50, anchor="middle", vanchor="middle"
-            label: "...", 30, 50, anchor="middle", vanchor="middle"
+            label: "DAC", -80, -50, anchor="center", vanchor="center"
+            label: "...", 30, 50, anchor="center", vanchor="center"
             pin: 1, "V_{DD}", "power_input", 0, -400, 0, -300
             pin: 2, "V_{REF}", "power_input", 200, -400, 200, -300
             pin: 3, "V_{OUT}B", "output", 600, 0, 500, 0
@@ -1739,7 +1739,7 @@ def DAC8532xDGK():
             pin: 6, "SCLK", "input", -500, 0, -400, 0
             pin: 7, "D_{IN}", "input", -500, -100, -400, -100
             pin: 8, "GND", "power_reference", 0, 400, 0, 300
-            label: params.refdes, -360, -360, anchor="middle", vanchor="middle"
+            label: params.refdes, -360, -360, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
             description: "Dual Channel, 16-bit, Low Power, Serial Input Digital-To-Analog Converter, VDD = 2.7..5.5V, up to 30MHz (VDD = 5V), VSSOP-8"
@@ -1762,7 +1762,7 @@ def DAC8552():
             pin: 6, "SCLK", "input", -400, -100, -300, -100
             pin: 7, "D_{IN}", "input", -400, -200, -300, -200
             pin: 8, "GND", "power_reference", 0, 400, 0, 300
-            label: params.refdes, 280, -430, anchor="middle", vanchor="middle"
+            label: params.refdes, 280, -430, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:Texas_S-PDSO-G8_3x3mm_P0.65mm"
             description: "Digital to analog converter, 16 Bit, 2 ch, ultra-low glitch, 2.7 - 5.5 VDD, MSOP-8"
@@ -1775,7 +1775,7 @@ def DAC8560IxDGK():
     return create component:
         pins: 8
         display: create graphic (params):
-            label: "DAC", 25, 25, anchor="middle", vanchor="middle"
+            label: "DAC", 25, 25, anchor="center", vanchor="center"
             line: 150, 25, 250, 25
             path: "M", 150, 25, "L", 100, -50, "L", -75, -50, "L", -75, 100, "L", 100, 100, "L", 150, 25
             path: "M", 250, -25, "L", 200, -25, "L", 200, -150
@@ -1788,10 +1788,10 @@ def DAC8560IxDGK():
             path: "M", -100, -300, "L", -100, -275, "L", 25, -275, "L", 25, -50
             path: "M", 375, 0, "L", 485, 0, "L", 485, 100, "L", 500, 100
             path: "M", 500, -100, "L", 485, -100, "L", 485, -150, "L", 200, -150
-            label: "2.5V", -300, -200, anchor="middle", vanchor="middle"
-            label: "CTRL", -225, 200, anchor="middle", vanchor="middle"
-            label: "-", 275, -25, anchor="middle", vanchor="middle"
-            label: "+", 275, 25, anchor="middle", vanchor="middle"
+            label: "2.5V", -300, -200, anchor="center", vanchor="center"
+            label: "CTRL", -225, 200, anchor="center", vanchor="center"
+            label: "-", 275, -25, anchor="center", vanchor="center"
+            label: "+", 275, 25, anchor="center", vanchor="center"
             pin: 1, "V_{DD}", "power_input", 100, -400, 100, -300
             pin: 2, "V_{REF}", "io", -100, -400, -100, -300
             pin: 3, "V_{FB}", "input", 600, -100, 500, -100
@@ -1800,7 +1800,7 @@ def DAC8560IxDGK():
             pin: 6, "SCLK", "input", -600, -100, -500, -100
             pin: 7, "D_{IN}", "input", -600, 0, -500, 0
             pin: 8, "GND", "power_reference", 0, 400, 0, 300
-            label: params.refdes, 250, -325, anchor="middle", vanchor="middle"
+            label: params.refdes, 250, -325, anchor="center", vanchor="center"
         params:
             footprint: "Package_SON:VSON-8-1EP_3x3mm_P0.65mm_EP1.65x2.4mm"
             description: "16-bit DAC, Voltage Output, Ultra-Low Glitch, Rail-to-Rail Output, 2.5V 2-ppm/°C Internal Reference, SPI interface, VSON-8 3x3mm package"
@@ -1813,7 +1813,7 @@ def DAC8571IDGK():
     return create component:
         pins: 8
         display: create graphic (params):
-            label: "DAC", 25, 25, anchor="middle", vanchor="middle"
+            label: "DAC", 25, 25, anchor="center", vanchor="center"
             line: 150, 25, 250, 25
             path: "M", 150, 25, "L", 100, -50, "L", -75, -50, "L", -75, 100, "L", 100, 100, "L", 150, 25
             path: "M", 250, -25, "L", 200, -25, "L", 200, -150
@@ -1824,9 +1824,9 @@ def DAC8571IDGK():
             path: "M", -100, -300, "L", -100, -275, "L", 25, -275, "L", 25, -50
             path: "M", 375, 0, "L", 485, 0, "L", 485, 100, "L", 500, 100
             path: "M", 500, -100, "L", 485, -100, "L", 485, -150, "L", 200, -150
-            label: "CTRL", -225, 200, anchor="middle", vanchor="middle"
-            label: "-", 275, -25, anchor="middle", vanchor="middle"
-            label: "+", 275, 25, anchor="middle", vanchor="middle"
+            label: "CTRL", -225, 200, anchor="center", vanchor="center"
+            label: "-", 275, -25, anchor="center", vanchor="center"
+            label: "+", 275, 25, anchor="center", vanchor="center"
             pin: 1, "V_{DD}", "power_input", 100, -400, 100, -300
             pin: 2, "V_{REF}", "input", -100, -400, -100, -300
             pin: 3, "V_{SENSE}", "input", 600, -100, 500, -100
@@ -1835,7 +1835,7 @@ def DAC8571IDGK():
             pin: 6, "SCL", "input", -600, -100, -500, -100
             pin: 7, "SDA", "io", -600, 0, -500, 0
             pin: 8, "GND", "power_reference", 0, 400, 0, 300
-            label: params.refdes, 200, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, 200, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "DAC, 16-Bit, Low Power, Voltage Output, Rail-to-Rail Output, I2C Interface, MSOP-8 3x3mm package"
@@ -1869,7 +1869,7 @@ def DAC8750xRHA():
             pin: 29, "CAP2", "passive", 500, -500, 400, -500
             pin: 36, "AVDD", "power_input", 100, -800, 100, -700
             pin: 39, "DVDD", "power_input", 0, -800, 0, -700
-            label: params.refdes, -350, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:Texas_RHA_VQFN-40-1EP_6x6mm_P0.5mm_EP4.6x4.6mm_ThermalVias"
             description: "Single-Channel, 16bit Programmable Current Output DAC for 4-mA to 20-mA Current Loop Applications, VQFN-40"
@@ -1892,7 +1892,7 @@ def LTC1257():
             pin: 6, "VREF", "io", 600, 200, 450, 200
             pin: 7, "VOUT", "output", 600, -200, 450, -200
             pin: 8, "VCC", "power_input", 0, -500, 0, -350
-            label: params.refdes, -450, -400, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -400, anchor="center", vanchor="center"
         params:
             description: "Single Supply 12-bit DAC with Internal Reference Voltage, SOIC-8"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1257fc.pdf"
@@ -1913,9 +1913,9 @@ def LTC1446():
             line: 325, 70, 325, 25
             line: 340, 35, 345, 30
             path: "M", 340, 35, "L", 310, 35, "L", 305, 40
-            label: "CNTRL", -100, 100, anchor="middle", vanchor="middle"
-            label: "DAC", 150, -50, anchor="middle", vanchor="middle"
-            label: "DAC", 150, 150, anchor="middle", vanchor="middle"
+            label: "CNTRL", -100, 100, anchor="center", vanchor="center"
+            label: "DAC", 150, -50, anchor="center", vanchor="center"
+            label: "DAC", 150, 150, anchor="center", vanchor="center"
             line_width: 10
             rect: -400, -300, 800, 700
             path: "M", -75, -150, "L", -180, -150, "L", -180, 150, "L", -115, 150, "L", -115, 250, "L", -75, 250, "L", -75, -150
@@ -1931,7 +1931,7 @@ def LTC1446():
             pin: 6, "GND", "power_reference", 0, 500, 0, 400
             pin: 7, "VCC", "power_input", 0, -400, 0, -300
             pin: 8, "VB", "output", 500, 200, 400, 200
-            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
+            label: params.refdes, -100, -425, anchor="center", vanchor="center"
         params:
             description: "2-Channel 12-Bit Rail-To-Rail D/A Converters with SPI Interface and Internal Reference (4.096V)"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1446fa.pdf"
@@ -1957,7 +1957,7 @@ def LTC1664CGN():
             pin: 10, "DOUT", "output", -500, -200, -350, -200
             pin: 11, "~{CLR}", "input", -500, 300, -350, 300
             pin: 16, "VCC", "power_input", 0, -600, 0, -450
-            label: params.refdes, -350, -500, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -500, anchor="center", vanchor="center"
         params:
             description: "Quad Micropower 10-bit DAC, Standard, SSOP-16"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1664fa.pdf"
@@ -1984,7 +1984,7 @@ def MAX5139():
             pin: 14, "REFI", "input", 400, 100, 300, 100
             pin: 15, "REFO", "output", 400, 0, 300, 0
             pin: 16, "AGND", "power_reference", -100, 800, -100, 700
-            label: params.refdes, 350, -675, anchor="middle", vanchor="middle"
+            label: params.refdes, 350, -675, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm"
             description: "Low-Power, Single, 12-Bit, Buffered Voltage-Output DAC"
@@ -2007,7 +2007,7 @@ def MAX5215():
             pin: 6, "OUT", "output", 400, 0, 300, 0
             pin: 7, "VDD", "power_input", 0, -400, 0, -300
             pin: 8, "GND", "power_reference", 0, 400, 0, 300
-            label: params.refdes, 350, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 350, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Digital to analog, 14 Bit, 1 ch, 2.7 - 5.5 VDD, I2C, uMAX-8"
@@ -2035,7 +2035,7 @@ def MAX5717xSD():
             pin: 12, "DGND", "power_reference", -100, 500, -100, 400
             pin: 13, "INV", "passive", 500, 200, 400, 200
             pin: 14, "VDD", "power_input", 0, -500, 0, -400
-            label: params.refdes, -400, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "16-bit Voltage Digital-to-Analog converter, SOIC-14"
@@ -2060,7 +2060,7 @@ def MAX5741():
             pin: 8, "OUTB", "output", 500, -100, 400, -100
             pin: 9, "OUTC", "output", 500, 0, 400, 0
             pin: 10, "OUTD", "output", 500, 100, 400, 100
-            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "Digital to analog, 10 Bit, 4 ch, 2.7 - 5.5 VDD, SPI, uMAX-10"
@@ -2089,7 +2089,7 @@ def MAX5813():
             pin: 12, "~{CLR}", "input", -500, 100, -400, 100
             pin: 13, "VDDIO", "power_input", 0, -500, 0, -400
             pin: 14, "~{LDAC}", "input", -500, 0, -400, 0
-            label: params.refdes, -350, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -450, anchor="center", vanchor="center"
         params:
             description: "Digital to analog, 8 Bit, 4 ch, 2.7 - 5.5 VDD, I2C, TSSOP-14"
             datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX5813-MAX5815.pdf"
@@ -2115,7 +2115,7 @@ def MAX5813WLP():
             pin: 10, "OUTB", "output", 500, 0, 400, 0
             pin: 11, "OUTC", "output", 500, 100, 400, 100
             pin: 12, "OUTD", "output", 500, 200, 400, 200
-            label: params.refdes, -350, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -350, anchor="center", vanchor="center"
         params:
             description: "Digital to analog, 8 Bit, 4 ch, 2.7 - 5.5 VDD, I2C, TSSOP-14, Maxim_WLP-12"
             datasheet: "http://datasheets.maximintegrated.com/en/ds/MAX5813-MAX5815.pdf"
@@ -2144,7 +2144,7 @@ def MC1408_DIP():
             pin: 14, "VREF+", "output", 400, -400, 300, -400
             pin: 15, "VREF-", "output", 400, -300, 300, -300
             pin: 16, "COMPEN", "passive", 400, 100, 300, 100
-            label: params.refdes, 100, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-16_W7.62mm"
             description: "8-bit multiplying DAC"
@@ -2174,7 +2174,7 @@ def MC1408_SOIC():
             pin: 14, "A6", "input", -400, -200, -300, -200
             pin: 15, "A7", "input", -400, -300, -300, -300
             pin: 16, "A8", "input", -400, -400, -300, -400
-            label: params.refdes, 100, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "8-bit multiplying DAC"
@@ -2195,7 +2195,7 @@ def MCP4725xxxNegativexCH():
             pin: 4, "SDA", "io", -400, 0, -300, 0
             pin: 5, "SCL", "input", -400, -100, -300, -100
             pin: 6, "A0", "input", -400, 100, -300, 100
-            label: params.refdes, -250, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "12-bit Digital-to-Analog Converter, integrated EEPROM, I2C interface, SOT-23-6"
@@ -2220,7 +2220,7 @@ def MCP4728():
             pin: 8, "VOUTC", "output", 600, 100, 500, 100
             pin: 9, "VOUTD", "output", 600, 200, 500, 200
             pin: 10, "VSS", "power_reference", 0, 400, 0, 300
-            label: params.refdes, -500, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "12-bit digital to analog converter, quad output, 2.048V internal reference, integrated EEPROM, I2C interface"
@@ -2243,7 +2243,7 @@ def MCP4801():
             pin: 6, "~{SHDN}", "input", -500, -200, -400, -200
             pin: 7, "Vss", "power_reference", 0, 400, 0, 300
             pin: 8, "Vout", "output", 600, 0, 500, 0
-            label: params.refdes, 50, -425, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, -425, anchor="center", vanchor="center"
         params:
             description: "8-Bit D/A Converters with SPI Interface, internal Reference (2.048V)"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/22244B.pdf"
@@ -2266,7 +2266,7 @@ def MCP4801NegativeEMC():
             pin: 7, "Vss", "power_reference", 0, 400, 0, 300
             pin: 8, "Vout", "output", 600, 0, 500, 0
             pin: 9, "PAD/Vss", "power_input", 100, 400, 100, 300
-            label: params.refdes, 50, -425, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, -425, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.75x1.45mm"
             description: "8-Bit D/A Converters with SPI Interface, internal Reference (2.048V)"
@@ -2288,9 +2288,9 @@ def MCP4802():
             line: 90, 45, 90, 75
             path: "M", 275, -50, "L", 375, -50, "L", 375, -100, "L", 400, -100
             path: "M", 275, 150, "L", 375, 150, "L", 375, 200, "L", 400, 200
-            label: "CNTRL", -80, 165, anchor="middle", vanchor="middle"
-            label: "DAC", 150, -50, anchor="middle", vanchor="middle"
-            label: "DAC", 150, 150, anchor="middle", vanchor="middle"
+            label: "CNTRL", -80, 165, anchor="center", vanchor="center"
+            label: "DAC", 150, -50, anchor="center", vanchor="center"
+            label: "DAC", 150, 150, anchor="center", vanchor="center"
             line_width: 10
             rect: -400, -300, 800, 700
             rect: -150, -150, 100, 400
@@ -2306,7 +2306,7 @@ def MCP4802():
             pin: 6, "VB", "output", 500, 200, 400, 200
             pin: 7, "Vss", "power_reference", 0, 500, 0, 400
             pin: 8, "VA", "output", 500, -100, 400, -100
-            label: params.refdes, -100, -425, anchor="middle", vanchor="middle"
+            label: params.refdes, -100, -425, anchor="center", vanchor="center"
         params:
             description: "2-Channel 8-Bit D/A Converters with SPI Interface and Internal Reference (2.048V)"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/20002249B.pdf"
@@ -2328,7 +2328,7 @@ def MCP4901():
             pin: 6, "Vref", "power_input", 200, -400, 200, -300
             pin: 7, "Vss", "power_reference", 0, 400, 0, 300
             pin: 8, "Vout", "output", 700, 0, 600, 0
-            label: params.refdes, 250, -425, anchor="middle", vanchor="middle"
+            label: params.refdes, 250, -425, anchor="center", vanchor="center"
         params:
             description: "8-Bit D/A Converters with SPI Interface"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/22248a.pdf"
@@ -2351,7 +2351,7 @@ def MCP4901NegativeEMC():
             pin: 7, "Vss", "power_reference", 0, 400, 0, 300
             pin: 8, "Vout", "output", 700, 0, 600, 0
             pin: 9, "PAD/Vss", "power_input", 200, 400, 200, 300
-            label: params.refdes, 250, -425, anchor="middle", vanchor="middle"
+            label: params.refdes, 250, -425, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.75x1.45mm"
             description: "8-Bit D/A Converters with SPI Interface"
@@ -2374,9 +2374,9 @@ def MCP4902():
             path: "M", 275, 150, "L", 375, 150, "L", 375, 200, "L", 400, 200
             line: 400, -200, 370, -200
             line: 400, 300, 370, 300
-            label: "CNTRL", -80, 265, anchor="middle", vanchor="middle"
-            label: "DAC", 150, -50, anchor="middle", vanchor="middle"
-            label: "DAC", 150, 150, anchor="middle", vanchor="middle"
+            label: "CNTRL", -80, 265, anchor="center", vanchor="center"
+            label: "DAC", 150, -50, anchor="center", vanchor="center"
+            label: "DAC", 150, 150, anchor="center", vanchor="center"
             line_width: 10
             rect: -400, -300, 800, 700
             rect: -150, -75, 100, 425
@@ -2395,7 +2395,7 @@ def MCP4902():
             pin: 12, "Vss", "power_reference", 0, 500, 0, 400
             pin: 13, "VrefA", "input", 500, -200, 400, -200
             pin: 14, "VA", "output", 500, -100, 400, -100
-            label: params.refdes, -75, -425, anchor="middle", vanchor="middle"
+            label: params.refdes, -75, -425, anchor="center", vanchor="center"
         params:
             description: "2-Channel 8-Bit D/A Converters with SPI Interface"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/22250A.pdf"
@@ -2417,7 +2417,7 @@ def MCP4921NegativeEMS():
             pin: 6, "VrefA", "passive", 100, 400, 100, 250
             pin: 7, "AVSS", "power_input", -100, 400, -100, 250
             pin: 8, "VoutA", "passive", 600, 0, 450, 0
-            label: params.refdes, -450, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -300, anchor="center", vanchor="center"
         params:
             description: "Single 12-bit Digital to Analog Converter, SPI Interface, MSOP-8"
             datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/21897a.pdf"
@@ -2442,7 +2442,7 @@ def MCP4922NegativeEP():
             pin: 12, "AVSS", "power_input", -100, 500, -100, 350
             pin: 13, "VrefA", "passive", 100, -500, 100, -350
             pin: 14, "VoutA", "passive", 600, -200, 400, -200
-            label: params.refdes, -400, -400, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -400, anchor="center", vanchor="center"
         params:
             description: "Dual 12-bit Digital to Analog Converter, SPI Interface, PDIP-14"
             datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/21897a.pdf"
@@ -2478,7 +2478,7 @@ def THS5641AxDW():
             pin: 26, "DGND", "power_reference", -100, 900, -100, 800
             pin: 27, "DVDD", "power_input", -100, -900, -100, -800
             pin: 28, "CLK", "input", -500, -300, -400, -300
-            label: params.refdes, -400, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -900, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
             description: "8-Bit, 100 MSPS, CommsDAC, Parallel Current DAC, SOIC-28"
@@ -2515,7 +2515,7 @@ def THS5641AxPW():
             pin: 26, "DGND", "power_reference", -100, 900, -100, 800
             pin: 27, "DVDD", "power_input", -100, -900, -100, -800
             pin: 28, "CLK", "input", -500, -300, -400, -300
-            label: params.refdes, -400, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -900, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
             description: "8-Bit, 100 MSPS, CommsDAC, Parallel Current DAC, TSSOP-28"
@@ -2546,7 +2546,7 @@ def TLV5627CD():
             pin: 14, "OUTA", "output", 700, -300, 550, -300
             pin: 15, "REFINAB", "input", 700, -100, 550, -100
             pin: 16, "AVDD", "power_input", 100, -600, 100, -450
-            label: params.refdes, -550, -500, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -500, anchor="center", vanchor="center"
         params:
             description: "4-Channel DAC, 8bit, w/ Power Down, SOIC-16"
             datasheet: "http://www.ti.com/lit/ds/symlink/tlv5627.pdf"

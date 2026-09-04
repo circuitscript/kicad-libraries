@@ -15,7 +15,7 @@ def AD628():
             pin: 6, "RG", "passive", 0, -300, 0, -100
             pin: 7, "V+", "power_input", -100, -300, -100, -150
             pin: 8, "-", "input", -300, 100, -200, 100
-            label: params.refdes, 150, -125, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -125, anchor="center", vanchor="center"
         params:
             description: "High Common-Mode Voltage, Programmable Gain Difference Amplifier, ±120V, Gain = 0.1 to 100, SOIC-8/MSOP-8"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD628.pdf"
@@ -37,7 +37,7 @@ def AD8207():
             pin: 6, "V+", "power_input", -400, 200, -300, 200
             pin: 7, "Vref1", "input", -400, 100, -300, 100
             pin: 8, "+IN", "input", -200, -400, -200, -300
-            label: params.refdes, -300, -425, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -425, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "65V (35V) Zero-Drift, High Voltage, Bidirectional, Difference Amplifier, 20V/V gain, bandwidth 150kHz, Vcc=5V (3.3V), SOIC-8"
@@ -89,7 +89,7 @@ def AD8264():
             pin: 37, "GNH2", "input", -600, 0, -500, 0
             pin: 38, "GNH1", "input", -600, -500, -500, -500
             pin: 40, "IPP1", "input", -600, -700, -500, -700
-            label: params.refdes, -500, -1375, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -1375, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:HVQFN-40-1EP_6x6mm_P0.5mm_EP4.1x4.1mm"
             description: "Quad, 235 MHz, 6-30 dB gain, ±2.5 V to ±5 V supply, DC-Coupled VGA and Differential Output Amplifier, QFN-40"
@@ -111,7 +111,7 @@ def AD8276():
             pin: 5, "SENSE", "passive", 0, -300, 0, -100
             pin: 6, "", "output", 300, 0, 200, 0, display_name=false
             pin: 7, "V+", "power_input", -100, -300, -100, -150
-            label: params.refdes, 300, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 300, -200, anchor="center", vanchor="center"
         params:
             description: "Low Power, Wide Supply Range, Low Cost Unity-Gain Difference Amplifier, SOIC-8/MSOP-8"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD8276_8277.pdf"
@@ -135,7 +135,7 @@ def AD8475ACPZ():
             pin: 11, "-", "output", 400, -100, 200, -100
             pin: 13, "-Vs", "power_input", 0, 400, 0, 200
             pin: 17, "EP", "passive", 100, 400, 100, 150
-            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm"
             description: "Precision, Selectable Gain, Fully Differential Funnel Amplifier, LFCSP-16"
@@ -159,7 +159,7 @@ def AD8475xRMZ():
             pin: 8, "-Vs", "power_input", 0, 400, 0, 200
             pin: 9, "+IN0.4x", "input", -400, -200, -300, -200
             pin: 10, "+IN0.8x", "input", -400, -100, -300, -100
-            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "Precision, Selectable Gain, Fully Differential Funnel Amplifier, MSOP-10"
@@ -182,7 +182,7 @@ def ADA4938Negative1():
                 pin: 9, "V_{OCM}", "input", 0, -300, 0, -150.394
                 pin: 10, "", "output", 300, 100, 175, 100, display_name=false
                 pin: 11, "", "output", 300, -100, 175, -100, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 4
             display: create graphic (params):
@@ -191,7 +191,7 @@ def ADA4938Negative1():
                 pin: 12, "~{PD}", "input", -300, 0, -200, 0
                 pin: 13, "V-", "power_input", 0, 300, 0, 200
                 pin: 17, "PAD", "passive", 300, 0, 200, 0
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.3x1.3mm_ThermalVias"
             description: "Ultralow distortion, high speed fully-differential amplifier, ADC Driver, 1GHz GBP, 3x3mm LFCSP-16"
@@ -215,14 +215,14 @@ def ADA4940Negative1xCP():
                 pin: 10, "+OUT", "output", 400, -100, 200, -100
                 pin: 11, "-OUT", "output", 400, 100, 200, 100
                 pin: 12, "~{DISABLE}", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
                 pin: 5, "+Vs", "power_input", 0, -250, 0, -150
                 pin: 13, "-Vs", "power_input", 0, 250, 0, 150
                 pin: 17, "EP", "passive", 100, 250, 100, 150
-                label: params.refdes, 0, -300, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -300, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.3x1.3mm_ThermalVias"
             description: "Ultralow Power, Low Distortion, Fully Differential ADC Drivers, LFCSP-16"
@@ -246,7 +246,7 @@ def ADA4940Negative2():
                 pin: 20, "~{DISABLE1}", "input", -300, -100, -200, -100
                 pin: 23, "-FB1", "input", 0, 300, 0, 200
                 pin: 24, "+IN1", "input", -300, 200, -200, 200
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 8
             display: create graphic (params):
@@ -260,20 +260,20 @@ def ADA4940Negative2():
                 pin: 12, "+2", "output", 400, -100, 200, -100
                 pin: 13, "-2", "output", 400, 100, 200, 100
                 pin: 14, "~{DISABLE2}", "input", -300, -100, -200, -100
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
                 pin: 3, "+FB2", "input", 100, -300, 100, -150
                 pin: 21, "-FB2", "input", 100, 300, 100, 150
                 pin: 25, "EP", "passive", 200, 300, 200, 125
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 2
             display: create graphic (params):
                 pin: 9, "+FB2", "input", 100, -300, 100, -150
                 pin: 15, "-FB2", "input", 100, 300, 100, 150
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
             description: "Ultralow Power, Low Distortion, Fully Differential ADC Drivers, Dual-Channel, LFCSP-24"
@@ -300,7 +300,7 @@ def LM733CH():
             pin: 8, "V+", "power_input", -100, -300, -100, -150
             pin: 9, "1A", "passive", 0, -300, 0, -100
             pin: 10, "2A", "passive", 0, 300, 0, 100
-            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_THT:TO-5-10"
             description: "Single Differential Amplifier, TO-5-10"
@@ -327,7 +327,7 @@ def LM733CN():
             pin: 11, "1A", "passive", 0, -300, 0, -100
             pin: 12, "2A", "passive", 0, 300, 0, 100
             pin: 14, "", "input", -300, -100, -200, -100, display_name=false
-            label: params.refdes, 150, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "Single Differential Amplifier, DIP-14"
@@ -352,7 +352,7 @@ def LTC1992NegativexNegativexMS8():
             pin: 6, "-V_{S}", "power_input", -100, 300, -100, 200
             pin: 7, "V_{Mid}", "input", -400, -100, -300, -100
             pin: 8, "+", "input", -400, -200, -300, -200
-            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "Low-Noise Precision Fully Differential Amplifier, fixed or variable gain, MSOP-8"
@@ -377,7 +377,7 @@ def THS4521IDGK():
             pin: 6, "V_{S-}", "power_input", -100, 300, -100, 200
             pin: 7, "~{PD}", "input", -400, -100, -300, -100
             pin: 8, "+", "input", -400, -200, -300, -200
-            label: params.refdes, 0, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
             description: "Very Low Power, Negative Rail Input, Rail to Rail Output, Fully Differential Amplifier, VSSOP-8"
@@ -401,7 +401,7 @@ def THS4551xRGT():
                 pin: 10, "OUT+", "output", 300, -100, 100, -100
                 pin: 11, "OUT-", "output", 300, 100, 100, 100
                 pin: 12, "~{PD}", "input", -400, -100, -300, -100
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
@@ -410,7 +410,7 @@ def THS4551xRGT():
                 pin: 5, "VS+", "power_input", 0, -300, 0, -200
                 pin: 13, "VS-", "power_input", -100, 300, -100, 200
                 pin: 17, "EP", "passive", 100, 300, 100, 200
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm"
             description: "Low-Noise Precision Fully Differential Amplifier, VQFN-16"

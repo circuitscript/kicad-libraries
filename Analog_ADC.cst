@@ -18,7 +18,7 @@ def AD40xxBCPZ():
             pin: 9, "SDI", "input", 500, -200, 400, -200
             pin: 10, "VIO", "power_input", 100, -400, 100, -300
             pin: 11, "PAD", "power_input", 100, 400, 100, 300
-            label: params.refdes, 200, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, 200, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-WD-10-1EP_3x3mm_P0.5mm_EP1.64x2.38mm"
             description: "18-Bit, 2 MSPS/1 MSPS/500 kSPS, Differential SAR ADCs, 2.4V to 5.1V reference, 1.8V supply, 1.71 to 5.5V logic IO, 3x3mm LFCSP-10"
@@ -43,7 +43,7 @@ def AD40xxBRMZ():
             pin: 8, "SCK", "input", 500, -100, 400, -100
             pin: 9, "SDI", "input", 500, -200, 400, -200
             pin: 10, "VIO", "power_input", 100, -400, 100, -300
-            label: params.refdes, 200, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, 200, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "18-Bit, 2 MSPS/1 MSPS/500 kSPS, Differential SAR ADCs, 2.4V to 5.1V reference, 1.8V supply, 1.71 to 5.5V logic IO, MSOP-10"
@@ -147,20 +147,20 @@ def AD574A():
             circle: 350, 1160, 50
             circle: 350, 1240, 50
             circle: 350, 1375, 14.142
-            label: "I_{REF}", -250, 800, anchor="middle", vanchor="middle"
-            label: "+", -150, 1095, anchor="middle", vanchor="middle"
-            label: "-", -150, 1295, anchor="middle", vanchor="middle"
+            label: "I_{REF}", -250, 800, anchor="center", vanchor="center"
+            label: "+", -150, 1095, anchor="center", vanchor="center"
+            label: "-", -150, 1295, anchor="center", vanchor="center"
             label: "I_{DAC}
 I_{DAC} = 
-4x N x I_{REF}", -100, 400, anchor="middle", vanchor="middle"
-            label: "DAC", -100, 1500, anchor="middle", vanchor="middle"
-            label: "+", -50, -205, anchor="middle", vanchor="middle"
-            label: "-", -50, -5, anchor="middle", vanchor="middle"
-            label: "COMP", 200, 30, anchor="middle", vanchor="middle"
-            label: "12", 350, -350, anchor="middle", vanchor="middle"
-            label: "12", 350, 700, anchor="middle", vanchor="middle"
-            label: "V_{EE}", 350, 1475, anchor="middle", vanchor="middle"
-            label: "12", 500, -500, anchor="middle", vanchor="middle"
+4x N x I_{REF}", -100, 400, anchor="center", vanchor="center"
+            label: "DAC", -100, 1500, anchor="center", vanchor="center"
+            label: "+", -50, -205, anchor="center", vanchor="center"
+            label: "-", -50, -5, anchor="center", vanchor="center"
+            label: "COMP", 200, 30, anchor="center", vanchor="center"
+            label: "12", 350, -350, anchor="center", vanchor="center"
+            label: "12", 350, 700, anchor="center", vanchor="center"
+            label: "V_{EE}", 350, 1475, anchor="center", vanchor="center"
+            label: "12", 500, -500, anchor="center", vanchor="center"
             label: "3
 
 S
@@ -182,7 +182,7 @@ F
 F
 E
 R
-S", 650, 500, anchor="middle", vanchor="middle"
+S", 650, 500, anchor="center", vanchor="center"
             pin: 1, "V_{LOGIC}", "power_input", 600, -1800, 600, -1700
             pin: 2, "12/~{8}", "input", 1200, -1400, 1100, -1400
             pin: 3, "~{CS}", "input", 1200, -1300, 1100, -1300
@@ -211,7 +211,7 @@ S", 650, 500, anchor="middle", vanchor="middle"
             pin: 26, "DB10", "output", 1200, 1200, 1100, 1200
             pin: 27, "DB11", "output", 1200, 1300, 1100, 1300
             pin: 28, "STS", "output", 1200, -800, 1100, -800
-            label: params.refdes, 0, 0, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, 0, anchor="center", vanchor="center"
         params:
             description: "12-Bit Successive-Approximation (SAR) ADC"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/ad574a.pdf"
@@ -252,7 +252,7 @@ def AD6644():
             pin: 50, "D12", "output", 400, 300, 300, 300
             pin: 51, "D13", "output", 400, 400, 300, 400
             pin: 52, "DRY", "output", 400, 600, 300, 600
-            label: params.refdes, -300, -1050, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -1050, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:TQFP-52-1EP_10x10mm_P0.65mm_EP6.5x6.5mm"
             description: "A/D Converter, 14-Bit, 40 MSPS/65 MSPS, TQFP-52"
@@ -278,7 +278,7 @@ def AD7171():
             pin: 9, "~{PDRST}", "input", 600, 100, 450, 100
             pin: 10, "GND", "power_reference", 100, 400, 100, 250
             pin: 11, "PAD", "power_input", 0, 400, 0, 250
-            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -300, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.55x2.48mm"
             description: "Single channel Analog to Digital Converter, 16-bit, differential input, 125Hz, SPI interface"
@@ -314,7 +314,7 @@ def AD7298():
             pin: 19, "VIN1", "input", -500, -300, -400, -300
             pin: 20, "VIN2", "input", -500, -200, -400, -200
             pin: 21, "EPAD", "power_input", 0, 700, 0, 600
-            label: params.refdes, -400, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm_ThermalVias"
             description: "8 channel, 1MSPS, 12-bit SAR ADC with Temperature Sensor, LFCSP-20"
@@ -342,7 +342,7 @@ def AD7321():
             pin: 11, "V_{DRIVE}", "power_input", 500, -300, 400, -300
             pin: 12, "DOUT", "output", 500, 0, 400, 0
             pin: 14, "SCLK", "input", 500, 200, 400, 200
-            label: params.refdes, 400, -730, anchor="middle", vanchor="middle"
+            label: params.refdes, 400, -730, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
             description: "2-Channel, software selectable input range ±10 V, ±5V, ±2.5V, 0 V to +10 V, true bipolar input, 12-Bit plus sign, 500 kSPS SAR ADC, TSSOP-14"
@@ -372,7 +372,7 @@ def AD7323():
             pin: 13, "V_{DRIVE}", "power_input", 500, -300, 400, -300
             pin: 14, "DOUT", "output", 500, 0, 400, 0
             pin: 16, "SCLK", "input", 500, 200, 400, 200
-            label: params.refdes, 400, -730, anchor="middle", vanchor="middle"
+            label: params.refdes, 400, -730, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "4-Channel, software selectable input range ±10 V, ±5V, ±2.5V, 0 V to +10 V, true bipolar input, 12-Bit plus sign, 500 kSPS SAR ADC, TSSOP-16"
@@ -406,7 +406,7 @@ def AD7327():
             pin: 17, "V_{DRIVE}", "power_input", 500, -400, 400, -400
             pin: 18, "DOUT", "output", 500, 100, 400, 100
             pin: 20, "SCLK", "input", 500, 300, 400, 300
-            label: params.refdes, 400, -830, anchor="middle", vanchor="middle"
+            label: params.refdes, 400, -830, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "8-Channel, software selectable input range ±10 V, ±5V, ±2.5V, 0 V to +10 V, true bipolar input, 12-Bit plus sign, 500 kSPS SAR ADC, TSSOP-20"
@@ -444,7 +444,7 @@ def AD7329():
             pin: 21, "V_{DRIVE}", "power_input", 500, -600, 400, -600
             pin: 22, "DOUT", "output", 500, -100, 400, -100
             pin: 24, "SCLK", "input", 500, 100, 400, 100
-            label: params.refdes, 400, -1040, anchor="middle", vanchor="middle"
+            label: params.refdes, 400, -1040, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
             description: "8-Channel, software selectable input range ±10 V, ±5V, ±2.5V, 0 V to +10 V, true bipolar input, 12-Bit plus sign, 1 MSPS SAR ADC, TSSOP-24"
@@ -479,7 +479,7 @@ def AD7380Negative4():
             pin: 22, "SCLK", "input", 600, -400, 500, -400
             pin: 23, "SDOC", "output", 600, 100, 500, 100
             pin: 24, "SDOD/~{ALERT}", "output", 600, 200, 500, 200
-            label: params.refdes, -470, -860, anchor="middle", vanchor="middle"
+            label: params.refdes, -470, -860, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-24-1EP_4x4mm_P0.5mm_EP0.5x0.5mm"
             description: "Differential Input, Quad, External Reference Simultaneous Sampling, 16-bit resolution, SAR ADC, SNR = 92 dB at VREF=3.3V, UQFN-24 (LFCSP-24)"
@@ -515,7 +515,7 @@ def AD7386Negative4():
             pin: 22, "SCLK", "input", 600, -400, 500, -400
             pin: 23, "SDOC", "output", 600, 100, 500, 100
             pin: 24, "SDOD/~{ALERT}", "output", 600, 200, 500, 200
-            label: params.refdes, -470, -860, anchor="middle", vanchor="middle"
+            label: params.refdes, -470, -860, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-24-1EP_4x4mm_P0.5mm_EP0.5x0.5mm"
             description: "Single-Ended Input, Quad, Simultaneous Sampling, 16-bit resolution, SAR ADC, SNR = 84.7 dB at VREF = 3.3V, UQFN-24 (LFCSP-24)"
@@ -588,7 +588,7 @@ def AD7606():
             pin: 62, "V7GND", "input", -700, 300, -600, 300
             pin: 63, "V8", "input", -700, 500, -600, 500
             pin: 64, "V8GND", "input", -700, 600, -600, 600
-            label: params.refdes, -600, -1750, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -1750, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:LQFP-64_10x10mm_P0.5mm"
             description: "8-Channel DAS with 16-Bit, Bipolar Input, Simultaneous Sampling ADC, LQFP-64"
@@ -653,7 +653,7 @@ def AD7606Negative4():
             pin: 58, "V3GND", "input", -700, -900, -600, -900
             pin: 59, "V4", "input", -700, -700, -600, -700
             pin: 60, "V4GND", "input", -700, -600, -600, -600
-            label: params.refdes, -600, -1750, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -1750, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:LQFP-64_10x10mm_P0.5mm"
             description: "4-Channel DAS with 16-Bit, Bipolar Input, Simultaneous Sampling ADC, LQFP-64"
@@ -722,7 +722,7 @@ def AD7606Negative6():
             pin: 60, "V5GND", "input", -700, -300, -600, -300
             pin: 61, "V6", "input", -700, -100, -600, -100
             pin: 62, "V6GND", "input", -700, 0, -600, 0
-            label: params.refdes, -600, -1750, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -1750, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:LQFP-64_10x10mm_P0.5mm"
             description: "6-Channel DAS with 16-Bit, Bipolar Input, Simultaneous Sampling ADC, LQFP-64"
@@ -814,7 +814,7 @@ def AD7616():
             pin: 78, "V2BGND", "input", -1100, 0, -1000, 0
             pin: 79, "V3B", "input", -1100, 100, -1000, 100
             pin: 80, "V3BGND", "input", -1100, 200, -1000, 200
-            label: params.refdes, -1000, -2250, anchor="middle", vanchor="middle"
+            label: params.refdes, -1000, -2250, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:LQFP-80_14x14mm_P0.65mm"
             description: "16-Channel DAS with 16-Bit, Bipolar Input, Dual Simultaneous Sampling ADC, 2x1MSPS ADC, Serial and parallel IO, LQFP-80"
@@ -845,7 +845,7 @@ def AD7682BCP():
             pin: 18, "IN1", "input", -500, -300, -400, -300
             pin: 20, "VDD", "power_input", -100, -600, -100, -500
             pin: 21, "EPAD", "passive", 100, 600, 100, 500
-            label: params.refdes, 350, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, 350, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
             description: "16-bit, 4-Channel, 250kSPS, PulSAR ADC, Bipolar-Unipolar, LFCSP-20"
@@ -896,7 +896,7 @@ def AD7722():
             pin: 42, "SFMT/DB5", "input", 600, -300, 500, -300
             pin: 43, "DOE/DB4", "input", 600, -200, 500, -200
             pin: 44, "TSI/DB3", "input", 600, -100, 500, -100
-            label: params.refdes, -500, -1450, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -1450, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:Microchip_PQFP-44_10x10mm_P0.8mm"
             description: "16-Bit, 195 kSPS CMOS, Sigma-Delta ADC, PQFP-44 (JEDEC MO-112 variation AA-2)"
@@ -924,7 +924,7 @@ def AD7745():
             pin: 13, "GND", "power_reference", 0, 800, 0, 700
             pin: 14, "VDD", "power_input", 0, -800, 0, -700
             pin: 16, "SDA", "io", 500, -500, 400, -500
-            label: params.refdes, -400, -725, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -725, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "24-bit capacitance-to-digital converter with temperature sensor, TSSOP-16"
@@ -954,7 +954,7 @@ def AD7746():
             pin: 13, "GND", "power_reference", 0, 800, 0, 700
             pin: 14, "VDD", "power_input", 0, -800, 0, -700
             pin: 16, "SDA", "io", 500, -500, 400, -500
-            label: params.refdes, -400, -725, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -725, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "24-bit capacitance-to-digital converter with temperature sensor, TSSOP-16"
@@ -1034,7 +1034,7 @@ def AD7779():
             pin: 63, "AUXAIN+", "input", -1200, 700, -1100, 700
             pin: 64, "AUXAIN-", "input", -1200, 600, -1100, 600
             pin: 65, "EPAD(AVSSx)", "power_input", 200, 2300, 200, 2200
-            label: params.refdes, -1040, -2360, anchor="middle", vanchor="middle"
+            label: params.refdes, -1040, -2360, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP7.65x7.65mm"
             description: "8-Channel, 24-bit, Simultaneous Sampling ADC, WQFN-64 (LFCSP-64)"
@@ -1072,7 +1072,7 @@ def AD7794():
             pin: 22, "DVDD", "power_input", 100, -1000, 100, -900
             pin: 23, "DOUT/~{RDY}", "output", 700, -200, 600, -200
             pin: 24, "DIN", "input", 700, -100, 600, -100
-            label: params.refdes, -600, -950, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -950, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
             description: "24-Bit, 6-Channel Sigma-Delta ADC, TSSOP-28"
@@ -1103,7 +1103,7 @@ def AD7819():
             pin: 14, "DB6", "io", 500, 100, 350, 100
             pin: 15, "DB7", "io", 500, 200, 350, 200
             pin: 16, "VCC", "power_input", 0, -800, 0, -650
-            label: params.refdes, -300, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -700, anchor="center", vanchor="center"
         params:
             description: "Analog to Digital 8 bits converter, PDIP/SOIC/TSSOP-16"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD7819.pdf"
@@ -1136,7 +1136,7 @@ def AD7949BCP():
             pin: 18, "IN2", "input", -500, -300, -400, -300
             pin: 19, "IN3", "input", -500, -200, -400, -200
             pin: 21, "EPAD", "power_input", 100, 800, 100, 700
-            label: params.refdes, -400, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_CSP:LFCSP-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
             description: "14-Bit, 8-Channel, 250 kSPS PulSAR ADC, LFSCP-20"
@@ -1177,7 +1177,7 @@ def AD9280ARS():
             pin: 26, "VREF", "output", -700, 400, -550, 400
             pin: 27, "AIN", "input", -700, -800, -550, -800
             pin: 28, "AVDD", "power_input", -200, -1100, -200, -950
-            label: params.refdes, -550, -1000, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1000, anchor="center", vanchor="center"
         params:
             description: "Video ADC (32 Mhz), SSOP-28"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD9280.pdf"
@@ -1211,7 +1211,7 @@ def AD9283():
             pin: 18, "DO2", "output", 700, -300, 550, -300
             pin: 19, "DO1", "output", 700, -400, 550, -400
             pin: 20, "DO0", "output", 700, -500, 550, -500
-            label: params.refdes, -550, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -700, anchor="center", vanchor="center"
         params:
             description: "ADC 50MHz 8 bits, SSOP-20"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/AD9283.pdf"
@@ -1243,7 +1243,7 @@ def ADC0800():
             pin: 16, "QC", "io", 600, -300, 450, -300
             pin: 17, "QD", "io", 600, -200, 450, -200
             pin: 18, "DGND", "power_reference", 100, 800, 100, 650
-            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -700, anchor="center", vanchor="center"
         params:
             description: "Analog to Digital 8 bits converter, DIP-18 (Hermetic)"
             datasheet: "http://www.ti.com/lit/ds/snas562/snas562.pdf"
@@ -1281,7 +1281,7 @@ def ADC08060():
             pin: 22, "D7", "io", 800, 200, 650, 200
             pin: 23, "PWR_DWN", "input", 800, 500, 650, 500
             pin: 24, "CLK", "input", 800, 400, 650, 400
-            label: params.refdes, -650, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -650, -700, anchor="center", vanchor="center"
         params:
             description: "Fast ADC  (20 .. 60 Mhz), TSSOP-24"
             datasheet: "http://www.ti.com/lit/ds/symlink/adc08060.pdf"
@@ -1303,7 +1303,7 @@ def ADC081C021CIMM():
             pin: 6, "ADR1", "input", -400, 100, -300, 100
             pin: 7, "GND", "power_reference", 0, 300, 0, 200
             pin: 8, "SDA", "io", 400, 0, 300, 0
-            label: params.refdes, 150, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "I2C-Compatible, 8-Bit Analog-to-Digital Converter with Alert Function, MSOP-8"
@@ -1326,7 +1326,7 @@ def ADC082S021():
             pin: 6, "DIN", "input", 400, 100, 300, 100
             pin: 7, "DOUT", "output", 400, 200, 300, 200
             pin: 8, "SCLK", "input", 400, 0, 300, 0
-            label: params.refdes, -310, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -310, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:VSSOP-8_3x3mm_P0.65mm"
             description: "2 channel, 50 - 200 ksps, 8-bit ADC, 2.7 - 5.25V supply, TSSOP-8 (MSOP-8, Texas VSSOP-8)"
@@ -1349,7 +1349,7 @@ def ADC0832():
             pin: 6, "DOUT", "output", 600, -200, 450, -200
             pin: 7, "CLK", "input", 600, 0, 450, 0
             pin: 8, "VCC", "input", 0, -400, 0, -250
-            label: params.refdes, -300, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -300, anchor="center", vanchor="center"
         params:
             description: "2 inputs AD Converter (serial output),"
             datasheet: "http://www.ti.com/lit/ds/symlink/adc0831-n.pdf"
@@ -1369,7 +1369,7 @@ def ADC101C021CIMK():
             pin: 4, "ADDR", "input", 400, 100, 300, 100
             pin: 5, "SCL", "input", 400, 0, 300, 0
             pin: 6, "SDA", "io", 400, -100, 300, -100
-            label: params.refdes, 150, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "10-bit I2C ADC, SOT-23"
@@ -1408,7 +1408,7 @@ def ADC1173():
             pin: 22, "VRBS", "input", -700, 500, -600, 500
             pin: 23, "VRB", "input", -700, 400, -600, 400
             pin: 24, "DVSS", "power_input", 200, 800, 200, 700
-            label: params.refdes, -550, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -750, anchor="center", vanchor="center"
         params:
             description: "Fast ADC  (15 Mhz), TSSOP-24"
             datasheet: "http://www.ti.com/lit/ds/symlink/adc1173.pdf"
@@ -1437,7 +1437,7 @@ def ADC1283():
             pin: 14, "DIN", "input", 500, 100, 400, 100
             pin: 15, "DOUT", "output", 500, 200, 400, 200
             pin: 16, "SCLK", "input", 500, 0, 400, 0
-            label: params.refdes, 300, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, 300, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Low power 8-channel single ended 12-bit SAR ADC, 50 ksps to 200 ksps, SPI, TSSOP-16"
@@ -1468,7 +1468,7 @@ def ADC128D818():
             pin: 14, "IN2", "input", -500, -400, -400, -400
             pin: 15, "IN1", "input", -500, -500, -400, -500
             pin: 16, "IN0", "input", -500, -600, -400, -600
-            label: params.refdes, -400, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "12-Bit, 8-Channel, ADC System Monitor With Temperature Sensor, I2C Interface, TSSOP-16"
@@ -1490,7 +1490,7 @@ def ADS1013IDGS():
             pin: 8, "VDD", "power_input", 0, -500, 0, -400
             pin: 9, "SDA", "io", 400, 100, 300, 100
             pin: 10, "SCL", "input", 400, 0, 300, 0
-            label: params.refdes, 100, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
             description: "Ultra-Small, Low-Power, I2C-Compatible, 3.3-kSPS, 12-Bit ADCs With Internal Reference and Oscillator, VSSOP-10"
@@ -1513,7 +1513,7 @@ def ADS1014IDGS():
             pin: 8, "VDD", "power_input", 0, -500, 0, -400
             pin: 9, "SDA", "io", 400, 100, 300, 100
             pin: 10, "SCL", "input", 400, 0, 300, 0
-            label: params.refdes, 100, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
             description: "Ultra-Small, Low-Power, I2C-Compatible, 3.3-kSPS, 12-Bit ADCs With Internal Reference, Oscillator, and Programmable Comparator, VSSOP-10"
@@ -1538,7 +1538,7 @@ def ADS1015IDGS():
             pin: 8, "VDD", "power_input", 0, -500, 0, -400
             pin: 9, "SDA", "io", 400, 100, 300, 100
             pin: 10, "SCL", "input", 400, 0, 300, 0
-            label: params.refdes, 100, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-10_3x3mm_P0.5mm"
             description: "Ultra-Small, Low-Power, I2C-Compatible, 3.3-kSPS, 12-Bit ADCs With Internal Reference, Oscillator, and Programmable Comparator, VSSOP-10"
@@ -1563,7 +1563,7 @@ def ADS1018IDGS():
             pin: 8, "VDD", "power_input", 0, -500, 0, -400
             pin: 9, "DOUT/~{DRDY}", "output", 400, 0, 300, 0
             pin: 10, "DIN", "input", 400, -100, 300, -100
-            label: params.refdes, 50, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, -550, anchor="center", vanchor="center"
         params:
             description: "Ultrasmall, Low-Power, SPI-Compatible, 12-Bit, Analog-to-Digital Converter With Internal Reference and Temperature Sensor, VSSOP-10"
             datasheet: "http://www.ti.com/lit/ds/symlink/ads1018.pdf"
@@ -1583,7 +1583,7 @@ def ADS1110():
             pin: 4, "SDA", "io", 400, 100, 300, 100
             pin: 5, "VDD", "power_input", 0, -400, 0, -300
             pin: 6, "VIN-", "input", -400, 100, -300, 100
-            label: params.refdes, -300, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "16 Bit Analog to Digital converter with on board reference"
@@ -1614,7 +1614,7 @@ def ADS1120NegativePW():
             pin: 14, "~{DRDY}", "output", 700, 200, 600, 200
             pin: 15, "DOUT/~{DRDY}", "output", 700, -100, 600, -100
             pin: 16, "DIN", "input", 700, -200, 600, -200
-            label: params.refdes, -600, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "Low-power, quad-input, 16-bit analog to digital converter, integrated temperature sensor, SPI interface, TSSOP-16 package"
@@ -1646,7 +1646,7 @@ def ADS1120NegativeRVA():
             pin: 15, "SCLK", "input", 700, -300, 600, -300
             pin: 16, "~{CS}", "input", 700, 0, 600, 0
             pin: 17, "PAD", "passive", 200, 500, 200, 400
-            label: params.refdes, -600, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -450, anchor="center", vanchor="center"
         params:
             description: "Low-power, quad-input, 16-bit analog to digital converter, integrated temperature sensor, SPI interface, QFN-16 package"
             datasheet: "http://www.ti.com/lit/ds/symlink/ads1120.pdf"
@@ -1684,7 +1684,7 @@ def ADS1232IPW():
             pin: 22, "~{PWDN}", "input", 700, -300, 550, -300
             pin: 23, "SCLK", "input", 700, -400, 550, -400
             pin: 24, "~{DRDY}/DOUT", "output", 700, -500, 550, -500
-            label: params.refdes, -550, -1000, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1000, anchor="center", vanchor="center"
         params:
             description: "Single Bridge 24bit ADC for Sensors, TSSOP-24"
             datasheet: "http://www.ti.com/lit/ds/symlink/ads1232.pdf"
@@ -1726,7 +1726,7 @@ def ADS1234IPW():
             pin: 26, "~{PWDN}", "input", 700, -400, 550, -400
             pin: 27, "SCLK", "input", 700, -500, 550, -500
             pin: 28, "~{DRDY}/DOUT", "output", 700, -600, 550, -600
-            label: params.refdes, -450, -1000, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -1000, anchor="center", vanchor="center"
         params:
             description: "Dual Bridge 24bit ADC for Sensors, TSSOP-28"
             datasheet: "http://www.ti.com/lit/ds/symlink/ads1232.pdf"
@@ -1760,7 +1760,7 @@ def ADS1243():
             pin: 18, "DOUT", "output", 600, -600, 400, -600
             pin: 19, "SCLK", "input", 600, -700, 400, -700
             pin: 20, "~{DRDY}", "open_collector", 600, -200, 400, -200
-            label: params.refdes, -450, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -900, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "24-bit ADC, 8 Channels, SPI compatible, PGA 1 to 128, TSSOP-20"
@@ -1783,7 +1783,7 @@ def ADS1251():
             pin: 6, "SCLK", "input", 700, -200, 550, -200
             pin: 7, "GND", "power_reference", -100, 400, -100, 250
             pin: 8, "VREF", "input", -200, -400, -200, -250
-            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -300, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Single channel 24-bit Analog to Digital Converter, 5V supply, differential input, 20kHz, 2-wire serial interface, SOIC-8"
@@ -1828,7 +1828,7 @@ def ADS127L01xPBS():
             pin: 28, "~{RESET}/~{PWDN}", "input", -800, 700, -700, 700
             pin: 29, "HR", "input", 800, 300, 700, 300
             pin: 30, "FORMAT", "input", 800, 400, 700, 400
-            label: params.refdes, -650, -1050, anchor="middle", vanchor="middle"
+            label: params.refdes, -650, -1050, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:TQFP-32_5x5mm_P0.5mm"
             description: "24-bit delta-sigma ADC, Single Channel, 512 kSPS, SPI & Frame-Sync interface, TQFP-32"
@@ -1894,7 +1894,7 @@ def ADS1298xPAG():
             pin: 62, "RLDIN", "input", 700, -1300, 600, -1300
             pin: 63, "RLDOUT", "output", 700, -1400, 600, -1400
             pin: 64, "WCT", "output", 700, -1500, 600, -1500
-            label: params.refdes, -600, -1650, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -1650, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:TQFP-64_10x10mm_P0.5mm"
             description: "ADS1298 Low-Power, 8-Channel, 24-Bit Analog Front-End for Biopotential Measurements, TQFP-64"
@@ -1960,7 +1960,7 @@ def ADS1299():
             pin: 62, "BIASIN", "input", 700, -1300, 600, -1300
             pin: 63, "BIASOUT", "output", 700, -1500, 600, -1500
             pin: 64, "RESERVED", "output", 700, 1200, 600, 1200
-            label: params.refdes, -600, -1650, anchor="middle", vanchor="middle"
+            label: params.refdes, -600, -1650, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:TQFP-64_10x10mm_P0.5mm"
             description: "Low-Noise, 8-channel, 24-bit ADC for EEG and Biopotential Measurements, TQFP-64"
@@ -1995,7 +1995,7 @@ def ADS131M04xPW():
             pin: 18, "CAP", "passive", 600, 500, 500, 500
             pin: 19, "DGND", "power_reference", 0, 700, 0, 600
             pin: 20, "DVDD", "power_input", 100, -700, 100, -600
-            label: params.refdes, -450, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "4-Channel, 24-bit, simultaneous sampling Delta-Sigma ADC, 64kSPS, G=1..128 PGA, SPI interface, integrated 1.2V reference, TSSOP-20"
@@ -2040,7 +2040,7 @@ def ADS131M08xPBS():
             pin: 30, "AIN0N", "input", -600, -1000, -500, -1000
             pin: 31, "AIN1N", "input", -600, -700, -500, -700
             pin: 32, "AIN1P", "input", -600, -800, -500, -800
-            label: params.refdes, -490, -1270, anchor="middle", vanchor="middle"
+            label: params.refdes, -490, -1270, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:TQFP-32_5x5mm_P0.5mm"
             description: "8-channel, 24-bit, simultaneous sampling Delta-Sigma ADC, 32kSPS, G=1..128 PGA, SPI interface, integrated 1.2V reference, TQFP-32 (Texas PBS / S-PQFP-G32)"
@@ -2063,7 +2063,7 @@ def ADS7040xDCU():
             pin: 6, "AINP", "input", -600, -100, -450, -100
             pin: 7, "AVDD", "power_input", -100, -400, -100, -250
             pin: 8, "GND", "power_reference", 0, 400, 0, 250
-            label: params.refdes, -300, 300, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, 300, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
             description: "Ultra-Low Power, Ultra-Small Size, 8-Bit, 1-MSPS, SAR ADC"
@@ -2094,7 +2094,7 @@ def ADS7828():
             pin: 14, "SCL", "input", 400, -300, 250, -300
             pin: 15, "SDA", "io", 400, -400, 250, -400
             pin: 16, "VDD", "power_input", 0, -700, 0, -550
-            label: params.refdes, -200, -600, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -600, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
             description: "12-Bits, 8-Channels, ADC, I2C, TSSOP-16"
@@ -2115,7 +2115,7 @@ def ADS7866():
             pin: 4, "SCLK", "input", 400, 0, 300, 0
             pin: 5, "SDO", "io", 400, -100, 300, -100
             pin: 6, "~{CS}", "input", 400, 100, 300, 100
-            label: params.refdes, 50, -250, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, -250, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Single Channel 12-bit ADC, 100-200 ksps, SPI, micro-power, SOT-23-6"
@@ -2147,7 +2147,7 @@ def ADS8681RUM():
             pin: 15, "DGND", "power_reference", 0, 500, 0, 400
             pin: 16, "AVDD", "power_input", -100, -500, -100, -400
             pin: 17, "PAD", "power_input", 300, 500, 300, 400
-            label: params.refdes, 250, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, 250, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.7x2.7mm"
             description: "16-Bit, High-Speed, Single-Supply, SAR ADC Data Acquisition System with Programmable, Bipolar Input Ranges, 1MSPS, QFN-16"
@@ -2187,7 +2187,7 @@ def ADS8684():
             pin: 36, "SDO", "output", 500, -900, 400, -900
             pin: 37, "SCLK", "input", 500, -700, 400, -700
             pin: 38, "~{CS}", "input", 500, -600, 400, -600
-            label: params.refdes, -350, -1250, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -1250, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-38_4.4x9.7mm_P0.5mm"
             description: "16-Bit, 500-kSPS, 4-Channels, Single-Supply, SAR ADC with Bipolar Input Range, TSSOP-38"
@@ -2235,7 +2235,7 @@ def ADS8688():
             pin: 36, "SDO", "output", 500, -900, 400, -900
             pin: 37, "SCLK", "input", 500, -700, 400, -700
             pin: 38, "~{CS}", "input", 500, -600, 400, -600
-            label: params.refdes, -350, -1250, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -1250, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-38_4.4x9.7mm_P0.5mm"
             description: "16-Bit, 500-kSPS, 8-Channels, Single-Supply, SAR ADC with Bipolar Input Range, TSSOP-38"
@@ -2282,7 +2282,7 @@ def AMC3336():
             pin: 14, "DIAG", "output", 700, 100, 600, 100
             pin: 15, "DCDC_GND", "power_input", 700, -200, 600, -200
             pin: 16, "DCDC_IN", "power_input", 700, -400, 600, -400
-            label: params.refdes, -50, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -50, -900, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
             description: "Reinforced Isolated Delta-Sigma Modulator With Integrated DC/DC Converter, SOIC-16W"
@@ -2315,7 +2315,7 @@ def CA3300():
             pin: 16, "CREF", "input", -600, 200, -450, 200
             pin: 17, "D3", "io", 600, -100, 450, -100
             pin: 18, "D4", "io", 600, 0, 450, 0
-            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -700, anchor="center", vanchor="center"
         params:
             description: "Convertisseur A->D 6 bits rapide"
             value: "CA3300"
@@ -2344,7 +2344,7 @@ def HX711():
             pin: 14, "XI", "passive", 500, 100, 400, 100
             pin: 15, "RATE", "input", 500, 400, 400, 400
             pin: 16, "DVDD", "power_input", 100, -800, 100, -700
-            label: params.refdes, 200, -850, anchor="middle", vanchor="middle"
+            label: params.refdes, 200, -850, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "24-bit Analog-to-Digital Converter (ADC) for Weight Scales, SOIC-16 (SOP-16)"
@@ -2399,7 +2399,7 @@ def ICL7106CPL():
             pin: 38, "OSC3", "passive", 600, -900, 500, -900
             pin: 39, "OSC2", "passive", 600, -1000, 500, -1000
             pin: 40, "OSC1", "passive", 600, -1100, 500, -1100
-            label: params.refdes, -500, -1250, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -1250, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-40_W15.24mm"
             description: "3 1/2 Digit, LCD Display, A/D Converter, DIP-40"
@@ -2422,7 +2422,7 @@ def INA234AxYBJ():
             pin: 6, "SCL", "input", 400, -100, 300, -100
             pin: 7, "~{ALERT}", "open_collector", 400, 100, 300, 100
             pin: 8, "A0", "input", 400, 200, 300, 200
-            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_BGA:Texas_DSBGA-8_0.705x1.468mm_Layout2x4_P0.4mm"
             description: "Bidirectional Current/Voltage/Power Monitor (0-28V) With I2C Interface, DSBGA-8"
@@ -2459,7 +2459,7 @@ def LTC1406CGN():
             pin: 22, "D7", "output", 700, 100, 550, 100
             pin: 23, "OF/UF", "output", 700, 300, 550, 300
             pin: 24, "CLK", "input", 700, 500, 550, 500
-            label: params.refdes, -550, -800, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -800, anchor="center", vanchor="center"
         params:
             description: "ADC 8bit Low Power 20Msps, SSOP-24"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/1406f.pdf"
@@ -2489,7 +2489,7 @@ def LTC1594CS():
             pin: 14, "DIN", "input", 600, -400, 450, -400
             pin: 15, "MUXOUT", "output", -600, 0, -450, 0
             pin: 16, "VCC", "power_input", 0, -800, 0, -650
-            label: params.refdes, -450, -700, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -700, anchor="center", vanchor="center"
         params:
             description: "Micropower 12-bit 4 Channel ADC, Serial IO, SOIC-16"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/15948fb.pdf"
@@ -2525,7 +2525,7 @@ def LTC1598CG():
             pin: 22, "CH2", "input", -600, -500, -450, -500
             pin: 23, "CH3", "input", -600, -400, -450, -400
             pin: 24, "CH4", "input", -600, -300, -450, -300
-            label: params.refdes, -450, -900, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -900, anchor="center", vanchor="center"
         params:
             description: "Micropower 12-bit 8 Channel ADC, Serial IO, SSOP-24"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/15948fb.pdf"
@@ -2571,7 +2571,7 @@ def LTC1742():
             pin: 46, "D13", "output", 500, 400, 400, 400
             pin: 47, "OGND", "power_input", 0, 1200, 0, 1100
             pin: 48, "OF", "output", 500, 600, 400, 600
-            label: params.refdes, -400, -1150, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -1150, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-48_6.1x12.5mm_P0.5mm"
             description: "14-Bit, 65Msps, Low Noise, ADC, TSSOP-48"
@@ -2593,7 +2593,7 @@ def LTC1864L():
             pin: 6, "SDO", "output", 600, -100, 450, -100
             pin: 7, "SCK", "input", 600, -200, 450, -200
             pin: 8, "V_{CC}", "power_input", -100, -400, -100, -250
-            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -300, anchor="center", vanchor="center"
         params:
             description: "Single channel 16-bit SAR Analog to Digital Converter, 3V supply, differential input, 150ksps, SPI interface"
             datasheet: "https://www.analog.com/media/en/technical-documentation/data-sheets/18645lfs.pdf"
@@ -2617,7 +2617,7 @@ def LTC1865LNegativeMS():
             pin: 8, "SCK", "input", 600, -200, 450, -200
             pin: 9, "V_{CC}", "power_input", -100, -400, -100, -250
             pin: 10, "V_{REF}", "input", -200, -400, -200, -250
-            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -300, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "Dual channel 16-bit SAR Analog to Digital Converter, 3V supply, 150ksps, SPI interface"
@@ -2640,7 +2640,7 @@ def LTC1865LNegativeS8():
             pin: 6, "SDO", "output", 600, -100, 450, -100
             pin: 7, "SCK", "input", 600, -200, 450, -200
             pin: 8, "V_{CC}", "power_input", -100, -400, -100, -250
-            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -300, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Dual channel 16-bit SAR Analog to Digital Converter, 3V supply, 150ksps, SPI interface"
@@ -2709,7 +2709,7 @@ def LTC2282xUP():
             pin: 61, "VCMA", "passive", -700, -1600, -600, -1600
             pin: 62, "SENSEA", "input", -700, -1400, -600, -1400
             pin: 63, "VDD", "power_input", 0, -1900, 0, -1800
-            label: params.refdes, 0, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 0, -100, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP7.15x7.15mm"
             description: "Dual-Channel, 12-Bit Low Power ADC, 105Msps, QFN-64"
@@ -2741,7 +2741,7 @@ def LTC2309xF():
             pin: 18, "CH7", "input", -400, 300, -300, 300
             pin: 19, "COM", "input", -400, 500, -300, 500
             pin: 20, "VREF", "input", 400, 200, 300, 200
-            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
             description: "8 Channels, 12-Bit SAR ADC, I2C interface, TSSOP-20 package"
@@ -2773,7 +2773,7 @@ def LTC2309xUF():
             pin: 22, "CH0", "input", -400, -400, -300, -400
             pin: 23, "CH1", "input", -400, -300, -300, -300
             pin: 24, "CH2", "input", -400, -200, -300, -200
-            label: params.refdes, -250, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
             description: "8 Channels, 12-Bit SAR ADC, I2C interface, QFN-24 package"
@@ -2801,7 +2801,7 @@ def LTC2311Negative16():
             pin: 14, "SDO^{+}", "io", 700, 100, 600, 100
             pin: 15, "SCK^{-}", "input", 700, -100, 600, -100
             pin: 16, "SCK^{+}", "input", 700, -200, 600, -200
-            label: params.refdes, -575, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -575, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-16-1EP_3x4.039mm_P0.5mm_EP1.651x2.845mm"
             description: "16-Bit, 5Msps Differential Input ADC with Wide Input Common Mode Range, LVDS/CMOS interface, MSOP-16"
@@ -2848,7 +2848,7 @@ def LTC2325Negative16():
             pin: 42, "SCK^{-}", "input", 700, -900, 600, -900
             pin: 43, "REFBUFEN", "input", -700, 500, -600, 500
             pin: 45, "REFOUT4", "passive", -700, 1100, -600, 1100
-            label: params.refdes, -550, -1350, anchor="middle", vanchor="middle"
+            label: params.refdes, -550, -1350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:QFN-52-1EP_7x8mm_P0.5mm_EP5.41x6.45mm_ThermalVias"
             description: "Quad, 16-Bit, 5Msps/Ch Simultaneous Sampling ADC, LVDS/CMOS interface, QFN-52"
@@ -2903,7 +2903,7 @@ def LTC2358Negative16():
             pin: 43, "VDD", "power_input", 200, -1500, 200, -1400
             pin: 47, "IN7-", "input", -600, 900, -500, 900
             pin: 48, "IN7+", "input", -600, 800, -500, 800
-            label: params.refdes, -500, -1450, anchor="middle", vanchor="middle"
+            label: params.refdes, -500, -1450, anchor="center", vanchor="center"
         params:
             footprint: "Package_QFP:LQFP-48_7x7mm_P0.5mm"
             description: "LTC2358 Buffered Octal, 16 bit, 200ksps/Ch Differential ±10.24V Simultaneous Sampling ADC, 30Vpp common mode range, LQFP-48"
@@ -2925,7 +2925,7 @@ def LTC2451xDDB():
             pin: 6, "IN", "input", -400, 0, -300, 0
             pin: 7, "SCL", "input", 400, -100, 300, -100
             pin: 8, "SDA", "io", 400, 100, 300, 100
-            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_2x3mm_P0.5mm_EP0.61x2.2mm"
             description: "Analog to Digital Converter, Single Channel, 16-Bit, 30/60 SPS, 2.7V to 5.5V, I2C interface, DFN-8"
@@ -2947,7 +2947,7 @@ def LTC2451xTS8():
             pin: 6, "IN", "input", -400, 0, -300, 0
             pin: 7, "SCL", "input", 400, -100, 300, -100
             pin: 8, "SDA", "io", 400, 100, 300, 100
-            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:TSOT-23-8"
             description: "Analog to Digital Converter, Single Channel, 16-Bit, 30/60 SPS, 2.7V to 5.5V, I2C interface, TSOT-23-6"
@@ -2980,7 +2980,7 @@ def LTC2508CDKDNegative32():
             pin: 20, "SDOB", "io", 600, 400, 400, 400
             pin: 21, "BUSY", "output", 600, -100, 400, -100
             pin: 22, "OV_{DD}", "power_input", -100, -900, -100, -700
-            label: params.refdes, -400, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-24-1EP_4x7mm_P0.5mm_EP2.64x6.44mm"
             description: "32-Bit Oversampling ADC with Configurable Digital Filter, 0°C to 70°C, DFN-24 package"
@@ -3015,7 +3015,7 @@ def MAX1112():
             pin: 18, "~{CS}", "input", 500, -200, 400, -200
             pin: 19, "SCLK", "input", 500, 100, 400, 100
             pin: 20, "VDD", "power_input", 0, -700, 0, -600
-            label: params.refdes, 400, 550, anchor="middle", vanchor="middle"
+            label: params.refdes, 400, 550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
             description: "8-Channel Single-Ended or 4-Channel Differential 8-Bit ADC, SSOP-20"
@@ -3047,7 +3047,7 @@ def MAX11120xTI():
             pin: 27, "AIN1", "input", -500, -500, -400, -500
             pin: 28, "AIN2", "input", -500, -400, -400, -400
             pin: 29, "EP", "power_input", -100, 800, -100, 700
-            label: params.refdes, -350, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:TQFN-28-1EP_5x5mm_P0.5mm_EP3.25x3.25mm"
             description: "4-Channel 8-Bit 1.5MHz Full-Linear Bandwidth External Reference High-Speed Low-Power ADC, QFN-28"
@@ -3083,7 +3083,7 @@ def MAX11123xTI():
             pin: 27, "AIN1", "input", -500, -500, -400, -500
             pin: 28, "AIN2", "input", -500, -400, -400, -400
             pin: 29, "EP", "power_input", -100, 800, -100, 700
-            label: params.refdes, -350, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:TQFN-28-1EP_5x5mm_P0.5mm_EP3.25x3.25mm"
             description: "8-Channel 8-Bit 1.5MHz Full-Linear Bandwidth External Reference High-Speed Low-Power ADC, QFN-28"
@@ -3125,7 +3125,7 @@ def MAX11126xTI():
             pin: 27, "AIN1", "input", -500, -500, -400, -500
             pin: 28, "AIN2", "input", -500, -400, -400, -400
             pin: 29, "EP", "power_input", -100, 800, -100, 700
-            label: params.refdes, -350, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -350, -750, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:TQFN-28-1EP_5x5mm_P0.5mm_EP3.25x3.25mm"
             description: "16-Channel 8-Bit 1.5MHz Full-Linear Bandwidth External Reference High-Speed Low-Power ADC, QFN-28"
@@ -3156,7 +3156,7 @@ def MAX1113():
             pin: 14, "~{CS}", "input", 500, -200, 400, -200
             pin: 15, "SCLK", "input", 500, 100, 400, 100
             pin: 16, "VDD", "power_input", 0, -700, 0, -600
-            label: params.refdes, 400, 550, anchor="middle", vanchor="middle"
+            label: params.refdes, 400, 550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:QSOP-16_3.9x4.9mm_P0.635mm"
             description: "4-Channel Single-Ended or 2-Channel Differential 8-Bit ADC, QSOP-16"
@@ -3179,7 +3179,7 @@ def MAX11612():
             pin: 6, "SDA", "io", 500, 0, 400, 0
             pin: 7, "GND", "power_reference", 0, 500, 0, 400
             pin: 8, "Vdd", "power_input", 0, -400, 0, -300
-            label: params.refdes, 450, 150, anchor="middle", vanchor="middle"
+            label: params.refdes, 450, 150, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "4-channel single-ended or 2-channel, differential, 12-bit ADC, I2C, 4.096V internal reference, 8-MSOP package"
@@ -3207,7 +3207,7 @@ def MAX11614():
             pin: 14, "SDA", "io", 500, 100, 400, 100
             pin: 15, "GND", "power_reference", 0, 800, 0, 700
             pin: 16, "Vdd", "power_input", 0, -700, 0, -600
-            label: params.refdes, 450, 450, anchor="middle", vanchor="middle"
+            label: params.refdes, 450, 450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:QSOP-16_3.9x4.9mm_P0.635mm"
             description: "8-channel single-ended or 4-channel, differential, 12-bit ADC, I2C, 4.096V internal reference, 16-QSOP package"
@@ -3238,7 +3238,7 @@ def MAX11616():
             pin: 14, "SDA", "io", 500, 100, 400, 100
             pin: 15, "GND", "power_reference", 0, 800, 0, 700
             pin: 16, "Vdd", "power_input", 0, -700, 0, -600
-            label: params.refdes, 450, 450, anchor="middle", vanchor="middle"
+            label: params.refdes, 450, 450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:QSOP-16_3.9x4.9mm_P0.635mm"
             description: "12-channel single-ended or 6-channel, differential, 12-bit ADC, I2C, 4.096V internal reference, 16-QSOP package"
@@ -3269,7 +3269,7 @@ def MAX1248():
             pin: 14, "DIN", "input", -600, -200, -400, -200
             pin: 15, "~{CS}", "input", -600, -400, -400, -400
             pin: 16, "SCLK", "input", -600, -300, -400, -300
-            label: params.refdes, -400, -750, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -750, anchor="center", vanchor="center"
         params:
             description: "4-Channel 10-Bit ADC with Serial Interface, +2.7V to +5.25V, Internal 2.5V Reference, Low-Power"
             datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX1248-MAX1249.pdf"
@@ -3294,7 +3294,7 @@ def MAX1274():
             pin: 10, "SCLK", "input", 400, 0, 300, 0
             pin: 12, "AIN+", "input", -400, -100, -300, -100
             pin: 13, "PAD", "power_input", 100, 600, 100, 500
-            label: params.refdes, 50, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, 50, -650, anchor="center", vanchor="center"
         params:
             description: "1.8Msps, Single-Supply, Low-Power, True-Differential, 12-Bit ADCs, bipolar input"
             datasheet: "https://datasheets.maximintegrated.com/en/ds/MAX1274-MAX1275.pdf"
@@ -3316,7 +3316,7 @@ def MCP3002():
             pin: 6, "DOUT", "output", 700, 100, 600, 100
             pin: 7, "CLK", "input", 700, -100, 600, -100
             pin: 8, "VDD/VREF", "power_input", 0, -500, 0, -400
-            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -450, anchor="center", vanchor="center"
         params:
             description: "Dual Channel 10-Bit A/D Converter with SPI Serial Interface"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21294E.pdf"
@@ -3328,9 +3328,9 @@ def MCP3004():
     return create component:
         pins: 12
         display: create graphic (params):
-            label: "MUX", -250, 50, anchor="middle", vanchor="middle"
-            label: "ADC", -25, 50, anchor="middle", vanchor="middle"
-            label: "CNTRL", 235, 115, anchor="middle", vanchor="middle"
+            label: "MUX", -250, 50, anchor="center", vanchor="center"
+            label: "ADC", -25, 50, anchor="center", vanchor="center"
+            label: "CNTRL", 235, 115, anchor="center", vanchor="center"
             rect: 150, -150, 125, 300
             line_width: 10
             rect: -500, -300, 1000, 700
@@ -3351,7 +3351,7 @@ def MCP3004():
             pin: 12, "AGND", "power_reference", -100, 500, -100, 400
             pin: 13, "Vref", "power_input", -100, -400, -100, -300
             pin: 14, "Vdd", "power_input", 0, -400, 0, -300
-            label: params.refdes, -450, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -350, anchor="center", vanchor="center"
         params:
             description: "4-Channel 10-Bit A/D Converters with SPI Interface"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21295C.pdf"
@@ -3373,7 +3373,7 @@ def MCP3201():
             pin: 6, "Dout", "output", 500, 0, 400, 0
             pin: 7, "CLK", "input", 500, -100, 400, -100
             pin: 8, "Vdd", "power_input", 100, -300, 100, -200
-            label: params.refdes, 150, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -350, anchor="center", vanchor="center"
         params:
             description: "2.7V 12-Bit A/D Converter with SPI™ Serial Interface, PDIP-8/SOIC-8/MSOP-8/TSSOP-8"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21290D.pdf"
@@ -3385,9 +3385,9 @@ def MCP3204():
     return create component:
         pins: 12
         display: create graphic (params):
-            label: "MUX", -250, 50, anchor="middle", vanchor="middle"
-            label: "ADC", -25, 50, anchor="middle", vanchor="middle"
-            label: "CNTRL", 235, 105, anchor="middle", vanchor="middle"
+            label: "MUX", -250, 50, anchor="center", vanchor="center"
+            label: "ADC", -25, 50, anchor="center", vanchor="center"
+            label: "CNTRL", 235, 105, anchor="center", vanchor="center"
             rect: 150, -150, 125, 280
             line_width: 10
             rect: -500, -300, 1000, 700
@@ -3408,7 +3408,7 @@ def MCP3204():
             pin: 12, "AGND", "power_reference", -100, 500, -100, 400
             pin: 13, "Vref", "power_input", -100, -400, -100, -300
             pin: 14, "Vdd", "power_input", 0, -400, 0, -300
-            label: params.refdes, -200, -425, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -425, anchor="center", vanchor="center"
         params:
             description: "A/D Converter, 12-Bit, 4-Channel, SPI Interface, 2.7V-5.5V"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21298c.pdf"
@@ -3420,9 +3420,9 @@ def MCP3208():
     return create component:
         pins: 16
         display: create graphic (params):
-            label: "MUX", -250, 50, anchor="middle", vanchor="middle"
-            label: "ADC", -25, -50, anchor="middle", vanchor="middle"
-            label: "CNTRL", 235, 115, anchor="middle", vanchor="middle"
+            label: "MUX", -250, 50, anchor="center", vanchor="center"
+            label: "ADC", -25, -50, anchor="center", vanchor="center"
+            label: "CNTRL", 235, 115, anchor="center", vanchor="center"
             rect: 150, -150, 125, 300
             line_width: 10
             rect: -500, -400, 1000, 900
@@ -3447,7 +3447,7 @@ def MCP3208():
             pin: 14, "AGND", "power_reference", -100, 600, -100, 500
             pin: 15, "Vref", "power_input", -100, -500, -100, -400
             pin: 16, "Vdd", "power_input", 200, -500, 200, -400
-            label: params.refdes, -200, -525, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -525, anchor="center", vanchor="center"
         params:
             description: "A/D Converter, 12-Bit, 8-Channel, SPI Interface , 2.7V-5.5V"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21298c.pdf"
@@ -3466,7 +3466,7 @@ def MCP3221():
             pin: 3, "A_{IN}", "input", -500, 0, -350, 0
             pin: 4, "SDA", "io", 500, 100, 350, 100
             pin: 5, "SCL", "input", 500, -100, 350, -100
-            label: params.refdes, -280, -310, anchor="middle", vanchor="middle"
+            label: params.refdes, -280, -310, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-5"
             description: "Single channel 12bit SAR Analog to Digital Converter, I2C Interface, SOT-23-5"
@@ -3489,7 +3489,7 @@ def MCP3301():
             pin: 6, "Dout", "output", 500, 0, 400, 0
             pin: 7, "CLK", "input", 500, -100, 400, -100
             pin: 8, "Vdd", "power_input", 100, -400, 100, -300
-            label: params.refdes, 175, -425, anchor="middle", vanchor="middle"
+            label: params.refdes, 175, -425, anchor="center", vanchor="center"
         params:
             description: "13-Bit Differential Input, Low Power A/D Converter with SPI Interface"
             datasheet: "http://ww1.microchip.com/downloads/en/DeviceDoc/21700D.pdf"
@@ -3504,10 +3504,10 @@ def MCP3422AxxNegativexSN():
             path: "M", -240, -250, "L", -140, -190, "L", -140, 210, "L", -240, 270, "L", -240, -250
             path: "M", 140, -30, "L", 140, 130, "L", -40, 130, "L", -90, 50, "L", -40, -30, "L", 140, -30
             path: "M", 180, -70, "L", -70, -70, "L", -70, -250, "L", -190, -250, "L", -190, -220
-            label: "MUX&PGA", -190, 10, anchor="middle", vanchor="middle"
-            label: "ADC", 35, 50, anchor="middle", vanchor="middle"
-            label: "Vref", 235, 300, anchor="middle", vanchor="middle"
-            label: "CNTRL", 265, 165, anchor="middle", vanchor="middle"
+            label: "MUX&PGA", -190, 10, anchor="center", vanchor="center"
+            label: "ADC", 35, 50, anchor="center", vanchor="center"
+            label: "Vref", 235, 300, anchor="center", vanchor="center"
+            label: "CNTRL", 265, 165, anchor="center", vanchor="center"
             rect: 50, 200, 100, 130
             rect: 180, -150, 125, 400
             line_width: 10
@@ -3528,7 +3528,7 @@ def MCP3422AxxNegativexSN():
             pin: 6, "V_{SS}", "power_input", 0, 500, 0, 400
             pin: 7, "CH2+", "input", -600, 100, -500, 100
             pin: 8, "CH2-", "input", -600, 200, -500, 200
-            label: params.refdes, -450, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "2-Channel, 18-Bit, Delta-Sigma AD-Converter, I²C Interface, Reference, SOIC-8"
@@ -3544,10 +3544,10 @@ def MCP3423xNegativexUN():
             path: "M", -240, -250, "L", -140, -190, "L", -140, 210, "L", -240, 270, "L", -240, -250
             path: "M", 140, -30, "L", 140, 130, "L", -40, 130, "L", -90, 50, "L", -40, -30, "L", 140, -30
             path: "M", 180, -70, "L", -70, -70, "L", -70, -250, "L", -190, -250, "L", -190, -220
-            label: "MUX&PGA", -190, 10, anchor="middle", vanchor="middle"
-            label: "ADC", 35, 50, anchor="middle", vanchor="middle"
-            label: "Vref", 235, 300, anchor="middle", vanchor="middle"
-            label: "CNTRL", 265, 165, anchor="middle", vanchor="middle"
+            label: "MUX&PGA", -190, 10, anchor="center", vanchor="center"
+            label: "ADC", 35, 50, anchor="center", vanchor="center"
+            label: "Vref", 235, 300, anchor="center", vanchor="center"
+            label: "CNTRL", 265, 165, anchor="center", vanchor="center"
             rect: 50, 200, 100, 130
             rect: 180, -150, 125, 400
             line_width: 10
@@ -3570,7 +3570,7 @@ def MCP3423xNegativexUN():
             pin: 8, "SCL", "input", 600, -100, 500, -100
             pin: 9, "A0", "input", 600, 100, 500, 100
             pin: 10, "A1", "input", 600, 200, 500, 200
-            label: params.refdes, -450, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "2-Channel, 18-Bit, Delta-Sigma AD-Converter, I²C Interface, Reference, MSOP-10"
@@ -3586,10 +3586,10 @@ def MCP3424xNegativexSL():
             path: "M", -240, -550, "L", -140, -490, "L", -140, 480, "L", -240, 540, "L", -240, -550
             path: "M", 140, -130, "L", 140, 30, "L", -40, 30, "L", -90, -50, "L", -40, -130, "L", 140, -130
             path: "M", 180, -370, "L", -70, -370, "L", -70, -550, "L", -190, -550, "L", -190, -520
-            label: "MUX & PGA", -190, 0, anchor="middle", vanchor="middle"
-            label: "ADC", 35, -50, anchor="middle", vanchor="middle"
-            label: "Vref", 195, 250, anchor="middle", vanchor="middle"
-            label: "CNTRL", 265, -95, anchor="middle", vanchor="middle"
+            label: "MUX & PGA", -190, 0, anchor="center", vanchor="center"
+            label: "ADC", 35, -50, anchor="center", vanchor="center"
+            label: "Vref", 195, 250, anchor="center", vanchor="center"
+            label: "CNTRL", 265, -95, anchor="center", vanchor="center"
             rect: 10, 180, 100, 130
             rect: 180, -450, 125, 470
             line: -140, -50, -90, -50
@@ -3616,7 +3616,7 @@ def MCP3424xNegativexSL():
             pin: 12, "CH3-", "input", -600, 200, -500, 200
             pin: 13, "CH4+", "input", -600, 400, -500, 400
             pin: 14, "CH4-", "input", -600, 500, -500, 500
-            label: params.refdes, -450, -650, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -650, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "4-Channel, 18-Bit, Delta-Sigma AD-Converter, I²C Interface, Reference, SOIC-14"
@@ -3637,7 +3637,7 @@ def MCP3425AxxNegativexCH():
             pin: 4, "SDA", "io", 500, 0, 350, 0
             pin: 5, "V_{DD}", "power_input", 0, -400, 0, -250
             pin: 6, "Vin-", "passive", -500, 100, -350, 100
-            label: params.refdes, -400, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -400, -300, anchor="center", vanchor="center"
         params:
             footprint: "Package_TO_SOT_SMD:SOT-23-6"
             description: "Single Delta-Sigma 16bit Analog to Digital Converter, I2C Interface, SOT-23-6"
@@ -3660,7 +3660,7 @@ def MCP3426AxxNegativexMC():
             pin: 6, "V_{SS}", "power_input", 0, 300, 0, 200
             pin: 7, "CH2+", "input", -400, 0, -300, 0
             pin: 8, "CH2-", "input", -400, 100, -300, 100
-            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.75x1.45mm"
             description: "16-Bit, Multi-Channel ΔΣ Analog-to-Digital Converter with I2C Interface and On-Board Reference, DFN-8"
@@ -3683,7 +3683,7 @@ def MCP3426AxxNegativexMS():
             pin: 6, "V_{SS}", "power_input", 0, 300, 0, 200
             pin: 7, "CH2+", "input", -400, 0, -300, 0
             pin: 8, "CH2-", "input", -400, 100, -300, 100
-            label: params.refdes, -250, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-8_3x3mm_P0.65mm"
             description: "16-Bit, Multi-Channel ΔΣ Analog-to-Digital Converter with I2C Interface and On-Board Reference, MSOP-8"
@@ -3708,7 +3708,7 @@ def MCP3427xNegativexMF():
             pin: 8, "SCL", "input", 400, -200, 300, -200
             pin: 9, "Adr0", "input", 400, 200, 300, 200
             pin: 10, "Adr1", "input", 400, 100, 300, 100
-            label: params.refdes, -150, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -150, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.5mm_EP1.66x2.38mm"
             description: "16-Bit, Multi-Channel ΔΣ Analog-to-Digital Converter with I2C Interface and On-Board Reference, DFN-10"
@@ -3733,7 +3733,7 @@ def MCP3427xNegativexUN():
             pin: 8, "SCL", "input", 400, -200, 300, -200
             pin: 9, "Adr0", "input", 400, 200, 300, 200
             pin: 10, "Adr1", "input", 400, 100, 300, 100
-            label: params.refdes, -150, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -150, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:MSOP-10_3x3mm_P0.5mm"
             description: "16-Bit, Multi-Channel ΔΣ Analog-to-Digital Converter with I2C Interface and On-Board Reference, MSOP-10"
@@ -3762,7 +3762,7 @@ def MCP3428xNegativexSL():
             pin: 12, "CH3-", "input", -400, 200, -300, 200
             pin: 13, "CH4+", "input", -400, 300, -300, 300
             pin: 14, "CH4-", "input", -400, 400, -300, 400
-            label: params.refdes, -250, -450, anchor="middle", vanchor="middle"
+            label: params.refdes, -250, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
             description: "16-Bit, Multi-Channel ΔΣ Analog-to-Digital Converter with I2C Interface and On-Board Reference, SOIC-14"
@@ -3785,7 +3785,7 @@ def MCP3550Negative50NegativeEMS():
             pin: 6, "SDO/~{RDY}", "output", 500, 0, 350, 0
             pin: 7, "~{CS}", "input", 500, 100, 350, 100
             pin: 8, "Vdd", "power_input", 100, -400, 100, -250
-            label: params.refdes, -450, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -450, -300, anchor="center", vanchor="center"
         params:
             description: "Single Delta-Sigma 22bit Analog to Digital Converter, SPI Interface, 50Hz Rejection, MSOP-8"
             datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/21950c.pdf"
@@ -3807,7 +3807,7 @@ def MCP3550Negative60NegativeESN():
             pin: 6, "SDO/~{RDY}", "output", 500, 0, 350, 0
             pin: 7, "~{CS}", "input", 500, 100, 350, 100
             pin: 8, "VDD", "power_input", 100, -400, 100, -250
-            label: params.refdes, -200, -300, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -300, anchor="center", vanchor="center"
         params:
             description: "Single Delta-Sigma 22bit Analog to Digital Converter, SPI Interface, 60Hz Rejection, MSOP-8"
             datasheet: "http://ww1.microchip.com/downloads/en/devicedoc/21950c.pdf"

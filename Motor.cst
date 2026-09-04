@@ -16,7 +16,7 @@ def Fan():
             arc: 100.949, -94.97, 114.974, 90.473, 208.596
             pin: 1, "+", "passive", 0, -300, 0, -200
             pin: 2, "-", "passive", 0, 200, 0, 100
-            label: params.refdes, 100, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -200, anchor="center", vanchor="center"
         params:
             description: "Fan"
             value: "Fan"
@@ -41,7 +41,7 @@ def Fan_ALT():
             arc: 160.006, -90, 183.581, 150.643, 209.357
             pin: 1, "+", "passive", 0, -300, 0, -200, display_id=false
             pin: 2, "-", "passive", 0, 300, 0, 200, display_id=false
-            label: params.refdes, 150, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -200, anchor="center", vanchor="center"
         params:
             description: "Fan without PWM or tach, alternative symbol"
             value: "Fan_ALT"
@@ -64,7 +64,7 @@ def Fan_IECNegative60617():
             arc: 59.999, -40, 42.426, 225.001, 134.999
             pin: 1, "+", "passive", 0, -300, 0, -200
             pin: 2, "-", "passive", 0, 200, 0, 100
-            label: params.refdes, 150, -150, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -150, anchor="center", vanchor="center"
         params:
             description: "Fan according to IEC 60617"
             value: "Fan_IEC-60617"
@@ -86,7 +86,7 @@ def Fan_ISONegative14617():
             circle: 0, -40, 100
             pin: 1, "+", "passive", 0, -300, 0, -200
             pin: 2, "-", "passive", 0, 200, 0, 100
-            label: params.refdes, 150, -150, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -150, anchor="center", vanchor="center"
         params:
             description: "Fan 2302 according to ISO 14617"
             value: "Fan_ISO-14617"
@@ -115,7 +115,7 @@ def Fan_Tacho():
             pin: 1, "-", "passive", 0, 300, 0, 200
             pin: 2, "+", "passive", 0, -200, 0, -100
             pin: 3, "Tacho", "passive", -300, 0, -200, 0
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "Fan, tacho output, 3-pin connector"
             datasheet: "http://www.hardwarecanucks.com/forum/attachments/new-builds/16287d1330775095-help-chassis-power-fan-connectors-motherboard-asus_p8z68.jpg"
@@ -148,7 +148,7 @@ def Fan_Tacho_PWM():
             pin: 2, "+", "passive", 0, -300, 0, -200
             pin: 3, "Tacho", "passive", -300, -100, -200, -100
             pin: 4, "PWM", "input", -300, 100, -200, 100
-            label: params.refdes, 100, -200, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -200, anchor="center", vanchor="center"
         params:
             description: "Fan, tacho output, PWM input, 4-pin connector"
             datasheet: "http://www.formfactors.org/developer%5Cspecs%5Crev1_2_public.pdf"
@@ -171,7 +171,7 @@ def Motor_AC():
             circle: 0, 60, 128
             pin: 1, 0, -200, 0, -100
             pin: 2, 0, 300, 0, 200
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "AC Motor"
             value: "Motor_AC"
@@ -191,7 +191,7 @@ def Motor_DC():
             circle: 0, 60, 128
             pin: 1, "+", "passive", 0, -200, 0, -100
             pin: 2, "-", "passive", 0, 300, 0, 200
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "DC Motor"
             value: "Motor_DC"
@@ -210,7 +210,7 @@ def Motor_DC_ALT():
             line: 0, -80, 0, -100
             pin: 1, "+", "passive", 0, -200, 0, -100
             pin: 2, "-", "passive", 0, 300, 0, 200
-            label: params.refdes, 100, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 100, -100, anchor="center", vanchor="center"
         params:
             description: "DC Motor, alternative symbol"
             value: "Motor_DC_ALT"
@@ -239,7 +239,7 @@ def Motor_Servo():
             pin: 1, "PWM", "passive", -300, -100, -200, -100
             pin: 2, "+", "passive", -300, 0, -200, 0
             pin: 3, "-", "passive", -300, 100, -200, 100
-            label: params.refdes, -200, -175, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -175, anchor="center", vanchor="center"
         params:
             description: "Servo Motor (Futaba, HiTec, JR connector)"
             datasheet: "http://forums.parallax.com/uploads/attachments/46831/74481.png"
@@ -269,7 +269,7 @@ def Motor_Servo_AirTronics():
             pin: 1, "+", "passive", -300, 0, -200, 0
             pin: 2, "-", "passive", -300, 100, -200, 100
             pin: 3, "PWM", "passive", -300, -100, -200, -100
-            label: params.refdes, -200, -175, anchor="middle", vanchor="middle"
+            label: params.refdes, -200, -175, anchor="center", vanchor="center"
         params:
             description: "Servo Motor (AirTronics connector)"
             datasheet: "http://forums.parallax.com/uploads/attachments/46831/74481.png"
@@ -300,7 +300,7 @@ def Stepper_Motor_bipolar():
             pin: 2, "-", "passive", 100, -300, 100, -200, display_name=false
             pin: 3, -300, -100, -200, -100
             pin: 4, -300, 100, -200, 100
-            label: params.refdes, 150, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -100, anchor="center", vanchor="center"
         params:
             description: "4-wire bipolar stepper motor"
             datasheet: "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0"
@@ -336,7 +336,7 @@ def Stepper_Motor_unipolar_5pin():
             pin: 3, "-", "passive", 100, -300, 100, -200, display_name=false
             pin: 4, -300, -100, -200, -100
             pin: 5, -300, 100, -200, 100
-            label: params.refdes, 150, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -100, anchor="center", vanchor="center"
         params:
             description: "5-wire unipolar stepper motor"
             datasheet: "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0"
@@ -371,7 +371,7 @@ def Stepper_Motor_unipolar_6pin():
             pin: 4, -300, -100, -200, -100
             pin: 5, -300, 0, -200, 0
             pin: 6, -300, 100, -200, 100
-            label: params.refdes, 150, -100, anchor="middle", vanchor="middle"
+            label: params.refdes, 150, -100, anchor="center", vanchor="center"
         params:
             description: "6-wire unipolar stepper motor"
             datasheet: "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0"

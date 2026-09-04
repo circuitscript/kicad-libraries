@@ -21,7 +21,7 @@ def DS7820():
             pin: 12, "TERMINATION", "input", 800, -100, 700, -100
             pin: 13, "INPUT", "input", 800, -200, 700, -200
             pin: 14, "VCC", "power_input", 0, -400, 0, -300
-            label: params.refdes, -650, -350, anchor="middle", vanchor="middle"
+            label: params.refdes, -650, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "Dual line receiver, VDD +5V, DIP-14"
@@ -50,7 +50,7 @@ def DS7830():
             pin: 12, "B_2", "input", 900, -100, 800, -100
             pin: 13, "B_1", "input", 900, -200, 800, -200
             pin: 14, "VCC", "power_input", 0, -400, 0, -300
-            label: params.refdes, -730, -370, anchor="middle", vanchor="middle"
+            label: params.refdes, -730, -370, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "Dual differential line driver and dual four-input NAND or dual four-input AND function, VDD +5V, DIP-14"
@@ -63,8 +63,8 @@ def DS89C21():
     return create component:
         pins: 8
         display: create graphic (params):
-            label: "D", -50, 200, anchor="middle", vanchor="middle"
-            label: "R", 50, -200, anchor="middle", vanchor="middle"
+            label: "D", -50, 200, anchor="center", vanchor="center"
+            label: "R", 50, -200, anchor="center", vanchor="center"
             line_width: 10
             rect: -300, -500, 600, 1000
             line: -200, 200, -100, 200
@@ -83,7 +83,7 @@ def DS89C21():
             pin: 6, "DO", "output", 400, 100, 300, 100
             pin: 7, "~{RI}", "input", 400, -100, 300, -100
             pin: 8, "RI", "input", 400, -300, 300, -300
-            label: params.refdes, -300, -550, anchor="middle", vanchor="middle"
+            label: params.refdes, -300, -550, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Differential CMOS Line Driver and Receiver Pair, SOIC-8"
@@ -100,14 +100,14 @@ def EL7242C():
                 pin: 1, "IN1", "input", -600, -100, -500, -100, display_name=false
                 pin: 2, "IN", "input", -600, 100, -500, 100, display_name=false
                 pin: 7, "OUT", "output", 700, 0, 600, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         unit:
             pins: 3
             display: create graphic (params):
                 pin: 3, "IN1", "input", -600, -100, -500, -100, display_name=false
                 pin: 4, "IN", "input", -600, 100, -500, 100, display_name=false
                 pin: 6, "OUT", "output", 700, 0, 600, 0, display_name=false
-                label: params.refdes, 0, -150, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -150, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Translateur TTL->VMOS. Double driver VMOS"
@@ -127,7 +127,7 @@ def MC3486N():
                 pin: 4, "ENABLE", "input", 0, 300, 0, 200, display_name=false
                 pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 6
             display: create graphic (params):
@@ -137,7 +137,7 @@ def MC3486N():
                 pin: 7, "E-", "input", -500, -100, -250, -100, display_name=false
                 pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 6
             display: create graphic (params):
@@ -147,7 +147,7 @@ def MC3486N():
                 pin: 11, "OUT", "io", 500, 0, 250, 0, display_name=false
                 pin: 12, "ENABLE", "input", 0, 300, 0, 200, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 6
             display: create graphic (params):
@@ -157,7 +157,7 @@ def MC3486N():
                 pin: 14, "E+", "input", -500, 100, -250, 100, display_name=false
                 pin: 15, "E-", "input", -500, -100, -250, -100, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-14_W7.62mm"
             description: "Quadruple differential line receiver, SOIC-16"
@@ -177,7 +177,7 @@ def MC3487DX():
                 pin: 4, "ENABLE", "input", 0, 300, 0, 200, display_name=false
                 pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 6
             display: create graphic (params):
@@ -187,7 +187,7 @@ def MC3487DX():
                 pin: 7, "INPUT", "input", -500, 0, -250, 0, display_name=false
                 pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 6
             display: create graphic (params):
@@ -197,7 +197,7 @@ def MC3487DX():
                 pin: 11, "OUT-", "io", 500, -100, 200, -100, display_name=false
                 pin: 12, "ENABLE", "input", 0, 300, 0, 200, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 6
             display: create graphic (params):
@@ -207,7 +207,7 @@ def MC3487DX():
                 pin: 14, "OUT+", "io", 500, 100, 200, 100, display_name=false
                 pin: 15, "INPUT", "input", -500, 0, -250, 0, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
             description: "Four independent differential line drivers, SOIC-16"
@@ -227,7 +227,7 @@ def MC3487N():
                 pin: 4, "ENABLE", "input", 0, 300, 0, 200, display_name=false
                 pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 6
             display: create graphic (params):
@@ -237,7 +237,7 @@ def MC3487N():
                 pin: 7, "INPUT", "input", -500, 0, -250, 0, display_name=false
                 pin: 8, "GND", "power_reference", -100, 300, -100, 150, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 6
             display: create graphic (params):
@@ -247,7 +247,7 @@ def MC3487N():
                 pin: 11, "OUT-", "io", 500, -100, 200, -100, display_name=false
                 pin: 12, "ENABLE", "input", 0, 300, 0, 200, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 6
             display: create graphic (params):
@@ -257,7 +257,7 @@ def MC3487N():
                 pin: 14, "OUT+", "io", 500, 100, 200, 100, display_name=false
                 pin: 15, "INPUT", "input", -500, 0, -250, 0, display_name=false
                 pin: 16, "VCC", "power_input", -100, -300, -100, -150, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-16_W7.62mm"
             description: "Four independent differential line drivers, DIP-16"
@@ -276,7 +276,7 @@ def UA9637():
                 pin: 4, "GND", "power_reference", 0, 300, 0, 200, display_name=false
                 pin: 7, "IN-", "input", -500, 100, -200, 100, display_name=false
                 pin: 8, "IN+", "input", -500, -100, -200, -100, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         unit:
             pins: 5
             display: create graphic (params):
@@ -285,7 +285,7 @@ def UA9637():
                 pin: 4, "GND", "power_reference", 0, 300, 0, 200, display_name=false
                 pin: 5, "IN-", "input", -500, 100, -200, 100, display_name=false
                 pin: 6, "IN+", "input", -500, -100, -200, -100, display_name=false
-                label: params.refdes, 0, -350, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -350, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Dual differential line receiver, DIP-8"
@@ -304,7 +304,7 @@ def UA9638CD():
                 pin: 4, "GND", "power_reference", -100, 400, -100, 300, display_name=false
                 pin: 7, "OUTA", "output", 600, 200, 300, 200, display_name=false
                 pin: 8, "OUTB", "output", 600, -200, 300, -200, display_name=false
-                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -450, anchor="center", vanchor="center"
         unit:
             pins: 5
             display: create graphic (params):
@@ -313,7 +313,7 @@ def UA9638CD():
                 pin: 4, "GND", "power_reference", -100, 400, -100, 300, display_name=false
                 pin: 5, "OUTA", "output", 600, 200, 300, 200, display_name=false
                 pin: 6, "OUTB", "output", 600, -200, 300, -200, display_name=false
-                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
             description: "Dual high-speed differential line driver, SOIC-8"
@@ -332,7 +332,7 @@ def UA9638CP():
                 pin: 4, "GND", "power_reference", -100, 400, -100, 300, display_name=false
                 pin: 7, "OUTA", "output", 600, 200, 300, 200, display_name=false
                 pin: 8, "OUTB", "output", 600, -200, 300, -200, display_name=false
-                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -450, anchor="center", vanchor="center"
         unit:
             pins: 5
             display: create graphic (params):
@@ -341,7 +341,7 @@ def UA9638CP():
                 pin: 4, "GND", "power_reference", -100, 400, -100, 300, display_name=false
                 pin: 5, "OUTA", "output", 600, 200, 300, 200, display_name=false
                 pin: 6, "OUTB", "output", 600, -200, 300, -200, display_name=false
-                label: params.refdes, 0, -450, anchor="middle", vanchor="middle"
+                label: params.refdes, 0, -450, anchor="center", vanchor="center"
         params:
             footprint: "Package_DIP:DIP-8_W7.62mm"
             description: "Dual high-speed differential line driver, DIP-8"
